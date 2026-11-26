@@ -17,7 +17,7 @@ const collectionGames = ["grim-fandango-remastered", "owlboy"].map(
 const gameHref = (id: string) => `${en ? "/en" : ""}/games/${id}/`;
 const t = (hebrew: string, english: string) => (en ? english : hebrew);
 ---
-<Layout locale={locale} headerStyle="landing"><main id="main"><section class="hero"><div class="scene" aria-hidden="true"></div><div class="hero-content wrap"><div class="hero-copy"><p class="eyebrow">{t("הרפתקאות מוכרות. מילים חדשות.", "Familiar adventures. New words.")}</p><h1>{t("המשחקים שאהבת.", "The games you loved.")}<br/><em>{t("עכשיו בעברית.", "Now in Hebrew.")}</em></h1><p class="lead">{t("קיטור מתקין תרגומים קהילתיים לעברית למשחקים נתמכים מהמחשב, מ־Steam ומ־GOG.", "Kitor installs community Hebrew translations for supported games from your computer, Steam, and GOG.")}</p><div class="actions"><a class="button" id="recommended-download" href="#download"><span>{t("להורדת קיטור", "Download Kitor")}</span> <DownloadIcon/></a><a class="button secondary" href="#download" hidden>{t("כל הגרסאות", "All versions")}</a></div><a class="text-link" href={en ? "/en/games/" : "/games/"}>{t("לכל המשחקים", "Browse all games")} <span aria-hidden="true">{en ? "→" : "←"}</span></a><p class="quiet hero-note">{t("המשחקים שלכם. התרגומים של הקהילה. מקום אחד לכולם.", "Your games and community translations, together.")}</p></div><div class="shelves" aria-label={t("מבחר מתוך ספריית המשחקים", "Featured games from the library")}><div class="shelf">{featured.slice(0,3).map(game => <Box locale={locale} title={game.title} covers={game.covers} href={gameHref(game.id)} client:load />)}</div><div class="shelf lower">{featured.slice(3).map(game => <Box locale={locale} title={game.title} covers={game.covers} href={gameHref(game.id)} client:load />)}</div><p class="shelf-caption">{t("העבירו את העכבר כדי להפוך קופסה · לחצו כדי לפתוח את עמוד המשחק", "Hover to turn a box around · Click to open the game page")}</p></div></div><Character kind="pirate" side="left"/></section>
+<Layout locale={locale} headerStyle="landing"><main id="main"><section class="hero"><div class="scene" aria-hidden="true"></div><div class="hero-content wrap"><div class="hero-copy"><p class="eyebrow">{t("הרפתקאות מוכרות. מילים חדשות.", "Familiar adventures. New words.")}</p><h1>{t("המשחקים שאהבת.", "The games you loved.")}<br/><em>{t("עכשיו בעברית.", "Now in Hebrew.")}</em></h1><p class="lead">{t("קיטור מתקין תרגומים קהילתיים לעברית למשחקים נתמכים מהמחשב, מ־Steam ומ־GOG.", "Kitor installs community Hebrew translations for supported games from your computer, Steam, and GOG.")}</p><div class="actions"><a class="button" id="recommended-download" href="#download"><span>{t("להורדת קיטור", "Download Kitor")}</span> <DownloadIcon/></a><a class="button secondary" href="#download" hidden>{t("כל הגרסאות", "All versions")}</a><a class="button secondary" href={en ? "/en/games/" : "/games/"}>{t("כל המשחקים בעברית", "All games in Hebrew")} <span aria-hidden="true">{en ? "→" : "←"}</span></a></div><p class="quiet hero-note">{t("המשחקים שלכם. התרגומים של הקהילה. מקום אחד לכולם.", "Your games and community translations, together.")}</p></div><div class="shelves" aria-label={t("מבחר מתוך ספריית המשחקים", "Featured games from the library")}><div class="shelf">{featured.slice(0,3).map(game => <Box locale={locale} title={game.title} covers={game.covers} href={gameHref(game.id)} client:load />)}</div><div class="shelf lower">{featured.slice(3).map(game => <Box locale={locale} title={game.title} covers={game.covers} href={gameHref(game.id)} client:load />)}</div><p class="shelf-caption">{t("העבירו את העכבר כדי להפוך קופסה · לחצו כדי לפתוח את עמוד המשחק", "Hover to turn a box around · Click to open the game page")}</p></div></div><Character kind="pirate" side="left"/></section>
 <section id="how" class="section how">
   <div class="wrap">
     <p class="eyebrow">{t("פחות הגדרות, יותר הרפתקאות", "Less setup, more adventure")}</p>
@@ -50,7 +50,7 @@ const t = (hebrew: string, english: string) => (en ? english : hebrew);
   </div>
   <Character kind="tentacle" side="right" />
 </section>
-<section class="section collection wrap"><div><p class="eyebrow">{t("מדף מלא בזיכרונות", "A shelf full of memories")}</p><h2>{t("איזו הרפתקה", "What adventure")}<br/>{t("נפתח היום?", "will you play today?")}</h2><p class="lead">{t("גלו את המשחקים בקטלוג, ממסע בחלל ועד אי הקופים.", "Explore the catalog, from Space Quest to Monkey Island.")}</p><a class="button secondary" href={en ? "/en/games/" : "/games/"}>{t("לכל המשחקים", "Browse all games")} <span aria-hidden="true">{en ? "→" : "←"}</span></a></div><div class="collection-art">
+<section class="section collection wrap"><div><p class="eyebrow">{t("מדף מלא בזיכרונות", "A shelf full of memories")}</p><h2>{t("איזו הרפתקה", "What adventure")}<br/>{t("נפתח היום?", "will you play today?")}</h2><p class="lead">{t("גלו את המשחקים בקטלוג, ממסע בחלל ועד אי הקופים.", "Explore the catalog, from Space Quest to Monkey Island.")}</p><a class="button secondary" href={en ? "/en/games/" : "/games/"}>{t("כל המשחקים בעברית", "All games in Hebrew")} <span aria-hidden="true">{en ? "→" : "←"}</span></a></div><div class="collection-art">
   {collectionGames.map(game => (
     <Box locale={locale} title={game.title} covers={game.covers} href={gameHref(game.id)} client:visible />
   ))}
@@ -77,6 +77,14 @@ const t = (hebrew: string, english: string) => (en ? english : hebrew);
 </section>
 <section class="faq wrap"><h2>{t("לפני שמתחילים", "Before you start")}</h2><details><summary>{t("האם קיטור כולל את המשחקים?", "Does Kitor include the games?")}</summary><p>{en ? <>You need your own copy of the game. Kitor can download supported games directly from your <bdi>GOG</bdi> or <bdi>Steam</bdi> library, then automatically install the translation.</> : <>לא. צריך עותק משלכם של המשחק. אם כבר יש לכם משחק נתמך בספרייה של <bdi>GOG</bdi> או <bdi>Steam</bdi>, קיטור יכול להוריד אותו עבורכם ישירות מהחנות, בלי שתצטרכו להוריד אותו בנפרד. לאחר מכן קיטור מתקין את התרגום אוטומטית.</>}</p></details><details><summary>{t("האם כל משחק עובד בכל מערכת הפעלה?", "Does every game work on every operating system?")}</summary><p>{t("התמיכה משתנה ממשחק למשחק ומגרסה לגרסה. פרטי התאימות וההתקנה מופיעים באפליקציה.", "Support varies by game and edition. Check the app for compatibility and installation details.")}</p></details><details><summary>{t("אפשר להסיר תרגום?", "Can I remove a translation?")}</summary><p>{t("קיטור מגבה את הקבצים שהתרגום משנה ועוקב אחרי קבצים שנוספו, כדי לאפשר שחזור. מומלץ לסגור את המשחק לפני התקנה או הסרה.", "Kitor backs up changed files and tracks added files so it can restore the original game. Close the game before installing or removing a translation.")}</p></details>
   <details>
+    <summary>{t("האם קיטור חינמי?", "Is Kitor free?")}</summary>
+    <p>{t("כן. קיטור חינמי לגמרי, והשימוש בתרגומים אינו כרוך בתשלום. רבים מהתרגומים נוצרו בהתנדבות על ידי חברי הקהילה.", "Yes. Kitor is completely free, and there’s no charge to use the translations. Many of them were created by volunteers in the community.")}</p>
+  </details>
+  <details>
+    <summary>{t("מה קורה כשמשחק מתעדכן?", "What happens when a game is updated?")}</summary>
+    <p>{t("קיטור עוקב אחר כל עדכון למשחקים הנתמכים. אם גרסה חדשה של משחק מצריכה פאץ׳ חדש לתרגום, אנחנו מעלים אותו ומודיעים לכם כשאפשר להתקין אותו.", "Kitor tracks every update to supported games. If a new game version requires an updated translation patch, we publish it and notify you when it’s ready to install.")}</p>
+  </details>
+  <details>
     <summary>{t("מה אם מצאתי טעות בתרגום?", "What if I spot a mistake in the translation?")}</summary>
     <p>{t("אפשר לשלוח הצעת תיקון דרך קיטור בלחיצת כפתור. אם ההצעה תתקבל, התיקון ייכלל אוטומטית בעדכון הבא של התרגום לעברית.", "You can use Kitor to submit a correction with the click of a button. Once your suggestion is accepted, it will automatically be included in the next Hebrew translation update.")}</p>
   </details>
@@ -99,7 +107,7 @@ const t = (hebrew: string, english: string) => (en ? english : hebrew);
   const label = recommended?.querySelector("span");
   const allVersions = document.querySelector<HTMLAnchorElement>("#recommended-download + a");
   const releaseLink = document.querySelector<HTMLAnchorElement>("#app-releases");
-  const { gtag } = window as Window & {
+  const analytics = window as Window & {
     gtag?: (command: "event", name: string, parameters: Record<string, string>) => void;
   };
   const trackInstallerClick = (event: MouseEvent) => {
@@ -108,15 +116,13 @@ const t = (hebrew: string, english: string) => (en ? english : hebrew);
       ? event.target.closest<HTMLAnchorElement>("a[data-installer]")
       : null;
     if (!link?.dataset.installer) return;
-    gtag?.("event", "installer_download", {
+    analytics.gtag?.("event", "installer_download", {
       installer_platform: link.dataset.installer,
       page_language: document.documentElement.lang,
     });
   };
-  if (gtag) {
-    document.addEventListener("click", trackInstallerClick);
-    document.addEventListener("auxclick", trackInstallerClick);
-  }
+  document.addEventListener("click", trackInstallerClick);
+  document.addEventListener("auxclick", trackInstallerClick);
 
   const published = latestInstallers().catch(() => undefined);
 

@@ -120,7 +120,7 @@ pub async fn launch_game(
     let behavior = super::game_behavior::for_game(&game.scummvm_id)?;
     let state = super::patch_state::resolve(db, &game, app_data_dir, &behavior).await?;
     let profile = behavior.launch_profile(state.is_patched());
-    if let Some(mut cmd) = super::game_adapters::native_command(&profile, Path::new(&game.install_path), &game.scummvm_id)? {
+    if let Some(mut cmd) = super::game_adapters::native_command(&profile, Path::new(&game.install_path))? {
         return start_game_process(&mut cmd, &app_data_dir.join(format!("launch-{}.log", game.id))).await;
     }
 
@@ -209,7 +209,7 @@ pub async fn launch_game(
 
     // Update last_played
     let mut active_game: game::ActiveModel = game.into();
-    active_game.last_played = Set(Some(chrono::Utc::now().naive_utc()));
+    active_game.last_played = Set(Some(crate::date_time::now_naive()));
     active_game.update(db)
         .await
         .map_err(|e| format!("Failed to update last_played: {}", e))?;
@@ -883,7 +883,7 @@ async fn set_config_value(db: &DatabaseConnection, key: &str, value: &str) -> Re
     let config = app_config::ActiveModel {
         key: Set(key.to_string()),
         value: Set(value.to_string()),
-        updated_at: Set(chrono::Utc::now().naive_utc()),
+        updated_at: Set(crate::date_time::now_naive()),
     };
     
     app_config::Entity::insert(config)

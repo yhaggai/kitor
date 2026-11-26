@@ -1,3 +1,4 @@
+import { PatchLanguage } from "@kitor/registry";
 import { invoke } from "@tauri-apps/api/core";
 import { listen } from "@tauri-apps/api/event";
 import { create } from "zustand";
@@ -175,6 +176,7 @@ export const useGogDownload = create<{
       checkpoint();
       const games = await invoke<Game[]>("get_games_with_patches");
       checkpoint();
+      store.setGames(games);
       const installed = games.find((entry) => entry.id === game.id);
       if (!installed) throw new Error("Installed game was not found in the library.");
       if (installed.requires_scummvm !== false) {
@@ -190,7 +192,7 @@ export const useGogDownload = create<{
         step: "Installing the Hebrew patch",
       });
       const patch =
-        installed.available_patches?.find((entry) => entry.language === "he") ??
+        installed.available_patches?.find((entry) => entry.language === PatchLanguage.Hebrew) ??
         installed.available_patches?.find((entry) => entry.language.startsWith("he-"));
       if (!patch) throw new Error("No compatible Hebrew patch is available for this game.");
       listeners.push(
@@ -253,7 +255,20 @@ export const useGogDownload = create<{
         }
         set({ cancelled: true, error: null });
       } else {
-        set({ error: String(error) });
+        // Installation and patching are separate outcomes. Refresh even when
+        // patching fails so the installed, unpatched game remains accessible.
+        try {
+          useAppStore.getState().setGames(await invoke<Game[]>("get_games_with_patches"));
+        } catch (refreshError) {
+          console.warn("Could not refresh the library after installation failure", refreshError);
+        }
+        const installedGameId = get().installedGameId;
+        set({
+          error:
+            installedGameId === null
+              ? String(error)
+              : `${String(error)} The installed game has been kept in your library.`,
+        });
       }
     } finally {
       for (const stop of listeners) stop();
