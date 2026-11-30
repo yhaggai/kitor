@@ -1,5 +1,5 @@
-import { AppShell } from "@kitor/ui";
-import { invoke } from "@tauri-apps/api/core";
+import { AppShell, useTranslation } from "@kitor/ui";
+import { invoke, isTauri } from "@tauri-apps/api/core";
 import { listen } from "@tauri-apps/api/event";
 import { useCallback, useEffect, useRef, useState } from "react";
 import AppUpdateDialog from "@/components/AppUpdateDialog";
@@ -31,7 +31,7 @@ type ScummVMStatus = {
   version?: string;
 };
 
-function App() {
+function LibraryApp() {
   const [navigationResetKey, setNavigationResetKey] = useState(0);
   useEffect(() => {
     void refreshDescriptionFeed();
@@ -162,6 +162,43 @@ function App() {
         {activeTab === "settings" && <Settings />}
       </AppShell>
     </>
+  );
+}
+
+function App() {
+  const { t } = useTranslation();
+  const [startup, setStartup] = useState<"checking" | "ready" | "failed">(
+    isTauri() ? "checking" : "ready"
+  );
+
+  useEffect(() => {
+    if (!isTauri()) return;
+    let active = true;
+    const showFailure = () => {
+      if (!active) return;
+      setStartup("failed");
+      void invoke("close_splashscreen").catch(console.error);
+    };
+
+    void invoke<string | null>("get_startup_failure").then((failure) => {
+      if (failure) showFailure();
+      else if (active) setStartup("ready");
+    }, showFailure);
+
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  if (startup === "checking") return null;
+  if (startup === "ready") return <LibraryApp />;
+
+  const message = t("Kitor could not start.");
+  return (
+    <main className="mx-auto flex min-h-screen max-w-xl flex-col items-start justify-center gap-4 px-6">
+      <h1 className="text-2xl font-semibold">{message}</h1>
+      <BugReportDialog details={message} />
+    </main>
   );
 }
 
