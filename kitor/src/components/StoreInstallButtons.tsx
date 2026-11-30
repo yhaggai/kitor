@@ -85,6 +85,17 @@ export function StoreInstallButtons({
     setError(null);
     try {
       if (store === "Steam") {
+        if (
+          canDownload &&
+          !(await invoke<boolean>("is_steam_game_installed", { appId: steamAppId }))
+        ) {
+          if (steamInstalling) {
+            useGogInstallFlow.getState().setOpen(true);
+          } else {
+            setDownloadOpen(true);
+          }
+          return;
+        }
         await invoke("open_steam_client", { appId: steamAppId });
       } else {
         await invoke("open_gog_client", { gameId: gogId });
@@ -114,17 +125,7 @@ export function StoreInstallButtons({
                   ? t("Open this owned game in your Steam library")
                   : t("Open this game’s store page in Steam")
             }
-            onClick={() => {
-              if (canDownload) {
-                if (steamInstalling) {
-                  useGogInstallFlow.getState().setOpen(true);
-                  return;
-                }
-                setDownloadOpen(true);
-              } else {
-                void openClient("Steam");
-              }
-            }}
+            onClick={() => void openClient("Steam")}
           >
             <img
               src="/store-logos/steam.png"

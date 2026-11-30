@@ -125,6 +125,37 @@ export function CatalogGameActions({
     }
   }
 
+  async function scanSteamInstallation(alreadyInstalled = false) {
+    setScanning(true);
+    setClientError(null);
+    try {
+      await invoke("scan_installed_games");
+      const games = await invoke<Game[]>("get_games_with_patches");
+      const installed = games.find((game) => game.scummvm_id === scummvmId);
+      if (!installed) {
+        setClientError(
+          alreadyInstalled
+            ? "Steam has installed the game, but Kitor could not recognize its files."
+            : "The game was not found yet. Finish installing it in Steam, then try again."
+        );
+        return;
+      }
+      setWaitingForClient(false);
+      if (steamAppId) {
+        useGogInstallFlow.getState().show({
+          steamAppId,
+          gameId: scummvmId,
+          installedGameId: installed.id,
+        });
+      }
+      useAppStore.getState().setGames(games);
+    } catch (err) {
+      setClientError(String(err));
+    } finally {
+      setScanning(false);
+    }
+  }
+
   const [selectedStore, setSelectedStore] = useState<Store | null>(null);
   const primaryStore =
     selectedStore ?? (gogId && (ownsGog || !ownsSteam || !steamAppId) ? Store.Gog : Store.Steam);
@@ -148,12 +179,17 @@ export function CatalogGameActions({
     setError(null);
     if (provider === Store.Steam) {
       if (!steamAppId) return;
-      if (capabilities?.supported) {
-        setInstallSource(provider);
-        return;
-      }
       setOpening(true);
       try {
+        if (await invoke<boolean>("is_steam_game_installed", { appId: steamAppId })) {
+          setWaitingForClient(true);
+          await scanSteamInstallation(true);
+          return;
+        }
+        if (capabilities?.supported) {
+          setInstallSource(provider);
+          return;
+        }
         if (!(await useNativeSteam.getState().ensureConnected())) return;
         const library = useSteamStore.getState();
         if (library.status.owned_app_ids === null) {
@@ -376,36 +412,7 @@ export function CatalogGameActions({
               )}
             </DialogDescription>
           </DialogHeader>
-          <Button
-            disabled={scanning}
-            onClick={async () => {
-              setScanning(true);
-              setClientError(null);
-              try {
-                await invoke("scan_installed_games");
-                const games = await invoke<Game[]>("get_games_with_patches");
-                const installed = games.find((game) => game.scummvm_id === scummvmId);
-                if (installed) {
-                  setWaitingForClient(false);
-                  if (steamAppId)
-                    useGogInstallFlow.getState().show({
-                      steamAppId,
-                      gameId: scummvmId,
-                      installedGameId: installed.id,
-                    });
-                  useAppStore.getState().setGames(games);
-                } else {
-                  setClientError(
-                    "The game was not found yet. Finish installing it in Steam, then try again."
-                  );
-                }
-              } catch (err) {
-                setClientError(String(err));
-              } finally {
-                setScanning(false);
-              }
-            }}
-          >
+          <Button disabled={scanning} onClick={() => void scanSteamInstallation()}>
             {t(scanning ? "Looking for the installed game…" : "I installed the game")}
           </Button>
           {clientError && (

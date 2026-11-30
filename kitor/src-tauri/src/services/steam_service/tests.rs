@@ -49,7 +49,38 @@ fn persists_only_identity_and_disconnect_removes_it() {
 async fn disconnected_accounts_route_to_store_without_network() {
     let state = SteamState::default();
     assert!(refresh(&state).await.owned_app_ids.is_none());
-    assert_eq!(game_url(&state, 10110).await, "steam://store/10110");
+    assert_eq!(
+        game_url_for_installation(&state, 10110, false).await,
+        "steam://store/10110"
+    );
+}
+
+#[tokio::test]
+async fn local_installation_routes_to_library_without_account_ownership() {
+    use crate::services::game_discovery_service::has_steam_installation;
+
+    let library = tempfile::tempdir().unwrap();
+    let steamapps = library.path().join("steamapps");
+    let common = steamapps.join("common");
+    let install = common.join("Summer");
+    std::fs::create_dir_all(&install).unwrap();
+    let app_id = 4463520;
+    std::fs::write(
+        steamapps.join("appmanifest_4463520.acf"),
+        r#""AppState" { "appid" "4463520" "installdir" "Summer" "buildid" "26887812" }"#,
+    )
+    .unwrap();
+    let locations = [common];
+    let installed = has_steam_installation(app_id, &locations);
+    assert!(installed);
+    let state = SteamState::default();
+    assert_eq!(
+        game_url_for_installation(&state, app_id, installed).await,
+        "steam://nav/games/details/4463520"
+    );
+
+    std::fs::remove_dir(install).unwrap();
+    assert!(!has_steam_installation(app_id, &locations));
 }
 
 #[test]

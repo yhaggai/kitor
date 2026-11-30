@@ -19,6 +19,32 @@ pub(super) fn installed_steam_build(path: &Path, app_id: u32) -> Option<u64> {
     kitor_steam::installed_build(&manifest, app_id, install_root.file_name()?.to_str()?)
 }
 
+pub(super) fn has_steam_installation(app_id: u32, locations: &[PathBuf]) -> bool {
+    locations.iter().any(|common| {
+        if !common.ends_with("steamapps/common") {
+            return false;
+        }
+        let Some(steamapps) = common.parent() else {
+            return false;
+        };
+        let Ok(manifest) = std::fs::read(steamapps.join(format!("appmanifest_{app_id}.acf"))) else {
+            return false;
+        };
+        let Ok(contents) = std::str::from_utf8(&manifest) else {
+            return false;
+        };
+        quoted_strings(contents).windows(2).any(|pair| {
+            let dir = &pair[1];
+            let mut components = Path::new(dir).components();
+            pair[0] == "installdir"
+                && matches!(components.next(), Some(std::path::Component::Normal(_)))
+                && components.next().is_none()
+                && common.join(dir).is_dir()
+                && kitor_steam::installed_build(&manifest, app_id, dir).is_some()
+        })
+    })
+}
+
 #[derive(Default, Serialize)]
 pub struct ScanResult {
     pub added_count: usize,

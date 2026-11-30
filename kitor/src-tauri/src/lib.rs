@@ -112,6 +112,7 @@ pub fn run() {
             commands::steam_commands::disconnect_native_steam,
             commands::steam_commands::download_steam_windows_game,
             commands::steam_commands::get_steam_download_capabilities,
+            commands::steam_commands::is_steam_game_installed,
             commands::steam_commands::set_steam_api_key,
             commands::steam_commands::refresh_steam_library,
             commands::steam_commands::connect_steam,

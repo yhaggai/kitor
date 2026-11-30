@@ -151,7 +151,6 @@ pub async fn open_steam_client(app_id: u32, steam: State<'_, crate::services::st
     if app_id == 0 {
         return Err("Invalid Steam app ID".to_string());
     }
-    crate::services::steam_service::restore_key(&steam).await;
     tauri_plugin_opener::open_url(
         crate::services::steam_service::game_url(&steam, app_id).await,
         None::<&str>,

@@ -261,7 +261,25 @@ pub async fn refresh(state: &SteamState) -> Status {
     }
     session.status()
 }
+pub async fn locally_installed(app_id: u32) -> bool {
+    tokio::task::spawn_blocking(move || {
+        let (locations, _) = super::game_discovery_service::discover_locations();
+        super::game_discovery_service::has_steam_installation(app_id, &locations)
+    })
+    .await
+    .unwrap_or_default()
+}
+
 pub async fn game_url(state: &SteamState, app_id: u32) -> String {
+    let installed = locally_installed(app_id).await;
+    game_url_for_installation(state, app_id, installed).await
+}
+
+async fn game_url_for_installation(state: &SteamState, app_id: u32, installed: bool) -> String {
+    if installed {
+        return destination(app_id, true);
+    }
+    restore_key(state).await;
     let stale = state
         .session
         .lock()
@@ -278,8 +296,8 @@ pub async fn game_url(state: &SteamState, app_id: u32) -> String {
         .is_some_and(|games| games.contains(&app_id));
     destination(app_id, owned)
 }
-fn destination(app_id: u32, owned: bool) -> String {
-    if owned {
+fn destination(app_id: u32, open_library: bool) -> String {
+    if open_library {
         format!("steam://nav/games/details/{app_id}")
     } else {
         format!("steam://store/{app_id}")

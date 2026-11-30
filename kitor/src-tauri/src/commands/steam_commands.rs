@@ -96,6 +96,11 @@ pub async fn download_steam_windows_game(
 }
 
 #[tauri::command]
+pub async fn is_steam_game_installed(app_id: u32) -> bool {
+    steam_service::locally_installed(app_id).await
+}
+
+#[tauri::command]
 pub fn get_steam_download_capabilities(app_id: u32, game_id: String) -> crate::services::steam_download_service::DownloadCapabilities {
     crate::services::steam_download_service::capabilities(app_id, &game_id)
 }
