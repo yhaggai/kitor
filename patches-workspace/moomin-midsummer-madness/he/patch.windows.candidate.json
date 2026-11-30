@@ -2,22 +2,22 @@
   "schema_version": 1,
   "scummvm_id": "moomin-midsummer-madness",
   "language": "he",
-  "version": "0.1.3",
-  "release_revision": 4,
-  "filename": "moomin-midsummer-madness-he-0.1.3-windows.zip",
+  "version": "0.1.4",
+  "release_revision": 7,
+  "filename": "moomin-midsummer-madness-he-0.1.4-windows.zip",
   "platforms": {
     "windows": {
       "files": [
         {
-          "path": "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_451c9c2dc5087ceed02f737272b90df7.bundle",
+          "path": "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle",
           "operation": "modify",
-          "original_sha256": "79ac6a2148fb545e766845735a7b3939d49b1a3a6138b86dea03b8e406d6d459",
-          "installed_sha256": "1db6209fab58da8832935ff3dec9da74fdcfa89013696ecda274edc513cee2f3",
+          "original_sha256": "832123f7f3da7a7aab962abeb435f0e007613e8a9b135a56e834133a96a5f728",
+          "installed_sha256": "241ee99c0ac5de59567cde9caffdb55062a5187eb38cda3ff2fe7ae534b350bf",
           "source": {
             "kind": "bsdiff",
-            "path": "deltas/00-database_assets_all_451c9c2dc5087ceed02f737272b90df7.bundle.bsdiff",
-            "sha256": "f1a95d6f9f7bb4d031ce9bf6cc3cf85ac1dd8f3d632c06c90937cc8fefd72a34",
-            "input": "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_451c9c2dc5087ceed02f737272b90df7.bundle"
+            "path": "deltas/00-database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle.bsdiff",
+            "sha256": "f8d757580cae03a82c08dbff017f11fe4d8661609e2aaab3fdc2040233388eed",
+            "input": "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle"
           }
         },
         {
@@ -28,7 +28,7 @@
           "source": {
             "kind": "bsdiff",
             "path": "deltas/01-fonts_assets_all_2ab40165824cec60e96eea3c37ae678d.bundle.bsdiff",
-            "sha256": "047d8f369281ec9dec721e3496f990ab2d6bc87d5bacf647f5ace267da30ff09",
+            "sha256": "8f6c1babeaaf1e72a8c7a3e4b52ed5262a2bf02d00fefd89222fadb2d4ce6633",
             "input": "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/fonts_assets_all_2ab40165824cec60e96eea3c37ae678d.bundle"
           }
         },
@@ -40,31 +40,31 @@
           "source": {
             "kind": "bsdiff",
             "path": "deltas/02-sharedassets0.assets.bsdiff",
-            "sha256": "a9b3d0712882e598445261186770c62e425022eea6fb836b4b915c48ed9c561f",
+            "sha256": "2113c28879eb02bc41a7465b5d0cd0dc69c13b95edeaa6790e52750c6239d797",
             "input": "Summer/Adventure_UE5_Data/sharedassets0.assets"
           }
         },
         {
           "path": "Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin",
           "operation": "modify",
-          "original_sha256": "7c073230712e2c71c8dcac54b4bf4ea16922ad3d5635616455a868701e6566e5",
-          "installed_sha256": "89d240550154d940aa824c082dfe3dfa5ff091ec18ed23288774fdecdd3bdb31",
+          "original_sha256": "36df88e1556c7df2c4f7739551c4a35ca858cfc954429780067e161543702f5e",
+          "installed_sha256": "0b2c2d894d333ca9aca281dfbf3857147c7ab0e83a7fe8f0f5c2e50358b8714c",
           "source": {
             "kind": "bsdiff",
             "path": "deltas/03-catalog.bin.bsdiff",
-            "sha256": "b4fff041d85814a96a4d4328372847f7c68ba583e11aba252f9b2051e6dbf8fa",
+            "sha256": "42dbfaefe57d060b55ad9541716bcdafba4b93b4c9dfa1b36d92e393c7044b73",
             "input": "Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin"
           }
         },
         {
           "path": "Summer/Adventure_UE5_Data/Managed/Assembly-CSharp.dll",
           "operation": "modify",
-          "original_sha256": "ab0f78622c589aad5df03d819ab24f1901fcfca360c74703b398d454d882895f",
-          "installed_sha256": "fd7af2b0ad8634fa3573d5accdb2436fb04339d9fb1bd56afcce06332bc013fc",
+          "original_sha256": "fdf466abd36765c9e7f2b201a9e3228bebd701cf5b40baebd77818f5b449ab31",
+          "installed_sha256": "ad4943bbf15c4a43672e56f1e6213f3f7c7a1ba26f1a04ad5d27ff8c546d6207",
           "source": {
             "kind": "bsdiff",
             "path": "deltas/04-Assembly-CSharp.dll.bsdiff",
-            "sha256": "44831fa7fa6b7294654923f99d4750c34270d39bfcb023a791802a37398789a7",
+            "sha256": "0ab79ae306b0da9c077d09f2e231ebeb71e59aea54ce523267b224a5191f071c",
             "input": "Summer/Adventure_UE5_Data/Managed/Assembly-CSharp.dll"
           }
         }

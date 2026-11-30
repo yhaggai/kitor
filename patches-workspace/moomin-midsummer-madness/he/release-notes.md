@@ -1,3 +1,11 @@
+Moomin Hebrew patch 0.1.4 (revision 7), Windows Steam build 26887812
+
+- Rebuilds the Hebrew dialogue bundle against the November 24 Steam update and includes the reviewed niqqud corrections.
+- Recalculates Addressables CRCs and reapplies the Hebrew save-name validator to the new game assembly.
+- Validates all 4,692 translated fields and a disposable Windows install/uninstall with five verified originals.
+
+Kitor download version: `0.1.4-download1` (revision 8). Gameplay and macOS validation are pending.
+
 Moomin Hebrew patch 0.1.3 (revision 4), Windows Steam build 26803369:
 
 Distributed as the verified on-demand download `0.1.3-download1`, catalog revision 5. Kitor contains no bundled game patch payloads.

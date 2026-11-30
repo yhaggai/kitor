@@ -11,7 +11,7 @@ from pathlib import Path, PurePosixPath
 
 HERE = Path(__file__).resolve().parent
 FILES = [
-    "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_451c9c2dc5087ceed02f737272b90df7.bundle",
+    "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle",
     "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/fonts_assets_all_2ab40165824cec60e96eea3c37ae678d.bundle",
     "Summer/Adventure_UE5_Data/sharedassets0.assets",
     "Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin",
@@ -78,7 +78,7 @@ def main() -> None:
     for index, relative in enumerate(FILES):
         source = rooted(args.original_root, relative).read_bytes()
         target_path = args.database_output if index == 0 and args.database_output else rooted(args.patched_root, relative)
-        target = target_path.read_bytes()
+        target = source if index == 3 else target_path.read_bytes()
         if index in (0, 1):
             bundle_pairs.append((source, target))
         if index == 3:

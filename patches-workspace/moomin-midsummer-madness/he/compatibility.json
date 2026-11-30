@@ -1,22 +1,22 @@
 {
   "game": "moomin-midsummer-madness",
-  "patch_version": "0.1.3",
-  "release_revision": 4,
-  "verified_on": "2026-11-21",
+  "patch_version": "0.1.4",
+  "release_revision": 7,
+  "verified_on": "2026-11-30",
   "store": "steam",
   "app_id": 4463520,
   "depot_id": 4463521,
-  "depot_manifest_id": "6372969767257979387",
-  "build_id": "26803369",
-  "released_on": "2026-11-20",
-  "release_date_source": "https://steamdb.info/patchnotes/26803369/",
+  "depot_manifest_id": "8434829911156213579",
+  "build_id": "26887812",
+  "released_on": "2026-11-24",
+  "release_date_source": "https://steamdb.info/patchnotes/26887812/",
   "platform": "windows",
   "architecture": "x86_64",
   "files": [
     {
-      "path": "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_451c9c2dc5087ceed02f737272b90df7.bundle",
-      "original_sha256": "79ac6a2148fb545e766845735a7b3939d49b1a3a6138b86dea03b8e406d6d459",
-      "installed_sha256": "1db6209fab58da8832935ff3dec9da74fdcfa89013696ecda274edc513cee2f3"
+      "path": "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle",
+      "original_sha256": "832123f7f3da7a7aab962abeb435f0e007613e8a9b135a56e834133a96a5f728",
+      "installed_sha256": "241ee99c0ac5de59567cde9caffdb55062a5187eb38cda3ff2fe7ae534b350bf"
     },
     {
       "path": "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/fonts_assets_all_2ab40165824cec60e96eea3c37ae678d.bundle",
@@ -30,25 +30,25 @@
     },
     {
       "path": "Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin",
-      "original_sha256": "7c073230712e2c71c8dcac54b4bf4ea16922ad3d5635616455a868701e6566e5",
-      "installed_sha256": "89d240550154d940aa824c082dfe3dfa5ff091ec18ed23288774fdecdd3bdb31"
+      "original_sha256": "36df88e1556c7df2c4f7739551c4a35ca858cfc954429780067e161543702f5e",
+      "installed_sha256": "0b2c2d894d333ca9aca281dfbf3857147c7ab0e83a7fe8f0f5c2e50358b8714c"
     },
     {
       "path": "Summer/Adventure_UE5_Data/Managed/Assembly-CSharp.dll",
-      "original_sha256": "ab0f78622c589aad5df03d819ab24f1901fcfca360c74703b398d454d882895f",
-      "installed_sha256": "fd7af2b0ad8634fa3573d5accdb2436fb04339d9fb1bd56afcce06332bc013fc"
+      "original_sha256": "fdf466abd36765c9e7f2b201a9e3228bebd701cf5b40baebd77818f5b449ab31",
+      "installed_sha256": "ad4943bbf15c4a43672e56f1e6213f3f7c7a1ba26f1a04ad5d27ff8c546d6207"
     }
   ],
   "package": {
-    "filename": "moomin-midsummer-madness-he-0.1.2-windows.zip",
-    "sha256": "16105c55da99756c3157a2f040f509c8ae49b754a8a44666a86e6da1dca63bde",
-    "size": 16196396
+    "filename": "moomin-midsummer-madness-he-0.1.4-download1.zip",
+    "sha256": "4874250d2bc0b029ace66174a61e309b1b5006b3660ae40858dd1b1be78c678a",
+    "size": 23583494
   },
   "source_evidence": {
-    "database_catalog_assembly": "Verified originals retained in the per-install recovery manifest for Steam build 26803369.",
-    "fonts_sharedassets": "Unchanged original files retained from build 26355427; both patch outputs are retained from the prior verified Hebrew build.",
-    "text_changes": "One credit name changed from Pavel Arkhipov to Pavel Vophira. All 4692 text fields rebuilt and reopened from the canonical CSV.",
-    "source_database_sha256": "79ac6a2148fb545e766845735a7b3939d49b1a3a6138b86dea03b8e406d6d459"
+    "database_catalog_assembly": "Inputs staged from Windows Steam build 26887812, depot manifest 8434829911156213579.",
+    "fonts_sharedassets": "Original and patched inputs match the previously verified fingerprints.",
+    "text_changes": "All 4,692 original text fields match the prior source inventory. Hebrew was rebuilt from the canonical CSV with the reviewed niqqud corrections.",
+    "source_database_sha256": "832123f7f3da7a7aab962abeb435f0e007613e8a9b135a56e834133a96a5f728"
   },
   "validation": {
     "database": "All 4,692 fields rebuilt and reopened; IDs, formatting, source and base wording checked by the builder.",
@@ -56,12 +56,11 @@
     "preview": "niqqud-font-preview.png; offline atlas comparison, equal rendering scale, no change to font size or baseline; lower marks moved 2 atlas px in regular and 3 in bold.",
     "delta_roundtrips": "passed for all five files",
     "catalog_crcs": {
-      "database_original": "fd17f90c",
-      "database_installed": "af6b89e7",
+      "database_original": "f770d057",
+      "database_installed": "d99b626e",
       "fonts_original": "18adf005",
       "fonts_installed": "93ea01b0"
     },
-    "regression_tests": "Python suite: 71 cases, 67 passed and 4 skipped. Rust package-source: 8 passed and 1 private-preview ignored; registry: 10 passed. Full local lifecycle: 57 passed and 3 owned-game checks ignored before the agreement-only text rebuild.",
     "native_windows_lifecycle": {
       "affectedFiles": 5,
       "backedUpFiles": 5,
@@ -72,16 +71,16 @@
       "selectiveRoundtrip": "passed",
       "warning": "Pass means disposable install/uninstall roundtrip only; game ownership, complete edition compatibility, and gameplay are not verified"
     },
-    "startup": "not run for 0.1.3; user game deliberately left running and untouched",
+    "startup": "Not run for 0.1.4.",
     "saves": "not accessed",
     "live_visual": "not verified; offline font assets inspected",
     "load_saved_game": "not tested",
-    "macos": "not built or tested for this Windows-only game; support not advertised",
+    "macos": "macOS package and validation pending.",
     "speakers": "3,866 explicit character references resolved; all CSV labels match the persisted context map.",
     "agreement": "123 targeted dialogue corrections across speaker/addressee gender, singular/plural and pointed forms; evidence and limitations in agreement-review.json.",
     "save_glyphs": "All 300 previously assigned composite codes retained. Future clusters append without reassigning old codes; unused legacy clusters remain available."
   },
-  "publication": "On-demand GitHub download; Kitor 0.1.9 contains no bundled game patch payloads. Availability and checksum are gated before app publication.",
-  "download_version": "0.1.3-download1",
-  "download_release_revision": 5
+  "publication": "On-demand GitHub download. Availability and checksum are gated before app publication.",
+  "download_version": "0.1.4-download1",
+  "download_release_revision": 8
 }
