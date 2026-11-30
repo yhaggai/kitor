@@ -730,12 +730,6 @@ pub async fn restore_backup(
     installed_patch_id: i32,
 ) -> Result<(), String> {
     let _operation = PATCH_OPERATION.lock().await;
-    let installed = installed_patch::Entity::find_by_id(installed_patch_id)
-        .one(db)
-        .await
-        .map_err(|e| format!("Database error: {}", e))?
-        .ok_or("Installed patch not found")?;
-
     restore_backup_locked(db, installed_patch_id).await
 }
 
@@ -743,6 +737,12 @@ async fn restore_backup_locked(
     db: &DatabaseConnection,
     installed_patch_id: i32,
 ) -> Result<(), String> {
+    let installed = installed_patch::Entity::find_by_id(installed_patch_id)
+        .one(db)
+        .await
+        .map_err(|e| format!("Database error: {}", e))?
+        .ok_or("Installed patch not found")?;
+
     let backup_path = installed.backup_path.clone().ok_or("No backup available")?;
 
     let game = crate::models::game::Entity::find_by_id(installed.game_id)
