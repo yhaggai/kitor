@@ -46,8 +46,9 @@ class MoominPackageTests(unittest.TestCase):
         database = builder.FILES[0]
         self.assertEqual(manifest['platforms']['windows']['files'][0]['path'], database)
         self.assertIn(database, game['behavior']['detection']['layouts'][0]['required_files'])
+        catalog = 'Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin'
         for edition in ('original', 'patched'):
-            self.assertIn(database, game['behavior']['launch'][edition]['commands']['windows']['required_files'])
+            self.assertIn(catalog, game['behavior']['launch'][edition]['commands']['windows']['required_files'])
         products = json.loads((ROOT / 'kitor/src-tauri/data/steam_products.json').read_text(encoding='utf8'))
         product = next(p for p in products if p['app_id'] == 4463520)
         self.assertIn(database, product['required_files'])
