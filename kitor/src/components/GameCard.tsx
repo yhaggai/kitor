@@ -82,10 +82,10 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
   const { state, actions } = useGameCardState();
   const { isScummVMReady } = useAppStore();
   const { alert, confirm } = useDialog();
+  const [patchInstallRunId, setPatchInstallRunId] = useState<string | null>(null);
   const [storage, setStorage] = useState<{
     gameId: number;
     has_backup: boolean;
-  const [patchInstallRunId, setPatchInstallRunId] = useState<string | null>(null);
     uninstall_path: string | null;
   }>();
 
@@ -239,33 +239,29 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
     const patch = selectedPatch;
     if (!patch) return;
 
-    try {
-      actions.showInstallDialog();
-      actions.startInstall();
-      await invoke("download_and_install_patch", {
     const runId = crypto.randomUUID();
     let registered = false;
     let retryWithInstalledBuild = false;
-        scummvmId: game.scummvm_id,
+    try {
       await invoke("begin_game_install", { runId });
       registered = true;
       setPatchInstallRunId(runId);
+      actions.showInstallDialog();
+      actions.startInstall();
+      await invoke("download_and_install_patch", {
+        scummvmId: game.scummvm_id,
         language: patch.language,
         version: patch.version,
+        runId,
+        useInstalledSteamBuild,
       });
       actions.hideInstallDialog();
       await refreshPatchStatus(
         updatePatch ? t("Translation updated successfully!") : t("Patch installed successfully!")
-        runId,
-        useInstalledSteamBuild,
       );
     } catch (error) {
       console.error("Failed to install patch:", error);
       const reason = String(error);
-      const unrecognizedGameFiles = [
-        "Unsupported original version:",
-        "Legacy edition checksum mismatch:",
-        "Required original is missing:",
       if (reason === "Installation cancelled") return;
       if (reason.startsWith("Steam installed build is supported:")) {
         actions.hideInstallDialog();
@@ -277,6 +273,10 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
         });
         return;
       }
+      const unrecognizedGameFiles = [
+        "Unsupported original version:",
+        "Legacy edition checksum mismatch:",
+        "Required original is missing:",
       ].some((prefix) => reason.startsWith(prefix));
       const reportDetails = [
         reason,
@@ -744,6 +744,9 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
       />
 
       <InstallPatchDialog
+        onCancel={patchInstallRunId ? () => {
+          void invoke("cancel_game_install", { runId: patchInstallRunId });
+        } : undefined}
         gameId={game.scummvm_id}
         updating={!!updatePatch}
         gameTitle={displayTitle}
@@ -754,9 +757,6 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
         download={state.patchDownload}
       />
 
-        onCancel={patchInstallRunId ? () => {
-          void invoke("cancel_game_install", { runId: patchInstallRunId });
-        } : undefined}
       <ScummVMDialog
         open={state.showScummVMDialog}
         onOpenChange={(open) => (open ? actions.showScummVMDialog() : actions.hideScummVMDialog())}
