@@ -30,6 +30,7 @@ pub struct Draft {
 }
 #[derive(Serialize)]
 pub struct EditorData {
+    pub source_warning: Option<String>,
     pub base_sha: String,
     pub base_branch: String,
     pub rows: Vec<Row>,
@@ -107,33 +108,58 @@ fn write(root: &Path, config: &Catalog, draft: &Draft) -> Result<(), String> {
     Ok(())
 }
 
+async fn sync_source(config: &Catalog, saved: Option<&Draft>) -> Result<Draft, String> {
+    let repo = github::api(&format!("repos/{REPO}"), None, None).await?;
+    let branch = github::string(&repo, "default_branch")?;
+    let commit = github::api(
+        &format!("repos/{REPO}/commits/{}", github::encode(&branch)),
+        None,
+        None,
+    )
+    .await?;
+    let sha = github::string(&commit, "sha")?;
+    if let Some(draft) = saved.filter(|draft| draft.base_sha == sha && draft.base_branch == branch) {
+        return Ok(draft.clone());
+    }
+    let source = github::raw(&config.path, &sha, None).await?;
+    rows(config, &source)?;
+    let edits = match saved {
+        Some(draft) => csv_text::reconcile_edits(config, &draft.source, &source, &draft.edits)?
+            .ok_or("An edited line changed upstream. Save a copy of your correction, restore the line to its original value, then reopen the editor to review the current source.")?,
+        None => BTreeMap::new(),
+    };
+    Ok(Draft {
+        schema: 1,
+        base_sha: sha,
+        base_branch: branch,
+        source,
+        edits,
+        revision: saved.map_or(0, |draft| draft.revision + 1),
+    })
+}
+
 pub async fn open(root: &Path, config: &Catalog) -> Result<EditorData, String> {
-    let draft = if path(root, config).exists() {
-        read(root, config)?
-    } else {
-        let repo = github::api(&format!("repos/{REPO}"), None, None).await?;
-        let branch = github::string(&repo, "default_branch")?;
-        let commit = github::api(
-            &format!("repos/{REPO}/commits/{}", github::encode(&branch)),
-            None,
-            None,
-        )
-        .await?;
-        let sha = github::string(&commit, "sha")?;
-        let source = github::raw(&config.path, &sha, None).await?;
-        rows(config, &source)?;
-        let draft = Draft {
-            schema: 1,
-            base_sha: sha,
-            base_branch: branch,
-            source,
-            edits: BTreeMap::new(),
-            revision: 0,
-        };
-        write(root, config, &draft)?;
-        draft
+    let saved = path(root, config)
+        .exists()
+        .then(|| read(root, config))
+        .transpose()?;
+    let (draft, source_warning) = match sync_source(config, saved.as_ref()).await {
+        Ok(draft) => {
+            if saved
+                .as_ref()
+                .is_none_or(|saved| saved.revision != draft.revision)
+            {
+                write(root, config, &draft)?;
+            }
+            (draft, None)
+        }
+        Err(error) => match saved {
+            Some(saved) => (saved, Some(error)),
+            None => return Err(error),
+        },
     };
     Ok(EditorData {
+        source_warning,
         rows: rows(config, &draft.source)?,
         base_sha: draft.base_sha,
         base_branch: draft.base_branch,
