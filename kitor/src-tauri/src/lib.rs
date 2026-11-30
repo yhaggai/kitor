@@ -8,6 +8,8 @@ mod db;
 mod models;
 mod services;
 
+pub struct StartupFailure(&'static str);
+
 pub struct AppState {
     pub db: DatabaseConnection,
     pub app_data_dir: PathBuf,
@@ -27,18 +29,24 @@ pub fn run() {
             // macOS title bars follow the native application's appearance.
             app.set_theme(Some(tauri::Theme::Dark));
 
-            let app_data_dir = app
-                .path()
-                .app_data_dir()
-                .expect("Failed to get app data directory");
+            let app_data_dir = match app.path().app_data_dir() {
+                Ok(path) => path,
+                Err(error) => {
+                    eprintln!("Failed to get app data directory: {error}");
+                    app.manage(StartupFailure("app_data_directory"));
+                    return Ok(());
+                }
+            };
 
-            // Initialize database
             services::registry_service::updates::initialize(&app_data_dir);
-            let db = tauri::async_runtime::block_on(async {
-                db::init_db(&app_data_dir)
-                    .await
-                    .expect("Failed to initialize database")
-            });
+            let db = match tauri::async_runtime::block_on(db::init_db(&app_data_dir)) {
+                Ok(db) => db,
+                Err(error) => {
+                    eprintln!("Failed to initialize database: {error}");
+                    app.manage(StartupFailure("database_initialization"));
+                    return Ok(());
+                }
+            };
 
             let mut steam = services::steam_service::SteamState::default();
             steam.session.get_mut().steam_id =
@@ -132,6 +140,7 @@ pub fn run() {
             commands::bug_report_commands::save_bug_report,
             commands::bug_report_commands::collect_bug_diagnostics,
             // Window commands
+            commands::window_commands::get_startup_failure,
             commands::window_commands::close_splashscreen,
         ])
         .run(tauri::generate_context!())
