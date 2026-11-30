@@ -118,7 +118,7 @@
     "gender-pointing"
    ],
    "after_unpointed": "אני מקווה שזאת מפלצת ים!",
-   "after_pointed": "אֲנִי מְקַוָּוה שֶׁזֹּאת מִפְלֶצֶת יָם!"
+   "after_pointed": "אֲנִי מְקַוֶּוה שֶׁזֹּאת מִפְלֶצֶת יָם!"
   },
   {
    "stable_id": "[\"dialogue_chapter1_balcony_repeatquest_stickbun\",\"phrases\",0,\"phrase\",\"text\"]",
@@ -823,7 +823,7 @@
     "gender-pointing"
    ],
    "after_unpointed": "…אני מקווה שיש בפנים יותר מאחד…",
-   "after_pointed": "…אֲנִי מְקַוָּוה שֶׁיֵּשׁ בִּפְנִים יוֹתֵר מֵאֶחָד…"
+   "after_pointed": "…אֲנִי מְקַוֶּוה שֶׁיֵּשׁ בִּפְנִים יוֹתֵר מֵאֶחָד…"
   },
   {
    "stable_id": "[\"dialogue_chapter2_properties_uniquematch_sm_fake_candy_box\",\"phrases\",0,\"phrase\",\"text\"]",
@@ -1111,7 +1111,7 @@
     "gender-pointing"
    ],
    "after_unpointed": "אני מקווה שהכרטיס כולל גם זכות להשתטות.",
-   "after_pointed": "אֲנִי מְקַוָּוה שֶׁהַכַּרְטִיס כּוֹלֵל גַּם זְכוּת לְהִשְׁתַּטוֹת."
+   "after_pointed": "אֲנִי מְקַוֶּוה שֶׁהַכַּרְטִיס כּוֹלֵל גַּם זְכוּת לְהִשְׁתַּטוֹת."
   },
   {
    "stable_id": "[\"dialogue_chapter3_q1_park_filler_bushkid\",\"phrases\",3,\"phrase\",\"text\"]",
@@ -1309,7 +1309,7 @@
     "gender-pointing"
    ],
    "after_unpointed": "אני מקווה שמצבה של פיליונק לא יחמיר. ",
-   "after_pointed": "אֲנִי מְקַוָּוה שֶׁמַּצָּבָהּ שֶׁל פִּילְיוֹנְק לֹא יַחְמִיר. "
+   "after_pointed": "אֲנִי מְקַוֶּוה שֶׁמַּצָּבָהּ שֶׁל פִּילְיוֹנְק לֹא יַחְמִיר. "
   },
   {
    "stable_id": "[\"dialogue_chapter3_q2_field_takeitem_pitchfork\",\"phrases\",1,\"phrase\",\"text\"]",
@@ -2112,7 +2112,7 @@
     "gender-pointing"
    ],
    "after_unpointed": "ואני מקווה ש<bold>מישהו מצא</> את הסל שלי ועכשיו נהנה מתחביב חדש!",
-   "after_pointed": "וַאֲנִי מְקַוָּוה שֶׁ<bold>מִּישֶׁהוּ מָצָא</> אֶת הַסַּל שֶׁלִּי וְעַכְשָׁיו נֶהֱנֶה מִתַּחְבִּיב חָדָשׁ!"
+   "after_pointed": "וַאֲנִי מְקַוֶּוה שֶׁ<bold>מִּישֶׁהוּ מָצָא</> אֶת הַסַּל שֶׁלִּי וְעַכְשָׁיו נֶהֱנֶה מִתַּחְבִּיב חָדָשׁ!"
   },
   {
    "stable_id": "[\"dialogue_chapter4_stage_uniquematch_mamma_new_ring\",\"phrases\",0,\"phrase\",\"text\"]",
@@ -2180,7 +2180,7 @@
     "gender-pointing"
    ],
    "after_unpointed": "אני מקווה שתאהבי את זה, מאי הקטנה!",
-   "after_pointed": "אֲנִי מְקַוָּוה שֶׁתֹּאהֲבִי אֶת זֶה, מַאי הַקְּטַנָּה!"
+   "after_pointed": "אֲנִי מְקַוֶּוה שֶׁתֹּאהֲבִי אֶת זֶה, מַאי הַקְּטַנָּה!"
   },
   {
    "stable_id": "[\"dialogue_epilogue_dinning_takeitem_coin3\",\"phrases\",0,\"phrase\",\"text\"]",
