@@ -101,6 +101,17 @@ pub fn manifest(data: &[u8], depot: u32) -> Result<u64> {
 }
 
 pub fn installed_build(data: &[u8], app_id: u32, install_dir: &str) -> Option<u64> {
+    installation(data, app_id, install_dir).map(|installation| installation.build)
+}
+
+pub struct Installation {
+    pub build: u64,
+    pub ready: bool,
+    pub idle: bool,
+    pub public_branch: bool,
+}
+
+pub fn installation(data: &[u8], app_id: u32, install_dir: &str) -> Option<Installation> {
     let manifest = object(&mut tokens(data).ok()?.into(), 0).ok()?;
     let state = manifest.get("AppState")?;
     let manifest_app_id = state.get("appid")?.as_str()?.parse::<u32>().ok()?;
@@ -113,7 +124,15 @@ pub fn installed_build(data: &[u8], app_id: u32, install_dir: &str) -> Option<u6
     if manifest_app_id != app_id || !matches_directory {
         return None;
     }
-    state.get("buildid")?.as_str()?.parse().ok().filter(|id| *id > 0)
+    let build = state.get("buildid")?.as_str()?.parse().ok().filter(|id| *id > 0)?;
+    let flags = state.get("StateFlags").and_then(Value::as_str);
+    let beta = state.pointer("/UserConfig/BetaKey").and_then(Value::as_str);
+    Some(Installation {
+        build,
+        ready: flags == Some("4"),
+        idle: matches!(flags, Some("4" | "6")),
+        public_branch: beta.is_none_or(|name| name.is_empty() || name == "public"),
+    })
 }
 
 #[cfg(test)]

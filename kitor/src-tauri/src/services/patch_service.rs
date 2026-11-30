@@ -209,6 +209,7 @@ pub async fn download_and_install_patch(
     version: String,
     app_handle: tauri::AppHandle,
     app_data_dir: PathBuf,
+    use_installed_steam_build: bool,
 ) -> Result<(), String> {
     let _operation = super::install_cancellation::interruptible(async {
         Ok(PATCH_OPERATION.lock().await)
@@ -243,6 +244,16 @@ pub async fn download_and_install_patch(
         game.title, game.install_path
     );
 
+    let game_path = Path::new(&game.install_path);
+    let steam_managed = super::game_discovery_service::steam_install_root(game_path).is_some();
+    if steam_managed && !use_installed_steam_build {
+        // Keep the cached catalog available if refreshing the published catalog fails.
+        super::install_cancellation::interruptible(async {
+            let _ = super::registry_update_service::refresh().await;
+            Ok(())
+        }).await?;
+    }
+
     // Get patch from registry
     println!("[patch_service] Loading patch registry");
     let registry = registry_service::load_registry()?;
@@ -265,6 +276,33 @@ pub async fn download_and_install_patch(
         }
     }
 
+    let steam_check = super::steam_patch_update::check(
+        game_path, &game_def, &language, &version, use_installed_steam_build,
+    ).await?;
+    if let Some(check) = steam_check.as_ref().filter(|check| check.needs_update) {
+        let _ = app_handle.emit(
+            "install-progress",
+            serde_json::json!({
+                "scummvm_id": scummvm_id,
+                "progress": 0,
+                "step": "Waiting for Steam. Select Update in Steam if prompted."
+            }),
+        );
+        if check.build != check.installed_build {
+            for installed in reconcile_patches(db, &game, &game_def.behavior).await? {
+                if !super::steam_patch_update::can_restore_before_update(game_path, check) {
+                    return Err("Steam is already changing game files. Finish the update in Steam, then retry the patch installation.".into());
+                }
+                super::install_cancellation::checkpoint()?;
+                restore_backup_locked(db, installed.id).await.map_err(|error| {
+                    format!("Could not restore the previous translation before updating in Steam: {error}")
+                })?;
+            }
+        }
+        super::install_cancellation::checkpoint()?;
+        super::steam_patch_update::wait(game_path, check).await?;
+    }
+
     let install_target = crate::services::game_service::detect_game_for_id(
         Path::new(&game.install_path),
         &game.scummvm_id,
@@ -274,6 +312,8 @@ pub async fn download_and_install_patch(
     .ok_or("Game data folder no longer matches the registered game")?;
 
     let selected_by_files = game_def.uses_file_matching(&language);
+    let requires_confirmed_build = use_installed_steam_build || steam_check.as_ref()
+        .is_some_and(|check| check.build != check.installed_build);
     let installed = if selected_by_files {
         reconcile_patches(db, &game, &game_def.behavior).await?
     } else {
@@ -283,13 +323,24 @@ pub async fn download_and_install_patch(
         let target = game_def.behavior.install_target(&install_target)?;
         patches_for_installation(&game_def, &target, &installed)
             .into_iter()
-            .find(|patch| patch.language == language)
+            .find(|patch| {
+                patch.language == language && steam_check.as_ref().is_none_or(|check| {
+                    if requires_confirmed_build {
+                        super::steam_patch_update::supports(patch, check.build)
+                    } else {
+                        super::steam_patch_update::check_patch(patch, check.build).is_ok()
+                    }
+                })
+            })
             .ok_or("Unsupported original version: no translation matches the installed game files")?
     } else {
         game_def.patches.iter()
             .find(|patch| patch.language == language && patch.version == version)
             .ok_or("Patch not found in registry")?
     };
+    if let Some(check) = &steam_check {
+        super::steam_patch_update::check_patch(patch, check.build)?;
+    }
     let version = patch.version.clone();
 
     println!(
@@ -474,6 +525,9 @@ pub async fn download_and_install_patch(
         );
     };
     super::install_cancellation::checkpoint()?;
+    if let Some(check) = &steam_check {
+        super::steam_patch_update::verify(game_path, check)?;
+    }
     let backup_path = if let Some(installed) = matching.first() {
         let _ = app_handle.emit(
             "install-progress",
@@ -676,6 +730,13 @@ pub async fn restore_backup(
     installed_patch_id: i32,
 ) -> Result<(), String> {
     let _operation = PATCH_OPERATION.lock().await;
+    restore_backup_locked(db, installed_patch_id).await
+}
+
+async fn restore_backup_locked(
+    db: &DatabaseConnection,
+    installed_patch_id: i32,
+) -> Result<(), String> {
     let installed = installed_patch::Entity::find_by_id(installed_patch_id)
         .one(db)
         .await
