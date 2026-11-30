@@ -362,16 +362,54 @@ p {
 .narrow {
   max-width: 740px;
 }
-.download {
+.contribute {
   text-align: center;
   border: 1px solid #344351;
   background: linear-gradient(130deg, #172536, #0b1321);
   border-radius: 12px;
   margin-top: 35px;
-  padding: 70px 24px;
+  padding: clamp(32px, 5vw, 70px) clamp(12px, 4vw, 48px);
 }
-.download .quiet {
-  margin-top: 22px;
+.contribute .lead {
+  margin-inline: auto;
+}
+.contribution-steps {
+  gap: 16px;
+  margin: 32px 0 20px;
+  padding: 0;
+  list-style: none;
+}
+.contribution-steps > li {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 12px;
+  padding: 16px;
+  background: #0c192c;
+  border: 1px solid #344351;
+  border-radius: 8px;
+}
+.contribution-steps h3 {
+  margin: 0;
+}
+.contribution-example {
+  padding: 10px;
+  background: #172536;
+  border-radius: 6px;
+}
+.contribution-example mark {
+  background: transparent;
+  color: #ffb4a8;
+  text-decoration: underline wavy;
+  text-underline-offset: 4px;
+}
+.contribution-example strong,
+.contribution-status {
+  color: var(--teal);
+}
+@media (max-width: 760px) {
+  .contribution-steps {
+    grid-template-columns: 1fr;
+  }
 }
 .faq {
   max-width: 850px;
@@ -711,27 +749,68 @@ select {
   opacity: 1;
 }
 
-#recommended-download + [hidden] {
+.download-split {
+  position: relative;
+  scroll-margin-top: 100px;
+  display: inline-flex;
+  direction: ltr;
+  max-width: 100%;
+}
+#recommended-download {
+  min-width: 0;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+#recommended-download svg {
+  flex-shrink: 0;
+}
+#recommended-download:hover {
+  transform: none;
+}
+.download-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 100%;
+  list-style: none;
+  cursor: pointer;
+  color: #161923;
+  background: var(--gold);
+  border-left: 1px solid #16192340;
+  border-radius: 0 6px 6px 0;
+}
+.download-toggle::-webkit-details-marker {
   display: none;
 }
-.download-platforms {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 24px 36px;
-  margin-block: 26px;
+.download-toggle:hover,
+.download-options[open] .download-toggle {
+  background: #ffd080;
 }
-.download-platforms > div {
-  scroll-margin-top: 24px;
+.download-options-list {
+  position: absolute;
+  z-index: 3;
+  top: calc(100% + 6px);
+  right: 0;
+  width: max-content;
+  max-width: 100%;
+  min-width: min(100%, 240px);
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  background: #0c192c;
+  border: 1px solid var(--teal);
+  border-radius: 6px;
 }
-.download-platforms .button {
-  margin: 4px;
+.download-options-list a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 4px;
 }
-.download-platforms .quiet {
-  max-width: 36ch;
-  margin: 12px auto 0;
+.download-options-list a:hover,
+.download-options-list a:focus-visible {
+  background: #ffffff16;
 }
-
 .nav {
   gap: clamp(15px, 4vw, 60px);
 }
