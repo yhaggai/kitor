@@ -4255,26 +4255,26 @@
             {
               "store": "steam",
               "platform": "windows",
-              "build_id": "26803369",
+              "build_id": "26887812",
               "depot_id": "4463521",
-              "manifest_id": "6372969767257979387",
+              "manifest_id": "8434829911156213579",
               "evidence": "patches-workspace/moomin-midsummer-madness/he/compatibility.json",
-              "released_on": "2026-11-20",
-              "release_date_source": "https://steamdb.info/patchnotes/26803369/"
+              "released_on": "2026-11-24",
+              "release_date_source": "https://steamdb.info/patchnotes/26887812/"
             }
           ],
           "language": "he",
-          "version": "0.1.3-download1",
-          "release_revision": 5,
+          "version": "0.1.4-download1",
+          "release_revision": 8,
           "author": "Kitor",
-          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-moomin-midsummer-madness-he-v0.1.3-download1/moomin-midsummer-madness-he-0.1.3-download1.zip",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-moomin-midsummer-madness-he-v0.1.4-download1/moomin-midsummer-madness-he-0.1.4-download1.zip",
           "source_type": "github",
-          "checksum": "bff22b6b18f6d7c4c78c8cc9ca3bf3abccd04420efa24bb3f6aed0c043f92d25",
-          "file_size": 23575091,
-          "filename": "moomin-midsummer-madness-he-0.1.3-download1.zip",
+          "checksum": "4874250d2bc0b029ace66174a61e309b1b5006b3660ae40858dd1b1be78c678a",
+          "file_size": 23583494,
+          "filename": "moomin-midsummer-madness-he-0.1.4-download1.zip",
           "post_install_script": null,
           "install_manifest": "patch.json",
-          "description": "Hebrew translation with niqqud and right-to-left layout for Windows Steam build 26803369. Includes dialogue, menus, journal, credits and game fonts. Improves Hebrew letter spacing and niqqud clearance, corrects Shmantaf vowelization and uses אומללית for Misabel. Adds 123 context-reviewed dialogue agreement corrections with exact database speakers; full literary proofreading pending."
+          "description": "Hebrew translation with niqqud and right-to-left layout for Windows Steam build 26887812. Includes dialogue, menus, journal, credits and game fonts, with reviewed niqqud corrections."
         }
       ],
       "behavior": {
@@ -4284,7 +4284,7 @@
               "root": ".",
               "required_files": [
                 "Summer/Adventure_UE5.exe",
-                "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_451c9c2dc5087ceed02f737272b90df7.bundle"
+                "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle"
               ],
               "data": "."
             }
@@ -4297,7 +4297,7 @@
               "windows": {
                 "program": "Summer/Adventure_UE5.exe",
                 "required_files": [
-                  "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_451c9c2dc5087ceed02f737272b90df7.bundle"
+                  "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle"
                 ]
               }
             }
@@ -4307,7 +4307,7 @@
               "windows": {
                 "program": "Summer/Adventure_UE5.exe",
                 "required_files": [
-                  "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_451c9c2dc5087ceed02f737272b90df7.bundle"
+                  "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle"
                 ]
               }
             }
