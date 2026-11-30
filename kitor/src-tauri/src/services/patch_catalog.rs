@@ -1,12 +1,16 @@
-//! Remote data can update known translations, not game detection, launch
-//! commands, or installer scripts. The bundled catalog remains the fallback.
+//! Remote releases extend reviewed detection layouts and patch choices.
 use super::*;
-use std::{collections::HashSet, path::PathBuf, sync::OnceLock};
+use std::{
+    collections::{BTreeSet, HashSet},
+    path::PathBuf,
+    sync::OnceLock,
+};
 
 pub fn repository() -> &'static str {
     "yhaggai/kitor"
 }
 static CACHE: OnceLock<PathBuf> = OnceLock::new();
+static BUILD_CACHE: OnceLock<PathBuf> = OnceLock::new();
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -30,13 +34,39 @@ pub struct Release {
     pub author: String,
     pub description: String,
     pub platforms: Vec<Platform>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub steam_build: Option<SteamBuild>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct SteamBuild {
+    pub app_id: u32,
+    pub build_id: u64,
+    pub depot_id: u32,
+    pub manifest_id: u64,
+    pub match_files: BTreeMap<String, String>,
+}
+
+impl Release {
+    fn identity(&self) -> (&str, &str, Option<(u64, Platform)>) {
+        (
+            &self.scummvm_id,
+            &self.language,
+            self.steam_build
+                .as_ref()
+                .and_then(|build| Some((build.build_id, *self.platforms.first()?))),
+        )
+    }
 }
 
 pub fn initialize(app_data: &Path) {
     let _ = CACHE.set(app_data.join("patch-registry.json"));
+    let _ = BUILD_CACHE.set(app_data.join("patch-builds.json"));
 }
-pub fn cache_path() -> Result<&'static Path, String> {
-    CACHE
+pub fn cache_path(builds: bool) -> Result<&'static Path, String> {
+    let cache = if builds { &BUILD_CACHE } else { &CACHE };
+    cache
         .get()
         .map(|p| p.as_path())
         .ok_or("Registry cache is not initialized".into())
@@ -50,7 +80,23 @@ fn token(value: &str) -> bool {
         && value != "."
         && value != ".."
 }
-pub fn parse(bytes: &[u8]) -> Result<Catalog, String> {
+fn valid_build(build: &SteamBuild) -> bool {
+    let mut paths = HashSet::new();
+    build.app_id != 0
+        && build.build_id != 0
+        && build.depot_id != 0
+        && build.manifest_id != 0
+        && (1..=32).contains(&build.match_files.len())
+        && build.match_files.iter().all(|(path, hash)| {
+            path.len() <= 240
+                && path.split('/').all(token)
+                && paths.insert(path.to_ascii_lowercase())
+                && hash.len() == 64
+                && hash.bytes().all(|c| c.is_ascii_hexdigit())
+        })
+}
+
+pub fn parse(bytes: &[u8], builds: bool) -> Result<Catalog, String> {
     if bytes.len() > 2_000_000 {
         return Err("Patch registry is too large".into());
     }
@@ -58,7 +104,7 @@ pub fn parse(bytes: &[u8]) -> Result<Catalog, String> {
     if catalog.schema_version != 1 || catalog.catalog_revision == 0 {
         return Err("Unsupported patch registry".into());
     }
-    let mut identities = HashSet::new();
+    let mut identities = BTreeSet::new();
     for release in &catalog.patches {
         let tag = format!(
             "patch-{}-{}-v{}",
@@ -86,7 +132,12 @@ pub fn parse(bytes: &[u8]) -> Result<Catalog, String> {
                 .platforms
                 .iter()
                 .any(|p| ![Platform::Windows, Platform::MacOS].contains(p))
-            || !identities.insert((&release.scummvm_id, &release.language))
+            || release.steam_build.is_some() != builds
+            || release
+                .steam_build
+                .as_ref()
+                .is_some_and(|build| release.platforms.len() != 1 || !valid_build(build))
+            || !identities.insert(release.identity())
         {
             return Err(format!(
                 "Invalid or duplicate translation release: {}",
@@ -110,6 +161,10 @@ pub fn merge(registry: &mut Registry, catalog: &Catalog) {
         else {
             continue;
         };
+        if let Some(build) = &release.steam_build {
+            merge_build(game, release, build, platform);
+            continue;
+        }
         // The language-only feed cannot identify a particular file-matched build.
         if game.uses_file_matching(&release.language) {
             continue;
@@ -128,25 +183,114 @@ pub fn merge(registry: &mut Registry, catalog: &Catalog) {
         if release.version == patch.version {
             continue;
         }
-        patch.version = release.version.clone();
-        patch.release_revision = release.release_revision;
-        patch.download_url = release.download_url.clone();
-        patch.filename = Some(release.filename.clone());
-        patch.checksum = Some(release.checksum.to_lowercase());
-        patch.file_size = Some(release.file_size as i64);
-        patch.author = release.author.clone();
-        patch.description = release.description.clone();
-        patch.source_type = SourceType::GitHub;
-        patch.install_manifest = Some("patch.json".into());
-        patch.post_install_script = None;
+        apply_release(patch, release);
     }
 }
 
+fn apply_release(patch: &mut PatchDefinition, release: &Release) {
+    patch.version = release.version.clone();
+    patch.release_revision = release.release_revision;
+    patch.download_url = release.download_url.clone();
+    patch.filename = Some(release.filename.clone());
+    patch.checksum = Some(release.checksum.to_lowercase());
+    patch.file_size = Some(release.file_size as i64);
+    patch.author = release.author.clone();
+    patch.description = release.description.clone();
+    patch.source_type = SourceType::GitHub;
+    patch.install_manifest = Some("patch.json".into());
+    patch.post_install_script = None;
+}
+
+fn merge_build(
+    game: &mut GameDefinition,
+    release: &Release,
+    build: &SteamBuild,
+    platform: Platform,
+) {
+    use super::super::game_detection::Layout;
+
+    if game.steam_app_id != Some(build.app_id)
+        || game.behavior.target != InstallTarget::GameDirectory
+        || game.behavior.detection.mode != DetectionMode::Layouts
+    {
+        return;
+    }
+    // A bundled Steam file-matched release opts this game and language in.
+    let Some(base) = game.patches.iter().find(|patch| {
+        patch.language == release.language
+            && !patch.match_files.is_empty()
+            && patch
+                .supported_builds
+                .iter()
+                .any(|entry| entry.store == Store::Steam && entry.platform == platform)
+    }) else {
+        return;
+    };
+    let build_id = build.build_id.to_string();
+    if game
+        .patches
+        .iter()
+        .filter(|patch| patch.language == release.language)
+        .any(|patch| {
+            patch.version == release.version
+                || (patch.release_revision >= release.release_revision
+                    && patch.supported_builds.iter().any(|entry| {
+                        entry.store == Store::Steam
+                            && entry.platform == platform
+                            && entry.build_id.as_deref() == Some(build_id.as_str())
+                    }))
+        })
+    {
+        return;
+    }
+    let profile = game.behavior.launch_profile(false);
+    let Some(command) = profile
+        .commands
+        .get(&platform)
+        .filter(|cmd| cmd.root == LaunchRoot::GameDirectory)
+    else {
+        return;
+    };
+    let mut required_files = vec![command.program.clone()];
+    required_files.extend(build.match_files.keys().cloned());
+    // The layout only identifies the directory. Compatibility is checked by
+    // original hashes (including originals recorded in the install journal).
+    let layout = Layout {
+        path_style: DetectionPathStyle::Canonical,
+        root: ".".into(),
+        data: ".".into(),
+        ancestor: 0,
+        selected_name: None,
+        edition: None,
+        required_files,
+        required_directories: Vec::new(),
+        file_checks: Vec::new(),
+    };
+    let mut patch = base.clone();
+    apply_release(&mut patch, release);
+    patch.match_files = build.match_files.clone();
+    patch.supported_builds = vec![SupportedBuild {
+        store: Store::Steam,
+        platform,
+        build_id: Some(build_id),
+        depot_id: Some(build.depot_id.to_string()),
+        manifest_id: Some(build.manifest_id.to_string()),
+        evidence: release.download_url.clone(),
+        released_on: None,
+        first_seen_on: None,
+        release_date_source: None,
+    }];
+    game.behavior.detection.layouts.push(layout);
+    game.patches.push(patch);
+}
+
 pub fn merge_cached(registry: &mut Registry) {
-    if let Ok(path) = cache_path() {
-        if let Ok(bytes) = std::fs::read(path) {
-            if let Ok(catalog) = parse(&bytes) {
-                merge(registry, &catalog);
+    for builds in [false, true] {
+        if let Ok(path) = cache_path(builds) {
+            if let Ok(bytes) = std::fs::read(path) {
+                if let Ok(catalog) = parse(&bytes, builds) {
+                    merge(registry, &catalog);
+                }
             }
         }
     }
@@ -162,11 +306,7 @@ pub fn validate_advance(previous: &Catalog, next: &Catalog) -> Result<(), String
         return Err("Published registry revision changed in place".into());
     }
     for old in &previous.patches {
-        let Some(new) = next
-            .patches
-            .iter()
-            .find(|p| p.scummvm_id == old.scummvm_id && p.language == old.language)
-        else {
+        let Some(new) = next.patches.iter().find(|p| p.identity() == old.identity()) else {
             // Accept withdrawals only for options also removed from this app's
             // bundled registry. A remote catalog cannot withdraw supported options.
             let bundled: Registry =

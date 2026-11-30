@@ -4251,6 +4251,13 @@
       },
       "patches": [
         {
+          "match_files": {
+            "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle": "832123f7f3da7a7aab962abeb435f0e007613e8a9b135a56e834133a96a5f728",
+            "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/fonts_assets_all_2ab40165824cec60e96eea3c37ae678d.bundle": "072a7a9aa6e1a165e81b3ec3ec2d7d35c5cc17eeabc65dcba8e511037c4db3bf",
+            "Summer/Adventure_UE5_Data/sharedassets0.assets": "ad50c9ed6dcf3173721e3d4e3dcd466cf9fd83687fa05e443825f043439d208e",
+            "Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin": "36df88e1556c7df2c4f7739551c4a35ca858cfc954429780067e161543702f5e",
+            "Summer/Adventure_UE5_Data/Managed/Assembly-CSharp.dll": "fdf466abd36765c9e7f2b201a9e3228bebd701cf5b40baebd77818f5b449ab31"
+          },
           "supported_builds": [
             {
               "store": "steam",
@@ -4297,7 +4304,7 @@
               "windows": {
                 "program": "Summer/Adventure_UE5.exe",
                 "required_files": [
-                  "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle"
+                  "Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin"
                 ]
               }
             }
@@ -4307,7 +4314,7 @@
               "windows": {
                 "program": "Summer/Adventure_UE5.exe",
                 "required_files": [
-                  "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle"
+                  "Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin"
                 ]
               }
             }
