@@ -37,9 +37,9 @@ async fn rebuilds_database_and_backs_up_data_after_unknown_migration() {
                 .starts_with("kitor-before-migration-reset-")
         })
         .unwrap();
-    let backup_db = Database::connect(format!("sqlite://{}?mode=ro", backup.display()))
-        .await
-        .unwrap();
+    let mut options = ConnectOptions::new("sqlite://backup.db?mode=ro");
+    options.map_sqlx_sqlite_opts(move |options| options.filename(&backup));
+    let backup_db = Database::connect(options).await.unwrap();
     let row: QueryResult = backup_db
         .query_one(Statement::from_string(
             DbBackend::Sqlite,
