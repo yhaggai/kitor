@@ -1,3 +1,4 @@
+use tauri::Manager;
 use tauri_plugin_dialog::DialogExt;
 
 /// Save through the native picker so email attachments also work in desktop webviews.
@@ -24,8 +25,19 @@ pub async fn save_bug_report(app: tauri::AppHandle, draft: String) -> Result<boo
 #[tauri::command]
 pub async fn collect_bug_diagnostics(
     app: tauri::AppHandle,
-    state: tauri::State<'_, crate::AppState>,
 ) -> Result<String, String> {
+    if let Some(failure) = app.try_state::<crate::StartupFailure>() {
+        return serde_json::to_string_pretty(&serde_json::json!({
+            "schema_version": 1,
+            "collected_at": crate::date_time::now_rfc3339(),
+            "kitor_version": app.package_info().version.to_string(),
+            "os": std::env::consts::OS,
+            "architecture": std::env::consts::ARCH,
+            "startup_failure": failure.0,
+        })).map_err(|_| "Could not encode diagnostics".into());
+    }
+
+    let state = app.try_state::<crate::AppState>().ok_or("Application state is unavailable")?;
     use crate::services::{game_service, patch_service, scummvm_service, diagnostics};
     let mut games = Vec::new();
     for game in game_service::get_all_games(&state.db).await? {
