@@ -4,19 +4,34 @@ use std::collections::HashSet;
 use std::path::{Path, PathBuf};
 
 pub(super) fn installed_steam_build(path: &Path, app_id: u32) -> Option<u64> {
+    steam_installation(path, app_id).map(|installation| installation.build)
+}
+
+pub(super) fn steam_install_root(path: &Path) -> Option<PathBuf> {
     if !path.is_dir() {
         return None;
     }
     let path = path.canonicalize().ok()?;
     // The registered game path can be a subdirectory of the Steam installation.
-    let install_root = path.ancestors().find(|ancestor| {
+    path.ancestors().find(|ancestor| {
         ancestor
             .parent()
             .is_some_and(|parent| parent.ends_with("steamapps/common"))
-    })?;
+    }).map(Path::to_path_buf)
+}
+
+fn steam_manifest(path: &Path, app_id: u32) -> Option<(PathBuf, String)> {
+    let install_root = steam_install_root(path)?;
     let steamapps = install_root.parent()?.parent()?;
-    let manifest = std::fs::read(steamapps.join(format!("appmanifest_{app_id}.acf"))).ok()?;
-    kitor_steam::installed_build(&manifest, app_id, install_root.file_name()?.to_str()?)
+    Some((
+        steamapps.join(format!("appmanifest_{app_id}.acf")),
+        install_root.file_name()?.to_str()?.to_owned(),
+    ))
+}
+
+pub(super) fn steam_installation(path: &Path, app_id: u32) -> Option<kitor_steam::Installation> {
+    let (manifest, directory) = steam_manifest(path, app_id)?;
+    kitor_steam::installation(&std::fs::read(manifest).ok()?, app_id, &directory)
 }
 
 #[derive(Default, Serialize)]
