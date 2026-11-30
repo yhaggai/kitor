@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+import zipfile
 from unittest.mock import patch
 import publish_patch_releases as publisher
 from build_patch_packages import InvalidPackage
@@ -37,6 +38,32 @@ class PublishingTests(unittest.TestCase):
         self.assertTrue(publisher.merge_release(catalog, second))
         with self.assertRaises(InvalidPackage):
             publisher.merge_release(catalog, first)
+
+    def test_build_feed_keeps_builds_separate_and_checks_packaged_originals(self):
+        legacy = self.release()
+        game = {'scummvm_id': legacy['scummvm_id'], 'steam_app_id': 77}
+        patch_metadata = dict(legacy, author='Kitor', description='Translation', file_size=123,
+                              download_url='https://example.test/patch.zip',
+                              match_files={'Game/data.bundle': 'b' * 64},
+                              supported_builds=[{'store': 'steam', 'platform': 'windows',
+                                                 'build_id': '12', 'depot_id': '34', 'manifest_id': '56'}])
+        manifest = dict(legacy, platforms={'windows': {'files': [
+            {'operation': 'modify', 'path': 'Game/data.bundle', 'original_sha256': 'b' * 64}
+        ]}})
+        with tempfile.TemporaryDirectory() as temp:
+            archive = Path(temp) / legacy['filename']
+            with zipfile.ZipFile(archive, 'w') as target:
+                target.writestr('_platforms/windows/default/patch.json', json.dumps(manifest))
+            release = publisher.build_release(archive, game, patch_metadata)
+            self.assertEqual(release['steam_build']['match_files'], patch_metadata['match_files'])
+            catalog = {'patches': []}
+            publisher.merge_release(catalog, release)
+            second = dict(release, version='other-build', steam_build=dict(release['steam_build'], build_id=13))
+            publisher.merge_release(catalog, second)
+            self.assertEqual(len(catalog['patches']), 2)
+            patch_metadata['match_files']['Game/data.bundle'] = 'c' * 64
+            with self.assertRaises(InvalidPackage):
+                publisher.build_release(archive, game, patch_metadata)
 
     def test_upload_failure_never_publishes_draft(self):
         with tempfile.TemporaryDirectory() as temp:
