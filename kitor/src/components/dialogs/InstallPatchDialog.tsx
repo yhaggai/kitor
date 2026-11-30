@@ -23,6 +23,7 @@ type InstallPatchDialogProps = {
   gameTitle: string;
   open: boolean;
   onOpenChange: (open: boolean) => void;
+  onCancel?: () => void;
   installSteps: InstallStep[];
   progress: number;
   download: PatchDownloadProgress | null;
@@ -56,6 +57,7 @@ export function InstallPatchDialog({
   gameTitle,
   open,
   onOpenChange,
+  onCancel,
   installSteps,
   progress,
   download,
@@ -80,8 +82,8 @@ export function InstallPatchDialog({
           />
           <div className="mt-6 flex justify-end">
             <AlertDialog.Cancel asChild>
-              <Button variant="outline" className="text-foreground">
-                {t("Close")}{" "}
+              <Button variant="outline" className="text-foreground" onClick={onCancel}>
+                {onCancel ? t("Cancel") : t("Close")}
               </Button>
             </AlertDialog.Cancel>
           </div>
@@ -133,6 +135,9 @@ export function PatchInstallProgress({
             </span>
             {step.id === "backup" && step.status === "in-progress" && (
               <PreparationDetail detail={step.detail} />
+            )}
+            {step.id === "preparing" && step.status === "in-progress" && step.detail && (
+              <p className="ml-8 w-full text-xs text-muted-foreground">{t(step.detail)}</p>
             )}
             {step.id === "installing" && step.status === "in-progress" && (
               <p className="ml-8 w-full break-all text-xs text-muted-foreground">{step.detail}</p>
