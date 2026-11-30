@@ -232,6 +232,8 @@
   "Login Failed": "ההתחברות נכשלה",
   "Logout from GOG?": "להתנתק מ־GOG?",
   "Are you sure you want to logout from GOG?": "האם להתנתק מחשבון GOG?",
+  "Install on the current Steam build?": "להתקין על הגרסה הנוכחית של Steam?",
+  "Waiting for Steam. Select Update in Steam if prompted.": "ממתינים ל־Steam. אם מופיע כפתור עדכון ב־Steam, לחצו עליו.",
   "Logout": "התנתקות",
   "Logout Failed": "ההתנתקות נכשלה",
   "Connect GOG to download your games and refresh your library when Kitor opens. You can disconnect in Settings.": "חברו את GOG כדי להוריד משחקים. קיטור תרענן את הספרייה בפתיחה. אפשר לנתק את החשבון בהגדרות.",
