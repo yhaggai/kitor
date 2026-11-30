@@ -36,7 +36,7 @@ const t = (he: string, english: string) => (en ? english : he);
 const measurementId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID ?? "G-1EVLL5CNSE";
 const analyticsEnabled = import.meta.env.PROD && /^G-[A-Z0-9]+$/.test(measurementId ?? "");
 const {
-  title = t("קיטור (Kitor) – תרגומים לעברית למשחקי מחשב", "Kitor – Hebrew translations for PC games"),
+  title = t("Kitor | תרגומי קהילה למשחקי מחשב", "Kitor – Hebrew translations for PC games"),
   description = t(
     "גלו משחקי מחשב עם תרגום לעברית והתקינו תרגומים קהילתיים למשחקים נתמכים מהמחשב, מ־Steam ומ־GOG.",
     "Find PC games with Hebrew translations and install community patches for supported local, Steam, and GOG games."

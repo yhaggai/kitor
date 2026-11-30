@@ -76,3 +76,28 @@ jobs:
       contents: read
       security-events: write
     uses: ./.github/workflows/osv-scanner.yml
+
+  osv-pr-result:
+    # Keep the check name required by branch protection on v1.
+    name: scan-pr / osv-scan
+    needs: [classify, dependencies]
+    if: always() && github.base_ref == 'v1'
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Verify scan or translation-only result
+        env:
+          CLASSIFIER_RESULT: ${{ needs.classify.result }}
+          TRANSLATION_ONLY: ${{ needs.classify.outputs.translation_only }}
+          SCAN_RESULT: ${{ needs.dependencies.result }}
+        run: |
+          if [[ "$CLASSIFIER_RESULT" == success ]]; then
+            if [[ "$TRANSLATION_ONLY" == true && "$SCAN_RESULT" == skipped ]]; then
+              exit 0
+            fi
+            if [[ "$TRANSLATION_ONLY" == false && "$SCAN_RESULT" == success ]]; then
+              exit 0
+            fi
+          fi
+          echo '::error::OSV scan or translation classification did not complete successfully.'
+          exit 1
