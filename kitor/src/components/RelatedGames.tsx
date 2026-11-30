@@ -1,5 +1,4 @@
-import { type GameSummary, useTranslation } from "@kitor/ui";
-import { Button } from "@/components/ui/button";
+import { type GameSummary, GameTile, useTranslation } from "@kitor/ui";
 import { relatedGames } from "@/lib/relatedGames";
 
 type Entry = { gameId: string; summary: GameSummary };
@@ -30,11 +29,9 @@ export default function RelatedGames({
       <h2 className="text-xl font-semibold">
         {language === "he" ? "משחקים נוספים שאולי יעניינו אתכם" : "Games you might also like"}
       </h2>
-      <div className="flex flex-wrap gap-2">
+      <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,8rem),9rem))] gap-4">
         {suggestions.map((game) => (
-          <Button key={game.id} variant="outline" onClick={() => onSelect(game.navigationId)}>
-            <bdi>{language === "he" ? game.titleHe || game.title : game.title}</bdi>
-          </Button>
+          <GameTile key={game.id} game={game} onOpen={() => onSelect(game.navigationId)} />
         ))}
       </div>
     </section>
