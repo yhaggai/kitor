@@ -1,5 +1,18 @@
 # Moomin: Midsummer Madness — Hebrew localization
 
+## Windows Steam update 0.1.4
+
+The Windows candidate (revision 7) targets Steam build `26887812`, depot
+`4463521`, manifest `8434829911156213579`. The Kitor download is
+`0.1.4-download1` (revision 8). Earlier build notes below are historical.
+
+The update rebuilds the renamed dialogue bundle from the canonical CSV,
+recalculates both Addressables CRCs, and reapplies the Hebrew save-name
+validator to the new managed assembly. The existing Hebrew font outputs
+match the verified fingerprints. All 4,692 fields reopened successfully.
+A disposable Windows install/uninstall restored all five original files
+byte-for-byte and preserved unrelated files. Gameplay and macOS are pending.
+
 ## Font spacing update 0.1.3, revision 4
 
 Kitor downloads this patch as `0.1.3-download1` (catalog revision 5); no game
@@ -132,7 +145,6 @@ The local recovery above was subsequently incorporated into candidate 0.1.2 revi
 The previous 0.1.1 package targets build 26355427 and must not be applied to the
 new build. macOS was not built or tested; the registry continues to advertise
 Windows only. No public release or installed desktop binary update is implied.
-
 
 ## Candidate 0.1.2, revision 3
 

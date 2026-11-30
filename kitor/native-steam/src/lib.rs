@@ -5,7 +5,7 @@ mod cm;
 mod content;
 mod wire;
 use anyhow::{ensure, Context, Result};
-pub use catalog::installed_build;
+pub use catalog::{installation, installed_build, Installation};
 use serde::Serialize;
 use std::{path::Path, time::Duration};
 use wire::{Fields, Message};

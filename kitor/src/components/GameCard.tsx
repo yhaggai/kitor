@@ -82,6 +82,7 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
   const { state, actions } = useGameCardState();
   const { isScummVMReady } = useAppStore();
   const { alert, confirm } = useDialog();
+  const [patchInstallRunId, setPatchInstallRunId] = useState<string | null>(null);
   const [storage, setStorage] = useState<{
     gameId: number;
     has_backup: boolean;
@@ -232,19 +233,27 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
     }
   };
 
-  const handleInstallPatch = async () => {
+  const handleInstallPatch = async (useInstalledSteamBuild = false) => {
     if (!game.available_patches || game.available_patches.length === 0) return;
 
     const patch = selectedPatch;
     if (!patch) return;
 
+    const runId = crypto.randomUUID();
+    let registered = false;
+    let retryWithInstalledBuild = false;
     try {
+      await invoke("begin_game_install", { runId });
+      registered = true;
+      setPatchInstallRunId(runId);
       actions.showInstallDialog();
       actions.startInstall();
       await invoke("download_and_install_patch", {
         scummvmId: game.scummvm_id,
         language: patch.language,
         version: patch.version,
+        runId,
+        useInstalledSteamBuild,
       });
       actions.hideInstallDialog();
       await refreshPatchStatus(
@@ -253,6 +262,17 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
     } catch (error) {
       console.error("Failed to install patch:", error);
       const reason = String(error);
+      if (reason === "Installation cancelled") return;
+      if (reason.startsWith("Steam installed build is supported:")) {
+        actions.hideInstallDialog();
+        retryWithInstalledBuild = await confirm({
+          title: t("Install on the current Steam build?"),
+          description: reason.slice("Steam installed build is supported:".length).trim(),
+          confirmText: t("Install Patch"),
+          cancelText: t("Cancel"),
+        });
+        return;
+      }
       const unrecognizedGameFiles = [
         "Unsupported original version:",
         "Legacy edition checksum mismatch:",
@@ -275,8 +295,13 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
         reportDetails,
       });
     } finally {
-      actions.hideInstallDialog();
-      actions.finishInstall();
+      if (registered) {
+        await invoke("end_game_install", { runId });
+        setPatchInstallRunId(null);
+        actions.hideInstallDialog();
+        actions.finishInstall();
+      }
+      if (retryWithInstalledBuild) await handleInstallPatch(true);
     }
   };
 
@@ -521,7 +546,7 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
                 <button
                   type="button"
                   className="kt-game-action kt-game-action--solid"
-                  onClick={handleInstallPatch}
+                  onClick={() => void handleInstallPatch()}
                   disabled={busy}
                 >
                   {state.isInstalling ? t("Installing...") : t("Install Hebrew translation")}
@@ -628,7 +653,7 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
                 {showInstallPatch && (
                   <DropdownMenu.Item
                     className="flex cursor-pointer items-center rounded-sm px-2 py-2 text-sm text-foreground outline-none hover:bg-accent focus:bg-accent"
-                    onSelect={handleInstallPatch}
+                    onSelect={() => void handleInstallPatch()}
                     disabled={busy}
                   >
                     <DownloadIcon className="mr-2 h-4 w-4" />
@@ -693,7 +718,7 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
                 <Button variant="outline">{t("Cancel")}</Button>
               </AlertDialog.Cancel>
               <AlertDialog.Action asChild>
-                <Button onClick={handleInstallPatch} disabled={busy || !canUpdate}>
+                <Button onClick={() => void handleInstallPatch()} disabled={busy || !canUpdate}>
                   {t("Confirm")}{" "}
                 </Button>
               </AlertDialog.Action>
@@ -719,6 +744,9 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
       />
 
       <InstallPatchDialog
+        onCancel={patchInstallRunId ? () => {
+          void invoke("cancel_game_install", { runId: patchInstallRunId });
+        } : undefined}
         gameId={game.scummvm_id}
         updating={!!updatePatch}
         gameTitle={displayTitle}

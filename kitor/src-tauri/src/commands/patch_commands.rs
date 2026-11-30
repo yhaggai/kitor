@@ -62,6 +62,7 @@ pub async fn download_and_install_patch(
     app_handle: AppHandle,
     state: State<'_, AppState>,
     run_id: Option<String>,
+    use_installed_steam_build: Option<bool>,
     updates: State<'_, crate::services::app_updates::AppUpdates>,
 ) -> Result<(), String> {
     let _activity = updates.activity()?;
@@ -77,6 +78,7 @@ pub async fn download_and_install_patch(
             version,
             app_handle,
             state.app_data_dir.clone(),
+            use_installed_steam_build.unwrap_or(false),
         ),
     )
     .await;

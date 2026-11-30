@@ -100,7 +100,7 @@ fn moomin_steam_product_matches_verified_windows_layout() {
         &"Summer/Adventure_UE5.exe".to_owned()
     ));
     assert!(product.required_files.contains(
-        &"Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_451c9c2dc5087ceed02f737272b90df7.bundle".to_owned()
+        &"Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle".to_owned()
     ));
     assert_eq!(product.copy_paths, ["Summer"]);
 }
