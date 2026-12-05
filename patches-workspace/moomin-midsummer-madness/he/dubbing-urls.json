@@ -1,0 +1,1286 @@
+{
+  "steam_build": 26887812,
+  "language": "he",
+  "clips": [
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_cutscene_sneaking-0.wav",
+      "sha256": "31e68cf30903b32406613035fb74d36863dfef7bf6f9bb217650e77e9cc33e9a",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_sneaking-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_cutscene_sneaking-1.wav",
+      "sha256": "bdd24238bfa21ba654df92fe5d400003c02daac916b189a168d60f09dbd3ab2d",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_sneaking-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_cutscene_sneaking-3.wav",
+      "sha256": "e445bedd187ede59ca98035bfc3b2899be7bbc5208b99b2e6a1c42d463c0ed2f",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_sneaking-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_cutscene_sneaking-4.wav",
+      "sha256": "cf476153cd1b0bd61dbb9628e0f8919f861657247c7db53eb2e9e4d15f462cc5",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_sneaking-4.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_cutscene_sneaking-5.wav",
+      "sha256": "509bcf9b0358acb66c5f0ef084a2db6d1877ef4b1912f2b732723bbb3775da8f",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_sneaking-5.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-0.wav",
+      "sha256": "658fee73f084cc420760308f07cee6bd0099a73f001326bcf615b0e1468c0365",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-4.wav",
+      "sha256": "a90d83586e752b3a523c06c0ac22800ff7da82dec3fc615a82f80958909c4950",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-4.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-6.wav",
+      "sha256": "07a51c3ff693016b5d903ea319056710462cfd3df257ecaf758320392585e090",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-6.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-7.wav",
+      "sha256": "5dd9d64e376901170ecf9d4129b6c68eb538a32cb0389d06ab9bcd78de7f0239",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-7.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_filler_mymble-1.wav",
+      "sha256": "2d030d4addd328d05eee9c84aad6aa65279b041096883b080d729ddf5427957a",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_filler_mymble-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_greeting_mymble-2.wav",
+      "sha256": "628fd269350d29948c09c8cd33f626b9e4ac6fe4057498ad9f97f992242045d0",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_greeting_mymble-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_greeting_mymble-3.wav",
+      "sha256": "3ce7fd755519b59156bb6a3cec135654fcafcb992608e7afeef89d20d2d853e9",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_greeting_mymble-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_greeting_mymble-4.wav",
+      "sha256": "464d43ded5cfbe222702915f97407e8439ffb22af6ecc9600155d5069d94d3a9",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_greeting_mymble-4.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_greeting_mymble-5.wav",
+      "sha256": "19fd62c40efdb5c09b8a7c3b6838ee343b46709b553553457d771272677877e8",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_greeting_mymble-5.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_greeting_mymble-8.wav",
+      "sha256": "f53db5e165d9579ecc19468d3f3ac0465d2ccda0b60834c156d6f0b3a4bb4e87",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_greeting_mymble-8.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_npcbackground_mymble_bush_1-0.wav",
+      "sha256": "fe0236dac8fc36b8e960ab90eb00440f56e19b0e5224157b149ee49b63b70831",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_npcbackground_mymble_bush_1-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_npcbackground_mymble_bush_2-0.wav",
+      "sha256": "438f2af0cdad3089ddb862474fb038168d8d74bd10c1fa965d790147e9a05183",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_npcbackground_mymble_bush_2-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_npcbackground_mymble_bush_3-0.wav",
+      "sha256": "716032075c17120fb1e56cda40bd73638a4364c9bdc863dc08e9f1f655814eda",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_npcbackground_mymble_bush_3-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_npcbackground_mymble_bush_4-0.wav",
+      "sha256": "14877c792363e2a828b2dcc3436c519077ff5aace2fb7e596f3cf07e9fd81bba",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_npcbackground_mymble_bush_4-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_npcbackground_mymble_bush_5-0.wav",
+      "sha256": "4afa3564c998d28675e91571ffe8b4a6fb59ee242723315021567f1274cc156e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_npcbackground_mymble_bush_5-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_quest_mymble-0.wav",
+      "sha256": "b3542a4c7d038296327a8281368a92492fc26b667eac361da83d4d96ac78d151",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_quest_mymble-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_quest_mymble-2.wav",
+      "sha256": "9f6644ce67efcf55f42963b219d813d2f274f38732348f75de86cb14e44262df",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_quest_mymble-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_quest_mymble-3.wav",
+      "sha256": "30c80000cacd5632a19e65444574c87ca176727a9bc826968b66716175cdc247",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_quest_mymble-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_quest_mymble-4.wav",
+      "sha256": "c4f9854729cc6deca10bf15852a44ebb95af64090b8a9f7114583a7668da6b28",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_quest_mymble-4.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_quest_mymble-5.wav",
+      "sha256": "b226792dde68307999bab6801bbd99296770f562d0aa446e245563d210957034",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_quest_mymble-5.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_repeatquest_mymble-0.wav",
+      "sha256": "812065bbb51951e97e2322834f745d83f2c7e359d2f5b59cf09950655bf50dce",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_repeatquest_mymble-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_repeatquest_mymble-1.wav",
+      "sha256": "a4f836bc15d43cc0b6af6b2698227f9e5393e6976d739d5b7138efd4359b7421",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_repeatquest_mymble-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_standardmatch_mymble-0.wav",
+      "sha256": "bc3fafc246ac0f02e8b1468023e06fd9c09e1418f2fd82391c8c8ee76c0c519d",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_standardmatch_mymble-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_uniquematch_mymble_ankle_ring-0.wav",
+      "sha256": "3829ace2a493a2d1b5c5df1ed03a28323894130d34cee754fd38c42dcc4d856b",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_uniquematch_mymble_ankle_ring-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_uniquematch_mymble_candied_nuts-0.wav",
+      "sha256": "b538818091e1ae32f789b0f4630d0cbd2cce7da7cd9c4dfc68b35ef188ebc658",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_uniquematch_mymble_candied_nuts-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_uniquematch_mymble_dirty_brush-0.wav",
+      "sha256": "6f6674b1940a8ca83f8aa36f0b8eab51fc69fb2efc61872425755768ec216095",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_uniquematch_mymble_dirty_brush-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice/dialogue_prologue_veranda_uniquematch_mymble_flower-0.wav",
+      "sha256": "4e91943fb888bb38de1e310db539b8653fcf4002ef429a5ec80ba605843cc23a",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_uniquematch_mymble_flower-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_bird-1.wav",
+      "sha256": "95089bc64cad186e64fe2ae2f1239bae3bc0d241fef7448e1171554b94f8eb75",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_bird-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_bird-6.wav",
+      "sha256": "a096d48c88475d095985e930fe9269e3af34a0de9c500bb62c9ad26a0fb8cc96",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_bird-6.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_bird-7.wav",
+      "sha256": "cd69477be29cfcf3deb578145a4d064282847eb08846426e9e0c4fe6f07a6c20",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_bird-7.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_bird-8.wav",
+      "sha256": "1a61dbee2886a7761ff5ba13f07bec4b20e79e3cba02e03074eb694ba4dd986a",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_bird-8.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_bird-9.wav",
+      "sha256": "77e4c8416e0671ce6c0aad9332d70901294f1b6c02e0ff0e9b5305fa9e9ea524",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_bird-9.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_final-0.wav",
+      "sha256": "d2395523e86ba98c42ee22c34004b0df40565bf4e799f2e54e205b1f1b7cf869",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_final-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_final-1.wav",
+      "sha256": "2651ff1b3b08df533c604b0c3c8083d0ef82a0f1ead6ea5302836a89ce754fe5",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_final-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_final-10.wav",
+      "sha256": "2245e03a3b6d5167d40ada87d95111068226542d135c12f270a8ff0acb70a7b5",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_final-10.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_final-11.wav",
+      "sha256": "92d119d2e81f30a7269106cb48cc64135253760b86b4b314776d202d79f201b2",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_final-11.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_final-12.wav",
+      "sha256": "ee33f9407da4fd8486ba92542887fb80fe01504fbe5552e59091974563c8b32a",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_final-12.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_final-13.wav",
+      "sha256": "93ec7b7741c4e7edbc7e6a10cf58baacf76f2d2ec54a9d0dfea382e470f6a079",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_final-13.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_final-2.wav",
+      "sha256": "91939f77a2a4cdbd4a37eb4aadc0c5014d8b13e863546e0a8def35af0840a2c4",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_final-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_final-3.wav",
+      "sha256": "65aeee34d61eac0b127cf41ed9f8c46d52235dda4e11820cd048012e54501f6c",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_final-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_final-4.wav",
+      "sha256": "e25d789a9d431700cf7c49bf2a1b966ca649963ec0affd8b8c3058565268b0c9",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_final-4.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_final-5.wav",
+      "sha256": "0f788bddfaeb0eec770c6c8c547436e57b3128fb7915f4efe728ae29a77ade6f",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_final-5.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_final-6.wav",
+      "sha256": "0c806ed22e061cf9e879824407c49f2ecbc08e4a1c50f2e1221dc8840941af2b",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_final-6.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_final-7.wav",
+      "sha256": "c2434df57178b19339aa4372496bac1eb60f92dc861219906bcc5d7140b8d423",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_final-7.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_final-8.wav",
+      "sha256": "e7ce382b661e63c5c0328e0bbdefc3c8c58959ce578df2321a361eb10a6491f6",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_final-8.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_cutscene_final-9.wav",
+      "sha256": "4805d44ab1b89cdb9507e4c69be309dc254a90344e18f8469e5e2f72ae201dd0",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_cutscene_final-9.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_enddesc_appletree-0.wav",
+      "sha256": "bb3e6ef9c90ee06aa549cf0505f1ecd28375ca1a93575c5b9fc14de233f64fb3",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_enddesc_appletree-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_enddesc_mailbox-0.wav",
+      "sha256": "1129588e7a46206f2ef2f4f5a6fa9e956d480e7eb6d9b4f9d2d2c6b88676e6db",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_enddesc_mailbox-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_enddesc_paints-0.wav",
+      "sha256": "84090c2e1526043bde0015d0a30deb879ed81b70d8690cf2e4dd76dff3b0bf99",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_enddesc_paints-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_enddesc_volcano-0.wav",
+      "sha256": "ce7a942646904e365b5445f21e12294cf93a75821366437b90ba21237f70ee33",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_enddesc_volcano-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_enddesc_windmill-0.wav",
+      "sha256": "449492fd3898409358ee03f080d5882b3a9196cad5fa436909267843c7efae00",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_enddesc_windmill-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_appletree-0.wav",
+      "sha256": "652e89df88d78a22f1688e06ace307b956d4a37075b865f8a6996734a78f1ee2",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_appletree-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_appletree-1.wav",
+      "sha256": "eb40651c006f1b5ecc04dc42da91a9c8cca53a80b53ffb62625786ac728c1a7e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_appletree-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_appletree-2.wav",
+      "sha256": "78459f0761ef19a0f632fefe854dd4a9b3108bb38190794dc92aadb7fda1eef3",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_appletree-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_florets3-0.wav",
+      "sha256": "d6502716284639ba46eeba3f420e5f246191ac6a8b00a375e7a0b18b9da5b5cb",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_florets3-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_mailbox-0.wav",
+      "sha256": "6abdab9fc509421bf5fbe4b1675967d584283481815badc78d68dbf627989745",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_mailbox-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_mailbox-1.wav",
+      "sha256": "bf63571d48643748d4e4907fe950fb60101ac061efad018e40deac6f05790c11",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_mailbox-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_mailbox-2.wav",
+      "sha256": "e6a45ce17b42465970a4fc1bbd5530cfb27fce5cdabe01bac55f9e1817955845",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_mailbox-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_paints-0.wav",
+      "sha256": "beb17d07ec4c822e83b52459f41db0c7a7d443354ce75f47fc158a966b4628c4",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_paints-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_paints-1.wav",
+      "sha256": "11f6e9204725a45892faa9a6be5141dba90d8d68fb0f0442af689b775fc5f055",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_paints-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_sun-0.wav",
+      "sha256": "c5785ff21aa176e3b756619dec352376d1ec7f01c03212e9bd0279f7016bcfaf",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_sun-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_volcano-0.wav",
+      "sha256": "3d32f075e71da8b0c15c23bb844aeca362051f3058a7d8892ea23ae4f6087533",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_volcano-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_volcano-1.wav",
+      "sha256": "fa50dfe5312c7897f15a50f696683c1696db4db020a986e527f38fc7417bebe7",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_volcano-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_volcano-2.wav",
+      "sha256": "4760b7b833bebc47f5f849d600cc6ba6b39cd31646c08ef023351e34acf4ec4c",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_volcano-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_windmill-0.wav",
+      "sha256": "a8ae68f0ef6d8bb2df9f36b32cb26192bebb277a7cacfe10cb7c1bf74a064b40",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_windmill-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_windmill-1.wav",
+      "sha256": "ce190bc371030f30baaf8e959da1ee848d0a2e5da2cee4f77fc4dfd75efd0bf7",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_windmill-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_fdesc_windmill-2.wav",
+      "sha256": "1a7ab6a238ee9ebacb593191f991e8f1ec6dbbeca28880cf49ca7dd1d342187f",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_fdesc_windmill-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_qdesc_florets3-0.wav",
+      "sha256": "5a332ddce2eefe1942aef398b7e9285941d4818ad2e08c37a904c788e8b6b9d6",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_qdesc_florets3-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_qdesc_florets3-1.wav",
+      "sha256": "62489b3b98e7ae3f9a785777165ade88efeeaf262eef6aeff9ed26861b2a36a3",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_qdesc_florets3-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_qdesc_paints-0.wav",
+      "sha256": "9515cb8f9065c166e0f9bfcbf45ccbd88f9d878f33a2a4c44533ce1bf38953fc",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_qdesc_paints-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_qdesc_paints-1.wav",
+      "sha256": "1e8f032ba834f024ef77cc815fa7979cfd812daf25d73cfe978c44aeb5bfe615",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_qdesc_paints-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_qdesc_paints-2.wav",
+      "sha256": "573678a0b6c1a375d10e2f264c399a11022ca258badad5a4d9275551d5dc5017",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_qdesc_paints-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_quest_bird-0.wav",
+      "sha256": "d7805e5044d985df0f3c5421c012d9777fe61c241e1b075ad7911ba1ab361c37",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_quest_bird-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_quest_bird-1.wav",
+      "sha256": "2d6344dad0c046770d52a9c532ec620c2c2bc79cd230ebe552e0e6c33c3cfd51",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_quest_bird-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_quest_bird-12.wav",
+      "sha256": "134cc0739ecbfdc882ee6c86a3e90508a727491ef7dd44a54c8ac889f2a1f2c2",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_quest_bird-12.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_quest_bird-3.wav",
+      "sha256": "f9aa142befe353e00e9926ff155975d275e89b3e82522aa2d60c3c9b41b30070",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_quest_bird-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_quest_bird-6.wav",
+      "sha256": "963b839ca4732df3de8b6b6a5f225f9f32ba7efb8953654b5ea725902b9ae4a0",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_quest_bird-6.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_quest_bird-7.wav",
+      "sha256": "9971f3c4065c9a03a406ac2d89f735feec9fb9cdc726f1eae8fc4ec0a928e4d0",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_quest_bird-7.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_quest_bird-9.wav",
+      "sha256": "2e91f7b5c2651136bb100f0039a3bfe45801eaaf1dd9840542eb4496266aa295",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_quest_bird-9.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_repeatquest_bird-1.wav",
+      "sha256": "b05026d88c2fb3ad42c0967e5fbbf221ea4c038506901053f3f0572abd3dadb3",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_repeatquest_bird-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_repeatquest_bird-3.wav",
+      "sha256": "04bd8de704ea34092b935287f3b0624f6a5241f7b03bf607426bcf81ac4413eb",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_repeatquest_bird-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_standardmatch_paints-0.wav",
+      "sha256": "c90f4290b7436d20920e481c066f01c98f43771f56f5f4e33c568f0e1765f4e3",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_standardmatch_paints-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_takeitem_dirty_brush-0.wav",
+      "sha256": "914a5f9e3ec17ef0602d862ed3f265d41aa9509278cf9cc4aa7f75a99ccda3b3",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_takeitem_dirty_brush-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_takeitem_dirty_brush-1.wav",
+      "sha256": "e25b5233401782c30480fe2311c851aa52f84f0b60fb4d3615baab488730fbbb",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_takeitem_dirty_brush-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_uniquematch_bright_dress-0.wav",
+      "sha256": "ad86b4200de50abfa70077d93629de741a2e3180f1d6f1626cf54c8cb3d9789e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_uniquematch_bright_dress-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_uniquematch_paints_cloth-0.wav",
+      "sha256": "58fbf93d26a20ee60470f3883946a94c786f5c249f9fce799ff523c8b76ab59e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_uniquematch_paints_cloth-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_uniquematch_paints_colored_brush-0.wav",
+      "sha256": "fa316607a58eb2720d3cb0d9c39b5adf4b9cdb7f210be02cb029522c8c77f0bb",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_uniquematch_paints_colored_brush-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_uniquematch_paints_dirty_brush-0.wav",
+      "sha256": "e96eafb77393d98d78a89f865e8fc46d01a94f596bf036a82286c8936fc60b71",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_uniquematch_paints_dirty_brush-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_bridge_uniquematch_paints_flower-0.wav",
+      "sha256": "a050fa3aeb046eb360eb730582506a6967f1d4cbced44adce25c18a0cfcbee89",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_bridge_uniquematch_paints_flower-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_closeup_pool-0.wav",
+      "sha256": "6fcf6f5830982a6bd53594e8c359d91fe351ed7e37146002ff48a874ccecbb19",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_closeup_pool-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_closeup_pool-1.wav",
+      "sha256": "4d72f69ab71b889723637522c2a1d85f22f98958cbaec2d820ac7858fd72b977",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_closeup_pool-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_closeup_pool-2.wav",
+      "sha256": "cb746177fd395af5f83414c47ca09ed6fb5339d76be025a4afc0ef8df75b5c6d",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_closeup_pool-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_closeup_pool-3.wav",
+      "sha256": "05fe202b02cfa6bf05fc8359823902af155b7ffa42e2184adec30aa335a3d4c0",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_closeup_pool-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_closeup_pool-4.wav",
+      "sha256": "51868326212b7d441b88792508dcafc0652f1f7814fd69f5edfa940f564e85cd",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_closeup_pool-4.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_closeup_pool-5.wav",
+      "sha256": "613be056d725acbd013b5e7df1797b6f3bf10595c8dbf9aec6824a858610537d",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_closeup_pool-5.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_endquest-0.wav",
+      "sha256": "93b0c1b2071af5094b6d7f32bf56cdf790e507e2347d6379d613d09f4760a93f",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_endquest-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_endquest-1.wav",
+      "sha256": "b95ce79cff0cdb655d6744b0dbf3a7ec9a3efd87980436f79b3813e592032788",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_endquest-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_endquest-2.wav",
+      "sha256": "6d05de528cd568459384c5abfb0d00ee0a9ba5cd3cc7c8c690945533eb78e7ca",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_endquest-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_endquest-3.wav",
+      "sha256": "b782ac030bf3122ee5964dfa794b33874c42f8196c2428279a50d2a9afeb4fcf",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_endquest-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_endquest-4.wav",
+      "sha256": "42e56c311c31ad005a19742b3b70c75ad5ed0162b1896e4238dc6318c5cf08af",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_endquest-4.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_endquest-5.wav",
+      "sha256": "2b508fd5f1fc760e9743f0244ea5441dcfa90e1945d11fdbbd812fac0657760e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_endquest-5.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_endquest-6.wav",
+      "sha256": "0e1f00c858315fcde97d189c279fda28e3d746172fc60e1f0aced58d2988b6ed",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_endquest-6.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_endquest-7.wav",
+      "sha256": "b29f157a4e14134d410e3ab24df6dc8e9c7cebcd206ea655dffc3051d3d853eb",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_endquest-7.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_endquest-8.wav",
+      "sha256": "965a8b5d967a4c4b3b06157b51f4480fba6fb9e35007870efed2e0ea58464398",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_endquest-8.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_endquest-9.wav",
+      "sha256": "baa76a76177d40d83c1577a4a3106ef5c5f0a1283dd64c4fa7be429a2799bacf",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_endquest-9.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_enter_veranda-0.wav",
+      "sha256": "5c29e80d65ab3b5af14df4cd8eda796ae16a2ab4919e1334aa2369cc40155804",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_enter_veranda-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_enter_veranda-1.wav",
+      "sha256": "a706b30915db24c68c6f8571742983d526868df6c5c434a52de7752685124922",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_enter_veranda-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_enter_veranda-2.wav",
+      "sha256": "ae097cb129246d8f42dce5cf97e32e16db4ae9dd7beecde49209236267843ed2",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_enter_veranda-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_final-0.wav",
+      "sha256": "7e912c778bbed09e0fcbd8846d51dc6ab54744d4e2d64ece9b29efda476bbee2",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_final-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_final-1.wav",
+      "sha256": "5b0ab90c09c8088550dc1378f942665691cd21729a7aafebee3d6a45f3d263a3",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_final-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_final-2.wav",
+      "sha256": "aa36faa17c03eea26afa8c326098535f470fe284209866c5ae53adb60c95998e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_final-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_final-3.wav",
+      "sha256": "0df4e46bb231cfe33566b6b03bcaaf651f2bca7b8744539236cf33bb6a9ffe33",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_final-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_final-4.wav",
+      "sha256": "49344840d422392156676cf8780860556023d7b71f60412fdc377dbbcd71a47e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_final-4.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_moomin_my-0.wav",
+      "sha256": "4db82a646ff5682f7f5ce9a43a5f61f320db414566ec0ef3bff0bbdae81e09f6",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_moomin_my-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_moomin_my-1.wav",
+      "sha256": "dcbdb305eef46df03ae856697eb27e36dab86a901a66e96119299d009fb622a3",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_moomin_my-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_moomin_my-2.wav",
+      "sha256": "b1ee607eda66172db70ed6610a8f7dc6fa8d53640f7808d7a4a47c9475695d93",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_moomin_my-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_moomin_my-3.wav",
+      "sha256": "bafae32732b0012efba7a711406a2474eaa1f714c01755120c0447942521cbc6",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_moomin_my-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_moomin_my-4.wav",
+      "sha256": "9f6a3e0f264b7cffcf3b8311e71619801f7bceda5044f0866c5e2ad6991ec90a",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_moomin_my-4.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_moomin_my-5.wav",
+      "sha256": "cfd36a137df1fa1958754214fb5e13dc5214a0c095272d3b7860fafd48e9ff5e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_moomin_my-5.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_moomin_my-6.wav",
+      "sha256": "2f6bbb57ad731d0249c3ef94554c0b9bee877eed3461a3e24b356d61c6c1b393",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_moomin_my-6.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_my_ladder-0.wav",
+      "sha256": "4d9e2b99d53ce16139cd1ea9764e6454cc9e659979f843d371ffc8a3bb6a0927",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_my_ladder-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_my_ladder-1.wav",
+      "sha256": "047357668aba5789f2517d285b322d6048e8611006b6ff944134dc17ae904cc4",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_my_ladder-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_my_ladder-2.wav",
+      "sha256": "81ca6313edf89c483ebd2c0847c90ce06a7a5a401c627a8515d412944fb4210d",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_my_ladder-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_rope-0.wav",
+      "sha256": "72ba7d61dd049ddc710e71a05e1274bd9dcd563a92b191368a1c5b8503c3dbc8",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_rope-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_rope-1.wav",
+      "sha256": "76ae292f0a926c15e5bcbb470dcee75f7c1bb211ba5643c6afc8ce9d42e19373",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_rope-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_rope-10.wav",
+      "sha256": "2e511d1b460470dacb85781c7a3a21bbc986fa18e1ffef2070cf1fe8c198735f",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_rope-10.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_rope-2.wav",
+      "sha256": "619c5e2615a7e436dce178c9df9e2ec18c3f022a351f091d373bf7deae9ccb8c",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_rope-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_rope-3.wav",
+      "sha256": "2ed8eb471664b9acb25183a9c2a5883cb526cad503ad8bcb7c21b3f3feec66c0",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_rope-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_rope-4.wav",
+      "sha256": "e9ec9562b8932ed2f2dc8444bba354ebd0a93e61780790931331a82156bb4b70",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_rope-4.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_rope-5.wav",
+      "sha256": "cf9b8ed2a160541c1549e5e598d37c15c031e59aa5b53db66fb761004fbf50ac",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_rope-5.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_rope-6.wav",
+      "sha256": "4347868a1d05033a2c005c0b77d9dfbd58735e8c466436b226e0b06a5eca9876",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_rope-6.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_rope-7.wav",
+      "sha256": "78f3ee7df565cf251240eabe44f7df88d0d1543044bd34c75fdce0cc635244b0",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_rope-7.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_rope-8.wav",
+      "sha256": "c6667b8e2f21b6046a9c414175e707f68d1c529b473b9c745e966fe19f968dd5",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_rope-8.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_rope-9.wav",
+      "sha256": "ba35141e96f8bcea564c3aac22234e02720fbf05fb625868f471b2a266ca441a",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_rope-9.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_start-0.wav",
+      "sha256": "6701126c9356f315b8bbc4f2810a54724c81372ac9be12890239c257b1214b5e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_start-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_start-1.wav",
+      "sha256": "47a6d4c458d2acb4d59120390adca3d09062155d3545de15913db97209937a7e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_start-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_cutscene_start-2.wav",
+      "sha256": "6412137f484a5b1b46503b3478b79d2647e5f4b8339fd37a2dce26a0945ce1f6",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_cutscene_start-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_enddesc_flower-0.wav",
+      "sha256": "53cccd373ae483840653f64284ec8cf6dc507d22e8ed6f218565638cf5e49ab4",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_enddesc_flower-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_enddesc_flower-1.wav",
+      "sha256": "63c4ec59d3635b01df749d7510dd208c9489e17e415a1507f1d0c1825f6f7864",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_enddesc_flower-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_enddesc_rope_my-0.wav",
+      "sha256": "7c98f703a759c1a233331154b5bd7770a4d7e35975e5c71c750d4fdb02b3e61b",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_enddesc_rope_my-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_fdesc_florets1-0.wav",
+      "sha256": "7c73627ea87d0a9978f11a24ac769995e8d449710b16d336e59dcd1699da9e12",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_fdesc_florets1-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_fdesc_florets2-0.wav",
+      "sha256": "523bd208de56468465d1cc450aca07be9d28ec5e961114c6e443c7a674c27d4f",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_fdesc_florets2-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_bridge_reject-0.wav",
+      "sha256": "5c95600f093a6b3f9a47ac7371965dba58cb86718bd5e1564d73308a151a621c",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_bridge_reject-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_bucket_moomin-0.wav",
+      "sha256": "0d8e3fac00a7a6006ce96df55d48731374cdf932fd59c7cad918ca44a7604536",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_bucket_moomin-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_bucket_my-0.wav",
+      "sha256": "3302160b651b9a247aa49c3e9f66686f6f7c91feeecca05bb92a648242041316",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_bucket_my-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_florets1-0.wav",
+      "sha256": "588037b6c2a6aa0dcb31b3f64760c92a48843226ab68c476d45dd915c2d25b81",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_florets1-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_florets1-1.wav",
+      "sha256": "8ff5190690be9d860ec45befd4babd092f01377a654dff86045aee24448efcef",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_florets1-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_florets2-0.wav",
+      "sha256": "71379bacc75230ecc70c26f140ffcc5a20f49ad7b9d7dcc2f2af9d932eb41707",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_florets2-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_florets2-1.wav",
+      "sha256": "b1ee855fd022869bb5c0473f1dd4b04031b508886cac1f889ae19c4a16075a3e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_florets2-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_flower-0.wav",
+      "sha256": "113d76fb16c2462adba90f88a4e4cd540f82c17d68ce16514ca505a5e68836f2",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_flower-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_flower-1.wav",
+      "sha256": "9b936830ae99bc6a5e9a2e05a5600584d3a558b93b29320a25b4166bb95e1af5",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_flower-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_flower-2.wav",
+      "sha256": "6e2e92546dd7fc96a7c1a333fc67bd26317831f698edbd11c8fdaa83ad0d8ead",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_flower-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_garden_reject-0.wav",
+      "sha256": "b6c884c64d82619c305c1a602e948cd49ad672cf0fcb4b9bb7fddcaa5b96b761",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_garden_reject-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_moomin_ladder-0.wav",
+      "sha256": "23d65f7e7860088fee94c3e48061acd5461afe4d921609cc5cf26b0a90df486f",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_moomin_ladder-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_moomin-0.wav",
+      "sha256": "d6be25d3ec0cc868b92906b1c0c6adf40322fcfae40783f25729df5f883e153d",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_moomin-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_moomin-1.wav",
+      "sha256": "b606ccc18fdf47329da544d049a20b6124e60c8cc50a592850a0f2adfc7c95bf",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_moomin-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_moomin-2.wav",
+      "sha256": "c6f0802dfacbc89b38eda02ef5cbb05db6cc5bc7f73591ba887c6a8d5ec4ca27",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_moomin-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_moomin-3.wav",
+      "sha256": "0821cadad54c31635cacd63f90e8eb4b3a4c34122ca43343e1bb9b60aa159f9c",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_moomin-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_ring-0.wav",
+      "sha256": "8bf84e65f0fe19c1884aa0d00214822f40fcfa4bf8e7f25f0aa2c66348a5b8bd",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_ring-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_ring-1.wav",
+      "sha256": "fb7bb3b2bf9acda6f910343b2e4482c93664f41d3e7c389ed7da0719383479a2",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_ring-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_rope_my-0.wav",
+      "sha256": "2a75c6ffc431e35a825a4191b99ac19ca774abbe9e105cc310e0d21b4d524275",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_rope_my-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_rope_my-1.wav",
+      "sha256": "033faf8a89bcb0e814e1193b9d45636bfdbea4e9dca4482b649b33b2f7d9bf9d",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_rope_my-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_qdesc_rope_my-2.wav",
+      "sha256": "f08fa63053cc3c29d80199dce917742313e66ab0cb1897d1254b12318e7faf2d",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_qdesc_rope_my-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_quest_ankle_ring-0.wav",
+      "sha256": "12b05be245a7b2b7b43cfe4bfd822f200712e4412be319c496be2ab09fe09347",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_quest_ankle_ring-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_quest_ankle_ring-1.wav",
+      "sha256": "33d2614e101b1a54e8b353b45bc3305b5486b3c59b60ef4c9c7aa33674d87a0c",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_quest_ankle_ring-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_quest_ankle_ring-2.wav",
+      "sha256": "7f268a7259647d006a490d8c4f858de2b4f918facd2fcca13e6e57fd010ad17a",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_quest_ankle_ring-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_quest_ankle_ring-3.wav",
+      "sha256": "4a365924caaeb43abf94ee768a102df91a056b2fa11fddc65ad47522873af31a",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_quest_ankle_ring-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_quest_ankle_ring-4.wav",
+      "sha256": "abee353f5f3818b2afd02758b5c3e80a28fb302b0410d051479f408e8a1fe9c5",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_quest_ankle_ring-4.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_quest_bright_dress-0.wav",
+      "sha256": "ab6d21c4830c4fb3086d021a04c36e7df224174f089bbd2ce464237947d09281",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_quest_bright_dress-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_quest_bright_dress-1.wav",
+      "sha256": "0d066801f47de7edea2ea40fc78fb0be98fa9d38116ae061595947b2da3cde50",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_quest_bright_dress-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_quest_bright_dress-2.wav",
+      "sha256": "574d9b7341f3664fb99b4f18419e25f48b875a1fce4fadfc6b0b234e77dcd64c",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_quest_bright_dress-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_quest_bright_dress-3.wav",
+      "sha256": "bcfc04873e9273e2afeeb2bca6610f4f535c22164b2733697fb0f589e2ef5b2e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_quest_bright_dress-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_quest_flower-0.wav",
+      "sha256": "759eed6b6178d041cf7db883722dec3e0ae77626e2109a14562dd14466c84331",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_quest_flower-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_quest_flower-1.wav",
+      "sha256": "acccbf8ce38e5b258247c1a8c0f2829549b4fbb5bc61f004ecf4ca203c982899",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_quest_flower-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_quest_flower-2.wav",
+      "sha256": "8785c7d3d80c0887a85918440b35f72e19274d6ecf0046be5adfe561d80ed2f9",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_quest_flower-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_quest_flower-3.wav",
+      "sha256": "dab1e3a88f155dd97e7697b238df503d46e7826cd5b7ad7bf373fb04c453ae7a",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_quest_flower-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_repeatquest_ship-0.wav",
+      "sha256": "5ec80b32ac30ca042a91ae711778d7c6123dea8140e4e98dd3a11c977004744e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_repeatquest_ship-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_repeatquest_ship-1.wav",
+      "sha256": "4a2457b08d1cecf80728a7f734730dea817cfb0f98326564035a58cae6c1c3e8",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_repeatquest_ship-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_repeatquest_sm-0.wav",
+      "sha256": "0ca8c73e1d2d16d0aa38f4886816198448f4c06ea1bf282ea909f7dfbc04531e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_repeatquest_sm-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_repeatquest_sm-1.wav",
+      "sha256": "5dd0ff0aa22579ee7cdf613a14a5b069298b658f4d66dbee3678d5745daf8a78",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_repeatquest_sm-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_repeatquest_sm-2.wav",
+      "sha256": "0a6c4432ce91e9927526282e38b19eaa280fd248dac4844ec58d330fec7ab1cc",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_repeatquest_sm-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_repeatquest_sm-3.wav",
+      "sha256": "13083906526fc60dbb7b896f96ed3bd5a0c38b905072a34feb1e23e7db6e6233",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_repeatquest_sm-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_repeatquest_sm-4.wav",
+      "sha256": "f5f80a2ab4f27e33cebac2ff9a3ec483c80a93d0ab48a5fdf6d28e4fae7f3714",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_repeatquest_sm-4.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_repeatquest_sm-5.wav",
+      "sha256": "0a64ac5182d77970c79205b868efa90c390db522b8079d60d821e0f39bd02188",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_repeatquest_sm-5.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_standardmatch_flower-0.wav",
+      "sha256": "d2c338ccdb328ac5655e647ed85a298b7729ec8deb7476084bce40e0dcb53ed1",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_standardmatch_flower-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_standardmatch_ladder-0.wav",
+      "sha256": "f2ad01f5bc085a5733da708ec25c9c0da74bee9cd7083450b3b1e943d267a7ed",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_standardmatch_ladder-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_standardmatch_pool-0.wav",
+      "sha256": "2e3420ed2fb64daed22e57f5e0d446653524ac02c1c8dd77b9488e9c832daf4f",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_standardmatch_pool-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_standardmatch_sm-0.wav",
+      "sha256": "e90811ea28bb4e0bf4c3fa169f0c1a47f9d631075fa1200b21fbb6d525c2100c",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_standardmatch_sm-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_takeitem_bucket-0.wav",
+      "sha256": "17ae4e0490cda1fbd4616e6b705be746db82f457af3c911230ed3058865878d8",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_takeitem_bucket-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_takeitem_bucket-1.wav",
+      "sha256": "cd079803125d80bc3efc6f5f32e7eebca5919240970846badd0c183a96e64c33",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_takeitem_bucket-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_takeitem_pebble-0.wav",
+      "sha256": "79d409841e6a1ec806740bfafa36a8784d6c683f0aeffd6a9758afcea68d0bcd",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_takeitem_pebble-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_uniquematch_brush_paints-0.wav",
+      "sha256": "5f3a450f8dfefd3f795ab859d978e5472eb5502756995df1718c3ce1abf7f9ed",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_uniquematch_brush_paints-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_uniquematch_brush_paints-1.wav",
+      "sha256": "cbfa583f760078435172593916b9431bc39be70fa400ccb3c1a2fbc8039d3034",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_uniquematch_brush_paints-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_uniquematch_bucket_pool-0.wav",
+      "sha256": "ceae5229d69a661628f08725e8089648f159157a24fed06feb36490ebf2c57d7",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_uniquematch_bucket_pool-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_uniquematch_bucket_pool-1.wav",
+      "sha256": "626d745e9b1f64c2af1d1f976c4436e1f02080385a963df4c97e9a2b8b91ca11",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_uniquematch_bucket_pool-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_uniquematch_bucket_pool-2.wav",
+      "sha256": "6d1ec8cd0608dd473031e6811596b0a2dd95ee352f20e076edb5f5660a6fa9a3",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_uniquematch_bucket_pool-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_uniquematch_dirty_brush_pool-0.wav",
+      "sha256": "bbbb0f488d7aba1235c8f9c9b1879a2af769eb025908d47ad98e0dc5412e75f9",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_uniquematch_dirty_brush_pool-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_uniquematch_dirty_brush_pool-1.wav",
+      "sha256": "63aa42b165639df172d2e2930a195e438339d7a99f63e5ef39297b6b5f1b83e3",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_uniquematch_dirty_brush_pool-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_uniquematch_flower_ladder-0.wav",
+      "sha256": "8c7e06586218a4a2e4b900c82dfdf73ab39143c4026fb18edeead4e3b79d3f5e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_uniquematch_flower_ladder-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_uniquematch_pool_ankle_ring-0.wav",
+      "sha256": "0656d6594907a5b4a6457d0dbd48d8a2d13ddc555321481910b3bba7316f61aa",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_uniquematch_pool_ankle_ring-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_uniquematch_pool_ladder-0.wav",
+      "sha256": "337bf1508e474912ee9758e737f9c62202a531ef0e6774e571ac7685751cfcfe",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_uniquematch_pool_ladder-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_uniquematch_sm_candied_nuts-0.wav",
+      "sha256": "a0db91b59e7285dd1e3779c43ce265df1890b08819903bd4451cba6eaa3b024a",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_uniquematch_sm_candied_nuts-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_uniquematch_sm_cloth-0.wav",
+      "sha256": "bb0bf3a32d6ec94daf7d176f414c290d42ead15b769cbb9e3431c1eb6f6c6562",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_uniquematch_sm_cloth-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_garden_uniquematch_sm_dirty_brush-0.wav",
+      "sha256": "672e27e9e6e6c4ff924d029e8f5f4c0bee870d3e433832f4035147a6c0331214",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_garden_uniquematch_sm_dirty_brush-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_ankle_ring-0.wav",
+      "sha256": "87b818996c6e7b8b8778ced44209f9f66be58fe25d4e14a94a9c2e32aacc8311",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_ankle_ring-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_bright_dress-0.wav",
+      "sha256": "19583a6019ff196c8b286a5cd9e577893d6f5969c4e99090c655c5a827b697c3",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_bright_dress-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_bright_dress-1.wav",
+      "sha256": "49b277939ccd1e4c03ffb005fab5f73bd32318882244908b962d2d2eaa366aa8",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_bright_dress-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_brush-0.wav",
+      "sha256": "8027083d28f6eff48386895d5ee47e2d5d51a5c23d8949c08f6e63896280a783",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_brush-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_brush-1.wav",
+      "sha256": "ea76c45d50193b9c085171b14569f9735efb4d08ec51e3eaf81175ae648f2202",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_brush-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_bucket-0.wav",
+      "sha256": "e42d8659aa03d16bef0d7ae3b90296ec9bb9276471ea94ed0e729c6f049ad847",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_bucket-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_bucket-1.wav",
+      "sha256": "98e2ae6d42b60675f608a873272e8aa4c686843260abdcd856be6f0cf3edd2bf",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_bucket-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_candied_nuts-0.wav",
+      "sha256": "ff4fadef8a5a5701a1ac02d909a3c0ed56e4f97b38cb0092927d3321eca5ff03",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_candied_nuts-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_candied_nuts-1.wav",
+      "sha256": "e62fbcb5dde8e0c5286a793bab3777e309dc79856f8954033643eece49e3b48e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_candied_nuts-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_cloth-0.wav",
+      "sha256": "541e8e626f3d78fa5888170d098ba0ecacd89a928d509b8d0c123fd38d4ef022",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_cloth-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_colored_brush-0.wav",
+      "sha256": "6a6ab4a75f0cad6b2f574dd7fd36bd109b91661d6fc1c44d098be4daf8f42f66",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_colored_brush-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_colored_brush-1.wav",
+      "sha256": "582ad5598cf308da375965bae01b8a9dc9b8432ebe8e9ae1c21b9db4e97e1601",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_colored_brush-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_dirty_brush-0.wav",
+      "sha256": "00138f0bb2e1de71f6b5de722484a04adef5539a64be3e845de2d338f4ce79a5",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_dirty_brush-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_dirty_brush-1.wav",
+      "sha256": "6b1e92465da0aec19a4948c8fcada4be02bfe14a009b782a96380564b4f7180b",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_dirty_brush-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_flower-0.wav",
+      "sha256": "0ede5b0e3a9e33e52a145dc8bd1911e24da75581c2efe44ef37000c9ec6c366e",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_flower-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_flower-1.wav",
+      "sha256": "c21329d005fb47bb1eb5adc862ed4b8e91a345d712f148d20866ee60e4a17bba",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_flower-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_ladder-0.wav",
+      "sha256": "17b9b2840cc9624d37a96c68a7b563a74f70b4e48e2b512914f05434141367be",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_ladder-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_ladder-1.wav",
+      "sha256": "d791a0c57ed41303d05603c10c7bab8661122791deb273a91e9147334b527769",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_ladder-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_pebble-0.wav",
+      "sha256": "c7e661015df458e96a5d1df7268424219480661113c63a4bb8f4925580d6033a",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_pebble-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_standardmatch_ankle_ring-0.wav",
+      "sha256": "c611f6ee240c2c67f26a2f2f83a9c9400ebf1e66ba62432df021893186ed2ad2",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_standardmatch_ankle_ring-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_standardmatch_bright_dress-0.wav",
+      "sha256": "47611c50ec4b407029e0ab54e029279013a7f40c49d42d8ce35da87e42034d29",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_standardmatch_bright_dress-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_standardmatch_brush-0.wav",
+      "sha256": "0c2fe2783c86001e9a14ee61758e344b58d27aae283c246f94c0f3c330ba7870",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_standardmatch_brush-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_standardmatch_brush-1.wav",
+      "sha256": "a68721984932e570fd8892a858cf00ca10e679ae25ba21aefebbdd9a04f4569c",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_standardmatch_brush-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_standardmatch_bucket-0.wav",
+      "sha256": "55c954a4206103226f877f8cf786c54d1952744954e09433cb44b2cefb113109",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_standardmatch_bucket-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_standardmatch_candied_nuts-0.wav",
+      "sha256": "733b7ff025ac4bcda0cc52aeeca47b878138d96683858838e2662b27ca683958",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_standardmatch_candied_nuts-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_standardmatch_cloth-0.wav",
+      "sha256": "7e734c33aa8a5434a9576c9d917bd27f1a387743b77498f20ae249f5b4fca947",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_standardmatch_cloth-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_standardmatch_colored_brush-0.wav",
+      "sha256": "afef603c5babdca012a8e86568819ea232dd42f327da4bc674fd9a86629f96cf",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_standardmatch_colored_brush-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_standardmatch_dirty_brush-0.wav",
+      "sha256": "c07fccd7bd505073257502d71fc7be58e7178361cc11db6a169c4bd529d0a415",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_standardmatch_dirty_brush-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_standardmatch_flower-0.wav",
+      "sha256": "055982c852087c1cab65f5ae7816843e3cf7fd512a95220bb56a68aab4ded542",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_standardmatch_flower-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_standardmatch_ladder-0.wav",
+      "sha256": "f42ba9e4e5cb1a33ec5ac614ce5bac1ef60475695f35d1a40007841f357b308f",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_standardmatch_ladder-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_uniquematch_ankle_ring_bright_dress-0.wav",
+      "sha256": "7a3f231ae2fd6356b8f6b9a7ed141975ed35551ade21be7d654ceef9d335f825",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_uniquematch_ankle_ring_bright_dress-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_uniquematch_ankle_ring_bright_dress-1.wav",
+      "sha256": "a460040178c977a55eb660ad8218d2413917e53229c0bdf92d61a789de6aa939",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_uniquematch_ankle_ring_bright_dress-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_uniquematch_bucket_cloth-0.wav",
+      "sha256": "d8b6328cdeec74296be1fc03ddf3af7479ad8767366c9f5612452eb4ffd45908",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_uniquematch_bucket_cloth-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_uniquematch_bucket_flower-0.wav",
+      "sha256": "717ef05eed00179e78a8c0b22ec59e6ffa10a0d61c2930d61cffcf77a1531107",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_uniquematch_bucket_flower-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_inventory_uniquematch_bucket_ladder-0.wav",
+      "sha256": "cb13a1e5933492ac25c382879218dbb76c23c565b4d6a5f7e1bdc96163e2f6f8",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_inventory_uniquematch_bucket_ladder-0.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_veranda_cutscene_start-1.wav",
+      "sha256": "d776e01e779de5906ba0159f279b8902c76b5373145472abb66419cefed28463",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-1.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_veranda_cutscene_start-10.wav",
+      "sha256": "a2a6e14c7ac9684bc58b82cafe3c533723a0e4a4e69c74cabdcca93800469629",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-10.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_veranda_cutscene_start-11.wav",
+      "sha256": "4af9e73ccf3fd708a1b4db49540b896c07060ab3ed712564c5255cf5aa58aff6",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-11.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_veranda_cutscene_start-12.wav",
+      "sha256": "265db0dda34320d01b861048888e58a94c964fbe6fc34a7844abda2c58183ad0",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-12.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_veranda_cutscene_start-2.wav",
+      "sha256": "814be0ae4a42a8116f38a2e3fa4e4ff633918739edb2117f3bb114a105c04d27",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-2.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_veranda_cutscene_start-3.wav",
+      "sha256": "a229d12e2e91942d96b73f7b4d6af2f65aebc3f43deb55dc1dc484cc05416e1b",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-3.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_veranda_cutscene_start-5.wav",
+      "sha256": "716b0d3c00ecded7238e73eadde87f5e34f9925176db14b31ff28ac00ba874c1",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-5.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_veranda_cutscene_start-8.wav",
+      "sha256": "8dfd749e1b708b6a106008a2dbe58aac42a1270f1121fa160a5739548e8826fc",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-8.wav"
+    },
+    {
+      "file": "KitorPrologueVoice\\dialogue_prologue_veranda_cutscene_start-9.wav",
+      "sha256": "411cf07439c61e52456d65245444ada2ab31605cd772df83a410880b7b7fef8b",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/KitorPrologueVoice/dialogue_prologue_veranda_cutscene_start-9.wav"
+    },
+    {
+      "file": "LittleMyBroom.wav",
+      "sha256": "a0bdfdd9bdac62362b10164eb3aefbda078b2ef992390648d151d47ad3d5382f",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/LittleMyBroom.wav"
+    },
+    {
+      "file": "LittleMyWitch.wav",
+      "sha256": "3d5ae094a1f8e4c70d0b6332c7ee62b2f3c013bfc29c983d043d58a80b0ab565",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/LittleMyWitch.wav"
+    },
+    {
+      "file": "MoominLetters.wav",
+      "sha256": "f18302ce4aacac57fa2d6b1d810dadb03b69bfbae8dd09c196f89aa2030f61ea",
+      "url": "https://assets.kitor.click/dubbing/moomin-midsummer-madness/he/steam-26887812/MoominLetters.wav"
+    }
+  ]
+}
