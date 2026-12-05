@@ -1,4 +1,5 @@
 ---
+
 name: hebrew-game-localization
 description: Translate or revise a video game's text into Hebrew, build a speaker and mood glossary, and verify the localization in the game's renderer. Use for Hebrew game patches, dialogue editing, and RTL or missing-glyph issues.
 ---
@@ -33,11 +34,15 @@ Give each recurring speaker a short voice note grounded in their lines. Record h
 
 Keep editable Hebrew in logical reading order, keyed to the original ID and source. Use recurring names, clue wording and UI labels consistently. For each model-assisted pass, record the model ID, reasoning effort if available, and which entries it drafted or reviewed. Review puzzle instructions, dialogue with gendered verbs, idioms, threats and recurring motifs in context. Check each entry's placeholders, rich text, sprite references, numbers and intentional line breaks against the source. Apply exceptions deliberately when natural Hebrew changes a written-out number or punctuation.
 
-## Automatic nikud and proper names
+## Write niqqud directly and maintain proper names
 
-Treat automatic nikud as a draft, especially for character names, surnames and places. Maintain a persistent pronunciation dictionary alongside the translation, keyed to the English source and canonical Hebrew spelling. Prefer the game's spoken English or explicit pronunciation evidence; label readings inferred from spelling and leave ambiguous or invented names pending audio review rather than claiming they are verified.
+By default, write the initial Hebrew translation with full niqqud in the editable, logical-order master, including dialogue and UI, unless the user requests unpointed text. Do not defer it solely to a generated display asset or preview. Preserve the untouched original-language source alongside it. Review the pointing in context as part of translation, and check both source coverage and combining-mark placement in the game's renderer before reporting completion.
 
-Apply reviewed overrides after automatic vowelization and in the asset build path so regeneration cannot erase them. Update the pointed translation files themselves. Cover dialogue, menus, UI and manuscript text, including attached Hebrew prefixes and names split across rich-text positioning tags. Require source context when a name's Hebrew spelling is also an ordinary word. For a nikud-only edit, preserve consonants, stable IDs, punctuation, controls and markup; verify that applying overrides again makes no further changes. Track source edits separately from rebuilt packages and renderer verification.
+Write the niqqud yourself while translating each entry. Do not use automatic vowelizers, niqqud models, APIs, generators, or dictionary-based scripts to add or infer marks unless the user explicitly authorizes that method. File editing, validation, and rendering tools are allowed; they must preserve authored niqqud rather than generate it. Do not substitute an unpointed draft followed by automatic pointing for a directly pointed translation.
+
+Maintain a persistent pronunciation dictionary alongside the translation, keyed to the English source and canonical Hebrew spelling. Prefer the game's spoken English or explicit pronunciation evidence; label readings inferred from spelling and leave ambiguous or invented names pending audio review rather than claiming they are verified. Treat any inherited automatically pointed text as needing contextual editorial review, especially names, grammatical gender, and ambiguous words.
+
+Write reviewed name corrections into the pointed translation files themselves and preserve them in the asset build path. Cover dialogue, menus, UI and manuscript text, including attached Hebrew prefixes and names split across rich-text positioning tags. Require source context when a name's Hebrew spelling is also an ordinary word. For a niqqud-only edit, preserve consonants, stable IDs, punctuation, controls and markup. Track source edits separately from rebuilt packages and renderer verification.
 
 For Jenny LeClue, use `patches-workspace/jenny-leclue/he/nikud/names.json` and `names.py`; the generated text lives in `pointed.json` and `manuscript.json`. Both `vowelize.py` and `build_assets.py` apply the overrides. Keep unresolved pronunciations recorded with the dictionary and localization provenance.
 
