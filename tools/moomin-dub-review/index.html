@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בדיקת דיבוב · מומינים</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #141b1b; color: #f3f0e6; }
+  * { box-sizing: border-box; }
+  body { max-width: 1050px; margin: auto; padding: 32px 20px; }
+  h1 { margin: 0 0 22px; font-size: clamp(26px, 5vw, 44px); }
+  h2 { margin: 0 0 8px; }
+  p { line-height: 1.6; }
+  small, #status, #original { color: #c2cec8; }
+  button, select, input, .picker { font: inherit; color: inherit; border: 1px solid #52615b; border-radius: 8px; background: #202c29; padding: 9px 12px; }
+  button:not(:disabled), select, .picker { cursor: pointer; }
+  button:disabled { opacity: .45; }
+  .picker { display: inline-block; background: #d3e6ac; color: #1b291c; font-weight: 700; }
+  .picker input { width: 1px; height: 1px; position: absolute; opacity: 0; }
+  .picker:focus-within { outline: 2px solid white; outline-offset: 3px; }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin: 18px 0 10px; }
+  #query { flex: 1; min-width: 180px; }
+  .review { display: grid; grid-template-columns: minmax(240px, 1fr) minmax(0, 1.4fr); gap: 16px; align-items: start; }
+  #clips { max-height: 62vh; overflow: auto; display: grid; gap: 5px; }
+  .clip { display: grid; gap: 5px; text-align: start; width: 100%; overflow-wrap: anywhere; }
+  .clip[aria-current="true"] { border-color: #d3e6ac; background: #344435; }
+  .player { border: 1px solid #52615b; background: #202c29; border-radius: 14px; padding: 20px; }
+  #filename { overflow-wrap: anywhere; text-align: right; }
+  audio { width: 100%; margin: 12px 0; }
+  .controls { display: flex; gap: 8px; flex-wrap: wrap; }
+  #translation { font-size: 1.35rem; white-space: pre-wrap; text-align: start; margin-top: 16px; width: 100%; }
+  #original { text-align: right; white-space: pre-wrap; }
+  @media (max-width: 650px) { .review { grid-template-columns: 1fr; } #clips { max-height: 35vh; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>בדיקת דיבוב · מומינים</h1>
+  <button id="generated">הדיבוב שנוצר</button>
+  <label class="picker">בחירת תיקייה מקומית<input id="folder" type="file" webkitdirectory multiple></label>
+  <p id="status" role="status"></p>
+</header>
+<div class="filters">
+  <input id="query" type="search" placeholder="חיפוש לפי שורה, סצנה או קובץ" aria-label="חיפוש">
+  <select id="speaker" aria-label="דמות"><option value="">כל הדמויות</option></select>
+  <select id="mapping" aria-label="שיוך לקטלוג">
+    <option value="">כל ההקלטות</option><option value="linked">משויכות לשורה</option><option value="unlinked">ללא שיוך לשורה</option>
+  </select>
+</div>
+<div class="review">
+  <div id="clips" aria-label="הקלטות"></div>
+  <section class="player" aria-label="נגן דיבוב">
+    <h2 id="title">בחרו הקלטה</h2>
+    <small id="filename" dir="auto"></small>
+    <audio id="audio" controls preload="metadata"></audio>
+    <div class="controls">
+      <button id="previous" disabled>הקודמת</button>
+      <button id="next" disabled>הבאה</button>
+      <select id="speed" aria-label="מהירות השמעה"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option></select>
+      <label><input id="continuous" type="checkbox"> השמעה רציפה</label>
+    </div>
+    <button id="translation" lang="he" title="לחצו להשמעה חוזרת" hidden></button>
+    <p id="original" lang="en" dir="ltr"></p>
+    <p id="feedback" role="status"></p>
+  </section>
+</div>
+<!-- REVIEW_SCRIPTS -->
+</body>
+</html>
