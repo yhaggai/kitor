@@ -49,7 +49,7 @@ function renderList() {
     button.setAttribute("aria-current", String(clip === selected));
     const title = document.createElement("span");
     title.dir = "auto";
-    title.textContent = clip.row ? plainText(clip.row.he_unpointed) : clip.name;
+    title.textContent = clip.row ? plainText(clip.row.he_pointed || clip.row.he_unpointed) : clip.name;
     const detail = document.createElement("small");
     detail.dir = "auto";
     detail.textContent = clip.row ? `${clip.row.speaker} · ${clip.name}` : clip.path;
@@ -79,7 +79,7 @@ function selectClip(clip, play = false) {
   selected = clip;
   get("title").textContent = clip?.row?.speaker || (clip ? "הקלטה" : "בחרו הקלטה");
   get("filename").textContent = clip?.path ?? "";
-  get("translation").textContent = plainText(clip?.row?.he_pointed ?? "");
+  get("translation").textContent = plainText(clip?.row?.he_pointed || clip?.row?.he_unpointed || "");
   get("translation").hidden = !clip?.row;
   get("original").textContent = plainText(clip?.row?.en ?? "");
   get("feedback").textContent = "";
@@ -98,7 +98,7 @@ function loadClips(entries) {
   clips = entries.map(({ file, path, url }) => {
     const name = path.split(/[\\/]/).pop();
     const row = index.get(clipKey(name));
-    const search = normalize([path, row?.scene, row?.speaker, row?.he_unpointed, row?.en].join(" "));
+    const search = normalize([path, row?.scene, row?.speaker, row?.he_unpointed, row?.he_pointed, row?.en].join(" "));
     return { file, name, path, url, row, search };
   }).sort((first, second) => collator.compare(first.path, second.path));
   const speakers = [...new Set(clips.map((clip) => clip.row?.speaker).filter(Boolean))].sort();
