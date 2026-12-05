@@ -83,7 +83,8 @@ def build():
             for column, pixel in enumerate(pixels):
                 if pixel == "1":
                     x = 50 + column * 100
-                    y = (4 - row) * 100
+                    # Lamed ascends above the body; its sixth row is not a descender.
+                    y = (4 - row) * 100 + (100 if name == "uni05DC" else 0)
                     rectangle(pen, x, y, 100)
         glyphs[name] = pen.glyph()
         metrics[name] = (350 if name == "space" else 650, min(
@@ -113,14 +114,25 @@ def build():
         name = cmap[code]
         glyphs[name].recalcBounds(None)
         center = (glyphs[name].xMin + glyphs[name].xMax) // 2
-        below = min(-130, glyphs[name].yMin - 130)
+        # Qof's descending left stroke must not lower the vowel under its body.
+        below = -170 if code == 0x05E7 else min(-170, glyphs[name].yMin - 170)
+        below_x = 365 if code == 0x05E7 else center
+        inside_x, inside_y = (150, 210) if code in (0x05D5, 0x05D6) else (250, 110) if code == 0x05E9 else (435, 210) if code in (0x05D0, 0x05E6) else (center, 210)
+        above = 650 if code == 0x05DC else 550
         bases.append(
-            f"pos base {name} <anchor {center} {below}> mark @below "
-            f"<anchor 85 550> mark @topLeft "
-            f"<anchor 515 550> mark @topRight "
-            f"<anchor {center} 550> mark @topCenter "
-            f"<anchor {center} 210> mark @inside;"
+            f"pos base {name} <anchor {below_x} {below}> mark @below "
+            f"<anchor 85 {above}> mark @topLeft "
+            f"<anchor 515 {above}> mark @topRight "
+            f"<anchor {center} {above}> mark @topCenter "
+            f"<anchor {inside_x} {inside_y}> mark @inside;"
         )
+    # Hebrew maqaf is a visible punctuation glyph, not an absent fallback box.
+    pen = TTGlyphPen(None)
+    for x in (50, 150, 250):
+        rectangle(pen, x, 400, 100)
+    glyphs["uni05BE"] = pen.glyph()
+    metrics["uni05BE"] = (450, 50)
+    cmap[0x05BE] = "uni05BE"
     cmap[32] = "space"
     font = FontBuilder(1000, isTTF=True)
     font.setupGlyphOrder(list(glyphs))
