@@ -1,0 +1,254 @@
+{
+  "status": "Draft; verify identities and pronunciations in-game before release.",
+  "characters": [
+    {
+      "english": "Claire",
+      "hebrew": "קְלֵייר",
+      "gender": "feminine",
+      "pronouns": "הִיא / אַתְּ",
+      "voice": "Casual, hesitant and anxious in the opening; short replies, then warmer curiosity. Do not disclose the reason for the phone call early.",
+      "evidence": "Player throughout opening scenes; KidStart names Claire; AuntRunOffStart and AuntChat establish family relationship and mood.",
+      "pronunciation": "Inferred from English spelling; not audio-verified."
+    },
+    {
+      "english": "Aunt May",
+      "hebrew": "דּוֹדָה מֵיי",
+      "gender": "feminine",
+      "pronouns": "הִיא / אַתְּ",
+      "voice": "Warm, enthusiastic about hiking, reassuring about the unnamed worry.",
+      "evidence": "AuntRunOffStart explicitly says Aunt May; FoxStart explicitly calls the aunt she.",
+      "pronunciation": "Inferred from English spelling; not audio-verified."
+    },
+    {
+      "english": "Original",
+      "hebrew": null,
+      "gender": "unresolved",
+      "voice": "Not a character name. Resolve per StoryNode and exchange.",
+      "evidence": "The table reuses this label for signs, maps, NPCs and some first-person text."
+    },
+    {
+      "english": "Kid",
+      "hebrew": null,
+      "gender": "unresolved",
+      "voice": "Earnest tutorial advice escalates to exasperated shouting when Claire keeps asking.",
+      "evidence": "KidStart."
+    },
+    {
+      "english": "OtherKid",
+      "hebrew": "גֶ'ן",
+      "gender": "feminine",
+      "voice": "Comically ruthless small business owner. Preserve the shells/business wordplay.",
+      "evidence": "AuntNecklace: delivery is from Jen; May calls her a sweet girl.",
+      "aliases": ["Jen"],
+      "pronouns": "הִיא / אַתְּ",
+      "pronunciation": "Inferred from spelling; not audio-verified."
+    },
+    {
+      "english": "ToughBird",
+      "hebrew": null,
+      "gender": "masculine, provisional",
+      "voice": "Blunt reseller; do not reveal tuition motivations before their source scene.",
+      "evidence": "BuyFeatherStart mentions a boy buying the stock; identity link to ToughBird still requires scene verification."
+    },
+    {
+      "english": "Fox / IceHiker",
+      "hebrew": null,
+      "gender": "unresolved",
+      "voice": "Enthusiastic amateur photographer, disappointed at the collapsed bridge.",
+      "evidence": "FoxStart and IceHikerStart; recurring identity to verify in-game."
+    },
+    {
+      "english": "Hiker",
+      "hebrew": null,
+      "gender": "unresolved",
+      "voice": "Exuberant about the view and exercise, wistful about living in the park.",
+      "evidence": "HikingUp, HikingDown, AtTopOfHike."
+    },
+    {
+      "english": "Jim",
+      "hebrew": "גִ'ים",
+      "gender": "masculine",
+      "evidence": "LowerHikerStart: he bought a metal detector.",
+      "pronunciation": "Inferred from spelling."
+    },
+    {
+      "english": "Deborah",
+      "hebrew": "דֶּבּוֹרָה",
+      "gender": "feminine",
+      "evidence": "LowerHikerStart explicitly says she.",
+      "pronunciation": "Provisional spelling-based reading; not verified."
+    },
+    {
+      "english": "Avery",
+      "hebrew": "אֵיְבֶרִי",
+      "gender": "unresolved",
+      "evidence": "AveryIntroduction names Avery; InspectMedalStart uses they/their. Prefer naturally unmarked Hebrew.",
+      "pronunciation": "Provisional spelling-based reading; not verified.",
+      "pronouns": "they in InspectMedalStart",
+      "voice": "Exuberant parkour enthusiast; disappointment about marathon registration gives way to friendly competition."
+    },
+    {
+      "english": "Sue",
+      "hebrew": "סוּ",
+      "gender": "feminine",
+      "aliases": ["RaceRabbit"],
+      "evidence": "RaceTurtleStart uses she; headband quest names Sue.",
+      "voice": "Nervous about race and lucky headband; relieved and excited after receiving Taylor’s.",
+      "pronunciation": "Names inferred from spelling; not audio-verified."
+    },
+    {
+      "english": "Taylor",
+      "hebrew": "טֵייְלוֹר",
+      "gender": "unresolved; source uses they",
+      "aliases": ["RaceTurtle"],
+      "evidence": "GiveRabbitHeadband explicitly uses they and names Taylor.",
+      "voice": "Relaxed regional champion; generous, reassuring and uninterested in superstition.",
+      "pronunciation": "Names inferred from spelling; not audio-verified."
+    },
+    {
+      "english": "Tim",
+      "hebrew": "טִים",
+      "gender": "masculine",
+      "aliases": ["ClimbSquirrel", "TimScared", "SitSquirrel"],
+      "evidence": "RhinoTalk calls Tim he.",
+      "voice": "Boastful, loud climbing slogans; panic on the cliff; playful recovery afterward.",
+      "pronunciation": "Names inferred from spelling; not audio-verified."
+    },
+    {
+      "english": "Rhino",
+      "hebrew": null,
+      "gender": "unresolved",
+      "aliases": ["SitRhino"],
+      "evidence": "No explicit pronoun found in reviewed exchanges.",
+      "voice": "Patient climbing mentor; calm reassurance during Tim’s panic.",
+      "pronunciation": "Not applicable."
+    },
+    {
+      "english": "Artist",
+      "hebrew": null,
+      "gender": "masculine",
+      "aliases": ["Artist1Start through Artist7Start"],
+      "evidence": "VisitorCenterStart refers to his art.",
+      "voice": "Anxious perfectionist seeking prestigious approval; gradually accepts his own work.",
+      "pronunciation": "Not applicable."
+    },
+    {
+      "english": "Ranger Jon",
+      "hebrew": "ג'וֹן",
+      "gender": "masculine",
+      "aliases": [],
+      "evidence": "Artist6Start refers to Jon as he.",
+      "voice": "Friendly park ranger and encouraging friend of the artist.",
+      "pronunciation": "Names inferred from spelling; not audio-verified."
+    },
+    {
+      "english": "Julie",
+      "hebrew": "ג'וּלִי",
+      "gender": "feminine",
+      "aliases": ["RefereeKid"],
+      "evidence": "Beachstickball introduction identifies Julie and uses she.",
+      "voice": "Enthusiastic referee; emphatic about counting rules.",
+      "pronunciation": "Names inferred from spelling; not audio-verified."
+    },
+    {
+      "english": "Bill",
+      "hebrew": "בִּיל",
+      "gender": "masculine",
+      "aliases": ["FishingTutorialStart"],
+      "evidence": "FishBuyerStart and AuntDynamic explicitly refer to Bill as he.",
+      "voice": "Patient, spare fishing advice; comfortable silence and gentle humour.",
+      "pronunciation": "Names inferred from spelling; not audio-verified."
+    },
+    {
+      "english": "Charlie",
+      "hebrew": "צַ'רְלִי",
+      "gender": "masculine",
+      "aliases": ["PolarBear", "SitBear"],
+      "evidence": "IceRhinoStart refers to Charlie as he.",
+      "voice": "Practical safety advice; shy about his unfinished short story.",
+      "pronunciation": "Names inferred from spelling; not audio-verified."
+    },
+    {
+      "english": "Mom",
+      "hebrew": "אִמָּא",
+      "gender": "feminine",
+      "aliases": ["CutsceneCellphone"],
+      "evidence": "Cellphone3 and Cellphone4 identify Claire’s mother.",
+      "voice": "Reassuring about surgery, then loving and encouraging. Preserve the late reveal.",
+      "pronunciation": "Names inferred from spelling; not audio-verified."
+    },
+    {
+      "english": "Ian Artsworth",
+      "hebrew": "אִיאַן אַרְטְסְווֹרְת'",
+      "gender": "masculine",
+      "aliases": [],
+      "evidence": "Artist4Start uses he; name is mentioned rather than voiced.",
+      "voice": "Famous contemporary artist described through the painter’s anxieties.",
+      "pronunciation": "Names inferred from spelling; not audio-verified."
+    },
+    {
+      "english": "FishBuyer",
+      "hebrew": null,
+      "gender": "masculine, provisional",
+      "aliases": ["DuckFixedBoatStart"],
+      "evidence": "Context establishes boat worker and fish buyer; grammatical gender remains provisional.",
+      "voice": "Folksy collector; increasingly astonished by rare catches, confident about repairs.",
+      "pronunciation": "Not applicable."
+    },
+    {
+      "english": "KidDeer",
+      "hebrew": null,
+      "gender": "masculine, provisional",
+      "aliases": ["DeerKidBoat"],
+      "evidence": "DadDeer is explicitly dad; child gender not established by reviewed pronouns.",
+      "voice": "Dramatic boredom, reckless enthusiasm, panic and gratitude.",
+      "pronunciation": "Not applicable."
+    },
+    {
+      "english": "DadDeer",
+      "hebrew": null,
+      "gender": "masculine",
+      "aliases": [],
+      "evidence": "Child calls him dad.",
+      "voice": "Patient boat rental owner; becomes an enthusiastic fantasy-book fan.",
+      "pronunciation": "Not applicable."
+    }
+  ],
+  "terms": {
+    "A Short Hike": "טִיּוּל קָצָר",
+    "Hawk Peak": "פִּסְגַּת הַנֵּץ",
+    "White Coast Trail / White Beach Trail": "שְׁבִיל הַחוֹף הַלָּבָן",
+    "Rangers Cabin": "בִּקְתַּת הַפַּקָּחִים",
+    "Visitor Center": "מֶרְכַּז הַמְבַקְּרִים",
+    "Sid Beach": "חוֹף סִיד",
+    "Shirley's Point": "כֵּף שִׁירְלִי",
+    "Blackwood Trail": "שְׁבִיל הַיַּעַר הַשָּׁחוֹר",
+    "Good Creek Path": "נְתִיב הַנַּחַל הַטּוֹב",
+    "Royal Ridge": "הָרֶכֶס הַמַּלְכוּתִי",
+    "Harbord Ridge": "רֶכֶס הַרְבּוֹרְד",
+    "Meteor Lake": "אֲגַם הַמֵּטֵאוֹר",
+    "Outlook Point": "הַמִּצְפֶּה",
+    "golden feather": "נוֹצַת זָהָב",
+    "silver feather": "נוֹצַת כֶּסֶף",
+    "inventory": "תִּיק",
+    "Beachstickball": "כַּדּוּר־מַקֵּל־חוֹף",
+    "toast": "טוֹסְט",
+    "Pat’s Point": "כֵּף פַּט",
+    "Orange Islands": "הָאִיִּים הַכְּתֻמִּים",
+    "The Bolder Boulders": "הַסְּלָעִים הַנּוֹעָזִים",
+    "climb climb all the time": "לְטַפֵּס וּלְטַפֵּס בְּלִי לְהִתְבַּאֵס"
+  },
+  "review_notes": [
+    "Names and transliterated places are draft pronunciations, not audio-verified overrides.",
+    "Source line:0acd94 is labeled Player but asks Claire about her call. AuntChat also labels several likely NPC lines as Player. Preserve the original metadata and resolve via conversation context; verify in-game.",
+    "White Coast / White Beach are treated as the same route in the draft; verify signs and AuntIntroEnd in-game.",
+    "Fish title adjectives require gender agreement; the title format alone does not solve species-specific agreement.",
+    "Credits retain original Latin personal and organization names to avoid inventing unverified pronunciations.",
+    "All 3918 source IDs covered, including control values, punctuation-only entries and Latin credits. Coverage does not prove in-game rendering.",
+    "Source Node102 contains a developer tutorial placeholder; it was translated literally and not presented as finished dialogue.",
+    "Avery, Taylor and unidentified NPCs use neutral constructions where practical; provisional gender choices remain listed for scene review.",
+    "The fish species names are a translation draft; taxonomic and composed size/rarity-label review remains part of renderer QA.",
+    "Source unclosed color tags in RhinoTut are preserved deliberately."
+  ],
+  "niqqud_policy": "Authored directly with each translation. No automatic niqqud generation. Build tooling preserves authored marks."
+}
