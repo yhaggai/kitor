@@ -81,6 +81,8 @@ function selectClip(clip, play = false) {
   get("filename").textContent = clip?.path ?? "";
   get("translation").textContent = plainText(clip?.row?.he_pointed || clip?.row?.he_unpointed || "");
   get("translation").hidden = !clip?.row;
+  get("copy-translation").hidden = !get("translation").textContent;
+  get("copy-status").textContent = "";
   get("original").textContent = plainText(clip?.row?.en ?? "");
   get("feedback").textContent = "";
   renderList();
@@ -126,6 +128,15 @@ function loadGenerated() {
 get("generated").addEventListener("click", loadGenerated);
 get("translation").addEventListener("click", () => {
   if (selected) selectClip(selected, true);
+});
+get("copy-translation").addEventListener("click", async () => {
+  const clip = selected;
+  try {
+    await navigator.clipboard.writeText(get("translation").textContent);
+    if (selected === clip) get("copy-status").textContent = "הטקסט הועתק.";
+  } catch {
+    if (selected === clip) get("copy-status").textContent = "לא ניתן להעתיק ללוח.";
+  }
 });
 for (const control of controls) control.addEventListener("input", renderList);
 get("speed").addEventListener("change", (event) => {
