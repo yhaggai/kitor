@@ -25,6 +25,14 @@ Credentials are stored in Infisical, project `603f030a-87bd-4525-9656-3be1f1e7d8
 
 Run authentication and trigger tests with `node --test tools/game-build-monitor/manual-check.test.mjs`; the comparison workflow runs this command before accessing credentials.
 
+## Patch file comparison metadata
+
+A patch directory can provide a `build-monitor.json` beside `patch.json`. Its `version` must match the source patch plan version. Each entry in `stores` applies to that store across the plan's supported platforms. The installer package manifest stays separate.
+
+- `root` gives the Steam depot path relative to its root, with a trailing slash.
+- `created` lists patch destinations verified absent in that store's baseline. The monitor checks whether the newer build adds any of these paths.
+- `originals` replaces the list inferred from original hashes when the patch depends on different store files. Use `all_destinations_created` when every destination in the selected patch plan is absent from the baseline.
+
 ## Automatic patch update issues
 
 Both daily and manual Steam comparison runs report confirmed changed patch inputs from Steam and GOG to repository issues. A new build alone, an unchanged comparison, or an unavailable manifest does not create an issue. Each issue lists the patch, supported and current builds, and changed paths. Comparison identities deduplicate repeated checks; open issues are updated if the report changes. Closed issues are acknowledged and are not reopened or recreated for the same comparison. New comparisons can create new issues. Reporting uses the workflow’s built-in GitHub token with job-scoped Issues write access; no new external credential is needed.
