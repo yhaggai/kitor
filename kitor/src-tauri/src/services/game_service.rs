@@ -43,6 +43,8 @@ pub struct GameWithPatches {
     pub added_date: String,
     pub last_played: Option<String>,
     pub requires_scummvm: bool,
+    pub platforms: Option<registry_service::Platforms>,
+    pub supports_current_platform: bool,
     pub is_patched: bool,
     pub health: Option<super::game_refresh_service::GameHealth>,
     pub has_available_patch: bool,
@@ -280,12 +282,18 @@ pub async fn get_games_with_patches(
     db: &DatabaseConnection,
     app_data_dir: PathBuf,
 ) -> Result<Vec<GameWithPatches>, String> {
+    #[cfg(debug_assertions)]
+    let started = std::time::Instant::now();
+    #[cfg(debug_assertions)]
+    eprintln!("[library] reading installed games");
     // Get all games from DB
     let games = Game::find()
         .all(db)
         .await
         .map_err(|e| format!("Failed to fetch games: {}", e))?;
     
+    #[cfg(debug_assertions)]
+    eprintln!("[library] loading registry after {:?}", started.elapsed());
     // Load registry
     let registry = registry_service::load_registry()?;
 
@@ -293,13 +301,19 @@ pub async fn get_games_with_patches(
     let mut games_with_patches = Vec::new();
     
     for game in games {
+        #[cfg(debug_assertions)]
+        eprintln!(
+            "[library] checking {} after {:?}",
+            game.scummvm_id,
+            started.elapsed()
+        );
         // Find game definition in registry
         let game_def = registry.games.iter()
             .find(|g| g.scummvm_id == game.scummvm_id);
         
         // Get installed patches for this game
         let behavior = game_def.map(|def| def.behavior.clone()).unwrap_or_default();
-        let state = super::patch_state::resolve(db, &game, &app_data_dir, &behavior).await?;
+        let state = super::patch_state::resolve(db, &game, &app_data_dir, &behavior, true).await?;
         let patched = state.is_patched();
         let installed = state.recorded;
         
@@ -365,6 +379,8 @@ pub async fn get_games_with_patches(
             added_date: game.added_date.format(time::macros::format_description!("[year]-[month]-[day] [hour]:[minute]:[second]")).expect("valid timestamp"),
             last_played: game.last_played.map(|d| d.format(time::macros::format_description!("[year]-[month]-[day] [hour]:[minute]:[second]")).expect("valid timestamp")),
             requires_scummvm,
+            platforms: game_def.and_then(|def| def.platforms.clone()),
+            supports_current_platform: game_def.is_none_or(|def| def.supports_current_platform()),
             is_patched: patched,
             health: state.manual_health,
             has_available_patch,
@@ -373,6 +389,8 @@ pub async fn get_games_with_patches(
         });
     }
     
+    #[cfg(debug_assertions)]
+    eprintln!("[library] ready after {:?}", started.elapsed());
     Ok(games_with_patches)
 }
 

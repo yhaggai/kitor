@@ -30,6 +30,7 @@ pub struct PatchInfo {
     pub gog_installer_path: Option<String>,
     pub add_to_cart_url: Option<String>,
     pub platforms: Option<registry_service::Platforms>,
+    pub supports_current_platform: bool,
     #[serde(default)]
     pub tags: Vec<registry_service::Tag>,
     #[serde(default)]
@@ -70,7 +71,7 @@ pub async fn get_patches_for_game(
 
     let translation_beta = game_def.is_translation_beta();
     let installed = if game_def.patches.iter().any(|patch| !patch.match_files.is_empty()) {
-        reconcile_patches(db, &game, &game_def.behavior).await?
+        reconcile_patches(db, &game, &game_def.behavior, false).await?
     } else {
         Vec::new()
     };
@@ -102,6 +103,7 @@ pub async fn get_patches_for_game(
                 .and_then(|i| i.first().map(|inst| inst.path.clone())),
             add_to_cart_url: game_def.add_to_cart_url.clone(),
             platforms: game_def.platforms.clone(),
+            supports_current_platform: game_def.supports_current_platform(),
             tags: game_def.tags.clone(),
             translation_beta,
             added_on: game_def.added_on.clone(),
@@ -136,6 +138,7 @@ fn store_catalog_entry(game: &registry_service::GameDefinition) -> PatchInfo {
             .and_then(|installers| installers.first().map(|installer| installer.path.clone())),
         add_to_cart_url: game.add_to_cart_url.clone(),
         platforms: game.platforms.clone(),
+        supports_current_platform: game.supports_current_platform(),
         tags: game.tags.clone(),
         translation_beta: game.is_translation_beta(),
         added_on: game.added_on.clone(),
@@ -155,10 +158,6 @@ pub async fn get_all_patches(db: &DatabaseConnection) -> Result<Vec<PatchInfo>, 
     let mut all_patches = Vec::new();
 
     for game_def in registry.games {
-        if !game_def.supports_current_platform() {
-            continue;
-        }
-
         // Check if this game exists in user's library
         let _game_in_library = games.iter().find(|g| g.scummvm_id == game_def.scummvm_id);
 
@@ -196,6 +195,7 @@ pub async fn get_all_patches(db: &DatabaseConnection) -> Result<Vec<PatchInfo>, 
                     .and_then(|i| i.first().map(|inst| inst.path.clone())),
                 add_to_cart_url: game_def.add_to_cart_url.clone(),
                 platforms: game_def.platforms.clone(),
+                supports_current_platform: game_def.supports_current_platform(),
                 tags: game_def.tags.clone(),
                 translation_beta,
                 added_on: game_def.added_on.clone(),
@@ -284,7 +284,7 @@ pub async fn download_and_install_patch(
             }),
         );
         if check.build != check.installed_build {
-            for installed in reconcile_patches(db, &game, &game_def.behavior).await? {
+            for installed in reconcile_patches(db, &game, &game_def.behavior, false).await? {
                 if !super::steam_patch_update::can_restore_before_update(game_path, check) {
                     return Err("Steam is already changing game files. Finish the update in Steam, then retry the patch installation.".into());
                 }
@@ -310,7 +310,7 @@ pub async fn download_and_install_patch(
     let requires_confirmed_build = use_installed_steam_build || steam_check.as_ref()
         .is_some_and(|check| check.build != check.installed_build);
     let installed = if selected_by_files {
-        reconcile_patches(db, &game, &game_def.behavior).await?
+        reconcile_patches(db, &game, &game_def.behavior, false).await?
     } else {
         Vec::new()
     };
@@ -623,13 +623,14 @@ pub async fn get_installed_patches(
         .await?
         .ok_or("Game not found")?;
     let behavior = super::game_behavior::for_game(&game.scummvm_id)?;
-    reconcile_patches(db, &game, &behavior).await
+    reconcile_patches(db, &game, &behavior, false).await
 }
 
 pub(super) async fn reconcile_patches(
     db: &DatabaseConnection,
     game: &crate::models::game::Model,
     behavior: &super::game_behavior::GameBehavior,
+    use_cached_verification: bool,
 ) -> Result<Vec<installed_patch::Model>, String> {
     let game_id = game.id;
     // Removing a game preserves its patch and recovery records. A rescan gives
@@ -685,7 +686,12 @@ pub(super) async fn reconcile_patches(
             continue;
         }
         if status == "active" {
-            match patch_lifecycle::verify_installed(path, &target, &game.scummvm_id, &version) {
+            let verify = if use_cached_verification {
+                patch_lifecycle::verify_installed_cached
+            } else {
+                patch_lifecycle::verify_installed
+            };
+            match verify(path, &target, &game.scummvm_id, &version) {
                 Ok(problems) if problems.is_empty() => {}
                 result => {
                     if patch_lifecycle::matches_original_files(path, &target).unwrap_or(false) {

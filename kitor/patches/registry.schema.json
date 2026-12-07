@@ -914,6 +914,9 @@
                                     "additionalProperties": false
                                   }
                                 },
+                                "scummvm_detection_file": {
+                                  "type": ["string", "null"]
+                                },
                                 "preparation": {
                                   "type": "string",
                                   "enum": [
@@ -989,6 +992,9 @@
                                 "type": "null"
                               }
                             ]
+                          },
+                          "scummvm_detection_file": {
+                            "type": ["string", "null"]
                           },
                           "preparation": {
                             "anyOf": [
@@ -1104,6 +1110,9 @@
                                         "additionalProperties": false
                                       }
                                     },
+                                    "scummvm_detection_file": {
+                                      "type": ["string", "null"]
+                                    },
                                     "preparation": {
                                       "type": "string",
                                       "enum": [
@@ -1179,6 +1188,9 @@
                                     "type": "null"
                                   }
                                 ]
+                              },
+                              "scummvm_detection_file": {
+                                "type": ["string", "null"]
                               },
                               "preparation": {
                                 "anyOf": [
@@ -1297,6 +1309,9 @@
                                     "additionalProperties": false
                                   }
                                 },
+                                "scummvm_detection_file": {
+                                  "type": ["string", "null"]
+                                },
                                 "preparation": {
                                   "type": "string",
                                   "enum": [
@@ -1372,6 +1387,9 @@
                                 "type": "null"
                               }
                             ]
+                          },
+                          "scummvm_detection_file": {
+                            "type": ["string", "null"]
                           },
                           "preparation": {
                             "anyOf": [

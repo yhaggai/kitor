@@ -21,8 +21,9 @@ pub async fn resolve(
     game: &game::Model,
     app_data: &Path,
     behavior: &GameBehavior,
+    use_cached_verification: bool,
 ) -> Result<PatchState, String> {
-    let recorded = super::patch_service::reconcile_patches(db, game, behavior).await?;
+    let recorded = super::patch_service::reconcile_patches(db, game, behavior, use_cached_verification).await?;
     let manual_health = if recorded.is_empty() {
         super::game_refresh_service::inspect_manual(
             behavior,
