@@ -318,9 +318,9 @@ pub async fn get_games_with_patches(
         }).collect();
         
         // Get available patches from registry
-        let available_patches: Vec<AvailablePatchInfo> = if let Some(def) = game_def.filter(|def| {
-            def.platforms.as_ref().is_none_or(|p| if cfg!(target_os="windows") {p.windows} else if cfg!(target_os="macos") {p.osx} else {p.linux})
-        }) {
+        let available_patches: Vec<AvailablePatchInfo> = if let Some(def) =
+            game_def.filter(|def| def.supports_current_platform())
+        {
             let target = def.behavior.install_target(Path::new(&game.install_path))?;
             super::patch_service::patches_for_installation(def, &target, &installed)
                 .into_iter().map(|p| {

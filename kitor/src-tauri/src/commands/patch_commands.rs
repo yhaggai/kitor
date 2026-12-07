@@ -39,7 +39,9 @@ pub fn get_catalog_games_without_patches() -> Result<Vec<CatalogGame>, String> {
     Ok(registry_service::load_registry()?
         .games
         .into_iter()
-        .filter(|game| game.discover_without_patch && game.patches.is_empty())
+        .filter(|game| {
+            game.discover_without_patch && game.patches.is_empty() && game.supports_current_platform()
+        })
         .filter_map(|game| {
             Some(CatalogGame {
                 tags: game.tags,

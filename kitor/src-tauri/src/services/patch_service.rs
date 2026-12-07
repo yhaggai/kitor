@@ -155,6 +155,10 @@ pub async fn get_all_patches(db: &DatabaseConnection) -> Result<Vec<PatchInfo>, 
     let mut all_patches = Vec::new();
 
     for game_def in registry.games {
+        if !game_def.supports_current_platform() {
+            continue;
+        }
+
         // Check if this game exists in user's library
         let _game_in_library = games.iter().find(|g| g.scummvm_id == game_def.scummvm_id);
 
@@ -263,17 +267,8 @@ pub async fn download_and_install_patch(
         .find(|g| g.scummvm_id == scummvm_id)
         .ok_or("Game not found in registry")?;
 
-    if let Some(platforms) = &game_def.platforms {
-        let supported = if cfg!(target_os = "windows") {
-            platforms.windows
-        } else if cfg!(target_os = "macos") {
-            platforms.osx
-        } else {
-            platforms.linux
-        };
-        if !supported {
-            return Err("This patch does not support the current operating system".into());
-        }
+    if !game_def.supports_current_platform() {
+        return Err("This patch does not support the current operating system".into());
     }
 
     let steam_check = super::steam_patch_update::check(
