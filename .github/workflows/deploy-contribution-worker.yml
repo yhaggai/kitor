@@ -102,6 +102,8 @@ jobs:
           BOT_PRIVATE_KEY: ${{ vars.INFISICAL_PROJECT_SLUG == '' && secrets.BOT_PRIVATE_KEY || env.BOT_PRIVATE_KEY }}
           RESEND_API_KEY: ${{ vars.INFISICAL_PROJECT_SLUG == '' && secrets.RESEND_API_KEY || env.RESEND_API_KEY }}
           GITHUB_WEBHOOK_SECRET: ${{ vars.INFISICAL_PROJECT_SLUG == '' && secrets.CONTRIBUTION_WEBHOOK_SECRET || env.CONTRIBUTION_WEBHOOK_SECRET }}
+          GA_MEASUREMENT_ID: ${{ vars.INFISICAL_PROJECT_SLUG == '' && vars.GA_MEASUREMENT_ID || env.GA_MEASUREMENT_ID }}
+          GA_API_SECRET: ${{ vars.INFISICAL_PROJECT_SLUG == '' && secrets.GA_API_SECRET || env.GA_API_SECRET }}
         run: node scripts/deployment-secrets.mjs
       - name: Validate deployment bundle
         run: npx --no-install wrangler deploy --config wrangler.deploy.json --env "$DEPLOY_ENV" --dry-run --outdir .wrangler/ci-build

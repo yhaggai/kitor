@@ -1,5 +1,7 @@
 export interface Env {
   DB: D1Database;
+  GA_MEASUREMENT_ID?: string;
+  GA_API_SECRET?: string;
   PUBLIC_URL: string;
   GOOGLE_CLIENT_ID?: string;
   GOOGLE_CLIENT_SECRET?: string;

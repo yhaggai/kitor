@@ -12,6 +12,7 @@ import {
   XCircle,
 } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
+import AnalyticsSettings from "@/components/AnalyticsSettings";
 import AppUpdateCard from "@/components/AppUpdateCard";
 import GogAuthCard from "@/components/GogAuthCard";
 import ManageBackups from "@/components/ManageBackups";
@@ -208,6 +209,7 @@ export default function Settings() {
         </CardContent>
       </Card>
 
+      <AnalyticsSettings />
       <AppUpdateCard />
       <GogAuthCard />
       <SteamAuthCard />
