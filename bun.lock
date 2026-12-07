@@ -1,5 +1,6 @@
 {
   "lockfileVersion": 1,
+  "configVersion": 0,
   "workspaces": {
     "": {
       "name": "kitor-root",
@@ -11,7 +12,7 @@
     },
     "kitor": {
       "name": "kitor",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "dependencies": {
         "@kitor/registry": "workspace:*",
         "@kitor/ui": "workspace:*",
@@ -48,6 +49,7 @@
         "@types/react-dom": "^19.1.6",
         "@vitejs/plugin-react": "^4.6.0",
         "autoprefixer": "^10.4.23",
+        "compress-utils": "0.12.4",
         "postcss": "^8.5.23",
         "tailwindcss": "^4.3.5",
         "typescript": "~5.8.3",
@@ -682,6 +684,8 @@
     "color-name": ["color-name@1.1.4", "", {}, "sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA=="],
 
     "comma-separated-tokens": ["comma-separated-tokens@2.0.3", "", {}, "sha512-Fu4hJdvzeylCfQPp9SGWidpzrMs7tTrlu6Vb8XGaRGck8QSNZJJp538Wrb60Lax4fPwR64ViY468OIUTbRlGZg=="],
+
+    "compress-utils": ["compress-utils@0.12.4", "", {}, "sha512-IkMhrc8MuboxLwJemroKvOkvHeW8FW7Q7msxWV9+56Eg+QL6GtW3Co7uyrkfx3u5KDAnQT7HOhFW2vvvuuUxPA=="],
 
     "convert-source-map": ["convert-source-map@2.0.0", "", {}, "sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg=="],
 

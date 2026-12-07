@@ -40,9 +40,9 @@ differ only by vowel marks.
 From the repository root:
 
 ```sh
-python3 kitor/tools/build_patch_packages.py --check --platform osx patches-workspace/owlboy/he/patch.osx.candidate.json
-python3 kitor/tools/build_patch_packages.py --platform osx --output dist/patches patches-workspace/owlboy/he/patch.osx.candidate.json
-python3 kitor/tools/build_patch_packages.py --check --platform windows patches-workspace/owlboy/he/patch.windows.candidate.json
+bun kitor/tools/build_patch_packages.ts --check --platform osx patches-workspace/owlboy/he/patch.osx.candidate.json
+bun kitor/tools/build_patch_packages.ts --platform osx --output dist/patches patches-workspace/owlboy/he/patch.osx.candidate.json
+bun kitor/tools/build_patch_packages.ts --check --platform windows patches-workspace/owlboy/he/patch.windows.candidate.json
 ```
 
 Kitor's lifecycle applies the explicit 30-file macOS or 42-file Windows plan, backs up only affected
@@ -94,7 +94,7 @@ files from the depot listed above. The edition catalogs contain 4,541 entries.
 ```sh
 python source/tools/build_niqqud.py --game ORIGINAL_GAME --out BUILD_DIRECTORY --edition steam-138-4809
 python import_package.py --platform windows --package BUILD_DIRECTORY --original ORIGINAL_GAME --output PACKAGE_DIRECTORY --version 0.2.0-beta.2-kitor2-download1 --release-revision 1
-python ../../../kitor/tools/build_patch_packages.py --platform windows --output OUTPUT_DIRECTORY PACKAGE_DIRECTORY/patch.windows.candidate.json
+bun kitor/tools/build_patch_packages.ts --platform windows --output OUTPUT_DIRECTORY PACKAGE_DIRECTORY/patch.windows.candidate.json
 ```
 
 Copy the resulting Windows ZIP to `steam-138-4809/patch.windows.zip`.
