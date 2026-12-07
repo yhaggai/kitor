@@ -23,7 +23,7 @@ changed files cause a conflict, and saves/unrelated files remain untouched.
 
 ```sh
 cargo build --release --manifest-path kitor/tools/lifecycle-harness/Cargo.toml --bin tentacle_patch
-python3 kitor/tools/build_patch_packages.py --output dist/patches patches-workspace/tentacle/he/patch.json
+bun kitor/tools/build_patch_packages.ts --output dist/patches patches-workspace/tentacle/he/patch.json
 ```
 
 Run the resulting native executable with:

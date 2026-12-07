@@ -21,7 +21,7 @@ Download the actual upstream patch into `patches-workspace/<game-id>/he/`, follo
 
 Prepare declarative `patch.json` and referenced payloads for Kitor's actual lifecycle schema. Include original edition fingerprints where available, installed output hashes, dependencies, architectures and supported runtime versions. Do not include base game files, credentials, unrelated files or raw upstream installers in distributable patch archives.
 
-Inspect `.gitignore` and Git file-size limits. Large ignored build inputs must be reproducibly available to CI: use the current `kitor/tools/patch-build-inputs.json` and `hydrate_patch_inputs.py` mechanism with pinned sizes/hashes, and ensure the configured input assets exist when upload is authorized. Local availability alone does not establish a clean checkout can build.
+Inspect `.gitignore` and Git file-size limits. Large ignored build inputs must be reproducibly available to CI: use the current `kitor/tools/patch-build-inputs.json` and `hydrate_patch_inputs.ts` mechanism with pinned sizes/hashes, and ensure the configured input assets exist when upload is authorized. Local availability alone does not establish a clean checkout can build.
 
 ## Windows-only games and macOS execution
 
@@ -92,11 +92,12 @@ Read `kitor/tools/PATCH_PACKAGES.md` and `WINDOWS_VALIDATION.md`. Use the curren
 On Windows, use `py -3` in place of `python3` below.
 
 ```sh
-python3 kitor/tools/build_patch_packages.py --check patches-workspace/<game-id>/he/patch.json
-python3 kitor/tools/build_patch_packages.py --output dist/patches patches-workspace/<game-id>/he/patch.json
-python3 kitor/tools/build_patch_packages.py --universal --output dist/patches patches-workspace/<game-id>/he/patch.json
+bun kitor/tools/build_patch_packages.ts --check patches-workspace/<game-id>/he/patch.json
+bun kitor/tools/build_patch_packages.ts --output dist/patches patches-workspace/<game-id>/he/patch.json
+bun kitor/tools/build_patch_packages.ts --universal --output dist/patches patches-workspace/<game-id>/he/patch.json
+bun test kitor/tools/*.test.ts
 python3 -m unittest discover -s kitor/tools -p 'test_*.py'
-python3 kitor/tools/run_lifecycle_tests.py
+bun kitor/tools/run_lifecycle_tests.ts
 ```
 
 Replace placeholders before execution. Data-only patches require packaging, not an invented compilation step. Compile any native patch tools/dependencies on Windows and macOS for the declared architectures and verify their execution there. Existing package CI does not automatically compile newly introduced tools; add the necessary native matrix steps. A Windows-only candidate uses the documented candidate manifest and `--platform windows`, not the dual-platform commands above.

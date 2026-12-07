@@ -8,27 +8,6 @@ Installable packages are indexed in the Kitor registry. New packages are publish
 
 Patch payloads, reconstruction recipes, build sources, and provenance belong under `patches-workspace/<game>/`. The legacy MI1 installer is retained under `monkey-se/he/legacy/MI1-heb-patch/`. Grim Fandango prototype tools are grouped under `grim-fandango-remastered/he/prototype/{windows,macos}/`. Shared native Monkey Island build tools live in `monkey-se-native/he/prototype/`; MI2 links to them. App catalog metadata and purchase guides remain under `kitor/patches/`; generated archives remain under ignored `dist/`.
 
-## Publishing a patch for a new Steam build
-
-Kitor can refresh build-specific packages for games with a bundled Steam
-patch that already uses file matching. Moomin is the first such game in the
-download-package index. Keep its executable and install layout compatible
-with the desktop's reviewed launch configuration.
-
-For each new Steam build, give the package a new version and release revision.
-Record its app, build, depot and manifest IDs and the SHA-256 of each original
-file the package modifies in the source registry's `supported_builds` and
-`match_files` fields. Regenerate the download package metadata with
-`python kitor/tools/build_download_packages.py --update-registry` from the
-repository root.
-
-The patch publisher checks the original hashes against the package manifest,
-publishes the immutable ZIP, and then updates `patch-registry/builds.json`.
-Kitor uses those file paths to find the installation and checks the original
-hashes before offering the patch. Older builds keep their own catalog
-entries. After refreshing the catalog, use the installed-games scan to add
-an installation Kitor has not registered yet.
-
 ## Beta translation catalogs
 
 The [contribution catalog index](../kitor/contribution-catalogs.json) gives Kitor
@@ -92,11 +71,11 @@ Portable data packages use Kitor and the appropriate native game/ScummVM runtime
 Run from the repository root:
 
 ```sh
-python3 kitor/tools/build_patch_packages.py patches-workspace/<game>/he/patch.json --output dist/patches
-python3 kitor/tools/build_patch_packages.py patches-workspace/<game>/he/patch.windows.candidate.json --platform windows --output dist/patches
-python3 -m unittest discover -s kitor/tools -p "test_*.py"
-python3 kitor/tools/run_lifecycle_tests.py --nocapture
-python3 kitor/tools/update_owned_patch_catalog.py
+bun kitor/tools/build_patch_packages.ts patches-workspace/<game>/he/patch.json --output dist/patches
+bun kitor/tools/build_patch_packages.ts patches-workspace/<game>/he/patch.windows.candidate.json --platform windows --output dist/patches
+bun test kitor/tools/*.test.ts
+bun kitor/tools/run_lifecycle_tests.ts --nocapture
+bun kitor/tools/update_owned_patch_catalog.ts
 ```
 
 The [machine-readable inventory](owned-catalog.json) records local artifact paths and SHA-256 hashes. The [validation record](validation.json) distinguishes fixture results from native gameplay checks.
