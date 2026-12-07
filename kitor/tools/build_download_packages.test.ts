@@ -3,8 +3,31 @@ import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { buildDownload, compatibilityDownloads, digest, ROOT } from "./build_download_packages";
+import { parseJson } from "./check_translation_pr";
+
+const readSource = (path: string) => readFileSync(join(ROOT, path), "utf8");
 
 describe("download packages", () => {
+  test("rejects duplicate registry fields and keeps patches out of the desktop bundle", () => {
+    const registry = parseJson(readSource("kitor/patches/registry.json"));
+    expect(JSON.parse(readSource("kitor/patches/bundled-assets.json"))).toEqual({});
+    for (const path of ["kitor/src-tauri/build.rs", "kitor/src-tauri/src/services/package_source.rs"]) {
+      const source = readSource(path);
+      expect(source).not.toContain("include_bytes!");
+      expect(source).not.toContain("embedded_assets(");
+    }
+    const config = JSON.parse(readSource("kitor/src-tauri/tauri.conf.json"));
+    expect(JSON.stringify(config.bundle?.resources ?? [])).not.toContain("patches-workspace");
+    for (const game of registry.games) {
+      expect(game.behavior).not.toHaveProperty("bundled_resource");
+      expect(game.behavior).not.toHaveProperty("bundled");
+      for (const patch of game.patches) {
+        expect(patch.source_type).not.toBe("bundled");
+        expect(patch.download_url).toStartWith("https://");
+      }
+    }
+  });
+
   test("retains the Python builder's exact ZIP bytes and catalog metadata", () => {
     const directory = mkdtempSync(join(tmpdir(), "kitor-download-test-"));
     try {

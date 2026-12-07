@@ -64,10 +64,12 @@ jobs:
       - name: Compile native Mac remastered candidate
         if: runner.os == 'macOS'
         run: cargo build --release --locked --manifest-path kitor/tools/lifecycle-harness/Cargo.toml --bin tentacle_remastered_patch
-      - name: Test package safety and reproducibility
+      - name: Test remaining Python tools and game builders
         run: python -m unittest discover -s kitor/tools -p "test_*.py"
       - name: Test TypeScript build tools
         run: bun test kitor/tools/hydrate_patch_inputs.test.ts kitor/tools/build_patch_packages.test.ts kitor/tools/build_download_packages.test.ts kitor/tools/publish_patch_releases.test.ts kitor/tools/check_translation_pr.test.ts kitor/tools/moomin_package.test.ts kitor/tools/update_owned_patch_catalog.test.ts kitor/tools/build_windows_validation_bundle.test.ts
+      - name: Test legacy delta conversion
+        run: cargo test --locked --manifest-path kitor/tools/lifecycle-harness/Cargo.toml --bin convert_legacy_delta
       - name: Test native selective installation and restoration fixtures
         run: bun kitor/tools/run_lifecycle_tests.ts
       - name: Test translation update database recovery

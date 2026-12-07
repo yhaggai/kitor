@@ -4,8 +4,6 @@ import re
 import subprocess
 import sys
 
-from check_translation_pr import git
-
 INSTALLERS_PATHS = (
     '.github/workflows/classify-translation-pr.yml',
     'kitor/tools/check_translation_pr.ts',
@@ -47,6 +45,10 @@ PACKAGES_PATHS = (
     'kitor/tools/check_pr_scope.py',
     'kitor/tools/test_check_pr_scope.py',
 )
+
+
+def git(*args):
+    return subprocess.check_output(["git", *args])
 
 
 def paths_match(paths, patterns):

@@ -59,7 +59,28 @@ fn converts_vpatch_copy_literal_and_timestamp() {
     assert_eq!(extra, b"XY");
 }
 #[test]
+fn preserves_initial_seek_only_control() {
+    let mut raw = Vec::new();
+    let mut expected_control = Vec::new();
+    for value in [0, 0, 4, 3, 0, 0] {
+        let encoded = number(value);
+        raw.extend(encoded);
+        expected_control.extend(encoded);
+    }
+    raw.extend([0u8; 3]);
+    let (control, diff, extra) = patch_sections(&rawbsd(&raw).unwrap());
+    assert_eq!(control, expected_control);
+    assert_eq!(diff, [0u8; 3]);
+    assert!(extra.is_empty());
+}
+#[test]
 fn rejects_truncated_data() {
     assert!(rawbsd(&[0u8; 23]).is_err());
+    let mut short_diff = Vec::new();
+    for value in [4, 0, 0] {
+        short_diff.extend(number(value));
+    }
+    short_diff.push(b'X');
+    assert!(rawbsd(&short_diff).is_err());
     assert!(vpat(b"VPAT\x01\x00\x00\x80").is_err());
 }
