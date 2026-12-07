@@ -1,0 +1,72 @@
+{
+  "game_id": "sq6",
+  "title": "Space Quest 6: Roger Wilco in the Spinal Frontier",
+  "status": "local_font_probe",
+  "release_ready": false,
+  "source": {
+    "store": "steam",
+    "app_id": 10110,
+    "depot_id": 10111,
+    "platform": "dos",
+    "files": {
+      "RESOURCE.MAP": "7ec15cbf5501af2b09e62f7a1f34d6a49d2978bf9a7b6f8c1c86c18e41a997b7",
+      "RESOURCE.000": "74244198781207a1943409a6d4aea65731dc862b594c2c21a2659a1f3fe3e391"
+    }
+  },
+  "catalog": {
+    "path": "translation-catalog.csv",
+    "message_resources": 74,
+    "entries": 4346,
+    "sample_keys": [
+      "99:0:0:5:15:14",
+      "99:0:0:4:1:15",
+      "99:0:0:4:2:16"
+    ],
+    "full_translation_model": "gpt-6-astra",
+    "translation_passes": [
+      {
+        "model": "gpt-6.2-astra",
+        "module": 99,
+        "entries": 36
+      },
+      {
+        "model": "gpt-6.2-astra",
+        "module": 666,
+        "entries": 32
+      },
+      {
+        "model": "gpt-6.2-astra",
+        "module": 64990,
+        "entries": 23
+      },
+      {
+        "model": "gpt-6.2-astra",
+        "module": 64994,
+        "entries": 11
+      }
+    ]
+  },
+  "runtime": {
+    "engine": "sci",
+    "game": "sq6",
+    "language": "en",
+    "probe_encoding": "cp1255 visual order",
+    "scummvm_checkout": "cb5e7c80ae8",
+    "validation": {
+      "macos_arm64": "ScummVM SCI32 detection, title screen, and Hebrew subtitles in the opening tribunal observed via captured engine frames.",
+      "windows": "Data package assembled. Native gameplay and lifecycle validation pending.",
+      "full_rtl": "Mixed text and wrapped dialogue still need dedicated coverage before release."
+    }
+  },
+  "package": {
+    "filename": "sq6-he-probe.zip",
+    "version": "0.1.0-probe",
+    "install_manifest": "patch.json",
+    "platforms": [
+      "windows",
+      "osx"
+    ],
+    "sha256": "8240044f4092b996479d8e787e2f4660c0d4eb972d2c6444d9c4a99e4e26ca95",
+    "size_bytes": 69916
+  }
+}
