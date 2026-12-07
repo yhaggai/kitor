@@ -51,7 +51,7 @@ class PrScopeTests(unittest.TestCase):
 
     def test_scope_infrastructure_routes_both_builds(self):
         for path in ['.github/workflows/classify-translation-pr.yml',
-                     'kitor/tools/check_translation_pr.py', 'kitor/tools/check_pr_scope.py']:
+                     'kitor/tools/check_translation_pr.ts', 'kitor/tools/check_pr_scope.py']:
             with self.subTest(path=path):
                 result = self.classify([path])
                 self.assertTrue(result['installers'])

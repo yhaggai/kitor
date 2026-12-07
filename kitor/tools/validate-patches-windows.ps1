@@ -11,6 +11,8 @@ $Config = (Resolve-Path -LiteralPath $Config).Path
 $Report = [System.IO.Path]::GetFullPath($Report)
 if (Test-Path -LiteralPath $Report) { throw 'Report exists. Choose a new -Report filename.' }
 if (-not (Get-Command cargo -ErrorAction SilentlyContinue)) { throw 'Install Rust/Cargo, then reopen PowerShell.' }
+if (-not (Get-Command bun -ErrorAction SilentlyContinue)) { throw 'Install Bun, then reopen PowerShell.' }
+$env:KITOR_VALIDATION_BUN = (Get-Command bun).Source
 if (Get-Command py -ErrorAction SilentlyContinue) {
     $PythonPath = & py -3 -c 'import sys; print(sys.executable)'
 } elseif (Get-Command python -ErrorAction SilentlyContinue) {

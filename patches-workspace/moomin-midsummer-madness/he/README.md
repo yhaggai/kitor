@@ -163,7 +163,7 @@ never against the old version or a previously patched DLL:
 ```powershell
 dotnet run --project patches-workspace/moomin-midsummer-madness/he/repair-save-validator.csproj -- '<pristine>/Summer/Adventure_UE5_Data/Managed/Assembly-CSharp.dll' '<patched>/Summer/Adventure_UE5_Data/Managed/Assembly-CSharp.dll'
 py -3.11 patches-workspace/moomin-midsummer-madness/he/build_moomin_package.py --original-root '<pristine>' --patched-root '<patched>' --database-output '<rebuilt-database.bundle>' --version 0.1.2 --release-revision 3
-py -3.11 kitor/tools/build_patch_packages.py patches-workspace/moomin-midsummer-madness/he/patch.windows.candidate.json --platform windows --output dist/candidates
+bun kitor/tools/build_patch_packages.ts patches-workspace/moomin-midsummer-madness/he/patch.windows.candidate.json --platform windows --output dist/candidates
 ```
 
 Installation and uninstall use Kitor's selective journaled lifecycle, backing up
