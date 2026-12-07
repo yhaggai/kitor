@@ -28,6 +28,7 @@ type Row = {
   variant: string | null;
 };
 type Draft = {
+  source_warning?: string | null;
   base_sha: string;
   base_branch: string;
   rows: Omit<Row, "proposal">[];
@@ -333,6 +334,11 @@ export default function TranslationEditor({
             {closeError
               ? t("Could not save the draft: {0}. Fix the correction before closing.", [closeError])
               : error}
+          </p>
+        )}
+        {draft?.source_warning && (
+          <p role="alert" className="translation-error">
+            {t("Showing the saved source snapshot.")} {t(draft.source_warning)}
           </p>
         )}
         {draft && !preview && (
