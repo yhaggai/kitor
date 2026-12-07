@@ -1,0 +1,8 @@
+Updated audit 2026-12-05
+27 letters and 334 authored clusters reviewed offline at 112 px/em.
+No unexpected baseline bounds. All composite base outlines match unpointed glyphs.
+Raised clearance below letters from 60 to 100 prototype units. Qof vowels shifted right to clear its descending stroke. Dagesh moved off strokes in vav, zayin, shin, alef and tsadi.
+All 334 clusters pass rectangle-intersection checks: no mark overlaps a letter stroke.
+Added visible Hebrew maqaf U+05BE. Runtime reverses numeric runs before TMP native RTL so logical 35 displays as 35, while preserving markup attributes.
+Observed in game: translated title, lamed baseline, pointed title and controller icon. Dialogue/numeric fixes await in-game observation; keyboard inputs did not advance the controller-selected title screen.
+The last eight dagesh collision fixes were rebuilt while game was open and require another restart.
