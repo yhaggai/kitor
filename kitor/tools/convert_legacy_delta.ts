@@ -10,7 +10,11 @@ type Control = [diff: number, extra: number, seek: bigint];
 class Reader {
   private position = 0;
 
-  constructor(private readonly bytes: Buffer) {}
+  private readonly bytes: Buffer;
+
+  constructor(bytes: Buffer) {
+    this.bytes = bytes;
+  }
 
   get remaining() {
     return this.bytes.length - this.position;
