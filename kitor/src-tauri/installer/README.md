@@ -64,8 +64,8 @@ From the repository root:
 
 ```sh
 bun test kitor/tests/appUpdates.test.ts
-python3 -m unittest discover -s kitor/tools -p test_app_release.py
-python3 kitor/tools/app_release.py validate
+bun test kitor/tools/app_release.test.ts
+bun kitor/tools/app_release.ts validate
 cargo test --locked --manifest-path kitor/src-tauri/Cargo.toml --lib services::app_updates::tests
 bun run --cwd kitor build
 ```

@@ -1,13 +1,12 @@
 """Route PR checks using the same shallow comparison as translation validation."""
 
 import re
+import subprocess
 import sys
-
-from check_translation_pr import git, translation_only
 
 INSTALLERS_PATHS = (
     '.github/workflows/classify-translation-pr.yml',
-    'kitor/tools/check_translation_pr.py',
+    'kitor/tools/check_translation_pr.ts',
     'kitor/src/**',
     'kitor/src-tauri/**',
     'kitor/native-steam/**',
@@ -16,8 +15,10 @@ INSTALLERS_PATHS = (
     'kitor/patches/**',
     'patches-workspace/**',
     'kitor/tests/**',
-    'kitor/tools/app_release.py',
-    'kitor/tools/test_app_release.py',
+    'kitor/tools/app_release.ts',
+    'kitor/tools/app_release.test.ts',
+    'kitor/tools/app_release_matrix.ts',
+    'kitor/tools/app_release_matrix.test.ts',
     'kitor/package.json',
     'kitor/index.html',
     'kitor/postcss.config.js',
@@ -34,7 +35,7 @@ INSTALLERS_PATHS = (
 
 PACKAGES_PATHS = (
     '.github/workflows/classify-translation-pr.yml',
-    'kitor/tools/check_translation_pr.py',
+    'kitor/tools/check_translation_pr.ts',
     'patches-workspace/**',
     'kitor/tools/**',
     'kitor/src-tauri/**',
@@ -46,11 +47,22 @@ PACKAGES_PATHS = (
 )
 
 
+def git(*args):
+    return subprocess.check_output(["git", *args])
+
+
 def paths_match(paths, patterns):
     # These filters use only * (one path component) and ** (any depth).
     expressions = [re.escape(pattern).replace(r"\*\*", ".*").replace(r"\*", "[^/]*")
                    for pattern in patterns]
     return any(re.fullmatch(expression, path) for path in paths for expression in expressions)
+
+
+def translation_only(base):
+    output = subprocess.check_output(
+        ["bun", "kitor/tools/check_translation_pr.ts", base], text=True
+    )
+    return output.strip() == "true"
 
 
 def classify(base):

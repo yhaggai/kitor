@@ -1,6 +1,6 @@
 # Patch package validation
 
-`build_patch_packages.py` builds deterministic data archives from the exact
+`build_patch_packages.ts` builds deterministic data archives from the exact
 `Package`, `Plan`, `Change`, and `Source` schema consumed by
 `src-tauri/src/services/patch_lifecycle.rs`. It does not compile executables,
 execute publisher installers, install games, or certify game compatibility.
@@ -8,10 +8,10 @@ execute publisher installers, install games, or certify game compatibility.
 From the repository root:
 
 ```sh
-python3 -m unittest discover -s kitor/tools -p test_build_patch_packages.py
-python3 kitor/tools/build_patch_packages.py --check patches-workspace/undertale/he/patch.json
-python3 kitor/tools/build_patch_packages.py --output dist/patches patches-workspace/undertale/he/patch.json
-python3 kitor/tools/build_patch_packages.py --universal --output dist/patches patches-workspace/undertale/he/patch.json
+bun test kitor/tools/build_patch_packages.test.ts
+bun kitor/tools/build_patch_packages.ts --check patches-workspace/undertale/he/patch.json
+bun kitor/tools/build_patch_packages.ts --output dist/patches patches-workspace/undertale/he/patch.json
+bun kitor/tools/build_patch_packages.ts --universal --output dist/patches patches-workspace/undertale/he/patch.json
 ```
 
 The default builds separate Windows and macOS ZIPs. `--universal` builds the
@@ -41,7 +41,7 @@ modules without Tauri. Run from the repository root; the runner selects the work
 required by the existing module fixtures:
 
 ```sh
-python3 kitor/tools/run_lifecycle_tests.py
+bun kitor/tools/run_lifecycle_tests.ts
 ```
 
 Its additional test exercises real copy-only payload manifests on disposable
@@ -67,7 +67,7 @@ publishers; payload assets remain SHA256-verified.
 The local fixture runner and CI include Windows candidates by default. CI first
 hydrates the two large Git-ignored payloads from the private GitHub build-input
 release `patch-build-inputs-20261025`; `patch-build-inputs.json` pins their exact
-sizes and SHA256 hashes. `hydrate_patch_inputs.py` uses authenticated `gh release
+sizes and SHA256 hashes. `hydrate_patch_inputs.ts` uses authenticated `gh release
 download`, verifies every byte, and never executes upstream installers. Missing
 or altered inputs fail the job. Upload the pinned source assets before running
 CI. Existing local inputs are verified without downloading.
