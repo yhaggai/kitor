@@ -1,0 +1,10 @@
+{
+  "version": "0.1.1",
+  "stores": {
+    "steam": {
+      "root": "2016_SpaceQuestCollection/sq4/",
+      "originals": ["RESOURCE.MAP", "RESOURCE.000"],
+      "all_destinations_created": true
+    }
+  }
+}
