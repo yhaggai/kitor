@@ -13,7 +13,15 @@ let visible = [];
 let selected;
 let audioUrl;
 
-const plainText = (text) => text.replace(/<[^>]+>/g, "");
+const plainText = (text) => {
+  let value = String(text ?? "");
+  let previous;
+  do {
+    previous = value;
+    value = value.replace(/<[^>]+>/g, "");
+  } while (value !== previous);
+  return value;
+};
 const normalize = (text) => text.normalize("NFD").replace(/[\u0591-\u05c7]/g, (char) =>
   /\p{M}/u.test(char) ? "" : char
 ).toLowerCase();
