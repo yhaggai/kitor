@@ -12,7 +12,7 @@ Transaction storage is outside the game, under the app data directory's `patch-t
 
 1. Update `patches-workspace/<game>/he/patch.json`: version, release_revision, filename, payload hashes and file plans. Keep plans for both Windows and macOS. Update the corresponding bundled registry entry when changing a bundled package; its version and revision must match that package.
 2. Write `release-notes.md` alongside the manifest. Describe translation changes separately from packaging/runtime fixes. Record compatibility and native validation evidence in the existing provenance file; set `release_ready: true` only after the package is reviewed and validated on both platforms.
-3. Open a PR. The existing validation workflow builds and tests both platforms. After a trusted push to `main` or `v1` passes that workflow, Deploy Patches checks out that exact validated SHA and runs `publish_patch_releases.py`. GitHub `workflow_run` workflows must exist on the repository's default branch to trigger; land this workflow there before expecting automatic publication from another supported branch.
+3. Open a PR. The existing validation workflow builds and tests both platforms. After a trusted push to `main` or `v1` passes that workflow, Deploy Patches checks out that exact validated SHA and runs `publish_patch_releases.ts`. GitHub `workflow_run` workflows must exist on the repository's default branch to trigger; land this workflow there before expecting automatic publication from another supported branch.
 4. The publisher builds the deterministic package, creates a draft release tagged `patch-<game>-<language>-v<version>` at the validated commit, uploads the archive, verifies publication, and makes it public. An existing asset must match byte-for-byte; it is never overwritten. Failed draft uploads can be retried.
 5. Only after all referenced packages are published does the publisher update `registry.json` on the `patch-registry` branch. This branch is created on first publication. Catalog updates use optimistic concurrency and an increasing catalog revision. Previously published entries are retained. A publication failure leaves the previous catalog intact.
 
@@ -37,8 +37,8 @@ Original backup generations are retained conservatively. The temporary previous-
 Run from the repository root:
 
 ```sh
-python3 -m unittest discover -s kitor/tools -p 'test_*.py'
-python3 kitor/tools/run_lifecycle_tests.py
+bun test kitor/tools/*.test.ts
+bun kitor/tools/run_lifecycle_tests.ts
 ```
 
 Update fixtures cover both platform plans, multi-version updates, immutable originals, obsolete files, selective uninstall, payload corruption, missing backups, externally changed files, partial apply failure, interruption before/after commit, recovery conflicts and retry. Native Windows/macOS CI runs these same backend tests; fixtures do not establish gameplay compatibility for each translation release.

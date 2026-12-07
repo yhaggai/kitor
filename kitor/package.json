@@ -54,6 +54,7 @@
     "@types/react-dom": "^19.1.6",
     "@vitejs/plugin-react": "^4.6.0",
     "autoprefixer": "^10.4.23",
+    "compress-utils": "0.12.4",
     "postcss": "^8.5.23",
     "tailwindcss": "^4.3.5",
     "typescript": "~5.8.3",

@@ -9,9 +9,9 @@
   },
   "scope": "Owned patch packages are indexed in Kitor; new packages are published as unverified prereleases. No game installation was modified.",
   "specification": "patches-workspace/specification.json",
-  "build_both_platforms": "python3 kitor/tools/build_patch_packages.py <patch.json> --output dist/patches",
-  "build_windows_candidate": "python3 kitor/tools/build_patch_packages.py <patch.windows.candidate.json> --platform windows --output dist/patches",
-  "verify_lifecycle": "python3 kitor/tools/run_lifecycle_tests.py --nocapture",
+  "build_both_platforms": "bun kitor/tools/build_patch_packages.ts <patch.json> --output dist/patches",
+  "build_windows_candidate": "bun kitor/tools/build_patch_packages.ts <patch.windows.candidate.json> --platform windows --output dist/patches",
+  "verify_lifecycle": "bun kitor/tools/run_lifecycle_tests.ts --nocapture",
   "entries": [
     {
       "catalog_index": 1,

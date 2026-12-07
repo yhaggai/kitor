@@ -13,7 +13,7 @@ updates the generated payload and its manifest checksum.
 python3 -m pip install -r patches-workspace/drifter/he/requirements.txt
 python3 patches-workspace/drifter/he/build.py
 python3 patches-workspace/drifter/he/build.py --check
-python3 kitor/tools/build_patch_packages.py patches-workspace/drifter/he/patch.json --output dist/patches
+bun kitor/tools/build_patch_packages.ts patches-workspace/drifter/he/patch.json --output dist/patches
 ```
 
 For a new release, give the rebuilt patch a new version and matching ZIP name

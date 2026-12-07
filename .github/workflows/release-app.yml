@@ -34,23 +34,17 @@ jobs:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
         with:
           persist-credentials: false
-      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
         with:
-          python-version: '3.12'
+          bun-version: '1.3.2'
+          no-cache: true
       - name: Validate hosted contribution URL
         if: ${{ !inputs.verify_macos }}
         env:
           KITOR_CONTRIBUTION_API_URL: ${{ vars.KITOR_CONTRIBUTION_API_URL }}
-        shell: python
+        shell: bash
         run: |
-          import os
-          from urllib.parse import urlsplit
-
-          url = urlsplit(os.environ.get("KITOR_CONTRIBUTION_API_URL", ""))
-          if (url.scheme != "https" or not url.hostname or url.username is not None
-                  or url.password is not None or url.query or url.fragment
-                  or url.path not in ("", "/")):
-              raise SystemExit("Set KITOR_CONTRIBUTION_API_URL to the production Worker HTTPS origin")
+          bun -e 'const raw = process.env.KITOR_CONTRIBUTION_API_URL ?? ""; try { const url = new URL(raw); if (url.protocol !== "https:" || !url.hostname || url.username || url.password || url.search || url.hash || (url.pathname !== "" && url.pathname !== "/")) throw Error(); } catch { console.error("Set KITOR_CONTRIBUTION_API_URL to the production Worker HTTPS origin"); process.exit(1); }'
       - name: Require update signing key
         env:
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
@@ -60,50 +54,20 @@ jobs:
         if: ${{ !inputs.verify_macos }}
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python kitor/tools/build_download_packages.py --verify-published
+        run: bun kitor/tools/build_download_packages.ts --verify-published
       - name: Create draft app release
         if: ${{ !inputs.verify_macos && !inputs.resume_windows }}
         id: release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python kitor/tools/app_release.py prepare
+        run: bun kitor/tools/app_release.ts prepare
       - name: Select builds and verify draft recovery inputs
         id: matrix
         env:
           GH_TOKEN: ${{ github.token }}
           RESUME_WINDOWS: ${{ inputs.resume_windows }}
           VERIFY_MACOS: ${{ inputs.verify_macos }}
-        shell: python
-        run: |
-          import json, os, re, subprocess, sys
-          sys.path.insert(0, "kitor/tools")
-          import app_release
-
-          builds = [
-              {"os": "macos-latest", "target": "aarch64-apple-darwin", "platform": "darwin-aarch64", "bundles": "app,dmg"},
-              {"os": "macos-latest", "target": "x86_64-apple-darwin", "platform": "darwin-x86_64", "bundles": "app,dmg"},
-              {"os": "windows-latest", "target": "x86_64-pc-windows-msvc", "platform": "windows-x86_64", "bundles": "nsis"},
-          ]
-          if os.environ["RESUME_WINDOWS"] == "true":
-              if os.environ["VERIFY_MACOS"] == "true":
-                  raise SystemExit("Draft recovery cannot run in verification-only mode")
-              draft = app_release.release("app-v" + app_release.configured_version())
-              source = draft["target_commitish"]
-              if not draft["draft"] or draft["prerelease"] or not re.fullmatch(r"[0-9a-f]{40}", source):
-                  raise SystemExit("Recovery requires an unpublished stable draft with an exact source SHA")
-              subprocess.run(["git", "fetch", "--depth=1", "origin", source], check=True)
-              changed = set(subprocess.check_output(["git", "diff", "--name-only", source, "HEAD"], text=True).splitlines())
-              if changed - {".github/workflows/release-app.yml"}:
-                  raise SystemExit("App sources changed since the draft; do not mix platform builds")
-              assets = app_release.asset_map(draft)
-              for platform in ("darwin-aarch64", "darwin-x86_64"):
-                  name = app_release.filename(app_release.configured_version(), platform)
-                  for required in (name, name + ".sig", name.replace(".app.tar.gz", ".dmg")):
-                      if required not in assets or assets[required]["size"] <= 0:
-                          raise SystemExit("Recovery requires both completed Mac platform uploads")
-              builds = builds[-1:]
-          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf8") as output:
-              output.write("matrix=" + json.dumps({"include": builds}) + "\n")
+        run: bun kitor/tools/app_release_matrix.ts
 
   build:
     needs: prepare
@@ -124,9 +88,6 @@ jobs:
       - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
         with:
           targets: ${{ matrix.target }}
-      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
-        with:
-          python-version: '3.12'
       - name: Install frontend dependencies
         run: bun install --frozen-lockfile
       - name: Build signed installer and update
@@ -179,16 +140,7 @@ jobs:
           xcrun notarytool submit "${images[0]}" --wait --output-format json \
             --apple-id "$APPLE_ID" --password "$APPLE_PASSWORD" --team-id "$APPLE_TEAM_ID" \
             > "$RUNNER_TEMP/kitor-dmg-notarization.json"
-          python - "$RUNNER_TEMP/kitor-dmg-notarization.json" <<'PYTHON'
-          import json
-          import sys
-
-          with open(sys.argv[1], encoding="utf-8") as report:
-              submission = json.load(report)
-          print(f"DMG notarization {submission['id']}: {submission['status']}")
-          if submission["status"] != "Accepted":
-              sys.exit(1)
-          PYTHON
+          bun -e 'const report = await Bun.file(process.argv[1]).json(); console.log(`DMG notarization ${report.id}: ${report.status}`); if (report.status !== "Accepted") process.exit(1)' "$RUNNER_TEMP/kitor-dmg-notarization.json"
           xcrun stapler staple "${images[0]}"
           xcrun stapler validate "${images[0]}"
       - name: Save verified disk image
@@ -204,7 +156,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RELEASE_PLATFORM: ${{ matrix.platform }}
         shell: bash
-        run: python kitor/tools/app_release.py upload --platform "$RELEASE_PLATFORM"
+        run: bun kitor/tools/app_release.ts upload --platform "$RELEASE_PLATFORM"
 
   finalize:
     if: ${{ !inputs.verify_macos }}
@@ -216,13 +168,14 @@ jobs:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
         with:
           persist-credentials: false
-      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
         with:
-          python-version: '3.12'
+          bun-version: '1.3.2'
+          no-cache: true
       - name: Verify all platforms and write update manifest
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python kitor/tools/app_release.py finalize
+        run: bun kitor/tools/app_release.ts finalize
 
   publish-feed:
     if: github.event_name == 'release' && startsWith(github.event.release.tag_name, 'app-v') && !github.event.release.prerelease
@@ -234,11 +187,12 @@ jobs:
         with:
           persist-credentials: false
           ref: v1
-      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
         with:
-          python-version: '3.12'
+          bun-version: '1.3.2'
+          no-cache: true
       - name: Advance the stable app update feed
         env:
           GH_TOKEN: ${{ github.token }}
           APP_RELEASE_TAG: ${{ github.event.release.tag_name }}
-        run: python kitor/tools/app_release.py publish-feed --tag "$APP_RELEASE_TAG"
+        run: bun kitor/tools/app_release.ts publish-feed --tag "$APP_RELEASE_TAG"

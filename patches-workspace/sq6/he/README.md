@@ -14,8 +14,8 @@ Run from the repository root with Python 3.11+, Pillow and the FriBidi CLI. The 
 python3 patches-workspace/sq6/he/sci.py "$SQ6_GAME" /tmp/sq6-source.csv
 python3 patches-workspace/sq6/he/build_probe.py "$SQ6_GAME" \
   patches-workspace/sq6/he/translation-catalog.csv dist/sq6-probe
-python3 kitor/tools/build_patch_packages.py --check dist/sq6-probe/patch.json
-python3 kitor/tools/build_patch_packages.py --universal --output dist/patches dist/sq6-probe/patch.json
+bun kitor/tools/build_patch_packages.ts --check dist/sq6-probe/patch.json
+bun kitor/tools/build_patch_packages.ts --universal --output dist/patches dist/sq6-probe/patch.json
 ```
 
 The package adds or overrides one message module and 21 bitmap font resources in the patch directory. It preserves all existing glyph bitmaps and adds Hebrew letter slots. It does not need the original game archives included in the ZIP. Enable subtitles in ScummVM to view the probe. The stock detector identifies this generated font variant as English. The short captions use visual order at build time to test rendering in that configuration. Keep Hebrew in logical order in the CSV. For the full patch, validate the ScummVM native Hebrew path and wrapped lines before settling on the rendering approach.
