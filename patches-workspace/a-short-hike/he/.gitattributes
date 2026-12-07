@@ -1,0 +1,2 @@
+# Preserve the untouched game CSV, including quoted whitespace and CRLF.
+source/english.yarn_lines.csv -text whitespace=cr-at-eol,-blank-at-eol
