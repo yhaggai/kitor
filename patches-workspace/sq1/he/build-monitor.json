@@ -1,0 +1,8 @@
+{
+  "version": "1.0-kitor1",
+  "stores": {
+    "steam": {
+      "root": "2016_SpaceQuestCollection/sq1/"
+    }
+  }
+}
