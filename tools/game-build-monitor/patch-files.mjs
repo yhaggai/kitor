@@ -39,11 +39,25 @@ export async function patchFiles(row, baseline) {
     if (!Object.hasOwn(plan.platforms ?? {}, baseline.platform)) continue;
     const sourceVersion = baseline.patchVersion.replace(/-download\d+$/, "");
     if (plan.version !== baseline.patchVersion && plan.version !== sourceVersion) continue;
-    return filesFromPlan(
-      plan,
-      baseline.platform,
-      row.store === "steam" && row.gameId === "sq1" ? "2016_SpaceQuestCollection/sq1/" : undefined
-    );
+    let metadata;
+    try {
+      metadata = JSON.parse(await readFile(new URL("build-monitor.json", folder), "utf8"));
+    } catch (error) {
+      if (error.code !== "ENOENT") throw error;
+    }
+    const storePlan = metadata?.version === plan.version ? metadata.stores[row.store] : undefined;
+    const files = plan.platforms[baseline.platform].files ?? plan.files ?? [];
+    const isOriginal = ({ original_sha256, original_md5 }) => original_sha256 || original_md5;
+    const isNew = (file) => file.operation === "create" || storePlan?.all_destinations_created
+      || storePlan?.created?.includes(file.path);
+    if (files.some((file) => !isNew(file) && !isOriginal(file))) {
+      throw new Error("Patch plan has inputs without recorded original hashes");
+    }
+    return {
+      originals: storePlan?.originals ?? files.filter(isOriginal).map(({ path }) => path),
+      created: files.filter(isNew).map(({ path }) => path),
+      root: storePlan?.root,
+    };
   }
   throw new Error("Matching patch plan unavailable");
 }
