@@ -227,4 +227,5 @@ fn main() -> io::Result<()> {
 }
 
 #[cfg(test)]
+#[path = "convert_legacy_delta/tests.rs"]
 mod convert_legacy_delta_tests;
