@@ -250,7 +250,10 @@ fn app_bundle_capability_uses_launchservices_and_preserves_drifter_layouts() {
             assert_eq!(command.get_program(), "/usr/bin/open");
             assert_eq!(
                 command.get_args().collect::<Vec<_>>(),
-                vec![bundle.canonicalize().unwrap()]
+                [
+                    std::ffi::OsStr::new("-W"),
+                    bundle.canonicalize().unwrap().as_os_str(),
+                ]
             );
             assert_eq!(
                 command.get_current_dir(),
