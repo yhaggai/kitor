@@ -1,17 +1,53 @@
+use std::collections::HashSet;
+use std::sync::{LazyLock, Mutex};
+use tauri::ipc::{Channel, JavaScriptChannelId};
 use tauri::State;
 use crate::services::scummvm_service;
 use crate::AppState;
 
+static LAUNCHING_OR_RUNNING: LazyLock<Mutex<HashSet<i32>>> =
+    LazyLock::new(|| Mutex::new(HashSet::new()));
+
+struct GameLaunch {
+    game_id: i32,
+    on_exit: Option<Channel<()>>,
+}
+
+impl Drop for GameLaunch {
+    fn drop(&mut self) {
+        LAUNCHING_OR_RUNNING.lock().unwrap().remove(&self.game_id);
+        if let Some(channel) = &self.on_exit {
+            let _ = channel.send(());
+        }
+    }
+}
+
 #[tauri::command]
 pub async fn launch_game(
     game_id: i32,
+    on_exit: Option<JavaScriptChannelId>,
+    webview: tauri::Webview,
     state: State<'_, AppState>,
     app_handle: tauri::AppHandle,
 ) -> Result<(), String> {
     use crate::services::diagnostics;
+    if !LAUNCHING_OR_RUNNING.lock().unwrap().insert(game_id) {
+        return Err("This game is already launching or running.".into());
+    }
+    let launch = GameLaunch {
+        game_id,
+        on_exit: on_exit.map(|channel| channel.channel_on(webview)),
+    };
     let target = game_id.to_string();
     diagnostics::record(&state.app_data_dir, "launch", &target, "started");
-    let result = scummvm_service::launch_game(&state.db, game_id, &state.app_data_dir, &app_handle).await;
+    let result = scummvm_service::launch_game(
+        &state.db,
+        game_id,
+        &state.app_data_dir,
+        &app_handle,
+        move || drop(launch),
+    )
+    .await;
     diagnostics::record(&state.app_data_dir, "launch", &target, diagnostics::outcome(&result));
     result
 }

@@ -32,6 +32,8 @@ type ScummVMStatus = {
 };
 
 function LibraryApp() {
+  const { t } = useTranslation();
+  const [libraryStatus, setLibraryStatus] = useState<"loading" | "ready" | "error">("loading");
   const [navigationResetKey, setNavigationResetKey] = useState(0);
   useEffect(() => {
     void refreshDescriptionFeed();
@@ -75,8 +77,10 @@ function LibraryApp() {
     try {
       const games = await invoke<Game[]>("get_games_with_patches");
       setGames(games);
+      setLibraryStatus("ready");
     } catch (error) {
       console.error("Failed to load games:", error);
+      setLibraryStatus((status) => (status === "ready" ? status : "error"));
     }
   }, [setGames]);
 
@@ -94,23 +98,17 @@ function LibraryApp() {
 
   useEffect(() => {
     const initApp = async () => {
-      const minimumSplashDuration = new Promise<void>((resolve) => {
-        window.setTimeout(resolve, 3000);
+      void invoke("close_splashscreen").catch((error) => {
+        console.error("Failed to close splash screen:", error);
       });
-      await Promise.all([loadGames(), checkScummVM()]);
+      void checkScummVM();
+      await loadGames();
       // Discovery is independent of installed records and never blocks offline use.
       void invoke("refresh_patch_registry")
         .then(loadGames)
         .catch((error) => {
           console.info("Translation update check unavailable; using cached catalog:", error);
         });
-      // Close only after initialization and the minimum display time finish.
-      await minimumSplashDuration;
-      try {
-        await invoke("close_splashscreen");
-      } catch (error) {
-        console.error("Failed to close splash screen:", error);
-      }
     };
 
     initApp();
@@ -154,7 +152,27 @@ function LibraryApp() {
       >
         <AppUpdateDialog />
         <div hidden={activeTab !== "library"}>
-          <GameLibrary onRefresh={loadGames} navigationResetKey={navigationResetKey} />
+          {libraryStatus === "ready" ? (
+            <GameLibrary onRefresh={loadGames} navigationResetKey={navigationResetKey} />
+          ) : libraryStatus === "loading" ? (
+            <p className="p-6" role="status">
+              {t("Loading game library…")}
+            </p>
+          ) : (
+            <div className="space-y-2 p-6">
+              <p role="alert">{t("Could not load the game library.")}</p>
+              <button
+                className="underline"
+                type="button"
+                onClick={() => {
+                  setLibraryStatus("loading");
+                  void loadGames();
+                }}
+              >
+                {t("Try again")}
+              </button>
+            </div>
+          )}
         </div>
         <div hidden={activeTab !== "patches"}>
           <PatchBrowser navigationResetKey={navigationResetKey} />

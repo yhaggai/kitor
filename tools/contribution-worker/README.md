@@ -1,8 +1,8 @@
 # Kitor contributions: local Worker + D1
 
-Kitor debug builds use the staging Worker by default. To test a local Worker,
-start it using the steps below and run
-`KITOR_CONTRIBUTION_API_URL=http://127.0.0.1:8787 bun run tauri dev` from
+To use the staging Worker, follow the [desktop Infisical setup](../../kitor/README.md#contribution-sign-in-with-infisical).
+To test a local Worker, start it using the steps below and run
+`KITOR_CONTRIBUTION_API_URL=http://127.0.0.1:8787 bun run tauri:dev` from
 the `kitor` directory. Google authenticates contributors, and the GitHub App
 creates draft PRs as the bot. No contributor GitHub account is needed.
 
@@ -171,7 +171,8 @@ ignored file and a restrictive umask. The Worker’s local Wrangler setup uses
 Set the **repository Actions variable** `KITOR_CONTRIBUTION_API_URL` to the
 same HTTPS origin as the production environment's `PUBLIC_URL`. The app
 release workflow validates it before creating a draft release and embeds it
-in each signed installer. Debug builds use staging unless a build-time URL is supplied.
+in each signed installer. Debug builds also require an explicit build-time URL
+to enable contribution sign-in.
 
 Register each OAuth client's exact `${PUBLIC_URL}/auth/google/callback` URI.
 The existing localhost OAuth client stays for local development. Use a sandbox
@@ -199,7 +200,8 @@ To build a separate macOS app for staging, run this from the repository root:
 
 ```sh
 cd kitor
-bun run tauri build --debug --bundles app \
+KITOR_CONTRIBUTION_API_URL=https://kitor-contributions-staging.yhaggai.workers.dev \
+  bun run tauri build --debug --bundles app \
   --config '{"productName":"Kitor Staging","identifier":"click.kitor.staging"}'
 ```
 
@@ -299,3 +301,18 @@ Apply `0003_email_consent.sql` before running the updated backend.
 The deployment was performed explicitly from the contribution branch. This does
 not configure GitHub Actions environment secrets or enable automatic deployments.
 Production deployment remains separate. The isolated test account is unsubscribed.
+
+### Desktop usage analytics
+
+Set `GA_MEASUREMENT_ID` to a dedicated GA4 web stream's measurement ID and
+`GA_API_SECRET` to that stream's Measurement Protocol API secret. With
+Infisical, set both in the Worker deployment environment. With GitHub Actions
+configuration, use an environment variable for the measurement ID and an
+environment secret for the API secret. The Worker skips forwarding when both
+settings are absent. The desktop build uses its existing
+`KITOR_CONTRIBUTION_API_URL`.
+
+Filter reports to `app_open` and use **Total users** over the selected period
+to count installations that launched Kitor with usage analytics enabled.
+Register `app_version` and `os_family` as event-scoped custom dimensions if
+you want to break down those launches by version and OS family.

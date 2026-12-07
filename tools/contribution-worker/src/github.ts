@@ -1,6 +1,6 @@
 import { importPKCS8, SignJWT } from "jose";
 import { type Catalog, catalog, MAX_CATALOG_BYTES } from "./catalogs";
-import { apply, type Correction, manifestChecksum } from "./csv";
+import { apply, type Correction, editedRowsMatch, manifestChecksum } from "./csv";
 import { type Contributor, type Env, HttpError, hash, now } from "./shared";
 
 const REPO = "yhaggai/kitor";
@@ -72,13 +72,13 @@ export const source = (path: string, sha: string, token: string) =>
 export async function canonical(base: string, token: string, config = catalog()) {
   const repo = await github(`repos/${REPO}`, token);
   const branch = repo.default_branch as string;
-  const compare = await github(
-    `repos/${REPO}/compare/${base}...${encodeURIComponent(branch)}`,
-    token
-  );
-  if (!["ahead", "identical"].includes(compare.status))
-    throw new HttpError(409, "Draft base is no longer on upstream; refresh your draft");
-  return { branch, csv: await source(config.path, base, token) };
+  const { sha } = await github(`repos/${REPO}/commits/${encodeURIComponent(branch)}`, token);
+  if (base !== sha) {
+    const compare = await github(`repos/${REPO}/compare/${base}...${sha}`, token);
+    if (compare.status !== "ahead")
+      throw new HttpError(409, "Draft base is no longer on upstream. Reopen your draft.");
+  }
+  return { branch, sha, csv: await source(config.path, base, token) };
 }
 export function attribution(user: Contributor) {
   const name = user.name
@@ -123,7 +123,14 @@ export async function openPR(
     )
       throw new HttpError(409, "Submission branch differs from expected corrections");
   } else {
-    const commit = await correctionCommit(input.base_sha, config, csv, manifest, token);
+    const commit = await correctionCommit(
+      input.base_sha,
+      input.base_sha,
+      config,
+      csv,
+      manifest,
+      token
+    );
     await github(`${endpoint}/git/refs`, token, { ref: `refs/heads/${head}`, sha: commit });
   }
   const pr = await github(`${endpoint}/pulls`, token, {
@@ -221,6 +228,7 @@ export async function findOpenPR(
 
 async function correctionCommit(
   parent: string,
+  sourceSha: string,
   config: Catalog,
   csv: string,
   manifest: string | undefined,
@@ -239,11 +247,38 @@ async function correctionCommit(
     tree,
   });
   const commit = await github(`${endpoint}/git/commits`, token, {
-    message: config.title + ": translation corrections from Kitor",
+    message: `${config.title}: translation corrections from Kitor\n\nTranslation source: ${sourceSha}`,
     tree: createdTree.sha,
     parents: [parent],
   });
   return commit.sha;
+}
+
+export async function canAppendPR(
+  pr: OpenPull,
+  input: Correction,
+  upstream: string,
+  token: string,
+  config: Catalog
+): Promise<boolean> {
+  const comparison = await github(
+    `${endpoint}/compare/${input.base_sha}...${pr.head.sha}?per_page=1`,
+    token
+  );
+  const fork = comparison.merge_base_commit?.sha;
+  if (!fork) return false;
+  if (fork === input.base_sha) return true;
+  try {
+    return await editedRowsMatch(
+      await source(config.path, fork, token),
+      upstream,
+      input.edits,
+      config
+    );
+  } catch (error) {
+    if (error instanceof GitHubError && error.upstreamStatus === 404) return false;
+    throw error;
+  }
 }
 
 export async function appendPR(pr: OpenPull, input: Correction, token: string) {
@@ -266,7 +301,14 @@ export async function appendPR(pr: OpenPull, input: Correction, token: string) {
       config.id === "drifter"
         ? manifestChecksum(await source(MANIFEST, current.head.sha, token), await hash(csv))
         : undefined;
-    const commit = await correctionCommit(current.head.sha, config, csv, manifest, token);
+    const commit = await correctionCommit(
+      current.head.sha,
+      input.base_sha,
+      config,
+      csv,
+      manifest,
+      token
+    );
     const latest: OpenPull = await github(path, token);
     if (
       latest.state !== "open" ||

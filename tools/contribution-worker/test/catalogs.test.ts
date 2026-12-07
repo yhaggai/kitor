@@ -2,8 +2,8 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { test } from "node:test";
 import { catalog, catalogIds, MAX_CATALOG_BYTES } from "../src/catalogs";
-import { apply, validate } from "../src/csv";
-import { findOpenPR, openPR } from "../src/github";
+import { apply, editedRowsMatch, validate } from "../src/csv";
+import { canAppendPR, canonical, findOpenPR, openPR } from "../src/github";
 import type { Env } from "../src/shared";
 
 const fixtures: {
@@ -22,6 +22,78 @@ test("desktop and Worker agree on changes to every beta catalog", async () => {
     assert.equal(await apply(source, edits, config), expected, id);
     await assert.rejects(apply(source, rejected, config), { status: 400 }, id);
   }
+});
+
+test("upstream changes outside edited rows are kept and edited rows must still match", async () => {
+  const { source, edits } = fixtures[0];
+  const config = catalog("undertale");
+  const upstream = source.replace("other,Hi/", "other,Hello/");
+  assert.ok(await editedRowsMatch(source, upstream, edits, config));
+  assert.equal(
+    await apply(upstream, edits, config),
+    fixtures[0].expected.replace("other,Hi/", "other,Hello/")
+  );
+  assert.equal(
+    await editedRowsMatch(source, source.replace("demo,Hi/", "demo,Hello/"), edits, config),
+    false
+  );
+  const removed = source.replace("demo,Hi/,שלום/,draft,\r\n", "");
+  assert.equal(await editedRowsMatch(source, removed, edits, config), false);
+  assert.equal(await editedRowsMatch(removed, source, edits, config), false);
+});
+
+test("canonical source resolves the default branch head and preserves the reviewed snapshot", async (t) => {
+  const base = "a".repeat(40);
+  const head = "b".repeat(40);
+  const config = catalog("undertale");
+  const api = "https://api.github.com/repos/yhaggai/kitor";
+  const endpoints = new Map([
+    [api, Response.json({ default_branch: "v1" })],
+    [`${api}/commits/v1`, Response.json({ sha: head })],
+    [`${api}/compare/${base}...${head}`, Response.json({ status: "ahead" })],
+    [`${api}/contents/${config.path}?ref=${base}`, new Response(fixtures[0].source)],
+  ]);
+  t.mock.method(globalThis, "fetch", async (url: string) => {
+    const response = endpoints.get(url);
+    assert.ok(response, url);
+    endpoints.delete(url);
+    return response;
+  });
+  assert.deepEqual(await canonical(base, "token", config), {
+    branch: "v1",
+    sha: head,
+    csv: fixtures[0].source,
+  });
+  assert.equal(endpoints.size, 0);
+});
+
+test("an existing PR can accept edits only if its fork has the same edited rows", async (t) => {
+  const { source, edits } = fixtures[0];
+  const config = catalog("undertale");
+  const upstream = "a".repeat(40);
+  const fork = "b".repeat(40);
+  const head = "c".repeat(40);
+  const pr = {
+    number: 71,
+    state: "open",
+    html_url: "https://github.com/yhaggai/kitor/pull/71",
+    base: { ref: "v1" },
+    head: { ref: "kitor-contributions/test", sha: head },
+  };
+  const input = { base_sha: upstream, digest: "d".repeat(64), edits };
+  t.mock.method(globalThis, "fetch", async (url: string) => {
+    if (url.endsWith(`/compare/${upstream}...${head}?per_page=1`))
+      return Response.json({ merge_base_commit: { sha: fork } });
+    assert.ok(url.endsWith(`/contents/${config.path}?ref=${fork}`));
+    return new Response(source);
+  });
+  assert.ok(
+    await canAppendPR(pr, input, source.replace("other,Hi/", "other,Hello/"), "token", config)
+  );
+  assert.equal(
+    await canAppendPR(pr, input, source.replace("demo,Hi/", "demo,Hello/"), "token", config),
+    false
+  );
 });
 
 test("all published catalog schemas parse, including the large Disco source and Moomin BOM", async () => {
