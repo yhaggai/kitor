@@ -6,12 +6,11 @@ import json
 from pathlib import Path
 import shutil
 import subprocess
-import sys
 import tempfile
 
 
 HERE = Path(__file__).resolve().parent
-PACKAGER = HERE.parents[2] / "kitor/tools/build_patch_packages.py"
+PACKAGER = HERE.parents[2] / "kitor/tools/build_patch_packages.ts"
 VERSION = "catalog-20261025-steam1"
 
 
@@ -77,7 +76,7 @@ def main():
         manifest = stage / "patch.json"
         manifest.write_text(json.dumps(package, indent=2) + "\n", encoding="utf-8")
         subprocess.run(
-            [sys.executable, str(PACKAGER), str(manifest), "--universal", "--output", str(args.output)],
+            ["bun", str(PACKAGER), str(manifest), "--universal", "--output", str(args.output)],
             check=True,
         )
 
