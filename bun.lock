@@ -12,7 +12,7 @@
     },
     "kitor": {
       "name": "kitor",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "dependencies": {
         "@kitor/registry": "workspace:*",
         "@kitor/ui": "workspace:*",
