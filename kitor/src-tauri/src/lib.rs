@@ -59,7 +59,10 @@ pub fn run() {
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![
+            commands::contribution_commands::export_translation_csv,
+            commands::contribution_commands::import_translation_csv,
             commands::contribution_commands::open_translation_draft,
+            commands::contribution_commands::suggest_translation_niqqud,
             commands::contribution_commands::save_translation_draft,
             commands::contribution_commands::preview_translation_submission,
             commands::contribution_commands::submit_translation_draft,

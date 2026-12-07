@@ -1,7 +1,7 @@
 import { auth, user } from "./auth";
 import { catalog, catalogIds } from "./catalogs";
-import { apply, validate } from "./csv";
-import { appendPR, canonical, findOpenPR, installation, openPR } from "./github";
+import { apply, editedRowsMatch, validate } from "./csv";
+import { appendPR, canAppendPR, canonical, findOpenPR, installation, openPR, source } from "./github";
 import { drainNotifications, reconcileReleases, webhook } from "./notifications";
 import { saveConsent, setContributionEmails, unsubscribe } from "./preferences";
 import { body, type Env, HttpError, hash, json, limit, now, random } from "./shared";
@@ -63,16 +63,29 @@ export default {
           stage = "bot-authentication";
           const token = await installation(env);
           stage = "canonical-source";
-          let { branch, csv: original } = await canonical(input.base_sha, token, config);
+          const { branch, sha, csv: original } = await canonical(input.base_sha, token, config);
           let csv = await apply(original, input.edits, config);
           if (csv === original) throw new HttpError(400, "No corrections to submit");
-          original = "";
           if ((await hash(csv)) !== input.digest)
             throw new HttpError(409, "Preview differs from canonical corrections");
+          const upstream = sha === input.base_sha ? original : await source(config.path, sha, token);
+          let current = input;
+          if (sha !== input.base_sha) {
+            if (!(await editedRowsMatch(original, upstream, input.edits, config)))
+              throw new HttpError(409, "An edited line changed upstream. Reopen the draft and review that correction.");
+            csv = await apply(upstream, input.edits, config);
+            current = { ...input, base_sha: sha, digest: await hash(csv) };
+          }
           stage = "github-pr";
-          const open = await findOpenPR(env, contributor.id, branch, token, config);
+          const candidate = await findOpenPR(env, contributor.id, branch, token, config);
+          const open = candidate && await canAppendPR(candidate, current, upstream, token, config)
+            ? candidate
+            : undefined;
           if (open) csv = "";
-          let id = fingerprint;
+          // A retry must never reuse an orphaned branch built from a different upstream commit.
+          let id = sha === input.base_sha
+            ? fingerprint
+            : await hash(`${fingerprint}:${sha}`);
           for (;;) {
             const previous = await env.DB.prepare(
               "SELECT url FROM submissions WHERE id=? AND status='complete'"
@@ -94,8 +107,8 @@ export default {
           if (config.id === "drifter" || config.id === "drifter-logical")
             await saveConsent(env, id, contributor.id, input.email_opt_in === true);
           const result = open
-            ? await appendPR(open, input, token)
-            : await openPR(input, csv, branch, id, contributor, token);
+            ? await appendPR(open, current, token)
+            : await openPR(current, csv, branch, id, contributor, token);
           await env.DB.prepare(
             "UPDATE submissions SET status='complete',url=?,edits_json=?,lease_until=0 WHERE id=?"
           )

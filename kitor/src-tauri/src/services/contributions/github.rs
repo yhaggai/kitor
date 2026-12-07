@@ -66,6 +66,29 @@ pub async fn api(path: &str, body: Option<Value>, token: Option<&str>) -> Result
     .await?;
     serde_json::from_str(&text).map_err(|_| "Invalid GitHub response".into())
 }
+pub async fn file_blob_sha(path: &str, commit: &str) -> Result<String, String> {
+    let (directory, _) = path.rsplit_once('/').ok_or("Invalid translation source path")?;
+    let entries = api(
+        &format!("repos/{REPO}/contents/{directory}?ref={}", encode(commit)),
+        None,
+        None,
+    )
+    .await?;
+    let entry = entries
+        .as_array()
+        .and_then(|entries| entries.iter().find(|entry| entry["path"].as_str() == Some(path)))
+        .ok_or("This translation source is not yet available on Kitor’s default branch.")?;
+    string(entry, "sha")
+}
+
+pub fn blob_sha(source: &str) -> String {
+    use sha1::{Digest, Sha1};
+    let mut hash = Sha1::new();
+    hash.update(format!("blob {}\0", source.len()));
+    hash.update(source.as_bytes());
+    format!("{:x}", hash.finalize())
+}
+
 pub async fn raw(path: &str, sha: &str, token: Option<&str>) -> Result<String, String> {
     let mut request = client()?
         .get(format!(

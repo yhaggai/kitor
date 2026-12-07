@@ -28,6 +28,10 @@ fn beta_catalog_csv_matches_worker_fixtures() {
             "{}",
             fixture.catalog
         );
+        assert_eq!(
+            imported_edits(config, &fixture.source, &fixture.expected).unwrap(),
+            fixture.edits
+        );
         assert!(apply(config, &fixture.source, &fixture.rejected, true).is_err());
     }
 }
@@ -107,6 +111,7 @@ fn invalid_edits_and_quoted_newlines() {
         value
     );
 }
+
 
 #[test]
 fn source_sync_drops_applied_edits_and_preserves_pending_ones() {

@@ -41,3 +41,11 @@ fn drafts_survive_restart_and_reject_stale_writes() {
         );
     }
 }
+
+#[test]
+fn cached_source_hash_matches_git_blob_id_for_utf8() {
+    assert_eq!(
+        github::blob_sha("שלום\n"),
+        "319a9628524cae3be1420c3fd49683f1212c5bcf"
+    );
+}
