@@ -1,0 +1,12 @@
+{
+  "version": "1.0-kitor2",
+  "stores": {
+    "steam": {
+      "root": "2016_SpaceQuestCollection/sq2/",
+      "created": ["VOL.3", "VOL.4", "WORDS.TOK.EXTENDED", "agi-font-dos.bin"]
+    },
+    "gog": {
+      "created": ["VOL.3", "VOL.4", "WORDS.TOK.EXTENDED", "agi-font-dos.bin"]
+    }
+  }
+}
