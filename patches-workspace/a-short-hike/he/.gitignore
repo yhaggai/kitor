@@ -1,0 +1,6 @@
+__pycache__/
+build/*.csv
+
+# Fonts extracted from or combined with locally owned game assets.
+render-probe/Pixellari-source.ttf
+render-probe/HikeHebrewProbe.ttf
