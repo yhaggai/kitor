@@ -417,7 +417,7 @@ All translation payloads are downloaded on demand and verified against the
 catalog checksum before installation. The app embeds catalog metadata only.
 `patches/download-packages.json` lists platform/edition manifests for patches
 that previously shipped inside the executable. Build their deterministic ZIPs
-with `python3 tools/build_download_packages.py` (from `kitor/`). Add
+with `bun tools/build_download_packages.ts` (from `kitor/`). Add
 `--update-registry` after changing package inputs to refresh URLs and checksums;
 published versions are immutable, so payload updates require a new version.
 The first download archive uses the source version plus `-download1` and the

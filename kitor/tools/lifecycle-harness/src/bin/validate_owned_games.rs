@@ -28,9 +28,9 @@ fn source_path(root: &Path, name: &str) -> Result<PathBuf> {
     Ok(path)
 }
 fn validate_game(package_dir: &Path, manifest_name: &str, owned: &Path) -> Result<Value> {
-    let python = std::env::var("KITOR_VALIDATION_PYTHON").unwrap_or_else(|_| if cfg!(target_os="windows") { "python".into() } else { "python3".into() });
-    let validation = std::process::Command::new(python)
-        .arg(Path::new(env!("CARGO_MANIFEST_DIR")).join("../build_patch_packages.py"))
+    let bun = std::env::var("KITOR_VALIDATION_BUN").unwrap_or_else(|_| "bun".into());
+    let validation = std::process::Command::new(bun)
+        .arg(Path::new(env!("CARGO_MANIFEST_DIR")).join("../build_patch_packages.ts"))
         .args(["--check", "--platform", "windows"])
         .arg(package_dir.join(manifest_name)).output().map_err(err)?;
     if !validation.status.success() {
