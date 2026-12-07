@@ -1,0 +1,9 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import worker,{validURL,extract} from '../worker/index.js';
+const page=p=>'<script type="application/ld+json">'+JSON.stringify(p)+'</script>';
+test('restricts fetch targets including credentials and lookalike domains',()=>{for(const s of ['http://eneba.com/a','https://eneba.com.evil.test/a','https://user@eneba.com/a','https://eneba.com:444/a','https://127.0.0.1'])assert.throws(()=>validURL(s));assert.equal(validURL('https://www.gamivo.com/product/x').hostname,'www.gamivo.com');});
+test('uses product offers and ignores unrelated site prices',()=>{const html=page({'@type':'WebSite',offers:{price:1,priceCurrency:'EUR'}})+page({'@graph':[{'@type':'Product',name:'Game',offers:[{price:20,priceCurrency:'EUR'},{price:18,priceCurrency:'EUR'},{price:2,priceCurrency:'EUR',availability:'https://schema.org/OutOfStock'}]}]});assert.equal(extract(html).price,18);});
+test('supports aggregate offers without inventing a currency',()=>{assert.equal(extract(page({'@type':'Product',offers:{'@type':'AggregateOffer',lowPrice:'10.99',priceCurrency:'USD'}})).currency,'USD');assert.throws(()=>extract(page({'@type':'Product',offers:{price:10}})));});
+test('fails explicitly for blocked markup and mixed currencies',()=>{assert.throws(()=>extract('<html>Cloudflare challenge</html>'));assert.throws(()=>extract(page({'@type':'Product',offers:[{price:10,priceCurrency:'USD'},{price:9,priceCurrency:'EUR'}]})));});
+test('serves interface and rejects unsupported API targets',async()=>{assert.equal((await worker.fetch(new Request('https://local/'))).status,200);const r=await worker.fetch(new Request('https://local/api/check',{method:'POST',body:JSON.stringify({url:'https://example.org'})}));assert.equal(r.status,422);assert.match((await r.json()).error,/supported stores/);});
