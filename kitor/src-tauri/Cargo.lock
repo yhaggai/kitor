@@ -2460,7 +2460,7 @@ dependencies = [
 
 [[package]]
 name = "kitor"
-version = "0.1.10"
+version = "0.1.11"
 dependencies = [
  "base64 0.22.1",
  "bzip2 0.5.2",
