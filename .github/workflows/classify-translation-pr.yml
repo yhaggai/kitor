@@ -1,11 +1,11 @@
-name: Check translation changes
+name: PR checks
 
 on:
-  workflow_call:
-    outputs:
-      translation_only:
-        description: The PR changes only supported Hebrew translation data and matching checksums
-        value: ${{ jobs.classify.outputs.translation_only }}
+  pull_request:
+
+concurrency:
+  group: pr-checks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
@@ -15,19 +15,89 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       translation_only: ${{ steps.classify.outputs.translation_only }}
+      installers: ${{ steps.classify.outputs.installers }}
+      packages: ${{ steps.classify.outputs.packages }}
+      workflow_or_docs_only: ${{ steps.classify.outputs.workflow_or_docs_only }}
     steps:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
-        if: github.event_name == 'pull_request'
         with:
           persist-credentials: false
-          fetch-depth: 0
-      - name: Validate subtitle-only changes
+          fetch-depth: 1
+      - name: Fetch comparison base without history
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          GH_TOKEN: ${{ github.token }}
+        # The checkout intentionally does not persist credentials. Use the
+        # runner's GitHub CLI credential helper only for this fetch.
+        run: git -c credential.helper= -c 'credential.helper=!gh auth git-credential' fetch --no-tags --depth=1 origin "$BASE_SHA"
+      - name: Validate translation-only changes
         id: classify
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: python3 kitor/tools/check_pr_scope.py "$BASE_SHA" >> "$GITHUB_OUTPUT"
+
+  installers:
+    needs: classify
+    if: needs.classify.outputs.translation_only != 'true' && needs.classify.outputs.installers == 'true'
+    uses: ./.github/workflows/build-installers.yml
+
+  packages:
+    needs: classify
+    if: needs.classify.outputs.translation_only != 'true' && needs.classify.outputs.packages == 'true'
+    # The reusable workflow also contains publishing jobs restricted to push.
+    permissions:
+      contents: write
+    uses: ./.github/workflows/validate-patch-packages.yml
+
+  codeql:
+    needs: classify
+    if: >-
+      github.base_ref == 'v1' &&
+      needs.classify.outputs.translation_only != 'true' &&
+      needs.classify.outputs.workflow_or_docs_only != 'true'
+    permissions:
+      contents: read
+      security-events: write
+    uses: ./.github/workflows/codeql.yml
+
+  workflow-security:
+    needs: classify
+    if: github.base_ref == 'v1' && needs.classify.outputs.translation_only != 'true'
+    permissions:
+      contents: read
+      security-events: write
+    uses: ./.github/workflows/zizmor.yml
+
+  dependencies:
+    needs: classify
+    if: github.base_ref == 'v1' && needs.classify.outputs.translation_only != 'true'
+    permissions:
+      actions: read
+      contents: read
+      security-events: write
+    uses: ./.github/workflows/osv-scanner.yml
+
+  osv-pr-result:
+    # Keep the check name required by branch protection on v1.
+    name: scan-pr / osv-scan
+    needs: [classify, dependencies]
+    if: always() && github.base_ref == 'v1'
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Verify scan or translation-only result
+        env:
+          CLASSIFIER_RESULT: ${{ needs.classify.result }}
+          TRANSLATION_ONLY: ${{ needs.classify.outputs.translation_only }}
+          SCAN_RESULT: ${{ needs.dependencies.result }}
         run: |
-          translation_only=false
-          if [[ -n "$BASE_SHA" ]]; then
-            translation_only=$(python3 kitor/tools/check_translation_pr.py "$BASE_SHA")
+          if [[ "$CLASSIFIER_RESULT" == success ]]; then
+            if [[ "$TRANSLATION_ONLY" == true && "$SCAN_RESULT" == skipped ]]; then
+              exit 0
+            fi
+            if [[ "$TRANSLATION_ONLY" == false && "$SCAN_RESULT" == success ]]; then
+              exit 0
+            fi
           fi
-          echo "translation_only=$translation_only" >> "$GITHUB_OUTPUT"
+          echo '::error::OSV scan or translation classification did not complete successfully.'
+          exit 1
