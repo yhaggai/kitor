@@ -8,6 +8,16 @@ const collator = new Intl.Collator(undefined, { numeric: true });
 const catalog = JSON.parse(get("catalog").textContent);
 const generated = JSON.parse(get("generated-clips").textContent);
 
+const safeMediaUrl = (value) => {
+  if (!value) return undefined;
+  try {
+    const parsed = new URL(value, window.location.href);
+    return (parsed.protocol === "http:" || parsed.protocol === "https:") ? parsed.href : undefined;
+  } catch {
+    return undefined;
+  }
+};
+
 let clips = [];
 let visible = [];
 let selected;
@@ -80,7 +90,10 @@ function selectClip(clip, play = false) {
     player.removeAttribute("src");
     if (audioUrl) URL.revokeObjectURL(audioUrl);
     audioUrl = clip?.file ? URL.createObjectURL(clip.file) : undefined;
-    if (clip) player.src = audioUrl || clip.url;
+    if (clip) {
+      const source = audioUrl || safeMediaUrl(clip.url);
+      if (source) player.src = source;
+    }
     player.load();
     player.playbackRate = Number(get("speed").value);
   }
