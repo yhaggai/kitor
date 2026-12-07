@@ -117,6 +117,46 @@ fn key(record: &csv::StringRecord) -> String {
     )
 }
 
+pub fn reconcile_edits(
+    config: &Catalog,
+    original: &str,
+    upstream: &str,
+    edits: &BTreeMap<String, String>,
+) -> Result<Option<BTreeMap<String, String>>, String> {
+    if original == upstream || edits.is_empty() {
+        return Ok(Some(edits.clone()));
+    }
+    let edited_rows = |source: &str| -> Result<_, String> {
+        let mut selected = BTreeMap::new();
+        for (record, _, _) in read(config, source)?.into_iter().skip(config.skip) {
+            for &col in &config.editable {
+                let key = config.row_key(&record, col);
+                if edits.contains_key(&key) {
+                    selected.insert(key, (record.clone(), col));
+                }
+            }
+        }
+        Ok(selected)
+    };
+    let original = edited_rows(original)?;
+    let upstream = edited_rows(upstream)?;
+    let mut pending = BTreeMap::new();
+    for (key, value) in edits {
+        let (Some(before), Some(after)) = (original.get(key), upstream.get(key)) else {
+            return Ok(None);
+        };
+        let (record, col) = after;
+        if &record[*col] == value {
+            continue;
+        }
+        if before != after {
+            return Ok(None);
+        }
+        pending.insert(key.clone(), value.clone());
+    }
+    Ok(Some(pending))
+}
+
 pub fn rows(config: &Catalog, source: &str) -> Result<Vec<Row>, String> {
     let mut seen = HashSet::new();
     let mut result = Vec::new();

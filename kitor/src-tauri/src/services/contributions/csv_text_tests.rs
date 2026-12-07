@@ -107,3 +107,27 @@ fn invalid_edits_and_quoted_newlines() {
         value
     );
 }
+
+#[test]
+fn source_sync_drops_applied_edits_and_preserves_pending_ones() {
+    let config = catalog("undertale").unwrap();
+    let source = "key,english,hebrew,status,translator_note\ndemo,Hi,שלום,draft,\nother,Hi,שלום,draft,";
+    let edits = BTreeMap::from([
+        ("2:demo".into(), "היי".into()),
+        ("2:other".into(), "להתראות".into()),
+    ]);
+    let merged = source.replace("demo,Hi,שלום", "demo,Hi,היי");
+    assert_eq!(
+        reconcile_edits(config, source, &merged, &edits).unwrap(),
+        Some(BTreeMap::from([("2:other".into(), "להתראות".into())]))
+    );
+    let all_merged = merged.replace("other,Hi,שלום", "other,Hi,להתראות");
+    assert_eq!(
+        reconcile_edits(config, source, &all_merged, &edits).unwrap(),
+        Some(BTreeMap::new())
+    );
+    let changed = merged.replace("other,Hi", "other,Hello");
+    let removed = merged.replace("\nother,Hi,שלום,draft,", "");
+    assert_eq!(reconcile_edits(config, source, &changed, &edits).unwrap(), None);
+    assert_eq!(reconcile_edits(config, source, &removed, &edits).unwrap(), None);
+}
