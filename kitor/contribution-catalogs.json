@@ -304,5 +304,20 @@
     "editable": [6, 7],
     "skip": 1,
     "tokens": "<[^<>\\n]{1,100}>|\\{[^<>\\n]+\\}|[0-9]+"
+  },
+  {
+    "id": "sq6",
+    "game": null,
+    "title": "Space Quest 6: Roger Wilco in the Spinal Frontier",
+    "label": "Hebrew prototype",
+    "path": "patches-workspace/sq6/he/translation-catalog.csv",
+    "header": ["key", "english", "hebrew", "talker"],
+    "key": 0,
+    "english": 1,
+    "editable": [2],
+    "speaker": 3,
+    "context": [0],
+    "skip": 1,
+    "tokens": "\\|[^|]+\\||%[sdif]|\\\\[0-9a-fA-F]{2}"
   }
 ]
