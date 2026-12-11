@@ -46,3 +46,5 @@ pub mod contributions;
 pub mod runtime_cleanup;
 
 pub mod install_cancellation;
+
+pub mod analytics;
