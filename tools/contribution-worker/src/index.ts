@@ -1,3 +1,4 @@
+import { recordAppOpen } from "./analytics";
 import { auth, user } from "./auth";
 import { catalog, catalogIds } from "./catalogs";
 import { apply, validate } from "./csv";
@@ -13,6 +14,10 @@ export default {
       if (path === "/notifications/unsubscribe") return await unsubscribe(req, env);
       if (req.method === "POST" && req.headers.has("origin"))
         throw new HttpError(403, "Use the Kitor desktop app");
+      if (path === "/analytics/app-open" && req.method === "POST") {
+        stage = "analytics";
+        return await recordAppOpen(req, env);
+      }
       if (path === "/health")
         return json({
           service: "kitor-contribution-worker",
