@@ -301,3 +301,18 @@ Apply `0003_email_consent.sql` before running the updated backend.
 The deployment was performed explicitly from the contribution branch. This does
 not configure GitHub Actions environment secrets or enable automatic deployments.
 Production deployment remains separate. The isolated test account is unsubscribed.
+
+### Desktop usage analytics
+
+Set `GA_MEASUREMENT_ID` to a dedicated GA4 web stream's measurement ID and
+`GA_API_SECRET` to that stream's Measurement Protocol API secret. With
+Infisical, set both in the Worker deployment environment. With GitHub Actions
+configuration, use an environment variable for the measurement ID and an
+environment secret for the API secret. The Worker skips forwarding when both
+settings are absent. The desktop build uses its existing
+`KITOR_CONTRIBUTION_API_URL`.
+
+Filter reports to `app_open` and use **Total users** over the selected period
+to count installations that launched Kitor with usage analytics enabled.
+Register `app_version` and `os_family` as event-scoped custom dimensions if
+you want to break down those launches by version and OS family.

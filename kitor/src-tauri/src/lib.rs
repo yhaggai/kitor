@@ -38,6 +38,9 @@ pub fn run() {
                 }
             };
 
+            #[cfg(not(debug_assertions))]
+            services::analytics::record_open(&app_data_dir, app.package_info().version.to_string());
+
             services::registry_service::updates::initialize(&app_data_dir);
             let db = match tauri::async_runtime::block_on(db::init_db(&app_data_dir)) {
                 Ok(db) => db,
@@ -61,6 +64,8 @@ pub fn run() {
         .invoke_handler(tauri::generate_handler![
             commands::contribution_commands::export_translation_csv,
             commands::contribution_commands::import_translation_csv,
+            services::analytics::analytics_enabled,
+            services::analytics::set_analytics_enabled,
             commands::contribution_commands::open_translation_draft,
             commands::contribution_commands::suggest_translation_niqqud,
             commands::contribution_commands::save_translation_draft,

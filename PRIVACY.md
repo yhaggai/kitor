@@ -1,6 +1,6 @@
 # Kitor desktop privacy policy
 
-Updated: 12 November 2026.
+Updated: 30 November 2026.
 
 Kitor stores its game library, local installation paths, settings, patch history,
 and related account state on the user's computer. Scanning and patching operate
@@ -28,8 +28,27 @@ a game can also contact that store.
 Requested downloads may contact GitHub, other catalog-listed patch hosts, Steam,
 GOG, or ScummVM. On Windows, the installer downloads Microsoft's WebView2
 bootstrapper if the required runtime is missing. Microsoft handles that download
-and installation. Kitor does not include dedicated analytics or automatic crash
-reporting.
+and installation. Kitor does not send automatic crash reports.
+
+## Optional desktop analytics
+
+Usage analytics is off by default. If you enable **Share usage analytics** in
+Kitor Settings, starting with the next launch the app sends your random
+installation ID, operating system family, Kitor version, and launch time to
+Kitor's Cloudflare service. The service forwards those fields to Google
+Analytics to measure how many installations launch Kitor and which versions
+are in use. The ID is stored locally and is unrelated to your sign-in or game
+accounts. The analytics payload does not include account identifiers, game
+lists, or file paths.
+
+Cloudflare receives ordinary connection metadata, including your IP address.
+Kitor's service uses a short-lived, hashed value derived from that address to
+rate-limit requests and does not include the address in the event sent to Google.
+You can stop future events in Settings. Turning analytics off removes the local
+ID. If you enable it again, Kitor creates a new one. This does not erase events
+already sent to Google Analytics.
+
+[How Google uses data from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
 
 ## Translation contributions
 
