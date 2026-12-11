@@ -1,4 +1,4 @@
-import { body, type Env, HttpError, hash, limit } from "./shared";
+import { body, hash, HttpError, limit, type Env } from "./shared";
 
 const operatingSystems = new Map([
   ["windows", "Windows"],
@@ -13,16 +13,11 @@ export async function recordAppOpen(req: Request, env: Env): Promise<Response> {
   const os = typeof operating_system === "string" && operatingSystems.get(operating_system);
   const versionPattern = /^\d+\.\d+\.\d+(?:[-+][\w.+-]+)?$/;
   if (
-    typeof client_id !== "string" ||
-    !/^[\w-]{22}$/.test(client_id) ||
-    !os ||
-    typeof app_version !== "string" ||
-    app_version.length > 64 ||
-    !versionPattern.test(app_version) ||
-    typeof timestamp_micros !== "number" ||
+    typeof client_id !== "string" || !/^[\w-]{22}$/.test(client_id) ||
+    !os || typeof app_version !== "string" || app_version.length > 64 ||
+    !versionPattern.test(app_version) || typeof timestamp_micros !== "number" ||
     !Number.isSafeInteger(timestamp_micros)
-  )
-    throw new HttpError(400, "Invalid app launch event");
+  ) throw new HttpError(400, "Invalid app launch event");
 
   const received = Date.now() * 1000;
   const difference = received - timestamp_micros;
@@ -32,7 +27,7 @@ export async function recordAppOpen(req: Request, env: Env): Promise<Response> {
   const ip = req.headers.get("CF-Connecting-IP");
   if (ip) {
     const hour = Math.floor(received / (3600 * 1_000_000));
-    await limit(env, "analytics:" + (await hash(`${env.GA_API_SECRET}:${hour}:${ip}`)), 120, 3600);
+    await limit(env, "analytics:" + await hash(`${env.GA_API_SECRET}:${hour}:${ip}`), 120, 3600);
   }
 
   const url = new URL("https://www.google-analytics.com/mp/collect");

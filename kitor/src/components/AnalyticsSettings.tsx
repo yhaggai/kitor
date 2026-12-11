@@ -55,13 +55,7 @@ export default function AnalyticsSettings() {
         >
           {hebrew ? "מדיניות פרטיות" : "Privacy policy"}
         </button>
-        {failed && (
-          <p role="alert">
-            {hebrew
-              ? "לא ניתן לעדכן את הגדרת נתוני השימוש."
-              : "Could not update the usage analytics setting."}
-          </p>
-        )}
+        {failed && <p role="alert">{hebrew ? "לא ניתן לעדכן את הגדרת נתוני השימוש." : "Could not update the usage analytics setting."}</p>}
       </CardContent>
     </Card>
   );

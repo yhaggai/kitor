@@ -64,7 +64,10 @@ pub fn run() {
             // Store state
             app.manage(AppState { db, app_data_dir });
             #[cfg(debug_assertions)]
-            eprintln!("[startup] backend ready after {:?}", setup_started.elapsed());
+            eprintln!(
+                "[startup] backend ready after {:?}",
+                setup_started.elapsed()
+            );
 
             Ok(())
         })
