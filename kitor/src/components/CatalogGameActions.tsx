@@ -1,5 +1,5 @@
 import { Store } from "@kitor/registry";
-import { gogIcon, kitorIcon, ManageMenu, steamIcon, useTranslation } from "@kitor/ui";
+import { gogIcon, kitorIcon, steamIcon, useTranslation } from "@kitor/ui";
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import { invoke } from "@tauri-apps/api/core";
 import { openUrl } from "@tauri-apps/plugin-opener";
@@ -28,6 +28,7 @@ import { type Game, useAppStore } from "@/store/store";
 
 type CatalogGameActionsProps = {
   scummvmId: string;
+  scanInstallations: () => Promise<void>;
   steamAppId?: number | null;
   gogId?: number | null;
   gogInstallerPath?: string | null;
@@ -36,6 +37,7 @@ type CatalogGameActionsProps = {
 
 export function CatalogGameActions({
   scummvmId,
+  scanInstallations,
   steamAppId,
   gogId,
   gogInstallerPath,
@@ -57,6 +59,7 @@ export function CatalogGameActions({
   const [waitingForClient, setWaitingForClient] = useState(false);
   const [scanning, setScanning] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
+  const [installationNotFound, setInstallationNotFound] = useState(false);
   const [clientError, setClientError] = useState<string | null>(null);
   const [opening, setOpening] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -113,11 +116,13 @@ export function CatalogGameActions({
   async function refreshGame() {
     if (refreshing) return;
     setRefreshing(true);
+    setInstallationNotFound(false);
     setError(null);
     try {
-      await invoke("scan_installed_games");
-      const games = await invoke<Game[]>("get_games_with_patches");
-      useAppStore.getState().setGames(games);
+      await scanInstallations();
+      setInstallationNotFound(
+        !useAppStore.getState().games.some((game) => game.scummvm_id === scummvmId)
+      );
     } catch (err) {
       setError(String(err));
     } finally {
@@ -250,15 +255,6 @@ export function CatalogGameActions({
                       {installLabel(provider)}
                     </DropdownMenu.Item>
                   ))}
-                  <DropdownMenu.Separator className="my-1 h-px bg-border" />
-                  <DropdownMenu.Item
-                    className="flex items-center gap-2 cursor-pointer rounded-sm px-3 py-2 text-sm text-foreground outline-none data-[highlighted]:bg-accent data-[disabled]:opacity-50"
-                    disabled={refreshing}
-                    onSelect={() => void refreshGame()}
-                  >
-                    <RefreshCw className={refreshing ? "h-4 w-4 animate-spin" : "h-4 w-4"} />
-                    {t(refreshing ? "Refreshing…" : "Refresh game")}
-                  </DropdownMenu.Item>
                 </DropdownMenu.Content>
               </DropdownMenu.Portal>
             </DropdownMenu.Root>
@@ -273,13 +269,19 @@ export function CatalogGameActions({
           {t("Get the game")}
         </button>
       ) : null}
-      {!gogId && !steamAppId && (
-        <ManageMenu label={t("Refresh game")}>
-          <Button variant="outline" disabled={refreshing} onClick={() => void refreshGame()}>
-            <RefreshCw className={refreshing ? "h-4 w-4 animate-spin" : "h-4 w-4"} />
-            {t(refreshing ? "Refreshing…" : "Refresh game")}
-          </Button>
-        </ManageMenu>
+      <Button
+        variant="outline"
+        disabled={refreshing}
+        aria-busy={refreshing}
+        onClick={() => void refreshGame()}
+      >
+        <RefreshCw aria-hidden="true" className={refreshing ? "h-4 w-4 animate-spin" : "h-4 w-4"} />
+        {t(refreshing ? "Looking for the installed game…" : "Refresh game")}
+      </Button>
+      {installationNotFound && (
+        <p role="status" className="kt-game-action-status">
+          {t("Kitor couldn't find the game installation.")}
+        </p>
       )}
       {!ownsGog && !ownsSteam && (
         <button
@@ -387,13 +389,11 @@ export function CatalogGameActions({
                 const installed = games.find((game) => game.scummvm_id === scummvmId);
                 if (installed) {
                   setWaitingForClient(false);
-                  if (steamAppId)
-                    useGogInstallFlow.getState().show({
-                      steamAppId,
-                      gameId: scummvmId,
-                      installedGameId: installed.id,
-                    });
-                  useAppStore.getState().setGames(games);
+                  const store = useAppStore.getState();
+                  store.setGames(games);
+                  store.setHighlightedGameId(installed.id);
+                  store.setActiveTab("library");
+                  window.scrollTo({ top: 0, behavior: "instant" });
                 } else {
                   setClientError(
                     "The game was not found yet. Finish installing it in Steam, then try again."

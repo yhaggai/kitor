@@ -41,6 +41,7 @@ pub struct LaunchProfile {
     pub runtime: Option<String>,
     pub runtime_data: Option<String>,
     pub preparation: Option<LaunchPreparation>,
+    pub scummvm_detection_file: Option<String>,
 }
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -174,6 +175,12 @@ impl GameBehavior {
                     .chain(profile.runtime_data.iter())
                 {
                     validate_relative(path)?;
+                }
+                if let Some(file) = &profile.scummvm_detection_file {
+                    validate_relative(file)?;
+                    if file.contains('/') || profile.is_native() {
+                        return Err("ScummVM detection files require a single filename and a ScummVM launch profile".into());
+                    }
                 }
                 if profile.validate_on_import && profile.commands.is_empty() {
                     return Err("Import validation requires native commands".into());

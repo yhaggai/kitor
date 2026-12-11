@@ -80,7 +80,11 @@ fn add_runtime_data(cmd: &mut Command, app_data_dir: &Path, profile: &super::gam
     }
 }
 
-async fn start_game_process(cmd: &mut Command, log_path: &Path) -> Result<(), String> {
+async fn start_game_process(
+    cmd: &mut Command,
+    log_path: &Path,
+    on_exit: impl FnOnce() + Send + 'static,
+) -> Result<(), String> {
     let log = std::fs::File::create(log_path)
         .map_err(|e| format!("Failed to create launch log: {}", e))?;
     cmd.stderr(std::process::Stdio::from(log));
@@ -93,7 +97,10 @@ async fn start_game_process(cmd: &mut Command, log_path: &Path) -> Result<(), St
         }
     } else {
         // Reap the process when play ends without blocking the UI.
-        std::thread::spawn(move || { let _ = child.wait(); });
+        std::thread::spawn(move || {
+            let _ = child.wait();
+            on_exit();
+        });
     }
     Ok(())
 }
@@ -103,6 +110,7 @@ pub async fn launch_game(
     game_id: i32,
     app_data_dir: &PathBuf,
     app_handle: &tauri::AppHandle,
+    on_exit: impl FnOnce() + Send + 'static,
 ) -> Result<(), String> {
     let _operation = super::patch_service::PATCH_OPERATION.try_lock()
         .map_err(|_| "A translation operation is running. Launch after it finishes.")?;
@@ -117,11 +125,23 @@ pub async fn launch_game(
     println!("Title: {}", game.title);
     println!("Install Path: {}", game.install_path);
 
-    let behavior = super::game_behavior::for_game(&game.scummvm_id)?;
-    let state = super::patch_state::resolve(db, &game, app_data_dir, &behavior).await?;
+    let definition = super::registry_service::load_registry()?
+        .games
+        .into_iter()
+        .find(|definition| definition.scummvm_id == game.scummvm_id);
+    if definition.as_ref().is_some_and(|definition| !definition.supports_current_platform()) {
+        return Err("This game edition does not support the current operating system".into());
+    }
+    let behavior = definition.map(|definition| definition.behavior).unwrap_or_default();
+    let state = super::patch_state::resolve(db, &game, app_data_dir, &behavior, false).await?;
     let profile = behavior.launch_profile(state.is_patched());
     if let Some(mut cmd) = super::game_adapters::native_command(&profile, Path::new(&game.install_path))? {
-        return start_game_process(&mut cmd, &app_data_dir.join(format!("launch-{}.log", game.id))).await;
+        return start_game_process(
+            &mut cmd,
+            &app_data_dir.join(format!("launch-{}.log", game.id)),
+            on_exit,
+        )
+        .await;
     }
 
     // Get or download ScummVM
@@ -182,7 +202,12 @@ pub async fn launch_game(
         println!("Executing command: {:?}", cmd);
         println!("=====================");
         
-        start_game_process(&mut cmd, &app_data_dir.join(format!("launch-{}.log", game.id))).await?;
+        start_game_process(
+            &mut cmd,
+            &app_data_dir.join(format!("launch-{}.log", game.id)),
+            on_exit,
+        )
+        .await?;
     }
     
     #[cfg(not(target_os = "macos"))]
@@ -204,15 +229,20 @@ pub async fn launch_game(
         println!("Executing command: {:?}", cmd);
         println!("=====================");
 
-        start_game_process(&mut cmd, &app_data_dir.join(format!("launch-{}.log", game.id))).await?;
+        start_game_process(
+            &mut cmd,
+            &app_data_dir.join(format!("launch-{}.log", game.id)),
+            on_exit,
+        )
+        .await?;
     }
 
     // Update last_played
     let mut active_game: game::ActiveModel = game.into();
     active_game.last_played = Set(Some(crate::date_time::now_naive()));
-    active_game.update(db)
-        .await
-        .map_err(|e| format!("Failed to update last_played: {}", e))?;
+    if let Err(error) = active_game.update(db).await {
+        eprintln!("Failed to update last_played: {error}");
+    }
 
     Ok(())
 }

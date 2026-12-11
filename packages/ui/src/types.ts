@@ -17,6 +17,8 @@ export type GameSummary = {
   screenshots?: { src: string; alt?: string; sourceUrl?: string }[];
   description?: string;
   searchTerms?: string;
+  windowsOnly?: boolean;
+  supportsCurrentPlatform?: boolean;
   status: GameStatus;
   language?: string;
   author?: string;

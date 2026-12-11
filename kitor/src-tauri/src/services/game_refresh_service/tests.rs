@@ -73,7 +73,17 @@ fn verifies_patch_bytes_without_changing_them() {
             .unwrap()
             .is_empty()
     );
+    let verify_cached = || {
+        patch_lifecycle::verify_installed_cached(&backup, &root, "test", "1").unwrap()
+    };
+    assert!(verify_cached().is_empty());
+    assert!(backup.join("verification-cache-v1.json").is_file());
+    assert!(verify_cached().is_empty());
+    std::fs::write(root.join("removed"), b"replaced").unwrap();
+    assert_eq!(verify_cached(), ["removed: changed"]);
+    std::fs::remove_file(root.join("removed")).unwrap();
     std::fs::write(&file, b"changed").unwrap();
+    assert_eq!(verify_cached(), ["patched: changed"]);
     assert_eq!(
         patch_lifecycle::verify_installed(&backup, &root, "test", "1")
             .unwrap()
