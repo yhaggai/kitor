@@ -34,7 +34,7 @@ pub fn scummvm_paths(
     if !source.is_file() {
         return Err(format!("ScummVM detection file missing: {file}"));
     }
-    let launch = super::patch_lifecycle::safe_path(staging, file)?;
+    let launch = super::patch_lifecycle::safe_path(staging, "scummvm-detection")?;
     std::fs::create_dir_all(&launch).map_err(|e| e.to_string())?;
     let destination = super::patch_lifecycle::safe_path(&launch, file)?;
     let staged_file = tempfile::NamedTempFile::new_in(&launch).map_err(|e| e.to_string())?;
