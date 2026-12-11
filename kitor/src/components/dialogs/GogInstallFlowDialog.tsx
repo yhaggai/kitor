@@ -8,6 +8,7 @@ import { PatchInstallProgress } from "@/components/dialogs/InstallPatchDialog";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { useGameCardState } from "@/hooks/useGameCardState";
+import { launchGame, useGameLaunchActive } from "@/store/gameLaunch";
 import { useGogLibrary } from "@/store/gog";
 import { useGogDownload } from "@/store/gogDownload";
 import { useGogInstallFlow } from "@/store/gogInstallFlow";
@@ -24,7 +25,7 @@ export function GogInstallFlowDialog() {
   const [loggingIn, setLoggingIn] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [capability, setSupported] = useState<{ gameId: string; value: boolean } | null>(null);
-  const [launching, setLaunching] = useState(false);
+  const launchActive = useGameLaunchActive(download.installedGameId);
   const steam = target?.steamAppId !== undefined;
   const active = target?.gameId === download.gameId;
   const cancelled = active && download.cancelled;
@@ -167,15 +168,12 @@ export function GogInstallFlowDialog() {
   }
   async function play() {
     if (download.installedGameId === null) return;
-    setLaunching(true);
     setError(null);
     try {
-      await invoke("launch_game", { gameId: download.installedGameId });
+      if (!(await launchGame(download.installedGameId))) return;
       useGogInstallFlow.setState({ open: false, target: null });
     } catch (err) {
       setError(String(err));
-    } finally {
-      setLaunching(false);
     }
   }
 
@@ -336,7 +334,7 @@ export function GogInstallFlowDialog() {
           </div>
           <div className="gog-installer-actions">
             {complete ? (
-              <Button onClick={() => void play()} disabled={launching}>
+              <Button onClick={() => void play()} disabled={launchActive}>
                 {t("Play the game")}
               </Button>
             ) : active && download.busy ? (

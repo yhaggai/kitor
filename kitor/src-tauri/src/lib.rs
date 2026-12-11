@@ -41,6 +41,11 @@ pub fn run() {
             #[cfg(not(debug_assertions))]
             services::analytics::record_open(&app_data_dir, app.package_info().version.to_string());
 
+            // Initialize database
+            #[cfg(debug_assertions)]
+            let setup_started = std::time::Instant::now();
+            #[cfg(debug_assertions)]
+            eprintln!("[startup] initializing database");
             services::registry_service::updates::initialize(&app_data_dir);
             let db = match tauri::async_runtime::block_on(db::init_db(&app_data_dir)) {
                 Ok(db) => db,
@@ -58,13 +63,21 @@ pub fn run() {
 
             // Store state
             app.manage(AppState { db, app_data_dir });
+            #[cfg(debug_assertions)]
+            eprintln!(
+                "[startup] backend ready after {:?}",
+                setup_started.elapsed()
+            );
 
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![
             services::analytics::analytics_enabled,
             services::analytics::set_analytics_enabled,
+            commands::contribution_commands::export_translation_csv,
+            commands::contribution_commands::import_translation_csv,
             commands::contribution_commands::open_translation_draft,
+            commands::contribution_commands::suggest_translation_niqqud,
             commands::contribution_commands::save_translation_draft,
             commands::contribution_commands::preview_translation_submission,
             commands::contribution_commands::submit_translation_draft,

@@ -26,6 +26,8 @@ export type GameHealth = {
 
 type Game = {
   health?: GameHealth | null;
+  platforms?: Platforms | null;
+  supports_current_platform?: boolean;
   id: number;
   tags?: Tag[];
   translation_beta?: boolean;
@@ -63,7 +65,8 @@ type Patch = Pick<
   gog_id?: number | null;
   gog_installer_path?: string | null;
   add_to_cart_url?: string | null;
-  platforms?: Platforms;
+  platforms?: Platforms | null;
+  supports_current_platform?: boolean;
   tags?: Tag[];
   translation_beta?: boolean;
   added_on?: string;

@@ -31,6 +31,7 @@ import { usePublishedDescription } from "@/lib/descriptionFeed";
 import { primaryGameAction } from "@/lib/gameAction";
 import { patchOptionLabel, selectedPatchOption } from "@/lib/patchOptions";
 import { gameSummary } from "@/lib/presentation";
+import { launchGame, useGameLaunchActive } from "@/store/gameLaunch";
 import type { Game, GameHealth } from "@/store/store";
 import { useAppStore } from "@/store/store";
 
@@ -73,6 +74,7 @@ function PatchVersionTooltip({
 }
 
 export default function GameCard({ game, collection, onRemove, onBack }: GameCardProps) {
+  const launchActive = useGameLaunchActive(game.id);
   const description = usePublishedDescription(game.scummvm_id);
   const { t, language } = useTranslation();
   const displayTitle = language === "he" ? game.title_he?.trim() || game.title : game.title;
@@ -205,13 +207,14 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
   };
 
   const handleLaunch = async () => {
+    if (launchActive) return;
     if (game.requires_scummvm !== false && !isScummVMReady) {
       actions.showScummVMDialog();
       return;
     }
 
     try {
-      await invoke("launch_game", { gameId: game.id });
+      await launchGame(game.id);
     } catch (error) {
       console.error("Failed to launch game:", error);
 
@@ -409,7 +412,7 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
     (!game.health || game.health.patch_status === "not_installed");
   const action = primaryGameAction({
     inLibrary: true,
-    filesReady: gameReady,
+    filesReady: gameReady && game.supports_current_platform !== false,
     patched: hasPatch,
     patchAvailable: !!game.has_available_patch,
     purchased: true,
@@ -477,8 +480,8 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
                       }[game.health.patch_status]
                     }
                   </p>
-                  {game.health.details.map((detail, index) => (
-                    <p key={`${index}-${detail}`}>{detail}</p>
+                  {[...new Set(game.health.details)].map((detail) => (
+                    <p key={detail}>{detail}</p>
                   ))}
                   <p>
                     {t("Checked")} {new Date(game.health.checked_at).toLocaleTimeString()}
@@ -558,7 +561,7 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
                 type="button"
                 className="kt-game-action kt-game-action--play"
                 onClick={handleLaunch}
-                disabled={busy}
+                disabled={busy || launchActive}
               >
                 {state.isRestoring ? (
                   <span>
@@ -583,7 +586,7 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
                 type="button"
                 className={`kt-game-action ${showInstallPatch ? "kt-game-action--link" : "kt-game-action--play"}`}
                 onClick={handleLaunch}
-                disabled={busy}
+                disabled={busy || launchActive}
               >
                 {t("Play without translation")}
               </button>
@@ -644,7 +647,7 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
                   <DropdownMenu.Item
                     className="flex cursor-pointer items-center rounded-sm px-2 py-2 text-sm text-foreground outline-none hover:bg-accent focus:bg-accent"
                     onSelect={handleLaunch}
-                    disabled={busy}
+                    disabled={busy || launchActive}
                   >
                     <Play className="mr-2 h-4 w-4" />
                     {showPlay ? t("Play!") : t("Play without translation")}
@@ -744,10 +747,14 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
       />
 
       <InstallPatchDialog
-        onCancel={patchInstallRunId ? () => {
-          void invoke("cancel_game_install", { runId: patchInstallRunId });
-        } : undefined}
         gameId={game.scummvm_id}
+        onCancel={
+          patchInstallRunId
+            ? () => {
+                void invoke("cancel_game_install", { runId: patchInstallRunId });
+              }
+            : undefined
+        }
         updating={!!updatePatch}
         gameTitle={displayTitle}
         open={state.showInstallDialog}

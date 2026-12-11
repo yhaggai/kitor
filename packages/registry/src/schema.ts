@@ -66,15 +66,25 @@ export const CommandSchema = z.strictObject({
   env: z.record(text, z.string()).optional(),
   required_files: z.array(relativePath).optional(),
 });
-export const LaunchProfileSchema = z.strictObject({
-  validate_on_import: z.boolean().optional(),
-  commands: z.partialRecord(PlatformSchema, CommandSchema).optional(),
-  subdirectory: nullableText,
-  args: z.array(z.string()).optional(),
-  runtime: nullableText,
-  runtime_data: nullableText,
-  preparation: LaunchPreparationSchema.nullish(),
-});
+export const LaunchProfileSchema = z
+  .strictObject({
+    validate_on_import: z.boolean().optional(),
+    commands: z.partialRecord(PlatformSchema, CommandSchema).optional(),
+    subdirectory: nullableText,
+    args: z.array(z.string()).optional(),
+    runtime: nullableText,
+    runtime_data: nullableText,
+    preparation: LaunchPreparationSchema.nullish(),
+    scummvm_detection_file: text.regex(/^(?!\.{1,2}$)[^/\\:]+$/).optional(),
+  })
+  .refine(
+    (profile) =>
+      !profile.scummvm_detection_file || Object.keys(profile.commands ?? {}).length === 0,
+    {
+      path: ["scummvm_detection_file"],
+      message: "Detection files require a ScummVM launch profile",
+    }
+  );
 export const DetectionFileCheckSchema = z.discriminatedUnion("kind", [
   z.strictObject({
     kind: z.literal(DetectionCheckKind.Text),

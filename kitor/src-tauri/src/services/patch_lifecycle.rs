@@ -321,6 +321,70 @@ pub fn archive_replaced_installation(dir: &Path, target: &Path) -> Result<()> {
 
 /// Recover any interrupted update, then inspect installed bytes.
 pub fn verify_installed(dir: &Path, target: &Path, game: &str, version: &str) -> Result<Vec<String>> {
+    verify_installation(dir, target, game, version, None)
+}
+
+pub fn verify_installed_cached(
+    dir: &Path,
+    target: &Path,
+    game: &str,
+    version: &str,
+) -> Result<Vec<String>> {
+    verify_installation(
+        dir,
+        target,
+        game,
+        version,
+        Some(&dir.join("verification-cache-v1.json")),
+    )
+}
+
+#[derive(Deserialize, Serialize, PartialEq, Eq)]
+struct VerifiedFile {
+    path: PathBuf,
+    expected_hash: Option<String>,
+    metadata: Option<FileFingerprint>,
+}
+
+#[derive(Deserialize, Serialize, PartialEq, Eq)]
+struct FileFingerprint {
+    size: u64,
+    modified: std::time::SystemTime,
+    created: Option<std::time::SystemTime>,
+    #[cfg(unix)]
+    identity: (u64, u64, i64, i64),
+}
+
+impl VerifiedFile {
+    fn read(path: &Path, expected_hash: &Option<String>) -> Option<Self> {
+        #[cfg(unix)]
+        use std::os::unix::fs::MetadataExt;
+        let metadata = match fs::symlink_metadata(path) {
+            Ok(metadata) if metadata.is_file() => Some(FileFingerprint {
+                size: metadata.len(),
+                modified: metadata.modified().ok()?,
+                created: metadata.created().ok(),
+                #[cfg(unix)]
+                identity: (metadata.dev(), metadata.ino(), metadata.ctime(), metadata.ctime_nsec()),
+            }),
+            Err(error) if error.kind() == std::io::ErrorKind::NotFound && expected_hash.is_none() => None,
+            _ => return None,
+        };
+        Some(Self {
+            path: path.to_owned(),
+            expected_hash: expected_hash.clone(),
+            metadata,
+        })
+    }
+}
+
+fn verify_installation(
+    dir: &Path,
+    target: &Path,
+    game: &str,
+    version: &str,
+    cache_path: Option<&Path>,
+) -> Result<Vec<String>> {
     let _lock = lock(dir.parent().ok_or("Missing transaction parent")?)?;
     upgrade::recover(dir)?;
     let journal = load(dir)?;
@@ -330,12 +394,47 @@ pub fn verify_installed(dir: &Path, target: &Path, game: &str, version: &str) ->
     if journal.status != "active" || journal.files.is_empty() {
         return Err(format!("Patch installation is not active ({})", journal.status));
     }
+    let files = journal
+        .files
+        .iter()
+        .map(|record| {
+            if !record.started || record.restored {
+                return Err("Patch installation is incomplete".into());
+            }
+            safe_path(&journal.target, &record.path)
+        })
+        .collect::<Result<Vec<_>>>()?;
+    let manifest = dir.join("manifest.json");
+    let fingerprint = || {
+        std::iter::once(VerifiedFile::read(&manifest, &None))
+            .chain(
+                files
+                    .iter()
+                    .zip(&journal.files)
+                    .map(|(path, record)| VerifiedFile::read(path, &record.installed_hash)),
+            )
+            .collect::<Option<Vec<_>>>()
+    };
+    let before = cache_path.and_then(|_| fingerprint());
+    if let (Some(cache_path), Some(before)) = (cache_path, &before) {
+        let cached = fs::read(cache_path).ok()
+            .and_then(|bytes| serde_json::from_slice::<Vec<VerifiedFile>>(&bytes).ok());
+        if cached.as_ref() == Some(before) {
+            return Ok(Vec::new());
+        }
+    }
+
     let mut problems = Vec::new();
-    for record in journal.files {
-        if !record.started || record.restored { return Err("Patch installation is incomplete".into()); }
-        let actual = current_hash(&safe_path(target, &record.path)?)?;
+    for (path, record) in files.iter().zip(&journal.files) {
+        let actual = current_hash(path)?;
         if actual != record.installed_hash {
             problems.push(format!("{}: {}", record.path, if actual.is_none() { "missing" } else { "changed" }));
+        }
+    }
+    if let (Some(cache_path), Some(before)) = (cache_path, before) {
+        if problems.is_empty() && fingerprint().as_ref() == Some(&before) {
+            // Cache writes are optional. A failure leaves full verification available.
+            let _ = write_json(cache_path, &before);
         }
     }
     Ok(problems)

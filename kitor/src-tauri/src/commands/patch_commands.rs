@@ -30,6 +30,8 @@ pub struct CatalogGame {
     title_he: Option<String>,
     cover_url: Option<String>,
     steam_app_id: u32,
+    platforms: Option<registry_service::Platforms>,
+    supports_current_platform: bool,
     #[serde(skip_serializing_if = "Option::is_none")]
     added_on: Option<String>,
 }
@@ -42,6 +44,8 @@ pub fn get_catalog_games_without_patches() -> Result<Vec<CatalogGame>, String> {
         .filter(|game| game.discover_without_patch && game.patches.is_empty())
         .filter_map(|game| {
             Some(CatalogGame {
+                supports_current_platform: game.supports_current_platform(),
+                platforms: game.platforms,
                 tags: game.tags,
                 steam_app_id: game.steam_app_id?,
                 scummvm_id: game.scummvm_id,

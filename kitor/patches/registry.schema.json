@@ -1003,6 +1003,11 @@
                                 "type": "null"
                               }
                             ]
+                          },
+                          "scummvm_detection_file": {
+                            "type": "string",
+                            "minLength": 1,
+                            "pattern": "^(?!\\.{1,2}$)[^/\\\\:]+$"
                           }
                         },
                         "additionalProperties": false
@@ -1193,6 +1198,11 @@
                                     "type": "null"
                                   }
                                 ]
+                              },
+                              "scummvm_detection_file": {
+                                "type": "string",
+                                "minLength": 1,
+                                "pattern": "^(?!\\.{1,2}$)[^/\\\\:]+$"
                               }
                             },
                             "additionalProperties": false
@@ -1386,6 +1396,11 @@
                                 "type": "null"
                               }
                             ]
+                          },
+                          "scummvm_detection_file": {
+                            "type": "string",
+                            "minLength": 1,
+                            "pattern": "^(?!\\.{1,2}$)[^/\\\\:]+$"
                           }
                         },
                         "additionalProperties": false

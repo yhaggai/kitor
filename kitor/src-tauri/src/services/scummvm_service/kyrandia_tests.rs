@@ -1,5 +1,5 @@
 use super::*;
-use crate::services::game_adapters::prepare_kyrandia_launch_path;
+use crate::services::game_adapters::scummvm_paths;
 use crate::services::game_behavior::for_game;
 #[cfg(target_os = "macos")]
 fn drifter_command(root: &Path) -> Result<Command, String> {
@@ -39,7 +39,10 @@ fn drifter_launches_native_bundle_from_both_detected_and_manual_paths() {
     for path in [root.path(), bundle.as_path()] {
         let cmd = drifter_command(path).unwrap();
         assert_eq!(cmd.get_program(), "/usr/bin/open");
-        assert_eq!(cmd.get_args().collect::<Vec<_>>(), vec![bundle.canonicalize().unwrap().as_os_str()]);
+        assert_eq!(
+            cmd.get_args().collect::<Vec<_>>(),
+            vec![std::ffi::OsStr::new("-W"), bundle.canonicalize().unwrap().as_os_str()],
+        );
         assert_eq!(cmd.get_current_dir(), Some(root.path().canonicalize().unwrap().as_path()));
     }
 }
@@ -72,26 +75,56 @@ async fn immediate_launch_failure_reaches_the_caller() {
     let log = std::env::temp_dir().join(format!("kitor-failed-launch-{}.log", std::process::id()));
     let mut cmd = Command::new("/bin/sh");
     cmd.args(["-c", "echo 'invalid launch option' >&2; exit 1"]);
-    let error = start_game_process(&mut cmd, &log).await.unwrap_err();
+    let error = start_game_process(&mut cmd, &log, || {}).await.unwrap_err();
     assert!(error.contains("invalid launch option"));
     std::fs::remove_file(log).unwrap();
 }
 
+#[cfg(unix)]
+#[tokio::test]
+async fn running_game_reports_exit() {
+    let root = tempfile::tempdir().unwrap();
+    let mut cmd = Command::new("/bin/sh");
+    cmd.args(["-c", "sleep 1"]);
+    let (send_exit, exit) = std::sync::mpsc::channel();
+
+    start_game_process(&mut cmd, &root.path().join("launch.log"), move || {
+        send_exit.send(()).unwrap();
+    })
+    .await
+    .unwrap();
+
+    exit.recv_timeout(std::time::Duration::from_secs(5)).unwrap();
+}
+
 #[test]
-fn launch_signature_is_isolated_and_refreshed_after_patching() {
-    let root = std::env::temp_dir().join(format!("kitor-kyra-launch-{}-{}",
-        std::process::id(), time::OffsetDateTime::now_utc().unix_timestamp_nanos()));
-    let data = root.join("data");
-    let launch = root.join("launch");
-    std::fs::create_dir_all(&data).unwrap();
+fn launch_signature_is_isolated_and_refreshed_with_a_legacy_cache() {
+    let root = tempfile::tempdir().unwrap();
+    let data = root.path().join("data");
+    let staging = root.path().join("launch");
+    std::fs::create_dir(&data).unwrap();
+    std::fs::create_dir(&staging).unwrap();
+    let legacy_cache = staging.join("GEMCUT.PAK");
+    std::fs::write(&legacy_cache, b"legacy").unwrap();
+    let behavior = for_game("kyra1-cd").unwrap();
+    let original = behavior.launch_profile(false);
+    let patched = behavior.launch_profile(true);
+
+    assert!(scummvm_paths(&original, &data, &staging).is_err());
     std::fs::write(data.join("gemcut.pak"), b"original").unwrap();
     std::fs::write(data.join("FATE.PAK"), b"conflicting signature").unwrap();
-    prepare_kyrandia_launch_path(&data, &launch).unwrap();
+    let (launch, extra) = scummvm_paths(&original, &data, &staging).unwrap();
+    assert_eq!(launch, staging.join("scummvm-detection"));
+    assert_eq!(extra.as_deref(), Some(data.as_path()));
     assert_eq!(std::fs::read(launch.join("GEMCUT.PAK")).unwrap(), b"original");
     assert!(!launch.join("FATE.PAK").exists());
+
     std::fs::write(data.join("gemcut.pak"), b"patched").unwrap();
-    prepare_kyrandia_launch_path(&data, &launch).unwrap();
+    assert_eq!(
+        scummvm_paths(&patched, &data, &staging).unwrap(),
+        (launch.clone(), Some(data.clone()))
+    );
     assert_eq!(std::fs::read(launch.join("GEMCUT.PAK")).unwrap(), b"patched");
+    assert_eq!(std::fs::read(legacy_cache).unwrap(), b"legacy");
     assert!(data.join("FATE.PAK").exists());
-    std::fs::remove_dir_all(root).unwrap();
 }
