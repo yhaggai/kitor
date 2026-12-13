@@ -8,6 +8,8 @@ pub fn get_startup_failure(app: AppHandle) -> Option<&'static str> {
 
 #[tauri::command]
 pub async fn close_splashscreen(window: Window) -> Result<(), String> {
+    #[cfg(debug_assertions)]
+    eprintln!("[startup] frontend mounted; showing main window");
     if let Some(splash) = window.get_webview_window("splashscreen") {
         splash.close().map_err(|e| e.to_string())?;
     }

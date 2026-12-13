@@ -74,6 +74,7 @@ export const LaunchProfileSchema = z.strictObject({
   runtime: nullableText,
   runtime_data: nullableText,
   preparation: LaunchPreparationSchema.nullish(),
+  scummvm_detection_file: nullableText,
 });
 export const DetectionFileCheckSchema = z.discriminatedUnion("kind", [
   z.strictObject({

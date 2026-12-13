@@ -1,3 +1,9 @@
 {
-  "rust-analyzer.linkedProjects": ["./kitor/src-tauri/Cargo.toml"]
+  "rust-analyzer.linkedProjects": ["./kitor/src-tauri/Cargo.toml"],
+  "json.schemas": [
+    {
+      "fileMatch": ["/kitor/patches/registry.json"],
+      "url": "./kitor/patches/registry.schema.json"
+    }
+  ]
 }

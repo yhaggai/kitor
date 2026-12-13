@@ -22,7 +22,9 @@ export default function RelatedGames({
     ).values()
   );
   const current = catalog.find((game) => game.id === currentId);
-  const suggestions = current ? relatedGames(current, catalog) : [];
+  const suggestions = current
+    ? relatedGames(current, catalog.filter((game) => game.supportsCurrentPlatform !== false))
+    : [];
   if (!suggestions.length) return null;
   return (
     <section className="mt-6 space-y-3">

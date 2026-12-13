@@ -54,6 +54,9 @@ export function GameDetailsView({
           {t("Back to")} {collection === "library" ? t("library") : t("discovery")}
         </Button>
       </div>
+      {game.windowsOnly && (
+        <p className="kt-platform-notice">{t("Supported by Windows only")}</p>
+      )}
       <GameBanner game={game} />
       <div className="kt-detail-hero kt-detail-hero--banner">
         <div className="kt-detail-art">

@@ -76,10 +76,13 @@ export default function GameDetails({
         translationCredit={<TranslationCredit gameId={catalogGame.scummvm_id} />}
         actions={
           <div className="space-y-2">
-            <CatalogGameActions
-              scummvmId={catalogGame.scummvm_id}
-              steamAppId={catalogGame.steam_app_id}
-            />
+            {catalogGame.supports_current_platform !== false && (
+              <CatalogGameActions
+                scummvmId={catalogGame.scummvm_id}
+                scanInstallations={scanInstallations}
+                steamAppId={catalogGame.steam_app_id}
+              />
+            )}
             <p className="text-sm text-muted-foreground">
               {t("No compatible patch is available in the current catalog.")}
             </p>
@@ -99,13 +102,16 @@ export default function GameDetails({
       translationCredit={<TranslationCredit gameId={patch.scummvm_id} />}
       actions={
         <div className="space-y-2">
-          <CatalogGameActions
-            scummvmId={patch.scummvm_id}
-            steamAppId={patch.steam_app_id}
-            gogId={patch.gog_id}
-            gogInstallerPath={patch.gog_installer_path}
-            addToCartUrl={patch.add_to_cart_url}
-          />
+          {patch.supports_current_platform !== false && (
+            <CatalogGameActions
+              scummvmId={patch.scummvm_id}
+              scanInstallations={scanInstallations}
+              steamAppId={patch.steam_app_id}
+              gogId={patch.gog_id}
+              gogInstallerPath={patch.gog_installer_path}
+              addToCartUrl={patch.add_to_cart_url}
+            />
+          )}
           <TranslationContributionButton gameId={patch.scummvm_id} />
         </div>
       }

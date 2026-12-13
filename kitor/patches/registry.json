@@ -512,14 +512,16 @@
               "--fullscreen",
               "kyra:kyra1"
             ],
-            "preparation": "kyrandia_signature"
+            "preparation": "kyrandia_signature",
+            "scummvm_detection_file": "GEMCUT.PAK"
           },
           "patched": {
             "args": [
               "--fullscreen",
               "kyra:kyra1"
             ],
-            "preparation": "kyrandia_signature"
+            "preparation": "kyrandia_signature",
+            "scummvm_detection_file": "GEMCUT.PAK"
           }
         }
       }
