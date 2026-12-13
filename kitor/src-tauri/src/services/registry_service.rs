@@ -122,6 +122,14 @@ pub struct PatchDefinition {
 }
 
 impl GameDefinition {
+    pub fn supports_current_platform(&self) -> bool {
+        self.platforms.as_ref().is_none_or(|platforms| match Platform::current() {
+            Platform::Windows => platforms.windows,
+            Platform::MacOS => platforms.osx,
+            Platform::Linux => platforms.linux,
+        })
+    }
+
     pub fn uses_file_matching(&self, language: &str) -> bool {
         self.patches.iter().any(|patch| {
             patch.language == language && !patch.match_files.is_empty()

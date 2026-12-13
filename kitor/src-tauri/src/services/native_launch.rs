@@ -131,7 +131,8 @@ fn command_for_platform(
                 return Err("App-bundle launching requires macOS".into());
             }
             let mut command = Command::new("/usr/bin/open");
-            command.arg(&root);
+            // Keep the launcher alive until the app exits so launch state can reset.
+            command.arg("-W").arg(&root);
             if !config.args.is_empty() {
                 command.arg("--args");
             }

@@ -26,7 +26,7 @@ async fn manual_patch_evidence_drives_library_and_launch_state() {
     )
     .await
     .unwrap();
-    let state = resolve(&db, &game, temp.path(), &behavior).await.unwrap();
+    let state = resolve(&db, &game, temp.path(), &behavior, false).await.unwrap();
     assert!(state.is_patched());
     assert!(state.recorded.is_empty()); // No fabricated backup/restore record.
     assert!(!behavior.launch_profile(state.is_patched()).is_native());
@@ -41,7 +41,7 @@ async fn manual_patch_evidence_drives_library_and_launch_state() {
         "installed"
     );
     std::fs::write(root.join("translated.dat"), b"changed").unwrap();
-    let state = resolve(&db, &game, temp.path(), &behavior).await.unwrap();
+    let state = resolve(&db, &game, temp.path(), &behavior, false).await.unwrap();
     assert!(!state.is_patched());
     assert_eq!(state.manual_health.unwrap().patch_status, "damaged");
     let other = temp.path().join("other");

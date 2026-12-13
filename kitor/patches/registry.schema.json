@@ -1003,6 +1003,17 @@
                                 "type": "null"
                               }
                             ]
+                          },
+                          "scummvm_detection_file": {
+                            "anyOf": [
+                              {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ]
                           }
                         },
                         "additionalProperties": false
@@ -1188,6 +1199,17 @@
                                       "kyrandia_signature",
                                       "tentacle_classic"
                                     ]
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ]
+                              },
+                              "scummvm_detection_file": {
+                                "anyOf": [
+                                  {
+                                    "type": "string",
+                                    "minLength": 1
                                   },
                                   {
                                     "type": "null"
@@ -1381,6 +1403,17 @@
                                   "kyrandia_signature",
                                   "tentacle_classic"
                                 ]
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ]
+                          },
+                          "scummvm_detection_file": {
+                            "anyOf": [
+                              {
+                                "type": "string",
+                                "minLength": 1
                               },
                               {
                                 "type": "null"

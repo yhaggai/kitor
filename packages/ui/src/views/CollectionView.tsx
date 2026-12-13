@@ -100,7 +100,10 @@ export function CollectionView({
   const haystack = (game: GameSummary) =>
     `${game.title} ${game.author ?? ""} ${game.language ?? ""} ${game.searchTerms ?? ""} ${(game.originalDevelopers ?? []).map((studio) => studio.name).join(" ")} ${(game.tags ?? []).map((tag) => `${tag} ${t(categoryLabel(tag))}`).join(" ")}`.toLowerCase();
   const matches = games.filter(
-    (game) => inStatus(game, filter) && haystack(game).includes(searchTerm)
+    (game) =>
+      (!isBrowsingHome || game.supportsCurrentPlatform !== false) &&
+      inStatus(game, filter) &&
+      haystack(game).includes(searchTerm)
   );
   const categories = showCategories ? orderedCategories(matches) : [];
   const studios = new Map<string, { studio: Studio; games: GameSummary[] }>();

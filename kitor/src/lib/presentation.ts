@@ -1,3 +1,4 @@
+import type { Platforms } from "@kitor/registry";
 import type { GameSummary } from "@kitor/ui";
 import banners from "@/data/game-banners.json";
 import galleries from "@/data/game-galleries.json";
@@ -6,6 +7,17 @@ import { gameDescription, gameReleaseDate } from "@/lib/gameDescriptions";
 import { patchOptionLabel } from "@/lib/patchOptions";
 import { getCatalogCovers, getCoverSrc } from "@/lib/utils";
 import type { Game, PatchWithStatus } from "@/store/store";
+
+function platformDetails(entry: {
+  platforms?: Platforms | null;
+  supports_current_platform?: boolean;
+}) {
+  const { platforms } = entry;
+  return {
+    windowsOnly: !!platforms?.windows && !platforms.osx && !platforms.linux,
+    supportsCurrentPlatform: entry.supports_current_platform,
+  };
+}
 
 const classicTitles: Record<string, string> = {
   "monkey-se": "The Secret of Monkey Island — Classic",
@@ -38,6 +50,7 @@ export function gameSummary(game: Game): GameSummary {
     : (game.is_patched ?? false);
   return {
     id: String(game.id),
+    ...platformDetails(game),
     addedOn: game.added_on,
     ...gameCredits(game.scummvm_id),
     originalReleaseDate: gameReleaseDate(game.scummvm_id),
@@ -66,6 +79,7 @@ export function patchSummary(patch: PatchWithStatus): GameSummary {
   return {
     id: `${patch.scummvm_id}:${patch.language}:${patch.version}`,
     addedOn: patch.added_on,
+    ...platformDetails(patch),
     ...gameCredits(patch.scummvm_id),
     originalReleaseDate: gameReleaseDate(patch.scummvm_id),
     searchTerms: `${patch.scummvm_id} ${patch.game_title} ${patch.title_he ?? ""} ${(patch.tags ?? []).join(" ")}`,
@@ -91,11 +105,14 @@ export type CatalogGame = {
   title_he: string | null;
   cover_url: string | null;
   steam_app_id: number;
+  platforms?: Platforms | null;
+  supports_current_platform?: boolean;
 };
 
 export function catalogGameSummary(game: CatalogGame): GameSummary {
   return {
     id: game.scummvm_id,
+    ...platformDetails(game),
     tags: game.tags,
     ...gameCredits(game.scummvm_id),
     addedOn: game.added_on,
