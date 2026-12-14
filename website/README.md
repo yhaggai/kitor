@@ -26,25 +26,7 @@ Generated night scenery is in `public/art`; source game art lives in the ignored
 
 ## Cloudflare Pages deployment
 
-The **Deploy website** GitHub Action checks and builds the website, verifies the generated game pages, and uploads `website/dist` with Wrangler. It runs on pushes to `v1` that change the website or its shared inputs, and can also be started manually from Actions on `v1`.
-
-Create a Cloudflare Pages Direct Upload project and set its production branch to `v1`. In GitHub **Settings → Secrets and variables → Actions**, configure these repository variables:
-
-| Variable | Value |
-| --- | --- |
-| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare account ID containing the Pages project |
-| `CLOUDFLARE_PAGES_PROJECT` | Exact Pages project name |
-| `KITOR_SITE_URL` | Public HTTPS origin, such as `https://kitor.click` or the project's `https://<project>.pages.dev` URL |
-| `INFISICAL_PROJECT_SLUG` | Infisical project containing the Pages token |
-| `INFISICAL_IDENTITY_ID` | Infisical machine identity for website deployment |
-
-Store `CLOUDFLARE_PAGES_API_TOKEN` at the root of the Infisical `prod` environment. Scope the token to the Pages account with **Account → Cloudflare Pages → Edit** permission. Grant the machine identity read access to the token and configure GitHub OIDC trust for the `v1` branch and `.github/workflows/deploy-website.yml`. The workflow fetches the token immediately before deployment.
-
-Set the Pages production branch to `v1`. If the project already uses Cloudflare Git integration, disable its automatic builds when using this Action to avoid duplicate deployments.
-
-Merge the workflow into `v1`, then select **Actions → Deploy website → Run workflow → v1** for the first deployment. Custom domains must also be attached to the Pages project in Cloudflare. This Action deploys to your Cloudflare account; it does not update the separate ChatGPT Sites publication recorded in `.openai/hosting.json`.
-
-Cloudflare documents this flow in [Use Direct Upload with continuous integration](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/).
+Cloudflare Pages deploys the website through its Git integration with this repository. The production branch is `v1`. GitHub Actions validates website changes on pull requests.
 
 ## Store search prototype
 
