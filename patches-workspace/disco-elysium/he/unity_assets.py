@@ -2,20 +2,17 @@
 """Build the Hebrew patch from CSV and owned, hash-pinned game data.
 Never writes into either game installation. Generated payloads are binary deltas.
 """
-import argparse, hashlib, json
+import json, re, sys
 from pathlib import Path
 import UnityPy
 import bsdiff4
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from scipy.ndimage import distance_transform_edt
-import text_pipeline as text
-from loading_literal import replace_loading_label
 from language_display_name import replace_language_display_name
 ROOT=Path(__file__).resolve().parent
-VERSION='0.1.2'
 FALLBACK=ROOT/'NotoSans.ttf'
-def sha(data):return hashlib.sha256(data).hexdigest()
+
 def font_bundle(source,translations,font_path):
  env=UnityPy.load(str(source));obj=next(o for o in env.objects if o.type.name=='MonoBehaviour');t=obj.read_typetree()
  texture=next(o for o in env.objects if o.type.name=='Texture2D').read()
@@ -61,26 +58,53 @@ def font_bundle(source,translations,font_path):
  check=UnityPy.load(output);ft=next(o.read_typetree() for o in check.objects if o.type.name=='MonoBehaviour')
  assert required<={c['m_Unicode'] for c in ft['m_CharacterTable']}
  return output,len(added)
-def lockit_bundle(source,translations):
+ARABIC_SCRIPT = re.compile(
+ r'[\u0600-\u06ff\u0750-\u077f\u0870-\u089f\u08a0-\u08ff\ufb50-\ufdff\ufe70-\ufeff]'
+)
+
+# The shipped English database has no text for these obsolete Arabic keys.
+LEGACY_TEXT = {
+ 'Dialogue Text/0x01000007000151C6': 'הנשק נרתע אל כתפו. הוא מסתובב שמאלה ואומר: "תהרוג אותו".',
+ 'Dialogue Text/0x0100000D0000146C': 'זרוק עליו את הנשק: "תמות!"',
+ 'Dialogue Text/0x0100007100000218': 'רשרוש הניילון נשמע היטב כשהסגן [קיטסוראגי] מחפש משהו בכיסי המעיל הכתום הנפוח שלו.',
+ 'Type/Object ID': 'HEBREW',
+}
+
+def lockit_bundle(source, translations, fallback):
  env=UnityPy.load(str(source));seen=set()
  for o in env.objects:
   if o.type.name!='MonoBehaviour':continue
   t=o.read_typetree()
   if t.get('m_Name') not in ['GeneralLockitArabic','DialoguesLockitArabic']:continue
   for term in t['mSource']['mTerms']:
-   if term['Term'] in translations:term['Languages'][0]=translations[term['Term']];seen.add(term['Term'])
+   key = term['Term']
+   if key in translations:
+    term['Languages'][0] = translations[key]
+    seen.add(key)
+   elif key in fallback:
+    term['Languages'][0] = fallback[key]
+   elif ARABIC_SCRIPT.search(term['Languages'][0] or ''):
+    if key not in LEGACY_TEXT:
+     raise ValueError(f'Unmapped Arabic text in {key}')
+    term['Languages'][0] = LEGACY_TEXT[key]
   o.save_typetree(t)
  assert seen==set(translations),'Translated keys missing in platform source'
  output=env.file.save(packer='lz4');actual={}
  for o in UnityPy.load(output).objects:
   if o.type.name=='MonoBehaviour':
    for term in o.read_typetree().get('mSource',{}).get('mTerms',[]):
+    if term['TermType'] == 0 and any(ARABIC_SCRIPT.search(value or '') for value in term['Languages'][:1] + term['Languages_Touch']):
+     raise ValueError(f"Arabic remains in {term['Term']}")
     if term['Term'] in translations:actual[term['Term']]=term['Languages'][0]
  assert actual==translations
  return output
 
 def interface_image_bundle(source, translations, font_path):
  env=UnityPy.load(str(source))
+ english_images = {
+  obj.peek_name(): obj for obj in UnityPy.load(str(source.with_name('english'))).objects
+  if obj.type.name == 'Texture2D'
+ }
  labels={
   'loading-panel-ar':translations['Buttons/LOAD_SCREEN_PANEL_TEXT'],
   'saving-panel-ar':'שומר',
@@ -93,23 +117,41 @@ def interface_image_bundle(source, translations, font_path):
   'button_confirm-ar':(322,511,translations['Buttons/CONFIRMATION_BUTTON_CONFIRM_TEXT']),
 
  }
+ # Prompts in dialogue use button-cont variants, distinct from the archetype button.
+ for variant in ('', '-fys', '-hazy', '-mot', '-psy', '-int'):
+  button_labels[f'button-cont{variant}-ar'] = (760, 1024, translations['Buttons/ARCHETYPE_BUTTON_CONTINUE_TEXT'])
  rebuilt={}
  for obj in env.objects:
   name=obj.peek_name() if obj.type.name=='Texture2D' else None
-  if name not in labels and name not in button_labels:continue
+  if name is None:
+   continue
   texture=obj.read()
+  if name not in labels and name not in button_labels:
+   # Use the shipped English artwork wherever a Hebrew replacement is pending.
+   english_name = {'button_revert 1-ar': 'button_revert_highlight', 'button-accept-highlighted-ar': 'button-accept'}.get(name, name.removesuffix('-ar'))
+   panel = english_images[english_name].read().image.convert('RGBA')
+   if panel.size != (texture.m_Width, texture.m_Height):
+    panel = panel.resize((texture.m_Width, texture.m_Height), Image.Resampling.LANCZOS)
+   texture.set_image(panel, target_format=4)
+   texture.save()
+   rebuilt[name] = panel.tobytes()
+   continue
   original=texture.image.convert('RGBA')
   if name in button_labels:
    left,right,label=button_labels[name]
    panel=original.copy()
    draw=ImageDraw.Draw(panel)
    background=panel.getpixel((left+2,10))
-   draw.rectangle((left,20,right-1,110),fill=background)
+   if name.startswith('button-cont') and right == 1024:
+    for y in range(48, 131):
+     draw.line((left, y, right - 33, y), fill=panel.getpixel((left, y)))
+   else:
+    draw.rectangle((left,20,right-1,110),fill=background)
    font=ImageFont.truetype(str(font_path),57)
    font.set_variation_by_axes([500])
    alignment='lm' if name=='button_back-ar' else 'rm'
-   x=left+35 if alignment=='lm' else right-37
-   draw.text((x,61),label,font=font,anchor=alignment,fill='white',direction='rtl')
+   x=left+35 if alignment=='lm' else right-25
+   draw.text((x,89 if right == 1024 else 61),label,font=font,anchor=alignment,fill='white',direction='rtl')
    texture.set_image(panel,target_format=4)
    texture.save()
    rebuilt[name]=panel.tobytes()
@@ -139,46 +181,41 @@ def interface_image_bundle(source, translations, font_path):
   texture.set_image(panel,target_format=4)
   texture.save()
   rebuilt[name]=panel.tobytes()
- expected=labels.keys()|button_labels.keys()
- assert rebuilt.keys()==expected,'Missing expected interface images'
+ assert labels.keys()|button_labels.keys() <= rebuilt.keys(),'Missing expected interface images'
  output=env.file.save(packer='lz4')
- actual={o.peek_name():o.read().image.convert('RGBA').tobytes() for o in UnityPy.load(output).objects if o.type.name=='Texture2D' and o.peek_name() in expected}
+ actual={o.peek_name():o.read().image.convert('RGBA').tobytes() for o in UnityPy.load(output).objects if o.type.name=='Texture2D' and o.peek_name() in rebuilt}
  assert actual==rebuilt
  return output
 
-def build(mac,windows,font_path):
- report=text.validate()
- translations={row['key']:row['hebrew'] for row in text.readcsv() if row['hebrew']}
- manifest={'schema_version':1,'scummvm_id':'disco-elysium','language':'he','version':VERSION,'release_revision':3,'filename':f'Disco-Elysium-Hebrew-{VERSION}.zip','platforms':{}}
- fingerprints={};glyphs={}
- for platform,root,base in [('osx',mac,'Contents/Resources/Data/StreamingAssets/AssetBundles/OSX'),('windows',windows,'disco_Data/StreamingAssets/AssetBundles/Windows')]:
-  assert root.is_dir();files=[]
-  for kind in ['lockits','fonts','images']:
-   rel=f'{base}/{kind}/arabic';source=root/rel;before=source.read_bytes()
-   if kind=='lockits':after=lockit_bundle(source,translations)
-   elif kind=='fonts':after,glyphs[platform]=font_bundle(source,translations,font_path)
-   else:after=interface_image_bundle(source,translations,font_path)
-   delta=bsdiff4.diff(before,after);assert bsdiff4.patch(before,delta)==after
-   target=ROOT/'payload'/platform/(kind+'.bsdiff');target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(delta)
-   files.append({'path':rel,'operation':'modify','original_sha256':sha(before),'installed_sha256':sha(after),'source':{'kind':'bsdiff','path':str(target.relative_to(ROOT)),'sha256':sha(delta),'input':rel}})
-   fingerprints[f'{platform}/{kind}']={'source_sha256':sha(before),'output_sha256':sha(after),'delta_bytes':len(delta)}
-  data_root=Path(base).parents[2]
-  for kind,relative_path,transform in [
-   ('loading-literal','il2cpp_data/Metadata/global-metadata.dat',replace_loading_label),
-   ('language-display-name','resources.assets',replace_language_display_name),
-  ]:
-   rel=(data_root/relative_path).as_posix()
-   before=(root/rel).read_bytes()
-   after=transform(before)
-   delta=bsdiff4.diff(before,after)
-   assert bsdiff4.patch(before,delta)==after
-   target=ROOT/'payload'/platform/(kind+'.bsdiff')
-   target.write_bytes(delta)
-   files.append({'path':rel,'operation':'modify','original_sha256':sha(before),'installed_sha256':sha(after),'source':{'kind':'bsdiff','path':str(target.relative_to(ROOT)),'sha256':sha(delta),'input':rel}})
-   fingerprints[f'{platform}/{kind}']={'source_sha256':sha(before),'output_sha256':sha(after),'delta_bytes':len(delta)}
-  manifest['platforms'][platform]={'files':files}
- text.writejson(ROOT/'patch.json',manifest)
- text.writejson(ROOT/'package-build.json',{'schema_version':1,'csv_sha256':sha((ROOT/'translations.csv').read_bytes()),'compiler_sha256':sha(Path(__file__).read_bytes()),'translated':len(translations),'source_entries':report['entries'],'font':'Assistant and Noto Sans','font_sha256':sha(font_path.read_bytes()),'fallback_font_sha256':sha(FALLBACK.read_bytes()),'font_license':'SIL Open Font License 1.1','glyphs_added':glyphs,'platforms':fingerprints,'release_ready':False})
- print(json.dumps({'translated':len(translations),'deltas':fingerprints}))
-if __name__=='__main__':
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('--mac',type=Path,required=True);p.add_argument('--windows',type=Path,required=True);p.add_argument('--font',type=Path,required=True);a=p.parse_args();build(a.mac.resolve(),a.windows.resolve(),a.font.resolve())
+
+def main():
+ request = json.load(sys.stdin)
+ source = Path(request['source'])
+ before = source.read_bytes()
+ kind = request['kind']
+ translations = request.get('translations')
+ glyphs = None
+ if kind == 'lockits':
+  after = lockit_bundle(source, translations, request['fallback'])
+ elif kind == 'fonts':
+  after, glyphs = font_bundle(source, request['fallback'] | translations | LEGACY_TEXT, Path(request['font']))
+ elif kind == 'images':
+  after = interface_image_bundle(source, translations, Path(request['font']))
+ elif kind == 'language-display-name':
+  after = replace_language_display_name(before)
+ elif kind == 'loading-literal':
+  after = Path(request['transformed']).read_bytes()
+ else:
+  raise ValueError(f'Unknown asset kind {kind}')
+ if 'delta' not in request:
+  sys.stdout.buffer.write(after)
+  return
+ delta = bsdiff4.diff(before, after)
+ assert bsdiff4.patch(before, delta) == after, 'Delta round-trip failed'
+ Path(request['delta']).write_bytes(delta)
+ Path(request['output']).write_bytes(after)
+ print(json.dumps({'glyphs': glyphs}))
+
+
+if __name__ == '__main__':
+ main()

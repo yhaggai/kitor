@@ -1,0 +1,152 @@
+import { execFileSync } from "node:child_process";
+import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
+import { parseArgs } from "node:util";
+import { replaceLoadingLabel } from "./loading_literal.ts";
+import { python, readIndex, readRows, root, sha, validate, writeJson } from "./text_pipeline.ts";
+
+const { values } = parseArgs({
+  options: {
+    mac: { type: "string" },
+    windows: { type: "string" },
+    font: { type: "string", default: join(root, "Assistant.ttf") },
+    output: { type: "string" },
+  },
+});
+const platforms = {
+  osx: { path: values.mac, data: "Contents/Resources/Data", bundle: "OSX" },
+  windows: { path: values.windows, data: "disco_Data", bundle: "Windows" },
+};
+if ((!values.mac || !values.windows) && (!values.output || (!values.mac && !values.windows))) {
+  throw new Error("Supply --mac and --windows, or specify --output for a single-platform build");
+}
+const inputs = Object.entries(platforms).filter(([, config]) => config.path);
+const output = resolve(values.output ?? root);
+for (const [, config] of inputs) {
+  const inside = relative(resolve(config.path!), output);
+  if (!isAbsolute(inside) && inside !== ".." && !inside.startsWith(`..${sep}`)) {
+    throw new Error("The patch output must be outside the game installation");
+  }
+}
+const font = resolve(values.font);
+type Baseline = {
+  platforms: Record<string, { files: { path: string; original_sha256: string }[] }>;
+};
+const baseline: Baseline = JSON.parse(readFileSync(join(root, "patch.json"), "utf8"));
+const kinds = ["lockits", "fonts", "images", "loading-literal", "language-display-name"];
+const sources = inputs.flatMap(([platform, config]) =>
+  kinds.map((kind) => {
+    const path =
+      kind === "loading-literal"
+        ? `${config.data}/il2cpp_data/Metadata/global-metadata.dat`
+        : kind === "language-display-name"
+          ? `${config.data}/resources.assets`
+          : `${config.data}/StreamingAssets/AssetBundles/${config.bundle}/${kind}/arabic`;
+    const source = resolve(config.path!, path);
+    const fingerprint = baseline.platforms[platform].files.find((file) => file.path === path);
+    if (!fingerprint || sha(readFileSync(source)) !== fingerprint.original_sha256) {
+      throw new Error(`Expected pristine Steam input for ${platform}/${kind} at ${source}`);
+    }
+    return { platform, kind, path, source, original_sha256: fingerprint.original_sha256 };
+  })
+);
+const rows = readRows();
+const report = validate(rows, readIndex());
+const translated = rows.filter((row) => row.hebrew);
+const translations = Object.fromEntries(translated.map((row) => [row.key, row.hebrew]));
+const fallback = Object.fromEntries(
+  rows.filter((row) => !row.hebrew).map((row) => [row.key, row.english])
+);
+
+const stage = mkdtempSync(join(tmpdir(), "disco-build-"));
+try {
+  const version = "0.1.3";
+  const manifest = {
+    schema_version: 1,
+    scummvm_id: "disco-elysium",
+    language: "he",
+    version,
+    release_revision: 4,
+    filename: `Disco-Elysium-Hebrew-${version}.zip`,
+    platforms: Object.fromEntries(inputs.map(([name]) => [name, { files: [] as unknown[] }])),
+  };
+  const fingerprints: Record<string, unknown> = {};
+  const glyphs: Record<string, number> = {};
+  for (const { platform, kind, path, source, original_sha256 } of sources) {
+    const relativeDelta = `payload/${platform}/${kind}.bsdiff`;
+    const delta = join(stage, relativeDelta);
+    mkdirSync(dirname(delta), { recursive: true });
+    const compiled = join(stage, "compiled");
+    const transformed = join(stage, "transformed");
+    if (kind === "loading-literal") {
+      writeFileSync(transformed, replaceLoadingLabel(readFileSync(source)));
+    }
+    const request = {
+      source,
+      kind,
+      delta,
+      output: compiled,
+      transformed,
+      font,
+      translations: ["lockits", "fonts", "images"].includes(kind) ? translations : undefined,
+      fallback: ["lockits", "fonts"].includes(kind) ? fallback : undefined,
+    };
+    const result = JSON.parse(
+      execFileSync(python, [join(root, "unity_assets.py")], {
+        input: JSON.stringify(request),
+        encoding: "utf8",
+        stdio: ["pipe", "pipe", "inherit"],
+      })
+    );
+    if (kind === "fonts") glyphs[platform] = result.glyphs;
+    const installed_sha256 = sha(readFileSync(compiled));
+    const deltaBytes = readFileSync(delta);
+    manifest.platforms[platform].files.push({
+      path,
+      operation: "modify",
+      original_sha256,
+      installed_sha256,
+      source: { kind: "bsdiff", path: relativeDelta, sha256: sha(deltaBytes), input: path },
+    });
+    fingerprints[`${platform}/${kind}`] = {
+      source_sha256: original_sha256,
+      output_sha256: installed_sha256,
+      delta_bytes: deltaBytes.length,
+    };
+    console.log(`Verified ${platform}/${kind}`);
+  }
+  for (const { platform, kind } of sources) {
+    const path = `payload/${platform}/${kind}.bsdiff`;
+    mkdirSync(dirname(join(output, path)), { recursive: true });
+    copyFileSync(join(stage, path), join(output, path));
+  }
+  writeJson(join(output, "patch.json"), manifest);
+  writeJson(join(output, "package-build.json"), {
+    schema_version: 1,
+    csv_sha256: sha(readFileSync(join(root, "translations.csv"))),
+    compiler_sha256: sha(
+      Buffer.concat(
+        [
+          "build_package.ts",
+          "text_pipeline.ts",
+          "loading_literal.ts",
+          "unity_assets.py",
+          "unity_extract.py",
+          "language_display_name.py",
+        ].map((file) => readFileSync(join(root, file)))
+      )
+    ),
+    translated: translated.length,
+    source_entries: report.entries,
+    font: "Assistant and Noto Sans",
+    font_sha256: sha(readFileSync(font)),
+    fallback_font_sha256: sha(readFileSync(join(root, "NotoSans.ttf"))),
+    font_license: "SIL Open Font License 1.1",
+    glyphs_added: glyphs,
+    platforms: fingerprints,
+    release_ready: false,
+  });
+} finally {
+  rmSync(stage, { recursive: true, force: true });
+}
