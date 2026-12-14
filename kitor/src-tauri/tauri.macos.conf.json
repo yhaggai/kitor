@@ -1,5 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Kitor",
   "bundle": {
     "externalBin": ["vendor/xdelta/xdelta3", "vendor/innoextract/innoextract"],
     "resources": {
