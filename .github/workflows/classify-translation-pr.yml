@@ -47,9 +47,6 @@ jobs:
   packages:
     needs: classify
     if: needs.classify.outputs.translation_only != 'true' && needs.classify.outputs.packages == 'true'
-    # The reusable workflow also contains publishing jobs restricted to push.
-    permissions:
-      contents: write
     uses: ./.github/workflows/validate-patch-packages.yml
 
   codeql:

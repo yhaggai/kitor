@@ -132,7 +132,7 @@ Each GitHub environment needs these **variables**:
 | `NOTIFICATIONS_ENABLED` | Set to `true` to enable email delivery |
 | `NOTIFICATION_FROM` | Optional sender override for the verified Resend domain |
 
-And these **secrets**:
+And these **Infisical secrets**:
 
 | Secret | Value |
 | --- | --- |
@@ -154,8 +154,9 @@ Create a read-only machine identity for each environment. Set its OIDC issuer to
 `repo:yhaggai/kitor:environment:staging` or
 `repo:yhaggai/kitor:environment:production`, respectively. In each GitHub
 environment, set `INFISICAL_IDENTITY_ID` to the matching identity ID and
-`INFISICAL_PROJECT_SLUG` to enable the remote pull. Until the project slug is
-set, deployments use the existing GitHub environment secrets.
+`INFISICAL_PROJECT_SLUG` to the Worker project slug. Bind each identity to the
+Contribution Worker workflow on `refs/heads/v1`. Deployments require Infisical.
+See the [GitHub Actions credentials guide](../../.github/infisical.md) for cutover.
 
 To pull the production environment as dotenv on your Mac, run
 `infisical login` and then:
