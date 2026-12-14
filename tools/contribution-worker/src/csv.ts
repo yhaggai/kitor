@@ -56,6 +56,32 @@ export function records(source: string): CsvRecord[] {
 const marks = /[\u0591-\u05bd\u05bf\u05c1-\u05c2\u05c4-\u05c5\u05c7]/g;
 const unpoint = (text: string) => text.normalize("NFD").replace(marks, "");
 
+async function editedRows(source: string, edits: Correction["edits"], config: Catalog) {
+  const drifter = config.id === "drifter" || config.id === "drifter-logical";
+  const rows = new Map<string, string>();
+  for (const { fields, i } of checked(source, config)) {
+    if (i < config.skip) continue;
+    const id = drifter ? await hash(JSON.stringify(fields.slice(0, 5))) : fields[config.key];
+    for (const col of config.editable) {
+      const key = drifter ? id : `${col}:${id}`;
+      if (Object.hasOwn(edits, key)) rows.set(key, JSON.stringify(fields));
+    }
+  }
+  return rows;
+}
+
+export async function editedRowsMatch(
+  original: string,
+  upstream: string,
+  edits: Correction["edits"],
+  config: Catalog
+) {
+  if (original === upstream) return true;
+  const before = await editedRows(original, edits, config);
+  const current = await editedRows(upstream, edits, config);
+  return before.size === current.size && [...before].every(([key, row]) => current.get(key) === row);
+}
+
 export async function apply(
   source: string,
   edits: { [key: string]: string },

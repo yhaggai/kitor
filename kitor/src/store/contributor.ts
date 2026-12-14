@@ -8,7 +8,7 @@ export const useContributor = create<{
   pending: boolean;
   error: string;
   refresh: () => Promise<void>;
-  signIn: () => Promise<void>;
+  signIn: () => Promise<Contributor | undefined>;
   cancel: () => Promise<void>;
   signOut: () => Promise<void>;
 }>((set) => ({
@@ -38,7 +38,7 @@ export const useContributor = create<{
         if (current !== attempt) return;
         if (user) {
           set({ user, pending: false });
-          return;
+          return user;
         }
       }
       if (current === attempt) {

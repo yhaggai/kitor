@@ -1,8 +1,8 @@
 # Kitor contributions: local Worker + D1
 
-Kitor debug builds use the staging Worker by default. To test a local Worker,
-start it using the steps below and run
-`KITOR_CONTRIBUTION_API_URL=http://127.0.0.1:8787 bun run tauri dev` from
+To use the staging Worker, follow the [desktop Infisical setup](../../kitor/README.md#contribution-sign-in-with-infisical).
+To test a local Worker, start it using the steps below and run
+`KITOR_CONTRIBUTION_API_URL=http://127.0.0.1:8787 bun run tauri:dev` from
 the `kitor` directory. Google authenticates contributors, and the GitHub App
 creates draft PRs as the bot. No contributor GitHub account is needed.
 
@@ -171,7 +171,8 @@ ignored file and a restrictive umask. The Worker’s local Wrangler setup uses
 Set the **repository Actions variable** `KITOR_CONTRIBUTION_API_URL` to the
 same HTTPS origin as the production environment's `PUBLIC_URL`. The app
 release workflow validates it before creating a draft release and embeds it
-in each signed installer. Debug builds use staging unless a build-time URL is supplied.
+in each signed installer. Debug builds also require an explicit build-time URL
+to enable contribution sign-in.
 
 Register each OAuth client's exact `${PUBLIC_URL}/auth/google/callback` URI.
 The existing localhost OAuth client stays for local development. Use a sandbox
@@ -199,7 +200,8 @@ To build a separate macOS app for staging, run this from the repository root:
 
 ```sh
 cd kitor
-bun run tauri build --debug --bundles app \
+KITOR_CONTRIBUTION_API_URL=https://kitor-contributions-staging.yhaggai.workers.dev \
+  bun run tauri build --debug --bundles app \
   --config '{"productName":"Kitor Staging","identifier":"click.kitor.staging"}'
 ```
 

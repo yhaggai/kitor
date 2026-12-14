@@ -10,7 +10,17 @@
   color: #e6edf6;
 }
 .translation-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
   padding-inline-end: 28px;
+}
+.translation-font-controls {
+  display: flex;
+  flex-shrink: 0;
+  gap: 4px;
+  direction: ltr;
 }
 .translation-heading h2 {
   font-size: 23px;
@@ -136,6 +146,7 @@
 }
 .translation-before,
 .translation-after {
+  font-size: calc(1rem + var(--translation-text-size-offset));
   padding: 6px;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
@@ -283,4 +294,95 @@
 .translation-email-disclosure {
   font-size: 0.85rem;
   opacity: 0.8;
+}
+
+.translation-workspace {
+  display: flex;
+  gap: 16px;
+  min-height: 0;
+  flex: 1;
+}
+.translation-lines,
+.translation-line-detail {
+  overflow: auto;
+  border: 1px solid #34445e;
+  border-radius: 8px;
+}
+.translation-lines {
+  flex: 0 0 32%;
+  padding: 6px;
+}
+.translation-lines > button {
+  display: block;
+  width: 100%;
+  text-align: start;
+  padding: 8px 10px;
+  border-radius: 4px;
+}
+.translation-lines > button[aria-current="true"],
+.translation-words button[aria-pressed="true"] {
+  background: #263955;
+  box-shadow: inset 0 -2px #efb667;
+}
+.translation-lines span,
+.translation-lines small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.translation-lines span,
+.translation-line-detail p {
+  font-size: calc(1rem + var(--translation-text-size-offset));
+}
+.translation-workspace small {
+  color: #a9b9ce;
+}
+.translation-line-detail {
+  flex: 1;
+  min-width: 0;
+  padding: 18px;
+}
+.translation-line-detail > * {
+  margin-bottom: 14px;
+  display: block;
+}
+.translation-line-detail p,
+.translation-words {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.translation-words {
+  font-size: calc(18px + var(--translation-text-size-offset));
+}
+.translation-line-detail textarea {
+  display: block;
+  width: 100%;
+  min-height: 8rem;
+  margin-top: 6px;
+  padding: 10px;
+  background: #162237;
+  color: inherit;
+  border: 1px solid #51617c;
+  border-radius: 6px;
+  font-size: calc(18px + var(--translation-text-size-offset));
+  line-height: 1.8;
+}
+.translation-line-detail .translation-word-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.translation-words button {
+  color: #efce94;
+  font-size: inherit;
+  padding: 3px;
+}
+@media (max-width: 640px) {
+  .translation-workspace {
+    flex-direction: column;
+  }
+  .translation-lines {
+    flex-basis: 28%;
+  }
 }

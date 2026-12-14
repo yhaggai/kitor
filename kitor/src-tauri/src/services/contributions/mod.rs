@@ -121,6 +121,17 @@ async fn sync_source(config: &Catalog, saved: Option<&Draft>) -> Result<Draft, S
     if let Some(draft) = saved.filter(|draft| draft.base_sha == sha && draft.base_branch == branch) {
         return Ok(draft.clone());
     }
+    if let Some(draft) = saved {
+        let upstream_blob = github::file_blob_sha(&config.path, &sha).await?;
+        if upstream_blob == github::blob_sha(&draft.source) {
+            return Ok(Draft {
+                base_sha: sha,
+                base_branch: branch,
+                revision: draft.revision + 1,
+                ..draft.clone()
+            });
+        }
+    }
     let source = github::raw(&config.path, &sha, None).await?;
     rows(config, &source)?;
     let edits = match saved {
@@ -188,6 +199,26 @@ pub fn save(
     draft.revision += 1;
     write(root, config, &draft)?;
     Ok(draft.revision)
+}
+
+pub fn export_csv(root: &Path, config: &Catalog) -> Result<String, String> {
+    let draft = read(root, config)?;
+    apply(config, &draft.source, &draft.edits, false)
+}
+
+pub fn import_csv(
+    root: &Path,
+    config: &Catalog,
+    revision: u64,
+    csv: &str,
+) -> Result<(u64, BTreeMap<String, String>), String> {
+    if csv.len() > MAX_CATALOG_BYTES + 200 * 16000 {
+        return Err("Translation CSV exceeds size limit".into());
+    }
+    let draft = read(root, config)?;
+    let edits = csv_text::imported_edits(config, &draft.source, csv)?;
+    let revision = save(root, config, revision, edits.clone())?;
+    Ok((revision, edits))
 }
 
 pub fn preview(root: &Path, config: &Catalog) -> Result<Preview, String> {

@@ -224,6 +224,32 @@ fn same_wording(config: &Catalog, regular: &str, pointed: &str) -> bool {
 
 /// Preserve raw bytes of untouched records, including multiline fields and CRLF.
 /// In-progress drafts can save one cell at a time before paired Hebrew is ready.
+pub fn imported_edits(
+    config: &Catalog,
+    source: &str,
+    imported: &str,
+) -> Result<BTreeMap<String, String>, String> {
+    let base = read(config, source)?;
+    let incoming = read(config, imported)?;
+    let mismatch = "Use a CSV exported from this catalog and keep the original row order and non-translation columns.";
+    if base.len() != incoming.len() {
+        return Err(mismatch.into());
+    }
+    let mut edits = BTreeMap::new();
+    for (index, ((before, _, _), (after, _, _))) in base.into_iter().zip(incoming).enumerate() {
+        for (col, (original, value)) in before.iter().zip(after.iter()).enumerate() {
+            if original == value {
+                continue;
+            }
+            if index < config.skip || !config.editable.contains(&col) || config.locked(&before) {
+                return Err(mismatch.into());
+            }
+            edits.insert(config.row_key(&before, col), value.to_owned());
+        }
+    }
+    Ok(edits)
+}
+
 pub fn apply(
     config: &Catalog,
     source: &str,
