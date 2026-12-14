@@ -98,7 +98,7 @@ APPLE_SIGNING_IDENTITY="Kitor Local Development" bun run tauri build --bundles a
 ```
 
 If macOS asks whether `codesign` can use the signing key, choose **Always Allow**.
-Then open `src-tauri/target/release/bundle/macos/kitor.app`. If Kitor asks for
+Then open `src-tauri/target/release/bundle/macos/Kitor.app`. If Kitor asks for
 access to an existing Steam credential, choose **Always Allow** in that prompt
 too. Reuse the same signing identity and bundle identifier across rebuilds so
 Keychain can recognize Kitor.
