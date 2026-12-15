@@ -12,7 +12,7 @@
   "private": true,
   "scripts": {
     "typecheck": "tsc --noEmit --strict --skipLibCheck --target es2023 --module nodenext --allowImportingTsExtensions --types node *.ts",
-    "test": "node --test unity.test.ts"
+    "test": "node --test \"*.test.ts\""
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

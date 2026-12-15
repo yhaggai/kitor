@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
-import { mkdirSync, readFileSync, realpathSync, writeFileSync } from "node:fs";
+import { lstatSync, mkdirSync, readFileSync, realpathSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
-import { dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
+import { basename, dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
 import { parseArgs } from "node:util";
 import { lockitBundle } from "./unity_assets.ts";
 import { extractUnity } from "./unity_extract.ts";
@@ -23,12 +23,15 @@ export function writeJson(path: string, value: unknown) {
 }
 
 export function readRows(): Row[] {
-  const input = readFileSync(join(root, "translations.csv"), "utf8");
+  return parseRows(readFileSync(join(root, "translations.csv"), "utf8"));
+}
+
+export function parseRows(input: string): Row[] {
   const records: string[][] = [];
   let record: string[] = [];
   // Consume one quoted or unquoted field and its delimiter, including quoted line breaks.
   const field = /(?:"((?:[^"]|"")*)"|([^",\r\n]*))(,|\r\n|\n|$)/gy;
-  while (field.lastIndex < input.length) {
+  while (field.lastIndex < input.length || record.length > 0) {
     const match = field.exec(input);
     if (!match) throw new Error("Malformed translation CSV");
     record.push(match[1]?.replaceAll('""', '"') ?? match[2]);
@@ -37,7 +40,7 @@ export function readRows(): Row[] {
       record = [];
     }
   }
-  if (record.length || records.shift()?.join(",") !== fields.join(",")) {
+  if (records.shift()?.join(",") !== fields.join(",")) {
     throw new Error("Expected CSV columns key,english,hebrew");
   }
   const keys = new Set<string>();
@@ -119,6 +122,30 @@ function extract(data: string, expand: boolean) {
   writeJson(join(root, "actors.json"), actors);
 }
 
+function resolveOutput(path: string): string {
+  try {
+    return realpathSync(path);
+  } catch (error) {
+    // A dangling symlink is an existing entry and must never be treated as a new path.
+    if (
+      (error as NodeJS.ErrnoException).code !== "ENOENT" ||
+      lstatSync(path, { throwIfNoEntry: false })
+    ) {
+      throw error;
+    }
+    return join(resolveOutput(dirname(path)), basename(path));
+  }
+}
+
+export function stagedBundlePath(data: string, output: string) {
+  const destination = resolveOutput(resolve(output));
+  const inside = relative(realpathSync(data), destination);
+  if (!isAbsolute(inside) && inside !== ".." && !inside.startsWith(`..${sep}`)) {
+    throw new Error("The raw bundle must be staged outside the source game");
+  }
+  return destination;
+}
+
 if (import.meta.main) {
   const {
     positionals: [command],
@@ -156,11 +183,7 @@ if (import.meta.main) {
   } else if (command === "build") {
     validate(rows, index);
     const source = join(data, "StreamingAssets/AssetBundles/OSX/lockits/arabic");
-    const output = resolve(values.output ?? join(root, "build/lockits/arabic"));
-    const inside = relative(realpathSync(data), output);
-    if (!isAbsolute(inside) && inside !== ".." && !inside.startsWith(`..${sep}`)) {
-      throw new Error("The raw bundle must be staged outside the source game");
-    }
+    const output = stagedBundlePath(data, values.output ?? join(root, "build/lockits/arabic"));
     mkdirSync(dirname(output), { recursive: true });
     const translations = Object.fromEntries(
       rows.filter((row) => row.hebrew).map((row) => [row.key, row.hebrew])
