@@ -45,13 +45,42 @@ fn reinstalls_after_storefront_restores_originals_and_leaves_patch_files() {
 #[test]
 fn first_tree_owned_assemblies_round_trip() {
     let package = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../patches-workspace/the-first-tree/he");
+        .ancestors()
+        .map(|dir| dir.join("patches-workspace/the-first-tree/he"))
+        .find(|dir| dir.join("patch.json").is_file())
+        .expect("First Tree package in the repository");
     let plan: super::Package =
         serde_json::from_slice(&fs::read(package.join("patch.json")).unwrap()).unwrap();
     for (platform, variable) in [
         ("windows", "KITOR_FIRST_TREE_WINDOWS_ROOT"),
         ("osx", "KITOR_FIRST_TREE_STEAM_ROOT"),
     ] {
+        let files = &plan.platforms[platform].files;
+        assert_eq!(files.len(), 189);
+        for file in files {
+            let (path, digest) = match file.source.as_ref().unwrap() {
+                super::Source::Copy { path, sha256 } => {
+                    assert_eq!(file.installed_sha256.as_ref(), Some(sha256));
+                    (path, sha256)
+                }
+                super::Source::Reconstruct {
+                    path,
+                    sha256,
+                    input,
+                } => {
+                    assert_eq!(input, &file.path);
+                    let recipe: serde_json::Value =
+                        serde_json::from_slice(&fs::read(package.join(path)).unwrap()).unwrap();
+                    assert_eq!(
+                        recipe["input_sha256"].as_str(),
+                        file.original_sha256.as_deref()
+                    );
+                    (path, sha256)
+                }
+                _ => panic!("unexpected First Tree patch source"),
+            };
+            assert_eq!(&super::hash(&package.join(path)).unwrap(), digest);
+        }
         let Some(source) = std::env::var_os(variable) else {
             continue;
         };
@@ -61,7 +90,6 @@ fn first_tree_owned_assemblies_round_trip() {
         }
         let tmp = tempfile::tempdir().unwrap();
         let game = tmp.path().join("game");
-        let files = &plan.platforms[platform].files;
         for file in files.iter().filter(|f| f.original_sha256.is_some()) {
             let target = game.join(&file.path);
             fs::create_dir_all(target.parent().unwrap()).unwrap();

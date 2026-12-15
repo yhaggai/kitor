@@ -1,7 +1,7 @@
 {
   "scummvm_id": "the-first-tree",
   "version": "0.1.0-beta.1",
-  "release_ready": false,
+  "release_ready": true,
   "source": "https://store.steampowered.com/app/555150/",
   "steam_app_id": 555150,
   "build_id": "4680982",
@@ -28,5 +28,12 @@
     "osx": "x86_64"
   },
   "runtime": "Unity 2017 Mono, managed plug-in and Kitor reconstruction recipes",
-  "validation": "macOS gameplay samples. Windows files validated on macOS. Native Windows playthrough and release publication pending."
+  "validation": {
+    "macos_gameplay": "Hebrew menus and opening dialogue sampled in-game",
+    "windows_gameplay": "not_run",
+    "full_playthrough": "not_run",
+    "selective_roundtrip": "Both Steam depots on macOS, install, retry and uninstall passed",
+    "built_platform_archives": ["windows", "osx", "universal"],
+    "contributions": "Desktop and Worker fixture matched. Editing 01_intro_01 changed only the intended line and its texture."
+  }
 }
