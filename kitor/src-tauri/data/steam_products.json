@@ -1757,6 +1757,64 @@
     "copy_paths": ["Summer"]
   },
   {
+    "app_id": 252370,
+    "depot_id": 252371,
+    "platform": "windows",
+    "title": "The Shivah",
+    "importer": "layout",
+    "cache_key": "252370-252371",
+    "games": [
+      {
+        "id": "shivah",
+        "title": "The Shivah",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Shivah.exe",
+      "agsteam-unified.dll",
+      "steam_api.dll",
+      "SDL2.dll",
+      "acsetup.cfg",
+      "steam_appid.txt",
+      "speech.vox",
+      "audio.vox"
+    ],
+    "copy_depot": true
+  },
+  {
+    "app_id": 252370,
+    "depot_id": 252372,
+    "title": "The Shivah",
+    "importer": "layout",
+    "cache_key": "252370-252372",
+    "games": [
+      {
+        "id": "shivah",
+        "title": "The Shivah",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Shivah.app/Contents/MacOS/AGS",
+      "Shivah.app/Contents/Resources/ac2game.dat",
+      "Shivah.app/Contents/Resources/libagsteam-unified.dylib",
+      "Shivah.app/Contents/Resources/libsteam_api.dylib",
+      "Shivah.app/Contents/Resources/acsetup.cfg",
+      "Shivah.app/Contents/Resources/steam_appid.txt",
+      "Shivah.app/Contents/Resources/speech.vox",
+      "Shivah.app/Contents/Resources/audio.vox"
+    ],
+    "executable_paths": [
+      "Shivah.app/Contents/MacOS/AGS"
+    ],
+    "copy_paths": [
+      "Shivah.app"
+    ]
+  },
+  {
     "app_id": 80310,
     "depot_id": 80311,
     "platform": "windows",
