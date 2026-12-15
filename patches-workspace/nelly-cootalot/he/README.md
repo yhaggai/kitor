@@ -68,3 +68,5 @@ Also checked timed Hebrew developer commentary, hotspot labels, the alternate fo
 ## Windows beta package
 
 The compact UnityFS writer preserves untouched compressed blocks and inserts updated objects at the end of their serialized files. A clean install reconstructs three files and creates 46. See provenance.json for the pinned build and rollback details. The isolated compact build reached the Hebrew menu and resumed the mailroom. The original playtest also covered the inventory tutorial, parcel tape and both shipping tags. Full playthrough and macOS support remain unverified.
+
+The TypeScript build passed the same Unity catalog check. The mailroom puzzle was completed through the bent opener interaction. The following ship cutscene and the first Port Rubicund conversation displayed pointed Hebrew. The inventory names for the regular and bent letter opener were then aligned with Nelly’s dialogue (6000, 6082 and 6104).
