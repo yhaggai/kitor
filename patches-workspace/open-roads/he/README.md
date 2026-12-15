@@ -1,5 +1,11 @@
 # Open Roads Hebrew preview
 
+## Windows dialogue beta
+
+Edit only the Hebrew column in [translation-catalog.csv](translation-catalog.csv).
+Use [the dialogue build and review instructions](DIALOGUE.md) for this beta.
+The original prototype commands below build the smaller he.json preview.
+
 Targets Steam Windows depot 1497361, manifest 1282042189242100293.
 This prototype uses the English slot. It covers 27 menu and navigation
 entries, 5 names and 28 lines from Helen’s house. The exact opening

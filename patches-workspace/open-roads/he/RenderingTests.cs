@@ -16,9 +16,27 @@ public sealed class RenderingTests : MonoBehaviour
     IEnumerator Start()
     {
         string last = null;
-        for (int i = 0; i < 100; ++i)
+        var samples = System.IO.Path.Combine(Application.dataPath, "../dialogue-probe.txt");
+        var lines = System.IO.File.Exists(samples) ? System.IO.File.ReadAllLines(samples) : new string[0];
+        TMP_Text[] labels = null;
+        for (int i = 0; i < (lines.Length > 1 ? 20 + lines.Length * 3 : 100); ++i)
         {
             yield return new WaitForSecondsRealtime(1);
+            if (i >= 20 && i < 20 + (lines.Length - 1) * 3)
+            {
+                if (labels == null || labels.Length == 0)
+                    labels = FindObjectsOfType<TMP_Text>().Where(t => t.text == lines[0] && t.isActiveAndEnabled).ToArray();
+                foreach (var label in labels)
+                {
+                    label.text = lines[1 + (i - 20) / 3];
+                    label.textWrappingMode = TextWrappingModes.NoWrap;
+                    label.overflowMode = TextOverflowModes.Overflow;
+                    label.alignment = TextAlignmentOptions.Center;
+                    label.ForceMeshUpdate();
+                    Debug.Log("[Dialogue probe] " + label.text);
+                }
+                ScreenCapture.CaptureScreenshot(Application.dataPath + "/../sample-" + i + ".png");
+            }
             string current = string.Join(" / ", FindObjectsOfType<TMP_Text>()
                 .Where(t => t.isActiveAndEnabled && !string.IsNullOrEmpty(t.text))
                 .Select(t => t.name + "=" + t.text).ToArray());

@@ -102,6 +102,7 @@ export function patchSummary(patch: PatchWithStatus): GameSummary {
 }
 
 export type CatalogGame = {
+  translation_beta?: boolean;
   scummvm_id: string;
   tags?: GameSummary["tags"];
   added_on?: string;
@@ -115,6 +116,7 @@ export type CatalogGame = {
 
 export function catalogGameSummary(game: CatalogGame): GameSummary {
   return {
+    translationBeta: game.translation_beta,
     id: game.scummvm_id,
     ...platformDetails(game),
     tags: game.tags,

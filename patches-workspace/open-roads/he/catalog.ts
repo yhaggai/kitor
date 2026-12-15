@@ -1,9 +1,15 @@
 import { readFileSync, writeFileSync } from "node:fs";
+
 const b = readFileSync(process.argv[2] + "/OpenRoads_Data/resources.assets");
 for (const table of [
   "MenuTexts",
   "Helenshouse_explorable",
   "Carsequence1",
+  "Carsequence2",
+  "Carsequence3",
+  "MobileHome",
+  "Motelroom",
+  "Houseboat",
   "CharacterNames",
   "TessReactions",
 ]) {
