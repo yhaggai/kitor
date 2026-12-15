@@ -4323,6 +4323,205 @@
           }
         }
       }
+    },
+    {
+      "scummvm_id": "gemini-rue",
+      "added_on": "2026-12-15",
+      "tags": [
+        "indie",
+        "thriller"
+      ],
+      "steam_app_id": 80310,
+      "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/en/92c7d3eaec51.jpg",
+      "title": "Gemini Rue",
+      "title_he": "קללת תאומים",
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [],
+        "file_patterns": []
+      },
+      "patches": [
+        {
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "depot_id": "80311",
+              "manifest_id": "2985250754056623958",
+              "evidence": "patches-workspace/gemini-rue/he/README.md"
+            },
+            {
+              "store": "steam",
+              "platform": "osx",
+              "depot_id": "80312",
+              "manifest_id": "3640305839594094641",
+              "evidence": "patches-workspace/gemini-rue/he/README.md"
+            }
+          ],
+          "language": "he",
+          "version": "1.0.0-steam-kitor1",
+          "author": "Hebrew Adventure",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-gemini-rue-he-v1.0.0-steam-kitor1/gemini-rue-he-1.0.0-steam-kitor1.zip",
+          "source_type": "github",
+          "checksum": "a2f3e690cc22be43ab06941fce84eef7939ebc3243cb9ea01f840b3387bfcb75",
+          "file_size": 920212,
+          "description": "אני שמח להכריז על עוד קווסט מפורסם ואהוב שעשה את הבלתי יאומן, ומרגע זה ואילך זמין להורדה בתרגום עברי מלא - הלא הוא המשחק Gemini Rue, או בשמו העברי קללת תאומים.\nעזריאל אודין, מתנקש לשעבר, נקלע לכוכב הלכת שטוף הגשם ברקוס בחיפוש אחר אדם מסתורי. במקביל, בקצה אחר של הגלקסיה, אדם בשם דלתא-שש מתעורר במוסד סגור ללא כל זיכרון, ונאלץ להימלט בטרם יאבד סופית את זהותו ואת חייו. איכשהו דרכיהם של השניים מצטלבות וביחד הם משנסים מותניים ומנסים לשנות את גורלה של הגלקסיה כולה.\nהמשחק פותח במנוע AGS מה שבעצם מפגיש אותנו עם המערכת המשוכללת שבנה גל שמש שמאפשרת תרגום של משחקי המנוע הנ\"ל בקלי קלות. אני רוצה להודות לו על ההשקעה, היצירתיות והתמיכה הרבה שבלעדיהם התרגום הזה כמו רבים אחרים, לא היה רואה אור.",
+          "filename": "gemini-rue-he-1.0.0-steam-kitor1.zip",
+          "install_manifest": "patch.json",
+          "post_install_script": null,
+          "release_revision": 1
+        }
+      ],
+      "behavior": {
+        "launch": {
+          "original": {
+            "commands": {
+              "windows": {
+                "program": "Gemini Rue.exe"
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "GeminiRue.app",
+                "method": "executable",
+                "program": "Contents/MacOS/AGS",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/ac2game.dat"
+                ],
+                "executable_files": [
+                  "Contents/MacOS/AGS"
+                ],
+                "env": {
+                  "SteamAppId": "80310",
+                  "SteamGameId": "80310"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "Gemini Rue.exe"
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "GeminiRue.app",
+                "method": "executable",
+                "program": "Contents/MacOS/AGS",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/ac2game.dat"
+                ],
+                "executable_files": [
+                  "Contents/MacOS/AGS"
+                ],
+                "env": {
+                  "SteamAppId": "80310",
+                  "SteamGameId": "80310"
+                }
+              }
+            }
+          }
+        },
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "required_files": [
+                "Gemini Rue.exe",
+                "agsteam-unified.dll",
+                "steam_api.dll",
+                "SDL2.dll",
+                "acsetup.cfg",
+                "steam_appid.txt",
+                "speech.vox",
+                "audio.vox"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "steam_appid.txt",
+                  "equals": "80310",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "80310",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": "GeminiRue.app",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "80310",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "80310",
+                  "normalization": "trim_crlf"
+                }
+              ],
+              "ancestor": 2,
+              "selected_name": "Resources"
+            }
+          ]
+        }
+      }
     }
   ],
   "metadata": {
