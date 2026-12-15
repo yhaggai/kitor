@@ -233,5 +233,11 @@
     "metadataSource": "patches-metadata/164_gemini_rue.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/2038544370082982",
     "communityTranslation": true
+  },
+  "oxenfree": {
+    "description": "אלכס וחבריה מגיעים למסיבה באי אדוארדס ופותחים בטעות שער לעולם הרוחות.",
+    "metadataSource": "patches-metadata/179_oxenfree.json",
+    "sourceUrl": "https://store.steampowered.com/app/388880/",
+    "communityTranslation": false
   }
 }

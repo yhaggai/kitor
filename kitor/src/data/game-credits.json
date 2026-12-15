@@ -116,6 +116,9 @@
       "logo": "za-um.svg",
       "logoSource": "https://zaumstudio.com/",
       "logoOnDark": true
+    },
+    "night-school": {
+      "name": "Night School Studio"
     }
   },
   "games": {
@@ -308,6 +311,11 @@
       "originalDevelopers": ["crossbridge"],
       "publishers": ["Shochiku"],
       "source": "https://store.steampowered.com/app/4463520/"
+    },
+    "oxenfree": {
+      "originalDevelopers": ["night-school"],
+      "publishers": ["Night School Studio"],
+      "source": "https://store.steampowered.com/app/388880/"
     }
   }
 }

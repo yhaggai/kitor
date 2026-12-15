@@ -800,6 +800,47 @@
           "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/80310/header.jpg"
         }
       ]
+    },
+    {
+      "game_id": "oxenfree",
+      "title": "OXENFREE",
+      "canonical_artwork_id": "oxenfree",
+      "hebrew_title": "אוקסנפרי",
+      "english": {
+        "sha256": "d091472fd716f2df17117c96c12a770c9207e8cd73791bf9c4b1a032524a77f7",
+        "bytes": 146016,
+        "width": 1920,
+        "height": 620,
+        "object_key": "banners/oxenfree/en/d091472fd716.jpg",
+        "local_file": "oxenfree/en.jpg",
+        "url": "https://assets.kitor.click/banners/oxenfree/en/d091472fd716.jpg",
+        "sources": [
+          {
+            "source": "Steam",
+            "source_page": "https://store.steampowered.com/app/388880/",
+            "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388880/library_hero.jpg"
+          }
+        ],
+        "method": "Steam library artwork"
+      },
+      "sha256": "0ee6c4a071885f211009e9d6a41761f154fcd167d9a33460aa5599837cf60f95",
+      "bytes": 1371313,
+      "width": 2206,
+      "height": 713,
+      "object_key": "banners/oxenfree/he/0ee6c4a07188.png",
+      "local_file": "oxenfree/he.png",
+      "url": "https://assets.kitor.click/banners/oxenfree/he/0ee6c4a07188.png",
+      "sources": [
+        {
+          "source": "Steam",
+          "source_page": "https://store.steampowered.com/app/388880/",
+          "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388880/library_hero.jpg"
+        }
+      ],
+      "method": "ImageGen localization",
+      "text": "אוקסנפרי",
+      "prompt": "Edit this exact panoramic 3.1:1 Steam banner, add a title in the empty dark left area with the exact Hebrew title אוקסנפרי in ultra-thin mint green geometric lettering with a fine horizontal line through its middle. Keep every letter distinct. Preserve artwork, framing, figures, composition and palette. No other text.",
+      "review": "Hebrew title reviewed. Generated adaptation differs slightly in illustration and lighting."
     }
   ]
 }
