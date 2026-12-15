@@ -1,0 +1,3188 @@
+[
+  {
+    "key": "level0/1552",
+    "owner": 2,
+    "en": "PRESS      TO START",
+    "siblings": [143, 1255],
+    "font": 151,
+    "size": 16,
+    "style": 0
+  },
+  {
+    "key": "level0/1556",
+    "owner": 7,
+    "en": "Are you sure?",
+    "siblings": [1255],
+    "font": 150,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level0/1559",
+    "owner": 8,
+    "en": "NO",
+    "siblings": [2212, 1255, 551],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1567",
+    "owner": 17,
+    "en": "NEW GAME",
+    "siblings": [2212, 1255, 2210],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1576",
+    "owner": 24,
+    "en": "SAVE ERROR",
+    "siblings": [1255],
+    "font": 150,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level0/1577",
+    "owner": 25,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level0/1578",
+    "owner": 28,
+    "en": "Very High",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level0/1582",
+    "owner": 40,
+    "en": "CONTROLLER DISCONNECTED",
+    "siblings": [1255],
+    "font": 150,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level0/1583",
+    "owner": 43,
+    "en": "2\n",
+    "siblings": [],
+    "font": 10102,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1588",
+    "owner": 59,
+    "en": "INVERT Y-AXIS",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level0/1599",
+    "owner": 72,
+    "en": "PRESS      TO START",
+    "siblings": [143, 1255],
+    "font": 151,
+    "size": 16,
+    "style": 0
+  },
+  {
+    "key": "level0/1607",
+    "owner": 84,
+    "en": "NO",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1610",
+    "owner": 87,
+    "en": "PRESS ENTER TO START",
+    "siblings": [143, 1255],
+    "font": 151,
+    "size": 16,
+    "style": 0
+  },
+  {
+    "key": "level0/1612",
+    "owner": 89,
+    "en": "LOADING ERROR",
+    "siblings": [1255],
+    "font": 150,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level0/1616",
+    "owner": 93,
+    "en": "Please attach a controller and press a button.",
+    "siblings": [1255],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1618",
+    "owner": 97,
+    "en": "Version {version}",
+    "siblings": [1688],
+    "font": 10102,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level0/1621",
+    "owner": 110,
+    "en": "Score",
+    "siblings": [],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1628",
+    "owner": 116,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level0/1634",
+    "owner": 119,
+    "en": "Progress is saved at beginning of level.\nAre you sure?",
+    "siblings": [1255],
+    "font": 150,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level0/1640",
+    "owner": 130,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level0/1641",
+    "owner": 131,
+    "en": "Name\n",
+    "siblings": [],
+    "font": 151,
+    "size": 16,
+    "style": 0
+  },
+  {
+    "key": "level0/1649",
+    "owner": 138,
+    "en": "Please attach a JoyCon and press     ",
+    "siblings": [1255],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1652",
+    "owner": 146,
+    "en": "5\n",
+    "siblings": [],
+    "font": 10102,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1653",
+    "owner": 148,
+    "en": "LEVEL DEBUG",
+    "siblings": [],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1657",
+    "owner": 154,
+    "en": "JOY-CON™ DISCONNECTED",
+    "siblings": [1255],
+    "font": 150,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level0/1659",
+    "owner": 155,
+    "en": "CREDITS",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1664",
+    "owner": 163,
+    "en": "4\n",
+    "siblings": [],
+    "font": 10102,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1665",
+    "owner": 165,
+    "en": "language0",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level0/1669",
+    "owner": 178,
+    "en": "ACHIEVEMENTS",
+    "siblings": [],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1670",
+    "owner": 179,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 7,
+    "style": 0
+  },
+  {
+    "key": "level0/1674",
+    "owner": 193,
+    "en": "60",
+    "siblings": [461],
+    "font": 150,
+    "size": 64,
+    "style": 0
+  },
+  {
+    "key": "level0/1679",
+    "owner": 196,
+    "en": "COMMENTARY MODE",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level0/1683",
+    "owner": 203,
+    "en": "1",
+    "siblings": [],
+    "font": 10102,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1686",
+    "owner": 207,
+    "en": "Off",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level0/1690",
+    "owner": 212,
+    "en": "1\n",
+    "siblings": [],
+    "font": 10102,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1694",
+    "owner": 217,
+    "en": "NO",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1698",
+    "owner": 232,
+    "en": "BACK",
+    "siblings": [551, 1255, 1244, 2212],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level0/1701",
+    "owner": 239,
+    "en": "Thank you to all of the talented artists and developers who allow their work to be licensed. This game wouldn't be possible without you.\n\nSpecial thanks to Mikael Gustafsson, Justin Mosiman, Porter Hoskins, Josh Kramer, Matthew Stokes,\nMatthew Tighe, my brothers Matt and Jono, everyone at THE VOID, and to my love Elise.\n\nAdditional thanks to Svchost74, Gabro Media, Adam Goodrich, Hutong Games, Musicbed, Pond5, Freepik (flaticon.com), sandyrb, dheming, Jagadamba, MrAuralization, newagesoup, Glaneur de sons, klankbeeld, RHumphries, avakas, InspectorJ, VxD, amslerPIX, Steve Schroeder, Seattle Municipal Archives, rjones0856, Fort Carson, Robin Danehav, Halheim, immaginoteca, REVIVALthedigest, Syireen Asyina, Klaus Burmeister, inchadney, 4toon Studio\n\nTesting by Matthew Wehle, Jonathan Wehle, Porter Hoskins, Jeff Young, Albert Bori, Mel Keilwert\n\nTranslation by Alex Fortes (@lxFortes), Bruna Oliveira, Thomas Faust, and Level Up Translation\n\nPorting by DO Games - do-games.com\n\nSpecial art by Heather Teran - instagram.com/heatherteran\n\nAnd lastly, thank you to all those who've supported me the past few years online and off.\nYour support of this game has quite literally changed my life, and I'm indebted to you.",
+    "siblings": [],
+    "font": 150,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level0/1705",
+    "owner": 253,
+    "en": "Resolution",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level0/1719",
+    "owner": 278,
+    "en": "CAMERA SENSITIVITY",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level0/1722",
+    "owner": 281,
+    "en": "OPTIONS",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1736",
+    "owner": 292,
+    "en": "CONTROLLER DISCONNECTED",
+    "siblings": [1255],
+    "font": 150,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level0/1737",
+    "owner": 293,
+    "en": "3\n",
+    "siblings": [],
+    "font": 10102,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1744",
+    "owner": 300,
+    "en": "BACK",
+    "siblings": [1255, 2212],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1747",
+    "owner": 305,
+    "en": "An error occured while saving your game.\n\nIf you continue your progress may be lost.",
+    "siblings": [1255],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1753",
+    "owner": 311,
+    "en": "2\n",
+    "siblings": [],
+    "font": 10102,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1756",
+    "owner": 322,
+    "en": "reset achiev",
+    "siblings": [],
+    "font": 10102,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1763",
+    "owner": 326,
+    "en": "CONTINUE",
+    "siblings": [1255, 2212],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1767",
+    "owner": 333,
+    "en": "Your progress will be overwritten. Proceed?",
+    "siblings": [1255],
+    "font": 150,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level0/1770",
+    "owner": 341,
+    "en": "Press L3 to activate fast mode in-game",
+    "siblings": [],
+    "font": 151,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level0/1779",
+    "owner": 352,
+    "en": "ANTI-ALIASING",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level0/1781",
+    "owner": 356,
+    "en": "CONTROLLER DISCONNECTED",
+    "siblings": [1255],
+    "font": 150,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level0/1790",
+    "owner": 374,
+    "en": "CONTINUE",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1795",
+    "owner": 378,
+    "en": "SUBTITLES",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level0/1801",
+    "owner": 389,
+    "en": "CONTINUE",
+    "siblings": [2210, 2212, 351, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1809",
+    "owner": 404,
+    "en": "EXIT",
+    "siblings": [2212, 1255, 143],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1819",
+    "owner": 420,
+    "en": "Please attach a controller and press     ",
+    "siblings": [1255],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1826",
+    "owner": 426,
+    "en": "YES",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1838",
+    "owner": 436,
+    "en": "YES",
+    "siblings": [2212, 2210, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1842",
+    "owner": 441,
+    "en": "Back",
+    "siblings": [],
+    "font": 10102,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1861",
+    "owner": 458,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level0/1864",
+    "owner": 460,
+    "en": "YES",
+    "siblings": [2210, 2212, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1868",
+    "owner": 464,
+    "en": "BACK",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1870",
+    "owner": 465,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level0/1877",
+    "owner": 472,
+    "en": "EXIT GAME",
+    "siblings": [1255, 2212],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level0/1879",
+    "owner": 474,
+    "en": "RETRY",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1883",
+    "owner": 482,
+    "en": "Unable to load save game.  You can return to the title screen and retry, or choose to continue.\n\nIf you continue your progress will be lost.",
+    "siblings": [1255],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1887",
+    "owner": 488,
+    "en": "resolution",
+    "siblings": [462],
+    "font": 150,
+    "size": 32,
+    "style": 0
+  },
+  {
+    "key": "level0/1891",
+    "owner": 492,
+    "en": "PRESS      TO START",
+    "siblings": [143, 1255],
+    "font": 151,
+    "size": 16,
+    "style": 0
+  },
+  {
+    "key": "level0/1895",
+    "owner": 498,
+    "en": "6\n",
+    "siblings": [],
+    "font": 10102,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1897",
+    "owner": 501,
+    "en": "WINDOWED",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level0/1902",
+    "owner": 508,
+    "en": "GRAPHICS QUALITY",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level0/1904",
+    "owner": 509,
+    "en": "Please attach a controller and press     ",
+    "siblings": [1255],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level0/1907",
+    "owner": 522,
+    "en": "RESOLUTION",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level1/63",
+    "owner": 9,
+    "en": "LOADING",
+    "siblings": [1255],
+    "font": 150,
+    "size": 20,
+    "style": 0
+  },
+  {
+    "key": "level2/93578",
+    "owner": 62,
+    "en": "Jump",
+    "siblings": [1255],
+    "font": 510,
+    "size": 24,
+    "style": 0
+  },
+  {
+    "key": "level2/93589",
+    "owner": 226,
+    "en": "BACK TO GAME",
+    "siblings": [551, 1255, 2212],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level2/93599",
+    "owner": 610,
+    "en": "00",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level2/93601",
+    "owner": 849,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level2/93624",
+    "owner": 1687,
+    "en": "Move Fox",
+    "siblings": [1255],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level2/93626",
+    "owner": 1737,
+    "en": "0",
+    "siblings": [],
+    "font": 150,
+    "size": 46,
+    "style": 0
+  },
+  {
+    "key": "level2/93642",
+    "owner": 2390,
+    "en": "0\n",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level2/93653",
+    "owner": 2509,
+    "en": "SUBTITLES",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/93657",
+    "owner": 2641,
+    "en": "Move Fox",
+    "siblings": [1255],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level2/93661",
+    "owner": 2739,
+    "en": ":",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level2/93671",
+    "owner": 3360,
+    "en": "Interact\n",
+    "siblings": [1255],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level2/93675",
+    "owner": 3456,
+    "en": "Reset Camera",
+    "siblings": [1255],
+    "font": 510,
+    "size": 24,
+    "style": 0
+  },
+  {
+    "key": "level2/93688",
+    "owner": 3595,
+    "en": "(Press) Reset Camera",
+    "siblings": [1255],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level2/93698",
+    "owner": 3970,
+    "en": "language0",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/93702",
+    "owner": 4043,
+    "en": "Interact\n",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/93707",
+    "owner": 4106,
+    "en": "Jump",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/93713",
+    "owner": 4156,
+    "en": "Zoom",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/93747",
+    "owner": 5311,
+    "en": "Reset Camera",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/93755",
+    "owner": 5496,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level2/93761",
+    "owner": 5697,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/93764",
+    "owner": 5742,
+    "en": "Zoom",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/93795",
+    "owner": 6940,
+    "en": "Zoom",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/93799",
+    "owner": 7024,
+    "en": "EXIT GAME",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level2/93806",
+    "owner": 7132,
+    "en": "Resolution",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/93817",
+    "owner": 7380,
+    "en": "Jump",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/93832",
+    "owner": 7821,
+    "en": "COMMENTARY MODE",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/93837",
+    "owner": 7988,
+    "en": "Interact\n",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/93839",
+    "owner": 8058,
+    "en": "Move Camera",
+    "siblings": [1255],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level2/93850",
+    "owner": 8544,
+    "en": "Move Camera",
+    "siblings": [1255],
+    "font": 510,
+    "size": 24,
+    "style": 0
+  },
+  {
+    "key": "level2/93853",
+    "owner": 8572,
+    "en": "Very High",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/93869",
+    "owner": 8906,
+    "en": "Progress is saved at beginning of level.\nAre you sure?",
+    "siblings": [1255],
+    "font": 150,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level2/93878",
+    "owner": 9055,
+    "en": "Zoom",
+    "siblings": [1255],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level2/93908",
+    "owner": 9247,
+    "en": "Move Camera",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/93913",
+    "owner": 9359,
+    "en": "Zoom",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/93914",
+    "owner": 9385,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 7,
+    "style": 0
+  },
+  {
+    "key": "level2/93926",
+    "owner": 9629,
+    "en": "Toggle Run",
+    "siblings": [1255],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level2/93952",
+    "owner": 10548,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/93964",
+    "owner": 10857,
+    "en": "Move Fox",
+    "siblings": [1255],
+    "font": 510,
+    "size": 24,
+    "style": 0
+  },
+  {
+    "key": "level2/93968",
+    "owner": 10996,
+    "en": "GRAPHICS QUALITY",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/93969",
+    "owner": 11041,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/93971",
+    "owner": 11072,
+    "en": "COMMENTARY",
+    "siblings": [],
+    "font": 510,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level2/93977",
+    "owner": 11272,
+    "en": "Move Fox",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/93984",
+    "owner": 11461,
+    "en": "Zoom",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/93986",
+    "owner": 11490,
+    "en": "Toggle Run",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/94018",
+    "owner": 12587,
+    "en": "Jump",
+    "siblings": [1255],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level2/94023",
+    "owner": 12779,
+    "en": "Toggle Run",
+    "siblings": [1255],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level2/94036",
+    "owner": 13082,
+    "en": "Interact\n",
+    "siblings": [1255],
+    "font": 510,
+    "size": 24,
+    "style": 0
+  },
+  {
+    "key": "level2/94038",
+    "owner": 13107,
+    "en": "Zoom",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/94065",
+    "owner": 13598,
+    "en": "RESOLUTION",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/94066",
+    "owner": 13678,
+    "en": "Interact\n",
+    "siblings": [1255],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level2/94081",
+    "owner": 13976,
+    "en": "Move Camera",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/94088",
+    "owner": 14238,
+    "en": "Off",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/94109",
+    "owner": 14798,
+    "en": "Jump",
+    "siblings": [1255],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level2/94112",
+    "owner": 14830,
+    "en": "Toggle Run",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/94116",
+    "owner": 14865,
+    "en": "WINDOWED",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/94118",
+    "owner": 14936,
+    "en": "Toggle Run",
+    "siblings": [1255],
+    "font": 510,
+    "size": 24,
+    "style": 0
+  },
+  {
+    "key": "level2/94124",
+    "owner": 15095,
+    "en": "CAMERA SENSITIVITY",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/94143",
+    "owner": 15421,
+    "en": "Reset Camera",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/94147",
+    "owner": 15468,
+    "en": "ANTI-ALIASING",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/94152",
+    "owner": 15639,
+    "en": "Move Fox",
+    "siblings": [1255],
+    "font": 510,
+    "size": 22,
+    "style": 0
+  },
+  {
+    "key": "level2/94164",
+    "owner": 15831,
+    "en": "YES",
+    "siblings": [2212, 2210, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level2/94172",
+    "owner": 16139,
+    "en": "INVERT Y-AXIS",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level2/94175",
+    "owner": 16203,
+    "en": "NO",
+    "siblings": [1255, 2212],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level3/2824",
+    "owner": 10,
+    "en": ":",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level3/2842",
+    "owner": 39,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/2846",
+    "owner": 47,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 7,
+    "style": 0
+  },
+  {
+    "key": "level3/2856",
+    "owner": 82,
+    "en": "Progress is saved at beginning of level.\nAre you sure?",
+    "siblings": [1255],
+    "font": 150,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level3/2865",
+    "owner": 99,
+    "en": "SUBTITLES",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/2871",
+    "owner": 112,
+    "en": "BACK TO GAME",
+    "siblings": [2212, 551, 1255],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level3/2880",
+    "owner": 130,
+    "en": "Off",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/2895",
+    "owner": 170,
+    "en": "00",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level3/2901",
+    "owner": 177,
+    "en": "RESOLUTION",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/2904",
+    "owner": 179,
+    "en": "+",
+    "siblings": [],
+    "font": 151,
+    "size": 32,
+    "style": 0
+  },
+  {
+    "key": "level3/2916",
+    "owner": 216,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level3/2960",
+    "owner": 304,
+    "en": "language0",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/2966",
+    "owner": 309,
+    "en": "0\n",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level3/2975",
+    "owner": 324,
+    "en": "Resolution",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/2982",
+    "owner": 333,
+    "en": "NO",
+    "siblings": [1255, 2212],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level3/3000",
+    "owner": 369,
+    "en": "Very High",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/3017",
+    "owner": 413,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/3023",
+    "owner": 441,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level3/3030",
+    "owner": 455,
+    "en": "+",
+    "siblings": [],
+    "font": 151,
+    "size": 32,
+    "style": 0
+  },
+  {
+    "key": "level3/3052",
+    "owner": 508,
+    "en": "YES",
+    "siblings": [2212, 2210, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level3/3074",
+    "owner": 566,
+    "en": "0",
+    "siblings": [],
+    "font": 150,
+    "size": 46,
+    "style": 0
+  },
+  {
+    "key": "level3/3079",
+    "owner": 579,
+    "en": "GRAPHICS QUALITY",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/3138",
+    "owner": 696,
+    "en": "EXIT GAME",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level3/3172",
+    "owner": 734,
+    "en": "WINDOWED",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/3195",
+    "owner": 772,
+    "en": "ANTI-ALIASING",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/3199",
+    "owner": 779,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/3219",
+    "owner": 827,
+    "en": "CAMERA SENSITIVITY",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/3227",
+    "owner": 846,
+    "en": "INVERT Y-AXIS",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/3237",
+    "owner": 850,
+    "en": "COMMENTARY MODE",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level3/3243",
+    "owner": 863,
+    "en": "COMMENTARY",
+    "siblings": [],
+    "font": 510,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level4/79145",
+    "owner": 177,
+    "en": "EXIT GAME",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level4/79167",
+    "owner": 710,
+    "en": "SUBTITLES",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level4/79192",
+    "owner": 1237,
+    "en": "0\n",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level4/79194",
+    "owner": 1257,
+    "en": "RESOLUTION",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level4/79211",
+    "owner": 1775,
+    "en": "COMMENTARY MODE",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level4/79238",
+    "owner": 2644,
+    "en": "0",
+    "siblings": [],
+    "font": 150,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level4/79266",
+    "owner": 3329,
+    "en": "language0",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level4/79300",
+    "owner": 4152,
+    "en": "Off",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level4/79310",
+    "owner": 4396,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 7,
+    "style": 0
+  },
+  {
+    "key": "level4/79362",
+    "owner": 5599,
+    "en": "COMMENTARY",
+    "siblings": [],
+    "font": 510,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level4/79372",
+    "owner": 5846,
+    "en": "ANTI-ALIASING",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level4/79387",
+    "owner": 6438,
+    "en": "0",
+    "siblings": [],
+    "font": 150,
+    "size": 46,
+    "style": 0
+  },
+  {
+    "key": "level4/79408",
+    "owner": 6864,
+    "en": "NO",
+    "siblings": [1255, 2212],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level4/79410",
+    "owner": 6870,
+    "en": "CAMERA SENSITIVITY",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level4/79429",
+    "owner": 7350,
+    "en": "INVERT Y-AXIS",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level4/79439",
+    "owner": 7588,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level4/79448",
+    "owner": 7765,
+    "en": "Very High",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level4/79458",
+    "owner": 8252,
+    "en": ":",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level4/79472",
+    "owner": 8675,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level4/79487",
+    "owner": 9305,
+    "en": "Progress is saved at beginning of level.\nAre you sure?",
+    "siblings": [1255],
+    "font": 150,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level4/79507",
+    "owner": 9942,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level4/79521",
+    "owner": 10340,
+    "en": "YES",
+    "siblings": [2212, 2210, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level4/79535",
+    "owner": 10710,
+    "en": "WINDOWED",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level4/79570",
+    "owner": 11250,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level4/79602",
+    "owner": 11846,
+    "en": "BACK TO GAME",
+    "siblings": [2212, 551, 1255],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level4/79615",
+    "owner": 12109,
+    "en": "00",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level4/79643",
+    "owner": 12555,
+    "en": "GRAPHICS QUALITY",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level4/79644",
+    "owner": 12588,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level4/79650",
+    "owner": 12652,
+    "en": "   / 3",
+    "siblings": [],
+    "font": 150,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level4/79689",
+    "owner": 13578,
+    "en": "Resolution",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/158936",
+    "owner": 1083,
+    "en": "GRAPHICS QUALITY",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/158952",
+    "owner": 1620,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level5/158962",
+    "owner": 1874,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/158972",
+    "owner": 2750,
+    "en": "00",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level5/158977",
+    "owner": 3477,
+    "en": "EXIT GAME",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level5/159040",
+    "owner": 6585,
+    "en": ":",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level5/159054",
+    "owner": 7199,
+    "en": "0",
+    "siblings": [],
+    "font": 150,
+    "size": 46,
+    "style": 0
+  },
+  {
+    "key": "level5/159132",
+    "owner": 9410,
+    "en": "COMMENTARY MODE",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/159136",
+    "owner": 9876,
+    "en": "COMMENTARY",
+    "siblings": [],
+    "font": 510,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level5/159149",
+    "owner": 10585,
+    "en": "language0",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/159164",
+    "owner": 11405,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level5/159189",
+    "owner": 13204,
+    "en": "Resolution",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/159207",
+    "owner": 13767,
+    "en": "ANTI-ALIASING",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/159209",
+    "owner": 13776,
+    "en": "CAMERA SENSITIVITY",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/159216",
+    "owner": 14478,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 7,
+    "style": 0
+  },
+  {
+    "key": "level5/159225",
+    "owner": 14831,
+    "en": "Off",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/159233",
+    "owner": 15371,
+    "en": "SUBTITLES",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/159241",
+    "owner": 15901,
+    "en": "BACK TO GAME",
+    "siblings": [2212, 551, 1255],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level5/159254",
+    "owner": 16984,
+    "en": "Very High",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/159288",
+    "owner": 19890,
+    "en": "INVERT Y-AXIS",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/159292",
+    "owner": 19962,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/159316",
+    "owner": 21222,
+    "en": "YES",
+    "siblings": [2212, 2210, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level5/159342",
+    "owner": 22908,
+    "en": "Progress is saved at beginning of level.\nAre you sure?",
+    "siblings": [1255],
+    "font": 150,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level5/159362",
+    "owner": 24064,
+    "en": "RESOLUTION",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/159387",
+    "owner": 25962,
+    "en": "WINDOWED",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/159391",
+    "owner": 26280,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level5/159394",
+    "owner": 26307,
+    "en": "NO",
+    "siblings": [1255, 2212],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level5/159401",
+    "owner": 26652,
+    "en": "0\n",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level6/17426",
+    "owner": 54,
+    "en": "Resolution",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17462",
+    "owner": 322,
+    "en": "GRAPHICS QUALITY",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17500",
+    "owner": 538,
+    "en": "Type your answer here",
+    "siblings": [1255],
+    "font": 151,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level6/17538",
+    "owner": 770,
+    "en": ":",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level6/17549",
+    "owner": 869,
+    "en": "BACK TO GAME",
+    "siblings": [2212, 551, 1255],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level6/17565",
+    "owner": 976,
+    "en": "EXIT GAME",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level6/17569",
+    "owner": 980,
+    "en": "ANTI-ALIASING",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17584",
+    "owner": 1130,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 7,
+    "style": 0
+  },
+  {
+    "key": "level6/17592",
+    "owner": 1149,
+    "en": "CONTINUE",
+    "siblings": [2212, 2210, 697],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level6/17612",
+    "owner": 1246,
+    "en": "The First Tree awakens, and gently asks if there is one last message the fox wants to tell her children. She replies back and says:",
+    "siblings": [1255],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level6/17620",
+    "owner": 1294,
+    "en": "0\n",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level6/17623",
+    "owner": 1312,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17636",
+    "owner": 1375,
+    "en": "Off",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17666",
+    "owner": 1518,
+    "en": "CAMERA SENSITIVITY",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17681",
+    "owner": 1627,
+    "en": "INVERT Y-AXIS",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17705",
+    "owner": 1776,
+    "en": "NO",
+    "siblings": [1255, 2212],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level6/17713",
+    "owner": 1847,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level6/17768",
+    "owner": 2110,
+    "en": "0",
+    "siblings": [2210],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level6/17776",
+    "owner": 2152,
+    "en": "COMMENTARY",
+    "siblings": [],
+    "font": 510,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level6/17785",
+    "owner": 2175,
+    "en": "language0",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17790",
+    "owner": 2188,
+    "en": "SUBTITLES",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17793",
+    "owner": 2208,
+    "en": "",
+    "siblings": [2138],
+    "font": 150,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level6/17803",
+    "owner": 2229,
+    "en": "COMMENTARY MODE",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17806",
+    "owner": 2244,
+    "en": "Progress is saved at beginning of level.\nAre you sure?",
+    "siblings": [1255],
+    "font": 150,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level6/17834",
+    "owner": 2384,
+    "en": "0\n",
+    "siblings": [2210],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level6/17835",
+    "owner": 2410,
+    "en": "00",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level6/17862",
+    "owner": 2533,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17878",
+    "owner": 2647,
+    "en": "/",
+    "siblings": [],
+    "font": 510,
+    "size": 16,
+    "style": 0
+  },
+  {
+    "key": "level6/17898",
+    "owner": 2773,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17904",
+    "owner": 2810,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level6/17908",
+    "owner": 2823,
+    "en": "RESOLUTION",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17911",
+    "owner": 2824,
+    "en": "YES",
+    "siblings": [2212, 2210, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level6/17935",
+    "owner": 2977,
+    "en": "Very High",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17952",
+    "owner": 3082,
+    "en": "WINDOWED",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level6/17955",
+    "owner": 3105,
+    "en": "0",
+    "siblings": [],
+    "font": 150,
+    "size": 46,
+    "style": 0
+  },
+  {
+    "key": "level7/10297",
+    "owner": 34,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10299",
+    "owner": 38,
+    "en": "RESOLUTION",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10317",
+    "owner": 144,
+    "en": "&",
+    "siblings": [],
+    "font": 1284,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level7/10326",
+    "owner": 188,
+    "en": "COMMENTARY MODE",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10333",
+    "owner": 228,
+    "en": "PORTER HOSKINS, MATTHEW TIGHE,     PAULIUS ŠALNA",
+    "siblings": [],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level7/10343",
+    "owner": 304,
+    "en": "DO GAMES - www.do-games.com",
+    "siblings": [],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level7/10347",
+    "owner": 334,
+    "en": "Resolution",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10349",
+    "owner": 366,
+    "en": "Very High",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10355",
+    "owner": 401,
+    "en": "Directed and written by",
+    "siblings": [],
+    "font": 1284,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10359",
+    "owner": 420,
+    "en": "And thank you to my eternal family",
+    "siblings": [],
+    "font": 1284,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10387",
+    "owner": 579,
+    "en": "ELISE, EVELYN, WILL, MATTHEW, CHERIE,\nJONATHAN, KRISTYNA, JON, MOM     DAD",
+    "siblings": [],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level7/10388",
+    "owner": 586,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10389",
+    "owner": 589,
+    "en": "Music by",
+    "siblings": [],
+    "font": 1284,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10395",
+    "owner": 627,
+    "en": "Special thanks to",
+    "siblings": [],
+    "font": 1284,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10402",
+    "owner": 657,
+    "en": "DAVID    ELISE WEHLE",
+    "siblings": [],
+    "font": 151,
+    "size": 16,
+    "style": 0
+  },
+  {
+    "key": "level7/10419",
+    "owner": 689,
+    "en": "Courtesy of Freepik.com & Freesound.org",
+    "siblings": [],
+    "font": 1284,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level7/10420",
+    "owner": 690,
+    "en": "Testing by",
+    "siblings": [],
+    "font": 1284,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10423",
+    "owner": 697,
+    "en": "Voices by",
+    "siblings": [],
+    "font": 1284,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10440",
+    "owner": 815,
+    "en": "&",
+    "siblings": [],
+    "font": 1284,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level7/10447",
+    "owner": 835,
+    "en": "HEATHER TERAN, MATTHEW STOKES, MATTHEW WEHLE,\nJONATHAN WEHLE, MIKAEL GUSTAFSSON, JUSTIN MOSIMAN,\n    EVERYONE AT THE VOID",
+    "siblings": [],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level7/10451",
+    "owner": 847,
+    "en": "BACK TO GAME",
+    "siblings": [2212, 551, 1255],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level7/10460",
+    "owner": 885,
+    "en": "SIX MONTHS LATER",
+    "siblings": [1255],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10473",
+    "owner": 960,
+    "en": "Would you like to anonymously submit your statement to the first tree to an online, moderated database? It may appear randomly to other players.",
+    "siblings": [1255],
+    "font": 510,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10493",
+    "owner": 1076,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10503",
+    "owner": 1121,
+    "en": "Additional music by",
+    "siblings": [],
+    "font": 1284,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10513",
+    "owner": 1178,
+    "en": "&",
+    "siblings": [],
+    "font": 1284,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level7/10516",
+    "owner": 1197,
+    "en": "Porting services by",
+    "siblings": [],
+    "font": 1284,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10517",
+    "owner": 1216,
+    "en": "Off",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10522",
+    "owner": 1255,
+    "en": "ALEX FORTES (@lxFortes), BRUNA OLIVEIRA, THOMAS FAUST,\n     LEVEL UP TRANSLATIONS",
+    "siblings": [],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level7/10554",
+    "owner": 1375,
+    "en": "YES",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level7/10574",
+    "owner": 1491,
+    "en": "NO",
+    "siblings": [1255, 2212],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level7/10585",
+    "owner": 1520,
+    "en": "© 2018 David Wehle",
+    "siblings": [],
+    "font": 1284,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level7/10601",
+    "owner": 1587,
+    "en": "CAMERA SENSITIVITY",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10608",
+    "owner": 1626,
+    "en": "JOSH KRAMER",
+    "siblings": [],
+    "font": 151,
+    "size": 16,
+    "style": 0
+  },
+  {
+    "key": "level7/10614",
+    "owner": 1679,
+    "en": "LOWERCASE NOISES - The First Glimmer of Wind\n\nMESSAGE TO BEARS - You Are a Memory",
+    "siblings": [],
+    "font": 151,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10622",
+    "owner": 1717,
+    "en": "By submitting your statement, you agree to the Terms of Service and Privacy Policy found at http://www.thefirsttree.com",
+    "siblings": [],
+    "font": 510,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10625",
+    "owner": 1743,
+    "en": "&",
+    "siblings": [],
+    "font": 1284,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level7/10632",
+    "owner": 1778,
+    "en": "&",
+    "siblings": [],
+    "font": 1284,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level7/10652",
+    "owner": 1888,
+    "en": "DAVID WEHLE",
+    "siblings": [],
+    "font": 151,
+    "size": 16,
+    "style": 0
+  },
+  {
+    "key": "level7/10656",
+    "owner": 1894,
+    "en": "0\n",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level7/10669",
+    "owner": 1941,
+    "en": "EXIT GAME",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level7/10672",
+    "owner": 1947,
+    "en": "Stock media provided by Pond5",
+    "siblings": [],
+    "font": 1284,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level7/10677",
+    "owner": 1979,
+    "en": "ANTI-ALIASING",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10683",
+    "owner": 2001,
+    "en": "SVCHOST74, GABRO MEDIA, ADAM GOODRICH, HUTONG GAMES, FREEPIK, SANDYRB, DHEMING, JAGADAMBA, MRAURALIZATION, NEWAGESOUP, GLANEUR DE SONS, KLANKBEELD, RHUMPHRIES, AVAKAS, INSPECTORJ, VXD, AMSLERPIX, STEVE SCHROEDER, SEATTLE MUNICIPAL ARCHIVES, RJONES0856, FORT CARSON, ROBIN DANEHAV, HALHEIM, IMMAGINOTECA, REVIVALTHEDIGEST, SYIREEN ASYINA, KLAUS BURMEISTER, INCHADNEY, 4TOON STUDIO",
+    "siblings": [],
+    "font": 151,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level7/10685",
+    "owner": 2006,
+    "en": "WINDOWED",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10715",
+    "owner": 2139,
+    "en": "INVERT Y-AXIS",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10716",
+    "owner": 2141,
+    "en": ":",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level7/10720",
+    "owner": 2154,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10722",
+    "owner": 2167,
+    "en": "Translations by",
+    "siblings": [],
+    "font": 1284,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10737",
+    "owner": 2243,
+    "en": "SUBTITLES",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10738",
+    "owner": 2244,
+    "en": "Additional thanks to",
+    "siblings": [],
+    "font": 1284,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10764",
+    "owner": 2401,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 7,
+    "style": 0
+  },
+  {
+    "key": "level7/10768",
+    "owner": 2418,
+    "en": "NO",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level7/10772",
+    "owner": 2419,
+    "en": "YES",
+    "siblings": [2212, 2210, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level7/10781",
+    "owner": 2478,
+    "en": "Additional programming by",
+    "siblings": [],
+    "font": 1284,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level7/10785",
+    "owner": 2563,
+    "en": "&",
+    "siblings": [],
+    "font": 1284,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level7/10787",
+    "owner": 2572,
+    "en": "&",
+    "siblings": [],
+    "font": 1284,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level7/10804",
+    "owner": 2687,
+    "en": "Off",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10808",
+    "owner": 2726,
+    "en": "MATTHEW WEHLE, JONATHAN WEHLE, PORTER HOSKINS,\nJEFF YOUNG, MEL KEILWERT,     ALBERT BORI",
+    "siblings": [],
+    "font": 151,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level7/10830",
+    "owner": 2815,
+    "en": "Progress is saved at beginning of level.\nAre you sure?",
+    "siblings": [1255],
+    "font": 150,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level7/10844",
+    "owner": 2895,
+    "en": "COMMENTARY",
+    "siblings": [],
+    "font": 510,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level7/10846",
+    "owner": 2909,
+    "en": "GRAPHICS QUALITY",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level7/10860",
+    "owner": 2964,
+    "en": "00",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level7/10861",
+    "owner": 2965,
+    "en": "Licensing by Musicbed",
+    "siblings": [],
+    "font": 1284,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level7/10870",
+    "owner": 3034,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level8/13314",
+    "owner": 412,
+    "en": "some idiot talking",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level8/13336",
+    "owner": 629,
+    "en": "00",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level8/13342",
+    "owner": 692,
+    "en": ":",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level8/13355",
+    "owner": 876,
+    "en": "language0",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level8/13402",
+    "owner": 1518,
+    "en": "wordz",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level8/13409",
+    "owner": 1602,
+    "en": "NO",
+    "siblings": [1255, 2212],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level8/13450",
+    "owner": 2104,
+    "en": "escape this insanity",
+    "siblings": [2212, 1255],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level8/13520",
+    "owner": 2595,
+    "en": "Very High",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level8/13521",
+    "owner": 2612,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level8/13534",
+    "owner": 2681,
+    "en": "COMMENTARY",
+    "siblings": [],
+    "font": 510,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level8/13633",
+    "owner": 3619,
+    "en": "u are making a wise decision.",
+    "siblings": [1255],
+    "font": 150,
+    "size": 10,
+    "style": 0
+  },
+  {
+    "key": "level8/13654",
+    "owner": 3858,
+    "en": "0\n",
+    "siblings": [],
+    "font": 510,
+    "size": 9,
+    "style": 0
+  },
+  {
+    "key": "level8/13673",
+    "owner": 4040,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level8/13684",
+    "owner": 4146,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level8/13685",
+    "owner": 4170,
+    "en": "Resolution",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level8/13693",
+    "owner": 4223,
+    "en": "Off",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level8/13699",
+    "owner": 4244,
+    "en": "jaggy killer",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level8/13712",
+    "owner": 4353,
+    "en": "potato quality controller",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level8/13723",
+    "owner": 4451,
+    "en": "pc master race chooser",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level8/13803",
+    "owner": 5171,
+    "en": "back to goofing off",
+    "siblings": [2212, 551, 1255],
+    "font": 150,
+    "size": 11,
+    "style": 0
+  },
+  {
+    "key": "level8/13806",
+    "owner": 5214,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 7,
+    "style": 0
+  },
+  {
+    "key": "level8/13810",
+    "owner": 5243,
+    "en": "",
+    "siblings": [],
+    "font": 10102,
+    "size": 14,
+    "style": 0
+  },
+  {
+    "key": "level8/13822",
+    "owner": 5341,
+    "en": "window to the soul",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level8/13835",
+    "owner": 5541,
+    "en": "0",
+    "siblings": [],
+    "font": 150,
+    "size": 46,
+    "style": 0
+  },
+  {
+    "key": "level8/13866",
+    "owner": 5884,
+    "en": "YES",
+    "siblings": [2212, 2210, 1255],
+    "font": 150,
+    "size": 12,
+    "style": 0
+  },
+  {
+    "key": "level8/13876",
+    "owner": 5994,
+    "en": "Option A",
+    "siblings": [],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level8/13879",
+    "owner": 6023,
+    "en": "fast rat controls",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  },
+  {
+    "key": "level8/13894",
+    "owner": 6137,
+    "en": "for weirdos (jk, luv u)",
+    "siblings": [1255],
+    "font": 150,
+    "size": 8,
+    "style": 0
+  }
+]

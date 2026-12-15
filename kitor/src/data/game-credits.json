@@ -1,5 +1,8 @@
 {
   "studios": {
+    "david-wehle": {
+      "name": "David Wehle"
+    },
     "wadjet-eye": { "name": "Wadjet Eye Games" },
     "joshua-nuernberger": { "name": "Joshua Nuernberger" },
     "astronauts": {
@@ -120,6 +123,11 @@
     }
   },
   "games": {
+    "the-first-tree": {
+      "originalDevelopers": ["david-wehle"],
+      "publishers": ["David Wehle"],
+      "source": "https://store.steampowered.com/app/555150/"
+    },
     "shivah": {
       "originalDevelopers": ["wadjet-eye"],
       "publishers": ["Wadjet Eye Games"],

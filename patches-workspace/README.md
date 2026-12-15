@@ -19,13 +19,14 @@ Edit the Hebrew columns in these source files, keeping row IDs, original text,
 and game formatting tokens intact. The linked build notes explain how to turn
 a catalog change into a patch using a supported copy of the game.
 
-| Game | Editable CSV | Build notes |
-|---|---|---|
-| Undertale | [Regular](undertale/he/translation-catalog.csv), [niqqud](undertale/he-nikud/translation-catalog.csv) | [Regular](undertale/he/README.md), [niqqud](undertale/he-nikud/README.md) |
-| Owlboy | [Regular and niqqud](owlboy/he/source/translations/catalog.csv) | [Build notes](owlboy/he/README.md) |
-| Disco Elysium | [Dialogue and interface](disco-elysium/he/translations.csv) | [Build notes](disco-elysium/he/README.md) |
-| Moomin: Midsummer Madness | [Regular and niqqud text](moomin-midsummer-madness/he/catalog.csv) | [Build notes](moomin-midsummer-madness/he/README.md) |
-| Space Quest 6 (prototype) | [Messages](sq6/he/translation-catalog.csv) | [Build notes](sq6/he/README.md) |
+| Game                      | Editable CSV                                                                                          | Build notes                                                               |
+| ------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| The First Tree            | [Subtitles and interface](the-first-tree/he/the-first-tree-contributions.csv)                         | [Build notes](the-first-tree/he/README.md)                                |
+| Undertale                 | [Regular](undertale/he/translation-catalog.csv), [niqqud](undertale/he-nikud/translation-catalog.csv) | [Regular](undertale/he/README.md), [niqqud](undertale/he-nikud/README.md) |
+| Owlboy                    | [Regular and niqqud](owlboy/he/source/translations/catalog.csv)                                       | [Build notes](owlboy/he/README.md)                                        |
+| Disco Elysium             | [Dialogue and interface](disco-elysium/he/translations.csv)                                           | [Build notes](disco-elysium/he/README.md)                                 |
+| Moomin: Midsummer Madness | [Regular and niqqud text](moomin-midsummer-madness/he/catalog.csv)                                    | [Build notes](moomin-midsummer-madness/he/README.md)                      |
+| Space Quest 6 (prototype) | [Messages](sq6/he/translation-catalog.csv)                                                            | [Build notes](sq6/he/README.md)                                           |
 
 ## Contract
 
@@ -35,36 +36,36 @@ Portable data packages use Kitor and the appropriate native game/ScummVM runtime
 
 ## Inventory
 
-| # | Game | Owned on | Status |
-|---|---|---|---|
-| 1 | [Simon The sorcerer 25th Ann. edition](simon1-25th/he/provenance.json) | gog | Hebrew built in; no external patch |
-| 4 | [The Secret of Monkey Island](monkey-se/he/provenance.json) | gog | Windows + macOS packages; gameplay unverified |
-| 5 | [Monkey Island 2: LeChuck's Revenge](monkey2-se/he/provenance.json) | steam | Windows + macOS packages; gameplay unverified |
-| 16 | [Police Quest: In Pursuit of the Death Angel](pq1/he/provenance.json) | steam | Windows + macOS packages; gameplay unverified |
-| 17 | [Space Quest: The Sarien Encounter (VGA)](sq1sci/he/provenance.json) | steam | Windows + macOS packages; gameplay unverified |
-| 18 | [Space Quest III: The Pirates of Pestulon](sq3/he/provenance.json) | steam, gog | Windows + macOS packages; gameplay unverified |
-| 19 | [Torin's Passage](torin/he/provenance.json) | gog | Windows + macOS packages; gameplay unverified |
-| 22 | [The Stanley Parable (2013)](stanley-parable/he/provenance.json) | steam | Windows candidate; macOS pending |
-| 27 | [The Legend of Kyrandia (Book One)](kyra1-cd/he/provenance.json) | gog | Windows + macOS packages; gameplay unverified |
-| 36 | [Tesla Effect: A Tex Murphy Adventure](tesla-effect/he/provenance.json) | steam | Windows candidate; macOS pending |
-| 39 | [She Sees Red - Interactive Movie](she-sees-red/he/provenance.json) | steam | Hebrew built in; no external patch |
-| 68 | [Spy Fox In Dry Cereal](spyfox/he/provenance.json) | steam | Windows + macOS packages; gameplay unverified |
-| 69 | [Pajama Sam: No Need to Hide When It's Dark Outside](pajama/he/provenance.json) | gog | Windows + macOS packages; gameplay unverified |
-| 72 | [Space Quest V: The Next Mutation](sq5/he/provenance.json) | steam | Windows + macOS packages; gameplay unverified |
-| 75 | [The Vanishing of Ethan Carter](ethan-carter/he/provenance.json) | steam | Windows candidate; macOS pending |
-| 76 | [Toonstruck](toonstruck/he/provenance.json) | gog | Windows + macOS packages; gameplay unverified |
-| 77 | [Life is Strange Episode 1-3](life-is-strange/he/provenance.json) | steam | Windows candidate; macOS pending |
-| 87 | [Portal 2](portal2/he/provenance.json) | steam | Experimental Windows candidate; macOS pending |
-| 90 | [Gobliins 2: The Prince Buffoon](gob2/he/provenance.json) | gog | Windows + macOS packages; gameplay unverified |
-| 97 | [The Shivah](shivah/he/provenance.json) | steam | Owned edition incompatible with catalog patch |
-| 99 | [The Journey Down](journey-down1/he/provenance.json) | steam | Windows candidate; macOS pending |
-| 107 | [The Longest Journey](tlj/he/provenance.json) | steam, gog | Windows + macOS packages; gameplay unverified |
-| 112 | [Beneath A Steel Sky](sky/he/provenance.json) | gog | Windows + macOS packages; gameplay unverified |
-| 121 | [Kathy Rain: Director's Cut](kathy-rain-dc/he/provenance.json) | steam | Windows candidate; macOS pending |
-| 130 | [Space Quest II: Vohaul's Revenge](sq2/he/provenance.json) | steam, gog | Windows + macOS packages; gameplay unverified |
-| 136 | [Space Quest 1: The Sarien Encounter (EGA)](sq1/he/provenance.json) | gog | Windows + macOS packages; gameplay unverified |
-| 160 | [The Drifter](drifter/he/provenance.json) | steam | Bundled Windows + macOS; gameplay unverified |
-| 164 | [Gemini Rue](gemini-rue/he/README.md) | steam | Steam Windows and macOS packages, opening scenes verified on macOS |
+| #   | Game                                                                            | Owned on   | Status                                                             |
+| --- | ------------------------------------------------------------------------------- | ---------- | ------------------------------------------------------------------ |
+| 1   | [Simon The sorcerer 25th Ann. edition](simon1-25th/he/provenance.json)          | gog        | Hebrew built in; no external patch                                 |
+| 4   | [The Secret of Monkey Island](monkey-se/he/provenance.json)                     | gog        | Windows + macOS packages; gameplay unverified                      |
+| 5   | [Monkey Island 2: LeChuck's Revenge](monkey2-se/he/provenance.json)             | steam      | Windows + macOS packages; gameplay unverified                      |
+| 16  | [Police Quest: In Pursuit of the Death Angel](pq1/he/provenance.json)           | steam      | Windows + macOS packages; gameplay unverified                      |
+| 17  | [Space Quest: The Sarien Encounter (VGA)](sq1sci/he/provenance.json)            | steam      | Windows + macOS packages; gameplay unverified                      |
+| 18  | [Space Quest III: The Pirates of Pestulon](sq3/he/provenance.json)              | steam, gog | Windows + macOS packages; gameplay unverified                      |
+| 19  | [Torin's Passage](torin/he/provenance.json)                                     | gog        | Windows + macOS packages; gameplay unverified                      |
+| 22  | [The Stanley Parable (2013)](stanley-parable/he/provenance.json)                | steam      | Windows candidate; macOS pending                                   |
+| 27  | [The Legend of Kyrandia (Book One)](kyra1-cd/he/provenance.json)                | gog        | Windows + macOS packages; gameplay unverified                      |
+| 36  | [Tesla Effect: A Tex Murphy Adventure](tesla-effect/he/provenance.json)         | steam      | Windows candidate; macOS pending                                   |
+| 39  | [She Sees Red - Interactive Movie](she-sees-red/he/provenance.json)             | steam      | Hebrew built in; no external patch                                 |
+| 68  | [Spy Fox In Dry Cereal](spyfox/he/provenance.json)                              | steam      | Windows + macOS packages; gameplay unverified                      |
+| 69  | [Pajama Sam: No Need to Hide When It's Dark Outside](pajama/he/provenance.json) | gog        | Windows + macOS packages; gameplay unverified                      |
+| 72  | [Space Quest V: The Next Mutation](sq5/he/provenance.json)                      | steam      | Windows + macOS packages; gameplay unverified                      |
+| 75  | [The Vanishing of Ethan Carter](ethan-carter/he/provenance.json)                | steam      | Windows candidate; macOS pending                                   |
+| 76  | [Toonstruck](toonstruck/he/provenance.json)                                     | gog        | Windows + macOS packages; gameplay unverified                      |
+| 77  | [Life is Strange Episode 1-3](life-is-strange/he/provenance.json)               | steam      | Windows candidate; macOS pending                                   |
+| 87  | [Portal 2](portal2/he/provenance.json)                                          | steam      | Experimental Windows candidate; macOS pending                      |
+| 90  | [Gobliins 2: The Prince Buffoon](gob2/he/provenance.json)                       | gog        | Windows + macOS packages; gameplay unverified                      |
+| 97  | [The Shivah](shivah/he/provenance.json)                                         | steam      | Owned edition incompatible with catalog patch                      |
+| 99  | [The Journey Down](journey-down1/he/provenance.json)                            | steam      | Windows candidate; macOS pending                                   |
+| 107 | [The Longest Journey](tlj/he/provenance.json)                                   | steam, gog | Windows + macOS packages; gameplay unverified                      |
+| 112 | [Beneath A Steel Sky](sky/he/provenance.json)                                   | gog        | Windows + macOS packages; gameplay unverified                      |
+| 121 | [Kathy Rain: Director's Cut](kathy-rain-dc/he/provenance.json)                  | steam      | Windows candidate; macOS pending                                   |
+| 130 | [Space Quest II: Vohaul's Revenge](sq2/he/provenance.json)                      | steam, gog | Windows + macOS packages; gameplay unverified                      |
+| 136 | [Space Quest 1: The Sarien Encounter (EGA)](sq1/he/provenance.json)             | gog        | Windows + macOS packages; gameplay unverified                      |
+| 160 | [The Drifter](drifter/he/provenance.json)                                       | steam      | Bundled Windows + macOS; gameplay unverified                       |
+| 164 | [Gemini Rue](gemini-rue/he/README.md)                                           | steam      | Steam Windows and macOS packages, opening scenes verified on macOS |
 
 ## Build and verification
 

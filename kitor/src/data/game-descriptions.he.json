@@ -1,4 +1,12 @@
 {
+  "the-first-tree": {
+    "description": "שועלה מחפשת את גוריה בנופי אלסקה. בדרך אל העץ הראשון היא מוצאת חפצים מילדותו של ג׳וזף, שמספר לרייצ׳ל על אביו ועל המרחק שנפער ביניהם.",
+    "descriptionEn": "A fox searches for her cubs in Alaska. On the way to the First Tree, she uncovers objects from Joseph’s childhood as he tells Rachel about his father and how they grew apart.",
+    "originalReleaseDate": "2017-09-14",
+    "metadataSource": "patches-workspace/the-first-tree/he/provenance.json",
+    "sourceUrl": "https://store.steampowered.com/app/555150/",
+    "communityTranslation": false
+  },
   "sq1sci": {
     "description": "אנו לוקחים אתכם שוב למסע בזמן אל אותו יום גורלי שדומה במפתיע לקודמיו. רוג'ר, שרת ספינת החלל, שוב נרדם בארון השירות, נותן לאבק הקוסמי להיסחף באקראיות בריק החלל. אולם הפעם משהו בכל זאת שונה, רחשים מבוהלים נשמעים מעבר לדלת, וצפירות אזעקה מחרישות את חלל האוויר. רוג'ר מתעורר בבהלה ויוצא מהארון כשהוא משפשף את עיניו לבדוק את המתרחש. את מה שהוא מגלה שם הוא לא ישכח לעולם ועד, וגם אנחנו לא.",
     "metadataSource": "patches-metadata/017_space_quest_the_sarien_encounter_vga.json",

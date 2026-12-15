@@ -1,0 +1,32 @@
+{
+  "scummvm_id": "the-first-tree",
+  "version": "0.1.0-beta.1",
+  "release_ready": false,
+  "source": "https://store.steampowered.com/app/555150/",
+  "steam_app_id": 555150,
+  "build_id": "4680982",
+  "supported_builds": [
+    {
+      "platform": "windows",
+      "store": "steam",
+      "depot_id": "555151",
+      "manifest_id": "5882451234253317500",
+      "evidence": "patches-workspace/the-first-tree/he/provenance.json"
+    },
+    {
+      "platform": "osx",
+      "store": "steam",
+      "depot_id": "555152",
+      "manifest_id": "2207019269440136063",
+      "evidence": "patches-workspace/the-first-tree/he/provenance.json"
+    }
+  ],
+  "translation": "Kitor",
+  "catalog": "patches-workspace/the-first-tree/he/the-first-tree-contributions.csv",
+  "architecture": {
+    "windows": "x86",
+    "osx": "x86_64"
+  },
+  "runtime": "Unity 2017 Mono, managed plug-in and Kitor reconstruction recipes",
+  "validation": "macOS gameplay samples. Windows files validated on macOS. Native Windows playthrough and release publication pending."
+}

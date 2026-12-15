@@ -6,13 +6,14 @@ import {
   DetectionLayoutSchema,
   validateRegistry,
 } from "@kitor/registry/schema";
+import { undertale } from "./test-fixtures";
 
 const source = JSON.parse(
   readFileSync(new URL("../../kitor/patches/registry.json", import.meta.url), "utf8")
 );
 function registryWith(detection: unknown) {
   const value = structuredClone(source);
-  value.games[0].behavior.detection = detection;
+  undertale(value).behavior.detection = detection;
   return value;
 }
 describe("generic registry detection", () => {
@@ -20,6 +21,7 @@ describe("generic registry detection", () => {
     const games = validateRegistry(source).games;
     for (const id of [
       "disco-elysium",
+      "the-first-tree",
       "owlboy",
       "tentacle",
       "day-of-the-tentacle-remastered",

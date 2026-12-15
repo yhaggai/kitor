@@ -830,6 +830,47 @@
           "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/80310/header.jpg"
         }
       ]
+    },
+    {
+      "game_id": "the-first-tree",
+      "title": "The First Tree",
+      "canonical_artwork_id": "the-first-tree",
+      "hebrew_title": "העץ הראשון",
+      "english": {
+        "sha256": "211ec7c5dc8f8170f00b609fca828697e8c5460b5b47b2762b87128767309dba",
+        "bytes": 326993,
+        "width": 1920,
+        "height": 620,
+        "object_key": "banners/the-first-tree/en/211ec7c5dc8f.jpg",
+        "local_file": "the-first-tree/en.jpg",
+        "url": "https://assets.kitor.click/banners/the-first-tree/en/211ec7c5dc8f.jpg",
+        "sources": [
+          {
+            "source": "Steam",
+            "source_page": "https://store.steampowered.com/app/555150/",
+            "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/555150/library_hero.jpg",
+            "retrieved": "2026-12-16"
+          }
+        ],
+        "method": "Steam library artwork"
+      },
+      "sha256": "c3d907f685b502cf12db519257469ed49a2de402c6dee8c9b3977da21f408938",
+      "bytes": 3271445,
+      "width": 2172,
+      "height": 703,
+      "object_key": "banners/the-first-tree/he/c3d907f685b5.png",
+      "local_file": "the-first-tree/he.png",
+      "url": "https://assets.kitor.click/banners/the-first-tree/he/c3d907f685b5.png",
+      "sources": [
+        {
+          "source": "Steam",
+          "source_page": "https://store.steampowered.com/app/555150/",
+          "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/555150/library_hero.jpg",
+          "retrieved": "2026-12-16"
+        }
+      ],
+      "method": "OpenAI imagegen",
+      "prompt": "Edit this exact 3.1:1 wide Steam hero, retain wide 3:1 aspect ratio. Add the title in the dark area left of fox, vertically centered, inset 14% from left, two lines. Exact Hebrew title “העץ הראשון” first line העץ second line הראשון. Thin clean white sans serif typography. No other letters. Preserve fox, pose, glowing tree, rock, trees, colors, lighting, original composition exactly, full bleed."
     }
   ]
 }
