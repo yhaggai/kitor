@@ -57,7 +57,7 @@ test.skipIf(!owned)("desktop and Worker edits reach dialogue, commentary and UI"
 test.skipIf(!owned)("every shaped character exists in each Unity font",()=>{
   const table=mapping();
   expect(JSON.parse(readFileSync(join(stage,"clusters.json"),"utf8"))).toEqual(table);
-  const text=rows.map(r=>r.hebrew).join(" ").replace(/<[^<>]+>/g,"").replace(digits,m=>table[m]);
+  const text=rows.map(r=>r.hebrew).join(" ").replace(digits,m=>table[m]);
   for(const id of faces.keys()){
     const font=openFont(readFileSync(join(stage,id+".ttf")));
     for(const c of new Set(text)) expect(font.nominalGlyph((table[c]??c).codePointAt(0)!)).toBeTruthy();
