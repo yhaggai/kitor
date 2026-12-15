@@ -1,12 +1,12 @@
-import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, realpathSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
 import { parseArgs } from "node:util";
+import { lockitBundle } from "./unity_assets.ts";
+import { extractUnity } from "./unity_extract.ts";
 
 export const root = import.meta.dirname;
-export const python = process.env.DISCO_PYTHON ?? "python3";
 export const sha = (data: string | Buffer) => createHash("sha256").update(data).digest("hex");
 const fields = ["key", "english", "hebrew"] as const;
 type Row = Record<(typeof fields)[number], string>;
@@ -19,7 +19,7 @@ type SourceIndex = {
 };
 
 export function writeJson(path: string, value: unknown) {
-  writeFileSync(path, JSON.stringify(value, null, 2) + "\n");
+  writeFileSync(path, `${JSON.stringify(value, null, 2)}\n`);
 }
 
 export function readRows(): Row[] {
@@ -96,20 +96,7 @@ export function validate(rows: Row[], index: SourceIndex) {
 }
 
 function extract(data: string, expand: boolean) {
-  const {
-    english,
-    index,
-    actors,
-  }: {
-    english: Record<string, string>;
-    index: SourceIndex;
-    actors: unknown;
-  } = JSON.parse(
-    execFileSync(python, [join(root, "unity_extract.py"), data], {
-      maxBuffer: 128 * 1024 * 1024,
-      encoding: "utf8",
-    })
-  );
+  const { english, index, actors } = extractUnity(data, sha);
   const rows = readRows();
   if (rows.some((row) => english[row.key] !== row.english)) {
     throw new Error("Existing source changed or was removed. An explicit migration is required.");
@@ -126,7 +113,7 @@ function extract(data: string, expand: boolean) {
       ...rows.map((row) => fields.map((name) => quote(row[name])).join(",")),
       ...added.map(([key, value]) => [quote(key), quote(value), ""].join(",")),
     ];
-    writeFileSync(join(root, "translations.csv"), records.join("\r\n") + "\r\n");
+    writeFileSync(join(root, "translations.csv"), `${records.join("\r\n")}\r\n`);
   }
   writeJson(join(root, "source-index.json"), index);
   writeJson(join(root, "actors.json"), actors);
@@ -181,10 +168,7 @@ if (import.meta.main) {
     const fallback = Object.fromEntries(
       rows.filter((row) => !row.hebrew).map((row) => [row.key, row.english])
     );
-    const temporary = execFileSync(python, [join(root, "unity_assets.py")], {
-      input: JSON.stringify({ kind: "lockits", source, translations, fallback }),
-      maxBuffer: 64 * 1024 * 1024,
-    });
+    const temporary = lockitBundle(readFileSync(source), translations, fallback);
     writeFileSync(output, temporary);
     console.log(
       JSON.stringify({

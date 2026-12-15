@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "@bsdiff-rust/node": "^0.0.7",
+    "@napi-rs/canvas": "^1.2.1",
+    "fontkit": "^3.1.1",
+    "lz4-napi": "^2.10.0",
+    "unity-asset-reader": "^2.0.0",
+    "unity-asset-reader-texture": "^2.0.0"
+  },
+  "name": "disco-hebrew-build",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit --strict --skipLibCheck --target es2023 --module nodenext --allowImportingTsExtensions --types node *.ts",
+    "test": "node --test unity.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}

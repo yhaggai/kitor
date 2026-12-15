@@ -1,10 +1,14 @@
-import { execFileSync } from "node:child_process";
 import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
 import { parseArgs } from "node:util";
+import { diffSync, patchSync } from "@bsdiff-rust/node";
+import { fontBundle } from "./fonts.ts";
+import { imageBundle } from "./images.ts";
+import { replaceLanguageDisplayName } from "./language_display_name.ts";
 import { replaceLoadingLabel } from "./loading_literal.ts";
-import { python, readIndex, readRows, root, sha, validate, writeJson } from "./text_pipeline.ts";
+import { readIndex, readRows, root, sha, validate, writeJson } from "./text_pipeline.ts";
+import { legacyText, lockitBundle } from "./unity_assets.ts";
 
 const { values } = parseArgs({
   options: {
@@ -78,29 +82,27 @@ try {
     const delta = join(stage, relativeDelta);
     mkdirSync(dirname(delta), { recursive: true });
     const compiled = join(stage, "compiled");
-    const transformed = join(stage, "transformed");
-    if (kind === "loading-literal") {
-      writeFileSync(transformed, replaceLoadingLabel(readFileSync(source)));
-    }
-    const request = {
-      source,
-      kind,
-      delta,
-      output: compiled,
-      transformed,
-      font,
-      translations: ["lockits", "fonts", "images"].includes(kind) ? translations : undefined,
-      fallback: ["lockits", "fonts"].includes(kind) ? fallback : undefined,
-    };
-    const result = JSON.parse(
-      execFileSync(python, [join(root, "unity_assets.py")], {
-        input: JSON.stringify(request),
-        encoding: "utf8",
-        stdio: ["pipe", "pipe", "inherit"],
-      })
-    );
-    if (kind === "fonts") glyphs[platform] = result.glyphs;
-    const installed_sha256 = sha(readFileSync(compiled));
+    let after: Buffer;
+    if (kind === "fonts") {
+      const result = await fontBundle(
+        readFileSync(source),
+        Object.values({ ...fallback, ...translations, ...legacyText }),
+        font
+      );
+      glyphs[platform] = result.glyphs;
+      after = result.output;
+    } else if (kind === "images") after = await imageBundle(source, translations, font);
+    else if (kind === "lockits") after = lockitBundle(readFileSync(source), translations, fallback);
+    else if (kind === "language-display-name")
+      after = replaceLanguageDisplayName(readFileSync(source));
+    else if (kind === "loading-literal") after = replaceLoadingLabel(readFileSync(source));
+    else throw new Error(`Unsupported asset ${kind}`);
+    writeFileSync(compiled, after);
+    diffSync(source, compiled, delta);
+    const check = join(stage, "roundtrip");
+    patchSync(source, check, delta);
+    if (!readFileSync(check).equals(after)) throw new Error(`Delta round-trip failed for ${kind}`);
+    const installed_sha256 = sha(after);
     const deltaBytes = readFileSync(delta);
     manifest.platforms[platform].files.push({
       path,
@@ -131,9 +133,14 @@ try {
           "build_package.ts",
           "text_pipeline.ts",
           "loading_literal.ts",
-          "unity_assets.py",
-          "unity_extract.py",
-          "language_display_name.py",
+          "unity.ts",
+          "textures.ts",
+          "fonts.ts",
+          "images.ts",
+          "package-lock.json",
+          "unity_assets.ts",
+          "unity_extract.ts",
+          "language_display_name.ts",
         ].map((file) => readFileSync(join(root, file)))
       )
     ),
