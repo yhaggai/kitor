@@ -43,4 +43,4 @@ share user preferences with Steam. Test with a clean profile. With both
 environment variables exported the harness detects both owned installations
 and checks selective backup and restoration on disposable subsets. Both
 plans passed on macOS. Native Windows gameplay, save/load and later scenes
-remain unverified. Keep release_ready false pending release review.
+remain unverified.

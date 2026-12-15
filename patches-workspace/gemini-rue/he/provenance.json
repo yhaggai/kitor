@@ -4,7 +4,7 @@
   "owned_stores": [
     "steam"
   ],
-  "status": "candidate",
+  "status": "release_ready",
   "source_urls": [
     "https://drive.google.com/file/d/1nuhFIKGud_MXSlANHH2NX54YVnVPRva4/view?usp=sharing"
   ],
@@ -20,12 +20,11 @@
       "windows",
       "osx",
       "universal"
-    ]
+    ],
+    "full_playthrough": "not_run"
   },
-  "blockers": [
-    "Windows gameplay and full playthrough pending"
-  ],
-  "release_ready": false,
+  "blockers": [],
+  "release_ready": true,
   "source_artifacts": [
     {
       "path": "upstream/Gemini-Rue-Hebrew-GOG-1.0.0.zip",

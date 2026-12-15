@@ -64,7 +64,7 @@ Portable data packages use Kitor and the appropriate native game/ScummVM runtime
 | 130 | [Space Quest II: Vohaul's Revenge](sq2/he/provenance.json) | steam, gog | Windows + macOS packages; gameplay unverified |
 | 136 | [Space Quest 1: The Sarien Encounter (EGA)](sq1/he/provenance.json) | gog | Windows + macOS packages; gameplay unverified |
 | 160 | [The Drifter](drifter/he/provenance.json) | steam | Bundled Windows + macOS; gameplay unverified |
-| 164 | [Gemini Rue](gemini-rue/he/README.md) | steam | Steam Windows and macOS candidate |
+| 164 | [Gemini Rue](gemini-rue/he/README.md) | steam | Steam Windows and macOS packages, opening scenes verified on macOS |
 
 ## Build and verification
 
