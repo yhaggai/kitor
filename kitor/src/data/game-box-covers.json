@@ -296,5 +296,13 @@
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/moomin-midsummer-madness/he/03de07ae885a.png",
       "title": "מוּמינים: ההצגה הגדולה"
     }
+  },
+  "gemini-rue": {
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/en/92c7d3eaec51.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/he/0f2605865513.png"
+    }
   }
 }

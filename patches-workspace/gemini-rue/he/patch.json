@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "release_revision": 1,
+  "scummvm_id": "gemini-rue",
+  "language": "he",
+  "version": "1.0.0-steam-kitor1",
+  "filename": "gemini-rue-he-1.0.0-steam-kitor1.zip",
+  "platforms": {
+    "windows": {
+      "files": [
+        {
+          "path": "Gemini Rue.exe",
+          "operation": "modify",
+          "original_sha256": "c12c5bda3b91fbcf973e2eb66c72b84d360866987b2e76d3b1b6e32132f3bc16",
+          "installed_sha256": "f54cbcec6f817a5e83048330d97bfaf420c7fc12ee81d19abc086886f4e92ad1",
+          "source": {
+            "kind": "reconstruct",
+            "input": "Gemini Rue.exe",
+            "path": "payload/Gemini Rue.exe.json",
+            "sha256": "a4f965af32ca7a7a9368705044b113010641128d673b782567f1afedeb5ffba7"
+          }
+        },
+        {
+          "path": "acsetup.cfg",
+          "operation": "modify",
+          "original_sha256": "6feac59f04971e8f1262b0dad80e62c093159f3f830b21b746c3524b58e6ff09",
+          "installed_sha256": "7d543503dfe07be95324abb4a0e089bdaefe3acc7ec1eaf7c380284d0a32d6d8",
+          "source": {
+            "kind": "copy",
+            "path": "payload/acsetup.cfg",
+            "sha256": "7d543503dfe07be95324abb4a0e089bdaefe3acc7ec1eaf7c380284d0a32d6d8"
+          }
+        },
+        {
+          "path": "Hebrew.tra",
+          "operation": "install",
+          "installed_sha256": "fc6ce38032b28486df6b04fd8596c6f378788bd3a736f2927d45752786c8c075",
+          "source": {
+            "kind": "copy",
+            "path": "payload/Hebrew.tra",
+            "sha256": "fc6ce38032b28486df6b04fd8596c6f378788bd3a736f2927d45752786c8c075"
+          }
+        },
+        {
+          "path": "NotoSansHebrew-OFL.txt",
+          "operation": "install",
+          "installed_sha256": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47",
+          "source": {
+            "kind": "copy",
+            "path": "payload/NotoSansHebrew-OFL.txt",
+            "sha256": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47"
+          }
+        }
+      ]
+    },
+    "osx": {
+      "files": [
+        {
+          "path": "ac2game.dat",
+          "operation": "modify",
+          "original_sha256": "9e10332342def9c92a6808739426439b6c9378acc77d933abc17987c0b7fe404",
+          "installed_sha256": "9c6377790b677bc533e4e2a3e8d166109945ddf67c7d9d787f991753f45c84d0",
+          "source": {
+            "kind": "reconstruct",
+            "input": "ac2game.dat",
+            "path": "payload/ac2game.dat.json",
+            "sha256": "b10bbc90438e0a7040776df3f428d60be80986dd1038ee9fefcb8d913a89b7c6"
+          }
+        },
+        {
+          "path": "acsetup.cfg",
+          "operation": "modify",
+          "original_sha256": "6feac59f04971e8f1262b0dad80e62c093159f3f830b21b746c3524b58e6ff09",
+          "installed_sha256": "7d543503dfe07be95324abb4a0e089bdaefe3acc7ec1eaf7c380284d0a32d6d8",
+          "source": {
+            "kind": "copy",
+            "path": "payload/acsetup.cfg",
+            "sha256": "7d543503dfe07be95324abb4a0e089bdaefe3acc7ec1eaf7c380284d0a32d6d8"
+          }
+        },
+        {
+          "path": "Hebrew.tra",
+          "operation": "install",
+          "installed_sha256": "fc6ce38032b28486df6b04fd8596c6f378788bd3a736f2927d45752786c8c075",
+          "source": {
+            "kind": "copy",
+            "path": "payload/Hebrew.tra",
+            "sha256": "fc6ce38032b28486df6b04fd8596c6f378788bd3a736f2927d45752786c8c075"
+          }
+        },
+        {
+          "path": "NotoSansHebrew-OFL.txt",
+          "operation": "install",
+          "installed_sha256": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47",
+          "source": {
+            "kind": "copy",
+            "path": "payload/NotoSansHebrew-OFL.txt",
+            "sha256": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adventure Game Studio Hebrew Localization"
+  short_description: "Inspect AGS translations and verify Hebrew rendering"
+  default_prompt: "Use $ags-hebrew-localization to inspect this AGS game and test its Hebrew translation in a disposable copy."
