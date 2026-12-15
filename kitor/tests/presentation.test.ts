@@ -121,3 +121,23 @@ test("The Shivah uses the existing catalog covers and Hebrew synopsis", () => {
     expect(summary.description).toContain("ראסל סטון");
   }
 });
+
+test("The First Tree beta follows install and rollback across both cover languages", () => {
+  for (const installed of [false, true, false]) {
+    const summary = gameSummary({
+      ...game,
+      scummvm_id: "the-first-tree",
+      title: "The First Tree",
+      is_patched: installed,
+      translation_beta: true,
+    });
+    const language = installed ? "he" : "en";
+    expect(summary.translationBeta).toBe(true);
+    expect(summary.coverLanguage).toBe(language);
+    expect(summary.covers?.[language].src).toContain(`/the-first-tree/${language}/`);
+    expect(summary.banner?.en).toContain("/the-first-tree/en/");
+    expect(summary.banner?.he).toContain("/the-first-tree/he/");
+    expect(summary.screenshots).toHaveLength(2);
+    expect(summary.description).toContain("שועלה");
+  }
+});
