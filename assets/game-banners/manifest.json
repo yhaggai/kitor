@@ -780,6 +780,26 @@
           "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4463520/c4e85af3552b33fc849be844e50efc50d751d9c3/header.jpg?t=1794470267"
         }
       ]
+    },
+    {
+      "game_id": "gemini-rue",
+      "title": "Gemini Rue",
+      "hebrew_title": "קללת תאומים",
+      "canonical_artwork_id": "gemini-rue",
+      "local_file": "hebrew/gemini-rue.png",
+      "object_key": "banners/gemini-rue/he/64dbd5c52e2b.png",
+      "url": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png",
+      "sha256": "64dbd5c52e2bddfc15f706c33e7397fb8006eca6c04580d2f12cc20eeb31a3ed",
+      "bytes": 1548323,
+      "width": 2172,
+      "height": 724,
+      "sources": [
+        {
+          "source": "Steam",
+          "source_page": "https://store.steampowered.com/app/80310/",
+          "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/80310/header.jpg"
+        }
+      ]
     }
   ]
 }

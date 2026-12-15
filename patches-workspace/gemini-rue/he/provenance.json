@@ -1,26 +1,30 @@
 {
   "catalog_index": 164,
   "title": "Gemini Rue",
-  "owned_stores": ["steam"],
-  "status": "blocked",
+  "owned_stores": [
+    "steam"
+  ],
+  "status": "release_ready",
   "source_urls": [
     "https://drive.google.com/file/d/1nuhFIKGud_MXSlANHH2NX54YVnVPRva4/view?usp=sharing"
   ],
-  "catalog_source": "Downloads/json/all_games.json entry 164",
+  "catalog_source": "patches-metadata/164_gemini_rue.json",
   "retrieved_at": "2026-10-25",
-  "install_method": null,
-  "uninstall_method": null,
+  "install_method": "Kitor native source-range reconstruction and selective file installation",
+  "uninstall_method": "Kitor journal restoration",
   "validation": {
+    "macos_gameplay": "Verified Hebrew menus, credits and opening dialogue on Apple Silicon",
     "windows_gameplay": "not_run",
-    "macos_gameplay": "not_run",
-    "built_platform_archives": [],
-    "zip_integrity": "not_applicable"
+    "selective_roundtrip": "Both Steam depots, macOS host, passed",
+    "built_platform_archives": [
+      "windows",
+      "osx",
+      "universal"
+    ],
+    "full_playthrough": "not_run"
   },
-  "blockers": [
-    "Catalog explicitly requires GOG edition; only Steam edition is owned. Do not apply this patch to Steam.",
-    "No compatible Windows/macOS package enabled."
-  ],
-  "release_ready": false,
+  "blockers": [],
+  "release_ready": true,
   "source_artifacts": [
     {
       "path": "upstream/Gemini-Rue-Hebrew-GOG-1.0.0.zip",
@@ -28,5 +32,22 @@
       "sha256": "044d8054a0775ffbc0ac5589f4ccaa1d888e64984a7196c60994c91db816fa2a"
     }
   ],
-  "target_architectures": "Architecture-independent game data; requires a host-native Kitor and appropriate game/ScummVM runtime."
+  "target_architectures": "Steam native game engines, build 26213509",
+  "credits": "Hebrew Adventure community, AGS tooling by Gal Shemesh",
+  "redistribution_terms": "Upstream translation terms unspecified. Noto Sans Hebrew under SIL OFL 1.1.",
+  "steam": {
+    "app_id": 80310,
+    "build": 26213509,
+    "windows": "80311/2985250754056623958",
+    "osx": "80312/3640305839594094641"
+  },
+  "artwork": {
+    "covers": "assets/game-boxes/covers/manifest.json#gemini-rue",
+    "verified": "2026-12-15, both original hashes and six transformed images checked",
+    "banner": "assets/game-banners/manifest.json#gemini-rue",
+    "english_banner": "https://assets.kitor.click/banners/gemini-rue/en/50d8a1363d84.jpg",
+    "english_sha256": "50d8a1363d84b19e8647b084c5415e98dfd7cb117ce6e730bb550518d331624a",
+    "prompt": "Edit the wide 460:215 banner. Preserve exact composition, artwork, faces, colors and aspect. Replace only GEMINI RUE with the precise Hebrew title קללת תאומים in the same position and glowing white spaced pixel lettering. No other changes.",
+    "processing": "Center crop to 2172 × 724. Both hosted banner hashes verified."
+  }
 }

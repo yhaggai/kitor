@@ -227,5 +227,11 @@
     "metadataSource": "patches-metadata/177_disco_elysium.json",
     "sourceUrl": "https://store.steampowered.com/app/632470/",
     "communityTranslation": false
+  },
+  "gemini-rue": {
+    "description": "עזריאל אודין, מתנקש לשעבר, נקלע לכוכב הלכת שטוף הגשם ברקוס בחיפוש אחר אדם מסתורי. במקביל, בקצה אחר של הגלקסיה, אדם בשם דלתא-שש מתעורר במוסד סגור ללא כל זיכרון, ונאלץ להימלט בטרם יאבד סופית את זהותו ואת חייו. איכשהו דרכיהם של השניים מצטלבות וביחד הם משנסים מותניים ומנסים לשנות את גורלה של הגלקסיה כולה.",
+    "metadataSource": "patches-metadata/164_gemini_rue.json",
+    "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/2038544370082982",
+    "communityTranslation": true
   }
 }
