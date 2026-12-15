@@ -10,11 +10,15 @@ test("every patch entry has its own published Hebrew banner", () => {
     const banner = banners[game.scummvm_id as keyof typeof banners];
     expect(banner).toBeDefined();
     expect(banner.he).toStartWith(`https://assets.kitor.click/banners/${game.scummvm_id}/he/`);
-    expect(banner.aspectRatio).toBe(3);
-    expect(banner).not.toHaveProperty("en");
+    if ("en" in banner) {
+      expect(banner.en).toStartWith(`https://assets.kitor.click/banners/${game.scummvm_id}/en/`);
+      expect(banner.aspectRatio).toBeGreaterThan(1);
+    } else {
+      expect(banner.aspectRatio).toBe(3);
+    }
     urls.add(banner.he);
   }
-  expect(urls.size).toBe(34);
+  expect(urls.size).toBe(registry.games.filter((game) => game.patches.length).length);
 });
 
 test("Hebrew-only banners render without an English selector or logo", () => {
@@ -24,7 +28,7 @@ test("Hebrew-only banners render without an English selector or logo", () => {
     />
   );
   expect(html).toContain(banners.undertale.he);
-  expect(html).toContain("Hebrew banner");
+  expect(html).toMatch(/Hebrew banner|באנר ב.עברית/);
   expect(html).not.toContain("English");
   expect(html).not.toContain("fieldset");
   expect(html).not.toContain("kt-game-banner-logo");

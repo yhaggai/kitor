@@ -1,5 +1,6 @@
 {
   "studios": {
+    "joshua-nuernberger": { "name": "Joshua Nuernberger" },
     "astronauts": {
       "name": "The Astronauts",
       "logo": "astronauts.png",
@@ -118,6 +119,11 @@
     }
   },
   "games": {
+    "gemini-rue": {
+      "originalDevelopers": ["joshua-nuernberger"],
+      "publishers": ["Wadjet Eye Games"],
+      "source": "https://store.steampowered.com/app/80310/"
+    },
     "monkey-se": {
       "originalDevelopers": ["lucasarts"],
       "publishers": ["Lucasfilm Games"],
