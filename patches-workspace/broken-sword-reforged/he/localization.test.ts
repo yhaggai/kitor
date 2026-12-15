@@ -25,7 +25,10 @@ test('all hints and story paragraphs are pointed and have intact highlights on e
     assert(he&&/\p{M}/u.test(he),String(id))
     const display=formatSubtitle(he,52,clusters)
     assert.equal(display.match(/<keyword>[^<>\n]+<\/keyword>/g)?.length??0,en.match(/<keyword>/g)?.length??0,String(id))
-    for(const line of display.split('\n')) assert(line.replace(/<[^>]+>/g,'').length<=52,String(id))
+    for(const line of display.split('\n')) {
+      const markupWidth=(line.match(/<keyword>/g)?.length??0)*'<keyword></keyword>'.length
+      assert(line.length-markupWidth<=52,String(id))
+    }
   }
   assert.equal(formatSubtitle('מלך אל <keyword>D3</keyword>.',52),'.<keyword>D3</keyword> לא ךלמ')
   assert.equal(formatSubtitle('חפשו את <keyword>מפתח המלון</keyword>.',12),'תא ושפח\n.<keyword>ןולמה חתפמ</keyword>')
