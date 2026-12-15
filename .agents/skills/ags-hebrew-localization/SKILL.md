@@ -40,6 +40,6 @@ If a legacy byte path is necessary, inventory every character, reserve unused co
 
 ## Worked example
 
-[Gemini Rue](../../../patches-workspace/gemini-rue/he/README.md) on Steam used AGS 3.6.1.36. UTF-8 initialization succeeded while the menu showed reversed English. Byte-mode lookup produced boxes until the font map matched. Its [encoder](../../../patches-workspace/gemini-rue/he/legacy-hebrew.cjs), [archive builder](../../../patches-workspace/gemini-rue/he/embed-font.cjs) and [package generator](../../../patches-workspace/gemini-rue/he/package.cjs) demonstrate the fix. Re-derive byte ranges, font slots, offsets, archive framing and fingerprints for each game. Compare platform archives before sharing a recipe.
+[Gemini Rue](../../../patches-workspace/gemini-rue/he/README.md) on Steam used AGS 3.6.1.36. UTF-8 initialization succeeded while the menu showed reversed English. Byte-mode lookup produced boxes until the font map matched. Its [encoder](../../../patches-workspace/gemini-rue/he/legacy-hebrew.ts), [archive builder](../../../patches-workspace/gemini-rue/he/embed-font.ts) and [package generator](../../../patches-workspace/gemini-rue/he/package.ts) demonstrate the fix. Re-derive byte ranges, font slots, offsets, archive framing and fingerprints for each game. Compare platform archives before sharing a recipe.
 
 Verify in-game menus, dialogue, choices and save/load on each supported runtime. Record observed results separately from package checks and cross-platform file restoration tests.

@@ -18,11 +18,11 @@ Hebrew values in logical reading order. Preserve speech IDs and formatting.
 
 Extract the ZIP in upstream, then extract Hebrew.tra from the NSIS archive
 with 7-Zip. Set GEM_MAC to the clean GeminiRue.app/Contents/Resources folder
-and GEM_WIN to the clean Windows Steam folder. From the repository root run
+and GEM_WIN to the clean Windows Steam folder. From the repository root, run with Node.js 22.18+
 
 ```sh
 dir=patches-workspace/gemini-rue/he
-node "$dir/package.cjs" /path/to/Hebrew.tra "$GEM_MAC" "$GEM_WIN"
+node "$dir/package.ts" /path/to/Hebrew.tra "$GEM_MAC" "$GEM_WIN"
 bun kitor/tools/build_patch_packages.ts --output dist/patches "$dir/patch.json"
 bun kitor/tools/build_patch_packages.ts --universal --output dist/patches "$dir/patch.json"
 cargo test --release --locked --manifest-path kitor/tools/lifecycle-harness/Cargo.toml --test gemini_rue
