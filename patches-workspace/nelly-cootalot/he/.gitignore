@@ -1,4 +1,5 @@
 /english.tsv
 /stage/
+/node_modules/
 /inventory.json
 /__pycache__/

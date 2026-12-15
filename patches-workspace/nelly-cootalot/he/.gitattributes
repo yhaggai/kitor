@@ -1,3 +1,5 @@
 recipes/*.json binary
 payload/** -text
-commentary-*.tsv whitespace=-trailing-space
+translation-catalog.csv -text whitespace=-trailing-space
+*.ts text eol=lf
+*.cs text eol=lf

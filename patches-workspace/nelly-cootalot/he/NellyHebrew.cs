@@ -49,6 +49,9 @@ public static class NellyHebrew {
     public static string Render(Text label) {
         string text=Local(label);
         if(string.IsNullOrEmpty(text)||!cluster.IsMatch(text)) return text;
+#if CATALOG_QA
+        TestCatalog.Run(label);
+#endif
         string logical=Measure(label);
         var settings=label.GetGenerationSettings(label.rectTransform.rect.size);
         settings.verticalOverflow=VerticalWrapMode.Overflow;

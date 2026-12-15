@@ -1,0 +1,13 @@
+import { join, resolve } from "node:path";
+import { writeFileSync, existsSync } from "node:fs";
+import assert from "node:assert/strict";
+import { readCatalog } from "./catalogRows";
+import { merge } from "./catalog";
+import { compileRenderer } from "./renderer";
+const [folder,dotnet,compiler] = process.argv.slice(2);
+assert(folder && dotnet && compiler, "bun test_catalog.ts QA_COPY DOTNET CSC_DLL");
+const stage = resolve(folder);
+assert(existsSync(join(stage,"Nelly_Data/Managed/NellyHebrew.dll")), "Expected a translated QA copy");
+const rows = [...merge().dialogue,...readCatalog().filter(r=>!/^\d/.test(r.key)).map(r=>[r.key,r.hebrew])];
+writeFileSync(join(stage,"Nelly_Data/catalogQA.tsv"),rows.map(r=>r.join("\t")).join("\n")+"\n");
+compileRenderer(stage,dotnet,compiler,true);

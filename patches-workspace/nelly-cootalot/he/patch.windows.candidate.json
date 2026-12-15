@@ -10,14 +10,14 @@
       "files": [
         {
           "path": "Nelly_Data/data.unity3d",
-          "installed_sha256": "c2f3da24969bc0045e0fe181d923222d336b286714c563e385ea15ceb5b73e74",
+          "installed_sha256": "a1179d4ccab040068fe7c15e805338c6e071e657ed4c29879467863c11dc8946",
           "operation": "modify",
           "original_sha256": "a712dd5baeb452282dad7fcf7370e01ef54805a2c7eb9732b350468e43e0eb19",
           "source": {
             "kind": "reconstruct",
             "input": "Nelly_Data/data.unity3d",
             "path": "recipes/data.unity3d.json",
-            "sha256": "5972c96b58a406cd9e321dedaac1d9638cf4b97340aba9d425cd90a3702b4277"
+            "sha256": "dcd646499cc2300000458b7c9f1f623bbd307e37760baaa75f2943058f99525e"
           }
         },
         {
@@ -46,12 +46,12 @@
         },
         {
           "path": "Nelly_Data/Managed/NellyHebrew.dll",
-          "installed_sha256": "eadf93f90a3595ee7f90170ea3c7e4716b88bd77cab7e63f1970326c2bc7cc80",
+          "installed_sha256": "6525d74a42eb2f8c5fe78d5aaddff2390495df18cd3229cd060bcdac92b64aa8",
           "operation": "create",
           "source": {
             "kind": "copy",
             "path": "payload/Managed/NellyHebrew.dll",
-            "sha256": "eadf93f90a3595ee7f90170ea3c7e4716b88bd77cab7e63f1970326c2bc7cc80"
+            "sha256": "6525d74a42eb2f8c5fe78d5aaddff2390495df18cd3229cd060bcdac92b64aa8"
           }
         },
         {

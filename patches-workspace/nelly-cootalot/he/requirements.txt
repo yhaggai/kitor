@@ -1,5 +1,0 @@
-UnityPy==1.25.4
-fonttools==4.69.1
-uharfbuzz==0.57.0
-pillow==13.0.0
-lz4==4.4.5
