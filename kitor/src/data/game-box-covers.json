@@ -297,6 +297,14 @@
       "title": "מוּמינים: ההצגה הגדולה"
     }
   },
+  "shivah": {
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-shivah/en/136f2c23180e.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-shivah/he/a7605288a35f.png"
+    }
+  },
   "gemini-rue": {
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/en/92c7d3eaec51.jpg"
