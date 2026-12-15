@@ -42,7 +42,7 @@ fn nelly_subtitle_catalog_preserves_control_tokens_and_read_only_fields() {
     let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..").join(&config.path);
     let source = std::fs::read_to_string(path).unwrap();
     let entries = rows(config, &source).unwrap();
-    assert_eq!(entries.len(), 6956);
+    assert_eq!(entries.len(), 6964);
     for key in ["2:277", "2:commentary-493.24", "2:static-1"] {
         assert!(entries.iter().any(|row| row.key == key && !row.context.is_empty()));
     }

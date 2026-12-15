@@ -32,7 +32,7 @@ export function merge(rows: Row[] = readCatalog()) {
   assert.equal(main.size,0);
   assert.equal(dialogue.size,6049);
   const ui = rows.filter(r=>r.key.startsWith("static-"));
-  assert.equal(ui.length,52);
+  assert.equal(ui.length,60);
   for (const row of ui) labels.set(row.english,row.hebrew);
   return {
     dialogue,

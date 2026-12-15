@@ -9,7 +9,7 @@ import { mapping, stage, faces, openFont, digits } from "./fonts";
 
 const rows = readCatalog();
 test("only editable IDs are exposed",()=>{
-  expect(rows.length).toBe(6956);
+  expect(rows.length).toBe(6964);
   expect(rows.filter(r=>r.key.startsWith("commentary-")).length).toBe(864);
   expect(rows.find(r=>r.key==="454")).toBeUndefined();
 });

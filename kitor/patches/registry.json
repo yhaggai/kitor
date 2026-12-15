@@ -36,7 +36,7 @@
           "author": "Kitor",
           "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-nelly-cootalot-he-v0.1.0-beta.1-download1/nelly-cootalot-he-0.1.0-beta.1-download1.zip",
           "source_type": "github",
-          "checksum": "476ba59b1672315357e0f4d33a34d5c7d2ffaf749ac3f61a6d098df7abd1d2cc",
+          "checksum": "0841adc2bf1ff912abda6cce85deb14c85b585f2977e6791bb2ce4f140495a26",
           "supported_builds": [
             {
               "store": "steam",
@@ -47,7 +47,7 @@
               "evidence": "patches-workspace/nelly-cootalot/he/provenance.json"
             }
           ],
-          "file_size": 7431890,
+          "file_size": 11837372,
           "filename": "nelly-cootalot-he-0.1.0-beta.1-download1.zip",
           "post_install_script": null,
           "install_manifest": "patch.json",

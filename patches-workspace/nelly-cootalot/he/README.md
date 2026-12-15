@@ -4,7 +4,7 @@ Steam 317320, Windows build 20382796. Hebrew replaces the English slot. The orig
 
 ## Contributing subtitles
 
-Edit only the hebrew column in [translation-catalog.csv](translation-catalog.csv). Preserve niqqud, speaker prefixes, markup, numbers and puzzle tokens. Use logical reading order. The 6,956 editable rows include 6,040 game text entries, 864 commentary cues and 52 static labels. Numeric keys refer to Dialogues4 rows. Commentary keys combine the Unity asset ID with the original ASS line number. Nine fixed values and 21 empty cues stay outside the editor. Timing is preserved. IDs, English and context are read-only.
+Edit only the hebrew column in [translation-catalog.csv](translation-catalog.csv). Preserve niqqud, speaker prefixes, markup, numbers and puzzle tokens. Use logical reading order. The 6,964 editable rows include 6,040 game text entries, 864 commentary cues, 52 static labels and eight artwork captions. Numeric keys refer to Dialogues4 rows. Commentary keys combine the Unity asset ID with the original ASS line number. Nine fixed values and 21 empty cues stay outside the editor. Timing is preserved. IDs, English and context are read-only.
 
 Kitor reads the CSV from the default branch. Deploy the contribution Worker with this catalog after merge. Accepted changes take effect in the next rebuilt package.
 
@@ -62,7 +62,7 @@ Reviewed 379 glyph cells for each of the twelve fonts. The audit directory conta
 
 Steam launched the retail game successfully. To test the isolated copy without Steam redirecting to the retail executable, the local test folder contains steam_appid.txt with 317320. The staged game ran windowed at 1440 × 810. The main menu, one- and two-line intro narration, mailroom bubbles, tutorial overlay, two- and three-choice lists, selected replies and follow-up dialogue showed pointed right-to-left text. The options retained their original left alignment. The title artwork and painted M.S. Undeliverable sign retain English.
 
-A separate QA copy ran TestCatalog.cs inside Unity. bun test_catalog.ts takes the QA directory, dotnet executable and compiler path and instruments only that copy. On first Hebrew render it runs all 6,049 main rows, 864 nonblank commentary cues and 52 static labels through the production renderer and Unity TextGenerator on a 600-unit-wide test label with Vinque at 28. The result in audit/unity-report.txt includes 891 multiline outputs. No unconverted Hebrew, missing characters or empty meshes were detected. This checks font and layout generation, not each original scene’s text box, timing or clipping. It does not establish a complete playthrough or audio verification.
+A separate QA copy ran TestCatalog.cs inside Unity. bun test_catalog.ts takes the QA directory, dotnet executable and compiler path and instruments only that copy. On first Hebrew render it runs all 6,049 main rows, 864 nonblank commentary cues, 52 static labels and eight artwork captions through the production renderer and Unity TextGenerator on a 600-unit-wide test label with Vinque at 28. The result in audit/unity-report.txt includes 891 multiline outputs. No unconverted Hebrew, missing characters or empty meshes were detected. This checks font and layout generation, not each original scene’s text box, timing or clipping. It does not establish a complete playthrough or audio verification.
 Also checked timed Hebrew developer commentary, hotspot labels, the alternate font and switching to German and back via the English slot. After rebuilding, Continue resumed the mailroom and the shortened pause heading הַפְסָקָה (7068) fit inside the parchment border.
 
 ## Windows beta package
@@ -70,3 +70,7 @@ Also checked timed Hebrew developer commentary, hotspot labels, the alternate fo
 The compact UnityFS writer preserves untouched compressed blocks and inserts updated objects at the end of their serialized files. A clean install reconstructs three files and creates 46. See provenance.json for the pinned build and rollback details. The isolated compact build reached the Hebrew menu and resumed the mailroom. The original playtest also covered the inventory tutorial, parcel tape and both shipping tags. Full playthrough and macOS support remain unverified.
 
 The TypeScript build passed the same Unity catalog check. The mailroom puzzle was completed through the bent opener interaction. The following ship cutscene and the first Port Rubicund conversation displayed pointed Hebrew. The inventory names for the regular and bent letter opener were then aligned with Nelly’s dialogue (6000, 6082 and 6104).
+
+## Puzzle graphics
+
+The logbook and board use different rendering paths. The atlas builders draw the CSV labels into the English artwork slots for the fixed and movable docking signs, race odds, pier, gallery, noticeboard, switch, barrel labels, map and scent wheel. Seven resource streams are patched. Two builds produced identical bundle bytes. The Unity catalog probe checks each string in isolation. Visual verification of later scenes is still pending.

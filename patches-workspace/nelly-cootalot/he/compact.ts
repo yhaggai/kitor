@@ -39,6 +39,7 @@ const u64 = (n: number) => {
 type Block = { raw: number; code: number; bytes: Buffer };
 type Entry = { pos: number; name: string; offset: number; length: number };
 type Edit = { at: number; remove: number; data: Buffer };
+export type ResourceEdit = { name: string; offset: number; data: Buffer };
 export type Asset = {
   file: Entry; id: number; name: string; field: number; record: Buffer;
   metaOffset: number; dataOffset: number; content: Buffer; font: boolean;
@@ -92,6 +93,17 @@ export class Bundle {
     const result = Buffer.concat(parts);
     assert.equal(result.length, length);
     return result;
+  }
+
+  resourceStart(name: string, offset: number, length: number) {
+    const file = this.files.find(f => f.name === name);
+    assert(file && file.name.endsWith(".resS"), name);
+    assert(offset >= 0 && length > 0 && offset + length <= file.length, name);
+    return file.offset + offset;
+  }
+
+  resource(name: string, offset: number, length: number) {
+    return this.range(this.resourceStart(name, offset, length), length);
   }
 
   // SerializedFile v22, little endian and without type trees. Only the two
@@ -150,10 +162,24 @@ function replacement(asset: Asset, content: Buffer) {
   ]);
 }
 
-export function rebuild(bundle: Bundle, updates: Map<Asset, Buffer>) {
+export function rebuild(bundle: Bundle, updates: Map<Asset, Buffer>, resources: readonly ResourceEdit[]) {
   assert.equal(updates.size, 13);
   const directory = Buffer.from(bundle.directory);
   const edits: Edit[] = [];
+  // Streamed textures can cross UnityFS block boundaries. Keep the resource
+  // length fixed so every texture still resolves at its original offset.
+  for (const resource of resources) {
+    const start = bundle.resourceStart(resource.name, resource.offset, resource.data.length);
+    for (const b of bundle.blocks) {
+      const at = Math.max(b.start, start);
+      const end = Math.min(b.start+b.raw, start+resource.data.length);
+      if (end <= at) continue;
+      const data = resource.data.subarray(at-start, end-start);
+      if (!data.equals(bundle.decode(b).subarray(at-b.start, end-b.start))) {
+        edits.push({ at, remove: data.length, data });
+      }
+    }
+  }
   let shift = 0;
   for (const file of bundle.files) {
     let extra = Buffer.alloc(0);
