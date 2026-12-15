@@ -7,10 +7,13 @@ type Description = {
   sourceUrl: string;
   communityTranslation: boolean;
 };
-const releaseMetadata = import.meta.glob<string | null>(
-  "../../../patches-metadata/[0-9]*.json",
-  { eager: true, import: "original_release_date" }
-);
+// Vite supplies the metadata glob in app builds. Bun tests use catalog dates.
+const releaseMetadata: Record<string, string | null> = import.meta.env?.MODE
+  ? import.meta.glob<string | null>("../../../patches-metadata/[0-9]*.json", {
+      eager: true,
+      import: "original_release_date",
+    })
+  : {};
 
 export function gameReleaseDate(id: string): string | undefined {
   const { metadataSource, originalReleaseDate } = gameDescription(id);
