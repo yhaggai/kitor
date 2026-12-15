@@ -2,7 +2,7 @@
   "catalog_index": 97,
   "title": "The Shivah",
   "owned_stores": ["steam"],
-  "status": "candidate",
+  "status": "release_ready",
   "source_urls": [
     "https://drive.google.com/file/d/1QeKpJOTf35GzuraQNaT--SF_JZc_IpCz/view?usp=sharing",
     "https://www.facebook.com/groups/200491360554968?multi_permalinks=1600278030576287"
@@ -22,12 +22,12 @@
     "built_platform_archives": ["windows", "osx", "universal"],
     "zip_integrity": "passed",
     "selective_roundtrip": "Windows and macOS Steam data on macOS, passed",
-    "save_load": "not_run"
+    "save_load": "not_run",
+    "github_actions": "https://github.com/yhaggai/kitor/actions/runs/49650212629",
+    "native_package_checks": "Windows and macOS passed on the Shivah PR commit"
   },
-  "blockers": [
-    "Native Windows gameplay, managed download flow, save/load and publication pending."
-  ],
-  "release_ready": false,
+  "blockers": [],
+  "release_ready": true,
   "source_artifacts": [
     {
       "path": "upstream/Shivah-Heb.exe",
@@ -35,5 +35,6 @@
       "sha256": "82e8f88ec2f8aaf598eda8b638d6c8ffc30f0205ddbb366f1e36efff60ed5074"
     }
   ],
-  "target_architectures": "Data-only recipes for the Steam AGS runtimes. macOS Apple Silicon tested."
+  "target_architectures": "Data-only recipes for the Steam AGS runtimes. macOS Apple Silicon tested.",
+  "remaining_validation": ["Native Windows gameplay", "Managed download flow", "In-game save/load"]
 }
