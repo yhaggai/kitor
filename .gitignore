@@ -38,3 +38,6 @@ __pycache__/
 
 # Native Steam transport reproducible builds.
 !kitor/native-steam/Cargo.lock
+
+# Private Steam depots, extracted dialogue, and staged players
+/output/little-misfortune/

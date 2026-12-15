@@ -412,3 +412,31 @@ async fn disco_owned_scan_is_repeatable_and_manual_root_matches() {
     let library=get_games_with_patches(&db,tmp.path().to_path_buf()).await.unwrap();
     assert_eq!(library.len(),1);assert!(!library[0].requires_scummvm);
 }
+
+#[tokio::test]
+async fn little_misfortune_scans_once_and_resolves_manual_selection() {
+    let temp = tempfile::tempdir().unwrap();
+    let db = crate::db::init_db(&temp.path().join("db")).await.unwrap();
+    let app = if let Some(path) = std::env::var_os("KITOR_LM_MAC") {
+        PathBuf::from(path)
+    } else {
+        let root = temp.path().join("Steam/Little Misfortune.app");
+        for file in ["MacOS/Little Misfortune", "Resources/Data/resources.assets",
+                     "Resources/Data/Managed/Assembly-CSharp.dll", "Resources/Data/Managed/Unity.TextMeshPro.dll"] {
+            let path = root.join("Contents").join(file);
+            std::fs::create_dir_all(path.parent().unwrap()).unwrap();
+            std::fs::write(path, []).unwrap();
+        }
+        root
+    };
+    let manual = detect_game_for_id(&app.join("Contents/Resources/Data"), "little-misfortune")
+        .unwrap().unwrap();
+    assert_eq!(PathBuf::from(&manual.install_path), app.canonicalize().unwrap());
+    for expected in [1, 0] {
+        let games = scan_directory(&db, app.parent().unwrap().to_str().unwrap(), temp.path().into()).await.unwrap();
+        assert_eq!(games.len(), expected);
+        if let Some(first) = games.first() {
+            assert_eq!(first.install_path, manual.install_path);
+        }
+    }
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "scummvm_id": "little-misfortune",
+  "language": "he",
+  "version": "0.1.0",
+  "release_revision": 1,
+  "filename": "little-misfortune-he-0.1.0.zip",
+  "platforms": {
+    "osx": {
+      "files": [
+        {
+          "path": "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+          "operation": "modify",
+          "original_sha256": "e5385546edd5527cfff2cc7acb54e1fc6f914469bca723f832193e9fbb0fa4eb",
+          "installed_sha256": "aa4fb2d100fcccbd74e04e4eb91ce17c3d61aa46182830127aef733c6d40bb99",
+          "source": {
+            "kind": "xdelta",
+            "input": "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+            "path": "payload/osx.xdelta",
+            "sha256": "a96e8634ba29acd7a6ed2717d6c594dea045e044f04cc9e8c4235681e7ad5a1d",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/LittleMisfortuneHebrewMenu.dll",
+          "operation": "create",
+          "installed_sha256": "a61f49bdd44559b070d41247f5602e44628c06e351a7bc3d152a7364c7accb3f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/LittleMisfortuneHebrewMenu.dll",
+            "sha256": "a61f49bdd44559b070d41247f5602e44628c06e351a7bc3d152a7364c7accb3f"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/translations.tsv",
+          "operation": "create",
+          "installed_sha256": "02ce22c644ee93822ffcebc3650f019219cfd40b6e2cc6df8a2d9bb389f39fa5",
+          "source": {
+            "kind": "copy",
+            "path": "payload/translations.tsv",
+            "sha256": "02ce22c644ee93822ffcebc3650f019219cfd40b6e2cc6df8a2d9bb389f39fa5"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/menu.tsv",
+          "operation": "create",
+          "installed_sha256": "97d572c584a832a2b1f90248555de840ae3afe07f53db596ae787ea50d9b865a",
+          "source": {
+            "kind": "copy",
+            "path": "payload/menu.tsv",
+            "sha256": "97d572c584a832a2b1f90248555de840ae3afe07f53db596ae787ea50d9b865a"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/probe.txt",
+          "operation": "create",
+          "installed_sha256": "5a1919445c4ca7f45df90018512b81d3fce6db0d5a4b68e3cdacf5ec1c8224a4",
+          "source": {
+            "kind": "copy",
+            "path": "payload/probe.txt",
+            "sha256": "5a1919445c4ca7f45df90018512b81d3fce6db0d5a4b68e3cdacf5ec1c8224a4"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/glyphs.tsv",
+          "operation": "create",
+          "installed_sha256": "53fa0f7acf95f8c80df36f29fd4aaeab6a7d02b6c09c050dce17ba7ca007d04c",
+          "source": {
+            "kind": "copy",
+            "path": "payload/glyphs.tsv",
+            "sha256": "53fa0f7acf95f8c80df36f29fd4aaeab6a7d02b6c09c050dce17ba7ca007d04c"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/plain.tsv",
+          "operation": "create",
+          "installed_sha256": "340262b0fd353b6c6cedd63d54911c8a6266d4f8baf24ac479eb5544f3c6c11f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/plain.tsv",
+            "sha256": "340262b0fd353b6c6cedd63d54911c8a6266d4f8baf24ac479eb5544f3c6c11f"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/atlas.png",
+          "operation": "create",
+          "installed_sha256": "dfb9e65ebdc39ed7576d32ff166b240368298bda94b1cada506505a461937b7c",
+          "source": {
+            "kind": "copy",
+            "path": "payload/atlas.png",
+            "sha256": "dfb9e65ebdc39ed7576d32ff166b240368298bda94b1cada506505a461937b7c"
+          }
+        },
+        {
+          "path": "Contents/MacOS/steam_appid.txt",
+          "operation": "create",
+          "installed_sha256": "7f32298693c7af5ba73540adf0640e8a304b91643ff4afd22b1e4a9cea00cc6c",
+          "source": {
+            "kind": "copy",
+            "path": "payload/steam_appid.txt",
+            "sha256": "7f32298693c7af5ba73540adf0640e8a304b91643ff4afd22b1e4a9cea00cc6c"
+          }
+        }
+      ]
+    },
+    "windows": {
+      "files": [
+        {
+          "path": "Little Misfortune_Data/Managed/Assembly-CSharp.dll",
+          "operation": "modify",
+          "original_sha256": "80871d4b6d7636c03080cdd8e4b52fce92d8be6c446f6d7c51b7bc6bafb90503",
+          "installed_sha256": "617c2bda033c8be4b85052ce45c6e63d5c7a184fefb308566250788a92e21df6",
+          "source": {
+            "kind": "xdelta",
+            "input": "Little Misfortune_Data/Managed/Assembly-CSharp.dll",
+            "path": "payload/windows.xdelta",
+            "sha256": "f881fce9232b6ee7ce52817f51c52e81db45b2ccbabbf1f263a7e0f84e0b23ad",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/LittleMisfortuneHebrewMenu.dll",
+          "operation": "create",
+          "installed_sha256": "a61f49bdd44559b070d41247f5602e44628c06e351a7bc3d152a7364c7accb3f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/LittleMisfortuneHebrewMenu.dll",
+            "sha256": "a61f49bdd44559b070d41247f5602e44628c06e351a7bc3d152a7364c7accb3f"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/translations.tsv",
+          "operation": "create",
+          "installed_sha256": "02ce22c644ee93822ffcebc3650f019219cfd40b6e2cc6df8a2d9bb389f39fa5",
+          "source": {
+            "kind": "copy",
+            "path": "payload/translations.tsv",
+            "sha256": "02ce22c644ee93822ffcebc3650f019219cfd40b6e2cc6df8a2d9bb389f39fa5"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/menu.tsv",
+          "operation": "create",
+          "installed_sha256": "97d572c584a832a2b1f90248555de840ae3afe07f53db596ae787ea50d9b865a",
+          "source": {
+            "kind": "copy",
+            "path": "payload/menu.tsv",
+            "sha256": "97d572c584a832a2b1f90248555de840ae3afe07f53db596ae787ea50d9b865a"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/probe.txt",
+          "operation": "create",
+          "installed_sha256": "5a1919445c4ca7f45df90018512b81d3fce6db0d5a4b68e3cdacf5ec1c8224a4",
+          "source": {
+            "kind": "copy",
+            "path": "payload/probe.txt",
+            "sha256": "5a1919445c4ca7f45df90018512b81d3fce6db0d5a4b68e3cdacf5ec1c8224a4"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/glyphs.tsv",
+          "operation": "create",
+          "installed_sha256": "53fa0f7acf95f8c80df36f29fd4aaeab6a7d02b6c09c050dce17ba7ca007d04c",
+          "source": {
+            "kind": "copy",
+            "path": "payload/glyphs.tsv",
+            "sha256": "53fa0f7acf95f8c80df36f29fd4aaeab6a7d02b6c09c050dce17ba7ca007d04c"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/plain.tsv",
+          "operation": "create",
+          "installed_sha256": "340262b0fd353b6c6cedd63d54911c8a6266d4f8baf24ac479eb5544f3c6c11f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/plain.tsv",
+            "sha256": "340262b0fd353b6c6cedd63d54911c8a6266d4f8baf24ac479eb5544f3c6c11f"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/atlas.png",
+          "operation": "create",
+          "installed_sha256": "dfb9e65ebdc39ed7576d32ff166b240368298bda94b1cada506505a461937b7c",
+          "source": {
+            "kind": "copy",
+            "path": "payload/atlas.png",
+            "sha256": "dfb9e65ebdc39ed7576d32ff166b240368298bda94b1cada506505a461937b7c"
+          }
+        },
+        {
+          "path": "steam_appid.txt",
+          "operation": "create",
+          "installed_sha256": "7f32298693c7af5ba73540adf0640e8a304b91643ff4afd22b1e4a9cea00cc6c",
+          "source": {
+            "kind": "copy",
+            "path": "payload/steam_appid.txt",
+            "sha256": "7f32298693c7af5ba73540adf0640e8a304b91643ff4afd22b1e4a9cea00cc6c"
+          }
+        }
+      ]
+    }
+  }
+}

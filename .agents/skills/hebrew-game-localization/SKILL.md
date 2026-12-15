@@ -10,6 +10,10 @@ Match the requested scope. A glossary review can end with editorial changes. A p
 
 The 2026-10-31 skill edit used OpenAI Codex with model gpt-6-astra and low reasoning effort.
 
+## Translation tools
+
+Do not use Python for localization work, including one-off commands. Use strict TypeScript on Node.js for scripts that extract, edit, validate or package translations. Port any required steps from legacy Python or JavaScript scripts to TypeScript before running them. Pin dependencies with a lockfile, document the Node version, run npm ci and npm run typecheck in the patch workspace, then regenerate and compare coverage, rendered output and package hashes.
+
 ## Start from the game's evidence
 
 Identify the build, text storage and active language slot. Keep an untouched source and inventory tables by stable entry ID. Preserve duplicate English strings under separate IDs. Look for shared key tables, scene names and speaker IDs before translating dialogue. A displayed label can hide an identity, and a phone or TV can carry several voices.
@@ -44,7 +48,7 @@ Maintain a persistent pronunciation dictionary alongside the translation, keyed 
 
 Write reviewed name corrections into the pointed translation files themselves and preserve them in the asset build path. Cover dialogue, menus, UI and manuscript text, including attached Hebrew prefixes and names split across rich-text positioning tags. Require source context when a name's Hebrew spelling is also an ordinary word. For a niqqud-only edit, preserve consonants, stable IDs, punctuation, controls and markup. Track source edits separately from rebuilt packages and renderer verification.
 
-For Jenny LeClue, use `patches-workspace/jenny-leclue/he/nikud/names.json` and `names.py`; the generated text lives in `pointed.json` and `manuscript.json`. Both `vowelize.py` and `build_assets.py` apply the overrides. Keep unresolved pronunciations recorded with the dictionary and localization provenance.
+For Jenny LeClue, use `patches-workspace/jenny-leclue/he/nikud/names.json` and `names.py`; the generated text lives in `pointed.json` and `manuscript.json`. Preserve the override handling from the legacy `vowelize.py` and `build_assets.py` scripts in Node.js. Keep unresolved pronunciations recorded with the dictionary and localization provenance.
 
 ## Match the original typography
 
@@ -66,4 +70,4 @@ Reopen the built artifact and verify stable IDs, entry coverage, untouched data 
 
 The first English-to-Hebrew draft used Argos Translate package `translate-en_he` version 1.5, run locally with CTranslate2 on CPU using INT8 computation and beam size 2. Subsequent edits to names, forms of address and dialogue are part of the reviewed catalog.
 
-In the kitor workspace, read the current character glossary and catalog in `patches-workspace/silver-pines/he/`. Use the existing `build.py` with the pristine English bundle, the logical-order catalog and a staging destination. The builder owns visual ordering. The English slot and patched fonts are part of the tested setup. Use the Unity shared dialogue keys to identify speakers, including keys with numeric suffixes. Preserve the displayed mystery labels. Treat the catalog as the edited source of truth so regenerating a machine draft cannot discard reviewed lines.
+In the kitor workspace, read the current character glossary and catalog in `patches-workspace/silver-pines/he/`. Use a Node.js port of `build.py` with the pristine English bundle, the logical-order catalog and a staging destination. The builder owns visual ordering. The English slot and patched fonts are part of the tested setup. Use the Unity shared dialogue keys to identify speakers, including keys with numeric suffixes. Preserve the displayed mystery labels. Treat the catalog as the edited source of truth so regenerating a machine draft cannot discard reviewed lines.

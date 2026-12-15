@@ -9875,6 +9875,56 @@
           "edit_target": "covers/moomin-midsummer-madness/en/889e60283031.png"
         }
       }
+    },
+    {
+      "game_id": "little-misfortune",
+      "title": "Little Misfortune",
+      "title_he": "ליטל מיספורצ׳ן",
+      "covers": {
+        "en": {
+          "file": "covers/little-misfortune/en/90e78404b594.jpg",
+          "sha256": "90e78404b59494e2fabfbf27fb2b7921f236dd3cb5f6bfecedeaee3993b52236",
+          "bytes": 154220,
+          "width": 600,
+          "height": 900,
+          "object_key": "covers/little-misfortune/en/90e78404b594.jpg",
+          "original_url": "https://assets.kitor.click/covers/little-misfortune/en/90e78404b594.jpg",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/little-misfortune/en/90e78404b594.jpg",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/little-misfortune/en/90e78404b594.jpg",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/little-misfortune/en/90e78404b594.jpg"
+          },
+          "source": {
+            "source": "Steam",
+            "source_page": "https://store.steampowered.com/app/714120/",
+            "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/714120/library_600x900_2x.jpg"
+          },
+          "method": "Steam library artwork"
+        },
+        "he": {
+          "file": "covers/little-misfortune/he/b62bbf382d14.png",
+          "sha256": "b62bbf382d14b6e90209ee711531f75f9f90dc70c116ce548944d98f8c967f01",
+          "bytes": 1925779,
+          "width": 1024,
+          "height": 1536,
+          "object_key": "covers/little-misfortune/he/b62bbf382d14.png",
+          "original_url": "https://assets.kitor.click/covers/little-misfortune/he/b62bbf382d14.png",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/little-misfortune/he/b62bbf382d14.png",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/little-misfortune/he/b62bbf382d14.png",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/little-misfortune/he/b62bbf382d14.png"
+          },
+          "source": {
+            "source": "Steam",
+            "source_page": "https://store.steampowered.com/app/714120/",
+            "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/714120/library_600x900_2x.jpg"
+          },
+          "method": "ImageGen localization",
+          "prompt": "Localize only the lettering on this 2:3 portrait. The white logo should say exactly “ליטל מיספורצ׳ן” in two lines of clear white Israeli block lettering. Top line ליטל. Bigger bottom line מיספורצ׳ן. Check the exact spelling carefully: single yod between mem and samekh. Leave all original art intact. No English lettering.",
+          "text": "ליטל מיספורצ׳ן",
+          "review": "Generated adaptation, title reviewed. Illustration varies from the original."
+        }
+      }
     }
   ],
   "updated_on": "2026-10-25"

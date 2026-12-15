@@ -1,5 +1,6 @@
 {
   "studios": {
+    "killmonday": { "name": "Killmonday Games AB" },
     "joshua-nuernberger": { "name": "Joshua Nuernberger" },
     "astronauts": {
       "name": "The Astronauts",
@@ -119,6 +120,11 @@
     }
   },
   "games": {
+    "little-misfortune": {
+      "originalDevelopers": ["killmonday"],
+      "publishers": ["Killmonday Games AB"],
+      "source": "https://store.steampowered.com/app/714120/"
+    },
     "gemini-rue": {
       "originalDevelopers": ["joshua-nuernberger"],
       "publishers": ["Wadjet Eye Games"],

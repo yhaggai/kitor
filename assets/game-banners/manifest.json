@@ -800,6 +800,47 @@
           "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/80310/header.jpg"
         }
       ]
+    },
+    {
+      "game_id": "little-misfortune",
+      "title": "Little Misfortune",
+      "hebrew_title": "ליטל מיספורצ׳ן",
+      "canonical_artwork_id": "little-misfortune",
+      "english": {
+        "sha256": "eedd6235de6d6db5baf9a24a9a78da0127106213ffc6985865c407c2db19ee56",
+        "bytes": 330287,
+        "width": 1920,
+        "height": 620,
+        "object_key": "banners/little-misfortune/en/eedd6235de6d.jpg",
+        "local_file": "little-misfortune/en.jpg",
+        "url": "https://assets.kitor.click/banners/little-misfortune/en/eedd6235de6d.jpg",
+        "sources": [
+          {
+            "source": "Steam",
+            "source_page": "https://store.steampowered.com/app/714120/",
+            "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/714120/library_hero.jpg"
+          }
+        ],
+        "method": "Steam library artwork"
+      },
+      "sha256": "9e82d05872fe6266ecafd61d8cf2a2bfaa15f92aff3b9192975c6fca3de78f1d",
+      "bytes": 2208354,
+      "width": 2206,
+      "height": 713,
+      "object_key": "banners/little-misfortune/he/9e82d05872fe.png",
+      "local_file": "little-misfortune/he.png",
+      "url": "https://assets.kitor.click/banners/little-misfortune/he/9e82d05872fe.png",
+      "sources": [
+        {
+          "source": "Steam",
+          "source_page": "https://store.steampowered.com/app/714120/",
+          "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/714120/library_hero.jpg"
+        }
+      ],
+      "method": "ImageGen localization",
+      "prompt": "Edit this exact ultra-wide 3.1:1 Steam library hero as a Hebrew Kitor game banner. Preserve all art, framing, faces, girl, fox, and colors. In the clear golden sky immediately to right of girl above horizon add original-style white lettering with a black offset shadow, small handlettered ליטל above heavier condensed מיספורצ׳ן . The exact title is ליטל מיספורצ׳ן with geresh just before the final nun. No extra wording. Keep face and fox unobscured.",
+      "text": "ליטל מיספורצ׳ן",
+      "review": "Generated adaptation, title reviewed. Illustration varies from the original."
     }
   ]
 }

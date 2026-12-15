@@ -1807,11 +1807,53 @@
       "GeminiRue.app/Contents/Resources/speech.vox",
       "GeminiRue.app/Contents/Resources/audio.vox"
     ],
-    "executable_paths": [
-      "GeminiRue.app/Contents/MacOS/AGS"
+    "executable_paths": ["GeminiRue.app/Contents/MacOS/AGS"],
+    "copy_paths": ["GeminiRue.app"]
+  },
+  {
+    "app_id": 714120,
+    "depot_id": 714121,
+    "title": "Little Misfortune",
+    "importer": "layout",
+    "cache_key": "714120-714121",
+    "games": [
+      {
+        "id": "little-misfortune",
+        "title": "Little Misfortune",
+        "folder": "",
+        "files": []
+      }
     ],
-    "copy_paths": [
-      "GeminiRue.app"
-    ]
+    "platform": "windows",
+    "required_files": [
+      "Little Misfortune.exe",
+      "Little Misfortune_Data/resources.assets",
+      "Little Misfortune_Data/Managed/Assembly-CSharp.dll",
+      "Little Misfortune_Data/Managed/Unity.TextMeshPro.dll"
+    ],
+    "copy_depot": true
+  },
+  {
+    "app_id": 714120,
+    "depot_id": 714123,
+    "title": "Little Misfortune",
+    "importer": "layout",
+    "cache_key": "714120-714123",
+    "games": [
+      {
+        "id": "little-misfortune",
+        "title": "Little Misfortune",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Little Misfortune.app/Contents/MacOS/Little Misfortune",
+      "Little Misfortune.app/Contents/Resources/Data/resources.assets",
+      "Little Misfortune.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+      "Little Misfortune.app/Contents/Resources/Data/Managed/Unity.TextMeshPro.dll"
+    ],
+    "executable_paths": ["Little Misfortune.app/Contents/MacOS/Little Misfortune"],
+    "copy_paths": ["Little Misfortune.app"]
   }
 ]

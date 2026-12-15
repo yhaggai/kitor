@@ -1,4 +1,11 @@
 {
+  "little-misfortune": {
+    "description": "הרפתקה סיפורית מאת Killmonday Games. ילדה בת שמונה בשם מיספורצ׳ן יוצאת ליער בחברת מר קול בחיפוש אחר אושר נצחי לאמה. הבחירות שלה משפיעות על הסיפור.",
+    "metadataSource": "patches-metadata/178_little_misfortune.json",
+    "originalReleaseDate": "2019-09-18",
+    "sourceUrl": "https://store.steampowered.com/app/714120/",
+    "communityTranslation": false
+  },
   "sq1sci": {
     "description": "אנו לוקחים אתכם שוב למסע בזמן אל אותו יום גורלי שדומה במפתיע לקודמיו. רוג'ר, שרת ספינת החלל, שוב נרדם בארון השירות, נותן לאבק הקוסמי להיסחף באקראיות בריק החלל. אולם הפעם משהו בכל זאת שונה, רחשים מבוהלים נשמעים מעבר לדלת, וצפירות אזעקה מחרישות את חלל האוויר. רוג'ר מתעורר בבהלה ויוצא מהארון כשהוא משפשף את עיניו לבדוק את המתרחש. את מה שהוא מגלה שם הוא לא ישכח לעולם ועד, וגם אנחנו לא.",
     "metadataSource": "patches-metadata/017_space_quest_the_sarien_encounter_vga.json",
