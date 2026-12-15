@@ -14,6 +14,10 @@ The 2026-10-31 skill edit used OpenAI Codex with model gpt-6-astra and low reaso
 
 Identify the build, text storage and active language slot. Keep an untouched source and inventory tables by stable entry ID. Preserve duplicate English strings under separate IDs. Look for shared key tables, scene names and speaker IDs before translating dialogue. A displayed label can hide an identity, and a phone or TV can carry several voices.
 
+## Make Hebrew selectable
+
+Expose Hebrew by name in the game's language picker whenever possible. Prefer a dedicated Hebrew entry and keep the original languages available. If the game has a fixed list, identify the actual language slots from the shipped data, preserve a working English option, and document any slot that Hebrew replaces. Check whether subtitle, interface and speech selectors share labels. Keep the scope clear so a subtitle patch does not imply Hebrew voice acting. Verify the visible label, selection persistence after restart, Hebrew dialogue and switching back to English in-game.
+
 ## Check built-in RTL support first
 
 Before adding manual text reversal, visual-order conversion, or custom reveal logic, inspect the game's existing RTL support. Look for shipped Arabic or Hebrew language settings, font-set direction flags, RTL libraries, localized layouts, and the dialogue renderer's reveal path. Prefer reusing the native path with Hebrew fonts and logical-order text when it works.

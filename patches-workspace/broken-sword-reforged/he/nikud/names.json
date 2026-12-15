@@ -1,0 +1,6 @@
+[
+  {"en":"Paris","he":"פריז","pointed":"פָּרִיז","source":65536,"basis":"Hebrew usage"},
+  {"en":"Nicole","he":"ניקול","pointed":"נִיקוֹל","source":65542,"basis":"spelling, pending audio","aliases":["Nico"],"gender":"female","pronouns":"she/her"},
+  {"en":"Nobel","he":"נובל","pointed":"נוֹבֵּל","source":65544,"basis":"Hebrew usage"},
+  {"en":"Salah al-Din","he":"צאלח א-דין","pointed":"צָאלַח אֶ-דִּין","source":65547,"basis":"inferred, pending audio"}
+]
