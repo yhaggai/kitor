@@ -1,85 +1,6 @@
 {
   "games": [
     {
-      "scummvm_id": "open-roads",
-      "added_on": "2026-12-16",
-      "tags": ["indie", "story"],
-      "translation_beta": true,
-      "steam_app_id": 1497360,
-      "title": "Open Roads",
-      "platforms": {
-        "windows": true,
-        "osx": false,
-        "linux": false
-      },
-      "detection_patterns": {
-        "unique_files": [],
-        "file_patterns": []
-      },
-      "discover_without_patch": true,
-      "patches": [],
-      "behavior": {
-        "launch": {
-          "original": {
-            "commands": {
-              "windows": {
-                "program": "OpenRoads.exe",
-                "env": {
-                  "SteamAppId": "1497360",
-                  "SteamGameId": "1497360"
-                }
-              }
-            }
-          },
-          "patched": {
-            "commands": {
-              "windows": {
-                "program": "OpenRoads.exe",
-                "env": {
-                  "SteamAppId": "1497360",
-                  "SteamGameId": "1497360"
-                }
-              }
-            }
-          }
-        },
-        "detection": {
-          "mode": "layouts",
-          "layouts": [
-            {
-              "root": ".",
-              "required_files": [
-                "OpenRoads.exe",
-                "UnityPlayer.dll",
-                "OpenRoads_Data/resources.assets",
-                "OpenRoads_Data/Managed/Unity.TextMeshPro.dll"
-              ],
-              "file_checks": [
-                {
-                  "kind": "digest",
-                  "path": "OpenRoads_Data/resources.assets",
-                  "algorithm": "sha256",
-                  "values": [
-                    "50c10924199f239e95ba67ad47061706b909c2825985df0247b7535408843def",
-                    "4c76caf88ed09d80c53ab37e85fd1cf30e84e67049696ef1043e76c8b2b5f6d4"
-                  ]
-                },
-                {
-                  "kind": "digest",
-                  "path": "OpenRoads_Data/Managed/Unity.TextMeshPro.dll",
-                  "algorithm": "sha256",
-                  "values": [
-                    "5302437ea6a4e5a5af1898a8c4fc6c622ac151becd546c5d715e54eabacec886",
-                    "adf7cb3edb7df31894ff3183f7ce3c4369bb895fffc20552fbc769364203f11c"
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
       "scummvm_id": "undertale",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1456487183?price=undefined%2031.00",
@@ -4003,6 +3924,85 @@
               ],
               "ancestor": 2,
               "selected_name": "Resources"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scummvm_id": "open-roads",
+      "added_on": "2026-12-16",
+      "tags": ["indie", "story"],
+      "translation_beta": true,
+      "steam_app_id": 1497360,
+      "title": "Open Roads",
+      "platforms": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [],
+        "file_patterns": []
+      },
+      "discover_without_patch": true,
+      "patches": [],
+      "behavior": {
+        "launch": {
+          "original": {
+            "commands": {
+              "windows": {
+                "program": "OpenRoads.exe",
+                "env": {
+                  "SteamAppId": "1497360",
+                  "SteamGameId": "1497360"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "OpenRoads.exe",
+                "env": {
+                  "SteamAppId": "1497360",
+                  "SteamGameId": "1497360"
+                }
+              }
+            }
+          }
+        },
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "required_files": [
+                "OpenRoads.exe",
+                "UnityPlayer.dll",
+                "OpenRoads_Data/resources.assets",
+                "OpenRoads_Data/Managed/Unity.TextMeshPro.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "OpenRoads_Data/resources.assets",
+                  "algorithm": "sha256",
+                  "values": [
+                    "50c10924199f239e95ba67ad47061706b909c2825985df0247b7535408843def",
+                    "4c76caf88ed09d80c53ab37e85fd1cf30e84e67049696ef1043e76c8b2b5f6d4"
+                  ]
+                },
+                {
+                  "kind": "digest",
+                  "path": "OpenRoads_Data/Managed/Unity.TextMeshPro.dll",
+                  "algorithm": "sha256",
+                  "values": [
+                    "5302437ea6a4e5a5af1898a8c4fc6c622ac151becd546c5d715e54eabacec886",
+                    "adf7cb3edb7df31894ff3183f7ce3c4369bb895fffc20552fbc769364203f11c"
+                  ]
+                }
+              ]
             }
           ]
         }
