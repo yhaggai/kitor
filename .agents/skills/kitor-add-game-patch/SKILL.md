@@ -15,6 +15,13 @@ Use `idx`, `name_he`, `name_en`, `description`, `patch_link`, `patch_links`, `ot
 
 Choose a stable game ID matching existing registry/runtime conventions; check for duplicates, alternate editions, collections, and shared store app IDs. A remaster, Director's Cut, anniversary edition, or collection is not automatically compatible with the catalog patch.
 
+For a community patch like The Shivah (catalog 97), verify the game page
+credits הרפתקאה בעברית and links to the original Facebook post. In
+`kitor/src/data/game-descriptions.he.json`, set `communityTranslation` for
+that group's work and use the catalog's `facebook_post` for `sourceUrl`.
+Preserve the post ID when converting a group link to a direct post URL.
+Check the registry author and website credit against the same source.
+
 ## Import the patch locally
 
 Download the actual upstream patch into `patches-workspace/<game-id>/he/`, following the existing source/payload layout. Validate that the response is the expected archive or installer rather than an HTML sign-in/error page. Record URL, download date, filename, byte size, SHA-256, version, credits, redistribution terms, and supported editions in `provenance.json`; retain license/credit files. Inspect/extract upstream installers before executing them and identify all file effects.

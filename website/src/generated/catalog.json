@@ -1092,5 +1092,34 @@
     "sourceUrl": "https://store.steampowered.com/app/4463520/",
     "translationCredit": "Kitor",
     "steamAppId": 4463520
+  },
+  {
+    "id": "shivah",
+    "tags": [
+      "indie",
+      "detective",
+      "thriller"
+    ],
+    "added_on": "2026-12-15",
+    "title": "The Shivah",
+    "title_he": "השבעה",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-shivah/en/136f2c23180e.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-shivah/he/a7605288a35f.png"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "גופתו של ג'ק לאודר בן הקהילה היהודית במנהטן נמצאה מוטלת ברחובות העיר. החשד נופל על רבו לשעבר הרב ראסל סטון. המניע: סכום כסף לא מבוטל שהוריש לו ג'ק בצוואתו. הרב ראסל שגם ככה בית הכנסת שלו אינו סובל מעודף מתפללים, יוצא למסע לטיהור שמו ומציאת הרוצח האמיתי.",
+    "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1600278030576287/",
+    "translationCredit": "הרפתקאה בעברית (AdventureBrew)",
+    "steamAppId": 252370
   }
 ]

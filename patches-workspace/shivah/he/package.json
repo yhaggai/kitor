@@ -1,0 +1,16 @@
+{
+  "name": "shivah-he",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "typecheck": "tsc --strict --noEmit --allowImportingTsExtensions --module nodenext --target es2022 --types node package.ts"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.80",
+    "@types/node": "22.15.30",
+    "typescript": "5.8.3"
+  }
+}
