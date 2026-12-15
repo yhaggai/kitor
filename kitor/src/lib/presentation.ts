@@ -1,6 +1,7 @@
 import type { Platforms } from "@kitor/registry";
 import type { GameSummary } from "@kitor/ui";
 import banners from "@/data/game-banners.json";
+import captures from "@/data/game-captures.json";
 import galleries from "@/data/game-galleries.json";
 import { gameCredits } from "@/lib/gameCredits";
 import { gameDescription, gameReleaseDate } from "@/lib/gameDescriptions";
@@ -28,12 +29,14 @@ function coverLanguage(id: string, installed: boolean) {
   return (id === "gemini-rue" || id === "shivah") && !installed ? "en" : "he";
 }
 
+const screenshotsByGame: Record<string, GameSummary["screenshots"]> = { ...galleries, ...captures };
+
 function artwork(
   id: string,
   cover?: string
 ): Pick<GameSummary, "cover" | "covers" | "banner" | "screenshots"> {
   return {
-    screenshots: (galleries as Record<string, GameSummary["screenshots"]>)[id],
+    screenshots: screenshotsByGame[id],
     banner: (banners as Record<string, GameSummary["banner"]>)[id],
     cover: getCoverSrc(cover) ?? undefined,
     covers: getCatalogCovers(id),
