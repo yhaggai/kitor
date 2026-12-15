@@ -1,5 +1,6 @@
 {
   "studios": {
+    "wadjet-eye": { "name": "Wadjet Eye Games" },
     "joshua-nuernberger": { "name": "Joshua Nuernberger" },
     "astronauts": {
       "name": "The Astronauts",
@@ -119,6 +120,11 @@
     }
   },
   "games": {
+    "shivah": {
+      "originalDevelopers": ["wadjet-eye"],
+      "publishers": ["Wadjet Eye Games"],
+      "source": "https://store.steampowered.com/app/252370/"
+    },
     "gemini-rue": {
       "originalDevelopers": ["joshua-nuernberger"],
       "publishers": ["Wadjet Eye Games"],

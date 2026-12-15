@@ -2,23 +2,30 @@
   "catalog_index": 97,
   "title": "The Shivah",
   "owned_stores": ["steam"],
-  "status": "blocked",
+  "status": "candidate",
   "source_urls": [
-    "https://drive.google.com/file/d/1QeKpJOTf35GzuraQNaT--SF_JZc_IpCz/view?usp=sharing"
+    "https://drive.google.com/file/d/1QeKpJOTf35GzuraQNaT--SF_JZc_IpCz/view?usp=sharing",
+    "https://www.facebook.com/groups/200491360554968?multi_permalinks=1600278030576287"
   ],
-  "catalog_source": "Downloads/json/all_games.json entry 97",
+  "catalog_source": "patches-metadata/097_the_shivah.json",
   "retrieved_at": "2026-10-25",
-  "install_method": null,
-  "uninstall_method": null,
+  "install_method": "Steam archive reconstruction and selective file installation",
+  "uninstall_method": "Kitor journal restoration",
+  "localization": {
+    "model": "GPT-6",
+    "entries": ["room16:482", "room16:483"],
+    "source": "opening.ts"
+  },
   "validation": {
     "windows_gameplay": "not_run",
-    "macos_gameplay": "not_run",
-    "built_platform_archives": [],
-    "zip_integrity": "not_applicable"
+    "macos_gameplay": "Apple M1 Pro, staged Steam build 25476221, Hebrew menu and opening narration. Both opening quote sprites displayed in Hebrew.",
+    "built_platform_archives": ["windows", "osx", "universal"],
+    "zip_integrity": "passed",
+    "selective_roundtrip": "Windows and macOS Steam data on macOS, passed",
+    "save_load": "not_run"
   },
   "blockers": [
-    "Catalog explicitly requires GOG edition; only Steam edition is owned. Do not apply this patch to Steam.",
-    "No compatible Windows/macOS package enabled."
+    "Native Windows gameplay, managed download flow, save/load and publication pending."
   ],
   "release_ready": false,
   "source_artifacts": [
@@ -28,5 +35,5 @@
       "sha256": "82e8f88ec2f8aaf598eda8b638d6c8ffc30f0205ddbb366f1e36efff60ed5074"
     }
   ],
-  "target_architectures": "Architecture-independent game data; requires a host-native Kitor and appropriate game/ScummVM runtime."
+  "target_architectures": "Data-only recipes for the Steam AGS runtimes. macOS Apple Silicon tested."
 }

@@ -106,3 +106,18 @@ test("Gemini Rue switches cover with the installed Hebrew patch", () => {
     expect(summary.description).toContain("עזריאל");
   }
 });
+
+test("The Shivah uses the existing catalog covers and Hebrew synopsis", () => {
+  for (const installed of [false, true]) {
+    const summary = gameSummary({
+      ...game,
+      scummvm_id: "shivah",
+      title: "The Shivah",
+      is_patched: installed,
+    });
+    const language = installed ? "he" : "en";
+    expect(summary.coverLanguage).toBe(language);
+    expect(summary.covers?.[language].src).toContain(`/the-shivah/${language}/`);
+    expect(summary.description).toContain("ראסל סטון");
+  }
+});
