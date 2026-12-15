@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_revision": 8,
+  "catalog_revision": 9,
   "patches": [
     {
       "scummvm_id": "disco-elysium",
@@ -62,6 +62,22 @@
       "author": "Kitor demo",
       "description": "Local demonstration for the macOS Owlboy edition. Opening dialogue line 0010 now adds “העדכון הצליח!” (“The update worked!”). Existing Hebrew and niqqud content is preserved. Windows is not supported by this demo.",
       "platforms": [
+        "osx"
+      ]
+    },
+    {
+      "scummvm_id": "shivah",
+      "language": "he",
+      "version": "1.0.0-steam-kitor2",
+      "release_revision": 1,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-shivah-he-v1.0.0-steam-kitor2/shivah-he-1.0.0-steam-kitor2.zip",
+      "filename": "shivah-he-1.0.0-steam-kitor2.zip",
+      "checksum": "232f8779da90e49facc9b33b7fbfb6ccc7df39b211c7feca31d65dde46ea44c5",
+      "file_size": 711929,
+      "author": "הרפתקאה בעברית (AdventureBrew)",
+      "description": "השבעה — תרגום קהילת הרפתקה בעברית לגרסת Steam מספר 25476221. בין המתרגמים ניב באר, גל שמש וצביקה הרמתי. ההתקנה דורשת את קובצי המשחק וההגדרות המקוריים. החבילה אינה מיועדת לגרסת GOG.\n\nהתפריט וכתוביות הפתיחה נבדקו ב־macOS. גם בדיחת הפתיחה מופיעה כעת בעברית. המשחק עצמו טרם נבדק ב־Windows.",
+      "platforms": [
+        "windows",
         "osx"
       ]
     },
