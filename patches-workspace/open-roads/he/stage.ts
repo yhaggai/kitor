@@ -30,6 +30,7 @@ const refs = [
   "UnityEngine.TextCoreFontEngineModule",
   "UnityEngine.TextCoreTextEngineModule",
   "UnityEngine.UI",
+  "UnityEngine.UIModule",
   tmp,
 ];
 function dotnet(...args: string[]) {

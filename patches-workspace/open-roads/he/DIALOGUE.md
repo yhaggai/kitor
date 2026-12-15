@@ -166,7 +166,18 @@ test build also displayed F8t7P and lORXS through a live TMP menu label.
 The emphasized word slanted and the punctuation and final kaf read correctly.
 For that probe stage with --test, then place dialogue-probe.txt beside the
 disposable executable. Use the visual field from the staged report, first
-OPT_Quit and then one sample per line. The probe exits automatically.
-The normal package excludes this code. The probe does not exercise actual
-subtitle wrapping, progressive reveal, or controller hints. Long automatic
-wraps may show lines in reverse order. Check those before public release.
+OPT_Start and then one sample per line. Use DialogueText as the first
+line to inspect the subtitle component's mesh while its canvas is hidden.
+The probe narrows the label and exits automatically. Its code is excluded
+from the normal package.
+
+## Automatic line breaks
+
+The font hook moves visible glyph quads between TMP baselines within each
+Hebrew paragraph after layout. Manual breaks keep their original order.
+A 1280×720 Start label probe showed F8t7P over two lines with ABC 123,
+italic emphasis and the question mark intact. The DialogueText probe
+confirmed the mesh order over two to four lines and a separate line after
+an explicit break. These were controlled renderer checks. Story playback,
+progressive reveal and controller hints still need gameplay review.
+Multi-page labels are left alone.

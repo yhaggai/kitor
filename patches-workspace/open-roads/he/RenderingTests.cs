@@ -25,15 +25,24 @@ public sealed class RenderingTests : MonoBehaviour
             if (i >= 20 && i < 20 + (lines.Length - 1) * 3)
             {
                 if (labels == null || labels.Length == 0)
-                    labels = FindObjectsOfType<TMP_Text>().Where(t => t.text == lines[0] && t.isActiveAndEnabled).ToArray();
+                    labels = FindObjectsOfType<TMP_Text>().Where(t => (t.name == lines[0] || t.text == lines[0]) && t.isActiveAndEnabled).ToArray();
                 foreach (var label in labels)
                 {
                     label.text = lines[1 + (i - 20) / 3];
-                    label.textWrappingMode = TextWrappingModes.NoWrap;
+                    label.textWrappingMode = TextWrappingModes.Normal;
+                    label.maxVisibleCharacters = int.MaxValue;
+                    label.alpha = 1;
+                    label.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, label.fontSize * 13);
+                    label.canvasRenderer.SetAlpha(1);
                     label.overflowMode = TextOverflowModes.Overflow;
                     label.alignment = TextAlignmentOptions.Center;
                     label.ForceMeshUpdate();
-                    Debug.Log("[Dialogue probe] " + label.text);
+                    Debug.Log("[Dialogue probe] " + label.name + " lines=" + label.textInfo.lineCount + " " + label.text);
+                    foreach (var c in label.textInfo.characterInfo.Take(label.textInfo.characterCount).Where(c => c.isVisible).GroupBy(c => c.lineNumber))
+                    {
+                        var g = c.First();
+                        Debug.Log("[Line] " + c.Key + " y=" + label.textInfo.meshInfo[g.materialReferenceIndex].vertices[g.vertexIndex].y + " " + new string(c.Select(t => t.character).ToArray()));
+                    }
                 }
                 ScreenCapture.CaptureScreenshot(Application.dataPath + "/../sample-" + i + ".png");
             }

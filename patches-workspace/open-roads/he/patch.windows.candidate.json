@@ -25,12 +25,12 @@
           "path": "OpenRoads_Data/Managed/Unity.TextMeshPro.dll",
           "operation": "modify",
           "original_sha256": "5302437ea6a4e5a5af1898a8c4fc6c622ac151becd546c5d715e54eabacec886",
-          "installed_sha256": "adf7cb3edb7df31894ff3183f7ce3c4369bb895fffc20552fbc769364203f11c",
+          "installed_sha256": "11446639b6d4e303134fe267a361e6a75b16b2eb39ca8c78690def7ac5384402",
           "source": {
             "kind": "xdelta",
             "path": "payload/Unity.TextMeshPro.dll.xdelta",
             "input": "OpenRoads_Data/Managed/Unity.TextMeshPro.dll",
-            "sha256": "bd5bf8e7100c535632d2f3d45a6c3841794aae2fa88b5b719cff33b9aed62e68",
+            "sha256": "e6ea350213cd917640c085cf67ce2845bb9b0d234e04192dfd2537722bceb817",
             "windows_tool": "payload/xdelta3.exe",
             "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
           }
@@ -38,11 +38,11 @@
         {
           "path": "OpenRoads_Data/Managed/OpenRoadsHebrew.dll",
           "operation": "create",
-          "installed_sha256": "565f882b039ab2fef323d858110de13b6cd520f213f62d6a37ca7a30da2e9eb0",
+          "installed_sha256": "933e3663e1ad7686a06944a68bea53950c50eb265b7f669d4efd1eab4c6f3e90",
           "source": {
             "kind": "copy",
             "path": "payload/OpenRoadsHebrew.dll",
-            "sha256": "565f882b039ab2fef323d858110de13b6cd520f213f62d6a37ca7a30da2e9eb0"
+            "sha256": "933e3663e1ad7686a06944a68bea53950c50eb265b7f669d4efd1eab4c6f3e90"
           }
         },
         {

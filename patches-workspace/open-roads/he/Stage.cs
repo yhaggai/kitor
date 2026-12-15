@@ -10,10 +10,12 @@ var register = hook.GetType("OpenRoadsHebrew").Methods.Single(m => m.Name == "Re
 MethodDefinition Parse(ModuleDefinition module) =>
     module.GetType("TMPro.TMP_Text").Methods.Single(m => m.Name == "ParseInputText");
 var body = Parse(tmp).Body;
-body.GetILProcessor().InsertBefore(body.Instructions.First(),
+var start = body.Instructions.First();
+body.GetILProcessor().InsertBefore(start, Instruction.Create(OpCodes.Ldarg_0));
+body.GetILProcessor().InsertBefore(start,
     Instruction.Create(OpCodes.Call, tmp.ImportReference(register)));
 tmp.Write(args[2]);
 using var check = ModuleDefinition.ReadModule(args[2], options);
-var first = Parse(check).Body.Instructions.First();
+var first = Parse(check).Body.Instructions.First().Next;
 if (first.OpCode != OpCodes.Call || ((MethodReference)first.Operand).FullName != register.FullName)
     throw new InvalidDataException("Failed to verify Hebrew registration");
