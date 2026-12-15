@@ -228,6 +228,12 @@
     "sourceUrl": "https://store.steampowered.com/app/632470/",
     "communityTranslation": false
   },
+  "shivah": {
+    "description": "גופתו של ג'ק לאודר בן הקהילה היהודית במנהטן נמצאה מוטלת ברחובות העיר. החשד נופל על רבו לשעבר הרב ראסל סטון. המניע: סכום כסף לא מבוטל שהוריש לו ג'ק בצוואתו. הרב ראסל שגם ככה בית הכנסת שלו אינו סובל מעודף מתפללים, יוצא למסע לטיהור שמו ומציאת הרוצח האמיתי.",
+    "metadataSource": "patches-metadata/097_the_shivah.json",
+    "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1600278030576287/",
+    "communityTranslation": true
+  },
   "gemini-rue": {
     "description": "עזריאל אודין, מתנקש לשעבר, נקלע לכוכב הלכת שטוף הגשם ברקוס בחיפוש אחר אדם מסתורי. במקביל, בקצה אחר של הגלקסיה, אדם בשם דלתא-שש מתעורר במוסד סגור ללא כל זיכרון, ונאלץ להימלט בטרם יאבד סופית את זהותו ואת חייו. איכשהו דרכיהם של השניים מצטלבות וביחד הם משנסים מותניים ומנסים לשנות את גורלה של הגלקסיה כולה.",
     "metadataSource": "patches-metadata/164_gemini_rue.json",
