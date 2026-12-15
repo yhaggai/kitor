@@ -120,6 +120,15 @@
     }
   },
   "games": {
+    "broken-sword-reforged": {
+      "originalDevelopers": [
+        "revolution"
+      ],
+      "publishers": [
+        "Revolution Software Ltd"
+      ],
+      "source": "https://store.steampowered.com/app/2544110/"
+    },
     "shivah": {
       "originalDevelopers": ["wadjet-eye"],
       "publishers": ["Wadjet Eye Games"],

@@ -47,7 +47,16 @@ const pointed = process.env.NIKUD === '1'
 const output = pointed ? 'build/nikud' : 'build/menu'
 mkdirSync(output,{recursive:true})
 if(pointed) loadPointed(translations)
-const ui = ['ui.txt','nikud/settings.txt','nikud/tutorial.txt','nikud/prompts.txt'].map(file=>readFileSync(file,'utf8').trim()).join('\n').split(/\r?\n/)
+const additions:Record<string,string> = JSON.parse(readFileSync('nikud/additions.json','utf8'))
+for(const [id,text] of Object.entries(additions)) add(Number(id),pointed?text:stripMarks(text))
+for (const file of ['nikud/hints.txt','nikud/story.txt']) for (const line of readFileSync(file,'utf8').trim().split(/\r?\n/)) {
+  const match = /^(1004[01]\d{3}) (.+)$/.exec(line)
+  assert(match,line)
+  const text = match[2].replace(/\[([^\[\]]+)\]/g,'<keyword>$1</keyword>')
+  assert(!/[\[\]]/.test(text) && /\p{M}/u.test(text),line)
+  add(Number(match[1]),pointed?text:stripMarks(text))
+}
+const ui = ['ui.txt','nikud/settings.txt','nikud/tutorial.txt','nikud/prompts.txt','nikud/objects.txt'].map(file=>readFileSync(file,'utf8').trim()).join('\n').split(/\r?\n/)
 for(let p=16;p<header.length;p+=16) {
   const key = header.readUInt32LE(p)
   let bytes:Buffer = packed(source,p)
@@ -63,7 +72,17 @@ for(let p=16;p<header.length;p+=16) {
       })
     }
     const clusters=pointed?makeFont([...translations.values(),...lines.map(l=>l.text)],output):new Map<string,string>()
-    const visual = new Map(Array.from(translations,([id,text])=>[id,formatSubtitle(text,id<10000000?44:id>=10032068&&id<=10032077?Infinity:id>=10032000&&id<10033000?36:Infinity,clusters)]))
+    const preserved = lines.filter(line=>!translations.has(line.id))
+    assert.deepEqual(preserved.map(line=>line.id),[2949121,10000254,10000255,10000256,10000257,10000258,10031047])
+    const visual = new Map<number,string>()
+    for(const [id,text] of translations) {
+      const section=Math.floor(id/1000)
+      let limit=Infinity
+      if(id<10000000 || section===10060) limit=44
+      if(section===10032 && (id<10032068 || id>10032077)) limit=36
+      if(section===10040 || section===10041) limit=52
+      visual.set(id,formatSubtitle(text,limit,clusters))
+    }
     assert.equal(lines.filter(line=>visual.has(line.id)).length,translations.size)
     const index = Buffer.from(table.subarray(0,12+8*lines.length))
     let offset = index.length
@@ -72,6 +91,7 @@ for(let p=16;p<header.length;p+=16) {
       const display=visual.get(id)??text
       const tokens=(s:string)=>s.match(/%[a-zA-Z]|<[^>]+>/g)?.sort()??[]
       assert.deepEqual(tokens(display),tokens(text),String(id))
+      if(id>=10040000) assert.deepEqual(display.match(/\d+/g)?.sort(),text.match(/\d+/g)?.sort(),String(id))
       if(visual.has(id)) assert(!/\p{M}/u.test(display),String(id))
       const str = Buffer.from(display+'\0')
       offset += str.length

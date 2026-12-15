@@ -1,0 +1,20 @@
+{
+  "game": "broken-sword-reforged",
+  "steam": {"app": 2544110, "platform": "osx", "build": 24431818, "depot": 2544112, "manifest": "2032767318344567236"},
+  "source": {
+    "metadata": "patches-metadata/024_broken_sword_the_shadow_of_the_templars.json",
+    "edition": "Original Broken Sword, ScummVM",
+    "credit": "הרפתקה בעברית",
+    "post": "https://www.facebook.com/groups/200491360554968/posts/893408704596560/",
+    "url": "https://github.com/adventurebrew/HebrewAdventure/releases/download/sword1_v2/bs1-hebrew-installer.exe",
+    "bytes": 13291777,
+    "sha256": "9eca11e0f2f850906b5cc30ff925c88f7fec670f017b022b1224395e75231468",
+    "redistribution": "Unverified. Extract locally. No installer, source catalogs or game archives included."
+  },
+  "artwork": {
+    "verified": "2026-12-16",
+    "source": "https://store.steampowered.com/app/2544110/",
+    "originalCover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2544110/6092d0e42b97fc96109c19bcce88c29b19381088/library_600x900.jpg",
+    "textFreeBanner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2544110/f52b49bc93e30927c9c83a8f3414208cb5144dcb/library_hero.jpg"
+  }
+}

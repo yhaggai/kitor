@@ -1,6 +1,72 @@
 {
   "games": [
     {
+      "scummvm_id": "broken-sword-reforged",
+      "added_on": "2026-12-16",
+      "steam_app_id": 2544110,
+      "title": "Broken Sword - Shadow of the Templars: Reforged",
+      "title_he": "חרב שבורה: צל אבירי המקדש — Reforged",
+      "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2544110/6092d0e42b97fc96109c19bcce88c29b19381088/library_600x900.jpg",
+      "platforms": {
+        "windows": false,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [],
+        "file_patterns": []
+      },
+      "purchase_guide": null,
+      "patches": [],
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": "BS1R.app",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/BS1R",
+                "Contents/Resources/common.vt7a",
+                "Contents/Resources/text.vt7a",
+                "Contents/Resources/graphics_2x.vt7a"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Contents/Info.plist",
+                  "algorithm": "sha256",
+                  "values": [
+                    "084c1369f6f8c7155031bf69aae1b71edf8294d0de64535681824d020121f34c"
+                  ]
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/BS1R",
+                "Contents/Resources/common.vt7a",
+                "Contents/Resources/text.vt7a",
+                "Contents/Resources/graphics_2x.vt7a"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Contents/Info.plist",
+                  "algorithm": "sha256",
+                  "values": [
+                    "084c1369f6f8c7155031bf69aae1b71edf8294d0de64535681824d020121f34c"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
       "scummvm_id": "undertale",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1456487183?price=undefined%2031.00",

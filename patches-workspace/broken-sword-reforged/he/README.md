@@ -14,7 +14,7 @@ Reforged macOS Steam build 24431818 uses text.vt7a. The first four rows of class
 
 With Steam running on macOS, use launch.command for plain Hebrew or launch-nikud.command for the partially pointed edition. Choose עברית for both interface and subtitles. Voice acting is unchanged. Launching the original Steam installation restores the stock game.
 
-The launchers reuse menu-4 and nikud-4 under ~/Library/Caches/kitor-bs1r respectively. When changing assets, bump the corresponding path in stage.ts and the launcher together to avoid reusing stale files.
+The launchers reuse menu-5 and nikud-5 under ~/Library/Caches/kitor-bs1r respectively. When changing assets, bump the corresponding path in stage.ts and the launcher together to avoid reusing stale files.
 
 Use Node 24.10.0 and run npm ci, npm run typecheck, npm run build and npm run nikud. Inspect build/menu and build/nikud. The builder checks the original Steam text archive hash. Hebrew occupies the US slot (2d9938d7), leaving UK English available. The staged app changes the American label at four atlas scales and replaces 17 shared font slots. Other scripts may have limited coverage in the custom font.
 
@@ -34,4 +34,12 @@ Codex hand-pointed the opening, the menus and the tutorial, then the Paris alley
 
 The initial logical-order probe displayed משחק חדש backwards. The manual bidi conversion runs before glyph substitution and separately for each subtitle line. A two-line unpointed opening was observed with העיר on the upper line and קפה below. A pointed confirmation button was visible. Check pointer icons, highlighted phrases, long prompts, style differences, language persistence, English switching and the pointed opening in the game before release. Image signs and dialogue audio are outside this text patch.
 
-The current catalog has 10,795 Hebrew entries out of 11,792. Remaining English includes hints, locations, objects and story summaries. Both editions use regular faces at the original nominal size. The generated comparison uses the rebuilt regular font for Latin and pointed Hebrew and Arial Unicode for plain Hebrew. It does not establish original-game font metrics or bold and italic coverage.
+## Reforged additions and verification
+
+On 2026-12-16 Codex drafted 990 newly pointed translations by hand. The exact model identifier and reasoning effort were unavailable. The batches cover 17 dialogue and legacy lines in nikud/additions.json, 467 labels and captions in nikud/objects.txt, 448 hints in nikud/hints.txt and 58 recaps in nikud/story.txt. Brackets enclose a highlighted phrase. The builder converts them to keyword tags and wraps at word boundaries before ordering each line. The 52-character limit for help and recaps is provisional.
+
+The hints alternate between George's first-person questions and plural instructions for the player. Preserve the shift from third-person narration to George's relieved, wry first-person voice at 10041052. The last paragraph echoes the first line in Paris. Names follow the classic dialogue where possible. The 36 added dictionary entries need audio review.
+
+Both archives contain 11,785 Hebrew entries. The original asterisk, date format and five chess coordinates stay unchanged. The pointed edition covers 1,319 entries. The other 10,466 existing lines still need niqqud. Run npm test after building both variants. The tests compare the two logical catalogs, verify the unchanged entries, check the markup and wrapping of every hint and recap, and check glyph availability. The regular-face sheet showed no obvious clipping in 27 letters and 325 clusters. The font size is unchanged. Bold, italic, in-game wrapping of help screens and menu persistence need visual review. The signed build started and exited normally before capture.
+
+Kitor detection covers the installed macOS Steam folder and its BS1R.app bundle. Both resolve to the bundle. Set KITOR_BS1R_STEAM_ROOT to the Steam game directory for the optional live portion of the Rust test. The registry uses the English Steam cover and a text-free Steam banner. There is no published Hebrew cover, managed download, Windows verification or installable Kitor package yet. Keep the patch list empty until packaging, restoration and release checks pass.
