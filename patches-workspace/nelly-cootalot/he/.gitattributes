@@ -1,0 +1,3 @@
+recipes/*.json binary
+payload/** -text
+commentary-*.tsv whitespace=-trailing-space

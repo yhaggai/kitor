@@ -1,6 +1,122 @@
 {
   "games": [
     {
+      "scummvm_id": "nelly-cootalot",
+      "added_on": "2026-12-16",
+      "title": "Nelly Cootalot: The Fowl Fleet",
+      "title_he": "נלי קוטלוט: צי העופות",
+      "steam_app_id": 317320,
+      "translation_beta": true,
+      "tags": [
+        "indie",
+        "story"
+      ],
+      "cover_url": "https://assets.kitor.click/covers/nelly-cootalot/en/22f979df59e8.jpg",
+      "platforms": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [
+          "Nelly.exe",
+          "Nelly_Data/app.info",
+          "Nelly_Data/data.unity3d",
+          "Nelly_Data/Managed/Assembly-CSharp.dll"
+        ],
+        "file_patterns": []
+      },
+      "discover_without_patch": true,
+      "purchase_guide": "התרגום מיועד לגרסת Steam ל־Windows. יש לבחור באנגלית בתפריט השפה כדי להציג את התרגום לעברית.",
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0-beta.1-download1",
+          "release_revision": 2,
+          "author": "Kitor",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-nelly-cootalot-he-v0.1.0-beta.1-download1/nelly-cootalot-he-0.1.0-beta.1-download1.zip",
+          "source_type": "github",
+          "checksum": "4e1105145707300712e774620bd8944f255d71b8cc6c9576b9e6b518e34420fe",
+          "file_size": 7257243,
+          "filename": "nelly-cootalot-he-0.1.0-beta.1-download1.zip",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "description": "תרגום עברי מנוקד לגרסת Steam ל־Windows, מהדורה 20382796. יש לבחור באנגלית בתפריט השפה. כולל דיאלוגים, תפריטים, רמזים וכתוביות לפרשנות היוצרים."
+        }
+      ],
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": "",
+              "required_files": [
+                "Nelly.exe",
+                "Nelly_Data/app.info",
+                "Nelly_Data/data.unity3d",
+                "Nelly_Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Nelly_Data/app.info",
+                  "equals": "Application Systems Heidelberg\nNelly",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": "",
+              "selected_name": "Nelly_Data",
+              "ancestor": 1,
+              "required_files": [
+                "Nelly.exe",
+                "Nelly_Data/app.info",
+                "Nelly_Data/data.unity3d",
+                "Nelly_Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Nelly_Data/app.info",
+                  "equals": "Application Systems Heidelberg\nNelly",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "validate_on_import": true,
+            "commands": {
+              "windows": {
+                "program": "Nelly.exe",
+                "required_files": [
+                  "Nelly_Data/app.info"
+                ],
+                "env": {
+                  "SteamAppId": "317320",
+                  "SteamGameId": "317320"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "Nelly.exe",
+                "env": {
+                  "SteamAppId": "317320",
+                  "SteamGameId": "317320"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "scummvm_id": "undertale",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1456487183?price=undefined%2031.00",

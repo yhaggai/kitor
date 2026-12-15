@@ -1,0 +1,510 @@
+{
+  "schema_version": 1,
+  "scummvm_id": "nelly-cootalot",
+  "language": "he",
+  "version": "0.1.0-beta.1",
+  "release_revision": 1,
+  "filename": "nelly-cootalot-he-0.1.0-beta.1-windows.zip",
+  "platforms": {
+    "windows": {
+      "files": [
+        {
+          "path": "Nelly_Data/data.unity3d",
+          "installed_sha256": "c2f3da24969bc0045e0fe181d923222d336b286714c563e385ea15ceb5b73e74",
+          "operation": "modify",
+          "original_sha256": "a712dd5baeb452282dad7fcf7370e01ef54805a2c7eb9732b350468e43e0eb19",
+          "source": {
+            "kind": "reconstruct",
+            "input": "Nelly_Data/data.unity3d",
+            "path": "recipes/data.unity3d.json",
+            "sha256": "5972c96b58a406cd9e321dedaac1d9638cf4b97340aba9d425cd90a3702b4277"
+          }
+        },
+        {
+          "path": "Nelly_Data/Managed/UnityEngine.UI.dll",
+          "installed_sha256": "71e490367b6cecf16debff3fb20ca82b88611586319fac81734e96ac8502f42c",
+          "operation": "modify",
+          "original_sha256": "953348760573e70c5d04783bcaa91c64f08374171e406905fa3b506f756d195e",
+          "source": {
+            "kind": "reconstruct",
+            "input": "Nelly_Data/Managed/UnityEngine.UI.dll",
+            "path": "recipes/UnityEngine.UI.dll.json",
+            "sha256": "48ea688873ec6aae868abe0b5cf6cd1eb411362d24e6b7a6d396e70b1198ee79"
+          }
+        },
+        {
+          "path": "Nelly_Data/Managed/Assembly-CSharp.dll",
+          "installed_sha256": "8e8efd2170fbe3c3b678b6e5a333d3817a8ceb6f0af9e69fc3ffbbc7a5ad129e",
+          "operation": "modify",
+          "original_sha256": "7a60c75b762534320e048ac6ed152fde3b031cb0c3583be3619c16ca1b1d8cad",
+          "source": {
+            "kind": "reconstruct",
+            "input": "Nelly_Data/Managed/Assembly-CSharp.dll",
+            "path": "recipes/Assembly-CSharp.dll.json",
+            "sha256": "4435b22b1b51d8a774e560eaa8e0a3cd9d08e450a07e58f5f3e7576f0e23155e"
+          }
+        },
+        {
+          "path": "Nelly_Data/Managed/NellyHebrew.dll",
+          "installed_sha256": "eadf93f90a3595ee7f90170ea3c7e4716b88bd77cab7e63f1970326c2bc7cc80",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/Managed/NellyHebrew.dll",
+            "sha256": "eadf93f90a3595ee7f90170ea3c7e4716b88bd77cab7e63f1970326c2bc7cc80"
+          }
+        },
+        {
+          "path": "Nelly_Data/clusters.tsv",
+          "installed_sha256": "92a8bd3b363ea14c74c969c01c17ef5ed5789c22b0b86525f2b5a1c53bca4448",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/clusters.tsv",
+            "sha256": "92a8bd3b363ea14c74c969c01c17ef5ed5789c22b0b86525f2b5a1c53bca4448"
+          }
+        },
+        {
+          "path": "Nelly_Data/labels.tsv",
+          "installed_sha256": "c333e0533fd73f8539c3333e7a0da650507aac63362fd1d181e808f3980b4442",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/labels.tsv",
+            "sha256": "c333e0533fd73f8539c3333e7a0da650507aac63362fd1d181e808f3980b4442"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Amputation_sub.ass",
+          "installed_sha256": "cb9017da6e1afae740e1cae32f4e8b11e0a7091087bf55c8386c448e3d853e5f",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Amputation_sub.ass",
+            "sha256": "cb9017da6e1afae740e1cae32f4e8b11e0a7091087bf55c8386c448e3d853e5f"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Chinatown - Swap Candle_sub.ass",
+          "installed_sha256": "2bd8baa1c47fec29dc77b1037fc10f88b6de0816397e647a06a97a4c2888bc49",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Chinatown - Swap Candle_sub.ass",
+            "sha256": "2bd8baa1c47fec29dc77b1037fc10f88b6de0816397e647a06a97a4c2888bc49"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Coffee Shop - Coffee Machine_sub.ass",
+          "installed_sha256": "932c703e4fba5148574177fdc901fc05e6b6992624bb32145a182306cfb58c65",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Coffee Shop - Coffee Machine_sub.ass",
+            "sha256": "932c703e4fba5148574177fdc901fc05e6b6992624bb32145a182306cfb58c65"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Coffee Shop - Dictionary Puzzle_sub.ass",
+          "installed_sha256": "3cf1dd2c897ca39c5ce2c1abf5d2a23b632b92d86e50387b9675bf2221464d9a",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Coffee Shop - Dictionary Puzzle_sub.ass",
+            "sha256": "3cf1dd2c897ca39c5ce2c1abf5d2a23b632b92d86e50387b9675bf2221464d9a"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Coffee Shop - Enter_sub.ass",
+          "installed_sha256": "7c5ecab04783a6459fba673c561068fe4fdc49d5bffcd525bc1631fac6e8706a",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Coffee Shop - Enter_sub.ass",
+            "sha256": "7c5ecab04783a6459fba673c561068fe4fdc49d5bffcd525bc1631fac6e8706a"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Coffee Shop - Willowick_sub.ass",
+          "installed_sha256": "5bfb0834d0e366582ed15cfd9664d1eb29fd7a82cc964296d2256fd6bd1d4c4c",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Coffee Shop - Willowick_sub.ass",
+            "sha256": "5bfb0834d0e366582ed15cfd9664d1eb29fd7a82cc964296d2256fd6bd1d4c4c"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Courtroom_sub.ass",
+          "installed_sha256": "2a309dd376bd6a7c84d767807749a5ca89a17f5ccc73ce34bbd3792685dad4b9",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Courtroom_sub.ass",
+            "sha256": "2a309dd376bd6a7c84d767807749a5ca89a17f5ccc73ce34bbd3792685dad4b9"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Credits Thank Yous_sub.ass",
+          "installed_sha256": "a5d1cfe8c62faef8c9dc445c4fe9047124f5372dd03ebae60241b35116778055",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Credits Thank Yous_sub.ass",
+            "sha256": "a5d1cfe8c62faef8c9dc445c4fe9047124f5372dd03ebae60241b35116778055"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Ending_sub.ass",
+          "installed_sha256": "8c0cb81b10ad749b3d1108a2e59ed86d472249fe0edc11dd24d3f93df5edf5d5",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Ending_sub.ass",
+            "sha256": "8c0cb81b10ad749b3d1108a2e59ed86d472249fe0edc11dd24d3f93df5edf5d5"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Gloomholm - Arrive Beach_sub.ass",
+          "installed_sha256": "956b6219dc1087b74a2eb8d7740da7be89e1eec580f7a096f96c7a4b6e2e113f",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Gloomholm - Arrive Beach_sub.ass",
+            "sha256": "956b6219dc1087b74a2eb8d7740da7be89e1eec580f7a096f96c7a4b6e2e113f"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Gloomholm - BandO_sub.ass",
+          "installed_sha256": "5d7e2aa516b11473b01ebc31fb0cda72dccc35c31c48e91475ffe980f7c418ad",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Gloomholm - BandO_sub.ass",
+            "sha256": "5d7e2aa516b11473b01ebc31fb0cda72dccc35c31c48e91475ffe980f7c418ad"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Gloomholm - Captain Happy_sub.ass",
+          "installed_sha256": "4db56cdcee50b0eb20dd5b379292b14c6c8b474351567c59485d6e480b5ebdfb",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Gloomholm - Captain Happy_sub.ass",
+            "sha256": "4db56cdcee50b0eb20dd5b379292b14c6c8b474351567c59485d6e480b5ebdfb"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Gloomholm - Gull_sub.ass",
+          "installed_sha256": "3367c5a27879023ebfa469fb46484f2c4074cf0cb63fff9924422a748e5ca92c",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Gloomholm - Gull_sub.ass",
+            "sha256": "3367c5a27879023ebfa469fb46484f2c4074cf0cb63fff9924422a748e5ca92c"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Gloomholm - Hilda_sub.ass",
+          "installed_sha256": "a8df7f4a347421a8ca207f583609e663af5954c3a6a9fd3958ab2606c1975559",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Gloomholm - Hilda_sub.ass",
+            "sha256": "a8df7f4a347421a8ca207f583609e663af5954c3a6a9fd3958ab2606c1975559"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Gloomholm - Penguin_sub.ass",
+          "installed_sha256": "bf2e48611d6f6b4f1803d6b8bbdffe88f85cf44f2bce181211e1f4b7a8aadb77",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Gloomholm - Penguin_sub.ass",
+            "sha256": "bf2e48611d6f6b4f1803d6b8bbdffe88f85cf44f2bce181211e1f4b7a8aadb77"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Harbour - After Whiskey Jack_sub.ass",
+          "installed_sha256": "26b39f4b303d83d83f336de9f2de9143f45fb4fe154fa2d94b8284b72528175b",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Harbour - After Whiskey Jack_sub.ass",
+            "sha256": "26b39f4b303d83d83f336de9f2de9143f45fb4fe154fa2d94b8284b72528175b"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Harbour - After Zandt_sub.ass",
+          "installed_sha256": "dd51aa5e83696ea28271dec3cfde56700e180be8eb50867d1df7ccceedec897c",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Harbour - After Zandt_sub.ass",
+            "sha256": "dd51aa5e83696ea28271dec3cfde56700e180be8eb50867d1df7ccceedec897c"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Harbour - Lear_sub.ass",
+          "installed_sha256": "2ab221781a0e44b63010235297f74d278968fe04a2d25e5a9c518a07fddbc0a5",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Harbour - Lear_sub.ass",
+            "sha256": "2ab221781a0e44b63010235297f74d278968fe04a2d25e5a9c518a07fddbc0a5"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Heartless - Baron Snore_sub.ass",
+          "installed_sha256": "b6fe82a09c77b27693b000a4bf4e90362c597d479227ae7bbdf05ca111f7e0cc",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Heartless - Baron Snore_sub.ass",
+            "sha256": "b6fe82a09c77b27693b000a4bf4e90362c597d479227ae7bbdf05ca111f7e0cc"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Intro_sub.ass",
+          "installed_sha256": "0a87e99a32b790c4438fbf3f2c943cb934cd282a815c85c9c3b19f5f21552f85",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Intro_sub.ass",
+            "sha256": "0a87e99a32b790c4438fbf3f2c943cb934cd282a815c85c9c3b19f5f21552f85"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Junk Shop - Learned Santiana Name_sub.ass",
+          "installed_sha256": "68f087d7a170f25928eb108f0829fa92199e33923eb46e25be69a8d6222a59f8",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Junk Shop - Learned Santiana Name_sub.ass",
+            "sha256": "68f087d7a170f25928eb108f0829fa92199e33923eb46e25be69a8d6222a59f8"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Junk Shop - Open Door_sub.ass",
+          "installed_sha256": "072033420a573d5a19497b7d237ec2e22dc849c35f7e4ba64dfb2c6afbba7432",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Junk Shop - Open Door_sub.ass",
+            "sha256": "072033420a573d5a19497b7d237ec2e22dc849c35f7e4ba64dfb2c6afbba7432"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Mailroom - After Bloodbeard_sub.ass",
+          "installed_sha256": "de2d61155dec4b5967e84be58b591b90658650384229d721a6ad7160e026e20f",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Mailroom - After Bloodbeard_sub.ass",
+            "sha256": "de2d61155dec4b5967e84be58b591b90658650384229d721a6ad7160e026e20f"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Mailroom - Examine Box Museum Label_sub.ass",
+          "installed_sha256": "ca6ce0205d8686f5b773bd11e9426e44e6981ae442d30e89fd6e9c88105b6f39",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Mailroom - Examine Box Museum Label_sub.ass",
+            "sha256": "ca6ce0205d8686f5b773bd11e9426e44e6981ae442d30e89fd6e9c88105b6f39"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Map_sub.ass",
+          "installed_sha256": "8b512f250c2f0478b8068c21ef78b221e89f7179cfd712136002dde556d180e9",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Map_sub.ass",
+            "sha256": "8b512f250c2f0478b8068c21ef78b221e89f7179cfd712136002dde556d180e9"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Music_sub.ass",
+          "installed_sha256": "55f5d94761afc0da21e08f447bbc791ef7fa9e211f1b993bee4482824b93aa1d",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Music_sub.ass",
+            "sha256": "55f5d94761afc0da21e08f447bbc791ef7fa9e211f1b993bee4482824b93aa1d"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Promenade - Groat Chamber_sub.ass",
+          "installed_sha256": "439c457797383a66b4bc4fd94aac3228affe38ed27ce3e70219049b710709ed5",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Promenade - Groat Chamber_sub.ass",
+            "sha256": "439c457797383a66b4bc4fd94aac3228affe38ed27ce3e70219049b710709ed5"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Promenade - Meet Spry_sub.ass",
+          "installed_sha256": "6e7501647a3da66d9bf8c9b152009323d7207d5b3688ae3768e7a63169c19e02",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Promenade - Meet Spry_sub.ass",
+            "sha256": "6e7501647a3da66d9bf8c9b152009323d7207d5b3688ae3768e7a63169c19e02"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Pub - Enter_sub.ass",
+          "installed_sha256": "e2d2f06af4f887b30ae2c2943bdd24c35e4cfd23c338c2be74c28f0f9330d070",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Pub - Enter_sub.ass",
+            "sha256": "e2d2f06af4f887b30ae2c2943bdd24c35e4cfd23c338c2be74c28f0f9330d070"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Pub - Hetty Lowman_sub.ass",
+          "installed_sha256": "d252099b6aa34a45323bb5478857dd510ef995bb6899e727f3eb59104e9db07e",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Pub - Hetty Lowman_sub.ass",
+            "sha256": "d252099b6aa34a45323bb5478857dd510ef995bb6899e727f3eb59104e9db07e"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Pub Cellar - Enter_sub.ass",
+          "installed_sha256": "3f0530159966ba332488f0b7b000a3506943e0f8d85409798ae518a83df9370a",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Pub Cellar - Enter_sub.ass",
+            "sha256": "3f0530159966ba332488f0b7b000a3506943e0f8d85409798ae518a83df9370a"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Rubicund - After Meet Commodore_sub.ass",
+          "installed_sha256": "6efb0acf95c7dcbbaea1ce22bf58ed151fbf5ad9563961c6091744e538eb4615",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Rubicund - After Meet Commodore_sub.ass",
+            "sha256": "6efb0acf95c7dcbbaea1ce22bf58ed151fbf5ad9563961c6091744e538eb4615"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Rubicund - After Meet Gannet_sub.ass",
+          "installed_sha256": "cc3ccc6e8eb0974c6ce241edecd3cd4e56317a4a0017c17247794ca3f930f49c",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Rubicund - After Meet Gannet_sub.ass",
+            "sha256": "cc3ccc6e8eb0974c6ce241edecd3cd4e56317a4a0017c17247794ca3f930f49c"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Rubicund - After Meet Nethers_sub.ass",
+          "installed_sha256": "fa6441dee3cff5aa08aaa6beee2a0274c77c0f2805aab7c3579a7f112d66c98a",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Rubicund - After Meet Nethers_sub.ass",
+            "sha256": "fa6441dee3cff5aa08aaa6beee2a0274c77c0f2805aab7c3579a7f112d66c98a"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Rubicund - Commodores Cabin_sub.ass",
+          "installed_sha256": "fdecb9f14d6004db2c97c0ab655a5633e529b418411c73432320091b775d60d3",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Rubicund - Commodores Cabin_sub.ass",
+            "sha256": "fdecb9f14d6004db2c97c0ab655a5633e529b418411c73432320091b775d60d3"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Rubicund - Stalls_sub.ass",
+          "installed_sha256": "6c137d5da4e29a444aa6aea8fe0ea9b12524773c974225e53e59a91718445694",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Rubicund - Stalls_sub.ass",
+            "sha256": "6c137d5da4e29a444aa6aea8fe0ea9b12524773c974225e53e59a91718445694"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Santiana - After Flying Cutscene_sub.ass",
+          "installed_sha256": "7b53ec48809a04e75abcb132d69df68ffa81c924b1fa767779e72b45ae3c5d7b",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Santiana - After Flying Cutscene_sub.ass",
+            "sha256": "7b53ec48809a04e75abcb132d69df68ffa81c924b1fa767779e72b45ae3c5d7b"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Shanty Town - Conch_sub.ass",
+          "installed_sha256": "26e71ef0f7787fdeeb5b7d9f2024bf66d6151a4504014ca5b925ea49ee4a31a0",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Shanty Town - Conch_sub.ass",
+            "sha256": "26e71ef0f7787fdeeb5b7d9f2024bf66d6151a4504014ca5b925ea49ee4a31a0"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Shanty Town - Tree House Ext_sub.ass",
+          "installed_sha256": "2b2d05e473056230bc7577a76cb79bc20e2bdd71702d73d4b2b5526b528fa894",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Shanty Town - Tree House Ext_sub.ass",
+            "sha256": "2b2d05e473056230bc7577a76cb79bc20e2bdd71702d73d4b2b5526b528fa894"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Shanty Town_sub.ass",
+          "installed_sha256": "a37513d744535c1262e2c7b9fe4a618aa1c1b62d5693be661f50c6002894ff24",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Shanty Town_sub.ass",
+            "sha256": "a37513d744535c1262e2c7b9fe4a618aa1c1b62d5693be661f50c6002894ff24"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Tree House - Junk_sub.ass",
+          "installed_sha256": "f338ddee16f33245a0f785f9d41e26b30f3bdecb426eea580e2bcd7a5d952adc",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Tree House - Junk_sub.ass",
+            "sha256": "f338ddee16f33245a0f785f9d41e26b30f3bdecb426eea580e2bcd7a5d952adc"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Vogel - Met Sebastian_sub.ass",
+          "installed_sha256": "0652097109a1a4d89430dfcc3a7833c29043fa65bb8748c4b2eccc8134764e50",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Vogel - Met Sebastian_sub.ass",
+            "sha256": "0652097109a1a4d89430dfcc3a7833c29043fa65bb8748c4b2eccc8134764e50"
+          }
+        },
+        {
+          "path": "Nelly_Data/HebrewCommentary/Vogel - Rackham Interior_sub.ass",
+          "installed_sha256": "82bfe3456335e7ab161ed032335dfdea471f8649596e0b73c515190138f770b5",
+          "operation": "create",
+          "source": {
+            "kind": "copy",
+            "path": "payload/HebrewCommentary/Vogel - Rackham Interior_sub.ass",
+            "sha256": "82bfe3456335e7ab161ed032335dfdea471f8649596e0b73c515190138f770b5"
+          }
+        }
+      ]
+    }
+  }
+}
