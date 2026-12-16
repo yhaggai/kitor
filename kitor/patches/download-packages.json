@@ -61,6 +61,11 @@
       "default": "patches-workspace/monkey2-se-native/he/patch.windows.candidate.json"
     }
   },
+  "nelly-cootalot": {
+    "windows": {
+      "default": "patches-workspace/nelly-cootalot/he/patch.windows.candidate.json"
+    }
+  },
   "silver-pines": {
     "windows": {
       "default": "patches-workspace/silver-pines/he/patch.windows.candidate.json"
