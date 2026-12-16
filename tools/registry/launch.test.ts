@@ -7,13 +7,14 @@ import {
   NativePreparation,
 } from "@kitor/registry";
 import { CommandSchema, LaunchProfileSchema, validateRegistry } from "@kitor/registry/schema";
+import { undertale } from "./test-fixtures";
 
 const registry = JSON.parse(
   readFileSync(new URL("../../kitor/patches/registry.json", import.meta.url), "utf8")
 );
 function withCommand(command: unknown) {
   const candidate = structuredClone(registry);
-  candidate.games[0].behavior.launch.original = { commands: { osx: command } };
+  undertale(candidate).behavior.launch.original = { commands: { osx: command } };
   return candidate;
 }
 
@@ -88,14 +89,14 @@ describe("registry launch capabilities", () => {
 
 test("platform-specific capabilities and import requirements are checked at authoring time", () => {
   const candidate = structuredClone(registry);
-  candidate.games[0].behavior.launch.original = { validate_on_import: true };
+  undertale(candidate).behavior.launch.original = { validate_on_import: true };
   expect(() => validateRegistry(candidate)).toThrow("Import validation requires native commands");
   expect(() =>
     validateRegistry(
       withCommand({ program: "runner", preparation: NativePreparation.GrimHebrewPreferences })
     )
   ).toThrow("requires Windows");
-  candidate.games[0].behavior.launch.original = {
+  undertale(candidate).behavior.launch.original = {
     commands: {
       windows: {
         root: LaunchRoot.AppBundle,

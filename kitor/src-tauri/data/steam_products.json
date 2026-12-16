@@ -2182,5 +2182,53 @@
     "copy_paths": [
       "OXENFREE.app"
     ]
+  },
+  {
+    "app_id": 555150,
+    "depot_id": 555152,
+    "title": "The First Tree",
+    "importer": "layout",
+    "cache_key": "555150-555152",
+    "games": [
+      {
+        "id": "the-first-tree",
+        "title": "The First Tree",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "TheFirstTree.app/Contents/MacOS/TheFirstTree",
+      "TheFirstTree.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+      "TheFirstTree.app/Contents/Resources/Data/StreamingAssets/subtitles_en.xml"
+    ],
+    "executable_paths": [
+      "TheFirstTree.app/Contents/MacOS/TheFirstTree"
+    ],
+    "copy_paths": [
+      "TheFirstTree.app"
+    ]
+  },
+  {
+    "app_id": 555150,
+    "depot_id": 555151,
+    "title": "The First Tree",
+    "importer": "layout",
+    "cache_key": "555150-555151",
+    "games": [
+      {
+        "id": "the-first-tree",
+        "title": "The First Tree",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "TheFirstTree.exe",
+      "TheFirstTree_Data/Managed/Assembly-CSharp.dll",
+      "TheFirstTree_Data/StreamingAssets/subtitles_en.xml"
+    ],
+    "platform": "windows",
+    "copy_depot": true
   }
 ]

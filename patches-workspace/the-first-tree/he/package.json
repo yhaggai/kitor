@@ -1,0 +1,22 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node build.ts",
+    "inventory": "node inventory.ts",
+    "render": "npm run build && npm run inventory && node render.ts",
+    "probe": "npm run render && node tests/render.ts",
+    "auditglyphs": "node tests/glyphs.ts",
+    "release": "npm run render && npm run auditglyphs && node release.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@fontsource/heebo": "5.3.1",
+    "@napi-rs/canvas": "0.1.80",
+    "csv-parse": "7.0.3"
+  }
+}
