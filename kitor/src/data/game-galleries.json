@@ -602,6 +602,56 @@
       "sourceUrl": "https://www.facebook.com/share/p/1LEcjZ4Kyj/"
     }
   ],
+  "truberbrook": [
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/d59c85e544d3b9a1.jpg",
+      "alt": "Trüberbrook — Village concert under strings of lights with Hebrew dialogue",
+      "altHe": "הופעה בכפר תחת שרשראות אורות עם דיאלוג בעברית",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/a5944edaed8fa81a.jpg",
+      "alt": "Trüberbrook — Hebrew holiday postcard against the mountain landscape",
+      "altHe": "גלוית חג בעברית על רקע נוף הררי",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/09ad81379840dabd.jpg",
+      "alt": "Trüberbrook — Hans in the sunlit guest room with Hebrew dialogue",
+      "altHe": "האנס בחדר האורחים המואר עם דיאלוג בעברית",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/889a5b470dbf21d1.jpg",
+      "alt": "Trüberbrook — Hebrew newspaper reporting the village anniversary",
+      "altHe": "עיתון בעברית המדווח על חגיגות יום השנה של הכפר",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/990beafd27c8f505.jpg",
+      "alt": "Trüberbrook — Projector-lit interrogation with Hebrew subtitles",
+      "altHe": "חקירה לאור מקרן עם כתוביות בעברית",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/4e1fe83a612784a4.jpg",
+      "alt": "Trüberbrook — Guestbook with Hebrew comments and original signatures",
+      "altHe": "ספר אורחים עם הערות בעברית וחתימות מקוריות",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/51db113781be9bb5.jpg",
+      "alt": "Trüberbrook — Research lab with a planetary model and Hebrew dialogue",
+      "altHe": "מעבדת מחקר עם דגם כוכבי לכת ודיאלוג בעברית",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/6a751e937f549727.jpg",
+      "alt": "Trüberbrook — Underground portal chamber with Hebrew subtitles",
+      "altHe": "אולם שער תת־קרקעי עם כתוביות בעברית",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    }
+  ],
   "full-throttle-remastered": [
     {
       "src": "https://assets.kitor.click/screenshots/full-throttle-remastered/8a1908d09c9640bc.jpg",
