@@ -234,6 +234,9 @@
             "items": {
               "type": "object",
               "properties": {
+                "publish": {
+                  "type": "boolean"
+                },
                 "verified_mismatches": {
                   "type": "array",
                   "items": {

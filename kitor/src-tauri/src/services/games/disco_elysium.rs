@@ -27,6 +27,7 @@ pub fn preview_definition(
 ) -> Result<super::super::registry_service::PatchDefinition, String> {
     use super::super::{patch_lifecycle, registry_service::PatchDefinition};
     Ok(PatchDefinition {
+        publish: None,
         supported_builds: Vec::new(),
         match_files: Default::default(),
         release_revision:0,install_manifest:Some("patch.json".into()),language:"he".into(),

@@ -163,6 +163,7 @@ const VerifiedMismatchSchema = z.strictObject({
   paths: z.array(relativePath).min(1),
 });
 export const PatchSchema = z.strictObject({
+  publish: z.boolean().optional(),
   verified_mismatches: z.array(VerifiedMismatchSchema).optional(),
   supported_builds: z.array(SupportedBuildSchema).optional(),
   match_files: z.record(text, hash).optional(),

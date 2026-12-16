@@ -6,6 +6,8 @@ use std::{collections::BTreeMap, path::Path};
 
 #[path = "patch_catalog.rs"]
 pub mod updates;
+#[path = "signed_registry.rs"]
+pub mod signed_registry;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Registry {
@@ -99,6 +101,8 @@ pub struct DetectionPatterns {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct PatchDefinition {
+    #[serde(default)]
+    pub publish: Option<bool>,
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub supported_builds: Vec<SupportedBuild>,
     /// SHA-256 of original files, relative to the patch target.
@@ -291,7 +295,19 @@ pub fn load_registry() -> Result<Registry, String> {
         .map_err(|e| format!("Invalid bundled registry: {e}"))?;
     migrate_bundled_packages(&mut registry, &bundled);
     prepare_behaviors(&mut registry, &bundled)?;
-    updates::merge_cached(&mut registry);
+    if let Some(online) = signed_registry::cached(&bundled) {
+        if cfg!(debug_assertions) && Path::new("../patches/registry.json").is_file() {
+            let local_ids: std::collections::HashSet<_> =
+                registry.games.iter().map(|game| game.scummvm_id.clone()).collect();
+            registry.games.extend(online.games.into_iter().filter(|game| {
+                !local_ids.contains(&game.scummvm_id)
+            }));
+        } else {
+            registry = online;
+        }
+    } else if signed_registry::public_key().is_none() {
+        updates::merge_cached(&mut registry);
+    }
     #[cfg(debug_assertions)]
     if let Some(path) = super::games::disco_elysium::preview_archive()? {
         if let Some(game) = registry.games.iter_mut().find(|g| g.scummvm_id == "disco-elysium") {
@@ -305,6 +321,13 @@ pub fn load_registry() -> Result<Registry, String> {
             let archive = full_throttle::preview_archive()?;
             registry.games.push(full_throttle::definition(archive.as_deref())?);
         }
+    }
+    if !cfg!(debug_assertions) {
+        registry.games.retain_mut(|game| {
+            let had_patches = !game.patches.is_empty();
+            game.patches.retain(|patch| patch.publish != Some(false));
+            !had_patches || !game.patches.is_empty() || game.discover_without_patch
+        });
     }
     Ok(registry)
 }

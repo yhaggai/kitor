@@ -52,6 +52,7 @@ pub fn run() {
             #[cfg(debug_assertions)]
             eprintln!("[startup] initializing database");
             services::registry_service::updates::initialize(&app_data_dir);
+            services::registry_service::signed_registry::initialize(&app_data_dir);
             let db = match tauri::async_runtime::block_on(db::init_db(&app_data_dir)) {
                 Ok(db) => db,
                 Err(error) => {
