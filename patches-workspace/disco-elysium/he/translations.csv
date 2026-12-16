@@ -74817,7 +74817,7 @@ EFFECT_THC_ORB_XP,+{0} XP for every orb clicked,
 EFFECT_THC_RED_CHECKS_FAIL,All Red Checks fail,
 EFFECT_TOWARDS_WORD,towards,
 EFFECT_XP_REWARD,+{0} experience on completion,
-EQUIP,Equip,
+EQUIP,Equip,לבש
 F!_SCREEN_HELP_TITLE,HELP,
 F1_SCREEN_C_KEY,CHARACTER SHEET,
 F1_SCREEN_ENTER_KEY,Enter,
@@ -74850,62 +74850,62 @@ F1_SCREEN_TOOLS_SECOND_BULLET,Tools are context sensitive – equip them before 
 F1_SCREEN_TOOLS_TITLE,TOOLS,
 F1_SCREEN_T_KEY,THOUGHT CABINET,
 GOOGLE_STADIA_TEXT,"No endorsement or affiliation is intended between Stadia and the manufacturers of non-Stadia controllers or consoles. STADIA, the Stadia beacon, Google, and related marks and logos are trademarks of Google LLC. All other trademarks are the property of their respective owners.",
-HC_CONFIRMATION_DISABLING,Do you wish to end Hardcore Mode?,
-HC_CONFIRMATION_ENABLING,Do you wish to engage Hardcore Mode?,
-HC_OPTION_TITLE,Hardcore Mode,
-HC_TOOLTIP_CHARSHEET_DESC,Hardcore Mode engaged.,
-HC_TOOLTIP_DESC,"Hardcore Mode is existentially difficult. Checks are harder and healing items are more expensive. Choose your clothes and thoughts wisely. For your sweat and toil, tasks reward a small amount of extra XP.",
-HC_TOOLTIP_TITLE,Hardcore Mode,
-HEALTH,Health,
+HC_CONFIRMATION_DISABLING,Do you wish to end Hardcore Mode?,לכבות את המצב הקשה?
+HC_CONFIRMATION_ENABLING,Do you wish to engage Hardcore Mode?,להפעיל את המצב הקשה?
+HC_OPTION_TITLE,Hardcore Mode,מצב קשה
+HC_TOOLTIP_CHARSHEET_DESC,Hardcore Mode engaged.,מצב קשה מופעל.
+HC_TOOLTIP_DESC,"Hardcore Mode is existentially difficult. Checks are harder and healing items are more expensive. Choose your clothes and thoughts wisely. For your sweat and toil, tasks reward a small amount of extra XP.","המצב הקשה מאתגר עד עמקי הקיום. המבחנים קשים יותר וחפצי הריפוי יקרים יותר. בחר את בגדיך ואת מחשבותיך בתבונה. בתמורה לעמלך, המשימות יזכו אותך בעוד קצת נקודות ניסיון."
+HC_TOOLTIP_TITLE,Hardcore Mode,מצב קשה
+HEALTH,Health,בריאות
 HUD_CABINET_ABBREVIATION,THC,
 HUD_CHARSHEET_ABBREVIATION,CHR,
-HUD_DAY,Day,
-HUD_DAY_TITLE,Day,
+HUD_DAY,Day,יום
+HUD_DAY_TITLE,Day,יום
 HUD_INVENTORY_ABBREVIATION,INV,
 HUD_JOURNAL_ABBREVIATION,JRN,
 INTRO_FURIES_QUOTE,"’The furies are at home in the mirror; it is their address. Even the clearest water, if deep enough can drown.” - R. S. Thomas","״האריניות שוכנות במראה. זו כתובתן. גם במים הצלולים ביותר אפשר לטבוע, אם הם עמוקים מספיק.״ — ר׳ ס׳ תומאס"
-INVENTORY_BULLETS_SLOT_TOOLTIP_DESCRIPTIONS_NO,You've got no bullets,
-INVENTORY_BULLETS_SLOT_TOOLTIP_DESCRIPTION_MANY,You've got {0} bullets,
-INVENTORY_BULLETS_SLOT_TOOLTIP_DESCRIPTION_ONE,You've got 1 bullet,
-INVENTORY_BULLETS_SLOT_TOOLTIP_TITLE,Bullets,
-INVENTORY_CLOTHES_HEADER,Clothes,
-INVENTORY_EQUIPMENT_BULLETS,Bullets,
-INVENTORY_EQUIPMENT_GLASSES,Glasses,
-INVENTORY_EQUIPMENT_GLOVES,Gloves,
-INVENTORY_EQUIPMENT_HAT,Hat,
-INVENTORY_EQUIPMENT_HEADER,Equipped,
-INVENTORY_EQUIPMENT_HELD R,Held R,
-INVENTORY_EQUIPMENT_HELD_L,Held L,
-INVENTORY_EQUIPMENT_JACKET,Jacket,
-INVENTORY_EQUIPMENT_KEYS,Keys,
-INVENTORY_EQUIPMENT_NECK,Neck,
-INVENTORY_EQUIPMENT_PANTS,Pants,
-INVENTORY_EQUIPMENT_SHIRT,Shirt,
-INVENTORY_EQUIPMENT_SHOES,Shoes,
-INVENTORY_INTERACT_HEADER,Interact,
-INVENTORY_INVENTORY_HEADER,Inventory,
-INVENTORY_ITEMS_BONUSES_HEADER,Bonuses from items,
-INVENTORY_ITEMS_HEADER,Items,
-INVENTORY_KEYS_TITLE,Keys,
-INVENTORY_NO_KEYS_DESCRIPTION,You’ve got no keys.,
-INVENTORY_PLASTIC_BAG_BOTTLES_MORE,bottles,
-INVENTORY_PLASTIC_BAG_BOTTLES_ONE,bottle,
-INVENTORY_SHOW_ALL_HEADER,Show all,
-INVENTORY_TOOLS_HEADER,Tools,
-INVENTORY_TOOLTIP_CLOTHING,Clothing,
-INVENTORY_TOOLTIP_INTERACT,Interact,
+INVENTORY_BULLETS_SLOT_TOOLTIP_DESCRIPTIONS_NO,You've got no bullets,אין לך כדורים
+INVENTORY_BULLETS_SLOT_TOOLTIP_DESCRIPTION_MANY,You've got {0} bullets,יש לך {0} כדורים
+INVENTORY_BULLETS_SLOT_TOOLTIP_DESCRIPTION_ONE,You've got 1 bullet,יש לך כדור אחד
+INVENTORY_BULLETS_SLOT_TOOLTIP_TITLE,Bullets,כדורים
+INVENTORY_CLOTHES_HEADER,Clothes,בגדים
+INVENTORY_EQUIPMENT_BULLETS,Bullets,כדורים
+INVENTORY_EQUIPMENT_GLASSES,Glasses,משקפיים
+INVENTORY_EQUIPMENT_GLOVES,Gloves,כפפות
+INVENTORY_EQUIPMENT_HAT,Hat,כובע
+INVENTORY_EQUIPMENT_HEADER,Equipped,ציוד בשימוש
+INVENTORY_EQUIPMENT_HELD R,Held R,יד ימין
+INVENTORY_EQUIPMENT_HELD_L,Held L,יד שמאל
+INVENTORY_EQUIPMENT_JACKET,Jacket,מעיל
+INVENTORY_EQUIPMENT_KEYS,Keys,מפתחות
+INVENTORY_EQUIPMENT_NECK,Neck,צוואר
+INVENTORY_EQUIPMENT_PANTS,Pants,מכנסיים
+INVENTORY_EQUIPMENT_SHIRT,Shirt,חולצה
+INVENTORY_EQUIPMENT_SHOES,Shoes,נעליים
+INVENTORY_INTERACT_HEADER,Interact,השתמש
+INVENTORY_INVENTORY_HEADER,Inventory,מלאי
+INVENTORY_ITEMS_BONUSES_HEADER,Bonuses from items,בונוסים מחפצים
+INVENTORY_ITEMS_HEADER,Items,חפצים
+INVENTORY_KEYS_TITLE,Keys,מפתחות
+INVENTORY_NO_KEYS_DESCRIPTION,You’ve got no keys.,אין לך מפתחות.
+INVENTORY_PLASTIC_BAG_BOTTLES_MORE,bottles,בקבוקים
+INVENTORY_PLASTIC_BAG_BOTTLES_ONE,bottle,בקבוק
+INVENTORY_SHOW_ALL_HEADER,Show all,הצג הכול
+INVENTORY_TOOLS_HEADER,Tools,כלים
+INVENTORY_TOOLTIP_CLOTHING,Clothing,ביגוד
+INVENTORY_TOOLTIP_INTERACT,Interact,השתמש
 INVENTORY_TOOLTIP_INTRODUCTION_DESCRIPTION,"To equip items drag them to their corresponding slot.
  
  Consumables and some items can be interacted with by selecting them and clicking on either INTERACT or CONSUME button.
  
  Held slot is used for in-dialogue consumption of alcohol and/or drugs.",
-INVENTORY_TOOLTIP_INTRODUCTION_TITLE,Inventory,
-INVENTORY_TOOLTIP_ITEMS,Items,
-INVENTORY_TOOLTIP_PAWN_ALL,Pawn>,
-INVENTORY_TOOLTIP_PAWN_FOR,Pawn for,
-INVENTORY_TOOLTIP_PRICE,Price,
-INVENTORY_TOOLTIP_TOOLS,Tools,
-INVENTORY_TOOLTIP_USES_LEFT,Uses left,
+INVENTORY_TOOLTIP_INTRODUCTION_TITLE,Inventory,מלאי
+INVENTORY_TOOLTIP_ITEMS,Items,חפצים
+INVENTORY_TOOLTIP_PAWN_ALL,Pawn>,משכן>
+INVENTORY_TOOLTIP_PAWN_FOR,Pawn for,משכן תמורת
+INVENTORY_TOOLTIP_PRICE,Price,מחיר
+INVENTORY_TOOLTIP_TOOLS,Tools,כלים
+INVENTORY_TOOLTIP_USES_LEFT,Uses left,שימושים שנותרו
 Items/ammonia_ampoule/Description,"A thin glass tube wrapped in cotton netting, used to treat fainting spells. Produced by Saint-Batiste Pharmaceuticals.",
 Items/ammonia_ampoule/DisplayName,Ampoule of Ammonia,
 Items/ammonia_ampoule/DisplayName_UPPER,Ampoule of Ammonia,
@@ -75660,11 +75660,11 @@ Items/yellow_plastic_bag/Description,"This plastic bag has ""Frittte"" (sic!) wr
 Items/yellow_plastic_bag/DisplayName,"Yellow Plastic Bag ""Frittte!""",
 Items/yellow_plastic_bag/DisplayName_UPPER,"Yellow Plastic Bag ""Frittte!""",
 Items/yellow_plastic_bag/Tooltip,Equip this to collect tare from the streets.,
-JOURNALS_ACTIVE_TAB,Active,
-JOURNALS_CHECKS_TAB,Map,
-JOURNALS_DONE_TAB,Done,
-JOURNALS_HEADER,Journal,
-JOURNALS_TASKS_TAB,Tasks,
+JOURNALS_ACTIVE_TAB,Active,פעילות
+JOURNALS_CHECKS_TAB,Map,מפה
+JOURNALS_DONE_TAB,Done,הושלמו
+JOURNALS_HEADER,Journal,יומן
+JOURNALS_TASKS_TAB,Tasks,משימות
 JOURNAL_MAP_INCOMPLETE_DESCRIPTION,Acquire a copy of the city map,
 JOURNAL_MAP_INCOMPLETE_RCM,RCM,
 JOURNAL_MAP_INCOMPLETE_TITLE,Map information incomplete,
@@ -75693,7 +75693,7 @@ LEGAL_TEXT_PC,"Disco Elysium © 2019-2024 Published by Zaum Studio OU.
  All rights reserved.","Disco Elysium © 2019-2024. בהוצאת Zaum Studio OU.
  DISCO ELYSIUM הוא סימן מסחר רשום של Zaum Studio OU.
  כל הזכויות שמורות."
-LOAD_SAVE_DAY_NAME,Day,
+LOAD_SAVE_DAY_NAME,Day,יום
 MAIN_MENU_COLLAGEMODE,Collage,קולאז׳
 MAIN_MENU_CONTINUE,Continue,המשך
 MAIN_MENU_LOAD,Load Game,טעינת משחק
@@ -75702,16 +75702,16 @@ MAIN_MENU_OPTIONS,Options,אפשרויות
 MAIN_MENU_QUIT_TO_DESKTOP,Quit,יציאה
 MAIN_MENU_QUIT_TO_MENU,Main Menu,תפריט ראשי
 MAIN_MENU_SAVE,Save Game,שמירת משחק
-MENU_CONSOLES_AUTOSAVE,AUTOSAVE,
+MENU_CONSOLES_AUTOSAVE,AUTOSAVE,שמירה אוטומטית
 MENU_CONSOLES_CONTINUE,CONTINUE,המשך
-MENU_CONSOLES_EXIT,EXIT,
+MENU_CONSOLES_EXIT,EXIT,יציאה
 MENU_CONSOLES_LOAD,LOAD,טעינה
-MENU_CONSOLES_NEW_GAME,NEW GAME,
-MENU_CONSOLES_OPTIONS,OPTIONS,
-MENU_CONSOLES_QUIT,QUIT,
-MENU_CONSOLES_SAVE,SAVE,
+MENU_CONSOLES_NEW_GAME,NEW GAME,משחק חדש
+MENU_CONSOLES_OPTIONS,OPTIONS,אפשרויות
+MENU_CONSOLES_QUIT,QUIT,יציאה
+MENU_CONSOLES_SAVE,SAVE,שמירה
 MODIFIABLE_LABEL_DAMAGE,Damage,
-MORALE,Morale,
+MORALE,Morale,מורל
 Messages/CHARSHEET_FINALIZE_POINTS,Finalize Skill Point distribution?,
 Messages/CONFIRMATION_DELETE_ALL_SAVE,Are you most certainly and definitely willing to part with {0} Save Games?,
 Messages/CONFIRMATION_DELETE_SAVE,Are you most certainly and definitely willing to part with the Save Game titled {0}?,
@@ -75869,7 +75869,7 @@ PORTRAIT_HARDCORE_TOOLTIP_DESCRIPTION,Hardcore mode is engaged. Good luck.,
 PORTRAIT_HARDCORE_TOOLTIP_TITLE,Hardcore Mode,
 QUICKTRAVEL_TRAVEL_HERE,Travel here,
 QUICKTRAVEL_YOU_ARE_HERE,You are here,
-QUIT_TO_DESKTOP_CONFIRMATION,Do you really want to quit the game?,
+QUIT_TO_DESKTOP_CONFIRMATION,Do you really want to quit the game?,באמת לצאת מהמשחק?
 QUIT_TO_MAIN_MENU_CONFIRMATION,Do you really want to go back to main menu?,באמת לחזור לתפריט הראשי?
 RANK_APPEND_CHARACHTER_CREATION_LABEL,rank,
 RANK_FROM_CHARACHTER_CREATION_LABEL,Rank from character creation,
