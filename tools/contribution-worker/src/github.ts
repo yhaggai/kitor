@@ -123,7 +123,14 @@ export async function openPR(
     )
       throw new HttpError(409, "Submission branch differs from expected corrections");
   } else {
-    const commit = await correctionCommit(input.base_sha, input.base_sha, config, csv, manifest, token);
+    const commit = await correctionCommit(
+      input.base_sha,
+      input.base_sha,
+      config,
+      csv,
+      manifest,
+      token
+    );
     await github(`${endpoint}/git/refs`, token, { ref: `refs/heads/${head}`, sha: commit });
   }
   const pr = await github(`${endpoint}/pulls`, token, {
@@ -262,7 +269,12 @@ export async function canAppendPR(
   if (!fork) return false;
   if (fork === input.base_sha) return true;
   try {
-    return await editedRowsMatch(await source(config.path, fork, token), upstream, input.edits, config);
+    return await editedRowsMatch(
+      await source(config.path, fork, token),
+      upstream,
+      input.edits,
+      config
+    );
   } catch (error) {
     if (error instanceof GitHubError && error.upstreamStatus === 404) return false;
     throw error;
@@ -289,7 +301,14 @@ export async function appendPR(pr: OpenPull, input: Correction, token: string) {
       config.id === "drifter"
         ? manifestChecksum(await source(MANIFEST, current.head.sha, token), await hash(csv))
         : undefined;
-    const commit = await correctionCommit(current.head.sha, input.base_sha, config, csv, manifest, token);
+    const commit = await correctionCommit(
+      current.head.sha,
+      input.base_sha,
+      config,
+      csv,
+      manifest,
+      token
+    );
     const latest: OpenPull = await github(path, token);
     if (
       latest.state !== "open" ||
