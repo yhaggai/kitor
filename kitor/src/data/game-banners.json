@@ -182,5 +182,10 @@
   "broken-sword-reforged": {
     "he": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2544110/f52b49bc93e30927c9c83a8f3414208cb5144dcb/library_hero.jpg",
     "aspectRatio": 3.096774193548387
+  },
+  "oxenfree": {
+    "en": "https://assets.kitor.click/banners/oxenfree/en/d091472fd716.jpg",
+    "he": "https://assets.kitor.click/banners/oxenfree/he/0ee6c4a07188.png",
+    "aspectRatio": 3.093969144460028
   }
 }

@@ -11545,6 +11545,56 @@
           "note": "Generated artwork differs in faces and background details."
         }
       }
+    },
+    {
+      "game_id": "oxenfree",
+      "title": "OXENFREE",
+      "title_he": "אוקסנפרי",
+      "covers": {
+        "en": {
+          "file": "covers/oxenfree/en/c89d03d2cba1.jpg",
+          "sha256": "c89d03d2cba14ca17d7d9b3e270d49162c828b9aeef25fdcb4e6f77ecf724c72",
+          "bytes": 172829,
+          "width": 600,
+          "height": 900,
+          "object_key": "covers/oxenfree/en/c89d03d2cba1.jpg",
+          "original_url": "https://assets.kitor.click/covers/oxenfree/en/c89d03d2cba1.jpg",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/oxenfree/en/c89d03d2cba1.jpg",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/oxenfree/en/c89d03d2cba1.jpg",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/oxenfree/en/c89d03d2cba1.jpg"
+          },
+          "source": {
+            "source": "Steam",
+            "source_page": "https://store.steampowered.com/app/388880/",
+            "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388880/library_600x900_2x.jpg"
+          },
+          "method": "Steam library artwork"
+        },
+        "he": {
+          "file": "covers/oxenfree/he/04e6e50d39df.png",
+          "sha256": "04e6e50d39df1e85fd65a361627a6fd070aa93553669be69dd1cf061ad9e68d3",
+          "bytes": 2087965,
+          "width": 1024,
+          "height": 1536,
+          "object_key": "covers/oxenfree/he/04e6e50d39df.png",
+          "original_url": "https://assets.kitor.click/covers/oxenfree/he/04e6e50d39df.png",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/oxenfree/he/04e6e50d39df.png",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/oxenfree/he/04e6e50d39df.png",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/oxenfree/he/04e6e50d39df.png"
+          },
+          "source": {
+            "source": "Steam",
+            "source_page": "https://store.steampowered.com/app/388880/",
+            "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388880/library_600x900_2x.jpg"
+          },
+          "method": "ImageGen localization",
+          "text": "אוקסנפרי",
+          "prompt": "Edit this exact 2:3 portrait, replace only OXENFREE in its bottom margin with the exact Hebrew title אוקסנפרי in ultra-thin mint green geometric lettering with a fine horizontal line through its middle. Keep every letter distinct. Preserve artwork, framing, figures, composition and palette. No other text.",
+          "review": "Hebrew title reviewed. Generated adaptation differs slightly in illustration and lighting."
+        }
+      }
     }
   ],
   "updated_on": "2026-12-16"

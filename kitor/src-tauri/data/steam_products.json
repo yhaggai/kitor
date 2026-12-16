@@ -2132,5 +2132,55 @@
     "copy_paths": [
       "Unavowed.app"
     ]
+  },
+  {
+    "app_id": 388880,
+    "depot_id": 388881,
+    "platform": "windows",
+    "title": "OXENFREE",
+    "importer": "layout",
+    "cache_key": "388880-388881",
+    "games": [
+      {
+        "id": "oxenfree",
+        "title": "OXENFREE",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "OXENFREE.exe",
+      "OXENFREE_Data/resources.assets",
+      "OXENFREE_Data/Managed/Assembly-CSharp.dll",
+      "OXENFREE_Data/app.info"
+    ],
+    "copy_depot": true
+  },
+  {
+    "app_id": 388880,
+    "depot_id": 388882,
+    "title": "OXENFREE",
+    "importer": "layout",
+    "cache_key": "388880-388882",
+    "games": [
+      {
+        "id": "oxenfree",
+        "title": "OXENFREE",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "OXENFREE.app/Contents/MacOS/OXENFREE",
+      "OXENFREE.app/Contents/Resources/Data/resources.assets",
+      "OXENFREE.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+      "OXENFREE.app/Contents/Resources/Data/app.info"
+    ],
+    "executable_paths": [
+      "OXENFREE.app/Contents/MacOS/OXENFREE"
+    ],
+    "copy_paths": [
+      "OXENFREE.app"
+    ]
   }
 ]

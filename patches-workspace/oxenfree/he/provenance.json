@@ -1,0 +1,34 @@
+{
+  "release_ready": false,
+  "game_id": "oxenfree",
+  "version": "1.0.0",
+  "catalog": "patches-metadata/179_oxenfree.json",
+  "source": "https://store.steampowered.com/app/388880/",
+  "build_id": 21724823,
+  "verified_on": "2026-12-15",
+  "supported_builds": [
+    {
+      "store": "steam",
+      "platform": "windows",
+      "depot_id": "388881",
+      "manifest_id": "3021993810711723171",
+      "evidence": "patches-workspace/oxenfree/he/provenance.json",
+      "build_id": "21724823"
+    },
+    {
+      "store": "steam",
+      "platform": "osx",
+      "depot_id": "388882",
+      "manifest_id": "2676463719963793922",
+      "evidence": "patches-workspace/oxenfree/he/provenance.json",
+      "build_id": "21724823"
+    }
+  ],
+  "credits": "Original Hebrew localization shipped with OXENFREE. Kitor provides the language unlock only.",
+  "distribution": "No original assembly, translation, font or audio distributed. Reconstruction recipes only.",
+  "package": {
+    "filename": "oxenfree-he-1.0.0.zip",
+    "sha256": "36112ddf9bc95fde9ae1dbdb386922716d1524e58ab982c26ef35318b24cdc0a",
+    "bytes": 2693
+  }
+}

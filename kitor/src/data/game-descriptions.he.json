@@ -277,5 +277,11 @@
     "metadataSource": "patches-metadata/024_broken_sword_the_shadow_of_the_templars.json",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/893408704596560/",
     "communityTranslation": true
+  },
+  "oxenfree": {
+    "description": "אלכס וחבריה מגיעים למסיבה באי אדוארדס ופותחים בטעות שער לעולם הרוחות.",
+    "metadataSource": "patches-metadata/179_oxenfree.json",
+    "sourceUrl": "https://store.steampowered.com/app/388880/",
+    "communityTranslation": false
   }
 }

@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-15",
+  "bucket": "kitor-assets",
+  "results": [
+    {
+      "url": "https://assets.kitor.click/covers/oxenfree/en/c89d03d2cba1.jpg",
+      "sha256": "c89d03d2cba14ca17d7d9b3e270d49162c828b9aeef25fdcb4e6f77ecf724c72",
+      "bytes": 172829,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/oxenfree/en/c89d03d2cba1.jpg",
+      "sha256": "04c8fc4bd9986633fb3e196f9174d3f74283df6ad8935d62b86b6ababab1df40",
+      "bytes": 12498,
+      "width": 240,
+      "height": 360
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/oxenfree/en/c89d03d2cba1.jpg",
+      "sha256": "d84bb6b657d68779c25239c71207f9f0b1976fea15b904585bbd3e564b207a4c",
+      "bytes": 53188,
+      "width": 480,
+      "height": 720
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/oxenfree/en/c89d03d2cba1.jpg",
+      "sha256": "881f0932e2975f60664b2f2fad4282a999cefd38c3f82fcafcab58bdd84458ab",
+      "bytes": 90680,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "url": "https://assets.kitor.click/covers/oxenfree/he/04e6e50d39df.png",
+      "sha256": "04e6e50d39df1e85fd65a361627a6fd070aa93553669be69dd1cf061ad9e68d3",
+      "bytes": 2087965,
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/oxenfree/he/04e6e50d39df.png",
+      "sha256": "fc14336809cd6de6a2e10f7ad1e13ddadf24ffe2a4d4e1f8aff234fe30ebdebd",
+      "bytes": 10356,
+      "width": 240,
+      "height": 360
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/oxenfree/he/04e6e50d39df.png",
+      "sha256": "9adebf908b27996cc1e9de519c058b844a3664adfb3b53761d54dfd94028ccbb",
+      "bytes": 35177,
+      "width": 480,
+      "height": 720
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/oxenfree/he/04e6e50d39df.png",
+      "sha256": "7207b4313ebaacae82ed6df4d47d9a8e5f0da3c5dfb0b5ba6b883f1d8d2548d9",
+      "bytes": 169588,
+      "width": 960,
+      "height": 1440
+    },
+    {
+      "url": "https://assets.kitor.click/banners/oxenfree/en/d091472fd716.jpg",
+      "sha256": "d091472fd716f2df17117c96c12a770c9207e8cd73791bf9c4b1a032524a77f7",
+      "bytes": 146016,
+      "width": 1920,
+      "height": 620
+    },
+    {
+      "url": "https://assets.kitor.click/banners/oxenfree/he/0ee6c4a07188.png",
+      "sha256": "0ee6c4a071885f211009e9d6a41761f154fcd167d9a33460aa5599837cf60f95",
+      "bytes": 1371313,
+      "width": 2206,
+      "height": 713
+    }
+  ]
+}
