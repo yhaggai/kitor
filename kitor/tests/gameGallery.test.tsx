@@ -27,6 +27,9 @@ test("all gallery images use Cloudflare and retain their source attribution", ()
         );
         expect(image.src).toContain("/screenshots/truberbrook/");
         expect(image).toHaveProperty("altHe");
+      } else if (id === "full-throttle-remastered") {
+        expect(image.sourceUrl).toBe("https://github.com/yhaggai/kitor/pull/175");
+        expect(image).toHaveProperty("altHe");
       } else {
         expect(new URL(image.sourceUrl).hostname).toBe("www.facebook.com");
       }
