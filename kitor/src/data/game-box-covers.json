@@ -1,4 +1,12 @@
 {
+  "truberbrook": {
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/truberbrook/en/64475af8a2f5.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/truberbrook/he/7a604300385b.png"
+    }
+  },
   "undertale": {
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/undertale/en/9145051fa004.jpg"

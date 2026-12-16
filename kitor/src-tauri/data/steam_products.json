@@ -1,5 +1,29 @@
 [
   {
+    "app_id": 757300,
+    "depot_id": 757302,
+    "platform": "osx",
+    "title": "Trüberbrook",
+    "importer": "layout",
+    "cache_key": "757300-757302-20285260",
+    "games": [
+      {
+        "id": "truberbrook",
+        "title": "Trüberbrook",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Truberbrook.app/Contents/MacOS/Truberbrook",
+      "Truberbrook.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+      "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets",
+      "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets.resS",
+      "Truberbrook.app/Contents/Resources/Data/resources.assets"
+    ],
+    "copy_depot": true
+  },
+  {
     "app_id": 317320,
     "depot_id": 317321,
     "platform": "windows",
@@ -1832,12 +1856,8 @@
       "Shivah.app/Contents/Resources/speech.vox",
       "Shivah.app/Contents/Resources/audio.vox"
     ],
-    "executable_paths": [
-      "Shivah.app/Contents/MacOS/AGS"
-    ],
-    "copy_paths": [
-      "Shivah.app"
-    ]
+    "executable_paths": ["Shivah.app/Contents/MacOS/AGS"],
+    "copy_paths": ["Shivah.app"]
   },
   {
     "app_id": 80310,
@@ -1890,11 +1910,7 @@
       "GeminiRue.app/Contents/Resources/speech.vox",
       "GeminiRue.app/Contents/Resources/audio.vox"
     ],
-    "executable_paths": [
-      "GeminiRue.app/Contents/MacOS/AGS"
-    ],
-    "copy_paths": [
-      "GeminiRue.app"
-    ]
+    "executable_paths": ["GeminiRue.app/Contents/MacOS/AGS"],
+    "copy_paths": ["GeminiRue.app"]
   }
 ]

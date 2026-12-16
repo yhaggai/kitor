@@ -1,4 +1,9 @@
 {
+  "truberbrook": {
+    "osx": {
+      "default": "patches-workspace/truberbrook/he/patch.osx.candidate.json"
+    }
+  },
   "moomin-midsummer-madness": {
     "windows": {
       "default": "patches-workspace/moomin-midsummer-madness/he/patch.windows.candidate.json"

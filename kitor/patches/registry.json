@@ -1,16 +1,141 @@
 {
   "games": [
     {
+      "scummvm_id": "truberbrook",
+      "tags": ["indie", "puzzle", "sci-fi", "story"],
+      "added_on": "2026-12-16",
+      "steam_app_id": 757300,
+      "title": "Trüberbrook",
+      "title_he": "טרוברברוק",
+      "translation_beta": true,
+      "platforms": {
+        "windows": false,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": ["Truberbrook.app/Contents/MacOS/Truberbrook"],
+        "file_patterns": []
+      },
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Truberbrook.app/Contents/MacOS/Truberbrook",
+                "Truberbrook.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets",
+                "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets.resS",
+                "Truberbrook.app/Contents/Resources/Data/resources.assets"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Truberbrook.app/Contents/MacOS/Truberbrook",
+                  "algorithm": "sha256",
+                  "values": ["5cb5d685bfdd36b585068df510e520fa47f55d278a1e4e1f98c06260915d90e2"]
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Truberbrook.app/Contents/MacOS/Truberbrook",
+                "Truberbrook.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets",
+                "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets.resS",
+                "Truberbrook.app/Contents/Resources/Data/resources.assets"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Truberbrook.app/Contents/MacOS/Truberbrook",
+                  "algorithm": "sha256",
+                  "values": ["5cb5d685bfdd36b585068df510e520fa47f55d278a1e4e1f98c06260915d90e2"]
+                }
+              ],
+              "ancestor": 1,
+              "selected_name": "Truberbrook.app"
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "osx": {
+                "program": "Truberbrook.app/Contents/MacOS/Truberbrook",
+                "required_files": [
+                  "Truberbrook.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                  "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets",
+                  "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets.resS",
+                  "Truberbrook.app/Contents/Resources/Data/resources.assets"
+                ],
+                "env": {
+                  "SteamAppId": "757300",
+                  "SteamGameId": "757300"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "osx": {
+                "program": "Truberbrook.app/Contents/MacOS/Truberbrook",
+                "required_files": [
+                  "Truberbrook.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                  "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets",
+                  "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets.resS",
+                  "Truberbrook.app/Contents/Resources/Data/resources.assets"
+                ],
+                "env": {
+                  "SteamAppId": "757300",
+                  "SteamGameId": "757300"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0-beta.3-download1",
+          "release_revision": 2,
+          "author": "Kitor",
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "20285260",
+              "depot_id": "757302",
+              "manifest_id": "7269893903435333418",
+              "evidence": "patches-workspace/truberbrook/he/README.md"
+            }
+          ],
+          "post_install_script": null,
+          "description": "תרגום עברי מנוקד לגרסת Steam ל־macOS. יש לבחור בעברית בתפריט שפת הכתוביות. כולל דיאלוגים, תפריטים, מסמכים ושלטים.",
+          "source_type": "github",
+          "filename": "truberbrook-he-0.1.0-beta.3-download1.zip",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-truberbrook-he-v0.1.0-beta.3-download1/truberbrook-he-0.1.0-beta.3-download1.zip",
+          "checksum": "f4bab62a5366de4feba2d28492b8beeb15afe74db5380a2e475728615485c071",
+          "file_size": 24373202,
+          "install_manifest": "patch.json"
+        }
+      ],
+      "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/truberbrook/en/64475af8a2f5.jpg"
+    },
+    {
       "scummvm_id": "nelly-cootalot",
       "added_on": "2026-12-16",
       "title": "Nelly Cootalot: The Fowl Fleet",
       "title_he": "נלי קוטלוט: צי העופות",
       "steam_app_id": 317320,
       "translation_beta": true,
-      "tags": [
-        "indie",
-        "story"
-      ],
+      "tags": ["indie", "story"],
       "cover_url": "https://assets.kitor.click/covers/nelly-cootalot/en/22f979df59e8.jpg",
       "platforms": {
         "windows": true,
@@ -102,9 +227,7 @@
             "commands": {
               "windows": {
                 "program": "Nelly.exe",
-                "required_files": [
-                  "Nelly_Data/app.info"
-                ],
+                "required_files": ["Nelly_Data/app.info"],
                 "env": {
                   "SteamAppId": "317320",
                   "SteamGameId": "317320"
@@ -130,11 +253,7 @@
       "scummvm_id": "undertale",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1456487183?price=undefined%2031.00",
-      "tags": [
-        "hot-kitor",
-        "indie",
-        "story"
-      ],
+      "tags": ["hot-kitor", "indie", "story"],
       "steam_app_id": 391540,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/undertale/9145051fa004.jpg",
       "title": "UNDERTALE",
@@ -145,9 +264,7 @@
         "linux": false
       },
       "detection_patterns": {
-        "unique_files": [
-          "UNDERTALE.exe"
-        ],
+        "unique_files": ["UNDERTALE.exe"],
         "file_patterns": []
       },
       "purchase_guide": null,
@@ -198,12 +315,8 @@
                 "method": "executable",
                 "program": "Contents/MacOS/Mac_Runner",
                 "working_directory": "bundle_resources",
-                "required_files": [
-                  "Contents/Resources/game.ios"
-                ],
-                "executable_files": [
-                  "Contents/MacOS/Mac_Runner"
-                ],
+                "required_files": ["Contents/Resources/game.ios"],
+                "executable_files": ["Contents/MacOS/Mac_Runner"],
                 "env": {
                   "SteamAppId": "391540",
                   "SteamGameId": "391540"
@@ -222,12 +335,8 @@
                 "method": "executable",
                 "program": "Contents/MacOS/Mac_Runner",
                 "working_directory": "bundle_resources",
-                "required_files": [
-                  "Contents/Resources/game.ios"
-                ],
-                "executable_files": [
-                  "Contents/MacOS/Mac_Runner"
-                ],
+                "required_files": ["Contents/Resources/game.ios"],
+                "executable_files": ["Contents/MacOS/Mac_Runner"],
                 "env": {
                   "SteamAppId": "391540",
                   "SteamGameId": "391540"
@@ -240,34 +349,23 @@
           "layouts": [
             {
               "root": ".",
-              "required_files": [
-                "Contents/Resources/game.ios",
-                "Contents/MacOS/Mac_Runner"
-              ],
+              "required_files": ["Contents/Resources/game.ios", "Contents/MacOS/Mac_Runner"],
               "data": "Contents/Resources"
             },
             {
               "root": "UNDERTALE.app",
-              "required_files": [
-                "Contents/Resources/game.ios",
-                "Contents/MacOS/Mac_Runner"
-              ],
+              "required_files": ["Contents/Resources/game.ios", "Contents/MacOS/Mac_Runner"],
               "data": "Contents/Resources"
             },
             {
               "root": ".",
-              "required_files": [
-                "Contents/Resources/game.ios",
-                "Contents/MacOS/Mac_Runner"
-              ],
+              "required_files": ["Contents/Resources/game.ios", "Contents/MacOS/Mac_Runner"],
               "data": "Contents/Resources",
               "ancestor": 2
             },
             {
               "root": ".",
-              "required_files": [
-                "UNDERTALE.exe"
-              ]
+              "required_files": ["UNDERTALE.exe"]
             }
           ],
           "mode": "layouts"
@@ -278,10 +376,7 @@
       "scummvm_id": "monkey-se",
       "added_on": "2025-12-28",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207666253?price=undefined%2031.00",
-      "tags": [
-        "classic",
-        "comedy"
-      ],
+      "tags": ["classic", "comedy"],
       "steam_app_id": 32360,
       "title": "The Secret of Monkey Island — Classic",
       "title_he": "הסוד של אי הקופים",
@@ -304,14 +399,8 @@
         ]
       },
       "detection_patterns": {
-        "unique_files": [
-          "Monkey1.pak",
-          "Monkey.exe",
-          "MISE.exe"
-        ],
-        "file_patterns": [
-          "*.pak"
-        ]
+        "unique_files": ["Monkey1.pak", "Monkey.exe", "MISE.exe"],
+        "file_patterns": ["*.pak"]
       },
       "purchase_guide": "monkey-se.md",
       "patches": [
@@ -335,22 +424,11 @@
             "commands": {
               "windows": {
                 "program": "MISE.exe",
-                "required_files": [
-                  "Monkey1.pak"
-                ],
+                "required_files": ["Monkey1.pak"],
                 "signatures": [
                   {
                     "path": "Monkey1.pak",
-                    "prefix": [
-                      75,
-                      65,
-                      80,
-                      76,
-                      0,
-                      0,
-                      128,
-                      63
-                    ]
+                    "prefix": [75, 65, 80, 76, 0, 0, 128, 63]
                   }
                 ],
                 "env": {
@@ -362,17 +440,10 @@
           },
           "patched": {
             "subdirectory": "hebrew",
-            "args": [
-              "--language=he",
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--language=he", "--fullscreen", "--auto-detect"]
           },
           "original_macos": {
-            "args": [
-              "--fullscreen",
-              "scumm:monkey"
-            ]
+            "args": ["--fullscreen", "scumm:monkey"]
           }
         }
       }
@@ -381,10 +452,7 @@
       "scummvm_id": "monkey2-se",
       "added_on": "2026-01-10",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1425039730?price=undefined%2031.00",
-      "tags": [
-        "classic",
-        "comedy"
-      ],
+      "tags": ["classic", "comedy"],
       "steam_app_id": 32460,
       "title": "Monkey Island 2: LeChuck's Revenge — Classic",
       "title_he": "אי הקופים 2 נקמתו של לצ׳אק",
@@ -407,13 +475,8 @@
         ]
       },
       "detection_patterns": {
-        "unique_files": [
-          "Monkey2.pak",
-          "Monkey2.exe"
-        ],
-        "file_patterns": [
-          "*.pak"
-        ]
+        "unique_files": ["Monkey2.pak", "Monkey2.exe"],
+        "file_patterns": ["*.pak"]
       },
       "purchase_guide": "monkey2-se.md",
       "patches": [
@@ -437,23 +500,11 @@
             "commands": {
               "windows": {
                 "program": "Monkey2.exe",
-                "required_files": [
-                  "monkey2.pak",
-                  "steam_api.dll"
-                ],
+                "required_files": ["monkey2.pak", "steam_api.dll"],
                 "signatures": [
                   {
                     "path": "monkey2.pak",
-                    "prefix": [
-                      75,
-                      65,
-                      80,
-                      76,
-                      0,
-                      0,
-                      128,
-                      63
-                    ]
+                    "prefix": [75, 65, 80, 76, 0, 0, 128, 63]
                   }
                 ],
                 "env": {
@@ -465,24 +516,13 @@
           },
           "patched": {
             "subdirectory": "hebrew",
-            "args": [
-              "--language=he",
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--language=he", "--fullscreen", "--auto-detect"]
           },
           "original_macos": {
-            "args": [
-              "--fullscreen",
-              "scumm:monkey2"
-            ]
+            "args": ["--fullscreen", "scumm:monkey2"]
           }
         },
-        "health_files": [
-          "Monkey2.exe",
-          "monkey2.pak",
-          "audio/SFXOriginal.xwb"
-        ],
+        "health_files": ["Monkey2.exe", "monkey2.pak", "audio/SFXOriginal.xwb"],
         "manual_patch_manifest": "manual-patches/monkey2-steam-he-1.1-kitor2/manifest.json"
       }
     },
@@ -490,11 +530,7 @@
       "scummvm_id": "sq1sci",
       "added_on": "2026-01-10",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658875?price=undefined%2031.00",
-      "tags": [
-        "classic",
-        "comedy",
-        "sci-fi"
-      ],
+      "tags": ["classic", "comedy", "sci-fi"],
       "steam_app_id": 10110,
       "title": "Space Quest I: Roger Wilco in the Sarien Encounter (VGA Remake)",
       "title_he": "מסע בחלל 1 VGA",
@@ -505,13 +541,8 @@
         "linux": true
       },
       "detection_patterns": {
-        "unique_files": [
-          "RESOURCE.000",
-          "SCIDHUV.EXE"
-        ],
-        "file_patterns": [
-          "RESOURCE.*"
-        ]
+        "unique_files": ["RESOURCE.000", "SCIDHUV.EXE"],
+        "file_patterns": ["RESOURCE.*"]
       },
       "purchase_guide": null,
       "patches": [
@@ -532,19 +563,10 @@
       "behavior": {
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--platform=dos",
-              "sci:sq1sci"
-            ]
+            "args": ["--fullscreen", "--platform=dos", "sci:sq1sci"]
           },
           "patched": {
-            "args": [
-              "--language=he",
-              "--fullscreen",
-              "--platform=dos",
-              "sci:sq1sci"
-            ]
+            "args": ["--language=he", "--fullscreen", "--platform=dos", "sci:sq1sci"]
           }
         },
         "detection": {
@@ -564,9 +586,7 @@
                   "kind": "digest",
                   "path": "RESOURCE.MAP",
                   "algorithm": "sha256",
-                  "values": [
-                    "b39d7965bb3413c01286525077be3aedde47fcd17b891ba16baea772416261d5"
-                  ]
+                  "values": ["b39d7965bb3413c01286525077be3aedde47fcd17b891ba16baea772416261d5"]
                 }
               ],
               "path_style": "preserve"
@@ -580,10 +600,7 @@
       "scummvm_id": "kyra1-cd",
       "added_on": "2026-01-11",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207659683?price=undefined%204.60",
-      "tags": [
-        "classic",
-        "fantasy"
-      ],
+      "tags": ["classic", "fantasy"],
       "title": "The Legend of Kyrandia",
       "title_he": "אגדת קירנדיה",
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/kyra1-cd/b9f9a5ade25d.jpeg",
@@ -605,14 +622,8 @@
         ]
       },
       "detection_patterns": {
-        "unique_files": [
-          "GEMCUT.PAK",
-          "KYRAGEM.PAK"
-        ],
-        "file_patterns": [
-          "*.PAK",
-          "*.VRM"
-        ],
+        "unique_files": ["GEMCUT.PAK", "KYRAGEM.PAK"],
+        "file_patterns": ["*.PAK", "*.VRM"],
         "detection_subdirectory": "DAT"
       },
       "purchase_guide": null,
@@ -634,18 +645,12 @@
       "behavior": {
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "kyra:kyra1"
-            ],
+            "args": ["--fullscreen", "kyra:kyra1"],
             "preparation": "kyrandia_signature",
             "scummvm_detection_file": "GEMCUT.PAK"
           },
           "patched": {
-            "args": [
-              "--fullscreen",
-              "kyra:kyra1"
-            ],
+            "args": ["--fullscreen", "kyra:kyra1"],
             "preparation": "kyrandia_signature",
             "scummvm_detection_file": "GEMCUT.PAK"
           }
@@ -656,10 +661,7 @@
       "scummvm_id": "pq1",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658902?price=undefined%2031.00",
-      "tags": [
-        "classic",
-        "detective"
-      ],
+      "tags": ["classic", "detective"],
       "steam_app_id": 494740,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/pq1/bb3cbf8ffefc.jpg",
       "title": "Police Quest: In Pursuit of the Death Angel (EGA)",
@@ -723,17 +725,10 @@
         },
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--fullscreen", "--auto-detect"]
           },
           "patched": {
-            "args": [
-              "--language=he",
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--language=he", "--fullscreen", "--auto-detect"]
           }
         }
       }
@@ -742,11 +737,7 @@
       "scummvm_id": "sq1",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658875?price=undefined%2031.00",
-      "tags": [
-        "classic",
-        "comedy",
-        "sci-fi"
-      ],
+      "tags": ["classic", "comedy", "sci-fi"],
       "steam_app_id": 10110,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/sq1/08cf78a61b31.jpg",
       "title": "Space Quest I: The Sarien Encounter (EGA)",
@@ -813,19 +804,10 @@
       "behavior": {
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--platform=dos",
-              "agi:sq1"
-            ]
+            "args": ["--fullscreen", "--platform=dos", "agi:sq1"]
           },
           "patched": {
-            "args": [
-              "--language=he",
-              "--fullscreen",
-              "--platform=dos",
-              "agi:sq1"
-            ]
+            "args": ["--language=he", "--fullscreen", "--platform=dos", "agi:sq1"]
           }
         },
         "detection": {
@@ -864,11 +846,7 @@
       "scummvm_id": "sq2",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658875?price=undefined%2031.00",
-      "tags": [
-        "classic",
-        "comedy",
-        "sci-fi"
-      ],
+      "tags": ["classic", "comedy", "sci-fi"],
       "steam_app_id": 10110,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/sq2/2f9730d67c73.jpg",
       "title": "Space Quest II: Vohaul’s Revenge",
@@ -937,19 +915,10 @@
       "behavior": {
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--platform=dos",
-              "agi:sq2"
-            ]
+            "args": ["--fullscreen", "--platform=dos", "agi:sq2"]
           },
           "patched": {
-            "args": [
-              "--language=he",
-              "--fullscreen",
-              "--platform=dos",
-              "agi:sq2"
-            ]
+            "args": ["--language=he", "--fullscreen", "--platform=dos", "agi:sq2"]
           }
         },
         "detection": {
@@ -988,11 +957,7 @@
       "scummvm_id": "sq3",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658875?price=undefined%2031.00",
-      "tags": [
-        "classic",
-        "comedy",
-        "sci-fi"
-      ],
+      "tags": ["classic", "comedy", "sci-fi"],
       "steam_app_id": 10110,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/sq3/48f13b56b776.jpeg",
       "title": "Space Quest III: The Pirates of Pestulon",
@@ -1036,39 +1001,23 @@
       "behavior": {
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--platform=dos",
-              "sci:sq3"
-            ]
+            "args": ["--fullscreen", "--platform=dos", "sci:sq3"]
           },
           "patched": {
-            "args": [
-              "--language=he",
-              "--fullscreen",
-              "--platform=dos",
-              "sci:sq3"
-            ]
+            "args": ["--language=he", "--fullscreen", "--platform=dos", "sci:sq3"]
           }
         },
         "detection": {
           "layouts": [
             {
               "root": ".",
-              "required_files": [
-                "RESOURCE.001",
-                "RESOURCE.002",
-                "RESOURCE.003",
-                "RESOURCE.MAP"
-              ],
+              "required_files": ["RESOURCE.001", "RESOURCE.002", "RESOURCE.003", "RESOURCE.MAP"],
               "file_checks": [
                 {
                   "kind": "digest",
                   "path": "RESOURCE.MAP",
                   "algorithm": "sha256",
-                  "values": [
-                    "9075d55e53cee2f70b75404bb215c5a37cfc2bb8803896706179a10b099efb42"
-                  ]
+                  "values": ["9075d55e53cee2f70b75404bb215c5a37cfc2bb8803896706179a10b099efb42"]
                 }
               ],
               "path_style": "preserve"
@@ -1082,11 +1031,7 @@
       "scummvm_id": "sq4",
       "added_on": "2026-11-01",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658833?price=undefined%2031.00",
-      "tags": [
-        "classic",
-        "comedy",
-        "sci-fi"
-      ],
+      "tags": ["classic", "comedy", "sci-fi"],
       "steam_app_id": 10110,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/sq4/en/7bf2aea312f3c85d.webp",
       "title": "Space Quest IV: Roger Wilco and the Time Rippers",
@@ -1140,19 +1085,13 @@
           "layouts": [
             {
               "root": ".",
-              "required_files": [
-                "RESOURCE.000",
-                "RESOURCE.AUD",
-                "RESOURCE.MAP"
-              ],
+              "required_files": ["RESOURCE.000", "RESOURCE.AUD", "RESOURCE.MAP"],
               "file_checks": [
                 {
                   "kind": "digest",
                   "path": "RESOURCE.MAP",
                   "algorithm": "sha256",
-                  "values": [
-                    "62384fb1813c1a140072ff84455736c96f28454b3f96a82211ce3dc5844aa4b6"
-                  ]
+                  "values": ["62384fb1813c1a140072ff84455736c96f28454b3f96a82211ce3dc5844aa4b6"]
                 }
               ],
               "path_style": "preserve"
@@ -1162,20 +1101,10 @@
         },
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--platform=dos",
-              "sci:sq4"
-            ]
+            "args": ["--fullscreen", "--platform=dos", "sci:sq4"]
           },
           "patched": {
-            "args": [
-              "--language=en",
-              "--subtitles",
-              "--fullscreen",
-              "--platform=dos",
-              "sci:sq4"
-            ]
+            "args": ["--language=en", "--subtitles", "--fullscreen", "--platform=dos", "sci:sq4"]
           }
         }
       }
@@ -1184,11 +1113,7 @@
       "scummvm_id": "sq5",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658833?price=undefined%2031.00",
-      "tags": [
-        "classic",
-        "comedy",
-        "sci-fi"
-      ],
+      "tags": ["classic", "comedy", "sci-fi"],
       "steam_app_id": 10110,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/sq5/8d60499f2931.webp",
       "title": "Space Quest V: The Next Mutation",
@@ -1221,39 +1146,23 @@
       "behavior": {
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--platform=dos",
-              "sci:sq5"
-            ]
+            "args": ["--fullscreen", "--platform=dos", "sci:sq5"]
           },
           "patched": {
-            "args": [
-              "--language=he",
-              "--fullscreen",
-              "--platform=dos",
-              "sci:sq5"
-            ]
+            "args": ["--language=he", "--fullscreen", "--platform=dos", "sci:sq5"]
           }
         },
         "detection": {
           "layouts": [
             {
               "root": ".",
-              "required_files": [
-                "RESOURCE.000",
-                "RESOURCE.AUD",
-                "RESOURCE.MAP",
-                "RESOURCE.MSG"
-              ],
+              "required_files": ["RESOURCE.000", "RESOURCE.AUD", "RESOURCE.MAP", "RESOURCE.MSG"],
               "file_checks": [
                 {
                   "kind": "digest",
                   "path": "RESOURCE.MAP",
                   "algorithm": "sha256",
-                  "values": [
-                    "148b5b8445399a347cf7d3286264902e8ef480f4e0544164678c92ee5be476d1"
-                  ]
+                  "values": ["148b5b8445399a347cf7d3286264902e8ef480f4e0544164678c92ee5be476d1"]
                 }
               ],
               "path_style": "preserve"
@@ -1266,9 +1175,7 @@
     {
       "scummvm_id": "sq6",
       "added_on": "2026-11-01",
-      "tags": [
-        "classic"
-      ],
+      "tags": ["classic"],
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658833?price=undefined%2031.00",
       "steam_app_id": 10110,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/sq6/en/c3a436d54e83.jpg",
@@ -1290,20 +1197,13 @@
           "layouts": [
             {
               "root": ".",
-              "required_files": [
-                "RESOURCE.000",
-                "RESOURCE.AUD",
-                "RESOURCE.MAP",
-                "RESOURCE.SFX"
-              ],
+              "required_files": ["RESOURCE.000", "RESOURCE.AUD", "RESOURCE.MAP", "RESOURCE.SFX"],
               "file_checks": [
                 {
                   "kind": "digest",
                   "path": "RESOURCE.MAP",
                   "algorithm": "sha256",
-                  "values": [
-                    "7ec15cbf5501af2b09e62f7a1f34d6a49d2978bf9a7b6f8c1c86c18e41a997b7"
-                  ]
+                  "values": ["7ec15cbf5501af2b09e62f7a1f34d6a49d2978bf9a7b6f8c1c86c18e41a997b7"]
                 }
               ],
               "path_style": "preserve"
@@ -1313,18 +1213,10 @@
         },
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--platform=dos",
-              "sci:sq6"
-            ]
+            "args": ["--fullscreen", "--platform=dos", "sci:sq6"]
           },
           "patched": {
-            "args": [
-              "--fullscreen",
-              "--platform=dos",
-              "sci:sq6"
-            ]
+            "args": ["--fullscreen", "--platform=dos", "sci:sq6"]
           }
         }
       }
@@ -1333,10 +1225,7 @@
       "scummvm_id": "torin",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207659044?price=undefined%2018.60",
-      "tags": [
-        "classic",
-        "fantasy"
-      ],
+      "tags": ["classic", "fantasy"],
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/torin/344dd7e600d6.jpeg",
       "title": "Torin’s Passage",
       "title_he": "המסע של טורין",
@@ -1381,10 +1270,7 @@
           "layouts": [
             {
               "root": ".",
-              "required_files": [
-                "resmap.000",
-                "ressci.000"
-              ],
+              "required_files": ["resmap.000", "ressci.000"],
               "file_checks": [
                 {
                   "kind": "digest",
@@ -1392,9 +1278,7 @@
                   "algorithm": "md5",
                   "bytes": 5000,
                   "size": 9799,
-                  "values": [
-                    "bb3b0b22ff08df54fbe2d06263409be6"
-                  ]
+                  "values": ["bb3b0b22ff08df54fbe2d06263409be6"]
                 },
                 {
                   "kind": "digest",
@@ -1402,9 +1286,7 @@
                   "algorithm": "md5",
                   "bytes": 5000,
                   "size": 55973887,
-                  "values": [
-                    "693a259d346c9360f4a0c11fdaae430a"
-                  ]
+                  "values": ["693a259d346c9360f4a0c11fdaae430a"]
                 }
               ],
               "path_style": "preserve"
@@ -1414,17 +1296,10 @@
         },
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--fullscreen", "--auto-detect"]
           },
           "patched": {
-            "args": [
-              "--language=he",
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--language=he", "--fullscreen", "--auto-detect"]
           }
         }
       }
@@ -1432,11 +1307,7 @@
     {
       "scummvm_id": "spyfox",
       "added_on": "2026-10-25",
-      "tags": [
-        "classic",
-        "kids",
-        "comedy"
-      ],
+      "tags": ["classic", "kids", "comedy"],
       "steam_app_id": 283980,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/spyfox/f79e51735fc4.jpg",
       "title": "Spy Fox in Dry Cereal",
@@ -1447,9 +1318,7 @@
         "linux": false
       },
       "detection_patterns": {
-        "unique_files": [
-          "spyfox.he0"
-        ],
+        "unique_files": ["spyfox.he0"],
         "file_patterns": []
       },
       "purchase_guide": null,
@@ -1471,17 +1340,10 @@
       "behavior": {
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--fullscreen", "--auto-detect"]
           },
           "patched": {
-            "args": [
-              "--language=he",
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--language=he", "--fullscreen", "--auto-detect"]
           }
         }
       }
@@ -1490,10 +1352,7 @@
       "scummvm_id": "pajama",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1434542135?price=undefined%2031.00",
-      "tags": [
-        "classic",
-        "kids"
-      ],
+      "tags": ["classic", "kids"],
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/pajama/800dc7a2b316.jpg",
       "title": "Pajama Sam: No Need to Hide When It’s Dark Outside",
       "title_he": "פיג׳מה סם",
@@ -1503,9 +1362,7 @@
         "linux": false
       },
       "detection_patterns": {
-        "unique_files": [
-          "pajama.he0"
-        ],
+        "unique_files": ["pajama.he0"],
         "file_patterns": []
       },
       "purchase_guide": null,
@@ -1531,18 +1388,10 @@
       "behavior": {
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--fullscreen", "--auto-detect"]
           },
           "patched": {
-            "args": [
-              "--subtitles",
-              "--language=he",
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--subtitles", "--language=he", "--fullscreen", "--auto-detect"]
           }
         }
       }
@@ -1551,11 +1400,7 @@
       "scummvm_id": "toonstruck",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207666633?price=undefined%2062.00",
-      "tags": [
-        "classic",
-        "comedy",
-        "fantasy"
-      ],
+      "tags": ["classic", "comedy", "fantasy"],
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/toonstruck/fbd6de512350.jpg",
       "title": "Toonstruck",
       "title_he": "טונסטרק",
@@ -1591,32 +1436,20 @@
       "behavior": {
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--fullscreen", "--auto-detect"]
           },
           "patched": {
-            "args": [
-              "--language=he",
-              "--fullscreen",
-              "--auto-detect"
-            ],
+            "args": ["--language=he", "--fullscreen", "--auto-detect"],
             "runtime": "scummvm-toon-hebrew",
             "runtime_data": "toon.dat"
           }
         },
         "detection": {
-          "extra_subdirectories": [
-            "Toonstruck"
-          ],
+          "extra_subdirectories": ["Toonstruck"],
           "layouts": [
             {
               "root": ".",
-              "required_files": [
-                "MISC/TOONFONT.CAF",
-                "MISC/TOONSTRK.RES"
-              ],
+              "required_files": ["MISC/TOONFONT.CAF", "MISC/TOONSTRK.RES"],
               "path_style": "preserve"
             }
           ],
@@ -1628,11 +1461,7 @@
       "scummvm_id": "gob2",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658846?price=undefined%2018.60",
-      "tags": [
-        "classic",
-        "puzzle",
-        "fantasy"
-      ],
+      "tags": ["classic", "puzzle", "fantasy"],
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gob2/e7017e6b020e.jpeg",
       "title": "Gobliins 2: The Prince Buffoon",
       "title_he": "גובלינים 2",
@@ -1675,17 +1504,10 @@
       "behavior": {
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--fullscreen", "--auto-detect"]
           },
           "patched": {
-            "args": [
-              "--language=he",
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--language=he", "--fullscreen", "--auto-detect"]
           }
         }
       }
@@ -1694,11 +1516,7 @@
       "scummvm_id": "tlj",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658794?price=undefined%209.30",
-      "tags": [
-        "classic",
-        "fantasy",
-        "story"
-      ],
+      "tags": ["classic", "fantasy", "story"],
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/tlj/7caffc0e3eb6.jpeg",
       "title": "The Longest Journey",
       "title_he": "המסע הארוך ביותר",
@@ -1788,17 +1606,10 @@
         },
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--fullscreen", "--auto-detect"]
           },
           "patched": {
-            "args": [
-              "--language=he",
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--language=he", "--fullscreen", "--auto-detect"]
           }
         }
       },
@@ -1808,10 +1619,7 @@
       "scummvm_id": "sky",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658695?price=Free",
-      "tags": [
-        "classic",
-        "sci-fi"
-      ],
+      "tags": ["classic", "sci-fi"],
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/sky/a66d8fcd68f6.jpg",
       "title": "Beneath a Steel Sky",
       "title_he": "מתחת לשמי הפלדה",
@@ -1821,9 +1629,7 @@
         "linux": false
       },
       "detection_patterns": {
-        "unique_files": [
-          "sky.dsk"
-        ],
+        "unique_files": ["sky.dsk"],
         "file_patterns": []
       },
       "purchase_guide": null,
@@ -1849,17 +1655,10 @@
       "behavior": {
         "launch": {
           "original": {
-            "args": [
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--fullscreen", "--auto-detect"]
           },
           "patched": {
-            "args": [
-              "--language=he",
-              "--fullscreen",
-              "--auto-detect"
-            ]
+            "args": ["--language=he", "--fullscreen", "--auto-detect"]
           }
         }
       }
@@ -1867,11 +1666,7 @@
     {
       "scummvm_id": "stanley-parable",
       "added_on": "2026-10-25",
-      "tags": [
-        "indie",
-        "comedy",
-        "story"
-      ],
+      "tags": ["indie", "comedy", "story"],
       "steam_app_id": 221910,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/stanley-parable/924f717e3da0.jpg",
       "title": "The Stanley Parable (2013)",
@@ -1905,10 +1700,7 @@
           "layouts": [
             {
               "root": ".",
-              "required_files": [
-                "stanley.exe",
-                "thestanleyparable/gameinfo.txt"
-              ],
+              "required_files": ["stanley.exe", "thestanleyparable/gameinfo.txt"],
               "data": "."
             }
           ],
@@ -1919,17 +1711,12 @@
             "commands": {
               "windows": {
                 "program": "stanley.exe",
-                "required_files": [
-                  "thestanleyparable/gameinfo.txt"
-                ],
+                "required_files": ["thestanleyparable/gameinfo.txt"],
                 "env": {
                   "SteamAppId": "221910",
                   "SteamGameId": "221910"
                 },
-                "args": [
-                  "-game",
-                  "thestanleyparable"
-                ]
+                "args": ["-game", "thestanleyparable"]
               }
             }
           },
@@ -1937,17 +1724,12 @@
             "commands": {
               "windows": {
                 "program": "stanley.exe",
-                "required_files": [
-                  "thestanleyparable/gameinfo.txt"
-                ],
+                "required_files": ["thestanleyparable/gameinfo.txt"],
                 "env": {
                   "SteamAppId": "221910",
                   "SteamGameId": "221910"
                 },
-                "args": [
-                  "-game",
-                  "thestanleyparable"
-                ]
+                "args": ["-game", "thestanleyparable"]
               }
             }
           }
@@ -1958,11 +1740,7 @@
       "scummvm_id": "tesla-effect",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207664503?price=undefined%2012.40",
-      "tags": [
-        "detective",
-        "sci-fi",
-        "comedy"
-      ],
+      "tags": ["detective", "sci-fi", "comedy"],
       "steam_app_id": 261510,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/tesla-effect/77011ed8d30d.jpg",
       "title": "Tesla Effect: A Tex Murphy Adventure",
@@ -2041,11 +1819,7 @@
       "scummvm_id": "ethan-carter",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207665373?price=undefined%2062.00",
-      "tags": [
-        "indie",
-        "detective",
-        "story"
-      ],
+      "tags": ["indie", "detective", "story"],
       "steam_app_id": 258520,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/ethan-carter/1cb9c72fce73.jpg",
       "title": "The Vanishing of Ethan Carter (original)",
@@ -2093,9 +1867,7 @@
             "commands": {
               "windows": {
                 "program": "Binaries/Win64/AstronautsGame-Win64-Shipping.exe",
-                "required_files": [
-                  "AstronautsGame/Localization/AstronautsGame.enu"
-                ],
+                "required_files": ["AstronautsGame/Localization/AstronautsGame.enu"],
                 "env": {
                   "SteamAppId": "258520",
                   "SteamGameId": "258520"
@@ -2107,9 +1879,7 @@
             "commands": {
               "windows": {
                 "program": "Binaries/Win64/AstronautsGame-Win64-Shipping.exe",
-                "required_files": [
-                  "AstronautsGame/Localization/AstronautsGame.enu"
-                ],
+                "required_files": ["AstronautsGame/Localization/AstronautsGame.enu"],
                 "env": {
                   "SteamAppId": "258520",
                   "SteamGameId": "258520"
@@ -2124,9 +1894,7 @@
       "scummvm_id": "life-is-strange",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1931614212?price=undefined%2062.00",
-      "tags": [
-        "story"
-      ],
+      "tags": ["story"],
       "steam_app_id": 319630,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/life-is-strange/3129cec77590.jpg",
       "title": "Life Is Strange — Episodes 1–3",
@@ -2174,9 +1942,7 @@
             "commands": {
               "windows": {
                 "program": "Binaries/Win32/LifeIsStrange.exe",
-                "required_files": [
-                  "LifeIsStrangeGame/Localization/INT/CU_E1_1A.INT"
-                ],
+                "required_files": ["LifeIsStrangeGame/Localization/INT/CU_E1_1A.INT"],
                 "env": {
                   "SteamAppId": "319630",
                   "SteamGameId": "319630"
@@ -2188,9 +1954,7 @@
             "commands": {
               "windows": {
                 "program": "Binaries/Win32/LifeIsStrange.exe",
-                "required_files": [
-                  "LifeIsStrangeGame/Localization/INT/CU_E1_1A.INT"
-                ],
+                "required_files": ["LifeIsStrangeGame/Localization/INT/CU_E1_1A.INT"],
                 "env": {
                   "SteamAppId": "319630",
                   "SteamGameId": "319630"
@@ -2204,11 +1968,7 @@
     {
       "scummvm_id": "portal2",
       "added_on": "2026-10-25",
-      "tags": [
-        "puzzle",
-        "comedy",
-        "sci-fi"
-      ],
+      "tags": ["puzzle", "comedy", "sci-fi"],
       "steam_app_id": 620,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/portal2/716b26a850c5.jpg",
       "title": "Portal 2",
@@ -2219,9 +1979,7 @@
         "linux": false
       },
       "detection_patterns": {
-        "unique_files": [
-          "portal2.exe"
-        ],
+        "unique_files": ["portal2.exe"],
         "file_patterns": []
       },
       "patches": [
@@ -2244,11 +2002,7 @@
           "layouts": [
             {
               "root": ".",
-              "required_files": [
-                "portal2.exe",
-                "portal2/bin/client.dll",
-                "portal2/gameinfo.txt"
-              ],
+              "required_files": ["portal2.exe", "portal2/bin/client.dll", "portal2/gameinfo.txt"],
               "data": "."
             }
           ],
@@ -2259,10 +2013,7 @@
             "commands": {
               "windows": {
                 "program": "portal2.exe",
-                "required_files": [
-                  "portal2/bin/client.dll",
-                  "portal2/gameinfo.txt"
-                ],
+                "required_files": ["portal2/bin/client.dll", "portal2/gameinfo.txt"],
                 "env": {
                   "SteamAppId": "620",
                   "SteamGameId": "620"
@@ -2274,10 +2025,7 @@
             "commands": {
               "windows": {
                 "program": "portal2.exe",
-                "required_files": [
-                  "portal2/bin/client.dll",
-                  "portal2/gameinfo.txt"
-                ],
+                "required_files": ["portal2/bin/client.dll", "portal2/gameinfo.txt"],
                 "env": {
                   "SteamAppId": "620",
                   "SteamGameId": "620"
@@ -2292,11 +2040,7 @@
       "scummvm_id": "journey-down1",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/2093419598?price=undefined%20120.90",
-      "tags": [
-        "indie",
-        "comedy",
-        "story"
-      ],
+      "tags": ["indie", "comedy", "story"],
       "steam_app_id": 220090,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/journey-down1/593bbde1b4e9.jpg",
       "title": "The Journey Down: Chapter One",
@@ -2307,9 +2051,7 @@
         "linux": false
       },
       "detection_patterns": {
-        "unique_files": [
-          "jd1.gob"
-        ],
+        "unique_files": ["jd1.gob"],
         "file_patterns": []
       },
       "patches": [
@@ -2332,10 +2074,7 @@
           "layouts": [
             {
               "root": ".",
-              "required_files": [
-                "JourneyDown1.exe",
-                "jd1.gob"
-              ],
+              "required_files": ["JourneyDown1.exe", "jd1.gob"],
               "data": "."
             }
           ],
@@ -2346,9 +2085,7 @@
             "commands": {
               "windows": {
                 "program": "JourneyDown1.exe",
-                "required_files": [
-                  "jd1.gob"
-                ],
+                "required_files": ["jd1.gob"],
                 "env": {
                   "SteamAppId": "220090",
                   "SteamGameId": "220090"
@@ -2360,9 +2097,7 @@
             "commands": {
               "windows": {
                 "program": "JourneyDown1.exe",
-                "required_files": [
-                  "jd1.gob"
-                ],
+                "required_files": ["jd1.gob"],
                 "env": {
                   "SteamAppId": "220090",
                   "SteamGameId": "220090"
@@ -2377,11 +2112,7 @@
       "scummvm_id": "kathy-rain-dc",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/2036622572?price=undefined%2011.60",
-      "tags": [
-        "indie",
-        "detective",
-        "thriller"
-      ],
+      "tags": ["indie", "detective", "thriller"],
       "steam_app_id": 1395030,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/kathy-rain-dc/4d5873a538fd.jpg",
       "title": "Kathy Rain: Director's Cut",
@@ -2429,9 +2160,7 @@
             "commands": {
               "windows": {
                 "program": "KathyRainDirectorsCut.exe",
-                "required_files": [
-                  "KathyRainDirectorsCut_Data/resources.assets"
-                ],
+                "required_files": ["KathyRainDirectorsCut_Data/resources.assets"],
                 "env": {
                   "SteamAppId": "1395030",
                   "SteamGameId": "1395030"
@@ -2443,9 +2172,7 @@
             "commands": {
               "windows": {
                 "program": "KathyRainDirectorsCut.exe",
-                "required_files": [
-                  "KathyRainDirectorsCut_Data/resources.assets"
-                ],
+                "required_files": ["KathyRainDirectorsCut_Data/resources.assets"],
                 "env": {
                   "SteamAppId": "1395030",
                   "SteamGameId": "1395030"
@@ -2460,10 +2187,7 @@
       "scummvm_id": "drifter",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1629486561?price=undefined%2049.60",
-      "tags": [
-        "indie",
-        "thriller"
-      ],
+      "tags": ["indie", "thriller"],
       "steam_app_id": 1170570,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/drifter/8f903a5fb6f8.jpg",
       "title": "The Drifter",
@@ -2516,9 +2240,7 @@
                 "method": "app_bundle",
                 "program": "Contents/MacOS/The Drifter",
                 "working_directory": "bundle_parent",
-                "required_files": [
-                  "Contents/Resources/Data/globalgamemanagers"
-                ]
+                "required_files": ["Contents/Resources/Data/globalgamemanagers"]
               }
             }
           },
@@ -2533,9 +2255,7 @@
                 "method": "app_bundle",
                 "program": "Contents/MacOS/The Drifter",
                 "working_directory": "bundle_parent",
-                "required_files": [
-                  "Contents/Resources/Data/globalgamemanagers"
-                ]
+                "required_files": ["Contents/Resources/Data/globalgamemanagers"]
               }
             }
           }
@@ -2545,10 +2265,7 @@
           "layouts": [
             {
               "root": ".",
-              "required_files": [
-                "TheDrifter.exe",
-                "TheDrifter_Data/globalgamemanagers"
-              ]
+              "required_files": ["TheDrifter.exe", "TheDrifter_Data/globalgamemanagers"]
             },
             {
               "root": ".",
@@ -2573,10 +2290,7 @@
       "scummvm_id": "owlboy",
       "added_on": "2026-10-26",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1159880091?price=undefined%206.20",
-      "tags": [
-        "hot-kitor",
-        "indie"
-      ],
+      "tags": ["hot-kitor", "indie"],
       "steam_app_id": 115800,
       "title": "ילד הינשוף — Owlboy",
       "title_he": "ילד הינשוף",
@@ -2586,9 +2300,7 @@
         "linux": false
       },
       "detection_patterns": {
-        "unique_files": [
-          "Owlboy.exe"
-        ],
+        "unique_files": ["Owlboy.exe"],
         "file_patterns": []
       },
       "purchase_guide": "owlboy.md",
@@ -2650,9 +2362,7 @@
                   "FNA3D.dll",
                   "SDL2.dll"
                 ],
-                "required_directories": [
-                  "Data/Maps"
-                ]
+                "required_directories": ["Data/Maps"]
               },
               "osx": {
                 "root": "app_bundle",
@@ -2666,12 +2376,8 @@
                   "Contents/Resources/Data/versioninfo.txt",
                   "Contents/Resources/Data/Localizations/de.csv"
                 ],
-                "executable_files": [
-                  "Contents/MacOS/Owlboy"
-                ],
-                "required_directories": [
-                  "Contents/Resources/Data/Maps"
-                ]
+                "executable_files": ["Contents/MacOS/Owlboy"],
+                "required_directories": ["Contents/Resources/Data/Maps"]
               }
             },
             "validate_on_import": true
@@ -2688,9 +2394,7 @@
                   "FNA3D.dll",
                   "SDL2.dll"
                 ],
-                "required_directories": [
-                  "Data/Maps"
-                ]
+                "required_directories": ["Data/Maps"]
               },
               "osx": {
                 "root": "app_bundle",
@@ -2704,12 +2408,8 @@
                   "Contents/Resources/Data/versioninfo.txt",
                   "Contents/Resources/Data/Localizations/de.csv"
                 ],
-                "executable_files": [
-                  "Contents/MacOS/Owlboy"
-                ],
-                "required_directories": [
-                  "Contents/Resources/Data/Maps"
-                ]
+                "executable_files": ["Contents/MacOS/Owlboy"],
+                "required_directories": ["Contents/Resources/Data/Maps"]
               }
             },
             "validate_on_import": true
@@ -2727,9 +2427,7 @@
                 "Contents/Resources/Data/Localizations/de.csv"
               ],
               "data": "Contents/Resources",
-              "required_directories": [
-                "Contents/Resources/Data/Maps"
-              ]
+              "required_directories": ["Contents/Resources/Data/Maps"]
             },
             {
               "root": "Owlboy.app",
@@ -2741,9 +2439,7 @@
                 "Contents/Resources/Data/Localizations/de.csv"
               ],
               "data": "Contents/Resources",
-              "required_directories": [
-                "Contents/Resources/Data/Maps"
-              ]
+              "required_directories": ["Contents/Resources/Data/Maps"]
             },
             {
               "root": ".",
@@ -2756,9 +2452,7 @@
               ],
               "ancestor": 2,
               "data": "Contents/Resources",
-              "required_directories": [
-                "Contents/Resources/Data/Maps"
-              ],
+              "required_directories": ["Contents/Resources/Data/Maps"],
               "selected_name": "Resources"
             },
             {
@@ -2771,9 +2465,7 @@
                 "FNA3D.dll",
                 "SDL2.dll"
               ],
-              "required_directories": [
-                "Data/Maps"
-              ]
+              "required_directories": ["Data/Maps"]
             },
             {
               "root": ".",
@@ -2786,9 +2478,7 @@
                 "SDL2.dll"
               ],
               "ancestor": 1,
-              "required_directories": [
-                "Data/Maps"
-              ],
+              "required_directories": ["Data/Maps"],
               "selected_name": "Data"
             }
           ],
@@ -2799,10 +2489,7 @@
     {
       "scummvm_id": "tentacle",
       "added_on": "2026-10-26",
-      "tags": [
-        "classic",
-        "comedy"
-      ],
+      "tags": ["classic", "comedy"],
       "steam_app_id": 388210,
       "title": "Day of the Tentacle (Classic)",
       "title_he": "יומו של הטנטקל",
@@ -2812,9 +2499,7 @@
         "linux": false
       },
       "detection_patterns": {
-        "unique_files": [
-          "tenta.cle"
-        ],
+        "unique_files": ["tenta.cle"],
         "file_patterns": []
       },
       "purchase_guide": "tentacle.md",
@@ -2857,21 +2542,12 @@
       "behavior": {
         "launch": {
           "original": {
-            "args": [
-              "--platform=dos",
-              "--fullscreen",
-              "scumm:tentacle"
-            ],
+            "args": ["--platform=dos", "--fullscreen", "scumm:tentacle"],
             "preparation": "tentacle_classic"
           },
           "patched": {
             "subdirectory": "hebrew",
-            "args": [
-              "--language=he",
-              "--platform=dos",
-              "--fullscreen",
-              "scumm:tentacle"
-            ],
+            "args": ["--language=he", "--platform=dos", "--fullscreen", "scumm:tentacle"],
             "preparation": "tentacle_classic"
           }
         },
@@ -2879,10 +2555,7 @@
           "layouts": [
             {
               "root": ".",
-              "required_files": [
-                "tentacle.000",
-                "tentacle.001"
-              ],
+              "required_files": ["tentacle.000", "tentacle.001"],
               "file_checks": [
                 {
                   "kind": "digest",
@@ -2903,10 +2576,7 @@
             },
             {
               "root": "Contents/Resources/game/game",
-              "required_files": [
-                "tentacle.000",
-                "tentacle.001"
-              ],
+              "required_files": ["tentacle.000", "tentacle.001"],
               "file_checks": [
                 {
                   "kind": "digest",
@@ -2927,10 +2597,7 @@
             },
             {
               "root": "Contents/Resources/game",
-              "required_files": [
-                "tentacle.000",
-                "tentacle.001"
-              ],
+              "required_files": ["tentacle.000", "tentacle.001"],
               "file_checks": [
                 {
                   "kind": "digest",
@@ -2951,10 +2618,7 @@
             },
             {
               "root": "classic/en",
-              "required_files": [
-                "tentacle.000",
-                "tentacle.001"
-              ],
+              "required_files": ["tentacle.000", "tentacle.001"],
               "file_checks": [
                 {
                   "kind": "digest",
@@ -2983,16 +2647,7 @@
                 {
                   "kind": "prefix",
                   "path": "Dott.app/Contents/Resources/tenta.cle",
-                  "bytes": [
-                    75,
-                    65,
-                    80,
-                    76,
-                    0,
-                    0,
-                    128,
-                    63
-                  ],
+                  "bytes": [75, 65, 80, 76, 0, 0, 128, 63],
                   "min_size": 41
                 }
               ],
@@ -3000,24 +2655,12 @@
             },
             {
               "root": ".",
-              "required_files": [
-                "Dott.exe",
-                "tenta.cle"
-              ],
+              "required_files": ["Dott.exe", "tenta.cle"],
               "file_checks": [
                 {
                   "kind": "prefix",
                   "path": "tenta.cle",
-                  "bytes": [
-                    75,
-                    65,
-                    80,
-                    76,
-                    0,
-                    0,
-                    128,
-                    63
-                  ],
+                  "bytes": [75, 65, 80, 76, 0, 0, 128, 63],
                   "min_size": 41
                 }
               ],
@@ -3034,16 +2677,7 @@
                 {
                   "kind": "prefix",
                   "path": "Dott.app/Contents/Resources/tenta.cle",
-                  "bytes": [
-                    75,
-                    65,
-                    80,
-                    76,
-                    0,
-                    0,
-                    128,
-                    63
-                  ],
+                  "bytes": [75, 65, 80, 76, 0, 0, 128, 63],
                   "min_size": 41
                 }
               ],
@@ -3052,25 +2686,13 @@
             },
             {
               "root": ".",
-              "required_files": [
-                "Dott.exe",
-                "tenta.cle"
-              ],
+              "required_files": ["Dott.exe", "tenta.cle"],
               "ancestor": 1,
               "file_checks": [
                 {
                   "kind": "prefix",
                   "path": "tenta.cle",
-                  "bytes": [
-                    75,
-                    65,
-                    80,
-                    76,
-                    0,
-                    0,
-                    128,
-                    63
-                  ],
+                  "bytes": [75, 65, 80, 76, 0, 0, 128, 63],
                   "min_size": 41
                 }
               ],
@@ -3088,16 +2710,7 @@
                 {
                   "kind": "prefix",
                   "path": "Dott.app/Contents/Resources/tenta.cle",
-                  "bytes": [
-                    75,
-                    65,
-                    80,
-                    76,
-                    0,
-                    0,
-                    128,
-                    63
-                  ],
+                  "bytes": [75, 65, 80, 76, 0, 0, 128, 63],
                   "min_size": 41
                 }
               ],
@@ -3106,25 +2719,13 @@
             },
             {
               "root": ".",
-              "required_files": [
-                "Dott.exe",
-                "tenta.cle"
-              ],
+              "required_files": ["Dott.exe", "tenta.cle"],
               "ancestor": 3,
               "file_checks": [
                 {
                   "kind": "prefix",
                   "path": "tenta.cle",
-                  "bytes": [
-                    75,
-                    65,
-                    80,
-                    76,
-                    0,
-                    0,
-                    128,
-                    63
-                  ],
+                  "bytes": [75, 65, 80, 76, 0, 0, 128, 63],
                   "min_size": 41
                 }
               ],
@@ -3140,11 +2741,7 @@
       "scummvm_id": "day-of-the-tentacle-remastered",
       "added_on": "2026-10-26",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1456922969?price=undefined%2046.50",
-      "tags": [
-        "hot-kitor",
-        "classic",
-        "comedy"
-      ],
+      "tags": ["hot-kitor", "classic", "comedy"],
       "translation_beta": false,
       "steam_app_id": 388210,
       "title": "Day of the Tentacle Remastered",
@@ -3155,9 +2752,7 @@
         "linux": false
       },
       "detection_patterns": {
-        "unique_files": [
-          "tenta.cle"
-        ],
+        "unique_files": ["tenta.cle"],
         "file_patterns": []
       },
       "purchase_guide": "tentacle-remastered.md",
@@ -3194,25 +2789,14 @@
             "commands": {
               "windows": {
                 "program": "Dott.exe",
-                "required_files": [
-                  "tenta.cle"
-                ],
+                "required_files": ["tenta.cle"],
                 "env": {
                   "SteamAppId": "388210"
                 },
                 "signatures": [
                   {
                     "path": "tenta.cle",
-                    "prefix": [
-                      75,
-                      65,
-                      80,
-                      76,
-                      0,
-                      0,
-                      128,
-                      63
-                    ]
+                    "prefix": [75, 65, 80, 76, 0, 0, 128, 63]
                   }
                 ]
               },
@@ -3222,25 +2806,14 @@
                 "method": "executable",
                 "program": "Contents/MacOS/Dott",
                 "working_directory": "bundle_parent",
-                "required_files": [
-                  "Contents/Resources/tenta.cle"
-                ],
+                "required_files": ["Contents/Resources/tenta.cle"],
                 "env": {
                   "SteamAppId": "388210"
                 },
                 "signatures": [
                   {
                     "path": "Contents/Resources/tenta.cle",
-                    "prefix": [
-                      75,
-                      65,
-                      80,
-                      76,
-                      0,
-                      0,
-                      128,
-                      63
-                    ]
+                    "prefix": [75, 65, 80, 76, 0, 0, 128, 63]
                   }
                 ]
               }
@@ -3250,25 +2823,14 @@
             "commands": {
               "windows": {
                 "program": "Dott.exe",
-                "required_files": [
-                  "tenta.cle"
-                ],
+                "required_files": ["tenta.cle"],
                 "env": {
                   "SteamAppId": "388210"
                 },
                 "signatures": [
                   {
                     "path": "tenta.cle",
-                    "prefix": [
-                      75,
-                      65,
-                      80,
-                      76,
-                      0,
-                      0,
-                      128,
-                      63
-                    ]
+                    "prefix": [75, 65, 80, 76, 0, 0, 128, 63]
                   }
                 ]
               },
@@ -3278,25 +2840,14 @@
                 "method": "executable",
                 "program": "Contents/MacOS/Dott",
                 "working_directory": "bundle_parent",
-                "required_files": [
-                  "Contents/Resources/tenta.cle"
-                ],
+                "required_files": ["Contents/Resources/tenta.cle"],
                 "env": {
                   "SteamAppId": "388210"
                 },
                 "signatures": [
                   {
                     "path": "Contents/Resources/tenta.cle",
-                    "prefix": [
-                      75,
-                      65,
-                      80,
-                      76,
-                      0,
-                      0,
-                      128,
-                      63
-                    ]
+                    "prefix": [75, 65, 80, 76, 0, 0, 128, 63]
                   }
                 ]
               }
@@ -3316,16 +2867,7 @@
                 {
                   "kind": "prefix",
                   "path": "Dott.app/Contents/Resources/tenta.cle",
-                  "bytes": [
-                    75,
-                    65,
-                    80,
-                    76,
-                    0,
-                    0,
-                    128,
-                    63
-                  ],
+                  "bytes": [75, 65, 80, 76, 0, 0, 128, 63],
                   "min_size": 41
                 }
               ],
@@ -3333,24 +2875,12 @@
             },
             {
               "root": ".",
-              "required_files": [
-                "Dott.exe",
-                "tenta.cle"
-              ],
+              "required_files": ["Dott.exe", "tenta.cle"],
               "file_checks": [
                 {
                   "kind": "prefix",
                   "path": "tenta.cle",
-                  "bytes": [
-                    75,
-                    65,
-                    80,
-                    76,
-                    0,
-                    0,
-                    128,
-                    63
-                  ],
+                  "bytes": [75, 65, 80, 76, 0, 0, 128, 63],
                   "min_size": 41
                 }
               ],
@@ -3367,16 +2897,7 @@
                 {
                   "kind": "prefix",
                   "path": "Dott.app/Contents/Resources/tenta.cle",
-                  "bytes": [
-                    75,
-                    65,
-                    80,
-                    76,
-                    0,
-                    0,
-                    128,
-                    63
-                  ],
+                  "bytes": [75, 65, 80, 76, 0, 0, 128, 63],
                   "min_size": 41
                 }
               ],
@@ -3385,25 +2906,13 @@
             },
             {
               "root": ".",
-              "required_files": [
-                "Dott.exe",
-                "tenta.cle"
-              ],
+              "required_files": ["Dott.exe", "tenta.cle"],
               "ancestor": 1,
               "file_checks": [
                 {
                   "kind": "prefix",
                   "path": "tenta.cle",
-                  "bytes": [
-                    75,
-                    65,
-                    80,
-                    76,
-                    0,
-                    0,
-                    128,
-                    63
-                  ],
+                  "bytes": [75, 65, 80, 76, 0, 0, 128, 63],
                   "min_size": 41
                 }
               ],
@@ -3421,16 +2930,7 @@
                 {
                   "kind": "prefix",
                   "path": "Dott.app/Contents/Resources/tenta.cle",
-                  "bytes": [
-                    75,
-                    65,
-                    80,
-                    76,
-                    0,
-                    0,
-                    128,
-                    63
-                  ],
+                  "bytes": [75, 65, 80, 76, 0, 0, 128, 63],
                   "min_size": 41
                 }
               ],
@@ -3439,25 +2939,13 @@
             },
             {
               "root": ".",
-              "required_files": [
-                "Dott.exe",
-                "tenta.cle"
-              ],
+              "required_files": ["Dott.exe", "tenta.cle"],
               "ancestor": 3,
               "file_checks": [
                 {
                   "kind": "prefix",
                   "path": "tenta.cle",
-                  "bytes": [
-                    75,
-                    65,
-                    80,
-                    76,
-                    0,
-                    0,
-                    128,
-                    63
-                  ],
+                  "bytes": [75, 65, 80, 76, 0, 0, 128, 63],
                   "min_size": 41
                 }
               ],
@@ -3467,21 +2955,14 @@
           ],
           "mode": "layouts"
         },
-        "library_editions": [
-          "tentacle",
-          "day-of-the-tentacle-remastered"
-        ]
+        "library_editions": ["tentacle", "day-of-the-tentacle-remastered"]
       }
     },
     {
       "scummvm_id": "grim-fandango-remastered",
       "added_on": "2026-10-28",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207667183?price=undefined%2046.50",
-      "tags": [
-        "classic",
-        "comedy",
-        "detective"
-      ],
+      "tags": ["classic", "comedy", "detective"],
       "title": "Grim Fandango Remastered",
       "title_he": "גרים פנדנגו",
       "platforms": {
@@ -3496,9 +2977,7 @@
         "installers": []
       },
       "detection_patterns": {
-        "unique_files": [
-          "GrimFandango.exe"
-        ],
+        "unique_files": ["GrimFandango.exe"],
         "file_patterns": []
       },
       "patches": [
@@ -3532,9 +3011,7 @@
             "commands": {
               "windows": {
                 "program": "GrimFandango.exe",
-                "required_files": [
-                  "grim.en.tab"
-                ]
+                "required_files": ["grim.en.tab"]
               }
             }
           },
@@ -3542,9 +3019,7 @@
             "commands": {
               "windows": {
                 "program": "GrimFandango.exe",
-                "required_files": [
-                  "grim.en.tab"
-                ],
+                "required_files": ["grim.en.tab"],
                 "preparation": "grim_hebrew_preferences"
               }
             }
@@ -3556,11 +3031,7 @@
       "scummvm_id": "monkey-se-native",
       "added_on": "2026-10-28",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207666253?price=undefined%2031.00",
-      "tags": [
-        "hot-kitor",
-        "classic",
-        "comedy"
-      ],
+      "tags": ["hot-kitor", "classic", "comedy"],
       "translation_beta": false,
       "steam_app_id": 32360,
       "title": "The Secret of Monkey Island: Special Edition (Native Remastered)",
@@ -3584,14 +3055,8 @@
         ]
       },
       "detection_patterns": {
-        "unique_files": [
-          "Monkey1.pak",
-          "Monkey.exe",
-          "MISE.exe"
-        ],
-        "file_patterns": [
-          "*.pak"
-        ]
+        "unique_files": ["Monkey1.pak", "Monkey.exe", "MISE.exe"],
+        "file_patterns": ["*.pak"]
       },
       "purchase_guide": "monkey-se-native.md",
       "patches": [
@@ -3626,22 +3091,11 @@
             "commands": {
               "windows": {
                 "program": "MISE.exe",
-                "required_files": [
-                  "Monkey1.pak"
-                ],
+                "required_files": ["Monkey1.pak"],
                 "signatures": [
                   {
                     "path": "Monkey1.pak",
-                    "prefix": [
-                      75,
-                      65,
-                      80,
-                      76,
-                      0,
-                      0,
-                      128,
-                      63
-                    ]
+                    "prefix": [75, 65, 80, 76, 0, 0, 128, 63]
                   }
                 ],
                 "env": {
@@ -3655,22 +3109,11 @@
             "commands": {
               "windows": {
                 "program": "MISE.exe",
-                "required_files": [
-                  "Monkey1.pak"
-                ],
+                "required_files": ["Monkey1.pak"],
                 "signatures": [
                   {
                     "path": "Monkey1.pak",
-                    "prefix": [
-                      75,
-                      65,
-                      80,
-                      76,
-                      0,
-                      0,
-                      128,
-                      63
-                    ]
+                    "prefix": [75, 65, 80, 76, 0, 0, 128, 63]
                   }
                 ],
                 "env": {
@@ -3685,45 +3128,26 @@
           "layouts": [
             {
               "root": ".",
-              "required_files": [
-                "MISE.exe",
-                "Monkey1.pak"
-              ],
+              "required_files": ["MISE.exe", "Monkey1.pak"],
               "file_checks": [
                 {
                   "kind": "prefix",
                   "path": "Monkey1.pak",
-                  "bytes": [
-                    75,
-                    65,
-                    80,
-                    76,
-                    0,
-                    0,
-                    128,
-                    63
-                  ]
+                  "bytes": [75, 65, 80, 76, 0, 0, 128, 63]
                 }
               ]
             }
           ],
           "mode": "layouts"
         },
-        "library_editions": [
-          "monkey-se",
-          "monkey-se-native"
-        ]
+        "library_editions": ["monkey-se", "monkey-se-native"]
       }
     },
     {
       "scummvm_id": "monkey2-se-native",
       "added_on": "2026-10-28",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1425039730?price=undefined%2031.00",
-      "tags": [
-        "hot-kitor",
-        "classic",
-        "comedy"
-      ],
+      "tags": ["hot-kitor", "classic", "comedy"],
       "translation_beta": false,
       "steam_app_id": 32460,
       "title": "Monkey Island 2: LeChuck's Revenge Special Edition (Native Remastered)",
@@ -3747,13 +3171,8 @@
         ]
       },
       "detection_patterns": {
-        "unique_files": [
-          "Monkey2.pak",
-          "Monkey2.exe"
-        ],
-        "file_patterns": [
-          "*.pak"
-        ]
+        "unique_files": ["Monkey2.pak", "Monkey2.exe"],
+        "file_patterns": ["*.pak"]
       },
       "purchase_guide": "monkey2-se-native.md",
       "patches": [
@@ -3794,23 +3213,11 @@
             "commands": {
               "windows": {
                 "program": "Monkey2.exe",
-                "required_files": [
-                  "monkey2.pak",
-                  "steam_api.dll"
-                ],
+                "required_files": ["monkey2.pak", "steam_api.dll"],
                 "signatures": [
                   {
                     "path": "monkey2.pak",
-                    "prefix": [
-                      75,
-                      65,
-                      80,
-                      76,
-                      0,
-                      0,
-                      128,
-                      63
-                    ]
+                    "prefix": [75, 65, 80, 76, 0, 0, 128, 63]
                   }
                 ],
                 "env": {
@@ -3824,23 +3231,11 @@
             "commands": {
               "windows": {
                 "program": "Monkey2.exe",
-                "required_files": [
-                  "monkey2.pak",
-                  "steam_api.dll"
-                ],
+                "required_files": ["monkey2.pak", "steam_api.dll"],
                 "signatures": [
                   {
                     "path": "monkey2.pak",
-                    "prefix": [
-                      75,
-                      65,
-                      80,
-                      76,
-                      0,
-                      0,
-                      128,
-                      63
-                    ]
+                    "prefix": [75, 65, 80, 76, 0, 0, 128, 63]
                   }
                 ],
                 "env": {
@@ -3855,44 +3250,25 @@
           "layouts": [
             {
               "root": ".",
-              "required_files": [
-                "Monkey2.exe",
-                "monkey2.pak"
-              ],
+              "required_files": ["Monkey2.exe", "monkey2.pak"],
               "file_checks": [
                 {
                   "kind": "prefix",
                   "path": "monkey2.pak",
-                  "bytes": [
-                    75,
-                    65,
-                    80,
-                    76,
-                    0,
-                    0,
-                    128,
-                    63
-                  ]
+                  "bytes": [75, 65, 80, 76, 0, 0, 128, 63]
                 }
               ]
             }
           ],
           "mode": "layouts"
         },
-        "library_editions": [
-          "monkey2-se",
-          "monkey2-se-native"
-        ]
+        "library_editions": ["monkey2-se", "monkey2-se-native"]
       }
     },
     {
       "scummvm_id": "silver-pines",
       "added_on": "2026-10-31",
-      "tags": [
-        "indie",
-        "horror",
-        "thriller"
-      ],
+      "tags": ["indie", "horror", "thriller"],
       "steam_app_id": 2333000,
       "title": "Silver Pines",
       "title_he": "סילבר פיינס",
@@ -3948,9 +3324,7 @@
                   "SteamAppId": "2333000",
                   "SteamGameId": "2333000"
                 },
-                "args": [
-                  "-force-d3d11"
-                ]
+                "args": ["-force-d3d11"]
               }
             }
           },
@@ -3965,9 +3339,7 @@
                   "SteamAppId": "2333000",
                   "SteamGameId": "2333000"
                 },
-                "args": [
-                  "-force-d3d11"
-                ]
+                "args": ["-force-d3d11"]
               }
             }
           }
@@ -3978,10 +3350,7 @@
       "scummvm_id": "jenny-leclue",
       "added_on": "2026-11-06",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1285204674?price=undefined%2015.50",
-      "tags": [
-        "indie",
-        "detective"
-      ],
+      "tags": ["indie", "detective"],
       "steam_app_id": 319870,
       "title": "Jenny LeClue - Detectivu",
       "title_he": "ג׳ני לקלו – הבלשית",
@@ -4104,10 +3473,7 @@
     {
       "scummvm_id": "disco-elysium",
       "added_on": "2026-11-13",
-      "tags": [
-        "hot-kitor",
-        "detective"
-      ],
+      "tags": ["hot-kitor", "detective"],
       "steam_app_id": 632470,
       "title": "Disco Elysium – The Final Cut",
       "title_he": "דיסקו אליסיום",
@@ -4327,15 +3693,11 @@
             "commands": {
               "windows": {
                 "program": "disco.exe",
-                "required_files": [
-                  "disco_Data/app.info"
-                ]
+                "required_files": ["disco_Data/app.info"]
               },
               "osx": {
                 "program": "Contents/MacOS/Disco Elysium",
-                "required_files": [
-                  "Contents/Resources/Data/app.info"
-                ]
+                "required_files": ["Contents/Resources/Data/app.info"]
               }
             }
           },
@@ -4343,15 +3705,11 @@
             "commands": {
               "windows": {
                 "program": "disco.exe",
-                "required_files": [
-                  "disco_Data/app.info"
-                ]
+                "required_files": ["disco_Data/app.info"]
               },
               "osx": {
                 "program": "Contents/MacOS/Disco Elysium",
-                "required_files": [
-                  "Contents/Resources/Data/app.info"
-                ]
+                "required_files": ["Contents/Resources/Data/app.info"]
               }
             }
           }
@@ -4361,9 +3719,7 @@
     {
       "scummvm_id": "moomin-midsummer-madness",
       "added_on": "2026-11-14",
-      "tags": [
-        "hot-kitor"
-      ],
+      "tags": ["hot-kitor"],
       "steam_app_id": 4463520,
       "title": "Moomin: Midsummer Madness",
       "title_he": "מומינים: ההצגה הגדולה",
@@ -4431,9 +3787,7 @@
             "commands": {
               "windows": {
                 "program": "Summer/Adventure_UE5.exe",
-                "required_files": [
-                  "Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin"
-                ]
+                "required_files": ["Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin"]
               }
             }
           },
@@ -4441,9 +3795,7 @@
             "commands": {
               "windows": {
                 "program": "Summer/Adventure_UE5.exe",
-                "required_files": [
-                  "Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin"
-                ]
+                "required_files": ["Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin"]
               }
             }
           }
@@ -4453,11 +3805,7 @@
     {
       "scummvm_id": "shivah",
       "added_on": "2026-12-15",
-      "tags": [
-        "indie",
-        "detective",
-        "thriller"
-      ],
+      "tags": ["indie", "detective", "thriller"],
       "steam_app_id": 252370,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-shivah/en/136f2c23180e.jpg",
       "title": "The Shivah",
@@ -4516,12 +3864,8 @@
                 "method": "executable",
                 "program": "Contents/MacOS/AGS",
                 "working_directory": "bundle_resources",
-                "required_files": [
-                  "Contents/Resources/ac2game.dat"
-                ],
-                "executable_files": [
-                  "Contents/MacOS/AGS"
-                ],
+                "required_files": ["Contents/Resources/ac2game.dat"],
+                "executable_files": ["Contents/MacOS/AGS"],
                 "env": {
                   "SteamAppId": "252370",
                   "SteamGameId": "252370"
@@ -4540,12 +3884,8 @@
                 "method": "executable",
                 "program": "Contents/MacOS/AGS",
                 "working_directory": "bundle_resources",
-                "required_files": [
-                  "Contents/Resources/ac2game.dat"
-                ],
-                "executable_files": [
-                  "Contents/MacOS/AGS"
-                ],
+                "required_files": ["Contents/Resources/ac2game.dat"],
+                "executable_files": ["Contents/MacOS/AGS"],
                 "env": {
                   "SteamAppId": "252370",
                   "SteamGameId": "252370"
@@ -4653,10 +3993,7 @@
     {
       "scummvm_id": "gemini-rue",
       "added_on": "2026-12-15",
-      "tags": [
-        "indie",
-        "thriller"
-      ],
+      "tags": ["indie", "thriller"],
       "steam_app_id": 80310,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/en/92c7d3eaec51.jpg",
       "title": "Gemini Rue",
@@ -4715,12 +4052,8 @@
                 "method": "executable",
                 "program": "Contents/MacOS/AGS",
                 "working_directory": "bundle_resources",
-                "required_files": [
-                  "Contents/Resources/ac2game.dat"
-                ],
-                "executable_files": [
-                  "Contents/MacOS/AGS"
-                ],
+                "required_files": ["Contents/Resources/ac2game.dat"],
+                "executable_files": ["Contents/MacOS/AGS"],
                 "env": {
                   "SteamAppId": "80310",
                   "SteamGameId": "80310"
@@ -4739,12 +4072,8 @@
                 "method": "executable",
                 "program": "Contents/MacOS/AGS",
                 "working_directory": "bundle_resources",
-                "required_files": [
-                  "Contents/Resources/ac2game.dat"
-                ],
-                "executable_files": [
-                  "Contents/MacOS/AGS"
-                ],
+                "required_files": ["Contents/Resources/ac2game.dat"],
+                "executable_files": ["Contents/MacOS/AGS"],
                 "env": {
                   "SteamAppId": "80310",
                   "SteamGameId": "80310"
