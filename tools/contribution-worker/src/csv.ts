@@ -89,7 +89,10 @@ export async function apply(
 ): Promise<string> {
   const drifter = config.id === "drifter" || config.id === "drifter-logical";
   const pattern = new RegExp(config.tokens, "g");
-  const tokens = (s: string) => JSON.stringify((s.match(pattern) || []).sort());
+  const tokens = (s: string) => {
+    const matches = s.match(pattern) ?? [];
+    return JSON.stringify(config.id === "unavowed" ? matches : matches.sort());
+  };
   const locked = new Set(config.locked_keys);
   const seen = new Set<string>();
   const found = new Set<string>();

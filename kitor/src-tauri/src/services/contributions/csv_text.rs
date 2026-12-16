@@ -201,9 +201,11 @@ pub fn rows(config: &Catalog, source: &str) -> Result<Vec<Row>, String> {
     Ok(result)
 }
 
-fn tokens<'a>(pattern: &Regex, text: &'a str) -> Vec<&'a str> {
+fn tokens<'a>(pattern: &Regex, text: &'a str, preserve_order: bool) -> Vec<&'a str> {
     let mut result: Vec<_> = pattern.find_iter(text).map(|m| m.as_str()).collect();
-    result.sort_unstable();
+    if !preserve_order {
+        result.sort_unstable();
+    }
     result
 }
 
@@ -290,6 +292,7 @@ pub fn apply(
             } else {
                 before
             };
+            let preserve_token_order = config.id == "unavowed";
             if (config.id != "drifter"
                 && value.contains([
                     '\u{202a}', '\u{202b}', '\u{202c}', '\u{202d}', '\u{202e}', '\u{2066}',
@@ -299,7 +302,8 @@ pub fn apply(
                 || (config.id == "owlboy"
                     && before.split_once('|').map(|(_, suffix)| suffix)
                         != value.split_once('|').map(|(_, suffix)| suffix))
-                || tokens(&pattern, baseline) != tokens(&pattern, value)
+                || tokens(&pattern, baseline, preserve_token_order)
+                    != tokens(&pattern, value, preserve_token_order)
             {
                 return Err("Keep existing formatting and control tokens".into());
             }

@@ -79,5 +79,49 @@
     "rejected": {
       "2:Houseboat/example": "עוֹלֶה $7?"
     }
+  },
+  {
+    "catalog": "unavowed",
+    "source": "id,context,english,hebrew\ndemo,Scene,Hi $HERONAME[Meet $FRIEND1 in %02d minutes,שלום $HERONAME[הכירו את $FRIEND1 בעוד %02d דקות\n",
+    "expected": "id,context,english,hebrew\ndemo,Scene,Hi $HERONAME[Meet $FRIEND1 in %02d minutes,היי $HERONAME[הכירו את $FRIEND1 בעוד %02d דקות\n",
+    "edits": {
+      "3:demo": "היי $HERONAME[הכירו את $FRIEND1 בעוד %02d דקות"
+    },
+    "rejected": {
+      "3:demo": "היי [הכירו את $FRIEND1 בעוד %02d דקות"
+    }
+  },
+  {
+    "catalog": "unavowed",
+    "source": "id,context,english,hebrew\ndemo,Scene,Hi $HERONAME[Meet $FRIEND1 in %02d minutes,שלום $HERONAME[הכירו את $FRIEND1 בעוד %02d דקות\n",
+    "expected": "id,context,english,hebrew\ndemo,Scene,Hi $HERONAME[Meet $FRIEND1 in %02d minutes,היי $HERONAME[הכירו את $FRIEND1 בעוד %02d דקות\n",
+    "edits": {
+      "3:demo": "היי $HERONAME[הכירו את $FRIEND1 בעוד %02d דקות"
+    },
+    "rejected": {
+      "3:demo": "היי $HERONAME הכירו את $FRIEND1 בעוד %02d דקות"
+    }
+  },
+  {
+    "catalog": "unavowed",
+    "source": "id,context,english,hebrew\ndemo,Scene,Hi $HERONAME[Meet $FRIEND1 in %02d minutes,שלום $HERONAME[הכירו את $FRIEND1 בעוד %02d דקות\n",
+    "expected": "id,context,english,hebrew\ndemo,Scene,Hi $HERONAME[Meet $FRIEND1 in %02d minutes,היי $HERONAME[הכירו את $FRIEND1 בעוד %02d דקות\n",
+    "edits": {
+      "3:demo": "היי $HERONAME[הכירו את $FRIEND1 בעוד %02d דקות"
+    },
+    "rejected": {
+      "3:demo": "היי $FRIEND1[הכירו את $HERONAME בעוד %02d דקות"
+    }
+  },
+  {
+    "catalog": "unavowed",
+    "source": "id,context,english,hebrew\ndemo,Scene,Hi $HERONAME[Meet $FRIEND1 in %02d minutes,שלום $HERONAME[הכירו את $FRIEND1 בעוד %02d דקות\n",
+    "expected": "id,context,english,hebrew\ndemo,Scene,Hi $HERONAME[Meet $FRIEND1 in %02d minutes,היי $HERONAME[הכירו את $FRIEND1 בעוד %02d דקות\n",
+    "edits": {
+      "3:demo": "היי $HERONAME[הכירו את $FRIEND1 בעוד %02d דקות"
+    },
+    "rejected": {
+      "3:demo": "היי $HERONAME[הכירו את $FRIEND1 בעוד %d דקות"
+    }
   }
 ]
