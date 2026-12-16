@@ -1,4 +1,9 @@
 {
+  "open-roads": {
+    "windows": {
+      "default": "patches-workspace/open-roads/he/patch.windows.candidate.json"
+    }
+  },
   "moomin-midsummer-madness": {
     "windows": {
       "default": "patches-workspace/moomin-midsummer-madness/he/patch.windows.candidate.json"

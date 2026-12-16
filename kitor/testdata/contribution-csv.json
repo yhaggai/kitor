@@ -68,5 +68,16 @@
     "rejected": {
       "6:[\"scene\",0,\"text\"]": "שלום 3"
     }
+  },
+  {
+    "catalog": "open-roads",
+    "source": "key,english,hebrew\nHouseboat/example,Cost $6?,<i>מְחִיר</i> $6?\nHouseboat/second,Cost $6?,מְחִיר $6?\n",
+    "expected": "key,english,hebrew\nHouseboat/example,Cost $6?,<i>עוֹלֶה</i> $6?\nHouseboat/second,Cost $6?,מְחִיר $6?\n",
+    "edits": {
+      "2:Houseboat/example": "<i>עוֹלֶה</i> $6?"
+    },
+    "rejected": {
+      "2:Houseboat/example": "עוֹלֶה $7?"
+    }
   }
 ]
