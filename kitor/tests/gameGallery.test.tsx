@@ -4,15 +4,20 @@ import { GameGallery } from "../../packages/ui/src/components/GameGallery";
 import galleries from "../src/data/game-galleries.json";
 import { gameSummary, patchSummary } from "../src/lib/presentation";
 
-test("all gallery images use Cloudflare and retain their Facebook provenance", () => {
-  for (const images of Object.values(galleries)) {
+test("all gallery images use Cloudflare and retain their source provenance", () => {
+  for (const [id, images] of Object.entries(galleries)) {
     expect(images.length).toBeGreaterThan(0);
     expect(new Set(images.map((image) => image.src)).size).toBe(images.length);
     for (const image of images) {
       expect(image.src).toMatch(
         /^https:\/\/assets\.kitor\.click\/screenshots\/[^/]+\/[a-f0-9]{16}\.jpg$/
       );
-      expect(new URL(image.sourceUrl).hostname).toBe("www.facebook.com");
+      if (id === "truberbrook") {
+        expect(image.sourceUrl).toBe(
+          "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+        );
+        expect(image.src).toContain("/screenshots/truberbrook/");
+      } else expect(new URL(image.sourceUrl).hostname).toBe("www.facebook.com");
     }
   }
 });

@@ -1,11 +1,101 @@
 [
   {
-    "id": "undertale",
-    "tags": [
-      "hot-kitor",
-      "indie",
-      "story"
+    "id": "truberbrook",
+    "tags": ["indie", "puzzle", "sci-fi", "story"],
+    "added_on": "2026-12-16",
+    "title": "Trüberbrook",
+    "title_he": "טרוברברוק",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/truberbrook/en/64475af8a2f5.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/truberbrook/he/7a604300385b.png"
+      }
+    },
+    "platforms": {
+      "windows": false,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "בשנת 1967 זוכה הפיזיקאי האמריקאי הנס טנהאוזר בחופשה בכפר הגרמני טרוברברוק, בהגרלה שלא זכור לו שהשתתף בה. כשמישהו גונב את רשימות המחקר שלו מחדרו בפונדק, הנס יוצא בעקבות הגנב בעזרת האנתרופולוגית גרטשן.",
+    "descriptionEn": "In 1967, American physicist Hans Tannhauser wins a holiday in the German village of Trüberbrook in a lottery he can’t remember entering. When someone steals his research notes from his room at the inn, Hans and an anthropologist named Gretchen set out to find the thief.",
+    "sourceUrl": "https://store.steampowered.com/app/757300/",
+    "gallery": [
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/d59c85e544d3b9a1.jpg",
+        "alt": "Trüberbrook — Village concert under strings of lights with Hebrew dialogue",
+        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/a5944edaed8fa81a.jpg",
+        "alt": "Trüberbrook — Hebrew holiday postcard against the mountain landscape",
+        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/09ad81379840dabd.jpg",
+        "alt": "Trüberbrook — Hans in the sunlit guest room with Hebrew dialogue",
+        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/889a5b470dbf21d1.jpg",
+        "alt": "Trüberbrook — Hebrew newspaper reporting the village anniversary",
+        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/990beafd27c8f505.jpg",
+        "alt": "Trüberbrook — Projector-lit interrogation with Hebrew subtitles",
+        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/4e1fe83a612784a4.jpg",
+        "alt": "Trüberbrook — Guestbook with Hebrew comments and original signatures",
+        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/51db113781be9bb5.jpg",
+        "alt": "Trüberbrook — Research lab with a planetary model and Hebrew dialogue",
+        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/6a751e937f549727.jpg",
+        "alt": "Trüberbrook — Underground portal chamber with Hebrew subtitles",
+        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+      }
     ],
+    "screenshot": "https://assets.kitor.click/screenshots/truberbrook/d59c85e544d3b9a1.jpg",
+    "translationCredit": "Kitor",
+    "steamAppId": 757300
+  },
+  {
+    "id": "nelly-cootalot",
+    "tags": ["indie", "story"],
+    "added_on": "2026-12-16",
+    "title": "Nelly Cootalot: The Fowl Fleet",
+    "title_he": "נלי קוטלוט: צי העופות",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/nelly-cootalot/en/22f979df59e8.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/nelly-cootalot/he/8c8798952b4d.png"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": false,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "נלי קוטלוט, שודדת ים עם חולשה לציפורים, יוצאת בעקבות הברון רחב־זקן וצי העופות שחטף. בדרך לאוצר הים השביעי תפתרו חידות, תתחרו במרוצי אצילים ותמריאו בספינת אוויר לצד סבסטיאן, עוף המים השנון.",
+    "sourceUrl": "https://store.steampowered.com/app/317320/",
+    "translationCredit": "Kitor",
+    "steamAppId": 317320
+  },
+  {
+    "id": "undertale",
+    "tags": ["hot-kitor", "indie", "story"],
     "added_on": "2026-10-25",
     "title": "UNDERTALE",
     "title_he": "אנדרטייל",
@@ -31,10 +121,7 @@
   },
   {
     "id": "monkey-se",
-    "tags": [
-      "classic",
-      "comedy"
-    ],
+    "tags": ["classic", "comedy"],
     "added_on": "2025-12-28",
     "title": "The Secret of Monkey Island — Classic",
     "title_he": "הסוד של אי הקופים",
@@ -62,10 +149,7 @@
   },
   {
     "id": "monkey2-se",
-    "tags": [
-      "classic",
-      "comedy"
-    ],
+    "tags": ["classic", "comedy"],
     "added_on": "2026-01-10",
     "title": "Monkey Island 2: LeChuck's Revenge — Classic",
     "title_he": "אי הקופים 2 נקמתו של לצ׳אק",
@@ -93,11 +177,7 @@
   },
   {
     "id": "sq1sci",
-    "tags": [
-      "classic",
-      "comedy",
-      "sci-fi"
-    ],
+    "tags": ["classic", "comedy", "sci-fi"],
     "added_on": "2026-01-10",
     "title": "Space Quest I: Roger Wilco in the Sarien Encounter (VGA Remake)",
     "title_he": "מסע בחלל 1 VGA",
@@ -123,10 +203,7 @@
   },
   {
     "id": "kyra1-cd",
-    "tags": [
-      "classic",
-      "fantasy"
-    ],
+    "tags": ["classic", "fantasy"],
     "added_on": "2026-01-11",
     "title": "The Legend of Kyrandia",
     "title_he": "אגדת קירנדיה",
@@ -153,10 +230,7 @@
   },
   {
     "id": "pq1",
-    "tags": [
-      "classic",
-      "detective"
-    ],
+    "tags": ["classic", "detective"],
     "added_on": "2026-10-25",
     "title": "Police Quest: In Pursuit of the Death Angel (EGA)",
     "title_he": "משימה משטרתית",
@@ -182,11 +256,7 @@
   },
   {
     "id": "sq1",
-    "tags": [
-      "classic",
-      "comedy",
-      "sci-fi"
-    ],
+    "tags": ["classic", "comedy", "sci-fi"],
     "added_on": "2026-10-25",
     "title": "Space Quest I: The Sarien Encounter (EGA)",
     "title_he": "מסע בחלל 1 EGA",
@@ -212,11 +282,7 @@
   },
   {
     "id": "sq2",
-    "tags": [
-      "classic",
-      "comedy",
-      "sci-fi"
-    ],
+    "tags": ["classic", "comedy", "sci-fi"],
     "added_on": "2026-10-25",
     "title": "Space Quest II: Vohaul’s Revenge",
     "title_he": "מסע בחלל 2",
@@ -242,11 +308,7 @@
   },
   {
     "id": "sq3",
-    "tags": [
-      "classic",
-      "comedy",
-      "sci-fi"
-    ],
+    "tags": ["classic", "comedy", "sci-fi"],
     "added_on": "2026-10-25",
     "title": "Space Quest III: The Pirates of Pestulon",
     "title_he": "מסע בחלל 3",
@@ -273,11 +335,7 @@
   },
   {
     "id": "sq4",
-    "tags": [
-      "classic",
-      "comedy",
-      "sci-fi"
-    ],
+    "tags": ["classic", "comedy", "sci-fi"],
     "added_on": "2026-11-01",
     "title": "Space Quest IV: Roger Wilco and the Time Rippers",
     "title_he": "מסע בחלל IV: רוג׳ר וילקו וקורעי הזמן",
@@ -302,11 +360,7 @@
   },
   {
     "id": "sq5",
-    "tags": [
-      "classic",
-      "comedy",
-      "sci-fi"
-    ],
+    "tags": ["classic", "comedy", "sci-fi"],
     "added_on": "2026-10-25",
     "title": "Space Quest V: The Next Mutation",
     "title_he": "מסע בחלל 5",
@@ -332,9 +386,7 @@
   },
   {
     "id": "sq6",
-    "tags": [
-      "classic"
-    ],
+    "tags": ["classic"],
     "added_on": "2026-11-01",
     "title": "Space Quest 6: Roger Wilco in the Spinal Frontier",
     "title_he": "מסע בחלל 6",
@@ -359,10 +411,7 @@
   },
   {
     "id": "torin",
-    "tags": [
-      "classic",
-      "fantasy"
-    ],
+    "tags": ["classic", "fantasy"],
     "added_on": "2026-10-25",
     "title": "Torin’s Passage",
     "title_he": "המסע של טורין",
@@ -388,11 +437,7 @@
   },
   {
     "id": "spyfox",
-    "tags": [
-      "classic",
-      "kids",
-      "comedy"
-    ],
+    "tags": ["classic", "kids", "comedy"],
     "added_on": "2026-10-25",
     "title": "Spy Fox in Dry Cereal",
     "title_he": "ספיי פוקס",
@@ -418,10 +463,7 @@
   },
   {
     "id": "pajama",
-    "tags": [
-      "classic",
-      "kids"
-    ],
+    "tags": ["classic", "kids"],
     "added_on": "2026-10-25",
     "title": "Pajama Sam: No Need to Hide When It’s Dark Outside",
     "title_he": "פיג׳מה סם",
@@ -447,11 +489,7 @@
   },
   {
     "id": "toonstruck",
-    "tags": [
-      "classic",
-      "comedy",
-      "fantasy"
-    ],
+    "tags": ["classic", "comedy", "fantasy"],
     "added_on": "2026-10-25",
     "title": "Toonstruck",
     "title_he": "טונסטרק",
@@ -477,11 +515,7 @@
   },
   {
     "id": "gob2",
-    "tags": [
-      "classic",
-      "puzzle",
-      "fantasy"
-    ],
+    "tags": ["classic", "puzzle", "fantasy"],
     "added_on": "2026-10-25",
     "title": "Gobliins 2: The Prince Buffoon",
     "title_he": "גובלינים 2",
@@ -507,11 +541,7 @@
   },
   {
     "id": "tlj",
-    "tags": [
-      "classic",
-      "fantasy",
-      "story"
-    ],
+    "tags": ["classic", "fantasy", "story"],
     "added_on": "2026-10-25",
     "title": "The Longest Journey",
     "title_he": "המסע הארוך ביותר",
@@ -538,10 +568,7 @@
   },
   {
     "id": "sky",
-    "tags": [
-      "classic",
-      "sci-fi"
-    ],
+    "tags": ["classic", "sci-fi"],
     "added_on": "2026-10-25",
     "title": "Beneath a Steel Sky",
     "title_he": "מתחת לשמי הפלדה",
@@ -567,11 +594,7 @@
   },
   {
     "id": "stanley-parable",
-    "tags": [
-      "indie",
-      "comedy",
-      "story"
-    ],
+    "tags": ["indie", "comedy", "story"],
     "added_on": "2026-10-25",
     "title": "The Stanley Parable (2013)",
     "title_he": "המשל של סטנלי",
@@ -597,11 +620,7 @@
   },
   {
     "id": "tesla-effect",
-    "tags": [
-      "detective",
-      "sci-fi",
-      "comedy"
-    ],
+    "tags": ["detective", "sci-fi", "comedy"],
     "added_on": "2026-10-25",
     "title": "Tesla Effect: A Tex Murphy Adventure",
     "title_he": "אפקט טסלה",
@@ -627,11 +646,7 @@
   },
   {
     "id": "ethan-carter",
-    "tags": [
-      "indie",
-      "detective",
-      "story"
-    ],
+    "tags": ["indie", "detective", "story"],
     "added_on": "2026-10-25",
     "title": "The Vanishing of Ethan Carter (original)",
     "title_he": "ההיעלמות של איתן קרטר",
@@ -657,9 +672,7 @@
   },
   {
     "id": "life-is-strange",
-    "tags": [
-      "story"
-    ],
+    "tags": ["story"],
     "added_on": "2026-10-25",
     "title": "Life Is Strange — Episodes 1–3",
     "title_he": "החיים מוזרים",
@@ -685,11 +698,7 @@
   },
   {
     "id": "portal2",
-    "tags": [
-      "puzzle",
-      "comedy",
-      "sci-fi"
-    ],
+    "tags": ["puzzle", "comedy", "sci-fi"],
     "added_on": "2026-10-25",
     "title": "Portal 2",
     "title_he": "פורטל 2",
@@ -715,11 +724,7 @@
   },
   {
     "id": "journey-down1",
-    "tags": [
-      "indie",
-      "comedy",
-      "story"
-    ],
+    "tags": ["indie", "comedy", "story"],
     "added_on": "2026-10-25",
     "title": "The Journey Down: Chapter One",
     "title_he": "המסע למטה",
@@ -745,11 +750,7 @@
   },
   {
     "id": "kathy-rain-dc",
-    "tags": [
-      "indie",
-      "detective",
-      "thriller"
-    ],
+    "tags": ["indie", "detective", "thriller"],
     "added_on": "2026-10-25",
     "title": "Kathy Rain: Director's Cut",
     "title_he": "קתי ריין",
@@ -775,10 +776,7 @@
   },
   {
     "id": "drifter",
-    "tags": [
-      "indie",
-      "thriller"
-    ],
+    "tags": ["indie", "thriller"],
     "added_on": "2026-10-25",
     "title": "The Drifter",
     "title_he": "הנווד",
@@ -804,10 +802,7 @@
   },
   {
     "id": "owlboy",
-    "tags": [
-      "hot-kitor",
-      "indie"
-    ],
+    "tags": ["hot-kitor", "indie"],
     "added_on": "2026-10-26",
     "title": "ילד הינשוף — Owlboy",
     "title_he": "ילד הינשוף",
@@ -832,10 +827,7 @@
   },
   {
     "id": "tentacle",
-    "tags": [
-      "classic",
-      "comedy"
-    ],
+    "tags": ["classic", "comedy"],
     "added_on": "2026-10-26",
     "title": "Day of the Tentacle (Classic)",
     "title_he": "יומו של הטנטקל",
@@ -861,11 +853,7 @@
   },
   {
     "id": "day-of-the-tentacle-remastered",
-    "tags": [
-      "hot-kitor",
-      "classic",
-      "comedy"
-    ],
+    "tags": ["hot-kitor", "classic", "comedy"],
     "added_on": "2026-10-26",
     "title": "Day of the Tentacle Remastered",
     "title_he": "יומו של הטנטקל",
@@ -890,11 +878,7 @@
   },
   {
     "id": "grim-fandango-remastered",
-    "tags": [
-      "classic",
-      "comedy",
-      "detective"
-    ],
+    "tags": ["classic", "comedy", "detective"],
     "added_on": "2026-10-28",
     "title": "Grim Fandango Remastered",
     "title_he": "גרים פנדנגו",
@@ -920,11 +904,7 @@
   },
   {
     "id": "monkey-se-native",
-    "tags": [
-      "hot-kitor",
-      "classic",
-      "comedy"
-    ],
+    "tags": ["hot-kitor", "classic", "comedy"],
     "added_on": "2026-10-28",
     "title": "The Secret of Monkey Island: Special Edition (Native Remastered)",
     "title_he": "הסוד של אי הקופים",
@@ -951,11 +931,7 @@
   },
   {
     "id": "monkey2-se-native",
-    "tags": [
-      "hot-kitor",
-      "classic",
-      "comedy"
-    ],
+    "tags": ["hot-kitor", "classic", "comedy"],
     "added_on": "2026-10-28",
     "title": "Monkey Island 2: LeChuck's Revenge Special Edition (Native Remastered)",
     "title_he": "אי הקופים 2 נקמתו של לצ׳אק",
@@ -982,11 +958,7 @@
   },
   {
     "id": "silver-pines",
-    "tags": [
-      "indie",
-      "horror",
-      "thriller"
-    ],
+    "tags": ["indie", "horror", "thriller"],
     "added_on": "2026-10-31",
     "title": "Silver Pines",
     "title_he": "סילבר פיינס",
@@ -1011,10 +983,7 @@
   },
   {
     "id": "jenny-leclue",
-    "tags": [
-      "indie",
-      "detective"
-    ],
+    "tags": ["indie", "detective"],
     "added_on": "2026-11-06",
     "title": "Jenny LeClue - Detectivu",
     "title_he": "ג׳ני לקלו – הבלשית",
@@ -1039,10 +1008,7 @@
   },
   {
     "id": "disco-elysium",
-    "tags": [
-      "hot-kitor",
-      "detective"
-    ],
+    "tags": ["hot-kitor", "detective"],
     "added_on": "2026-11-13",
     "title": "Disco Elysium – The Final Cut",
     "title_he": "דיסקו אליסיום",
@@ -1067,9 +1033,7 @@
   },
   {
     "id": "moomin-midsummer-madness",
-    "tags": [
-      "hot-kitor"
-    ],
+    "tags": ["hot-kitor"],
     "added_on": "2026-11-14",
     "title": "Moomin: Midsummer Madness",
     "title_he": "מומינים: ההצגה הגדולה",
@@ -1095,11 +1059,7 @@
   },
   {
     "id": "shivah",
-    "tags": [
-      "indie",
-      "detective",
-      "thriller"
-    ],
+    "tags": ["indie", "detective", "thriller"],
     "added_on": "2026-12-15",
     "title": "The Shivah",
     "title_he": "השבעה",
@@ -1121,5 +1081,30 @@
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1600278030576287/",
     "translationCredit": "הרפתקאה בעברית (AdventureBrew)",
     "steamAppId": 252370
+  },
+  {
+    "id": "gemini-rue",
+    "tags": ["indie", "thriller"],
+    "added_on": "2026-12-15",
+    "title": "Gemini Rue",
+    "title_he": "קללת תאומים",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/en/92c7d3eaec51.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/he/0f2605865513.png"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "עזריאל אודין, מתנקש לשעבר, נקלע לכוכב הלכת שטוף הגשם ברקוס בחיפוש אחר אדם מסתורי. במקביל, בקצה אחר של הגלקסיה, אדם בשם דלתא-שש מתעורר במוסד סגור ללא כל זיכרון, ונאלץ להימלט בטרם יאבד סופית את זהותו ואת חייו. איכשהו דרכיהם של השניים מצטלבות וביחד הם משנסים מותניים ומנסים לשנות את גורלה של הגלקסיה כולה.",
+    "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/2038544370082982",
+    "translationCredit": "Hebrew Adventure",
+    "steamAppId": 80310
   }
 ]

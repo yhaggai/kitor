@@ -569,5 +569,47 @@
       "alt": "The Drifter — screenshot 5",
       "sourceUrl": "https://www.facebook.com/share/p/1LEcjZ4Kyj/"
     }
+  ],
+  "truberbrook": [
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/d59c85e544d3b9a1.jpg",
+      "alt": "Trüberbrook — Village concert under strings of lights with Hebrew dialogue",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/a5944edaed8fa81a.jpg",
+      "alt": "Trüberbrook — Hebrew holiday postcard against the mountain landscape",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/09ad81379840dabd.jpg",
+      "alt": "Trüberbrook — Hans in the sunlit guest room with Hebrew dialogue",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/889a5b470dbf21d1.jpg",
+      "alt": "Trüberbrook — Hebrew newspaper reporting the village anniversary",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/990beafd27c8f505.jpg",
+      "alt": "Trüberbrook — Projector-lit interrogation with Hebrew subtitles",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/4e1fe83a612784a4.jpg",
+      "alt": "Trüberbrook — Guestbook with Hebrew comments and original signatures",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/51db113781be9bb5.jpg",
+      "alt": "Trüberbrook — Research lab with a planetary model and Hebrew dialogue",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/truberbrook/6a751e937f549727.jpg",
+      "alt": "Trüberbrook — Underground portal chamber with Hebrew subtitles",
+      "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+    }
   ]
 }

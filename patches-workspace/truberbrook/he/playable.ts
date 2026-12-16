@@ -24,7 +24,7 @@ const data = app + "/Contents/Resources/Data/";
 writeFileSync(data + "TruberArt.bin", artwork());
 copyFileSync("fonts/OFL.txt", data + "TruberHE-OFL.txt");
 const plan: { platforms: { osx: { files: { path: string; installed_sha256: string }[] } } } =
-  JSON.parse(readFileSync("patch.osx.json", "utf8"));
+  JSON.parse(readFileSync("patch.osx.candidate.json", "utf8"));
 for (const file of plan.platforms.osx.files) {
   const p = file.path.replace(/^Truberbrook\.app\//, "");
   assert.equal(
