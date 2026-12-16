@@ -1,0 +1,36 @@
+{
+  "game": {
+    "sha256": "1254adf9608a3878708cf1ec3a0a7b6eeed027eb410e2e5da5149c905ceaa8f1",
+    "bytes": 14264140,
+    "key": "patches/truberbrook/he/1254adf9608a3878708cf1ec3a0a7b6eeed027eb410e2e5da5149c905ceaa8f1.bin",
+    "url": "https://assets.kitor.click/patches/truberbrook/he/1254adf9608a3878708cf1ec3a0a7b6eeed027eb410e2e5da5149c905ceaa8f1.bin"
+  },
+  "cover": {
+    "en": {
+      "sha256": "64475af8a2f5507a02361fd5e443a60f745a0a8fc6ed134f12cd818d906f64ff",
+      "bytes": 79680,
+      "key": "covers/truberbrook/en/64475af8a2f5.jpg",
+      "url": "https://assets.kitor.click/covers/truberbrook/en/64475af8a2f5.jpg"
+    },
+    "he": {
+      "sha256": "7a604300385bb8e20c58365d95532e9af333936868d76211d73def0ce68e9018",
+      "bytes": 3403618,
+      "key": "covers/truberbrook/he/7a604300385b.png",
+      "url": "https://assets.kitor.click/covers/truberbrook/he/7a604300385b.png"
+    }
+  },
+  "banner": {
+    "en": {
+      "sha256": "dbffdca61597cfd77584d0915a54e23ba99d4c2d27a9c8a574ab6f85863ab593",
+      "bytes": 629792,
+      "key": "banners/truberbrook/en/dbffdca61597.jpg",
+      "url": "https://assets.kitor.click/banners/truberbrook/en/dbffdca61597.jpg"
+    },
+    "he": {
+      "sha256": "4584382183351075a2961ca92f54124360767291b1a072881b378d433e7597a7",
+      "bytes": 2700212,
+      "key": "banners/truberbrook/he/458438218335.png",
+      "url": "https://assets.kitor.click/banners/truberbrook/he/458438218335.png"
+    }
+  }
+}
