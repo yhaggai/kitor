@@ -174,6 +174,12 @@
     "sourceUrl": "https://www.gog.com/en/game/space_quest_4_5_6",
     "communityTranslation": false
   },
+  "nelly-cootalot": {
+    "description": "נלי קוטלוט, שודדת ים עם חולשה לציפורים, יוצאת בעקבות הברון רחב־זקן וצי העופות שחטף. בדרך לאוצר הים השביעי תפתרו חידות, תתחרו במרוצי אצילים ותמריאו בספינת אוויר לצד סבסטיאן, עוף המים השנון.",
+    "metadataSource": "patches-workspace/nelly-cootalot/he/README.md",
+    "sourceUrl": "https://store.steampowered.com/app/317320/",
+    "communityTranslation": false
+  },
   "owlboy": {
     "originalReleaseDate": "2016-11-01",
     "description": "הרפתקת פלטפורמות עלילתית בעולם השוכן בין העננים. עופו בשמים, חקרו מקומות חדשים וקחו את חבריכם למסע כדי להיעזר בכישוריהם.\n\nעולם מפורט באמנות פיקסלים מחבר בין גילוי, פעולה וקשרים עם הדמויות שפוגשים בדרך.",
@@ -227,6 +233,12 @@
     "metadataSource": "patches-metadata/177_disco_elysium.json",
     "sourceUrl": "https://store.steampowered.com/app/632470/",
     "communityTranslation": false
+  },
+  "shivah": {
+    "description": "גופתו של ג'ק לאודר בן הקהילה היהודית במנהטן נמצאה מוטלת ברחובות העיר. החשד נופל על רבו לשעבר הרב ראסל סטון. המניע: סכום כסף לא מבוטל שהוריש לו ג'ק בצוואתו. הרב ראסל שגם ככה בית הכנסת שלו אינו סובל מעודף מתפללים, יוצא למסע לטיהור שמו ומציאת הרוצח האמיתי.",
+    "metadataSource": "patches-metadata/097_the_shivah.json",
+    "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1600278030576287/",
+    "communityTranslation": true
   },
   "gemini-rue": {
     "description": "עזריאל אודין, מתנקש לשעבר, נקלע לכוכב הלכת שטוף הגשם ברקוס בחיפוש אחר אדם מסתורי. במקביל, בקצה אחר של הגלקסיה, אדם בשם דלתא-שש מתעורר במוסד סגור ללא כל זיכרון, ונאלץ להימלט בטרם יאבד סופית את זהותו ואת חייו. איכשהו דרכיהם של השניים מצטלבות וביחד הם משנסים מותניים ומנסים לשנות את גורלה של הגלקסיה כולה.",

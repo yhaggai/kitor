@@ -12,6 +12,27 @@
   },
   "games": [
     {
+      "game_id": "nelly-cootalot",
+      "title": "Nelly Cootalot: The Fowl Fleet",
+      "hebrew_title": "נלי קוטלוט: צי העופות",
+      "canonical_artwork_id": "nelly-cootalot",
+      "local_file": "publish/banners/nelly-cootalot/he/e6613a4e2a18.png",
+      "sha256": "e6613a4e2a18f0752cf30729058c9a47f0ca96316c31854b271a56f0b8bc6ed8",
+      "bytes": 1895280,
+      "width": 1834,
+      "height": 858,
+      "object_key": "banners/nelly-cootalot/he/e6613a4e2a18.png",
+      "url": "https://assets.kitor.click/banners/nelly-cootalot/he/e6613a4e2a18.png",
+      "english_url": "https://assets.kitor.click/banners/nelly-cootalot/en/2014ae393926.jpg",
+      "sources": [
+        {
+          "source": "Steam",
+          "source_page": "https://store.steampowered.com/app/317320/",
+          "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/317320/header.jpg"
+        }
+      ]
+    },
+    {
       "game_id": "undertale",
       "title": "UNDERTALE",
       "hebrew_title": "אנדרטייל",
@@ -780,6 +801,36 @@
           "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4463520/c4e85af3552b33fc849be844e50efc50d751d9c3/header.jpg?t=1794470267"
         }
       ]
+    },
+    {
+      "game_id": "shivah",
+      "title": "The Shivah",
+      "hebrew_title": "השבעה",
+      "canonical_artwork_id": "shivah",
+      "sources": [
+        {
+          "source": "Steam",
+          "source_page": "https://store.steampowered.com/app/252370/",
+          "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/252370/header.jpg"
+        }
+      ],
+      "prompt": "Keep the black and white Steam header, skyline, portrait and 2.14:1 composition. Replace SHIVAH with השבעה in large white Hebrew serif letters at the top left.",
+      "local_file": "hebrew/shivah.png",
+      "object_key": "banners/shivah/he/339eadbcc3ef.png",
+      "url": "https://assets.kitor.click/banners/shivah/he/339eadbcc3ef.png",
+      "sha256": "339eadbcc3efa99a0da3999bf96d47f7a1237fc56da2523edb02716d9c59a03e",
+      "bytes": 1377925,
+      "width": 1835,
+      "height": 857,
+      "english": {
+        "local_file": "originals/shivah.jpg",
+        "object_key": "banners/shivah/en/cd28104fa371.jpg",
+        "url": "https://assets.kitor.click/banners/shivah/en/cd28104fa371.jpg",
+        "sha256": "cd28104fa3716dea383a9f2006c1acb65a931a8526c4357bba5e2f78a6d52767",
+        "bytes": 26748,
+        "width": 460,
+        "height": 215
+      }
     },
     {
       "game_id": "gemini-rue",

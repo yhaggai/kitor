@@ -1,0 +1,13 @@
+{
+  "name": "nelly-cootalot-he",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "harfbuzzjs": "1.6.4",
+    "ot-builder": "1.8.1"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.5"
+  }
+}

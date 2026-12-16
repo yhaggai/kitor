@@ -1,6 +1,132 @@
 {
   "games": [
     {
+      "scummvm_id": "nelly-cootalot",
+      "added_on": "2026-12-16",
+      "title": "Nelly Cootalot: The Fowl Fleet",
+      "title_he": "נלי קוטלוט: צי העופות",
+      "steam_app_id": 317320,
+      "translation_beta": true,
+      "tags": [
+        "indie",
+        "story"
+      ],
+      "cover_url": "https://assets.kitor.click/covers/nelly-cootalot/en/22f979df59e8.jpg",
+      "platforms": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [
+          "Nelly.exe",
+          "Nelly_Data/app.info",
+          "Nelly_Data/data.unity3d",
+          "Nelly_Data/Managed/Assembly-CSharp.dll"
+        ],
+        "file_patterns": []
+      },
+      "discover_without_patch": true,
+      "purchase_guide": "התרגום מיועד לגרסת Steam ל־Windows. יש לבחור באנגלית בתפריט השפה כדי להציג את התרגום לעברית.",
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0-beta.1-download1",
+          "release_revision": 2,
+          "author": "Kitor",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-nelly-cootalot-he-v0.1.0-beta.1-download1/nelly-cootalot-he-0.1.0-beta.1-download1.zip",
+          "source_type": "github",
+          "checksum": "0841adc2bf1ff912abda6cce85deb14c85b585f2977e6791bb2ce4f140495a26",
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": "20382796",
+              "depot_id": "317321",
+              "manifest_id": "1103360707372141201",
+              "evidence": "patches-workspace/nelly-cootalot/he/provenance.json"
+            }
+          ],
+          "file_size": 11837372,
+          "filename": "nelly-cootalot-he-0.1.0-beta.1-download1.zip",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "description": "תרגום עברי מנוקד לגרסת Steam ל־Windows, מהדורה 20382796. יש לבחור באנגלית בתפריט השפה. כולל דיאלוגים, תפריטים, רמזים וכתוביות לפרשנות היוצרים."
+        }
+      ],
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": "",
+              "required_files": [
+                "Nelly.exe",
+                "Nelly_Data/app.info",
+                "Nelly_Data/data.unity3d",
+                "Nelly_Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Nelly_Data/app.info",
+                  "equals": "Application Systems Heidelberg\nNelly",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": "",
+              "selected_name": "Nelly_Data",
+              "ancestor": 1,
+              "required_files": [
+                "Nelly.exe",
+                "Nelly_Data/app.info",
+                "Nelly_Data/data.unity3d",
+                "Nelly_Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Nelly_Data/app.info",
+                  "equals": "Application Systems Heidelberg\nNelly",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "validate_on_import": true,
+            "commands": {
+              "windows": {
+                "program": "Nelly.exe",
+                "required_files": [
+                  "Nelly_Data/app.info"
+                ],
+                "env": {
+                  "SteamAppId": "317320",
+                  "SteamGameId": "317320"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "Nelly.exe",
+                "env": {
+                  "SteamAppId": "317320",
+                  "SteamGameId": "317320"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "scummvm_id": "undertale",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1456487183?price=undefined%2031.00",
@@ -4321,6 +4447,206 @@
               }
             }
           }
+        }
+      }
+    },
+    {
+      "scummvm_id": "shivah",
+      "added_on": "2026-12-15",
+      "tags": [
+        "indie",
+        "detective",
+        "thriller"
+      ],
+      "steam_app_id": 252370,
+      "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-shivah/en/136f2c23180e.jpg",
+      "title": "The Shivah",
+      "title_he": "השבעה",
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [],
+        "file_patterns": []
+      },
+      "patches": [
+        {
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "depot_id": "252371",
+              "manifest_id": "5476786838798098765",
+              "evidence": "patches-workspace/shivah/he/README.md"
+            },
+            {
+              "store": "steam",
+              "platform": "osx",
+              "depot_id": "252372",
+              "manifest_id": "769425048344350808",
+              "evidence": "patches-workspace/shivah/he/README.md"
+            }
+          ],
+          "language": "he",
+          "version": "1.0.0-steam-kitor3",
+          "author": "הרפתקאה בעברית (AdventureBrew)",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-shivah-he-v1.0.0-steam-kitor3/shivah-he-1.0.0-steam-kitor3.zip",
+          "source_type": "github",
+          "checksum": "1015098db52ff6adb6185d2945a89e59c834ef2ebcfb9e70d1675f77330302a4",
+          "file_size": 2260460,
+          "description": "מאז שנעו הלוחות הטקטוניים ונתגלתה היכולת והתשוקה לקווסטים עבריים, זרמו מים רבים בירדן, אך קווסט אחד יחיד ומיוחד שאין דומה לו בכל העולם שכב לו כדומן על פני השדה זועק לתרגום ואין מושיע. עד לעצם היום הזה, היום בו תחינתו נשמעה וישועתו באה. המשחק המדובר הוא \"השבעה\".\nלמי שלא מכיר אפרט מעט. \"השבעה\" הוא הקווסט היחיד בהיסטוריה שעלילתו כולה סובבת סביב יהדות ויהודים, ופותח בשנת 2006 בידי דייב גילברט, יהודי בעל לב חם מארה\"ב. המשחק עוסק בשאלות הרות גורל כמו שכר ועונש, צדיק ורע לו, מסורת מול קידמה ועוד ועוד. המשחק מלא ברפרנסים יהודיים, בדיחות על יהודים וגויים, פלפולים תורניים, ואפילו קללות באידיש.\nגופתו של ג'ק לאודר בן הקהילה היהודית במנהטן נמצאה מוטלת ברחובות העיר. החשד נופל על רבו לשעבר הרב ראסל סטון. המניע: סכום כסף לא מבוטל שהוריש לו ג'ק בצוואתו. הרב ראסל שגם ככה בית הכנסת שלו אינו סובל מעודף מתפללים, יוצא למסע לטיהור שמו ומציאת הרוצח האמיתי.\nעל התרגום הנפלא עבדו אנשים יקרים שהשקיעו מזמנם וממרצם, ביניהם ניב באר שהוכיח שוב את יכולותיו וכישוריו הבלתי נדלים, כמו גם גל שמש וצביקה הרמתי.",
+          "filename": "shivah-he-1.0.0-steam-kitor3.zip",
+          "install_manifest": "patch.json",
+          "post_install_script": null,
+          "release_revision": 2
+        }
+      ],
+      "behavior": {
+        "launch": {
+          "original": {
+            "commands": {
+              "windows": {
+                "program": "Shivah.exe"
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Shivah.app",
+                "method": "executable",
+                "program": "Contents/MacOS/AGS",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/ac2game.dat"
+                ],
+                "executable_files": [
+                  "Contents/MacOS/AGS"
+                ],
+                "env": {
+                  "SteamAppId": "252370",
+                  "SteamGameId": "252370"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "Shivah.exe"
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Shivah.app",
+                "method": "executable",
+                "program": "Contents/MacOS/AGS",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/ac2game.dat"
+                ],
+                "executable_files": [
+                  "Contents/MacOS/AGS"
+                ],
+                "env": {
+                  "SteamAppId": "252370",
+                  "SteamGameId": "252370"
+                }
+              }
+            }
+          }
+        },
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "required_files": [
+                "Shivah.exe",
+                "agsteam-unified.dll",
+                "steam_api.dll",
+                "SDL2.dll",
+                "acsetup.cfg",
+                "steam_appid.txt",
+                "speech.vox",
+                "audio.vox"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "steam_appid.txt",
+                  "equals": "252370",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "252370",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": "Shivah.app",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "252370",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "252370",
+                  "normalization": "trim_crlf"
+                }
+              ],
+              "ancestor": 2,
+              "selected_name": "Resources"
+            }
+          ]
         }
       }
     },

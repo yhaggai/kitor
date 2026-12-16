@@ -103,6 +103,11 @@
     "he": "https://assets.kitor.click/banners/drifter/he/0e5112782cfb.png",
     "aspectRatio": 3
   },
+  "nelly-cootalot": {
+    "en": "https://assets.kitor.click/banners/nelly-cootalot/en/2014ae393926.jpg",
+    "he": "https://assets.kitor.click/banners/nelly-cootalot/he/e6613a4e2a18.png",
+    "aspectRatio": 2.13753
+  },
   "owlboy": {
     "he": "https://assets.kitor.click/banners/owlboy/he/845cfdee5dd8.png",
     "aspectRatio": 3
@@ -144,6 +149,11 @@
     "en": "https://assets.kitor.click/banners/moomin-midsummer-madness/en/dbed97c72867.jpg",
     "he": "https://assets.kitor.click/banners/moomin-midsummer-madness/he/bcf0554b4e91.png",
     "aspectRatio": 2.1363636363636362
+  },
+  "shivah": {
+    "aspectRatio": 2.1411901983663943,
+    "he": "https://assets.kitor.click/banners/shivah/he/339eadbcc3ef.png",
+    "en": "https://assets.kitor.click/banners/shivah/en/cd28104fa371.jpg"
   },
   "gemini-rue": {
     "he": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png",
