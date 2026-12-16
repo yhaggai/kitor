@@ -22,10 +22,10 @@ const inventory: Row[] = fs
   .trimEnd()
   .split("\n")
   .map((line) => JSON.parse(line));
-const master = catalog();
+const alphabet = glyphOrder();
+const master = catalog(alphabet);
 for (const [id, [, he]] of Object.entries(master)) checkMarks(id, he);
 for (const [sprite, he] of menu) checkMarks(String(sprite), he);
-const alphabet = glyphOrder();
 
 function readTranslation(file: string) {
   const bytes = fs.readFileSync(file);

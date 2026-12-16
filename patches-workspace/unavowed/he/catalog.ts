@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import { glyphOrder } from "./glyph-order.ts";
 
 type Master = Record<string, [string, string]>;
 const quote = (value: string) =>
@@ -28,9 +29,34 @@ export function readCatalog(csv: string, source: Master): Master {
   assert.equal(edits.size, Object.keys(source).length);
   return Object.fromEntries(Object.entries(source).map(([id, [en]]) => [id, [en, edits.get(id)!]]));
 }
-export function catalog(): Master {
-  return readCatalog(
-    fs.readFileSync("unavowed-contributions.csv", "utf8"),
-    JSON.parse(fs.readFileSync("pointed.json", "utf8"))
+export function registerCatalogGlyphs(entries: Master, order: string[]): Master {
+  const exact = new Set(order);
+  const normalized = new Map<string, string>();
+  for (const glyph of order) {
+    const key = glyph.normalize("NFC");
+    if (!normalized.has(key)) normalized.set(key, glyph);
+  }
+  for (const entry of Object.values(entries)) {
+    entry[1] = entry[1].replace(/[א-ת][\u05b0-\u05bd\u05bf\u05c1\u05c2\u05c7]+/gu, (glyph) => {
+      if (exact.has(glyph)) return glyph;
+      const key = glyph.normalize("NFC");
+      const existing = normalized.get(key);
+      if (existing) return existing;
+      order.push(key);
+      exact.add(key);
+      normalized.set(key, key);
+      return key;
+    });
+  }
+  return entries;
+}
+
+export function catalog(order = glyphOrder()): Master {
+  return registerCatalogGlyphs(
+    readCatalog(
+      fs.readFileSync("unavowed-contributions.csv", "utf8"),
+      JSON.parse(fs.readFileSync("pointed.json", "utf8"))
+    ),
+    order
   );
 }

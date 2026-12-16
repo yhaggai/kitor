@@ -37,8 +37,9 @@ const data = fs.readFileSync(source + "ac2game.dat");
 const sha = (b: Buffer) => createHash("sha256").update(b).digest("hex");
 assert.equal(sha(data), "e21c5c4d9c10e8d7688ecdbfeea6c06b29878b6f4a0d2d435e5c82b485a9ec41");
 assert.equal(data.readUInt8(5), 30);
-const entries = catalog();
 const hebrew = glyphOrder();
+const existingGlyphs = hebrew.length;
+const entries = catalog(hebrew);
 const firstGlyph = 0xe000;
 assert(hebrew.length <= 0xf900 - firstGlyph);
 const base = kit.openSync("../../sq6/he/fonts/NotoSansHebrew.ttf") as kit.Font;
@@ -393,3 +394,8 @@ for (const name of languages) fs.copyFileSync(name, dest + name);
 console.log(hebrew.length, sha(bytes), sha(fs.readFileSync(file)));
 fs.writeFileSync(config + ".stage", updated, "latin1");
 fs.renameSync(config + ".stage", config);
+if (hebrew.length !== existingGlyphs) {
+  const stage = `glyph-order.json.${process.pid}.stage`;
+  fs.writeFileSync(stage, JSON.stringify(hebrew, null, 2) + "\n");
+  fs.renameSync(stage, "glyph-order.json");
+}
