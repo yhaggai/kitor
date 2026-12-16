@@ -1,8 +1,8 @@
 # GitHub Actions credentials
 
-GitHub Actions reads credentials from Infisical over GitHub OIDC. Set the
-repository variable `INFISICAL_CI_PROJECT_SLUG` to the Infisical project slug.
-Store the credentials below in its `prod` environment and set each identity
+GitHub Actions can read credentials from Infisical over GitHub OIDC. The workflows
+use their existing GitHub secrets while `INFISICAL_CI_PROJECT_SLUG` is unset.
+Store the credentials below in the Infisical project’s `prod` environment and set each identity
 variable to the ID of a machine identity with read access to that folder.
 
 | Infisical folder | GitHub identity variable | Keys | Workflows |
@@ -30,14 +30,18 @@ uses its existing project and environment-specific OIDC configuration.
 GitHub-generated `github.token` credentials and nonsecret GitHub variables
 continue to come from GitHub.
 
-Before merging these workflows, populate Infisical from the original credential
+Before enabling the Infisical migration, populate it from the original credential
 sources. GitHub's API only returns stored secret names and timestamps. Copy the
 existing Tauri signing key and its password from their secure source so installed
 clients can continue verifying updates with the same public key. The monitor
 credentials were previously documented in the Worker project's `prod` root.
 Use provider-issued replacements when an original can be rotated safely.
 
-After merging, verify each affected workflow through its normal trigger.
+After configuring all folders and identities, set `INFISICAL_CI_PROJECT_SLUG`
+to the project slug. This enables Infisical without a code change. The workflows
+fail if Infisical cannot supply their credentials. Verify each affected workflow
+through its normal trigger. Clear the slug to roll back to the existing GitHub
+secrets if verification fails.
 Confirm both Contribution Worker environments and a signed macOS verification
 build. Remove old GitHub repository and environment secret copies only after
 their Infisical-backed runs succeed.

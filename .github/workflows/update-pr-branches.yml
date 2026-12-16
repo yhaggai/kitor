@@ -26,6 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Fetch pr update secrets from Infisical
+        if: vars.INFISICAL_CI_PROJECT_SLUG != ''
         uses: Infisical/secrets-action@d2e351f16c6ca20d17c85e6c992e04bdeb64e87d # v1.0.18
         with:
           method: oidc
@@ -40,7 +41,7 @@ jobs:
           PR_NUMBER: ${{ github.event.pull_request.number }}
           GH_TOKEN: ${{ github.token }}
           # Use an App token or fine-grained PAT so CI runs after each update.
-          UPDATE_TOKEN: ${{ env.PR_BRANCH_UPDATE_TOKEN }}
+          UPDATE_TOKEN: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.PR_BRANCH_UPDATE_TOKEN || env.PR_BRANCH_UPDATE_TOKEN }}
         run: |
           set -euo pipefail
           repo="repos/$GITHUB_REPOSITORY"
@@ -60,7 +61,7 @@ jobs:
             fi
 
             if [[ -z "$UPDATE_TOKEN" ]]; then
-              echo '::error::Set PR_BRANCH_UPDATE_TOKEN in Infisical with Contents and Pull requests write access to enable automatic updates.'
+              echo '::error::Set PR_BRANCH_UPDATE_TOKEN in the configured credential store with Contents and Pull requests write access to enable automatic updates.'
               exit 1
             fi
 

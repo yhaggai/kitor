@@ -16,7 +16,7 @@ The existing daily schedules remain: store scan at 05:23 UTC, GOG comparisons at
 
 Manual Worker operations use `POST /admin/check`, a Bearer token, and a JSON action of `scan`, `gog`, or `alerts`. They share the scheduled handlers. No token means access is denied. The dashboard has no public button that can start scans or send email.
 
-The workflows read these credentials from [Infisical](../../.github/infisical.md):
+The workflows can read these credentials from [Infisical](../../.github/infisical.md):
 
 - `/monitor/KITOR_MONITOR_TRIGGER_TOKEN`: matches the Worker secret `MANUAL_CHECK_TOKEN`.
 - `/monitor/KITOR_MONITOR_CLOUDFLARE_TOKEN`: requires Workers KV Storage Edit on the monitor account.

@@ -2,6 +2,11 @@ name: Deploy Patches
 
 on:
   workflow_call:
+    secrets:
+      KITOR_MONITOR_CLOUDFLARE_TOKEN:
+        required: false
+      KITOR_MONITOR_TRIGGER_TOKEN:
+        required: false
 
 permissions:
   contents: read
@@ -38,4 +43,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    uses: ./.github/workflows/refresh-build-dashboard.yml
+    uses: $/.github/workflows/refresh-build-dashboard.yml
+    secrets:
+      KITOR_MONITOR_CLOUDFLARE_TOKEN: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.KITOR_MONITOR_CLOUDFLARE_TOKEN || '' }}
+      KITOR_MONITOR_TRIGGER_TOKEN: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.KITOR_MONITOR_TRIGGER_TOKEN || '' }}
