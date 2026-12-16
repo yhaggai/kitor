@@ -188,6 +188,10 @@
     "he": "https://assets.kitor.click/banners/oxenfree/he/0ee6c4a07188.png",
     "aspectRatio": 3.093969144460028
   },
+  "open-roads": {
+    "he": "/open-roads-banner.webp",
+    "aspectRatio": 3
+  },
   "the-first-tree": {
     "controlsRight": true,
     "en": "https://assets.kitor.click/banners/the-first-tree/en/211ec7c5dc8f.jpg",

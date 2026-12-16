@@ -11,7 +11,11 @@ export function cn(...inputs: ClassValue[]) {
 export function getCoverSrc(coverUrl: string | null | undefined): string | null {
   if (!coverUrl) return null;
 
-  if (coverUrl === "/cover-sq6-he.jpg") {
+  if (
+    coverUrl === "/cover-sq6-he.jpg" ||
+    coverUrl === "/covers/open-roads/he.webp" ||
+    coverUrl === "/covers/open-roads/en.webp"
+  ) {
     return coverUrl;
   }
 
