@@ -1381,11 +1381,11 @@
     "added_on": "2026-12-16",
     "title": "Open Roads",
     "covers": {
-      "he": {
-        "src": ""
-      },
       "en": {
-        "src": ""
+        "src": "/covers/open-roads/en.webp"
+      },
+      "he": {
+        "src": "/covers/open-roads/he.webp"
       }
     },
     "platforms": {
