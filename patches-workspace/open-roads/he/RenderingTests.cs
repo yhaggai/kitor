@@ -28,9 +28,11 @@ public sealed class RenderingTests : MonoBehaviour
                     labels = FindObjectsOfType<TMP_Text>().Where(t => (t.name == lines[0] || t.text == lines[0]) && t.isActiveAndEnabled).ToArray();
                 foreach (var label in labels)
                 {
-                    label.text = lines[1 + (i - 20) / 3];
+                    var sample = lines[1 + (i - 20) / 3].Split('\t');
+                    label.text = sample[0];
+                    if (sample.Length > 1) label.name = "DialogueText";
                     label.textWrappingMode = TextWrappingModes.Normal;
-                    label.maxVisibleCharacters = int.MaxValue;
+                    label.maxVisibleCharacters = sample.Length > 1 ? int.Parse(sample[1]) : int.MaxValue;
                     label.alpha = 1;
                     label.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, label.fontSize * 13);
                     label.canvasRenderer.SetAlpha(1);

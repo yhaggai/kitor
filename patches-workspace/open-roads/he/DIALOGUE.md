@@ -178,6 +178,23 @@ Hebrew paragraph after layout. Manual breaks keep their original order.
 A 1280×720 Start label probe showed F8t7P over two lines with ABC 123,
 italic emphasis and the question mark intact. The DialogueText probe
 confirmed the mesh order over two to four lines and a separate line after
-an explicit break. These were controlled renderer checks. Story playback,
-progressive reveal and controller hints still need gameplay review.
-Multi-page labels are left alone.
+an explicit break. Multi-page labels are left alone.
+
+## Basement conversation and subtitle reveal
+
+In the disposable Steam build, a virtual Unity controller displayed RB and LT
+for the photograph and A at the bedroom door. These prompts use separate
+icons. Their English labels and the handwritten journal are outside the
+dialogue package. The basement conversation displayed pointed speaker names,
+subtitles, italic emphasis and three Hebrew choices with bold selection.
+
+At 22 of 39 visible characters, Opal’s call downstairs initially showed
+the end of the sentence. The UGUI hook now preserves the complete mesh
+and hides the unrevealed left side of each Hebrew DialogueText paragraph.
+A Start label probe showed רְדִי at 3, the opening clause and part of the
+next word at 22, then the full two-line sentence at 39. To repeat, append
+a tab and the character count to each visual sample in dialogue-probe.txt.
+During normal playback after Continue, consecutive frames showed אָה and
+then אָה, זֶה סְתָם. from the right. This check covers the opening exchange,
+not every later scene. The test harness and virtual input are absent from
+the Windows candidate.

@@ -8,11 +8,49 @@ public static class OpenRoadsHebrew
     private static TMP_FontAsset fallback;
     private static bool attempted;
 
+    // TMP normally discards the rightmost glyphs of a partially revealed
+    // line. Keep the complete geometry until the Hebrew subtitle mask runs.
+    public static int GeometryLimit(TMP_Text label)
+    {
+        int limit = label.maxVisibleCharacters;
+        string text = label.text;
+        if (limit <= 0 || string.IsNullOrEmpty(text) || limit >= text.Length || !fallback)
+            return limit;
+        foreach (char c in text)
+            if ((c >= 'א' && c <= 'ת') || (c >= '\uE100' && c < '\uF000'))
+                return label.name == "DialogueText" ? int.MaxValue : limit;
+        return limit;
+    }
+
+    private static void RevealSubtitle(TMP_TextInfo info)
+    {
+        var label = info.textComponent;
+        if (!label || label.maxVisibleCharacters >= info.characterCount ||
+            GeometryLimit(label) != int.MaxValue) return;
+        int start = 0;
+        while (start < info.characterCount)
+        {
+            int end = start;
+            while (end < info.characterCount && info.characterInfo[end].character != '\n') ++end;
+            int hidden = end - System.Math.Max(start, label.maxVisibleCharacters);
+            for (int i = start; i < start + hidden; ++i)
+            {
+                var glyph = info.characterInfo[i];
+                if (!glyph.isVisible) continue;
+                var colors = info.meshInfo[glyph.materialReferenceIndex].colors32;
+                for (int j = 0; j < 4; ++j)
+                    colors[glyph.vertexIndex + j].a = 0;
+            }
+            start = end + 1;
+        }
+    }
+
     // The build emits visual-order glyphs per explicit paragraph. TMP then
     // lays out the last words first. Exchange baselines after its width
     // calculation, leaving glyph order, materials and explicit breaks intact.
     private static void ArrangeLines(TMP_TextInfo info)
     {
+        RevealSubtitle(info);
         if (info.lineCount < 2 || info.pageCount > 1 || !fallback) return;
         int first = 0;
         bool hebrew = false;

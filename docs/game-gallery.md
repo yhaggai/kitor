@@ -16,4 +16,4 @@ Validation: `bun test kitor/tests/gameGallery.test.tsx`, `bun run ui:check`, and
 
 Direct game captures use `kitor/src/data/game-captures.json` and link to the corresponding review in `sourceUrl`. Use a single gallery per game ID. The same R2 naming and verification steps apply. Run `bun test kitor/tests/openRoadsGallery.test.ts` to check all three presentation paths.
 
-The Open Roads title screen comes from the Windows dialogue beta on PR #167. The family photograph, loading tip and settings screen come from a local preview combining that beta with the separate interface translation in progress. The game rendered all four screenshots without test overlays.
+The Open Roads dialogue, response choices and title screen come from the Windows dialogue beta on PR #167. The family photograph, loading tip and settings screen come from a local preview combining that beta with the separate interface translation in progress. The game rendered all seven screenshots without test overlays.

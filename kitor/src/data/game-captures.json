@@ -1,6 +1,21 @@
 {
   "open-roads": [
     {
+      "src": "https://assets.kitor.click/screenshots/open-roads/c8fd2cc70365a674.jpg",
+      "alt": "Open Roads Hebrew preview — Opal calls Tess downstairs in a fully pointed Hebrew subtitle",
+      "sourceUrl": "https://github.com/yhaggai/kitor/pull/167"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/open-roads/e262d7a75a7ef569.jpg",
+      "alt": "Open Roads Hebrew preview — Tess chooses between three Hebrew responses to a portrait of the family dog",
+      "sourceUrl": "https://github.com/yhaggai/kitor/pull/167"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/open-roads/17280f3329eacbad.jpg",
+      "alt": "Open Roads Hebrew preview — Tess reacts to Opal’s drawing with a Hebrew exclamation",
+      "sourceUrl": "https://github.com/yhaggai/kitor/pull/167"
+    },
+    {
       "src": "https://assets.kitor.click/screenshots/open-roads/91eff5efa4f1c7e1.jpg",
       "alt": "Open Roads Hebrew preview — Tess holds a family birthday photo with Hebrew prompts to flip it or look closer",
       "sourceUrl": "https://github.com/yhaggai/kitor/pull/167"
