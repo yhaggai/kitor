@@ -1,5 +1,23 @@
 [
   {
+    "app_id": 1497360,
+    "depot_id": 1497361,
+    "platform": "windows",
+    "title": "Open Roads",
+    "importer": "layout",
+    "cache_key": "1497360-1497361-20230794",
+    "games": [{ "id": "open-roads", "title": "Open Roads", "folder": "", "files": [] }],
+    "required_files": [
+      "OpenRoads.exe",
+      "UnityPlayer.dll",
+      "OpenRoads_Data/app.info",
+      "OpenRoads_Data/resources.assets",
+      "OpenRoads_Data/Managed/Unity.TextMeshPro.dll",
+      "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll"
+    ],
+    "copy_depot": true
+  },
+  {
     "app_id": 317320,
     "depot_id": 317321,
     "platform": "windows",
