@@ -1,13 +1,21 @@
 import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { parseArgs } from "node:util";
 import { diffSync, patchSync } from "@bsdiff-rust/node";
 import { fontBundle } from "./fonts.ts";
 import { imageBundle } from "./images.ts";
 import { replaceLanguageDisplayName } from "./language_display_name.ts";
 import { replaceLoadingLabel } from "./loading_literal.ts";
-import { readIndex, readRows, root, sha, validate, writeJson } from "./text_pipeline.ts";
+import {
+  readIndex,
+  readRows,
+  root,
+  sha,
+  stagedBundlePath,
+  validate,
+  writeJson,
+} from "./text_pipeline.ts";
 import { legacyText, lockitBundle } from "./unity_assets.ts";
 
 const { values } = parseArgs({
@@ -27,12 +35,14 @@ if ((!values.mac || !values.windows) && (!values.output || (!values.mac && !valu
 }
 const inputs = Object.entries(platforms).filter(([, config]) => config.path);
 const output = resolve(values.output ?? root);
-for (const [, config] of inputs) {
-  const inside = relative(resolve(config.path!), output);
-  if (!isAbsolute(inside) && inside !== ".." && !inside.startsWith(`..${sep}`)) {
-    throw new Error("The patch output must be outside the game installation");
+function safeDestination(path: string) {
+  let destination = path;
+  for (const [, config] of inputs) {
+    destination = stagedBundlePath(config.path!, destination);
   }
+  return destination;
 }
+safeDestination(output);
 const font = resolve(values.font);
 type Baseline = {
   platforms: Record<string, { files: { path: string; original_sha256: string }[] }>;
@@ -118,13 +128,18 @@ try {
     };
     console.log(`Verified ${platform}/${kind}`);
   }
-  for (const { platform, kind } of sources) {
+  const patchManifest = safeDestination(join(output, "patch.json"));
+  const buildManifest = safeDestination(join(output, "package-build.json"));
+  const payloads = sources.map(({ platform, kind }) => {
     const path = `payload/${platform}/${kind}.bsdiff`;
-    mkdirSync(dirname(join(output, path)), { recursive: true });
-    copyFileSync(join(stage, path), join(output, path));
+    return { path, destination: safeDestination(join(output, path)) };
+  });
+  for (const { path, destination } of payloads) {
+    mkdirSync(dirname(destination), { recursive: true });
+    copyFileSync(join(stage, path), destination);
   }
-  writeJson(join(output, "patch.json"), manifest);
-  writeJson(join(output, "package-build.json"), {
+  writeJson(patchManifest, manifest);
+  writeJson(buildManifest, {
     schema_version: 1,
     csv_sha256: sha(readFileSync(join(root, "translations.csv"))),
     compiler_sha256: sha(
