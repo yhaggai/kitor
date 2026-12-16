@@ -200,3 +200,22 @@ During normal playback after Continue, consecutive frames showed אָה and
 then אָה, זֶה סְתָם. from the right. This check covers the opening exchange,
 not every later scene. The test harness and virtual input are absent from
 the Windows candidate.
+
+## Kitor integration
+
+Find Open Roads in Home by its English title. The Windows Steam importer
+uses depot 1497361. Manual detection accepts either the installation
+directory or OpenRoads_Data. It checks app.info and both versioned files
+against their original and patched SHA-256 values.
+
+The download index references patch.windows.candidate.json. Kitor's
+download builder wraps it under _platforms/windows/default for the
+0.1.0-beta.1-download1 registry entry. Its URL is a deployment target.
+The asset becomes available only after publication. Keep release_ready
+false for this Windows-only beta candidate.
+
+From the repository root, verify the registry and rebuild the ZIP in a
+temporary directory with `bun test kitor/tests/openRoadsRegistry.test.ts`.
+For native detection, set OPEN_ROADS_GAME to the Steam installation and
+OPEN_ROADS_OVERLAY to the staged overlay directory, then run
+`cargo test --manifest-path kitor/tools/lifecycle-harness/Cargo.toml --test open_roads`.
