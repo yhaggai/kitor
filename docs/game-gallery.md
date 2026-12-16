@@ -11,3 +11,9 @@ No gallery was assigned to editions without verified matching images. In particu
 To extend a gallery, inspect the linked announcement and edition, upload its matching attachments to R2 under content-addressed keys for the game ID, verify the public URLs against the original SHA-256 hashes, and append `{ src, alt, sourceUrl }` entries with Cloudflare `src` URLs to the map. Remove local copies only after verification. Use stable source post/photo URLs, not CDN URLs. Preserve image proportions and do not use Facebook's generated image descriptions as verified captions.
 
 Validation: `bun test kitor/tests/gameGallery.test.tsx`, `bun run ui:check`, and `bun run --cwd kitor build`. Storybook's **Components / Game gallery** includes interactive, single-image, absent-image, and failed-image cases. The interactive story tests selection, enlarged navigation, arrow keys, Close, and focus restoration; native Escape is checked in the browser because synthetic keyboard events do not trigger the browser's dialog default action.
+
+## In-game captures
+
+Direct game captures use `kitor/src/data/game-captures.json` and link to the corresponding review in `sourceUrl`. Use a single gallery per game ID. The same R2 naming and verification steps apply. Run `bun test kitor/tests/openRoadsGallery.test.ts` to check all three presentation paths.
+
+The Open Roads dialogue, response choices and title screen come from the Windows dialogue beta on PR #167. The family photograph, loading tip and settings screen come from a local preview combining that beta with the separate interface translation in progress. The game rendered all seven screenshots without test overlays.
