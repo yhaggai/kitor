@@ -5649,6 +5649,219 @@
       "translation_beta": true
     },
     {
+      "scummvm_id": "oxenfree",
+      "added_on": "2026-12-15",
+      "tags": [
+        "indie",
+        "story"
+      ],
+      "steam_app_id": 388880,
+      "title": "OXENFREE",
+      "title_he": "אוקסנפרי",
+      "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/oxenfree/en/c89d03d2cba1.jpg",
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [],
+        "file_patterns": []
+      },
+      "patches": [
+        {
+          "language": "he",
+          "version": "1.0.0",
+          "author": "Kitor",
+          "source_type": "github",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-oxenfree-he-v1.0.0/oxenfree-he-1.0.0.zip",
+          "filename": "oxenfree-he-1.0.0.zip",
+          "checksum": "36112ddf9bc95fde9ae1dbdb386922716d1524e58ab982c26ef35318b24cdc0a",
+          "file_size": 2693,
+          "install_manifest": "patch.json",
+          "description": "הפעלת התרגום העברי המובנה של המשחק בכל הפעלה. הסרת התוסף מחזירה את בחירת השפה הקודמת.",
+          "release_revision": 1,
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "depot_id": "388881",
+              "manifest_id": "3021993810711723171",
+              "evidence": "patches-workspace/oxenfree/he/provenance.json",
+              "build_id": "21724823"
+            },
+            {
+              "store": "steam",
+              "platform": "osx",
+              "depot_id": "388882",
+              "manifest_id": "2676463719963793922",
+              "evidence": "patches-workspace/oxenfree/he/provenance.json",
+              "build_id": "21724823"
+            }
+          ]
+        }
+      ],
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "OXENFREE.exe",
+                "OXENFREE_Data/resources.assets",
+                "OXENFREE_Data/Managed/Assembly-CSharp.dll",
+                "OXENFREE_Data/app.info"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "OXENFREE_Data/app.info",
+                  "equals": "Night School Studio\nOXENFREE",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "OXENFREE.exe",
+                "OXENFREE_Data/resources.assets",
+                "OXENFREE_Data/Managed/Assembly-CSharp.dll",
+                "OXENFREE_Data/app.info"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "OXENFREE_Data/app.info",
+                  "equals": "Night School Studio\nOXENFREE",
+                  "normalization": "trim_crlf"
+                }
+              ],
+              "ancestor": 1,
+              "selected_name": "OXENFREE_Data"
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/OXENFREE",
+                "Contents/Resources/Data/resources.assets",
+                "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                "Contents/Resources/Data/app.info"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/Data/app.info",
+                  "equals": "Night School Studio\nOXENFREE",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/OXENFREE",
+                "Contents/Resources/Data/resources.assets",
+                "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                "Contents/Resources/Data/app.info"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/Data/app.info",
+                  "equals": "Night School Studio\nOXENFREE",
+                  "normalization": "trim_crlf"
+                }
+              ],
+              "ancestor": 3,
+              "selected_name": "Data"
+            },
+            {
+              "root": "OXENFREE.app",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/OXENFREE",
+                "Contents/Resources/Data/resources.assets",
+                "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                "Contents/Resources/Data/app.info"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/Data/app.info",
+                  "equals": "Night School Studio\nOXENFREE",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "windows": {
+                "program": "OXENFREE.exe",
+                "required_files": [
+                  "OXENFREE_Data/resources.assets",
+                  "OXENFREE_Data/Managed/Assembly-CSharp.dll",
+                  "OXENFREE_Data/app.info"
+                ],
+                "env": {
+                  "SteamAppId": "388880",
+                  "SteamGameId": "388880"
+                }
+              },
+              "osx": {
+                "program": "Contents/MacOS/OXENFREE",
+                "required_files": [
+                  "Contents/Resources/Data/resources.assets",
+                  "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                  "Contents/Resources/Data/app.info"
+                ],
+                "env": {
+                  "SteamAppId": "388880",
+                  "SteamGameId": "388880"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "OXENFREE.exe",
+                "required_files": [
+                  "OXENFREE_Data/resources.assets",
+                  "OXENFREE_Data/Managed/Assembly-CSharp.dll",
+                  "OXENFREE_Data/app.info"
+                ],
+                "env": {
+                  "SteamAppId": "388880",
+                  "SteamGameId": "388880"
+                }
+              },
+              "osx": {
+                "program": "Contents/MacOS/OXENFREE",
+                "required_files": [
+                  "Contents/Resources/Data/resources.assets",
+                  "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                  "Contents/Resources/Data/app.info"
+                ],
+                "env": {
+                  "SteamAppId": "388880",
+                  "SteamGameId": "388880"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "scummvm_id": "the-first-tree",
       "added_on": "2026-12-16",
       "steam_app_id": 555150,

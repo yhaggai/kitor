@@ -314,6 +314,7 @@
     }
   },
   "shivah": {
+    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-shivah/en/136f2c23180e.jpg"
     },
@@ -322,6 +323,7 @@
     }
   },
   "gemini-rue": {
+    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/en/92c7d3eaec51.jpg"
     },
@@ -330,6 +332,7 @@
     }
   },
   "truberbrook": {
+    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/truberbrook/en/64475af8a2f5.jpg"
     },
@@ -346,6 +349,7 @@
     }
   },
   "unavowed": {
+    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/unavowed/en/2d13aeca30cc.jpg"
     },
@@ -354,6 +358,7 @@
     }
   },
   "broken-sword-reforged": {
+    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/en/7ccf2deeacee.jpg"
     },
@@ -361,7 +366,17 @@
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/he/65337e87e0ba.png"
     }
   },
+  "oxenfree": {
+    "showEnglishCoverUntilPatched": true,
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/oxenfree/en/c89d03d2cba1.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/oxenfree/he/04e6e50d39df.png"
+    }
+  },
   "the-first-tree": {
+    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/en/747a0cf04f00.jpg"
     },

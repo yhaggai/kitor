@@ -25,21 +25,20 @@ const classicTitles: Record<string, string> = {
   "monkey2-se": "Monkey Island 2: LeChuck's Revenge — Classic",
 };
 
-function coverLanguage(id: string, installed: boolean) {
-  return ["truberbrook", "gemini-rue", "shivah", "unavowed", "broken-sword-reforged", "the-first-tree"].includes(id) && !installed ? "en" : "he";
-}
-
 const screenshotsByGame: Record<string, GameSummary["screenshots"]> = { ...galleries, ...captures };
 
 function artwork(
   id: string,
-  cover?: string
-): Pick<GameSummary, "cover" | "covers" | "banner" | "screenshots"> {
+  cover?: string,
+  patched = false
+): Pick<GameSummary, "cover" | "covers" | "coverLanguage" | "banner" | "screenshots"> {
+  const covers = getCatalogCovers(id);
   return {
     screenshots: screenshotsByGame[id],
     banner: (banners as Record<string, GameSummary["banner"]>)[id],
     cover: getCoverSrc(cover) ?? undefined,
-    covers: getCatalogCovers(id),
+    covers,
+    coverLanguage: covers?.showEnglishCoverUntilPatched && !patched ? "en" : "he",
   };
 }
 
@@ -66,8 +65,7 @@ export function gameSummary(game: Game): GameSummary {
     searchTerms: `${game.scummvm_id} ${game.title} ${game.title_he ?? ""}`,
     title: classicTitles[game.scummvm_id] ?? game.title,
     titleHe: game.title_he ?? undefined,
-    ...artwork(game.scummvm_id, game.cover_url),
-    coverLanguage: coverLanguage(game.scummvm_id, patched),
+    ...artwork(game.scummvm_id, game.cover_url, patched),
     status: unhealthy
       ? "attention"
       : patched
@@ -94,8 +92,7 @@ export function patchSummary(patch: PatchWithStatus): GameSummary {
     translationBeta: patch.translation_beta,
     title: classicTitles[patch.scummvm_id] ?? patch.game_title,
     titleHe: patch.title_he ?? undefined,
-    ...artwork(patch.scummvm_id, patch.cover_url),
-    coverLanguage: coverLanguage(patch.scummvm_id, !!patch.patch_installed),
+    ...artwork(patch.scummvm_id, patch.cover_url, !!patch.patch_installed),
     status: patch.patch_installed ? "ready" : patch.game_installed ? "available" : "unowned",
     description: gameDescription(patch.scummvm_id).description,
     author: gameDescription(patch.scummvm_id).communityTranslation ? undefined : patch.author,
@@ -130,7 +127,6 @@ export function catalogGameSummary(game: CatalogGame): GameSummary {
     title: game.title,
     titleHe: game.title_he ?? undefined,
     ...artwork(game.scummvm_id, game.cover_url ?? undefined),
-    coverLanguage: coverLanguage(game.scummvm_id, false),
     status: "original",
     description: gameDescription(game.scummvm_id).description,
   };

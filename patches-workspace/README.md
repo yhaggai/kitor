@@ -93,3 +93,7 @@ Release automation requires explicit release_ready=true in provenance.json and v
 `yhaggai/owlboy-hebrew` source repository. Its full 4,537-entry translation and
 corrected flag are packaged as a macOS candidate at
 `owlboy/he/patch.osx.candidate.json`. Windows edition validation remains pending.
+
+## OXENFREE
+
+[Hebrew unlock for Steam build 21724823](oxenfree/he/README.md) activates the shipped localization on Windows and macOS.

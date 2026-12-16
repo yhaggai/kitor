@@ -1,8 +1,5 @@
 {
   "studios": {
-    "david-wehle": {
-      "name": "David Wehle"
-    },
     "wadjet-eye": {
       "name": "Wadjet Eye Games"
     },
@@ -124,6 +121,12 @@
       "logo": "za-um.svg",
       "logoSource": "https://zaumstudio.com/",
       "logoOnDark": true
+    },
+    "night-school": {
+      "name": "Night School Studio"
+    },
+    "david-wehle": {
+      "name": "David Wehle"
     }
   },
   "games": {
@@ -497,6 +500,15 @@
         "Revolution Software Ltd"
       ],
       "source": "https://store.steampowered.com/app/2544110/"
+    },
+    "oxenfree": {
+      "originalDevelopers": [
+        "night-school"
+      ],
+      "publishers": [
+        "Night School Studio"
+      ],
+      "source": "https://store.steampowered.com/app/388880/"
     },
     "the-first-tree": {
       "originalDevelopers": [
