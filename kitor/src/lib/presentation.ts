@@ -26,7 +26,10 @@ const classicTitles: Record<string, string> = {
 };
 
 function coverLanguage(id: string, installed: boolean) {
-  return (id === "gemini-rue" || id === "shivah" || id === "unavowed") && !installed ? "en" : "he";
+  return (id === "truberbrook" || id === "gemini-rue" || id === "shivah" || id === "unavowed") &&
+    !installed
+    ? "en"
+    : "he";
 }
 
 const screenshotsByGame: Record<string, GameSummary["screenshots"]> = { ...galleries, ...captures };

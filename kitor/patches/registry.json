@@ -1,6 +1,134 @@
 {
   "games": [
     {
+      "scummvm_id": "truberbrook",
+      "tags": ["indie", "puzzle", "sci-fi", "story"],
+      "added_on": "2026-12-16",
+      "steam_app_id": 757300,
+      "title": "Trüberbrook",
+      "title_he": "טרוברברוק",
+      "translation_beta": true,
+      "platforms": {
+        "windows": false,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": ["Truberbrook.app/Contents/MacOS/Truberbrook"],
+        "file_patterns": []
+      },
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Truberbrook.app/Contents/MacOS/Truberbrook",
+                "Truberbrook.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets",
+                "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets.resS",
+                "Truberbrook.app/Contents/Resources/Data/resources.assets"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Truberbrook.app/Contents/MacOS/Truberbrook",
+                  "algorithm": "sha256",
+                  "values": ["5cb5d685bfdd36b585068df510e520fa47f55d278a1e4e1f98c06260915d90e2"]
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Truberbrook.app/Contents/MacOS/Truberbrook",
+                "Truberbrook.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets",
+                "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets.resS",
+                "Truberbrook.app/Contents/Resources/Data/resources.assets"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Truberbrook.app/Contents/MacOS/Truberbrook",
+                  "algorithm": "sha256",
+                  "values": ["5cb5d685bfdd36b585068df510e520fa47f55d278a1e4e1f98c06260915d90e2"]
+                }
+              ],
+              "ancestor": 1,
+              "selected_name": "Truberbrook.app"
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "osx": {
+                "program": "Truberbrook.app/Contents/MacOS/Truberbrook",
+                "required_files": [
+                  "Truberbrook.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                  "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets",
+                  "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets.resS",
+                  "Truberbrook.app/Contents/Resources/Data/resources.assets"
+                ],
+                "env": {
+                  "SteamAppId": "757300",
+                  "SteamGameId": "757300"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "osx": {
+                "program": "Truberbrook.app/Contents/MacOS/Truberbrook",
+                "required_files": [
+                  "Truberbrook.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                  "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets",
+                  "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets.resS",
+                  "Truberbrook.app/Contents/Resources/Data/resources.assets"
+                ],
+                "env": {
+                  "SteamAppId": "757300",
+                  "SteamGameId": "757300"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0-beta.3-download1",
+          "release_revision": 2,
+          "author": "Kitor",
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "20285260",
+              "depot_id": "757302",
+              "manifest_id": "7269893903435333418",
+              "evidence": "patches-workspace/truberbrook/he/README.md"
+            }
+          ],
+          "post_install_script": null,
+          "description": "תרגום עברי מנוקד לגרסת Steam ל־macOS. יש לבחור בעברית בתפריט שפת הכתוביות. כולל דיאלוגים, תפריטים, מסמכים ושלטים.",
+          "source_type": "github",
+          "filename": "truberbrook-he-0.1.0-beta.3-download1.zip",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-truberbrook-he-v0.1.0-beta.3-download1/truberbrook-he-0.1.0-beta.3-download1.zip",
+          "checksum": "f4bab62a5366de4feba2d28492b8beeb15afe74db5380a2e475728615485c071",
+          "file_size": 24373202,
+          "install_manifest": "patch.json"
+        }
+      ],
+      "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/truberbrook/en/64475af8a2f5.jpg"
+    },
+    {
       "scummvm_id": "nelly-cootalot",
       "added_on": "2026-12-16",
       "title": "Nelly Cootalot: The Fowl Fleet",

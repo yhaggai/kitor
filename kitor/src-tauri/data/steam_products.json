@@ -6,7 +6,14 @@
     "title": "Open Roads",
     "importer": "layout",
     "cache_key": "1497360-1497361-20230794",
-    "games": [{ "id": "open-roads", "title": "Open Roads", "folder": "", "files": [] }],
+    "games": [
+      {
+        "id": "open-roads",
+        "title": "Open Roads",
+        "folder": "",
+        "files": []
+      }
+    ],
     "required_files": [
       "OpenRoads.exe",
       "UnityPlayer.dll",
@@ -81,9 +88,14 @@
         "files": []
       }
     ],
-    "required_files": ["stanley.exe", "thestanleyparable/gameinfo.txt"],
+    "required_files": [
+      "stanley.exe",
+      "thestanleyparable/gameinfo.txt"
+    ],
     "copy_depot": true,
-    "additional_depots": [221912]
+    "additional_depots": [
+      221912
+    ]
   },
   {
     "app_id": 261510,
@@ -147,7 +159,12 @@
       "LifeIsStrangeGame/Localization/INT/CU_E1_1A.INT"
     ],
     "copy_depot": true,
-    "additional_depots": [329880, 329910, 329920, 329930]
+    "additional_depots": [
+      329880,
+      329910,
+      329920,
+      329930
+    ]
   },
   {
     "app_id": 620,
@@ -164,9 +181,16 @@
         "files": []
       }
     ],
-    "required_files": ["portal2.exe", "portal2/bin/client.dll", "portal2/gameinfo.txt"],
+    "required_files": [
+      "portal2.exe",
+      "portal2/bin/client.dll",
+      "portal2/gameinfo.txt"
+    ],
     "copy_depot": true,
-    "additional_depots": [622, 624]
+    "additional_depots": [
+      622,
+      624
+    ]
   },
   {
     "app_id": 220090,
@@ -183,7 +207,10 @@
         "files": []
       }
     ],
-    "required_files": ["JourneyDown1.exe", "jd1.gob"],
+    "required_files": [
+      "JourneyDown1.exe",
+      "jd1.gob"
+    ],
     "copy_depot": true
   },
   {
@@ -201,7 +228,10 @@
         "files": []
       }
     ],
-    "required_files": ["KathyRainDirectorsCut.exe", "KathyRainDirectorsCut_Data/resources.assets"],
+    "required_files": [
+      "KathyRainDirectorsCut.exe",
+      "KathyRainDirectorsCut_Data/resources.assets"
+    ],
     "copy_depot": true
   },
   {
@@ -240,7 +270,10 @@
         "files": []
       }
     ],
-    "required_files": ["TheDrifter.exe", "TheDrifter_Data/globalgamemanagers"],
+    "required_files": [
+      "TheDrifter.exe",
+      "TheDrifter_Data/globalgamemanagers"
+    ],
     "copy_depot": true
   },
   {
@@ -258,7 +291,10 @@
         "files": []
       }
     ],
-    "required_files": ["UNDERTALE.exe", "data.win"],
+    "required_files": [
+      "UNDERTALE.exe",
+      "data.win"
+    ],
     "copy_depot": true
   },
   {
@@ -301,7 +337,10 @@
         "files": []
       }
     ],
-    "required_files": ["Dott.exe", "tenta.cle"],
+    "required_files": [
+      "Dott.exe",
+      "tenta.cle"
+    ],
     "copy_depot": true
   },
   {
@@ -319,7 +358,10 @@
         "files": []
       }
     ],
-    "required_files": ["Dott.exe", "tenta.cle"],
+    "required_files": [
+      "Dott.exe",
+      "tenta.cle"
+    ],
     "copy_depot": true
   },
   {
@@ -358,8 +400,17 @@
         "files": []
       }
     ],
-    "required_files": ["MISE.exe", "Monkey1.pak", "audio/SFXOriginal.xwb"],
-    "copy_paths": ["MISE.exe", "Monkey1.pak", "audio", "directx"],
+    "required_files": [
+      "MISE.exe",
+      "Monkey1.pak",
+      "audio/SFXOriginal.xwb"
+    ],
+    "copy_paths": [
+      "MISE.exe",
+      "Monkey1.pak",
+      "audio",
+      "directx"
+    ],
     "platform": "windows"
   },
   {
@@ -376,7 +427,11 @@
         "files": []
       }
     ],
-    "required_files": ["Monkey2.exe", "monkey2.pak", "audio/SFXOriginal.xwb"],
+    "required_files": [
+      "Monkey2.exe",
+      "monkey2.pak",
+      "audio/SFXOriginal.xwb"
+    ],
     "copy_paths": [
       "Monkey2.exe",
       "monkey2.pak",
@@ -401,8 +456,17 @@
         "files": []
       }
     ],
-    "required_files": ["MISE.exe", "Monkey1.pak", "audio/SFXOriginal.xwb"],
-    "copy_paths": ["MISE.exe", "Monkey1.pak", "audio", "directx"],
+    "required_files": [
+      "MISE.exe",
+      "Monkey1.pak",
+      "audio/SFXOriginal.xwb"
+    ],
+    "copy_paths": [
+      "MISE.exe",
+      "Monkey1.pak",
+      "audio",
+      "directx"
+    ],
     "platform": "windows"
   },
   {
@@ -419,7 +483,11 @@
         "files": []
       }
     ],
-    "required_files": ["Monkey2.exe", "monkey2.pak", "audio/SFXOriginal.xwb"],
+    "required_files": [
+      "Monkey2.exe",
+      "monkey2.pak",
+      "audio/SFXOriginal.xwb"
+    ],
     "copy_paths": [
       "Monkey2.exe",
       "monkey2.pak",
@@ -444,8 +512,16 @@
         "files": []
       }
     ],
-    "required_files": ["MISE.exe", "Monkey1.pak", "audio/SFXOriginal.xwb"],
-    "copy_paths": ["MISE.exe", "Monkey1.pak", "audio"]
+    "required_files": [
+      "MISE.exe",
+      "Monkey1.pak",
+      "audio/SFXOriginal.xwb"
+    ],
+    "copy_paths": [
+      "MISE.exe",
+      "Monkey1.pak",
+      "audio"
+    ]
   },
   {
     "app_id": 1170570,
@@ -465,8 +541,12 @@
       "TheDrifter.app/Contents/MacOS/The Drifter",
       "TheDrifter.app/Contents/Resources/Data/globalgamemanagers"
     ],
-    "executable_paths": ["TheDrifter.app/Contents/MacOS/The Drifter"],
-    "copy_paths": ["TheDrifter.app"]
+    "executable_paths": [
+      "TheDrifter.app/Contents/MacOS/The Drifter"
+    ],
+    "copy_paths": [
+      "TheDrifter.app"
+    ]
   },
   {
     "app_id": 388210,
@@ -482,9 +562,16 @@
         "files": []
       }
     ],
-    "required_files": ["Dott.app/Contents/MacOS/Dott", "Dott.app/Contents/Resources/tenta.cle"],
-    "executable_paths": ["Dott.app/Contents/MacOS/Dott"],
-    "copy_paths": ["Dott.app"]
+    "required_files": [
+      "Dott.app/Contents/MacOS/Dott",
+      "Dott.app/Contents/Resources/tenta.cle"
+    ],
+    "executable_paths": [
+      "Dott.app/Contents/MacOS/Dott"
+    ],
+    "copy_paths": [
+      "Dott.app"
+    ]
   },
   {
     "app_id": 388210,
@@ -500,9 +587,16 @@
         "files": []
       }
     ],
-    "required_files": ["Dott.app/Contents/MacOS/Dott", "Dott.app/Contents/Resources/tenta.cle"],
-    "executable_paths": ["Dott.app/Contents/MacOS/Dott"],
-    "copy_paths": ["Dott.app"]
+    "required_files": [
+      "Dott.app/Contents/MacOS/Dott",
+      "Dott.app/Contents/Resources/tenta.cle"
+    ],
+    "executable_paths": [
+      "Dott.app/Contents/MacOS/Dott"
+    ],
+    "copy_paths": [
+      "Dott.app"
+    ]
   },
   {
     "app_id": 319870,
@@ -523,8 +617,12 @@
       "Jenny LeClue - Detectivu.app/Contents/Resources/Data/data.unity3d",
       "Jenny LeClue - Detectivu.app/Contents/Resources/Data/Managed/DialogueSystem.dll"
     ],
-    "executable_paths": ["Jenny LeClue - Detectivu.app/Contents/MacOS/Jenny LeClue - Detectivu"],
-    "copy_paths": ["Jenny LeClue - Detectivu.app"]
+    "executable_paths": [
+      "Jenny LeClue - Detectivu.app/Contents/MacOS/Jenny LeClue - Detectivu"
+    ],
+    "copy_paths": [
+      "Jenny LeClue - Detectivu.app"
+    ]
   },
   {
     "app_id": 391540,
@@ -545,8 +643,12 @@
       "UNDERTALE.app/Contents/MacOS/Mac_Runner",
       "UNDERTALE.app/Contents/Resources/game.ios"
     ],
-    "executable_paths": ["UNDERTALE.app/Contents/MacOS/Mac_Runner"],
-    "copy_paths": ["UNDERTALE.app"]
+    "executable_paths": [
+      "UNDERTALE.app/Contents/MacOS/Mac_Runner"
+    ],
+    "copy_paths": [
+      "UNDERTALE.app"
+    ]
   },
   {
     "app_id": 283980,
@@ -555,9 +657,26 @@
     "title": "Spy Fox in Dry Cereal",
     "importer": "layout",
     "cache_key": "283980-283984",
-    "games": [{ "id": "spyfox", "title": "Spy Fox in Dry Cereal", "folder": "", "files": [] }],
-    "required_files": ["SPYFOX.HE0", "SPYFOX.HE1", "SPYFOX.HE2", "SPYFOX.HE4"],
-    "copy_paths": ["SPYFOX.HE0", "SPYFOX.HE1", "SPYFOX.HE2", "SPYFOX.HE4"],
+    "games": [
+      {
+        "id": "spyfox",
+        "title": "Spy Fox in Dry Cereal",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "SPYFOX.HE0",
+      "SPYFOX.HE1",
+      "SPYFOX.HE2",
+      "SPYFOX.HE4"
+    ],
+    "copy_paths": [
+      "SPYFOX.HE0",
+      "SPYFOX.HE1",
+      "SPYFOX.HE2",
+      "SPYFOX.HE4"
+    ],
     "lowercase_copy_paths": true
   },
   {
@@ -566,13 +685,24 @@
     "title": "Owlboy",
     "importer": "layout",
     "cache_key": "115800-115805",
-    "games": [{ "id": "owlboy", "title": "Owlboy", "folder": "", "files": [] }],
+    "games": [
+      {
+        "id": "owlboy",
+        "title": "Owlboy",
+        "folder": "",
+        "files": []
+      }
+    ],
     "required_files": [
       "Owlboy.app/Contents/MacOS/Owlboy",
       "Owlboy.app/Contents/Resources/Owlboy.exe"
     ],
-    "executable_paths": ["Owlboy.app/Contents/MacOS/Owlboy"],
-    "copy_paths": ["Owlboy.app"]
+    "executable_paths": [
+      "Owlboy.app/Contents/MacOS/Owlboy"
+    ],
+    "copy_paths": [
+      "Owlboy.app"
+    ]
   },
   {
     "app_id": 32460,
@@ -583,12 +713,16 @@
     "games": [
       {
         "id": "monkey2-se",
-        "title": "Monkey Island 2: LeChuck\u2019s Revenge Special Edition",
+        "title": "Monkey Island 2: LeChuck’s Revenge Special Edition",
         "folder": "",
         "files": []
       }
     ],
-    "required_files": ["Monkey2.exe", "monkey2.pak", "audio/SFXOriginal.xwb"],
+    "required_files": [
+      "Monkey2.exe",
+      "monkey2.pak",
+      "audio/SFXOriginal.xwb"
+    ],
     "copy_paths": [
       "Monkey2.exe",
       "monkey2.pak",
@@ -822,7 +956,7 @@
       },
       {
         "id": "sq2",
-        "title": "Space Quest II: Vohaul\u2019s Revenge",
+        "title": "Space Quest II: Vohaul’s Revenge",
         "folder": "2016_SpaceQuestCollection/sq2",
         "files": [
           {
@@ -1797,7 +1931,9 @@
       "Summer/Adventure_UE5.exe",
       "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle"
     ],
-    "copy_paths": ["Summer"]
+    "copy_paths": [
+      "Summer"
+    ]
   },
   {
     "app_id": 252370,
@@ -1850,8 +1986,12 @@
       "Shivah.app/Contents/Resources/speech.vox",
       "Shivah.app/Contents/Resources/audio.vox"
     ],
-    "executable_paths": ["Shivah.app/Contents/MacOS/AGS"],
-    "copy_paths": ["Shivah.app"]
+    "executable_paths": [
+      "Shivah.app/Contents/MacOS/AGS"
+    ],
+    "copy_paths": [
+      "Shivah.app"
+    ]
   },
   {
     "app_id": 80310,
@@ -1904,8 +2044,35 @@
       "GeminiRue.app/Contents/Resources/speech.vox",
       "GeminiRue.app/Contents/Resources/audio.vox"
     ],
-    "executable_paths": ["GeminiRue.app/Contents/MacOS/AGS"],
-    "copy_paths": ["GeminiRue.app"]
+    "executable_paths": [
+      "GeminiRue.app/Contents/MacOS/AGS"
+    ],
+    "copy_paths": [
+      "GeminiRue.app"
+    ]
+  },
+  {
+    "app_id": 757300,
+    "depot_id": 757302,
+    "title": "Trüberbrook",
+    "importer": "layout",
+    "cache_key": "757300-757302-20285260",
+    "games": [
+      {
+        "id": "truberbrook",
+        "title": "Trüberbrook",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Truberbrook.app/Contents/MacOS/Truberbrook",
+      "Truberbrook.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+      "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets",
+      "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets.resS",
+      "Truberbrook.app/Contents/Resources/Data/resources.assets"
+    ],
+    "copy_depot": true
   },
   {
     "app_id": 336140,
@@ -1959,7 +2126,11 @@
       "Unavowed.app/Contents/Resources/speech.vox",
       "Unavowed.app/Contents/Resources/audio.vox"
     ],
-    "executable_paths": ["Unavowed.app/Contents/MacOS/AGS"],
-    "copy_paths": ["Unavowed.app"]
+    "executable_paths": [
+      "Unavowed.app/Contents/MacOS/AGS"
+    ],
+    "copy_paths": [
+      "Unavowed.app"
+    ]
   }
 ]

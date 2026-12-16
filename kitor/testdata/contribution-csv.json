@@ -81,6 +81,17 @@
     }
   },
   {
+    "catalog": "truberbrook",
+    "source": "key,english,hebrew\n\"speech/e_pr_auss_05a_GRE021\",\"Name's Gretchen. I'm an anthropologist.\",\"אֲנִי גְּרֶטְשֶׁן. אֲנִי אַנְתְּרוֹפּוֹלוֹגִית.\"\n",
+    "expected": "key,english,hebrew\nspeech/e_pr_auss_05a_GRE021,Name's Gretchen. I'm an anthropologist.,שְׁמִי גְּרֶטְשֶׁן. אֲנִי אַנְתְּרוֹפּוֹלוֹגִית.\n",
+    "edits": {
+      "2:speech/e_pr_auss_05a_GRE021": "שְׁמִי גְּרֶטְשֶׁן. אֲנִי אַנְתְּרוֹפּוֹלוֹגִית."
+    },
+    "rejected": {
+      "2:speech/e_pr_auss_05a_GRE021": "שְׁמִי גְּרֶטְשֶׁן. אֲנִי אַנְתְּרוֹפּוֹלוֹגִית. 99"
+    }
+  },
+  {
     "catalog": "unavowed",
     "source": "id,context,english,hebrew\ndemo,Scene,Hi $HERONAME[Meet $FRIEND1 in %02d minutes,שלום $HERONAME[הכירו את $FRIEND1 בעוד %02d דקות\n",
     "expected": "id,context,english,hebrew\ndemo,Scene,Hi $HERONAME[Meet $FRIEND1 in %02d minutes,היי $HERONAME[הכירו את $FRIEND1 בעוד %02d דקות\n",
