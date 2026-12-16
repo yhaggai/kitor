@@ -1,5 +1,30 @@
 [
   {
+    "app_id": 317320,
+    "depot_id": 317321,
+    "platform": "windows",
+    "title": "Nelly Cootalot: The Fowl Fleet",
+    "importer": "layout",
+    "cache_key": "317320-317321-20382796",
+    "games": [
+      {
+        "id": "nelly-cootalot",
+        "title": "Nelly Cootalot: The Fowl Fleet",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Nelly.exe",
+      "UnityPlayer.dll",
+      "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+      "Nelly_Data/app.info",
+      "Nelly_Data/data.unity3d",
+      "Nelly_Data/Managed/Assembly-CSharp.dll"
+    ],
+    "copy_depot": true
+  },
+  {
     "app_id": 6310,
     "depot_id": 6311,
     "title": "The Longest Journey",

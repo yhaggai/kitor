@@ -15,7 +15,7 @@ export const opening = [
 
 // Room 16 fades two fixed-size, two-colour sprites. Preserve the original
 // palette (transparent, white), dimensions, object positions and timings.
-export function localizeOpening(archive: Buffer, font: Buffer) {
+export function localizeOpening(archive: Buffer, font: Buffer, fit = false) {
   if (!GlobalFonts.register(font, "ShivahQuote")) throw Error("Cannot load quote font");
   const index = 2489,
     sprites = 7002986;
@@ -41,6 +41,11 @@ export function localizeOpening(archive: Buffer, font: Buffer) {
       // At 1-bit depth the vowel dots merge with strokes or disappear.
       const line = "\u200f" + pointed.replace(/\p{Mark}/gu, "") + "\u200f";
       const y = hebrew.length === 1 ? 24 : 15 + i * 17;
+      ctx.font = "18px ShivahQuote";
+      if (fit && ctx.measureText(line).width > width - 4) {
+        const size = Math.floor((18 * (width - 8)) / ctx.measureText(line).width);
+        ctx.font = `${size}px ShivahQuote`;
+      }
       if (ctx.measureText(line).width > width - 4) throw Error("Quote too wide");
       ctx.strokeText(line, width / 2, y);
       ctx.fillText(line, width / 2, y);

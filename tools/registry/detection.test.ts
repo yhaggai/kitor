@@ -1,6 +1,7 @@
 import { describe, expect, test } from "bun:test";
 import { readFileSync } from "node:fs";
 import { DetectionMode } from "@kitor/registry";
+import products from "../../kitor/src-tauri/data/steam_products.json";
 import {
   DetectionFileCheckSchema,
   DetectionLayoutSchema,
@@ -17,6 +18,33 @@ function registryWith(detection: unknown) {
   return value;
 }
 describe("generic registry detection", () => {
+  test("Nelly root and data-folder imports require the same Fowl Fleet evidence", () => {
+    const id = "nelly-cootalot";
+    const game = validateRegistry(source).games.find((entry) => entry.scummvm_id === id)!;
+    const product = products.find((entry) => entry.app_id === game.steam_app_id)!;
+    expect(product).toMatchObject({ app_id: 317320, depot_id: 317321, platform: "windows" });
+    expect(product.games.map((entry) => entry.id)).toContain(id);
+    const layouts = game.behavior?.detection?.layouts!;
+    expect(layouts).toHaveLength(2);
+    expect(layouts[0].selected_name).toBeUndefined();
+    expect(layouts[1]).toMatchObject({ selected_name: "Nelly_Data", ancestor: 1 });
+    for (const layout of layouts) {
+      expect(layout.required_files).toEqual(game.detection_patterns.unique_files);
+      expect(product.required_files).toEqual(expect.arrayContaining(layout.required_files!));
+      expect(layout.file_checks).toContainEqual({
+        kind: "text",
+        path: "Nelly_Data/app.info",
+        equals: "Application Systems Heidelberg\nNelly",
+        normalization: "trim_crlf",
+      });
+    }
+    for (const profile of [game.behavior?.launch?.original, game.behavior?.launch?.patched]) {
+      expect(profile?.commands?.windows).toMatchObject({
+        program: "Nelly.exe",
+        env: { SteamAppId: "317320", SteamGameId: "317320" },
+      });
+    }
+  });
   test("game-specific selectors have been replaced with generic evidence rules", () => {
     const games = validateRegistry(source).games;
     for (const id of [

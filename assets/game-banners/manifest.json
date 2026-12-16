@@ -12,6 +12,27 @@
   },
   "games": [
     {
+      "game_id": "nelly-cootalot",
+      "title": "Nelly Cootalot: The Fowl Fleet",
+      "hebrew_title": "נלי קוטלוט: צי העופות",
+      "canonical_artwork_id": "nelly-cootalot",
+      "local_file": "publish/banners/nelly-cootalot/he/e6613a4e2a18.png",
+      "sha256": "e6613a4e2a18f0752cf30729058c9a47f0ca96316c31854b271a56f0b8bc6ed8",
+      "bytes": 1895280,
+      "width": 1834,
+      "height": 858,
+      "object_key": "banners/nelly-cootalot/he/e6613a4e2a18.png",
+      "url": "https://assets.kitor.click/banners/nelly-cootalot/he/e6613a4e2a18.png",
+      "english_url": "https://assets.kitor.click/banners/nelly-cootalot/en/2014ae393926.jpg",
+      "sources": [
+        {
+          "source": "Steam",
+          "source_page": "https://store.steampowered.com/app/317320/",
+          "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/317320/header.jpg"
+        }
+      ]
+    },
+    {
       "game_id": "undertale",
       "title": "UNDERTALE",
       "hebrew_title": "אנדרטייל",

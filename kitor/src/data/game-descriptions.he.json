@@ -182,6 +182,12 @@
     "sourceUrl": "https://www.gog.com/en/game/space_quest_4_5_6",
     "communityTranslation": false
   },
+  "nelly-cootalot": {
+    "description": "נלי קוטלוט, שודדת ים עם חולשה לציפורים, יוצאת בעקבות הברון רחב־זקן וצי העופות שחטף. בדרך לאוצר הים השביעי תפתרו חידות, תתחרו במרוצי אצילים ותמריאו בספינת אוויר לצד סבסטיאן, עוף המים השנון.",
+    "metadataSource": "patches-workspace/nelly-cootalot/he/README.md",
+    "sourceUrl": "https://store.steampowered.com/app/317320/",
+    "communityTranslation": false
+  },
   "owlboy": {
     "originalReleaseDate": "2016-11-01",
     "description": "הרפתקת פלטפורמות עלילתית בעולם השוכן בין העננים. עופו בשמים, חקרו מקומות חדשים וקחו את חבריכם למסע כדי להיעזר בכישוריהם.\n\nעולם מפורט באמנות פיקסלים מחבר בין גילוי, פעולה וקשרים עם הדמויות שפוגשים בדרך.",

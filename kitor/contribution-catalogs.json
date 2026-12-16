@@ -282,6 +282,20 @@
     ]
   },
   {
+    "id": "nelly-cootalot",
+    "game": "nelly-cootalot",
+    "title": "Nelly Cootalot: The Fowl Fleet",
+    "label": "Hebrew with niqqud",
+    "path": "patches-workspace/nelly-cootalot/he/translation-catalog.csv",
+    "header": ["key", "english", "hebrew", "context"],
+    "key": 0,
+    "english": 1,
+    "editable": [2],
+    "context": [3],
+    "skip": 1,
+    "tokens": "^ *(?:ABK:?|RS:|ALEX:) |<[^<>\\r\\n]+>|\\{[^{}\\r\\n]+\\}|%[sdif]|[0-9]+%?|[#*\\r\\n\\t]"
+  },
+  {
     "id": "moomin-midsummer-madness",
     "game": "moomin-midsummer-madness",
     "title": "Moomin: Midsummer Madness",

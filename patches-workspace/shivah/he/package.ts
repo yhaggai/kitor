@@ -4,13 +4,16 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { catalog } from "./catalog.ts";
+import { fitRavnetLogin } from "./ravnet.ts";
 import { embedFont } from "./embed-font.ts";
 
 const [translation, mac, windows] = process.argv.slice(2);
 if (!windows) throw Error("Usage: node package.ts Hebrew.tra mac-resources windows-directory");
 const hash = (data: string | Buffer) => crypto.createHash("sha256").update(data).digest("hex");
 const read = (root: string, name: string) => fs.readFileSync(path.join(root, name));
-const version = "1.0.0-steam-kitor2";
+const candidateDirectory = process.argv[5];
+const outputDirectory = candidateDirectory ? path.resolve(candidateDirectory) : import.meta.dirname;
+const version = "1.0.0-steam-kitor3";
 if (
   hash(fs.readFileSync(translation)) !==
   "565f13707f691e1aafac7b25d4ae4f2b80751922f47d7be8643566fc178bf059"
@@ -28,7 +31,7 @@ if (
   throw Error("Unexpected Steam edition");
 function asset(name: string, data: string | Buffer) {
   const file = `payload/${name}`;
-  fs.writeFileSync(path.join(import.meta.dirname, file), data);
+  fs.writeFileSync(path.join(outputDirectory, file), data);
   return { path: file, sha256: hash(data) };
 }
 type Asset = ReturnType<typeof asset>;
@@ -111,15 +114,16 @@ function plan(root: string, input: string, offset: number) {
   }
   return { files };
 }
-const { quoteRanges, ...embedded } = embedFont(path.join(mac, "ac2game.dat"));
+const { quoteRanges, ...embedded } = embedFont(path.join(mac, "ac2game.dat"), true);
+const suppliedTranslation = fs.readFileSync(translation);
 const assets: Record<string, Buffer> = {
   ...embedded,
-  "Hebrew.tra": fs.readFileSync(translation),
+  "Hebrew.tra": fitRavnetLogin(suppliedTranslation),
 };
-fs.mkdirSync(path.join(import.meta.dirname, "payload"), { recursive: true });
+fs.mkdirSync(path.join(outputDirectory, "payload"), { recursive: true });
 const manifest = {
   schema_version: 1,
-  release_revision: 1,
+  release_revision: 2,
   scummvm_id: "shivah",
   language: "he",
   version,
@@ -130,12 +134,12 @@ const manifest = {
   },
 };
 fs.writeFileSync(
-  path.join(import.meta.dirname, "patch.json"),
+  path.join(outputDirectory, "patch.json"),
   `${JSON.stringify(manifest, null, 2)}\n`
 );
-const reopened = read(import.meta.dirname, "payload/Hebrew.tra");
+const reopened = read(outputDirectory, "payload/Hebrew.tra");
 if (!reopened.equals(assets["Hebrew.tra"])) throw Error("Translation changed during packaging");
 fs.writeFileSync(
-  path.join(import.meta.dirname, "translations.json"),
+  path.join(outputDirectory, "translations.json"),
   JSON.stringify(catalog(reopened), null, 2) + "\n"
 );
