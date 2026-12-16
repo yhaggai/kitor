@@ -42,7 +42,11 @@ export function GameBanner({ game }: { game: GameSummary }) {
         </div>
       )}
       {game.banner?.he && game.banner?.en && (
-        <fieldset className="kt-banner-language" aria-label={t("Banner language")}>
+        <fieldset
+          style={game.banner.controlsRight ? { insetInlineEnd: "auto", right: 14 } : undefined}
+          className="kt-banner-language"
+          aria-label={t("Banner language")}
+        >
           <button
             type="button"
             aria-pressed={activeLanguage === "he"}

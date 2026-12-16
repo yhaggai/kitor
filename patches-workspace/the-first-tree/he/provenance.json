@@ -1,0 +1,39 @@
+{
+  "scummvm_id": "the-first-tree",
+  "version": "0.1.0-beta.1",
+  "release_ready": true,
+  "source": "https://store.steampowered.com/app/555150/",
+  "steam_app_id": 555150,
+  "build_id": "4680982",
+  "supported_builds": [
+    {
+      "platform": "windows",
+      "store": "steam",
+      "depot_id": "555151",
+      "manifest_id": "5882451234253317500",
+      "evidence": "patches-workspace/the-first-tree/he/provenance.json"
+    },
+    {
+      "platform": "osx",
+      "store": "steam",
+      "depot_id": "555152",
+      "manifest_id": "2207019269440136063",
+      "evidence": "patches-workspace/the-first-tree/he/provenance.json"
+    }
+  ],
+  "translation": "Kitor",
+  "catalog": "patches-workspace/the-first-tree/he/the-first-tree-contributions.csv",
+  "architecture": {
+    "windows": "x86",
+    "osx": "x86_64"
+  },
+  "runtime": "Unity 2017 Mono, managed plug-in and Kitor reconstruction recipes",
+  "validation": {
+    "macos_gameplay": "Hebrew menus and opening dialogue sampled in-game",
+    "windows_gameplay": "not_run",
+    "full_playthrough": "not_run",
+    "selective_roundtrip": "Both Steam depots on macOS, install, retry and uninstall passed",
+    "built_platform_archives": ["windows", "osx", "universal"],
+    "contributions": "Desktop and Worker fixture matched. Editing 01_intro_01 changed only the intended line and its texture."
+  }
+}

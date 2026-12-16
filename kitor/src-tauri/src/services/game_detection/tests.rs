@@ -135,3 +135,60 @@ fn broken_sword_reforged_steam_bundle_and_manual_selection() {
         }
     }
 }
+
+#[test]
+fn first_tree_requires_the_runner_and_unity_assets() {
+    let catalog: serde_json::Value =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let def: GameDefinition = serde_json::from_value(
+        catalog["games"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .find(|g| g["scummvm_id"] == "the-first-tree")
+            .unwrap()
+            .clone(),
+    )
+    .unwrap();
+    for runner in ["TheFirstTree.exe", "TheFirstTree.x86_64"] {
+        let temp = tempfile::tempdir().unwrap();
+        let root = temp.path();
+        put(root, runner, b"runner");
+        assert!(detect(&def, root).is_none());
+        put(
+            root,
+            "TheFirstTree_Data/Managed/Assembly-CSharp.dll",
+            b"dll",
+        );
+        assert!(detect(&def, root).is_none());
+        put(
+            root,
+            "TheFirstTree_Data/StreamingAssets/subtitles_en.xml",
+            b"xml",
+        );
+        assert_eq!(detect(&def, root), root.canonicalize().ok());
+    }
+
+    let temp = tempfile::tempdir().unwrap();
+    let app = temp.path().join("TheFirstTree.app");
+    let data = app.join("Contents/Resources/Data");
+    put(&data, "Managed/Assembly-CSharp.dll", b"dll");
+    put(&data, "StreamingAssets/subtitles_en.xml", b"xml");
+    assert!(detect(&def, temp.path()).is_none());
+    put(&app, "Contents/MacOS/TheFirstTree", b"runner");
+    let check_mac = |root: &Path| {
+        let bundle = root.join("TheFirstTree.app").canonicalize().unwrap();
+        for candidate in [root, bundle.as_path()] {
+            assert_eq!(detect(&def, candidate), Some(bundle.clone()));
+        }
+    };
+    check_mac(temp.path());
+    if let Some(root) = std::env::var_os("KITOR_FIRST_TREE_WINDOWS_ROOT") {
+        let root = PathBuf::from(root);
+        assert!(root.join("TheFirstTree.exe").is_file());
+        assert_eq!(detect(&def, &root), Some(root.canonicalize().unwrap()));
+    }
+    if let Some(root) = std::env::var_os("KITOR_FIRST_TREE_STEAM_ROOT") {
+        check_mac(Path::new(&root));
+    }
+}

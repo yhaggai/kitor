@@ -11595,6 +11595,55 @@
           "review": "Hebrew title reviewed. Generated adaptation differs slightly in illustration and lighting."
         }
       }
+    },
+    {
+      "game_id": "the-first-tree",
+      "title": "The First Tree",
+      "title_he": "העץ הראשון",
+      "covers": {
+        "en": {
+          "sha256": "747a0cf04f0015e38c539992a204dd5754341f0fdcdfeafc3644b65ac1d8deec",
+          "bytes": 159108,
+          "width": 600,
+          "height": 900,
+          "object_key": "covers/the-first-tree/en/747a0cf04f00.jpg",
+          "file": "covers/the-first-tree/en/747a0cf04f00.jpg",
+          "original_url": "https://assets.kitor.click/covers/the-first-tree/en/747a0cf04f00.jpg",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/the-first-tree/en/747a0cf04f00.jpg",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/en/747a0cf04f00.jpg",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/the-first-tree/en/747a0cf04f00.jpg"
+          },
+          "source": {
+            "source": "Steam",
+            "source_page": "https://store.steampowered.com/app/555150/",
+            "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/555150/library_600x900_2x.jpg",
+            "retrieved": "2026-12-16"
+          }
+        },
+        "he": {
+          "sha256": "d40912457b0846d413a63e92f8db887f9899e4e15001002e3e6ba4af5305756b",
+          "bytes": 1762429,
+          "width": 1024,
+          "height": 1536,
+          "object_key": "covers/the-first-tree/he/d40912457b08.png",
+          "file": "covers/the-first-tree/he/d40912457b08.png",
+          "original_url": "https://assets.kitor.click/covers/the-first-tree/he/d40912457b08.png",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/the-first-tree/he/d40912457b08.png",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/he/d40912457b08.png",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/the-first-tree/he/d40912457b08.png"
+          },
+          "source": {
+            "source": "Steam",
+            "source_page": "https://store.steampowered.com/app/555150/",
+            "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/555150/library_600x900.jpg",
+            "retrieved": "2026-12-16"
+          },
+          "method": "OpenAI imagegen",
+          "prompt": "Edit this exact portrait 2:3 Steam cover. Replace the English title only, same position, on two centered lines. Exact Hebrew title “העץ הראשון” first line העץ second line הראשון. Thin clean white sans serif typography. No other letters. Preserve fox, pose, glowing tree, rock, trees, colors, lighting, original composition exactly, full bleed."
+        }
+      }
     }
   ],
   "updated_on": "2026-12-16"

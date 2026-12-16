@@ -156,5 +156,16 @@
     "rejected": {
       "3:room4.1785": "&1785 מן המקום הזה תעקרי!"
     }
+  },
+  {
+    "catalog": "the-first-tree",
+    "source": "id,context,english,hebrew\r\n01_intro_01,rachel,Are you awake? I thought I heard you get up.,אַתָּה עֵר? נִדְמֶה לִי שֶׁשָּׁמַעְתִּי אוֹתְךָ קָם.\r\nlevel0/1618,UI,Version {version},גִּרְסָה {version}\r\n",
+    "expected": "id,context,english,hebrew\r\n01_intro_01,rachel,Are you awake? I thought I heard you get up.,עֵר? נִדְמֶה לִי שֶׁשָּׁמַעְתִּי אוֹתְךָ קָם.\r\nlevel0/1618,UI,Version {version},גִּרְסָה {version}\r\n",
+    "edits": {
+      "3:01_intro_01": "עֵר? נִדְמֶה לִי שֶׁשָּׁמַעְתִּי אוֹתְךָ קָם."
+    },
+    "rejected": {
+      "3:level0/1618": "גִּרְסָה"
+    }
   }
 ]

@@ -5860,6 +5860,147 @@
           }
         }
       }
+    },
+    {
+      "scummvm_id": "the-first-tree",
+      "added_on": "2026-12-16",
+      "steam_app_id": 555150,
+      "title": "The First Tree",
+      "title_he": "העץ הראשון",
+      "translation_beta": true,
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [],
+        "file_patterns": []
+      },
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0-beta.1",
+          "author": "Kitor",
+          "source_type": "github",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-the-first-tree-he-v0.1.0-beta.1/the-first-tree-he-0.1.0-beta.1.zip",
+          "filename": "the-first-tree-he-0.1.0-beta.1.zip",
+          "checksum": "2a1e75ee1b27327a614cda1b9165a23ea3b7ac4ef7a83fddde6df16c259e0c35",
+          "file_size": 9092192,
+          "install_manifest": "patch.json",
+          "description": "תרגום בטא לעברית מנוקדת של הממשק והכתוביות. יש לבחור באנגלית ב־Steam ולהפעיל כתוביות באפשרויות המשחק. לחיצה על F8 מחליפה שפה.",
+          "release_revision": 1,
+          "supported_builds": [
+            {
+              "platform": "windows",
+              "store": "steam",
+              "depot_id": "555151",
+              "manifest_id": "5882451234253317500",
+              "evidence": "patches-workspace/the-first-tree/he/provenance.json"
+            },
+            {
+              "platform": "osx",
+              "store": "steam",
+              "depot_id": "555152",
+              "manifest_id": "2207019269440136063",
+              "evidence": "patches-workspace/the-first-tree/he/provenance.json"
+            }
+          ]
+        }
+      ],
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "extra_subdirectories": [
+            "TheFirstTree.app"
+          ],
+          "layouts": [
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/TheFirstTree",
+                "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                "Contents/Resources/Data/StreamingAssets/subtitles_en.xml"
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "TheFirstTree.exe",
+                "TheFirstTree_Data/Managed/Assembly-CSharp.dll",
+                "TheFirstTree_Data/StreamingAssets/subtitles_en.xml"
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "TheFirstTree.x86_64",
+                "TheFirstTree_Data/Managed/Assembly-CSharp.dll",
+                "TheFirstTree_Data/StreamingAssets/subtitles_en.xml"
+              ]
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "osx": {
+                "program": "Contents/MacOS/TheFirstTree",
+                "required_files": [
+                  "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                  "Contents/Resources/Data/StreamingAssets/subtitles_en.xml"
+                ],
+                "env": {
+                  "SteamAppId": "555150",
+                  "SteamGameId": "555150"
+                }
+              },
+              "windows": {
+                "program": "TheFirstTree.exe",
+                "required_files": [
+                  "TheFirstTree_Data/Managed/Assembly-CSharp.dll",
+                  "TheFirstTree_Data/StreamingAssets/subtitles_en.xml"
+                ],
+                "env": {
+                  "SteamAppId": "555150",
+                  "SteamGameId": "555150"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "osx": {
+                "program": "Contents/MacOS/TheFirstTree",
+                "required_files": [
+                  "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                  "Contents/Resources/Data/StreamingAssets/subtitles_en.xml"
+                ],
+                "env": {
+                  "SteamAppId": "555150",
+                  "SteamGameId": "555150"
+                }
+              },
+              "windows": {
+                "program": "TheFirstTree.exe",
+                "required_files": [
+                  "TheFirstTree_Data/Managed/Assembly-CSharp.dll",
+                  "TheFirstTree_Data/StreamingAssets/subtitles_en.xml"
+                ],
+                "env": {
+                  "SteamAppId": "555150",
+                  "SteamGameId": "555150"
+                }
+              }
+            }
+          }
+        }
+      },
+      "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/en/747a0cf04f00.jpg",
+      "tags": [
+        "indie",
+        "story"
+      ]
     }
   ],
   "metadata": {
