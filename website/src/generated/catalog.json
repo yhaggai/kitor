@@ -1336,6 +1336,34 @@
     "hebrew": true,
     "descriptionHe": "עזריאל אודין, מתנקש לשעבר, נקלע לכוכב הלכת שטוף הגשם ברקוס בחיפוש אחר אדם מסתורי. במקביל, בקצה אחר של הגלקסיה, אדם בשם דלתא-שש מתעורר במוסד סגור ללא כל זיכרון, ונאלץ להימלט בטרם יאבד סופית את זהותו ואת חייו. איכשהו דרכיהם של השניים מצטלבות וביחד הם משנסים מותניים ומנסים לשנות את גורלה של הגלקסיה כולה.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/2038544370082982",
+    "screenshot": "https://assets.kitor.click/screenshots/gemini-rue/b377b7c0741c4800.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/gemini-rue/b377b7c0741c4800.jpg",
+        "alt": "Gemini Rue — Hebrew subtitles in a dim room with cables and medical equipment",
+        "altHe": "כתוביות בעברית בחדר חשוך עם כבלים וציוד רפואי"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/gemini-rue/337b53fb8fe1ee22.jpg",
+        "alt": "Gemini Rue — Two characters talk in a nighttime alley, with dialogue in Hebrew",
+        "altHe": "שתי דמויות משוחחות בסמטה בלילה, עם דיאלוג בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/gemini-rue/943b89667487046f.jpg",
+        "alt": "Gemini Rue — Hebrew dialogue in a room with two round openings",
+        "altHe": "דיאלוג בעברית בחדר עם שני פתחים עגולים"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/gemini-rue/c69e7fa489eece22.jpg",
+        "alt": "Gemini Rue — A woman speaks in Hebrew in a corridor beneath a security camera",
+        "altHe": "אישה מדברת בעברית במסדרון מתחת למצלמת אבטחה"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/gemini-rue/d9eaa2f8c7fca12a.jpg",
+        "alt": "Gemini Rue — A character lies on the floor of the rehabilitation center beneath a Hebrew welcome message",
+        "altHe": "דמות שוכבת על רצפת מרכז השיקום מתחת להודעת ברכה בעברית"
+      }
+    ],
     "translationCredit": "Hebrew Adventure",
     "steamAppId": 80310
   },
