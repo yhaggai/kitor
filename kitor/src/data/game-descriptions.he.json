@@ -1,4 +1,11 @@
 {
+  "mutazione": {
+    "description": "קאי מפליגה למוטציונה כדי לטפל בסבה החולה. בין שיחות עם השכנים לטיפוח גנים מוזיקליים היא מגלה את סודות הקהילה. צילומי המסך מציגים גרסת ניסיון של התרגום לעברית עם ניקוד.",
+    "descriptionEn": "Kai sails to Mutazione to care for her ailing grandfather. Between tending musical gardens and chatting with neighbors, she uncovers the community’s secrets. These screenshots preview the Hebrew translation with vowel marks.",
+    "metadataSource": "patches-workspace/mutazione/he/README.md",
+    "sourceUrl": "https://store.steampowered.com/app/1080750/",
+    "communityTranslation": false
+  },
   "sq1sci": {
     "description": "אנו לוקחים אתכם שוב למסע בזמן אל אותו יום גורלי שדומה במפתיע לקודמיו. רוג'ר, שרת ספינת החלל, שוב נרדם בארון השירות, נותן לאבק הקוסמי להיסחף באקראיות בריק החלל. אולם הפעם משהו בכל זאת שונה, רחשים מבוהלים נשמעים מעבר לדלת, וצפירות אזעקה מחרישות את חלל האוויר. רוג'ר מתעורר בבהלה ויוצא מהארון כשהוא משפשף את עיניו לבדוק את המתרחש. את מה שהוא מגלה שם הוא לא ישכח לעולם ועד, וגם אנחנו לא.",
     "metadataSource": "patches-metadata/017_space_quest_the_sarien_encounter_vga.json",

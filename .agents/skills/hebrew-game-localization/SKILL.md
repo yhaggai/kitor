@@ -10,9 +10,23 @@ Match the requested scope. A glossary review can end with editorial changes. A p
 
 The 2026-10-31 skill edit used OpenAI Codex with model gpt-6-astra and low reasoning effort.
 
+## Translation tools
+
+Do not use Python for localization work, including one-off commands. Use strict TypeScript on Node.js for scripts that extract, edit, validate or package translations. Port any required steps from legacy Python or JavaScript scripts to TypeScript before running them. Pin dependencies with a lockfile, document the Node version, run npm ci and npm run typecheck in the patch workspace, then regenerate and compare coverage, rendered output and package hashes.
+
 ## Start from the game's evidence
 
 Identify the build, text storage and active language slot. Keep an untouched source and inventory tables by stable entry ID. Preserve duplicate English strings under separate IDs. Look for shared key tables, scene names and speaker IDs before translating dialogue. A displayed label can hide an identity, and a phone or TV can carry several voices.
+
+## Onboard a new translation as beta
+
+When adding a Hebrew translation created from scratch, set `translation_beta` to `true` on the game's entry in `kitor/patches/registry.json` and enable contributions in Kitor as part of the same onboarding.
+
+Follow the [contributor CSV instructions](../kitor-add-game-patch/SKILL.md#contributor-csv-for-beta-translations) to make an editable CSV the patch builder's source of truth and register it in `kitor/contribution-catalogs.json`. Before calling onboarding complete, verify that Kitor shows the beta label, opens the editor, and can submit a representative edit through the contribution Worker. Verify that the builder consumes the edited catalog.
+
+## Make Hebrew selectable
+
+Expose Hebrew by name in the game's language picker whenever possible. Prefer a dedicated Hebrew entry and keep the original languages available. If the game has a fixed list, identify the actual language slots from the shipped data, preserve a working English option, and document any slot that Hebrew replaces. Check whether subtitle, interface and speech selectors share labels. Keep the scope clear so a subtitle patch does not imply Hebrew voice acting. Verify the visible label, selection persistence after restart, Hebrew dialogue and switching back to English in-game.
 
 ## Check built-in RTL support first
 
@@ -30,6 +44,14 @@ Maintain a glossary with the English label, canonical Hebrew name, aliases, gram
 
 Give each recurring speaker a short voice note grounded in their lines. Record how the mood changes between scenes and how to express it in Hebrew through vocabulary, rhythm, pauses or interruptions. Read both sides of an exchange together. In a car argument, Alice telling Eddie ״תעצור״ and Eddie telling Alice ״תירגעי״ require different agreement even when their lines occur in the same table.
 
+## Queue dialogue with uncertain agreement
+
+Whenever the right Hebrew gender or singular/plural form is unclear, add the line to a separate review queue in the localization workspace. Record the stable dialogue ID, source line, scene or branch if known, whose agreement is unclear (speaker, addressee or third-person referent), and the question to resolve. Keep a naturally unmarked draft where possible while the line is pending.
+
+Review the original voice acting for the line and the surrounding exchange first. Listen for names, replies and other cues that identify who is speaking, who is being addressed, and whether the line refers to one person or a group. If the audio is unavailable or inconclusive, run the game when possible and reach the matching scene or branch. Use who is present, who responds and what happens on screen to resolve the agreement, then check that the Hebrew subtitle fits the exchange.
+
+Record the evidence and apply the verified wording to the editable translation before closing the queue entry. If the scene is inaccessible or the evidence remains inconclusive, keep the entry pending and retain naturally unmarked wording where possible.
+
 ## Translate and edit
 
 Keep editable Hebrew in logical reading order, keyed to the original ID and source. Use recurring names, clue wording and UI labels consistently. For each model-assisted pass, record the model ID, reasoning effort if available, and which entries it drafted or reviewed. Review puzzle instructions, dialogue with gendered verbs, idioms, threats and recurring motifs in context. Check each entry's placeholders, rich text, sprite references, numbers and intentional line breaks against the source. Apply exceptions deliberately when natural Hebrew changes a written-out number or punctuation.
@@ -44,7 +66,7 @@ Maintain a persistent pronunciation dictionary alongside the translation, keyed 
 
 Write reviewed name corrections into the pointed translation files themselves and preserve them in the asset build path. Cover dialogue, menus, UI and manuscript text, including attached Hebrew prefixes and names split across rich-text positioning tags. Require source context when a name's Hebrew spelling is also an ordinary word. For a niqqud-only edit, preserve consonants, stable IDs, punctuation, controls and markup. Track source edits separately from rebuilt packages and renderer verification.
 
-For Jenny LeClue, use `patches-workspace/jenny-leclue/he/nikud/names.json` and `names.py`; the generated text lives in `pointed.json` and `manuscript.json`. Both `vowelize.py` and `build_assets.py` apply the overrides. Keep unresolved pronunciations recorded with the dictionary and localization provenance.
+For Jenny LeClue, use `patches-workspace/jenny-leclue/he/nikud/names.json` and `names.py`; the generated text lives in `pointed.json` and `manuscript.json`. Preserve the override handling from the legacy `vowelize.py` and `build_assets.py` scripts in Node.js. Keep unresolved pronunciations recorded with the dictionary and localization provenance.
 
 ## Match the original typography
 
@@ -66,4 +88,4 @@ Reopen the built artifact and verify stable IDs, entry coverage, untouched data 
 
 The first English-to-Hebrew draft used Argos Translate package `translate-en_he` version 1.5, run locally with CTranslate2 on CPU using INT8 computation and beam size 2. Subsequent edits to names, forms of address and dialogue are part of the reviewed catalog.
 
-In the kitor workspace, read the current character glossary and catalog in `patches-workspace/silver-pines/he/`. Use the existing `build.py` with the pristine English bundle, the logical-order catalog and a staging destination. The builder owns visual ordering. The English slot and patched fonts are part of the tested setup. Use the Unity shared dialogue keys to identify speakers, including keys with numeric suffixes. Preserve the displayed mystery labels. Treat the catalog as the edited source of truth so regenerating a machine draft cannot discard reviewed lines.
+In the kitor workspace, read the current character glossary and catalog in `patches-workspace/silver-pines/he/`. Use a Node.js port of `build.py` with the pristine English bundle, the logical-order catalog and a staging destination. The builder owns visual ordering. The English slot and patched fonts are part of the tested setup. Use the Unity shared dialogue keys to identify speakers, including keys with numeric suffixes. Preserve the displayed mystery labels. Treat the catalog as the edited source of truth so regenerating a machine draft cannot discard reviewed lines.

@@ -84,7 +84,9 @@
   "steam_app_id": 1080750,
   "depot_id": "1080752",
   "manifest_id": "7535731443844476707",
-  "status": "candidate",
+  "status": "macOS beta",
+  "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-mutazione-he-v0.1.0-beta.1/mutazione-he-0.1.0-beta.1-osx.zip",
+  "archive_sha256": "77cc40d0d3ac8e3c053b9cc667c65d93c7de6c94a0142bc3cf315cc375d63999",
   "catalog_sha256": "0a72b73146ee9a898bd32928916efaa54febaeee721d091c1a53d429d0fb9153",
   "languages": [
     {
