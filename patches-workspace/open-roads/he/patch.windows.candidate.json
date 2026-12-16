@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "scummvm_id": "open-roads",
+  "language": "he",
+  "version": "0.1.0-beta.1",
+  "filename": "open-roads-he-0.1.0-beta.1-windows.zip",
+  "platforms": {
+    "windows": {
+      "files": [
+        {
+          "path": "OpenRoads_Data/resources.assets",
+          "operation": "modify",
+          "original_sha256": "50c10924199f239e95ba67ad47061706b909c2825985df0247b7535408843def",
+          "installed_sha256": "4c76caf88ed09d80c53ab37e85fd1cf30e84e67049696ef1043e76c8b2b5f6d4",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/resources.assets.xdelta",
+            "input": "OpenRoads_Data/resources.assets",
+            "sha256": "ec4f6765ef2e4ee32de74e987dc318e406a48e6de768562d1305b9049bae44ed",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "OpenRoads_Data/Managed/Unity.TextMeshPro.dll",
+          "operation": "modify",
+          "original_sha256": "5302437ea6a4e5a5af1898a8c4fc6c622ac151becd546c5d715e54eabacec886",
+          "installed_sha256": "419cbd8630cb0395616e2daffd246998e89db147a2db3eb87f71946b215ff393",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/Unity.TextMeshPro.dll.xdelta",
+            "input": "OpenRoads_Data/Managed/Unity.TextMeshPro.dll",
+            "sha256": "31ea909fa71d54218c7499965263e4ddd6ddcae58971f52c8ce5adcb8e6b6aa6",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "OpenRoads_Data/Managed/OpenRoadsHebrew.dll",
+          "operation": "create",
+          "installed_sha256": "4a2ba450606ea31f09e8ad1209ded774fac342c15bf457d90a512cb67a58a0f2",
+          "source": {
+            "kind": "copy",
+            "path": "payload/OpenRoadsHebrew.dll",
+            "sha256": "4a2ba450606ea31f09e8ad1209ded774fac342c15bf457d90a512cb67a58a0f2"
+          }
+        },
+        {
+          "path": "OpenRoads_Data/KitorClusters.txt",
+          "operation": "create",
+          "installed_sha256": "9500ef8d2dbc857a480d5d2b2623c15ece0f2f9dcd97ecbeff0a581032929e62",
+          "source": {
+            "kind": "copy",
+            "path": "payload/KitorClusters.txt",
+            "sha256": "9500ef8d2dbc857a480d5d2b2623c15ece0f2f9dcd97ecbeff0a581032929e62"
+          }
+        },
+        {
+          "path": "OpenRoads_Data/KitorHebrew.ttf",
+          "operation": "create",
+          "installed_sha256": "5307b57476d14d2539590a76e6feb0f934d74e1d584c34868842162db002cd82",
+          "source": {
+            "kind": "copy",
+            "path": "payload/KitorHebrew.ttf",
+            "sha256": "5307b57476d14d2539590a76e6feb0f934d74e1d584c34868842162db002cd82"
+          }
+        }
+      ]
+    }
+  }
+}

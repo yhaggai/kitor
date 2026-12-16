@@ -4848,6 +4848,151 @@
           ]
         }
       }
+    },
+    {
+      "scummvm_id": "open-roads",
+      "added_on": "2026-12-16",
+      "tags": ["indie", "story"],
+      "translation_beta": true,
+      "steam_app_id": 1497360,
+      "title": "Open Roads",
+      "platforms": { "windows": true, "osx": false, "linux": false },
+      "detection_patterns": {
+        "unique_files": [
+          "OpenRoads.exe",
+          "UnityPlayer.dll",
+          "OpenRoads_Data/app.info",
+          "OpenRoads_Data/resources.assets",
+          "OpenRoads_Data/Managed/Unity.TextMeshPro.dll"
+        ],
+        "file_patterns": []
+      },
+      "discover_without_patch": true,
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0-beta.1-download1",
+          "release_revision": 1,
+          "author": "Kitor",
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": "20230794",
+              "depot_id": "1497361",
+              "manifest_id": "1282042189242100293",
+              "evidence": "patches-workspace/open-roads/he/provenance.json"
+            }
+          ],
+          "post_install_script": null,
+          "description": "תרגום עברי מנוקד לדיאלוגים, לאפשרויות התגובה ולתפריט הראשי בגרסת Steam ל־Windows, מהדורה 20230794. יש לבחור באנגלית בשפת המשחק.",
+          "source_type": "github",
+          "filename": "open-roads-he-0.1.0-beta.1-download1.zip",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-open-roads-he-v0.1.0-beta.1-download1/open-roads-he-0.1.0-beta.1-download1.zip",
+          "checksum": "94e4228559c5c3ebe415348aa3ec1fc1bf29323e462fdf23b9f7d9b18c16a7b6",
+          "file_size": 1473925,
+          "install_manifest": "patch.json"
+        }
+      ],
+      "behavior": {
+        "launch": {
+          "original": {
+            "commands": {
+              "windows": {
+                "program": "OpenRoads.exe",
+                "env": { "SteamAppId": "1497360", "SteamGameId": "1497360" }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "OpenRoads.exe",
+                "env": { "SteamAppId": "1497360", "SteamGameId": "1497360" }
+              }
+            }
+          }
+        },
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": "",
+              "required_files": [
+                "OpenRoads.exe",
+                "UnityPlayer.dll",
+                "OpenRoads_Data/app.info",
+                "OpenRoads_Data/resources.assets",
+                "OpenRoads_Data/Managed/Unity.TextMeshPro.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "OpenRoads_Data/app.info",
+                  "equals": "OpenRoadsTeam\nOpen Roads",
+                  "normalization": "trim_crlf"
+                },
+                {
+                  "kind": "digest",
+                  "path": "OpenRoads_Data/resources.assets",
+                  "algorithm": "sha256",
+                  "values": [
+                    "50c10924199f239e95ba67ad47061706b909c2825985df0247b7535408843def",
+                    "4c76caf88ed09d80c53ab37e85fd1cf30e84e67049696ef1043e76c8b2b5f6d4"
+                  ]
+                },
+                {
+                  "kind": "digest",
+                  "path": "OpenRoads_Data/Managed/Unity.TextMeshPro.dll",
+                  "algorithm": "sha256",
+                  "values": [
+                    "5302437ea6a4e5a5af1898a8c4fc6c622ac151becd546c5d715e54eabacec886",
+                    "419cbd8630cb0395616e2daffd246998e89db147a2db3eb87f71946b215ff393"
+                  ]
+                }
+              ]
+            },
+            {
+              "root": "",
+              "required_files": [
+                "OpenRoads.exe",
+                "UnityPlayer.dll",
+                "OpenRoads_Data/app.info",
+                "OpenRoads_Data/resources.assets",
+                "OpenRoads_Data/Managed/Unity.TextMeshPro.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "OpenRoads_Data/app.info",
+                  "equals": "OpenRoadsTeam\nOpen Roads",
+                  "normalization": "trim_crlf"
+                },
+                {
+                  "kind": "digest",
+                  "path": "OpenRoads_Data/resources.assets",
+                  "algorithm": "sha256",
+                  "values": [
+                    "50c10924199f239e95ba67ad47061706b909c2825985df0247b7535408843def",
+                    "4c76caf88ed09d80c53ab37e85fd1cf30e84e67049696ef1043e76c8b2b5f6d4"
+                  ]
+                },
+                {
+                  "kind": "digest",
+                  "path": "OpenRoads_Data/Managed/Unity.TextMeshPro.dll",
+                  "algorithm": "sha256",
+                  "values": [
+                    "5302437ea6a4e5a5af1898a8c4fc6c622ac151becd546c5d715e54eabacec886",
+                    "419cbd8630cb0395616e2daffd246998e89db147a2db3eb87f71946b215ff393"
+                  ]
+                }
+              ],
+              "selected_name": "OpenRoads_Data",
+              "ancestor": 1
+            }
+          ]
+        }
+      }
     }
   ],
   "metadata": {
