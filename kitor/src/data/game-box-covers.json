@@ -320,5 +320,13 @@
     "he": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/he/0f2605865513.png"
     }
+  },
+  "full-throttle-remastered": {
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/en/88048ded6298.webp"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/he/7bcc55dd1542.webp"
+    }
   }
 }

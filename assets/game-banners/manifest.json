@@ -12,6 +12,26 @@
   },
   "games": [
     {
+      "game_id": "full-throttle-remastered",
+      "title": "Full Throttle Remastered",
+      "hebrew_title": "הילוך שיא",
+      "canonical_artwork_id": "full-throttle-remastered",
+      "local_file": "kitor/public/game-art/full-throttle-remastered/banner-he.webp",
+      "sha256": "5efc54efddb94a1275ee77964aa6f5979f5d542ef6f742a6e4cb66bb521af6d5",
+      "bytes": 151760,
+      "width": 1860,
+      "height": 620,
+      "object_key": "banners/full-throttle-remastered/he/5efc54efddb9.webp",
+      "url": "https://assets.kitor.click/banners/full-throttle-remastered/he/5efc54efddb9.webp",
+      "sources": [
+        {
+          "source": "Steam library artwork with Hebrew title",
+          "source_page": "https://store.steampowered.com/app/228360/",
+          "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228360/library_hero.jpg"
+        }
+      ]
+    },
+    {
       "game_id": "nelly-cootalot",
       "title": "Nelly Cootalot: The Fowl Fleet",
       "hebrew_title": "נלי קוטלוט: צי העופות",

@@ -5,9 +5,9 @@
   "dependencies": {
     "@napi-rs/canvas": "0.1.80",
     "bidi-js": "1.0.3",
-    "csv-parse": "5.6.0",
+    "csv-parse": "7.0.2",
     "dxt-js": "0.0.3",
-    "fflate": "0.8.2",
+    "fflate": "0.8.3",
     "fontkit": "2.0.4",
     "lzma-purejs": "0.9.3",
     "pngjs": "7.0.0"

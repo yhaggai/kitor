@@ -53,6 +53,7 @@ pub fn preview_definition(path: &Path) -> Result<GameDefinition, String> {
         "title": "Full Throttle Remastered",
         "title_he": "הילוך שיא",
         "steam_app_id": 228360,
+        "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/he/7bcc55dd1542.webp",
         "translation_beta": true,
         "platforms": {"windows": true},
         "detection_patterns": {"unique_files": ["Throttle.exe", "full.data"], "file_patterns": []},

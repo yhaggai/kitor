@@ -8,4 +8,4 @@ The TypeScript build tooling takes the Windows Steam archive, the original Hebre
 
     bun build-windows-patch.ts FULL.DATA CLASSIC_PATCH CLASSIC_HEBREW.LA1 OUTPUT --bzip2 PATH_TO_BZIP2
 
-Steam checks covered the opening cinematic, developer commentary, a gameplay warning, the Load menu, and the Bonus screens. The newer aircraft-panel text is packaged locally and awaits an in-game panel check. Cover art, banner, and screenshots are staged locally pending public artwork clearance.
+Steam checks covered the opening cinematic, developer commentary, a gameplay warning, the Load menu, and the Bonus screens. The newer aircraft-panel text is packaged locally and awaits an in-game panel check. The English and Hebrew covers, Hebrew banner, and three Hebrew screenshots are hosted on Kitor’s Cloudflare asset service.

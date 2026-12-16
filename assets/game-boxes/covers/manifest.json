@@ -9,6 +9,48 @@
   },
   "games": [
     {
+      "game_id": "full-throttle-remastered",
+      "title": "Full Throttle Remastered",
+      "covers": {
+        "en": {
+          "file": "covers/full-throttle-remastered/en/88048ded6298.webp",
+          "source_file": "kitor/public/game-art/full-throttle-remastered/cover-en.webp",
+          "sha256": "88048ded6298354214ecc8117da1f74ec96a217594604954acc9aed3eae28ffb",
+          "bytes": 32358,
+          "width": 300,
+          "height": 450,
+          "object_key": "covers/full-throttle-remastered/en/88048ded6298.webp",
+          "original_url": "https://assets.kitor.click/covers/full-throttle-remastered/en/88048ded6298.webp",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/en/88048ded6298.webp",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/en/88048ded6298.webp",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/en/88048ded6298.webp"
+          },
+          "source": "Steam library artwork",
+          "source_page": "https://store.steampowered.com/app/228360/",
+          "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228360/library_600x900.jpg"
+        },
+        "he": {
+          "file": "covers/full-throttle-remastered/he/7bcc55dd1542.webp",
+          "source_file": "kitor/public/game-art/full-throttle-remastered/cover-he.webp",
+          "sha256": "7bcc55dd1542a66f4b60bca6086f976c1defff488d360f3009aa5c6c0975c96e",
+          "bytes": 33988,
+          "width": 300,
+          "height": 450,
+          "object_key": "covers/full-throttle-remastered/he/7bcc55dd1542.webp",
+          "original_url": "https://assets.kitor.click/covers/full-throttle-remastered/he/7bcc55dd1542.webp",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/he/7bcc55dd1542.webp",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/he/7bcc55dd1542.webp",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/he/7bcc55dd1542.webp"
+          },
+          "source": "Hebrew title over Steam library artwork",
+          "source_page": "https://store.steampowered.com/app/228360/",
+          "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228360/library_600x900.jpg"
+        }
+      }
+    },
+    {
       "game_id": "nelly-cootalot",
       "title": "Nelly Cootalot: The Fowl Fleet",
       "covers": {
