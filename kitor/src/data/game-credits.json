@@ -1,7 +1,11 @@
 {
   "studios": {
-    "wadjet-eye": { "name": "Wadjet Eye Games" },
-    "joshua-nuernberger": { "name": "Joshua Nuernberger" },
+    "wadjet-eye": {
+      "name": "Wadjet Eye Games"
+    },
+    "joshua-nuernberger": {
+      "name": "Joshua Nuernberger"
+    },
     "astronauts": {
       "name": "The Astronauts",
       "logo": "astronauts.png",
@@ -121,204 +125,375 @@
   },
   "games": {
     "unavowed": {
-      "originalDevelopers": ["wadjet-eye"],
-      "publishers": ["Wadjet Eye Games"],
+      "originalDevelopers": [
+        "wadjet-eye"
+      ],
+      "publishers": [
+        "Wadjet Eye Games"
+      ],
       "source": "https://store.steampowered.com/app/336140/"
     },
     "shivah": {
-      "originalDevelopers": ["wadjet-eye"],
-      "publishers": ["Wadjet Eye Games"],
+      "originalDevelopers": [
+        "wadjet-eye"
+      ],
+      "publishers": [
+        "Wadjet Eye Games"
+      ],
       "source": "https://store.steampowered.com/app/252370/"
     },
     "gemini-rue": {
-      "originalDevelopers": ["joshua-nuernberger"],
-      "publishers": ["Wadjet Eye Games"],
+      "originalDevelopers": [
+        "joshua-nuernberger"
+      ],
+      "publishers": [
+        "Wadjet Eye Games"
+      ],
       "source": "https://store.steampowered.com/app/80310/"
     },
     "monkey-se": {
-      "originalDevelopers": ["lucasarts"],
-      "publishers": ["Lucasfilm Games"],
+      "originalDevelopers": [
+        "lucasarts"
+      ],
+      "publishers": [
+        "Lucasfilm Games"
+      ],
       "source": "https://www.mocagh.org/lucasfilm/mi12wl-manual.pdf"
     },
     "monkey2-se": {
-      "originalDevelopers": ["lucasarts"],
-      "publishers": ["LucasArts"],
+      "originalDevelopers": [
+        "lucasarts"
+      ],
+      "publishers": [
+        "LucasArts"
+      ],
       "source": "https://www.mocagh.org/lucasfilm/mi12wl-manual.pdf"
     },
     "sq1sci": {
-      "originalDevelopers": ["sierra"],
-      "publishers": ["Sierra On-Line"],
+      "originalDevelopers": [
+        "sierra"
+      ],
+      "publishers": [
+        "Sierra On-Line"
+      ],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "pq1": {
-      "originalDevelopers": ["sierra"],
-      "publishers": ["Sierra On-Line"],
+      "originalDevelopers": [
+        "sierra"
+      ],
+      "publishers": [
+        "Sierra On-Line"
+      ],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "sq1": {
-      "originalDevelopers": ["sierra"],
-      "publishers": ["Sierra On-Line"],
+      "originalDevelopers": [
+        "sierra"
+      ],
+      "publishers": [
+        "Sierra On-Line"
+      ],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "sq2": {
-      "originalDevelopers": ["sierra"],
-      "publishers": ["Sierra On-Line"],
+      "originalDevelopers": [
+        "sierra"
+      ],
+      "publishers": [
+        "Sierra On-Line"
+      ],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "sq3": {
-      "originalDevelopers": ["sierra"],
-      "publishers": ["Sierra On-Line"],
+      "originalDevelopers": [
+        "sierra"
+      ],
+      "publishers": [
+        "Sierra On-Line"
+      ],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "sq4": {
-      "originalDevelopers": ["sierra"],
-      "publishers": ["Sierra On-Line"],
+      "originalDevelopers": [
+        "sierra"
+      ],
+      "publishers": [
+        "Sierra On-Line"
+      ],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "sq6": {
-      "originalDevelopers": ["sierra"],
-      "publishers": ["Sierra On-Line"],
+      "originalDevelopers": [
+        "sierra"
+      ],
+      "publishers": [
+        "Sierra On-Line"
+      ],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "torin": {
-      "originalDevelopers": ["sierra"],
-      "publishers": ["Sierra On-Line"],
+      "originalDevelopers": [
+        "sierra"
+      ],
+      "publishers": [
+        "Sierra On-Line"
+      ],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "sq5": {
-      "originalDevelopers": ["dynamix"],
-      "publishers": ["Sierra On-Line"],
+      "originalDevelopers": [
+        "dynamix"
+      ],
+      "publishers": [
+        "Sierra On-Line"
+      ],
       "source": "https://en.wikipedia.org/wiki/Space_Quest_V"
     },
     "kyra1-cd": {
-      "originalDevelopers": ["westwood"],
-      "publishers": ["Virgin Games"],
+      "originalDevelopers": [
+        "westwood"
+      ],
+      "publishers": [
+        "Virgin Games"
+      ],
       "source": "https://en.wikipedia.org/wiki/The_Legend_of_Kyrandia"
     },
     "spyfox": {
-      "originalDevelopers": ["humongous"],
-      "publishers": ["Humongous Entertainment"],
+      "originalDevelopers": [
+        "humongous"
+      ],
+      "publishers": [
+        "Humongous Entertainment"
+      ],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "pajama": {
-      "originalDevelopers": ["humongous"],
-      "publishers": ["Humongous Entertainment"],
+      "originalDevelopers": [
+        "humongous"
+      ],
+      "publishers": [
+        "Humongous Entertainment"
+      ],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "toonstruck": {
-      "originalDevelopers": ["burst"],
-      "publishers": ["Virgin Interactive Entertainment"],
+      "originalDevelopers": [
+        "burst"
+      ],
+      "publishers": [
+        "Virgin Interactive Entertainment"
+      ],
       "source": "https://cdn.akamai.steamstatic.com/steam/apps/369830/manuals/Toonstruck_-_Manual.pdf"
     },
     "gob2": {
-      "originalDevelopers": ["coktel"],
-      "publishers": ["Sierra On-Line"],
+      "originalDevelopers": [
+        "coktel"
+      ],
+      "publishers": [
+        "Sierra On-Line"
+      ],
       "source": "https://www.sierragamers.com/wp-content/uploads/2019/12/Goblins_2_Multimedia_Manual.pdf"
     },
     "tlj": {
-      "originalDevelopers": ["funcom"],
-      "publishers": ["Funcom"],
+      "originalDevelopers": [
+        "funcom"
+      ],
+      "publishers": [
+        "Funcom"
+      ],
       "source": "https://www.funcom.com/about-us/"
     },
     "sky": {
-      "originalDevelopers": ["revolution"],
-      "publishers": ["Virgin Interactive Entertainment"],
+      "originalDevelopers": [
+        "revolution"
+      ],
+      "publishers": [
+        "Virgin Interactive Entertainment"
+      ],
       "source": "https://en.wikipedia.org/wiki/Beneath_a_Steel_Sky"
     },
     "undertale": {
-      "originalDevelopers": ["tobyfox"],
-      "publishers": ["tobyfox"],
+      "originalDevelopers": [
+        "tobyfox"
+      ],
+      "publishers": [
+        "tobyfox"
+      ],
       "source": "https://store.steampowered.com/app/391540/"
     },
     "stanley-parable": {
-      "originalDevelopers": ["galactic-cafe"],
-      "publishers": ["Galactic Cafe", "Klei Publishing"],
+      "originalDevelopers": [
+        "galactic-cafe"
+      ],
+      "publishers": [
+        "Galactic Cafe",
+        "Klei Publishing"
+      ],
       "source": "https://store.steampowered.com/app/221910/"
     },
     "tesla-effect": {
-      "originalDevelopers": ["big-finish"],
-      "publishers": ["Big Finish Games"],
+      "originalDevelopers": [
+        "big-finish"
+      ],
+      "publishers": [
+        "Big Finish Games"
+      ],
       "source": "https://store.steampowered.com/app/261510/"
     },
     "ethan-carter": {
-      "originalDevelopers": ["astronauts"],
-      "publishers": ["The Astronauts"],
+      "originalDevelopers": [
+        "astronauts"
+      ],
+      "publishers": [
+        "The Astronauts"
+      ],
       "source": "https://store.steampowered.com/app/258520/"
     },
     "life-is-strange": {
-      "originalDevelopers": ["dontnod"],
-      "publishers": ["Square Enix"],
+      "originalDevelopers": [
+        "dontnod"
+      ],
+      "publishers": [
+        "Square Enix"
+      ],
       "source": "https://store.steampowered.com/app/319630/"
     },
     "portal2": {
-      "originalDevelopers": ["valve"],
-      "publishers": ["Valve"],
+      "originalDevelopers": [
+        "valve"
+      ],
+      "publishers": [
+        "Valve"
+      ],
       "source": "https://store.steampowered.com/app/620/"
     },
     "journey-down1": {
-      "originalDevelopers": ["skygoblin"],
-      "publishers": ["SkyGoblin"],
+      "originalDevelopers": [
+        "skygoblin"
+      ],
+      "publishers": [
+        "SkyGoblin"
+      ],
       "source": "https://store.steampowered.com/app/220090/"
     },
     "kathy-rain-dc": {
-      "originalDevelopers": ["clifftop"],
-      "publishers": ["Raw Fury"],
+      "originalDevelopers": [
+        "clifftop"
+      ],
+      "publishers": [
+        "Raw Fury"
+      ],
       "source": "https://store.steampowered.com/app/1395030/"
     },
     "drifter": {
-      "originalDevelopers": ["powerhoof", "dave-lloyd"],
-      "publishers": ["Powerhoof"],
+      "originalDevelopers": [
+        "powerhoof",
+        "dave-lloyd"
+      ],
+      "publishers": [
+        "Powerhoof"
+      ],
       "source": "https://store.steampowered.com/app/1170570/"
     },
     "owlboy": {
-      "originalDevelopers": ["d-pad"],
-      "publishers": ["D-Pad Studio"],
+      "originalDevelopers": [
+        "d-pad"
+      ],
+      "publishers": [
+        "D-Pad Studio"
+      ],
       "source": "https://store.steampowered.com/app/115800/"
     },
     "tentacle": {
-      "originalDevelopers": ["lucasarts"],
-      "publishers": ["LucasArts"],
+      "originalDevelopers": [
+        "lucasarts"
+      ],
+      "publishers": [
+        "LucasArts"
+      ],
       "source": "https://www.doublefine.com/games/day-of-the-tentacle-remastered"
     },
     "day-of-the-tentacle-remastered": {
-      "originalDevelopers": ["lucasarts"],
-      "publishers": ["Double Fine Productions"],
+      "originalDevelopers": [
+        "lucasarts"
+      ],
+      "publishers": [
+        "Double Fine Productions"
+      ],
       "source": "https://www.doublefine.com/games/day-of-the-tentacle-remastered"
     },
     "grim-fandango-remastered": {
-      "originalDevelopers": ["lucasarts"],
-      "publishers": ["Double Fine Productions"],
+      "originalDevelopers": [
+        "lucasarts"
+      ],
+      "publishers": [
+        "Double Fine Productions"
+      ],
       "source": "https://www.doublefine.com/about"
     },
     "monkey-se-native": {
-      "originalDevelopers": ["lucasarts"],
-      "publishers": ["LucasArts"],
+      "originalDevelopers": [
+        "lucasarts"
+      ],
+      "publishers": [
+        "LucasArts"
+      ],
       "source": "https://store.steampowered.com/app/32360/"
     },
     "monkey2-se-native": {
-      "originalDevelopers": ["lucasarts"],
-      "publishers": ["LucasArts"],
+      "originalDevelopers": [
+        "lucasarts"
+      ],
+      "publishers": [
+        "LucasArts"
+      ],
       "source": "https://store.steampowered.com/app/32460/"
     },
     "silver-pines": {
-      "originalDevelopers": ["wych-elm"],
-      "publishers": ["Team17"],
+      "originalDevelopers": [
+        "wych-elm"
+      ],
+      "publishers": [
+        "Team17"
+      ],
       "source": "https://store.steampowered.com/app/2333000/"
     },
     "jenny-leclue": {
-      "originalDevelopers": ["mografi"],
-      "publishers": ["Mografi"],
+      "originalDevelopers": [
+        "mografi"
+      ],
+      "publishers": [
+        "Mografi"
+      ],
       "source": "https://store.steampowered.com/app/319870/"
     },
     "disco-elysium": {
-      "originalDevelopers": ["za-um"],
-      "publishers": ["ZA/UM"],
+      "originalDevelopers": [
+        "za-um"
+      ],
+      "publishers": [
+        "ZA/UM"
+      ],
       "source": "https://store.steampowered.com/app/632470/"
     },
     "moomin-midsummer-madness": {
-      "originalDevelopers": ["crossbridge"],
-      "publishers": ["Shochiku"],
+      "originalDevelopers": [
+        "crossbridge"
+      ],
+      "publishers": [
+        "Shochiku"
+      ],
       "source": "https://store.steampowered.com/app/4463520/"
+    },
+    "broken-sword-reforged": {
+      "originalDevelopers": [
+        "revolution"
+      ],
+      "publishers": [
+        "Revolution Software Ltd"
+      ],
+      "source": "https://store.steampowered.com/app/2544110/"
     }
   }
 }
