@@ -8,25 +8,29 @@ public static class HebrewRuntime {
  public static void Attach(AGGui gui){ArtScan();gui.StartCoroutine(HebrewLabel.Install(gui));}
  const string Setting="Kitor.Truberbrook.Hebrew";
  const int Index=12;
- static bool selected=PlayerPrefs.GetInt(Setting,0)==1;
+ static int selected=Mathf.Clamp(PlayerPrefs.GetInt(Setting,0),0,2);
  static Dictionary<string,string> lines;
- public static bool Active {get{return selected && LanguageManager.text_language==Language.english;}}
+ public static bool Active {get{return selected>0 && LanguageManager.text_language==Language.english;}}
  public static void ArtScan(){HebrewArt.Scan();}
  public static void Lore(LocaLoreObject item){HebrewArt.Watch(item.GetComponent<Image>());}
  public static void Intro(CutsceneControlls scene){if(scene.videoPlayer&&scene.videoPlayer.clip&&scene.videoPlayer.clip.name.StartsWith("Intro_Complete"))scene.gameObject.AddComponent<HebrewCredits>().player=scene.videoPlayer;}
  public static void Prepare(PauseMenuScript menu){
   var list=menu.textLanguageDroppdown;
-  if(list.options.Count==Index)list.options.Add(new Dropdown.OptionData("Hebrew"));
+  if(list.options.Count==Index){
+   list.options.Add(new Dropdown.OptionData("Hebrew (with niqqud)"));
+   list.options.Add(new Dropdown.OptionData("Hebrew (without niqqud)"));
+  }
   Debug.Log("[HE] text options "+list.options.Count);
  }
- public static int Current(){return Active?Index:0;}
+ public static int Current(){return Active?Index+selected-1:0;}
  public static void Select(PauseMenuScript menu){
-  selected=menu.textLanguageDroppdown.value==Index;
-  if(selected)LanguageManager.text_language=Language.english;
+  int value=menu.textLanguageDroppdown.value;
+  selected=value==Index?1:value==Index+1?2:0;
+  if(selected>0)LanguageManager.text_language=Language.english;
   Debug.Log("[HE] selected "+selected);
  }
  public static void Save(){
-  PlayerPrefs.SetInt(Setting,Active?1:0);
+  PlayerPrefs.SetInt(Setting,Active?selected:0);
   PlayerPrefs.Save();
  }
  static string Lookup(string key,string fallback){
@@ -41,6 +45,7 @@ public static class HebrewRuntime {
    Debug.Log("[HE] loaded "+lines.Count);
   }
   string value;
+  if(selected==2&&lines.TryGetValue("plain:"+key,out value))return value;
   if(lines.TryGetValue(key,out value))return value;
   if(!String.IsNullOrEmpty(fallback))Debug.LogWarning("[HE] missing "+key);
   return fallback;

@@ -131,7 +131,7 @@ export function hydrateTruberbrook(root: string) {
     return {
       asset: `${source.sha256}.bin`,
       destination: `${folder}/payload/${file}`,
-      size: file === "TruberArt.bin" ? 14264140 : 341105,
+      size: file === "TruberArt.bin" ? 14264140 : 704226,
       sha256: source.sha256,
     };
   });
