@@ -22,8 +22,20 @@ const galleries = {
   ...(await read("kitor/src/data/game-galleries.json")),
   ...(await read("kitor/src/data/game-captures.json")),
 };
+const banners = await read("kitor/src/data/game-banners.json");
+const localPreviews = [{
+  scummvm_id: "full-throttle-remastered",
+  title: "Full Throttle Remastered",
+  title_he: "הילוך שיא (המהדורה המחודשת)",
+  added_on: "2026-12-16",
+  steam_app_id: 228360,
+  platforms: { windows: true, osx: false, linux: false },
+  patches: [],
+  localPreview: true,
+}];
 const catalog = [];
-for (const game of registry.games) {
+const registeredIds = new Set(registry.games.map((game) => game.scummvm_id));
+for (const game of [...registry.games, ...localPreviews.filter((game) => !registeredIds.has(game.scummvm_id))]) {
   const covers = artwork[game.scummvm_id] ?? { he: { src: "" }, en: { src: "" } };
   for (const lang of ["he", "en"]) {
     const src = covers[lang].src;
@@ -63,6 +75,10 @@ for (const game of registry.games) {
     covers,
     platforms: game.platforms,
     hebrew: Boolean(translation),
+    ...(game.localPreview && {
+      localPreview: true,
+      banner: banners[game.scummvm_id]?.he,
+    }),
     descriptionHe: description?.description,
     descriptionEn: description?.descriptionEn,
     sourceUrl: description?.sourceUrl,
@@ -70,7 +86,7 @@ for (const game of registry.games) {
     screenshots: gallery?.every((image) => image.altHe)
       ? gallery.map(({ src, alt, altHe }) => ({ src, alt, altHe }))
       : undefined,
-    translationCredit: translation?.author,
+    translationCredit: translation?.author ?? (game.localPreview ? "Hebrew Adventure; Kitor native adaptation" : undefined),
     steamAppId: game.steam_app_id,
     gogSlug: game.gog?.slug,
     gogProductId: game.gog?.id,

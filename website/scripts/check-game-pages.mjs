@@ -8,7 +8,8 @@ const readJson = async (url) => JSON.parse(await readFile(url, "utf8"));
 let ids;
 try {
   const registry = await readJson(registryUrl);
-  ids = registry.games.map((game) => game.scummvm_id);
+  const catalog = await readJson(new URL("src/generated/catalog.json", website));
+  ids = [...registry.games.map((game) => game.scummvm_id), ...catalog.filter((game) => game.localPreview).map((game) => game.id)];
 } catch (error) {
   if (error.code !== "ENOENT") throw error;
   const catalog = await readJson(new URL("src/generated/catalog.json", website));
