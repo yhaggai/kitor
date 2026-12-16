@@ -50,6 +50,7 @@ for (const game of registry.games) {
   }
   const translation = game.patches.find((patch) => patch.language === "he");
   const description = descriptions[game.scummvm_id];
+  const gallery = galleries[game.scummvm_id];
   catalog.push({
     id: game.scummvm_id,
     tags: game.tags,
@@ -62,7 +63,10 @@ for (const game of registry.games) {
     descriptionHe: description?.description,
     descriptionEn: description?.descriptionEn,
     sourceUrl: description?.sourceUrl,
-    screenshot: galleries[game.scummvm_id]?.[0]?.src,
+    screenshot: gallery?.[0]?.src,
+    screenshots: gallery?.every((image) => image.altHe)
+      ? gallery.map(({ src, alt, altHe }) => ({ src, alt, altHe }))
+      : undefined,
     translationCredit: translation?.author,
     steamAppId: game.steam_app_id,
     gogSlug: game.gog?.slug,
@@ -70,7 +74,10 @@ for (const game of registry.games) {
   });
 }
 await writeFile(path.join(generated, "catalog.json"), JSON.stringify(catalog, null, 2) + "\n");
-await copyFile(path.join(repo, "kitor/src/lib/relatedGames.ts"), path.join(generated, "relatedGames.ts"));
+await copyFile(
+  path.join(repo, "kitor/src/lib/relatedGames.ts"),
+  path.join(generated, "relatedGames.ts")
+);
 // The desktop remains the maintained source; the website supplies its own translator.
 const components = path.join(repo, "kitor/src/components");
 const gameBox = await readFile(path.join(components, "GameBox.tsx"), "utf8");
@@ -78,7 +85,10 @@ await writeFile(
   path.join(generated, "GameBox.tsx"),
   gameBox.replace('from "@kitor/ui"', 'from "../lib/game-box-translation"')
 );
-await copyFile(path.join(components, "GameBox.module.css"), path.join(generated, "GameBox.module.css"));
+await copyFile(
+  path.join(components, "GameBox.module.css"),
+  path.join(generated, "GameBox.module.css")
+);
 await copyFile(
   path.join(repo, "packages/ui/src/assets/kitor-logo.svg"),
   path.join(generated, "kitor-logo.svg")
