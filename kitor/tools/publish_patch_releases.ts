@@ -190,6 +190,7 @@ export function main(): void {
     !destination.private,
     "Public update distribution starts when yhaggai/kitor is made public"
   );
+  const singlePlatformReleases: Json[] = [];
   temporary((dir) => {
     for (const [artifact, metadata] of compatibilityDownloads(dir)) {
       const tag = metadata.download_url.split("/download/")[1].split("/")[0];
@@ -201,7 +202,33 @@ export function main(): void {
         `Hash-pinned Owlboy Steam compatibility package.\nSource: ${repo}@${commit}`
       );
     }
-    for (const [artifact, , metadata] of buildAll(dir)) {
+    for (const [artifact, game, metadata] of buildAll(dir)) {
+      if (game.scummvm_id === "truberbrook") {
+        const {
+          language,
+          version,
+          release_revision,
+          download_url,
+          filename,
+          checksum,
+          file_size,
+          author,
+          description,
+        } = metadata;
+        singlePlatformReleases.push({
+          scummvm_id: game.scummvm_id,
+          language,
+          version,
+          release_revision,
+          download_url,
+          filename,
+          checksum,
+          file_size,
+          author,
+          description,
+          platforms: ["osx"],
+        });
+      }
       const tag = metadata.download_url.split("/download/")[1].split("/")[0];
       publishAsset(
         repo,
@@ -220,6 +247,9 @@ export function main(): void {
   requirePackage(catalog.schema_version === 1, "Unsupported registry schema");
   const registry = JSON.parse(readFileSync("kitor/patches/registry.json", "utf8"));
   let changed = false;
+  for (const release of singlePlatformReleases) {
+    changed = mergeRelease(catalog, release) || changed;
+  }
   const root = "patches-workspace";
   for (const folder of readdirSync(root)
     .flatMap((game) => {
