@@ -12,6 +12,7 @@
     "title": "Trüberbrook",
     "title_he": "טרוברברוק",
     "covers": {
+      "showEnglishCoverUntilPatched": true,
       "en": {
         "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/truberbrook/en/64475af8a2f5.jpg"
       },
@@ -500,6 +501,7 @@
     "title": "Broken Sword - Shadow of the Templars: Reforged",
     "title_he": "חרב שבורה: צל אבירי המקדש — Reforged",
     "covers": {
+      "showEnglishCoverUntilPatched": true,
       "en": {
         "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/en/7ccf2deeacee.jpg"
       },
@@ -1292,6 +1294,7 @@
     "title": "The Shivah",
     "title_he": "השבעה",
     "covers": {
+      "showEnglishCoverUntilPatched": true,
       "en": {
         "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-shivah/en/136f2c23180e.jpg"
       },
@@ -1321,6 +1324,7 @@
     "title": "Gemini Rue",
     "title_he": "קללת תאומים",
     "covers": {
+      "showEnglishCoverUntilPatched": true,
       "en": {
         "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/en/92c7d3eaec51.jpg"
       },
@@ -1408,6 +1412,7 @@
     "title": "Unavowed",
     "title_he": "הנסתרים",
     "covers": {
+      "showEnglishCoverUntilPatched": true,
       "en": {
         "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/unavowed/en/2d13aeca30cc.jpg"
       },
@@ -1449,6 +1454,66 @@
     ],
     "translationCredit": "Kitor",
     "steamAppId": 336140
+  },
+  {
+    "id": "oxenfree",
+    "tags": [
+      "indie",
+      "story"
+    ],
+    "added_on": "2026-12-15",
+    "title": "OXENFREE",
+    "title_he": "אוקסנפרי",
+    "covers": {
+      "showEnglishCoverUntilPatched": true,
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/oxenfree/en/c89d03d2cba1.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/oxenfree/he/04e6e50d39df.png"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "אלכס וחבריה מגיעים למסיבה באי אדוארדס ופותחים בטעות שער לעולם הרוחות.",
+    "sourceUrl": "https://store.steampowered.com/app/388880/",
+    "translationCredit": "Kitor",
+    "steamAppId": 388880
+  },
+  {
+    "id": "the-first-tree",
+    "tags": [
+      "indie",
+      "story"
+    ],
+    "added_on": "2026-12-16",
+    "title": "The First Tree",
+    "title_he": "העץ הראשון",
+    "covers": {
+      "showEnglishCoverUntilPatched": true,
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/en/747a0cf04f00.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/he/d40912457b08.png"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "שועלה מחפשת את גוריה בנופי אלסקה. בדרך אל העץ הראשון היא מוצאת חפצים מילדותו של ג׳וזף, שמספר לרייצ׳ל על אביו ועל המרחק שנפער ביניהם.",
+    "descriptionEn": "A fox searches for her cubs in Alaska. On the way to the First Tree, she uncovers objects from Joseph’s childhood as he tells Rachel about his father and how they grew apart.",
+    "sourceUrl": "https://store.steampowered.com/app/555150/",
+    "screenshot": "https://assets.kitor.click/screenshots/the-first-tree/152898353d89.png",
+    "translationCredit": "Kitor",
+    "steamAppId": 555150
   },
   {
     "id": "full-throttle-remastered",

@@ -12,7 +12,13 @@ export type GameSummary = {
   publishers?: string[];
   cover?: string;
   coverLanguage?: "en" | "he";
-  banner?: { en?: string; he?: string; logo?: string; aspectRatio?: number };
+  banner?: {
+    en?: string;
+    he?: string;
+    logo?: string;
+    controlsRight?: boolean;
+    aspectRatio?: number;
+  };
   covers?: Record<"en" | "he", { src: string; fallbackSrc?: string; title?: string }>;
   screenshots?: { src: string; alt?: string; sourceUrl?: string }[];
   description?: string;

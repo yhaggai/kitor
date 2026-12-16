@@ -21,6 +21,17 @@ export const translationDetails: Partial<
     ],
     edition: "Steam · 5061015",
   },
+  "the-first-tree": {
+    edition: "Steam · Windows / macOS",
+    scope: [
+      "כל 96 הכתוביות ו־87 פריטי ממשק בעברית מנוקדת. הדיבוב באנגלית.",
+      "All 96 subtitles and 87 interface entries in Hebrew with vowel marks. Audio remains in English.",
+    ],
+    status: [
+      "בטא. בדיקת משחק מלאה ובדיקה ב־Windows עדיין ממתינות.",
+      "Beta. A full playthrough and native Windows testing are pending.",
+    ],
+  },
   unavowed: {
     scope: [
       "דיאלוגים, בחירות ותפריטים בעברית. ברירת המחדל היא עברית מנוקדת ואפשר לבחור גם בגרסה ללא ניקוד. חלק מהשלטים נשארו באנגלית.",

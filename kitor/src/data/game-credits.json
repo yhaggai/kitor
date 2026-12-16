@@ -124,6 +124,9 @@
     },
     "night-school": {
       "name": "Night School Studio"
+    },
+    "david-wehle": {
+      "name": "David Wehle"
     }
   },
   "games": {
@@ -506,6 +509,15 @@
         "Night School Studio"
       ],
       "source": "https://store.steampowered.com/app/388880/"
+    },
+    "the-first-tree": {
+      "originalDevelopers": [
+        "david-wehle"
+      ],
+      "publishers": [
+        "David Wehle"
+      ],
+      "source": "https://store.steampowered.com/app/555150/"
     }
   }
 }

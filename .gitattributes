@@ -13,3 +13,5 @@ patches-workspace/undertale/he*/translation-catalog.csv whitespace=cr-at-eol,-bl
 patches-workspace/**/payload/** binary
 patches-workspace/**/upstream/** binary
 kitor/patches/registry.json text eol=lf
+patches-workspace/the-first-tree/he/the-first-tree-contributions.csv whitespace=cr-at-eol,-blank-at-eol
+patches-workspace/the-first-tree/he/subtitles_en.xml whitespace=cr-at-eol,-blank-at-eol

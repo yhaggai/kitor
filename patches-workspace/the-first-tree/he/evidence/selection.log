@@ -1,0 +1,15 @@
+out/save-en.log:TreeHE boot True
+out/save-en.log:Lab language on launch True
+out/save-en.log:TreeHE language False
+out/check-en.log:TreeHE boot False
+out/check-en.log:Lab language on launch False
+out/check-en.log:TreeHE language True
+out/walk.log:TreeHE boot True
+out/walk.log:Lab language on launch True
+out/walk.log:Lab 20 scene Level1 subtitles True enabled True time 23.89595
+out/walk.log:Lab 24 scene Level1 subtitles True enabled True time 28.01225
+out/walk.log:Lab 28 scene Level1 subtitles True enabled True time 32.0537
+out/walk.log:Lab 32 scene Level1 subtitles True enabled True time 36.11161
+out/walk.log:Lab 36 scene Level1 subtitles True enabled True time 40.15329
+out/walk.log:Lab 40 scene Level1 subtitles True enabled True time 44.20344
+out/walk.log:Lab 44 scene Level1 subtitles True enabled True time 48.25427

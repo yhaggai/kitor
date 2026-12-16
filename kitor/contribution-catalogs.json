@@ -5,12 +5,18 @@
     "title": "Trüberbrook",
     "label": "Hebrew",
     "path": "patches-workspace/truberbrook/he/translation-catalog.csv",
-    "header": ["key", "english", "hebrew"],
+    "header": [
+      "key",
+      "english",
+      "hebrew"
+    ],
     "key": 0,
     "speaker": null,
     "context": [],
     "english": 1,
-    "editable": [2],
+    "editable": [
+      2
+    ],
     "skip": 1,
     "tokens": "\\[|\\]|μ|ODN|CIA|BND|HVA|FBI|NSA|%|B23|C3H8|RAM|Acer pseudoplatanus|Sherman\\+\\+|Sven_Q45|SpVgg|\\d+|<[^>]*>|\\{[^}]*\\}|\\n"
   },
@@ -20,12 +26,24 @@
     "title": "The Drifter",
     "label": "Hebrew",
     "path": "patches-workspace/drifter/he/payload/translation.csv",
-    "header": ["Character", "ID", "File", "Context", "English", "Hebrew"],
+    "header": [
+      "Character",
+      "ID",
+      "File",
+      "Context",
+      "English",
+      "Hebrew"
+    ],
     "key": 1,
     "speaker": 0,
-    "context": [2, 3],
+    "context": [
+      2,
+      3
+    ],
     "english": 4,
-    "editable": [5],
+    "editable": [
+      5
+    ],
     "skip": 3,
     "tokens": "\\{[^}]*\\}|<[^>]*>|%[sdif]"
   },
@@ -35,12 +53,24 @@
     "title": "The Drifter",
     "label": "Hebrew",
     "path": "patches-workspace/drifter/he/translation-catalog.csv",
-    "header": ["Character", "ID", "File", "Context", "English", "Hebrew"],
+    "header": [
+      "Character",
+      "ID",
+      "File",
+      "Context",
+      "English",
+      "Hebrew"
+    ],
     "key": 1,
     "speaker": 0,
-    "context": [2, 3],
+    "context": [
+      2,
+      3
+    ],
     "english": 4,
-    "editable": [5],
+    "editable": [
+      5
+    ],
     "skip": 3,
     "tokens": "\\{[^}]*\\}|<[^>]*>|%[sdif]"
   },
@@ -50,11 +80,21 @@
     "title": "Undertale",
     "label": "Regular Hebrew",
     "path": "patches-workspace/undertale/he/translation-catalog.csv",
-    "header": ["key", "english", "hebrew", "status", "translator_note"],
+    "header": [
+      "key",
+      "english",
+      "hebrew",
+      "status",
+      "translator_note"
+    ],
     "key": 0,
-    "context": [0],
+    "context": [
+      0
+    ],
     "english": 1,
-    "editable": [2],
+    "editable": [
+      2
+    ],
     "skip": 1,
     "status": 3,
     "tokens": "\\\\\\[[^\\]]+\\]|\\\\[EMFTSz*>][\\s\\S]|\\\\[\\s\\S]|\\^[0-9]|[/%]"
@@ -65,11 +105,22 @@
     "title": "Undertale",
     "label": "Hebrew with niqqud",
     "path": "patches-workspace/undertale/he-nikud/translation-catalog.csv",
-    "header": ["key", "english", "hebrew", "status", "translator_note", "nikud_status"],
+    "header": [
+      "key",
+      "english",
+      "hebrew",
+      "status",
+      "translator_note",
+      "nikud_status"
+    ],
     "key": 0,
-    "context": [0],
+    "context": [
+      0
+    ],
     "english": 1,
-    "editable": [2],
+    "editable": [
+      2
+    ],
     "skip": 1,
     "status": 3,
     "tokens": "\\\\\\[[^\\]]+\\]|\\\\[EMFTSz*>][\\s\\S]|\\\\[\\s\\S]|\\^[0-9]|[/%]"
@@ -80,10 +131,19 @@
     "title": "Owlboy",
     "label": "Hebrew",
     "path": "patches-workspace/owlboy/he/source/translations/catalog.csv",
-    "header": ["key", "hebrew", "hebrew_niqqud"],
+    "header": [
+      "key",
+      "hebrew",
+      "hebrew_niqqud"
+    ],
     "key": 0,
-    "context": [0],
-    "editable": [1, 2],
+    "context": [
+      0
+    ],
+    "editable": [
+      1,
+      2
+    ],
     "skip": 1,
     "tokens": "<[^>]*>|\\[[0-9]+\\]"
   },
@@ -93,11 +153,19 @@
     "title": "Disco Elysium",
     "label": "Hebrew",
     "path": "patches-workspace/disco-elysium/he/translations.csv",
-    "header": ["key", "english", "hebrew"],
+    "header": [
+      "key",
+      "english",
+      "hebrew"
+    ],
     "key": 0,
-    "context": [0],
+    "context": [
+      0
+    ],
     "english": 1,
-    "editable": [2],
+    "editable": [
+      2
+    ],
     "skip": 1,
     "tokens": "<[^>]+>|\\{[^{}]+\\}|\\[[^\\]]*[0-9][^\\]]*\\]|\\*",
     "locked_keys": [
@@ -302,11 +370,20 @@
     "title": "Nelly Cootalot: The Fowl Fleet",
     "label": "Hebrew with niqqud",
     "path": "patches-workspace/nelly-cootalot/he/translation-catalog.csv",
-    "header": ["key", "english", "hebrew", "context"],
+    "header": [
+      "key",
+      "english",
+      "hebrew",
+      "context"
+    ],
     "key": 0,
     "english": 1,
-    "editable": [2],
-    "context": [3],
+    "editable": [
+      2
+    ],
+    "context": [
+      3
+    ],
     "skip": 1,
     "tokens": "^ *(?:ABK:?|RS:|ALEX:) |<[^<>\\r\\n]+>|\\{[^{}\\r\\n]+\\}|%[sdif]|[0-9]+%?|[#*\\r\\n\\t]"
   },
@@ -328,9 +405,15 @@
     ],
     "key": 0,
     "speaker": 4,
-    "context": [2, 3],
+    "context": [
+      2,
+      3
+    ],
     "english": 5,
-    "editable": [6, 7],
+    "editable": [
+      6,
+      7
+    ],
     "skip": 1,
     "tokens": "<[^<>\\n]{1,100}>|\\{[^<>\\n]+\\}|[0-9]+"
   },
@@ -340,12 +423,21 @@
     "title": "Space Quest 6: Roger Wilco in the Spinal Frontier",
     "label": "Hebrew prototype",
     "path": "patches-workspace/sq6/he/translation-catalog.csv",
-    "header": ["key", "english", "hebrew", "talker"],
+    "header": [
+      "key",
+      "english",
+      "hebrew",
+      "talker"
+    ],
     "key": 0,
     "english": 1,
-    "editable": [2],
+    "editable": [
+      2
+    ],
     "speaker": 3,
-    "context": [0],
+    "context": [
+      0
+    ],
     "skip": 1,
     "tokens": "\\|[^|]+\\||%[sdif]|\\\\[0-9a-fA-F]{2}"
   },
@@ -355,11 +447,19 @@
     "title": "Open Roads",
     "label": "Hebrew dialogue",
     "path": "patches-workspace/open-roads/he/translation-catalog.csv",
-    "header": ["key", "english", "hebrew"],
+    "header": [
+      "key",
+      "english",
+      "hebrew"
+    ],
     "key": 0,
     "english": 1,
-    "editable": [2],
-    "context": [0],
+    "editable": [
+      2
+    ],
+    "context": [
+      0
+    ],
     "skip": 1,
     "tokens": "</?i>|<br>|<3|\\{[^}]*\\}|\\$?[0-9]+(?:[,:/][0-9]+)*|\\n"
   },
@@ -369,12 +469,44 @@
     "title": "Unavowed",
     "label": "Hebrew with niqqud",
     "path": "patches-workspace/unavowed/he/unavowed-contributions.csv",
-    "header": ["id", "context", "english", "hebrew"],
+    "header": [
+      "id",
+      "context",
+      "english",
+      "hebrew"
+    ],
     "key": 0,
-    "context": [1],
+    "context": [
+      1
+    ],
     "english": 2,
-    "editable": [3],
+    "editable": [
+      3
+    ],
     "skip": 1,
     "tokens": "^&[0-9]+ |\\$[A-Za-z_][A-Za-z_0-9]*|%[.0-9]*[disf]|\\[+|[0-9]+"
+  },
+  {
+    "id": "the-first-tree",
+    "game": "the-first-tree",
+    "title": "The First Tree",
+    "label": "Hebrew subtitles and interface",
+    "path": "patches-workspace/the-first-tree/he/the-first-tree-contributions.csv",
+    "header": [
+      "id",
+      "context",
+      "english",
+      "hebrew"
+    ],
+    "key": 0,
+    "context": [
+      1
+    ],
+    "english": 2,
+    "editable": [
+      3
+    ],
+    "skip": 1,
+    "tokens": "\\\\n|\\\\s\\{[56]\\}|\\{version\\}|[0-9]+|JoyCon|JOY-CON™|Enter|L3|F8|Freepik\\.com|Freesound\\.org|Pond5|Musicbed|http://www\\.thefirsttree\\.com|[\\r\\n\\t]"
   }
 ]

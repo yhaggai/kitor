@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-16",
+  "bucket": "kitor-assets",
+  "results": [
+    {
+      "url": "https://assets.kitor.click/covers/the-first-tree/en/747a0cf04f00.jpg",
+      "sha256": "747a0cf04f0015e38c539992a204dd5754341f0fdcdfeafc3644b65ac1d8deec",
+      "bytes": 159108,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "url": "https://assets.kitor.click/banners/the-first-tree/en/211ec7c5dc8f.jpg",
+      "sha256": "211ec7c5dc8f8170f00b609fca828697e8c5460b5b47b2762b87128767309dba",
+      "bytes": 326993,
+      "width": 1920,
+      "height": 620
+    },
+    {
+      "url": "https://assets.kitor.click/covers/the-first-tree/he/d40912457b08.png",
+      "sha256": "d40912457b0846d413a63e92f8db887f9899e4e15001002e3e6ba4af5305756b",
+      "bytes": 1762429,
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "url": "https://assets.kitor.click/banners/the-first-tree/he/c3d907f685b5.png",
+      "sha256": "c3d907f685b502cf12db519257469ed49a2de402c6dee8c9b3977da21f408938",
+      "bytes": 3271445,
+      "width": 2172,
+      "height": 703
+    },
+    {
+      "url": "https://assets.kitor.click/screenshots/the-first-tree/152898353d89.png",
+      "sha256": "152898353d8989a5538fe4f83cd793e47ff80f236f27f9b54f648e89b272f9e1",
+      "bytes": 1046207,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "url": "https://assets.kitor.click/screenshots/the-first-tree/4a5e4f0ecab8.png",
+      "sha256": "4a5e4f0ecab8d5213b2826b9197d6012935d5c92a79c71c1d4cd07acf5d412d1",
+      "bytes": 1084440,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/the-first-tree/en/747a0cf04f00.jpg",
+      "sha256": "5e650365a32b490e060c494edcf0eea0cf9452f19bbbaf0cd0d6dc900644b637",
+      "bytes": 17368,
+      "width": 240,
+      "height": 360
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/en/747a0cf04f00.jpg",
+      "sha256": "06893095f255ae8be011e8377d664e49142e7b41ff17224dbe2a8b7ec2a0c6cd",
+      "bytes": 55227,
+      "width": 480,
+      "height": 720
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/the-first-tree/en/747a0cf04f00.jpg",
+      "sha256": "33db074d3e5181133e3b0f3bef0ab961cb8bad3eef56906a08125c3d4f03918a",
+      "bytes": 79164,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/the-first-tree/he/d40912457b08.png",
+      "sha256": "96a777f856131d40d37f0c1957d80cd85d94e0509abf0e537e786dfcf068ac8e",
+      "bytes": 16177,
+      "width": 240,
+      "height": 360
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/he/d40912457b08.png",
+      "sha256": "d1cfae796ccf38f4d0266935e923646b051c3b00032894f1b2fe3128f8ba9bea",
+      "bytes": 47825,
+      "width": 480,
+      "height": 720
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/the-first-tree/he/d40912457b08.png",
+      "sha256": "9b7d5f606b2d0cedc2eb707b6991012b281a3d1620ac010ef9f6bb7eb5114657",
+      "bytes": 140853,
+      "width": 960,
+      "height": 1440
+    }
+  ]
+}

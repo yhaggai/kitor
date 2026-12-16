@@ -283,5 +283,13 @@
     "metadataSource": "patches-metadata/179_oxenfree.json",
     "sourceUrl": "https://store.steampowered.com/app/388880/",
     "communityTranslation": false
+  },
+  "the-first-tree": {
+    "description": "שועלה מחפשת את גוריה בנופי אלסקה. בדרך אל העץ הראשון היא מוצאת חפצים מילדותו של ג׳וזף, שמספר לרייצ׳ל על אביו ועל המרחק שנפער ביניהם.",
+    "descriptionEn": "A fox searches for her cubs in Alaska. On the way to the First Tree, she uncovers objects from Joseph’s childhood as he tells Rachel about his father and how they grew apart.",
+    "originalReleaseDate": "2017-09-14",
+    "metadataSource": "patches-workspace/the-first-tree/he/provenance.json",
+    "sourceUrl": "https://store.steampowered.com/app/555150/",
+    "communityTranslation": false
   }
 }

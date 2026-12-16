@@ -187,5 +187,11 @@
     "en": "https://assets.kitor.click/banners/oxenfree/en/d091472fd716.jpg",
     "he": "https://assets.kitor.click/banners/oxenfree/he/0ee6c4a07188.png",
     "aspectRatio": 3.093969144460028
+  },
+  "the-first-tree": {
+    "controlsRight": true,
+    "en": "https://assets.kitor.click/banners/the-first-tree/en/211ec7c5dc8f.jpg",
+    "he": "https://assets.kitor.click/banners/the-first-tree/he/c3d907f685b5.png",
+    "aspectRatio": 3.089615931721195
   }
 }
