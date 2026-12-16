@@ -19,7 +19,7 @@ export const translationDetails: Partial<
       "גרסת בטא. המשחק נבדק ב־macOS. בדיקת משחק ב־Windows עדיין ממתינה.",
       "Beta. Gameplay tested on macOS. Windows gameplay testing is pending.",
     ],
-    edition: "Steam · Windows / macOS",
+    edition: "Steam",
   },
   undertale: {
     scope: [

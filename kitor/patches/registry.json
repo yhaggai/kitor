@@ -4213,15 +4213,16 @@
                 "Contents/Resources/acsetup.cfg",
                 "Contents/Resources/steam_appid.txt",
                 "Contents/Resources/speech.vox",
-                "Contents/Resources/audio.vox"
+                "Contents/Resources/audio.vox",
+                "Contents/Info.plist"
               ],
               "data": "Contents/Resources",
               "file_checks": [
                 {
-                  "kind": "text",
-                  "path": "Contents/Resources/steam_appid.txt",
-                  "equals": "336140",
-                  "normalization": "trim_crlf"
+                  "kind": "digest",
+                  "path": "Contents/Info.plist",
+                  "algorithm": "sha256",
+                  "values": ["b710c0cd57193d4dbe6089451c4e4ef7a581420b0b5e963080885ee6fcdc4337"]
                 }
               ]
             },
@@ -4235,15 +4236,16 @@
                 "Contents/Resources/acsetup.cfg",
                 "Contents/Resources/steam_appid.txt",
                 "Contents/Resources/speech.vox",
-                "Contents/Resources/audio.vox"
+                "Contents/Resources/audio.vox",
+                "Contents/Info.plist"
               ],
               "data": "Contents/Resources",
               "file_checks": [
                 {
-                  "kind": "text",
-                  "path": "Contents/Resources/steam_appid.txt",
-                  "equals": "336140",
-                  "normalization": "trim_crlf"
+                  "kind": "digest",
+                  "path": "Contents/Info.plist",
+                  "algorithm": "sha256",
+                  "values": ["b710c0cd57193d4dbe6089451c4e4ef7a581420b0b5e963080885ee6fcdc4337"]
                 }
               ]
             },
@@ -4257,15 +4259,16 @@
                 "Contents/Resources/acsetup.cfg",
                 "Contents/Resources/steam_appid.txt",
                 "Contents/Resources/speech.vox",
-                "Contents/Resources/audio.vox"
+                "Contents/Resources/audio.vox",
+                "Contents/Info.plist"
               ],
               "data": "Contents/Resources",
               "file_checks": [
                 {
-                  "kind": "text",
-                  "path": "Contents/Resources/steam_appid.txt",
-                  "equals": "336140",
-                  "normalization": "trim_crlf"
+                  "kind": "digest",
+                  "path": "Contents/Info.plist",
+                  "algorithm": "sha256",
+                  "values": ["b710c0cd57193d4dbe6089451c4e4ef7a581420b0b5e963080885ee6fcdc4337"]
                 }
               ],
               "ancestor": 2,

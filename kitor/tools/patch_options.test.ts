@@ -1,4 +1,5 @@
 import { expect, test } from "bun:test";
+import registry from "../patches/registry.json";
 import { patchOptionLabel, selectedPatchOption } from "../src/lib/patchOptions";
 import type { AvailablePatchInfo, InstalledPatchInfo } from "../src/store/store";
 
@@ -41,7 +42,7 @@ test("missing options and an empty catalog are handled", () => {
 });
 
 test("Unavowed defaults to nikud and preserves an installed plain edition", () => {
-  const editions = [available[1], available[0]];
+  const editions = registry.games.find((game) => game.scummvm_id === "unavowed")?.patches ?? [];
   expect(editions.map((p) => patchOptionLabel(p.language, "unavowed"))).toEqual([
     "Hebrew with nikud",
     "Hebrew without nikud",

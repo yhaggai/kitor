@@ -46,7 +46,16 @@ fn unavowed_layouts() {
         let id = data.join("steam_appid.txt");
         fs::write(&id, "336141").unwrap();
         assert!(game_detection::detect(game, &root).is_none());
-        fs::write(id, "336140").unwrap();
+        if mac {
+            fs::write(id, "227000").unwrap();
+            fs::write(
+                app.join("Contents/Info.plist"),
+                include_bytes!("fixtures/unavowed.plist"),
+            )
+            .unwrap();
+        } else {
+            fs::write(id, "336140").unwrap();
+        }
         for path in [&root, &data] {
             assert_eq!(
                 game_detection::detect(game, path),
@@ -63,12 +72,12 @@ fn unavowed_layouts() {
                 for name in [archive, "acsetup.cfg"] {
                     fs::copy(owned.join(name), data.join(name)).unwrap();
                 }
-                let backup = temp.path().join(language);
+                let backup = tempfile::tempdir().unwrap();
                 let journal = patch_lifecycle::install(
                     &package,
                     "patch.json",
                     &data,
-                    &backup,
+                    backup.path(),
                     "unavowed",
                     language,
                     "0.1.0",

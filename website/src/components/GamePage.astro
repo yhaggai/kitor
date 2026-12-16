@@ -134,7 +134,7 @@ const storeLinks = [
       {(storeLinks.length > 0 || game.sourceUrl) && (
         <div class="game-guide-links">
           {storeLinks.map(({ name, url }) => <a class="text-link" href={url}><bdi>{name}</bdi></a>)}
-          {game.sourceUrl && <a class="text-link" href={game.sourceUrl}>{t("פרסום מקורי", "Original announcement")}</a>}
+          {game.sourceUrl && !storeLinks.some(link => link.url === game.sourceUrl) && <a class="text-link" href={game.sourceUrl}>{t("פרסום מקורי", "Original announcement")}</a>}
         </div>
       )}
     </section>

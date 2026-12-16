@@ -4,5 +4,5 @@
   "owned_stores": ["Steam"],
   "language": "he",
   "source": "patches-workspace/unavowed/he/unavowed-contributions.csv",
-  "release_ready": false
+  "release_ready": true
 }
