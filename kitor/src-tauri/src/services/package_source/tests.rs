@@ -142,3 +142,43 @@ fn disco_local_preview_resolves_and_stages_verified_archive() {
     assert_eq!(manifest["scummvm_id"],"disco-elysium");assert_eq!(manifest["version"],patch.version);
     let mut altered=patch.clone();altered.checksum=Some("0".repeat(64));assert!(PackageSource::resolve(&altered,&game.behavior).is_err());
 }
+
+#[cfg(target_os = "windows")]
+#[test]
+#[ignore = "Requires the local Full Throttle Windows ZIP"]
+fn full_throttle_local_archive_stages_through_kitor() {
+    let registry = crate::services::registry_service::load_registry().unwrap();
+    let game = registry.games.iter().find(|game| game.scummvm_id == "full-throttle-remastered")
+        .expect("Full Throttle local package must be configured");
+    let patch = game.patches.first().unwrap();
+    let source = PackageSource::resolve(patch, &game.behavior).unwrap();
+    let PackageSource::LocalPreview(path) = &source else {
+        panic!("Expected Full Throttle to resolve to a local archive");
+    };
+
+    let fixture = tempfile::tempdir().unwrap();
+    let staging = fixture.path().join("stage");
+    let target = fixture.path().join("game");
+    fs::create_dir(&staging).unwrap();
+    fs::create_dir(&target).unwrap();
+    source.stage(&staging, path, &game.scummvm_id, &patch.language, &patch.version, &target).unwrap();
+    let manifest: crate::services::patch_lifecycle::Package =
+        serde_json::from_slice(&fs::read(staging.join("patch.json")).unwrap()).unwrap();
+    assert_eq!(manifest.scummvm_id, game.scummvm_id);
+    assert_eq!(manifest.language, "he");
+    assert_eq!(manifest.version, patch.version);
+    let files = &manifest.platforms["windows"].files;
+    assert_eq!(files.len(), 460);
+    for file in files {
+        let Some(crate::services::patch_lifecycle::Source::Bsdiff { path, sha256, .. }) = &file.source else {
+            panic!("Expected a BSDIFF payload for {}", file.path);
+        };
+        let actual = crate::services::patch_lifecycle::hash(&staging.join(path)).unwrap();
+        assert_eq!(&actual, sha256, "Unpacked delta hash for {}", file.path);
+    }
+    assert_eq!(fs::read_dir(&target).unwrap().count(), 0);
+
+    let mut altered = patch.clone();
+    altered.checksum = Some("0".repeat(64));
+    assert!(PackageSource::resolve(&altered, &game.behavior).is_err());
+}
