@@ -81,6 +81,17 @@
     }
   },
   {
+    "catalog": "truberbrook",
+    "source": "key,english,hebrew\n\"speech/e_pr_auss_05a_GRE021\",\"Name's Gretchen. I'm an anthropologist.\",\"אֲנִי גְּרֶטְשֶׁן. אֲנִי אַנְתְּרוֹפּוֹלוֹגִית.\"\n",
+    "expected": "key,english,hebrew\nspeech/e_pr_auss_05a_GRE021,Name's Gretchen. I'm an anthropologist.,שְׁמִי גְּרֶטְשֶׁן. אֲנִי אַנְתְּרוֹפּוֹלוֹגִית.\n",
+    "edits": {
+      "2:speech/e_pr_auss_05a_GRE021": "שְׁמִי גְּרֶטְשֶׁן. אֲנִי אַנְתְּרוֹפּוֹלוֹגִית."
+    },
+    "rejected": {
+      "2:speech/e_pr_auss_05a_GRE021": "שְׁמִי גְּרֶטְשֶׁן. אֲנִי אַנְתְּרוֹפּוֹלוֹגִית. 99"
+    }
+  },
+  {
     "catalog": "the-first-tree",
     "source": "id,context,english,hebrew\r\n01_intro_01,rachel,Are you awake? I thought I heard you get up.,אַתָּה עֵר? נִדְמֶה לִי שֶׁשָּׁמַעְתִּי אוֹתְךָ קָם.\r\nlevel0/1618,UI,Version {version},גִּרְסָה {version}\r\n",
     "expected": "id,context,english,hebrew\r\n01_intro_01,rachel,Are you awake? I thought I heard you get up.,עֵר? נִדְמֶה לִי שֶׁשָּׁמַעְתִּי אוֹתְךָ קָם.\r\nlevel0/1618,UI,Version {version},גִּרְסָה {version}\r\n",

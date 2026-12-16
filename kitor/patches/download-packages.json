@@ -83,5 +83,10 @@
     "osx": {
       "default": "patches-workspace/jenny-leclue/he/patch.json"
     }
+  },
+  "truberbrook": {
+    "osx": {
+      "default": "patches-workspace/truberbrook/he/patch.osx.candidate.json"
+    }
   }
 }

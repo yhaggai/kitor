@@ -21,6 +21,12 @@ test("all gallery images use Cloudflare and retain their source attribution", ()
       );
       if (id === "mutazione") {
         expect(image.sourceUrl).toBe("https://store.steampowered.com/app/1080750/");
+      } else if (id === "truberbrook") {
+        expect(image.sourceUrl).toBe(
+          "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+        );
+        expect(image.src).toContain("/screenshots/truberbrook/");
+        expect(image).toHaveProperty("altHe");
       } else {
         expect(new URL(image.sourceUrl).hostname).toBe("www.facebook.com");
       }
