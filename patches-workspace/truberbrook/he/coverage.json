@@ -1,0 +1,74 @@
+[
+  {
+    "chapter": "pr",
+    "objects": 233,
+    "sourceText": 233,
+    "recordingOnly": 0,
+    "translated": 233,
+    "choices": 22,
+    "translatedChoices": 22
+  },
+  {
+    "chapter": "01",
+    "objects": 630,
+    "sourceText": 630,
+    "recordingOnly": 0,
+    "translated": 630,
+    "choices": 96,
+    "translatedChoices": 96
+  },
+  {
+    "chapter": "02",
+    "objects": 407,
+    "sourceText": 407,
+    "recordingOnly": 0,
+    "translated": 407,
+    "choices": 129,
+    "translatedChoices": 129
+  },
+  {
+    "chapter": "03",
+    "objects": 425,
+    "sourceText": 425,
+    "recordingOnly": 0,
+    "translated": 425,
+    "choices": 63,
+    "translatedChoices": 63
+  },
+  {
+    "chapter": "04",
+    "objects": 1164,
+    "sourceText": 1156,
+    "recordingOnly": 15,
+    "translated": 1141,
+    "choices": 209,
+    "translatedChoices": 209
+  },
+  {
+    "chapter": "misc",
+    "objects": 10,
+    "sourceText": 10,
+    "recordingOnly": 0,
+    "translated": 10,
+    "choices": 0,
+    "translatedChoices": 0
+  },
+  {
+    "chapter": "fi",
+    "objects": 98,
+    "sourceText": 94,
+    "recordingOnly": 0,
+    "translated": 94,
+    "choices": 4,
+    "translatedChoices": 4
+  },
+  {
+    "chapter": "ks",
+    "objects": 95,
+    "sourceText": 95,
+    "recordingOnly": 0,
+    "translated": 95,
+    "choices": 4,
+    "translatedChoices": 4
+  }
+]

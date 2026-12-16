@@ -1,5 +1,79 @@
 [
   {
+    "id": "truberbrook",
+    "tags": [
+      "indie",
+      "puzzle",
+      "sci-fi",
+      "story"
+    ],
+    "added_on": "2026-12-16",
+    "title": "Trüberbrook",
+    "title_he": "טרוברברוק",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/truberbrook/en/64475af8a2f5.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/truberbrook/he/7a604300385b.png"
+      }
+    },
+    "platforms": {
+      "windows": false,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "בשנת 1967 זוכה הפיזיקאי האמריקאי הנס טנהאוזר בחופשה בכפר הגרמני טרוברברוק, בהגרלה שלא זכור לו שהשתתף בה. כשמישהו גונב את רשימות המחקר שלו מחדרו בפונדק, הנס יוצא בעקבות הגנב בעזרת האנתרופולוגית גרטשן.",
+    "descriptionEn": "In 1967, American physicist Hans Tannhauser wins a holiday in the German village of Trüberbrook in a lottery he can’t remember entering. When someone steals his research notes from his room at the inn, Hans and an anthropologist named Gretchen set out to find the thief.",
+    "sourceUrl": "https://store.steampowered.com/app/757300/",
+    "screenshot": "https://assets.kitor.click/screenshots/truberbrook/d59c85e544d3b9a1.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/d59c85e544d3b9a1.jpg",
+        "alt": "Trüberbrook — Village concert under strings of lights with Hebrew dialogue",
+        "altHe": "הופעה בכפר תחת שרשראות אורות עם דיאלוג בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/a5944edaed8fa81a.jpg",
+        "alt": "Trüberbrook — Hebrew holiday postcard against the mountain landscape",
+        "altHe": "גלוית חג בעברית על רקע נוף הררי"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/09ad81379840dabd.jpg",
+        "alt": "Trüberbrook — Hans in the sunlit guest room with Hebrew dialogue",
+        "altHe": "האנס בחדר האורחים המואר עם דיאלוג בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/889a5b470dbf21d1.jpg",
+        "alt": "Trüberbrook — Hebrew newspaper reporting the village anniversary",
+        "altHe": "עיתון בעברית המדווח על חגיגות יום השנה של הכפר"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/990beafd27c8f505.jpg",
+        "alt": "Trüberbrook — Projector-lit interrogation with Hebrew subtitles",
+        "altHe": "חקירה לאור מקרן עם כתוביות בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/4e1fe83a612784a4.jpg",
+        "alt": "Trüberbrook — Guestbook with Hebrew comments and original signatures",
+        "altHe": "ספר אורחים עם הערות בעברית וחתימות מקוריות"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/51db113781be9bb5.jpg",
+        "alt": "Trüberbrook — Research lab with a planetary model and Hebrew dialogue",
+        "altHe": "מעבדת מחקר עם דגם כוכבי לכת ודיאלוג בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/truberbrook/6a751e937f549727.jpg",
+        "alt": "Trüberbrook — Underground portal chamber with Hebrew subtitles",
+        "altHe": "אולם שער תת־קרקעי עם כתוביות בעברית"
+      }
+    ],
+    "translationCredit": "Kitor",
+    "steamAppId": 757300
+  },
+  {
     "id": "nelly-cootalot",
     "tags": [
       "indie",
@@ -1233,5 +1307,32 @@
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/2038544370082982",
     "translationCredit": "Hebrew Adventure",
     "steamAppId": 80310
+  },
+  {
+    "id": "open-roads",
+    "tags": [
+      "indie",
+      "story"
+    ],
+    "added_on": "2026-12-16",
+    "title": "Open Roads",
+    "covers": {
+      "he": {
+        "src": ""
+      },
+      "en": {
+        "src": ""
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": false,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "בזמן שהן אורזות את חפציה של סבתא, טס ואמה אופל מוצאות בעליית הגג צרור מכתבים ישנים. השתיים יוצאות בעקבות הרמזים למסע בין בתי נופש נטושים, ובדרך מגלות עד כמה שונה הסבתא שהכירה טס מהאמא שאופל זוכרת.",
+    "sourceUrl": "https://store.steampowered.com/app/1497360/Open_Roads/",
+    "translationCredit": "Kitor",
+    "steamAppId": 1497360
   }
 ]
