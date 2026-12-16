@@ -18,10 +18,10 @@
   },
   "validation": {
     "windows_gameplay": "not_run",
-    "macos_gameplay": "Apple M1 Pro, staged Steam build 25476221, Hebrew menu and opening narration. Both opening quote sprites displayed in Hebrew.",
+    "macos_gameplay": "AGS 3.6.1.35 on Apple Silicon: Hebrew title and five menu buttons, wrapped introduction subtitle, and Ravnet label and punctuation verified in staged runs.",
     "built_platform_archives": ["windows", "osx", "universal"],
-    "zip_integrity": "passed",
-    "selective_roundtrip": "Windows and macOS Steam data on macOS, passed",
+    "zip_integrity": "Two independently rebuilt universal ZIPs matched byte-for-byte.",
+    "selective_roundtrip": "Version 1.0.0-steam-kitor3 passed both Steam archive install and rollback plans on macOS.",
     "save_load": "not_run",
     "github_actions": "https://github.com/yhaggai/kitor/actions/runs/49650212629",
     "native_package_checks": "Windows and macOS passed on the Shivah PR commit"
