@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_revision": 11,
+  "catalog_revision": 12,
   "patches": [
     {
       "scummvm_id": "disco-elysium",
@@ -93,6 +93,38 @@
       "author": "Kitor",
       "description": "תרגום עברי לגרסת Steam ל־macOS. בתפריט הכתוביות אפשר לבחור עברית עם ניקוד או בלי ניקוד. כולל דיאלוגים, תפריטים, מסמכים ושלטים.",
       "platforms": [
+        "osx"
+      ]
+    },
+    {
+      "scummvm_id": "unavowed",
+      "language": "he",
+      "version": "0.1.0",
+      "release_revision": 1,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-unavowed-he-v0.1.0/unavowed-he-0.1.0.zip",
+      "filename": "unavowed-he-0.1.0.zip",
+      "checksum": "a85620371c2e891045d5d9974ae6fed3c268c93d107f0b2cc4091f409c620dd7",
+      "file_size": 5990196,
+      "author": "Kitor",
+      "description": "הנסתרים — גרסת בטא ללא ניקוד ל־Steam ב־macOS וב־Windows.\n\nהתרגום כולל דיאלוגים, בחירות ותפריטים. חלק מהשלטים נשארו באנגלית. המשחק נבדק ב־macOS בלבד.",
+      "platforms": [
+        "windows",
+        "osx"
+      ]
+    },
+    {
+      "scummvm_id": "unavowed",
+      "language": "he-x-nikud",
+      "version": "0.1.0",
+      "release_revision": 1,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-unavowed-he-x-nikud-v0.1.0/unavowed-he-x-nikud-0.1.0.zip",
+      "filename": "unavowed-he-x-nikud-0.1.0.zip",
+      "checksum": "97e898a29a9d5b46ecd271f5a5e2cf068261a2bbcc91746524e8915d25a0b2be",
+      "file_size": 5990212,
+      "author": "Kitor",
+      "description": "הנסתרים — גרסת בטא עם ניקוד ל־Steam ב־macOS וב־Windows.\n\nהתרגום כולל דיאלוגים, בחירות ותפריטים. חלק מהשלטים נשארו באנגלית. המשחק נבדק ב־macOS בלבד.",
+      "platforms": [
+        "windows",
         "osx"
       ]
     },
