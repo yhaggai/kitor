@@ -60,3 +60,21 @@ forms, including final forms. The shared face does not preserve all original
 style differences. Later scenes, save/load, native Windows play and the
 end-to-end managed download remain unverified. Release and banner URLs
 are planned destinations pending publication.
+
+## Font and artwork update
+
+Release revision 2 adds an original unpointed Hebrew pixel face in font slots
+3 and 7–12. It uses OFL Latin outlines with the original metrics. The title,
+Ravnet banner, map labels, business cards, signs and selected clue graphics
+are localized while email addresses and the JDM clue retain their input
+strings. The short Ravnet login label clears its field and places the colon
+on the right as requested.
+
+Staged macOS AGS checks covered the Hebrew title, the five title buttons,
+one wrapped opening subtitle, and the Ravnet login. The menu uses 10-point
+slot 8 in 80-pixel controls. Run menu-fit.ts with the clean archive, the
+reconstructed archive and the new Hebrew.tra to check the five button widths.
+Run font-review.ts with the clean, previous and reconstructed archives to
+rebuild the comparison and all seven contact sheets. The package preserves
+the original game files on rollback. Native Windows gameplay, save/load and
+a full playthrough remain outside the observed verification.

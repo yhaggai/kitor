@@ -54,8 +54,15 @@ fn shivah_layouts() {
         if let Some(owned) = std::env::var_os(env) {
             let owned = Path::new(&owned);
             assert_eq!(game_detection::detect(game, owned).as_deref(), Some(owned));
-            let package =
-                Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../patches-workspace/shivah/he");
+            let candidate = std::env::var_os("SHIVAH_FONT_CANDIDATE");
+            let version = "1.0.0-steam-kitor3";
+            let package = candidate
+                .as_ref()
+                .map(std::path::PathBuf::from)
+                .unwrap_or_else(|| {
+                    Path::new(env!("CARGO_MANIFEST_DIR"))
+                        .join("../../../patches-workspace/shivah/he")
+                });
             for name in [archive, "acsetup.cfg"] {
                 fs::copy(owned.join(name), data.join(name)).unwrap();
             }
@@ -66,7 +73,7 @@ fn shivah_layouts() {
                 &temp.path().join("backup"),
                 "shivah",
                 "he",
-                "1.0.0-steam-kitor2",
+                version,
                 platform,
             )
             .unwrap();
@@ -75,16 +82,25 @@ fn shivah_layouts() {
             // the offset of the Windows executable's embedded CLIB.
             let installed = fs::read(data.join(archive)).unwrap();
             let base = if mac { 0 } else { 3_212_800 };
-            for (offset, expected) in [
+            let released_sprites = [
                 (
                     11_996_597,
-                    "9b66ed8317ffcec1488f40023a37889f2c638bcb4d22dd4051a395b8193bd14c",
+                    "10bf739ea27c18b393cd7214d94923a478af6a04ca768e69b764cf61e4e62a0b",
                 ),
                 (
                     12_007_358,
-                    "8754a1b88729eafc791c83c8fd127fe99213f3371b85c17655f3bde1c80a5977",
+                    "54f4092201c8be47495bcc0a2062a6fccdf7ed209d915ee83a0d40417d295fc3",
                 ),
-            ] {
+            ];
+            let manifest: serde_json::Value =
+                serde_json::from_slice(&fs::read(package.join("patch.json")).unwrap()).unwrap();
+            if candidate.is_some() {
+                let expected = manifest["platforms"][platform]["files"][0]["installed_sha256"]
+                    .as_str()
+                    .unwrap();
+                assert_eq!(format!("{:x}", Sha256::digest(&installed)), expected);
+            }
+            for (offset, expected) in released_sprites {
                 let start = base + offset;
                 let digest = Sha256::digest(&installed[start..start + 307 * 35]);
                 assert_eq!(format!("{digest:x}"), expected);
