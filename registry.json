@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_revision": 12,
+  "catalog_revision": 13,
   "patches": [
     {
       "scummvm_id": "disco-elysium",
@@ -139,6 +139,22 @@
       "file_size": 37291181,
       "author": "yhaggai",
       "description": "Hebrew without nikud for UNDERTALE on Steam for Windows and macOS.\n\nDialogue now uses feminine Hebrew in more scenes where characters address\nthe child. This release includes rebuilt game patches for both platforms.\n\nSelect Hebrew in Kitor and keep English selected in-game. The translation\nremains a draft. A complete playthrough and native Windows gameplay testing\nare still outstanding.\n\nThis revision keeps the ACT menu's last choice beside the heart, makes room\nfor the heart in Toriel's choice menu, and fits Froggit's dialogue to its\nspeech bubble. Toriel now says \"תחזרי לחדר\".\n\nPapyrus uses tighter spacing around narrow Hebrew letters.",
+      "platforms": [
+        "windows",
+        "osx"
+      ]
+    },
+    {
+      "language": "he",
+      "version": "0.1.0",
+      "release_revision": 1,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-little-misfortune-he-v0.1.0/little-misfortune-he-0.1.0.zip",
+      "filename": "little-misfortune-he-0.1.0.zip",
+      "checksum": "06a6e6363023ea2de9f3c660e6101c35406fe9e98127ca1fc6721080175f23dc",
+      "file_size": 2179365,
+      "author": "Kitor",
+      "description": "תרגום עברי לגרסת Steam עם ניקוד ובלי ניקוד.",
+      "scummvm_id": "little-misfortune",
       "platforms": [
         "windows",
         "osx"
