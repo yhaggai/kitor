@@ -1,0 +1,107 @@
+{
+  "draftModel": "OpenAI Codex GPT-6",
+  "reasoningEffort": "not exposed",
+  "sourceBuild": 12954907,
+  "source": "Steam macOS resources.assets, en-GB, build 12954907",
+  "language": "en-GB",
+  "passes": [
+    {
+      "entries": "translation-catalog.csv data rows 1–150",
+      "work": "Initial menu and Day 1 draft"
+    },
+    {
+      "entries": "translation-catalog.csv data rows 151–3416",
+      "work": "Manually pointed drafts and intentional source retentions. Exact repeated terms reuse authored translations. Scene review for the four ferry scenes, just_met_karoo, sea crumb and jitterbug."
+    },
+    {
+      "entries": "translation-catalog.csv data rows 3417–11124",
+      "work": "7,703 directly pointed Hebrew dialogue entries and five unchanged cues (two tagged silences and three countdown lines). Offline source only."
+    }
+  ],
+  "metrics": {
+    "Day1": {
+      "total": 1537,
+      "reviewedOrDrafted": 1537,
+      "hebrew": 1475
+    },
+    "Day2": {
+      "total": 1656,
+      "reviewedOrDrafted": 1656,
+      "hebrew": 1575
+    },
+    "Day3": {
+      "total": 1206,
+      "reviewedOrDrafted": 1206,
+      "hebrew": 1128
+    },
+    "Day4": {
+      "total": 1147,
+      "reviewedOrDrafted": 1147,
+      "hebrew": 1064
+    },
+    "Day5": {
+      "total": 1211,
+      "reviewedOrDrafted": 1211,
+      "hebrew": 1125
+    },
+    "Day6": {
+      "total": 1275,
+      "reviewedOrDrafted": 1275,
+      "hebrew": 1205
+    },
+    "Day7": {
+      "total": 616,
+      "reviewedOrDrafted": 616,
+      "hebrew": 561
+    },
+    "Day8": {
+      "total": 614,
+      "reviewedOrDrafted": 614,
+      "hebrew": 573
+    },
+    "NonSystemStrings": {
+      "total": 369,
+      "reviewedOrDrafted": 369,
+      "hebrew": 361
+    },
+    "PlantableDataObjects": {
+      "total": 124,
+      "reviewedOrDrafted": 124,
+      "hebrew": 124
+    },
+    "RestOfSystems": {
+      "total": 854,
+      "reviewedOrDrafted": 854,
+      "hebrew": 852
+    },
+    "StoryBeats": {
+      "total": 515,
+      "reviewedOrDrafted": 515,
+      "hebrew": 515
+    }
+  },
+  "retained": 566,
+  "steam_app_id": 1080750,
+  "depot_id": "1080752",
+  "manifest_id": "7535731443844476707",
+  "status": "candidate",
+  "catalog_sha256": "0a72b73146ee9a898bd32928916efaa54febaeee721d091c1a53d429d0fb9153",
+  "languages": [
+    {
+      "name": "Hebrew with niqqud",
+      "code": "he-IL",
+      "display": "עִבְרִית עִם נִקּוּד"
+    },
+    {
+      "name": "Hebrew without niqqud",
+      "code": "he",
+      "display": "עברית בלי ניקוד"
+    }
+  ],
+  "coverage": {
+    "sourceEntries": 11124,
+    "originalValuesPreserved": 189477,
+    "additionalMenuTerms": 2,
+    "hebrewModes": 2
+  }
+}
