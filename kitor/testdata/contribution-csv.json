@@ -70,6 +70,17 @@
     }
   },
   {
+    "catalog": "open-roads",
+    "source": "key,english,hebrew\nHouseboat/example,Cost $6?,<i>מְחִיר</i> $6?\nHouseboat/second,Cost $6?,מְחִיר $6?\n",
+    "expected": "key,english,hebrew\nHouseboat/example,Cost $6?,<i>עוֹלֶה</i> $6?\nHouseboat/second,Cost $6?,מְחִיר $6?\n",
+    "edits": {
+      "2:Houseboat/example": "<i>עוֹלֶה</i> $6?"
+    },
+    "rejected": {
+      "2:Houseboat/example": "עוֹלֶה $7?"
+    }
+  },
+  {
     "catalog": "truberbrook",
     "source": "key,english,hebrew\n\"speech/e_pr_auss_05a_GRE021\",\"Name's Gretchen. I'm an anthropologist.\",\"אֲנִי גְּרֶטְשֶׁן. אֲנִי אַנְתְּרוֹפּוֹלוֹגִית.\"\n",
     "expected": "key,english,hebrew\nspeech/e_pr_auss_05a_GRE021,Name's Gretchen. I'm an anthropologist.,שְׁמִי גְּרֶטְשֶׁן. אֲנִי אַנְתְּרוֹפּוֹלוֹגִית.\n",

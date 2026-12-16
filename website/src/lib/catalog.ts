@@ -14,7 +14,7 @@ export type CatalogGame = {
   descriptionEn?: string;
   sourceUrl?: string;
   screenshot?: string;
-  gallery?: { src: string; alt: string }[];
+  screenshots?: { src: string; alt: string; altHe: string }[];
   translationCredit?: string;
   steamAppId?: number;
   gogSlug?: string;

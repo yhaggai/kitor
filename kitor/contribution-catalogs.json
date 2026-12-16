@@ -348,5 +348,19 @@
     "context": [0],
     "skip": 1,
     "tokens": "\\|[^|]+\\||%[sdif]|\\\\[0-9a-fA-F]{2}"
+  },
+  {
+    "id": "open-roads",
+    "game": "open-roads",
+    "title": "Open Roads",
+    "label": "Hebrew dialogue",
+    "path": "patches-workspace/open-roads/he/translation-catalog.csv",
+    "header": ["key", "english", "hebrew"],
+    "key": 0,
+    "english": 1,
+    "editable": [2],
+    "context": [0],
+    "skip": 1,
+    "tokens": "</?i>|<br>|<3|\\{[^}]*\\}|\\$?[0-9]+(?:[,:/][0-9]+)*|\\n"
   }
 ]

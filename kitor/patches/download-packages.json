@@ -1,7 +1,7 @@
 {
-  "truberbrook": {
-    "osx": {
-      "default": "patches-workspace/truberbrook/he/patch.osx.candidate.json"
+  "open-roads": {
+    "windows": {
+      "default": "patches-workspace/open-roads/he/patch.windows.candidate.json"
     }
   },
   "moomin-midsummer-madness": {
@@ -82,6 +82,11 @@
     },
     "osx": {
       "default": "patches-workspace/jenny-leclue/he/patch.json"
+    }
+  },
+  "truberbrook": {
+    "osx": {
+      "default": "patches-workspace/truberbrook/he/patch.osx.candidate.json"
     }
   }
 }

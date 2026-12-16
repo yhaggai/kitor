@@ -50,6 +50,7 @@ for (const game of registry.games) {
   }
   const translation = game.patches.find((patch) => patch.language === "he");
   const description = descriptions[game.scummvm_id];
+  const gallery = galleries[game.scummvm_id];
   catalog.push({
     id: game.scummvm_id,
     tags: game.tags,
@@ -62,8 +63,10 @@ for (const game of registry.games) {
     descriptionHe: description?.description,
     descriptionEn: description?.descriptionEn,
     sourceUrl: description?.sourceUrl,
-    gallery: game.scummvm_id === "truberbrook" ? galleries[game.scummvm_id] : undefined,
-    screenshot: galleries[game.scummvm_id]?.[0]?.src,
+    screenshot: gallery?.[0]?.src,
+    screenshots: gallery?.every((image) => image.altHe)
+      ? gallery.map(({ src, alt, altHe }) => ({ src, alt, altHe }))
+      : undefined,
     translationCredit: translation?.author,
     steamAppId: game.steam_app_id,
     gogSlug: game.gog?.slug,

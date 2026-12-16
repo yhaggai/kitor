@@ -4,7 +4,7 @@ import { GameGallery } from "../../packages/ui/src/components/GameGallery";
 import galleries from "../src/data/game-galleries.json";
 import { gameSummary, patchSummary } from "../src/lib/presentation";
 
-test("all gallery images use Cloudflare and retain their source provenance", () => {
+test("all gallery images use Cloudflare and retain their source attribution", () => {
   for (const [id, images] of Object.entries(galleries)) {
     expect(images.length).toBeGreaterThan(0);
     expect(new Set(images.map((image) => image.src)).size).toBe(images.length);
@@ -12,12 +12,17 @@ test("all gallery images use Cloudflare and retain their source provenance", () 
       expect(image.src).toMatch(
         /^https:\/\/assets\.kitor\.click\/screenshots\/[^/]+\/[a-f0-9]{16}\.jpg$/
       );
-      if (id === "truberbrook") {
+      if (id === "mutazione") {
+        expect(image.sourceUrl).toBe("https://store.steampowered.com/app/1080750/");
+      } else if (id === "truberbrook") {
         expect(image.sourceUrl).toBe(
           "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
         );
         expect(image.src).toContain("/screenshots/truberbrook/");
-      } else expect(new URL(image.sourceUrl).hostname).toBe("www.facebook.com");
+        expect(image).toHaveProperty("altHe");
+      } else {
+        expect(new URL(image.sourceUrl).hostname).toBe("www.facebook.com");
+      }
     }
   }
 });

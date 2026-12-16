@@ -1,9 +1,8 @@
 {
-  "truberbrook": {
-    "controlsRight": true,
-    "en": "https://assets.kitor.click/banners/truberbrook/en/dbffdca61597.jpg",
-    "he": "https://assets.kitor.click/banners/truberbrook/he/458438218335.png",
-    "aspectRatio": 3.096774193548387
+  "mutazione": {
+    "he": "https://assets.kitor.click/banners/mutazione/he/bc789d20565f.jpg",
+    "en": "https://assets.kitor.click/banners/mutazione/en/ceab8d76af2f.jpg",
+    "aspectRatio": 1.547
   },
   "undertale": {
     "he": "https://assets.kitor.click/banners/undertale/he/d7fa2e388153.png",
@@ -165,5 +164,11 @@
     "he": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png",
     "aspectRatio": 3,
     "en": "https://assets.kitor.click/banners/gemini-rue/en/50d8a1363d84.jpg"
+  },
+  "truberbrook": {
+    "controlsRight": true,
+    "en": "https://assets.kitor.click/banners/truberbrook/en/dbffdca61597.jpg",
+    "he": "https://assets.kitor.click/banners/truberbrook/he/458438218335.png",
+    "aspectRatio": 3.096774193548387
   }
 }

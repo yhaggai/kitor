@@ -1,7 +1,12 @@
 [
   {
     "id": "truberbrook",
-    "tags": ["indie", "puzzle", "sci-fi", "story"],
+    "tags": [
+      "indie",
+      "puzzle",
+      "sci-fi",
+      "story"
+    ],
     "added_on": "2026-12-16",
     "title": "Trüberbrook",
     "title_he": "טרוברברוק",
@@ -22,55 +27,58 @@
     "descriptionHe": "בשנת 1967 זוכה הפיזיקאי האמריקאי הנס טנהאוזר בחופשה בכפר הגרמני טרוברברוק, בהגרלה שלא זכור לו שהשתתף בה. כשמישהו גונב את רשימות המחקר שלו מחדרו בפונדק, הנס יוצא בעקבות הגנב בעזרת האנתרופולוגית גרטשן.",
     "descriptionEn": "In 1967, American physicist Hans Tannhauser wins a holiday in the German village of Trüberbrook in a lottery he can’t remember entering. When someone steals his research notes from his room at the inn, Hans and an anthropologist named Gretchen set out to find the thief.",
     "sourceUrl": "https://store.steampowered.com/app/757300/",
-    "gallery": [
+    "screenshot": "https://assets.kitor.click/screenshots/truberbrook/d59c85e544d3b9a1.jpg",
+    "screenshots": [
       {
         "src": "https://assets.kitor.click/screenshots/truberbrook/d59c85e544d3b9a1.jpg",
         "alt": "Trüberbrook — Village concert under strings of lights with Hebrew dialogue",
-        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+        "altHe": "הופעה בכפר תחת שרשראות אורות עם דיאלוג בעברית"
       },
       {
         "src": "https://assets.kitor.click/screenshots/truberbrook/a5944edaed8fa81a.jpg",
         "alt": "Trüberbrook — Hebrew holiday postcard against the mountain landscape",
-        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+        "altHe": "גלוית חג בעברית על רקע נוף הררי"
       },
       {
         "src": "https://assets.kitor.click/screenshots/truberbrook/09ad81379840dabd.jpg",
         "alt": "Trüberbrook — Hans in the sunlit guest room with Hebrew dialogue",
-        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+        "altHe": "האנס בחדר האורחים המואר עם דיאלוג בעברית"
       },
       {
         "src": "https://assets.kitor.click/screenshots/truberbrook/889a5b470dbf21d1.jpg",
         "alt": "Trüberbrook — Hebrew newspaper reporting the village anniversary",
-        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+        "altHe": "עיתון בעברית המדווח על חגיגות יום השנה של הכפר"
       },
       {
         "src": "https://assets.kitor.click/screenshots/truberbrook/990beafd27c8f505.jpg",
         "alt": "Trüberbrook — Projector-lit interrogation with Hebrew subtitles",
-        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+        "altHe": "חקירה לאור מקרן עם כתוביות בעברית"
       },
       {
         "src": "https://assets.kitor.click/screenshots/truberbrook/4e1fe83a612784a4.jpg",
         "alt": "Trüberbrook — Guestbook with Hebrew comments and original signatures",
-        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+        "altHe": "ספר אורחים עם הערות בעברית וחתימות מקוריות"
       },
       {
         "src": "https://assets.kitor.click/screenshots/truberbrook/51db113781be9bb5.jpg",
         "alt": "Trüberbrook — Research lab with a planetary model and Hebrew dialogue",
-        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+        "altHe": "מעבדת מחקר עם דגם כוכבי לכת ודיאלוג בעברית"
       },
       {
         "src": "https://assets.kitor.click/screenshots/truberbrook/6a751e937f549727.jpg",
         "alt": "Trüberbrook — Underground portal chamber with Hebrew subtitles",
-        "sourceUrl": "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
+        "altHe": "אולם שער תת־קרקעי עם כתוביות בעברית"
       }
     ],
-    "screenshot": "https://assets.kitor.click/screenshots/truberbrook/d59c85e544d3b9a1.jpg",
     "translationCredit": "Kitor",
     "steamAppId": 757300
   },
   {
     "id": "nelly-cootalot",
-    "tags": ["indie", "story"],
+    "tags": [
+      "indie",
+      "story"
+    ],
     "added_on": "2026-12-16",
     "title": "Nelly Cootalot: The Fowl Fleet",
     "title_he": "נלי קוטלוט: צי העופות",
@@ -94,8 +102,68 @@
     "steamAppId": 317320
   },
   {
+    "id": "mutazione",
+    "tags": [
+      "indie"
+    ],
+    "added_on": "2026-12-16",
+    "title": "Mutazione",
+    "title_he": "מוטציונה",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/covers/mutazione/en/580c62b3ffe9.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/covers/mutazione/en/580c62b3ffe9.jpg"
+      }
+    },
+    "platforms": {
+      "windows": false,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "קאי מפליגה למוטציונה כדי לטפל בסבה החולה. בין שיחות עם השכנים לטיפוח גנים מוזיקליים היא מגלה את סודות הקהילה. צילומי המסך מציגים גרסת ניסיון של התרגום לעברית עם ניקוד.",
+    "descriptionEn": "Kai sails to Mutazione to care for her ailing grandfather. Between tending musical gardens and chatting with neighbors, she uncovers the community’s secrets. These screenshots preview the Hebrew translation with vowel marks.",
+    "sourceUrl": "https://store.steampowered.com/app/1080750/",
+    "screenshot": "https://assets.kitor.click/screenshots/mutazione/c8c10a93358a3f78.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/c8c10a93358a3f78.jpg",
+        "alt": "Mutazione — Kai and Gaia say goodbye in Hebrew at the harbor",
+        "altHe": "קאי וגאיה נפרדות בנמל"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/50b68d8f8852684a.jpg",
+        "alt": "Mutazione — Kai reads a letter in Hebrew by the ferry window",
+        "altHe": "קאי קוראת מכתב ליד חלון המעבורת"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/aacd6335ee1c9bf5.jpg",
+        "alt": "Mutazione — Kai talks to the captain in Hebrew",
+        "altHe": "קאי משוחחת עם הקברניט"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/bc789d20565f172c.jpg",
+        "alt": "Mutazione — The ferry at sunset with Hebrew animation credits",
+        "altHe": "המעבורת בשקיעה עם קרדיט להנפשה בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/e75815755424fb56.jpg",
+        "alt": "Mutazione — Kai inspects the fire extinguisher at night with Hebrew dialogue",
+        "altHe": "קאי בוחנת את המטף במעבורת בלילה"
+      }
+    ],
+    "translationCredit": "Kitor",
+    "steamAppId": 1080750
+  },
+  {
     "id": "undertale",
-    "tags": ["hot-kitor", "indie", "story"],
+    "tags": [
+      "hot-kitor",
+      "indie",
+      "story"
+    ],
     "added_on": "2026-10-25",
     "title": "UNDERTALE",
     "title_he": "אנדרטייל",
@@ -121,7 +189,10 @@
   },
   {
     "id": "monkey-se",
-    "tags": ["classic", "comedy"],
+    "tags": [
+      "classic",
+      "comedy"
+    ],
     "added_on": "2025-12-28",
     "title": "The Secret of Monkey Island — Classic",
     "title_he": "הסוד של אי הקופים",
@@ -149,7 +220,10 @@
   },
   {
     "id": "monkey2-se",
-    "tags": ["classic", "comedy"],
+    "tags": [
+      "classic",
+      "comedy"
+    ],
     "added_on": "2026-01-10",
     "title": "Monkey Island 2: LeChuck's Revenge — Classic",
     "title_he": "אי הקופים 2 נקמתו של לצ׳אק",
@@ -177,7 +251,11 @@
   },
   {
     "id": "sq1sci",
-    "tags": ["classic", "comedy", "sci-fi"],
+    "tags": [
+      "classic",
+      "comedy",
+      "sci-fi"
+    ],
     "added_on": "2026-01-10",
     "title": "Space Quest I: Roger Wilco in the Sarien Encounter (VGA Remake)",
     "title_he": "מסע בחלל 1 VGA",
@@ -203,7 +281,10 @@
   },
   {
     "id": "kyra1-cd",
-    "tags": ["classic", "fantasy"],
+    "tags": [
+      "classic",
+      "fantasy"
+    ],
     "added_on": "2026-01-11",
     "title": "The Legend of Kyrandia",
     "title_he": "אגדת קירנדיה",
@@ -230,7 +311,10 @@
   },
   {
     "id": "pq1",
-    "tags": ["classic", "detective"],
+    "tags": [
+      "classic",
+      "detective"
+    ],
     "added_on": "2026-10-25",
     "title": "Police Quest: In Pursuit of the Death Angel (EGA)",
     "title_he": "משימה משטרתית",
@@ -256,7 +340,11 @@
   },
   {
     "id": "sq1",
-    "tags": ["classic", "comedy", "sci-fi"],
+    "tags": [
+      "classic",
+      "comedy",
+      "sci-fi"
+    ],
     "added_on": "2026-10-25",
     "title": "Space Quest I: The Sarien Encounter (EGA)",
     "title_he": "מסע בחלל 1 EGA",
@@ -282,7 +370,11 @@
   },
   {
     "id": "sq2",
-    "tags": ["classic", "comedy", "sci-fi"],
+    "tags": [
+      "classic",
+      "comedy",
+      "sci-fi"
+    ],
     "added_on": "2026-10-25",
     "title": "Space Quest II: Vohaul’s Revenge",
     "title_he": "מסע בחלל 2",
@@ -308,7 +400,11 @@
   },
   {
     "id": "sq3",
-    "tags": ["classic", "comedy", "sci-fi"],
+    "tags": [
+      "classic",
+      "comedy",
+      "sci-fi"
+    ],
     "added_on": "2026-10-25",
     "title": "Space Quest III: The Pirates of Pestulon",
     "title_he": "מסע בחלל 3",
@@ -335,7 +431,11 @@
   },
   {
     "id": "sq4",
-    "tags": ["classic", "comedy", "sci-fi"],
+    "tags": [
+      "classic",
+      "comedy",
+      "sci-fi"
+    ],
     "added_on": "2026-11-01",
     "title": "Space Quest IV: Roger Wilco and the Time Rippers",
     "title_he": "מסע בחלל IV: רוג׳ר וילקו וקורעי הזמן",
@@ -360,7 +460,11 @@
   },
   {
     "id": "sq5",
-    "tags": ["classic", "comedy", "sci-fi"],
+    "tags": [
+      "classic",
+      "comedy",
+      "sci-fi"
+    ],
     "added_on": "2026-10-25",
     "title": "Space Quest V: The Next Mutation",
     "title_he": "מסע בחלל 5",
@@ -386,7 +490,9 @@
   },
   {
     "id": "sq6",
-    "tags": ["classic"],
+    "tags": [
+      "classic"
+    ],
     "added_on": "2026-11-01",
     "title": "Space Quest 6: Roger Wilco in the Spinal Frontier",
     "title_he": "מסע בחלל 6",
@@ -411,7 +517,10 @@
   },
   {
     "id": "torin",
-    "tags": ["classic", "fantasy"],
+    "tags": [
+      "classic",
+      "fantasy"
+    ],
     "added_on": "2026-10-25",
     "title": "Torin’s Passage",
     "title_he": "המסע של טורין",
@@ -437,7 +546,11 @@
   },
   {
     "id": "spyfox",
-    "tags": ["classic", "kids", "comedy"],
+    "tags": [
+      "classic",
+      "kids",
+      "comedy"
+    ],
     "added_on": "2026-10-25",
     "title": "Spy Fox in Dry Cereal",
     "title_he": "ספיי פוקס",
@@ -463,7 +576,10 @@
   },
   {
     "id": "pajama",
-    "tags": ["classic", "kids"],
+    "tags": [
+      "classic",
+      "kids"
+    ],
     "added_on": "2026-10-25",
     "title": "Pajama Sam: No Need to Hide When It’s Dark Outside",
     "title_he": "פיג׳מה סם",
@@ -489,7 +605,11 @@
   },
   {
     "id": "toonstruck",
-    "tags": ["classic", "comedy", "fantasy"],
+    "tags": [
+      "classic",
+      "comedy",
+      "fantasy"
+    ],
     "added_on": "2026-10-25",
     "title": "Toonstruck",
     "title_he": "טונסטרק",
@@ -515,7 +635,11 @@
   },
   {
     "id": "gob2",
-    "tags": ["classic", "puzzle", "fantasy"],
+    "tags": [
+      "classic",
+      "puzzle",
+      "fantasy"
+    ],
     "added_on": "2026-10-25",
     "title": "Gobliins 2: The Prince Buffoon",
     "title_he": "גובלינים 2",
@@ -541,7 +665,11 @@
   },
   {
     "id": "tlj",
-    "tags": ["classic", "fantasy", "story"],
+    "tags": [
+      "classic",
+      "fantasy",
+      "story"
+    ],
     "added_on": "2026-10-25",
     "title": "The Longest Journey",
     "title_he": "המסע הארוך ביותר",
@@ -568,7 +696,10 @@
   },
   {
     "id": "sky",
-    "tags": ["classic", "sci-fi"],
+    "tags": [
+      "classic",
+      "sci-fi"
+    ],
     "added_on": "2026-10-25",
     "title": "Beneath a Steel Sky",
     "title_he": "מתחת לשמי הפלדה",
@@ -594,7 +725,11 @@
   },
   {
     "id": "stanley-parable",
-    "tags": ["indie", "comedy", "story"],
+    "tags": [
+      "indie",
+      "comedy",
+      "story"
+    ],
     "added_on": "2026-10-25",
     "title": "The Stanley Parable (2013)",
     "title_he": "המשל של סטנלי",
@@ -620,7 +755,11 @@
   },
   {
     "id": "tesla-effect",
-    "tags": ["detective", "sci-fi", "comedy"],
+    "tags": [
+      "detective",
+      "sci-fi",
+      "comedy"
+    ],
     "added_on": "2026-10-25",
     "title": "Tesla Effect: A Tex Murphy Adventure",
     "title_he": "אפקט טסלה",
@@ -646,7 +785,11 @@
   },
   {
     "id": "ethan-carter",
-    "tags": ["indie", "detective", "story"],
+    "tags": [
+      "indie",
+      "detective",
+      "story"
+    ],
     "added_on": "2026-10-25",
     "title": "The Vanishing of Ethan Carter (original)",
     "title_he": "ההיעלמות של איתן קרטר",
@@ -672,7 +815,9 @@
   },
   {
     "id": "life-is-strange",
-    "tags": ["story"],
+    "tags": [
+      "story"
+    ],
     "added_on": "2026-10-25",
     "title": "Life Is Strange — Episodes 1–3",
     "title_he": "החיים מוזרים",
@@ -698,7 +843,11 @@
   },
   {
     "id": "portal2",
-    "tags": ["puzzle", "comedy", "sci-fi"],
+    "tags": [
+      "puzzle",
+      "comedy",
+      "sci-fi"
+    ],
     "added_on": "2026-10-25",
     "title": "Portal 2",
     "title_he": "פורטל 2",
@@ -724,7 +873,11 @@
   },
   {
     "id": "journey-down1",
-    "tags": ["indie", "comedy", "story"],
+    "tags": [
+      "indie",
+      "comedy",
+      "story"
+    ],
     "added_on": "2026-10-25",
     "title": "The Journey Down: Chapter One",
     "title_he": "המסע למטה",
@@ -750,7 +903,11 @@
   },
   {
     "id": "kathy-rain-dc",
-    "tags": ["indie", "detective", "thriller"],
+    "tags": [
+      "indie",
+      "detective",
+      "thriller"
+    ],
     "added_on": "2026-10-25",
     "title": "Kathy Rain: Director's Cut",
     "title_he": "קתי ריין",
@@ -776,7 +933,10 @@
   },
   {
     "id": "drifter",
-    "tags": ["indie", "thriller"],
+    "tags": [
+      "indie",
+      "thriller"
+    ],
     "added_on": "2026-10-25",
     "title": "The Drifter",
     "title_he": "הנווד",
@@ -802,7 +962,10 @@
   },
   {
     "id": "owlboy",
-    "tags": ["hot-kitor", "indie"],
+    "tags": [
+      "hot-kitor",
+      "indie"
+    ],
     "added_on": "2026-10-26",
     "title": "ילד הינשוף — Owlboy",
     "title_he": "ילד הינשוף",
@@ -827,7 +990,10 @@
   },
   {
     "id": "tentacle",
-    "tags": ["classic", "comedy"],
+    "tags": [
+      "classic",
+      "comedy"
+    ],
     "added_on": "2026-10-26",
     "title": "Day of the Tentacle (Classic)",
     "title_he": "יומו של הטנטקל",
@@ -853,7 +1019,11 @@
   },
   {
     "id": "day-of-the-tentacle-remastered",
-    "tags": ["hot-kitor", "classic", "comedy"],
+    "tags": [
+      "hot-kitor",
+      "classic",
+      "comedy"
+    ],
     "added_on": "2026-10-26",
     "title": "Day of the Tentacle Remastered",
     "title_he": "יומו של הטנטקל",
@@ -878,7 +1048,11 @@
   },
   {
     "id": "grim-fandango-remastered",
-    "tags": ["classic", "comedy", "detective"],
+    "tags": [
+      "classic",
+      "comedy",
+      "detective"
+    ],
     "added_on": "2026-10-28",
     "title": "Grim Fandango Remastered",
     "title_he": "גרים פנדנגו",
@@ -904,7 +1078,11 @@
   },
   {
     "id": "monkey-se-native",
-    "tags": ["hot-kitor", "classic", "comedy"],
+    "tags": [
+      "hot-kitor",
+      "classic",
+      "comedy"
+    ],
     "added_on": "2026-10-28",
     "title": "The Secret of Monkey Island: Special Edition (Native Remastered)",
     "title_he": "הסוד של אי הקופים",
@@ -931,7 +1109,11 @@
   },
   {
     "id": "monkey2-se-native",
-    "tags": ["hot-kitor", "classic", "comedy"],
+    "tags": [
+      "hot-kitor",
+      "classic",
+      "comedy"
+    ],
     "added_on": "2026-10-28",
     "title": "Monkey Island 2: LeChuck's Revenge Special Edition (Native Remastered)",
     "title_he": "אי הקופים 2 נקמתו של לצ׳אק",
@@ -958,7 +1140,11 @@
   },
   {
     "id": "silver-pines",
-    "tags": ["indie", "horror", "thriller"],
+    "tags": [
+      "indie",
+      "horror",
+      "thriller"
+    ],
     "added_on": "2026-10-31",
     "title": "Silver Pines",
     "title_he": "סילבר פיינס",
@@ -983,7 +1169,10 @@
   },
   {
     "id": "jenny-leclue",
-    "tags": ["indie", "detective"],
+    "tags": [
+      "indie",
+      "detective"
+    ],
     "added_on": "2026-11-06",
     "title": "Jenny LeClue - Detectivu",
     "title_he": "ג׳ני לקלו – הבלשית",
@@ -1008,7 +1197,10 @@
   },
   {
     "id": "disco-elysium",
-    "tags": ["hot-kitor", "detective"],
+    "tags": [
+      "hot-kitor",
+      "detective"
+    ],
     "added_on": "2026-11-13",
     "title": "Disco Elysium – The Final Cut",
     "title_he": "דיסקו אליסיום",
@@ -1033,7 +1225,9 @@
   },
   {
     "id": "moomin-midsummer-madness",
-    "tags": ["hot-kitor"],
+    "tags": [
+      "hot-kitor"
+    ],
     "added_on": "2026-11-14",
     "title": "Moomin: Midsummer Madness",
     "title_he": "מומינים: ההצגה הגדולה",
@@ -1059,7 +1253,11 @@
   },
   {
     "id": "shivah",
-    "tags": ["indie", "detective", "thriller"],
+    "tags": [
+      "indie",
+      "detective",
+      "thriller"
+    ],
     "added_on": "2026-12-15",
     "title": "The Shivah",
     "title_he": "השבעה",
@@ -1084,7 +1282,10 @@
   },
   {
     "id": "gemini-rue",
-    "tags": ["indie", "thriller"],
+    "tags": [
+      "indie",
+      "thriller"
+    ],
     "added_on": "2026-12-15",
     "title": "Gemini Rue",
     "title_he": "קללת תאומים",
@@ -1106,5 +1307,32 @@
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/2038544370082982",
     "translationCredit": "Hebrew Adventure",
     "steamAppId": 80310
+  },
+  {
+    "id": "open-roads",
+    "tags": [
+      "indie",
+      "story"
+    ],
+    "added_on": "2026-12-16",
+    "title": "Open Roads",
+    "covers": {
+      "he": {
+        "src": ""
+      },
+      "en": {
+        "src": ""
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": false,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "בזמן שהן אורזות את חפציה של סבתא, טס ואמה אופל מוצאות בעליית הגג צרור מכתבים ישנים. השתיים יוצאות בעקבות הרמזים למסע בין בתי נופש נטושים, ובדרך מגלות עד כמה שונה הסבתא שהכירה טס מהאמא שאופל זוכרת.",
+    "sourceUrl": "https://store.steampowered.com/app/1497360/Open_Roads/",
+    "translationCredit": "Kitor",
+    "steamAppId": 1497360
   }
 ]
