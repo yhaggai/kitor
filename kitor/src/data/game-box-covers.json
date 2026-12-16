@@ -360,10 +360,12 @@
   "broken-sword-reforged": {
     "showEnglishCoverUntilPatched": true,
     "en": {
-      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/en/7ccf2deeacee.jpg"
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/en/7ccf2deeacee.jpg",
+      "fallbackSrc": "https://assets.kitor.click/covers/broken-sword-reforged/en/7ccf2deeacee.jpg"
     },
     "he": {
-      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/he/65337e87e0ba.png"
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/he/65337e87e0ba.png",
+      "fallbackSrc": "https://assets.kitor.click/covers/broken-sword-reforged/he/65337e87e0ba.png"
     }
   },
   "oxenfree": {
