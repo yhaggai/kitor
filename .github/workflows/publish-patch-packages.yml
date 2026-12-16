@@ -5,19 +5,19 @@ on:
     branches: [v1, main]
     # Only a patch or catalog change should start the patch publishing pipeline.
     paths:
-      - 'patches-workspace/**'
-      - 'kitor/patches/**'
+      - "patches-workspace/**"
+      - "kitor/patches/**"
 
 permissions:
   contents: read
 
 jobs:
   validate:
-    uses: ./.github/workflows/validate-patch-packages.yml
+    uses: $/.github/workflows/validate-patch-packages.yml
 
   publish:
     needs: validate
     permissions:
       contents: write
       id-token: write
-    uses: ./.github/workflows/deploy-patches.yml
+    uses: $/.github/workflows/deploy-patches.yml
