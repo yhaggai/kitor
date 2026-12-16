@@ -33,8 +33,12 @@ export function getCoverSrc(coverUrl: string | null | undefined): string | null 
   return convertFileSrc(normalizedPath);
 }
 
-export function getCatalogCovers(id: string): GameSummary["covers"] {
-  const cover = (covers as Record<string, GameSummary["covers"]>)[id];
+type CatalogCovers = NonNullable<GameSummary["covers"]> & {
+  showEnglishCoverUntilPatched?: boolean;
+};
+
+export function getCatalogCovers(id: string): CatalogCovers | undefined {
+  const cover = (covers as Record<string, CatalogCovers | undefined>)[id];
   if (!cover) return undefined;
 
   const desktopCover = (side: typeof cover.en) => ({
@@ -42,5 +46,5 @@ export function getCatalogCovers(id: string): GameSummary["covers"] {
     src: getCoverSrc(side.src) ?? "",
     fallbackSrc: getCoverSrc(side.fallbackSrc) ?? undefined,
   });
-  return { en: desktopCover(cover.en), he: desktopCover(cover.he) };
+  return { ...cover, en: desktopCover(cover.en), he: desktopCover(cover.he) };
 }
