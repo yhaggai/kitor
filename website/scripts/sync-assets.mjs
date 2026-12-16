@@ -73,6 +73,13 @@ for (const game of [...registry.games, ...localPreviews.filter((game) => !regist
   const translation = game.patches.find((patch) => patch.language === "he");
   const description = descriptions[game.scummvm_id];
   const gallery = galleries[game.scummvm_id];
+  for (const { src } of gallery ?? []) {
+    if (!/^\/screenshots\/[a-z0-9-]+\/[a-z0-9-]+\.jpg$/.test(src)) continue;
+    const publicPath = src.slice(1);
+    const destination = path.join(root, "public", publicPath);
+    await mkdir(path.dirname(destination), { recursive: true });
+    await copyFile(path.join(repo, "kitor", "public", publicPath), destination);
+  }
   catalog.push({
     id: game.scummvm_id,
     tags: game.tags,

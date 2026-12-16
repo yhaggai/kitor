@@ -1,0 +1,200 @@
+{
+  "Misfortune": {
+    "hebrew": "מִיסְפוֹרְצֶ'ן",
+    "gender": "feminine",
+    "status": "Spelling-based; check spoken introduction."
+  },
+  "Morgo": {
+    "hebrew": "מוֹרְגּוֹ",
+    "gender": "masculine",
+    "status": "Spelling-based; check spoken name reveal."
+  },
+  "Mr. Voice": {
+    "hebrew": "מַר קוֹל",
+    "gender": "masculine",
+    "status": "Translated title from line 141."
+  },
+  "Benjamin": {
+    "hebrew": "בֶּנְגָּ'מִין",
+    "gender": "masculine",
+    "status": "English reading inferred from spelling; check line 1220 audio."
+  },
+  "Kimberley": {
+    "hebrew": "קִימְבֶּרְלִי",
+    "gender": "feminine",
+    "status": "Spelling-based; check line 1224 audio."
+  },
+  "Steven": {
+    "hebrew": "סְטִיבֶן",
+    "gender": "masculine",
+    "status": "Spelling-based; check line 1224 audio."
+  },
+  "Stony": {
+    "hebrew": "אַבְנִי",
+    "gender": "masculine",
+    "status": "Adapted nickname to keep the stone pun in lines 2635–2636 and 4368."
+  },
+  "Openfields": {
+    "hebrew": "אוֹפֶּנְפִילְדְס",
+    "status": "Spelling-based; pending audio or place-name context."
+  },
+  "Bubsy": {
+    "hebrew": "בַּאבְּזִי",
+    "gender": "masculine",
+    "status": "Teddy bear identified in lines 2640–2641. Pronunciation inferred from spelling; check audio."
+  },
+  "Hiro": {
+    "hebrew": "הִירוֹ",
+    "gender": "masculine",
+    "status": "Misfortune identifies him in line 3641. Pronunciation inferred from spelling."
+  },
+  "Erica": {
+    "hebrew": "אֵרִיקָה",
+    "gender": "feminine",
+    "status": "Identified as the hunter's daughter in line 171. Check audio for the first vowel."
+  },
+  "George": {
+    "hebrew": "ג'וֹרְג'",
+    "gender": "masculine",
+    "status": "Identified as the puppy’s owner in line 2668. Reading inferred from spelling."
+  },
+  "Lil' Cutie": {
+    "hebrew": "חֲמוּדִי",
+    "gender": "masculine",
+    "status": "Adapted affectionate nickname for the puppy, introduced in line 3664."
+  },
+  "Rodrigo": {
+    "hebrew": "רוֹדְרִיגוֹ",
+    "gender": "masculine",
+    "status": "Fish named in 3916. Spelling-based reading pending audio review."
+  },
+  "Vikingo": {
+    "hebrew": "וִיקִינְגּוֹ",
+    "status": "Label 612. Referent and pronunciation pending scene review."
+  },
+  "GeorgeJr": {
+    "hebrew": "ג'וֹרְג' ג'וּנְיוֹר",
+    "status": "Label 4819. Reading inferred from spelling."
+  },
+  "Benji": {
+    "hebrew": "בֶּנְגִּ'י",
+    "aliasOf": "Benjamin",
+    "status": "Nickname in lines 1641 and 2912. Spelling-based reading pending audio review."
+  },
+  "Phantasmagoria": {
+    "hebrew": "פַנְטַזְמָגוֹרְיָה",
+    "status": "Attraction in lines 1258 and 1265. Spelling-based reading pending audio review."
+  },
+  "Kevin": {
+    "hebrew": "קֶוִין",
+    "status": "Reading from text in 345. Pending audio review."
+  },
+  "Stephanie Queen": {
+    "hebrew": "סְטֶפָנִי קְוִין",
+    "status": "Reading from text in 2943. Pending audio review."
+  },
+  "Mr. Bubbles": {
+    "hebrew": "מַר בּוּעוֹת",
+    "status": "Reading from text in 2947. Pending audio review."
+  },
+  "Roger": {
+    "hebrew": "רוֹגֶ׳ר",
+    "status": "Reading from text in 3968. Pending audio review."
+  },
+  "Little Lulu": {
+    "hebrew": "לוּלוּ הַקְּטַנָּה",
+    "status": "Reading from text in 3974. Pending audio review."
+  },
+  "Denise": {
+    "hebrew": "דֶּנִיס",
+    "status": "Reading from text in 2961. Pending audio review."
+  },
+  "Paul": {
+    "hebrew": "פּוֹל",
+    "status": "Reading from text in 2977. Pending audio review."
+  },
+  "Casey": {
+    "hebrew": "קֵייסִי",
+    "status": "Inferred reading from line 2569. Pending audio review."
+  },
+  "Daniella Bambini": {
+    "hebrew": "דָּנִיאֵלָה בַּמְבִּינִי",
+    "status": "Inferred reading from line 4000. Pending audio review."
+  },
+  "Happy-Face": {
+    "hebrew": "הֶפִּי־פֵייס",
+    "status": "Inferred reading from line 3999. Pending audio review."
+  },
+  "Dickensroad": {
+    "hebrew": "דֶּרֶךְ דִּיקֶנְס",
+    "status": "Inferred reading from line 1884. Pending audio review."
+  },
+  "Birda": {
+    "hebrew": "צִיפָּה",
+    "status": "Adapted bird nickname from line 3747. Pending audio review."
+  },
+  "Robert": {
+    "hebrew": "רוֹבֶּרְט",
+    "status": "Inferred reading from line 3752. Pending audio review."
+  },
+  "Mary": {
+    "hebrew": "מֶרִי",
+    "status": "Inferred reading from line 3752. Pending audio review."
+  },
+  "Johnny": {
+    "hebrew": "גּ'וֹנִי",
+    "status": "Inferred reading from line 2410. Pending audio review."
+  },
+  "Skogsstigen": {
+    "hebrew": "סְקוֹגְסְטִיגֶן",
+    "status": "Inferred reading from line 2401. Pending audio review."
+  },
+  "Senersedee": {
+    "hebrew": "סֶנֶרְסֶדִי",
+    "status": "Inferred reading from line 3799. Pending audio review."
+  },
+  "Primeve": {
+    "hebrew": "פְּרַיְמִיב",
+    "status": "Inferred reading from line 3707. Pending audio review."
+  },
+  "Pandora": {
+    "hebrew": "פַּנְדּוֹרָה",
+    "status": "Inferred reading from line 4479. Pending audio review."
+  },
+  "Ramirez Hernandez": {
+    "hebrew": "רָמִירֶס הֶרְנַנְדֶס",
+    "status": "Inferred reading from line 3399. Pending audio review."
+  },
+  "Juhanelius Redfox": {
+    "hebrew": "יוּהָנֶלְיוּס רֶדְפוֹקְס",
+    "status": "Inferred reading from line 3469. Pending audio review."
+  },
+  "Charlene": {
+    "hebrew": "שַׁרְלִין",
+    "status": "Inferred reading from line 4051. Pending audio review."
+  },
+  "Fortuna": {
+    "hebrew": "פוֹרְטוּנָה",
+    "status": "Inferred reading from line 4857. Pending audio review."
+  },
+  "Kraken": {
+    "hebrew": "קְרָאקֶן",
+    "status": "Inferred reading from line 3357. Pending audio review."
+  },
+  "Natalia Martinsson": {
+    "hebrew": "נַטַלְיָה מַרְטִינְסוֹן",
+    "status": "Inferred reading from line 4706. Pending audio review."
+  },
+  "Henrik Norman": {
+    "hebrew": "הֶנְרִיק נוֹרְמַן",
+    "status": "Inferred reading from line 4707. Pending audio review."
+  },
+  "Fuckedilius Dis Shittius": {
+    "hebrew": "פַאקְדִילְיוּס דִּיס שִׁיטְיוּס",
+    "status": "Inferred reading from line 3050. Pending audio review."
+  },
+  "Num Num": {
+    "hebrew": "נַם נַם",
+    "status": "Inferred reading from line 3045. Pending audio review."
+  }
+}

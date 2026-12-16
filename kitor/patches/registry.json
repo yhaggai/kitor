@@ -1,6 +1,190 @@
 {
   "games": [
     {
+      "scummvm_id": "little-misfortune",
+      "title": "Little Misfortune",
+      "title_he": "ליטל מיספורצ׳ן",
+      "added_on": "2026-12-16",
+      "steam_app_id": 714120,
+      "translation_beta": true,
+      "tags": [
+        "hot-kitor",
+        "indie",
+        "story"
+      ],
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/little-misfortune/en/90e78404b594.jpg",
+      "detection_patterns": {
+        "unique_files": [
+          "Little Misfortune.exe",
+          "Little Misfortune.app/Contents/MacOS/Little Misfortune"
+        ],
+        "file_patterns": []
+      },
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/Little Misfortune",
+                "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                "Contents/Resources/Data/Managed/Unity.TextMeshPro.dll",
+                "Contents/Resources/Data/resources.assets"
+              ]
+            },
+            {
+              "root": "Little Misfortune.app",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/Little Misfortune",
+                "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                "Contents/Resources/Data/Managed/Unity.TextMeshPro.dll",
+                "Contents/Resources/Data/resources.assets"
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/Little Misfortune",
+                "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                "Contents/Resources/Data/Managed/Unity.TextMeshPro.dll",
+                "Contents/Resources/Data/resources.assets"
+              ],
+              "ancestor": 3,
+              "selected_name": "Data"
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Little Misfortune.exe",
+                "Little Misfortune_Data/Managed/Assembly-CSharp.dll",
+                "Little Misfortune_Data/Managed/Unity.TextMeshPro.dll",
+                "Little Misfortune_Data/resources.assets"
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Little Misfortune.exe",
+                "Little Misfortune_Data/Managed/Assembly-CSharp.dll",
+                "Little Misfortune_Data/Managed/Unity.TextMeshPro.dll",
+                "Little Misfortune_Data/resources.assets"
+              ],
+              "ancestor": 1,
+              "selected_name": "Little Misfortune_Data"
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "osx": {
+                "program": "Contents/MacOS/Little Misfortune",
+                "required_files": [
+                  "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                  "Contents/Resources/Data/Managed/Unity.TextMeshPro.dll",
+                  "Contents/Resources/Data/resources.assets"
+                ],
+                "env": {
+                  "SteamAppId": "714120",
+                  "SteamGameId": "714120"
+                }
+              },
+              "windows": {
+                "program": "Little Misfortune.exe",
+                "required_files": [
+                  "Little Misfortune_Data/Managed/Assembly-CSharp.dll",
+                  "Little Misfortune_Data/Managed/Unity.TextMeshPro.dll",
+                  "Little Misfortune_Data/resources.assets"
+                ],
+                "env": {
+                  "SteamAppId": "714120",
+                  "SteamGameId": "714120"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "osx": {
+                "program": "Contents/MacOS/Little Misfortune",
+                "required_files": [
+                  "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                  "Contents/Resources/Data/Managed/Unity.TextMeshPro.dll",
+                  "Contents/Resources/Data/resources.assets"
+                ],
+                "env": {
+                  "SteamAppId": "714120",
+                  "SteamGameId": "714120"
+                },
+                "args": [
+                  "-kitorHebrew"
+                ]
+              },
+              "windows": {
+                "program": "Little Misfortune.exe",
+                "required_files": [
+                  "Little Misfortune_Data/Managed/Assembly-CSharp.dll",
+                  "Little Misfortune_Data/Managed/Unity.TextMeshPro.dll",
+                  "Little Misfortune_Data/resources.assets"
+                ],
+                "env": {
+                  "SteamAppId": "714120",
+                  "SteamGameId": "714120"
+                },
+                "args": [
+                  "-kitorHebrew"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "patches": [
+        {
+          "version": "0.1.2",
+          "release_revision": 3,
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "4197939",
+              "depot_id": "714123",
+              "manifest_id": "5294680053252111094",
+              "evidence": "patches-workspace/little-misfortune/he/provenance.json"
+            },
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": "4197939",
+              "depot_id": "714121",
+              "manifest_id": "7662918906800596140",
+              "evidence": "patches-workspace/little-misfortune/he/provenance.json"
+            }
+          ],
+          "filename": "little-misfortune-he-0.1.2.zip",
+          "checksum": "1710ad4197bbb3aca745fd58d8ec5ff66e1a9e22f0dc99e9c84c2450209b4e6a",
+          "file_size": 2180199,
+          "language": "he",
+          "author": "Kitor",
+          "source_type": "github",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-little-misfortune-he-v0.1.2/little-misfortune-he-0.1.2.zip",
+          "install_manifest": "patch.json",
+          "description": "תרגום עברי לגרסת Steam עם ניקוד ובלי ניקוד."
+        }
+      ]
+    },
+    {
       "scummvm_id": "truberbrook",
       "tags": [
         "hot-kitor",
