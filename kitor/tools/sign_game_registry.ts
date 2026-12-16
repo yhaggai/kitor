@@ -1,0 +1,26 @@
+import { createPrivateKey, createPublicKey, sign } from "node:crypto";
+import { readFileSync, writeFileSync } from "node:fs";
+import { validateRegistry } from "../../packages/registry/src/schema";
+
+const [, , revisionText, output, registryPath = "kitor/patches/registry.json"] = process.argv;
+const revision = Number(revisionText);
+if (!Number.isSafeInteger(revision) || revision < 1 || !output) {
+  throw new Error("Usage: bun kitor/tools/sign_game_registry.ts <revision> <output> [registry.json]");
+}
+const keyPath = process.env.KITOR_REGISTRY_PRIVATE_KEY_FILE;
+if (!keyPath) throw new Error("Set KITOR_REGISTRY_PRIVATE_KEY_FILE to an Ed25519 PEM file");
+const key = createPrivateKey(readFileSync(keyPath));
+if (key.asymmetricKeyType !== "ed25519") throw new Error("Expected an Ed25519 private key");
+const registry = validateRegistry(JSON.parse(readFileSync(registryPath, "utf8")));
+registry.games = registry.games.flatMap((game) => {
+  const patches = game.patches.filter((patch) => patch.publish !== false);
+  return game.patches.length && !patches.length && !game.discover_without_patch
+    ? []
+    : [{ ...game, patches }];
+});
+const payload = JSON.stringify({ schema_version: 1, revision, registry });
+const envelope = JSON.stringify({ payload, signature: sign(null, Buffer.from(payload), key).toString("base64") });
+if (Buffer.byteLength(envelope) > 8_000_000) throw new Error("Signed game registry is too large");
+writeFileSync(output, envelope);
+console.log(createPublicKey(key).export({ format: "jwk" }).x!
+  .replace(/-/g, "+").replace(/_/g, "/") + "=");

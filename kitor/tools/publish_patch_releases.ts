@@ -203,6 +203,7 @@ export function main(): void {
       );
     }
     for (const [artifact, game, metadata] of buildAll(dir)) {
+      if (metadata.publish === false) continue;
       if (game.scummvm_id === "truberbrook") {
         const {
           language,
@@ -272,9 +273,10 @@ export function main(): void {
       (patch: Json) =>
         patch.scummvm_id === manifest.scummvm_id && patch.language === manifest.language
     );
-    validateRevision(manifest, old);
     const game = registry.games.find((entry: Json) => entry.scummvm_id === manifest.scummvm_id);
     const metadata = game.patches.find((entry: Json) => entry.language === manifest.language);
+    if (metadata.publish === false) continue;
+    validateRevision(manifest, old);
     if (metadata.version === manifest.version)
       requirePackage(
         (metadata.release_revision ?? 0) === manifest.release_revision,

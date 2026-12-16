@@ -2460,7 +2460,7 @@ dependencies = [
 
 [[package]]
 name = "kitor"
-version = "0.1.11"
+version = "0.1.12"
 dependencies = [
  "base64 0.22.1",
  "bzip2 0.5.2",
@@ -2474,6 +2474,7 @@ dependencies = [
  "rand 0.10.4",
  "regex",
  "reqwest 0.12.28",
+ "ring",
  "sea-orm",
  "sea-orm-migration",
  "serde",

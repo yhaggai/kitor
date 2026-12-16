@@ -85,6 +85,7 @@ pub fn definition(path: Option<&Path>) -> Result<GameDefinition, String> {
         return Ok(game);
     };
     game.patches.push(PatchDefinition {
+        publish: None,
         supported_builds: Vec::new(),
         match_files: [("Throttle.exe".into(), WINDOWS_EXE.into())]
             .into_iter()

@@ -142,7 +142,9 @@ export function verifyPublished(): void {
   const identities = json(INDEX);
   const entries = json(REGISTRY)
     .games.filter((game: Json) => game.scummvm_id in identities)
-    .flatMap((game: Json) => game.patches.map((patch: Json) => [game.scummvm_id, patch]));
+    .flatMap((game: Json) => game.patches
+      .filter((patch: Json) => patch.publish !== false)
+      .map((patch: Json) => [game.scummvm_id, patch]));
   entries.push(...Object.entries(json(COMPAT_INDEX)));
   for (const [identity, patch] of entries) {
     const tag = patch.download_url.split("/download/")[1].split("/")[0];
