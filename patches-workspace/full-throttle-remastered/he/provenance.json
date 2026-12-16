@@ -1,0 +1,47 @@
+{
+  "game": "Full Throttle Remastered",
+  "game_id": "full-throttle-remastered",
+  "language": "he",
+  "steam": {
+    "app_id": 228360,
+    "windows_build_id": "5061015",
+    "build_version": "Throttle-1.1.891868",
+    "executable_sha256": "16a07f40df1a7f11eb55226f424cabcc96c21e6add71c6c1481c24ba5a963c28",
+    "full_data_sha256": "d407f2ca3310e6759b135a60235ea52906979cd59fb308b9ecbf25eaa7d8cf35"
+  },
+  "classic_translation": {
+    "catalog_entry": "patches-metadata/010_full_throttle_not_the_remastered_version.json",
+    "source": "https://drive.google.com/file/d/1Hve3qjbzQHr9ywbis0GIhSRYm_JErex4/view",
+    "project_page": "https://hebrew-adventure.netlify.app/games/full-throttle/",
+    "archive_sha256": "2bc4e9639fa3a702a7b974889f74768356c348d9e42f63bd5e50745a714c5bdf",
+    "english_la1_sha256": "88375601c76ee2234bbd5ba97565990e6f41a9b3fbf07e8420631ed932a0939d",
+    "revision_b_hebrew_la1_sha256": "41a41a729b0502419d8049021789ed0d1d2e3bf23630d93d79fa803d5043433c",
+    "author": "Hebrew Adventure",
+    "translation_reuse": "Extracted revision B dialogue and cutscene translations for adaptation",
+    "redistribution": "Unverified"
+  },
+  "font": {
+    "name": "Noto Sans Hebrew",
+    "license": "OFL-1.1",
+    "notice": "../day-of-the-tentacle-remastered/he/licenses/FONT-OFL.txt"
+  },
+  "status": "steam_cinematic_sample_gameplay_and_opening_commentary_rtl_wrap_verified",
+  "release_ready": false,
+  "windows_preview": {
+    "filename": "full-throttle-remastered-he-0.1.0-native-candidate-windows.zip",
+    "sha256": "139e00c91aee6375f1f9e8b7d6fb141a0365842b48e2003dddc8bd1226871837",
+    "byte_size": 30735610,
+    "create_operations": 460,
+    "steam_build_id": "5061015",
+    "tested": [
+      "Source-backed Kitor install",
+      "Hebrew Load and autosave selection",
+      "Hebrew keyboard and controller guides",
+      "Hebrew Help Back highlight",
+      "Hebrew gameplay warning and line order on the prior preview",
+      "Hebrew opening developer commentary and cinematic subtitles on the prior preview",
+      "Hebrew Bonus entry normal and highlighted, Bonus screen, locked Concept Art screen and Jukebox controls on the current preview",
+      "Hebrew Load screen and diagnostic checkpoint entry on the current preview"
+    ]
+  }
+}

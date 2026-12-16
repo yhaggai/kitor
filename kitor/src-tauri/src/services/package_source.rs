@@ -4,7 +4,7 @@ use std::{fs, path::Path};
 
 pub enum PackageSource {
     Download,
-    #[cfg(debug_assertions)]
+    #[cfg(any(debug_assertions, target_os = "windows"))]
     LocalPreview(std::path::PathBuf),
     OwlboyMacSteam,
     OwlboyWindowsSteam,
@@ -69,6 +69,17 @@ impl PackageSource {
             let path = super::games::disco_elysium::preview_archive()?.ok_or("Local preview is not enabled")?;
             if patch.checksum.as_deref() != Some(super::patch_lifecycle::hash(&path)?.as_str()) {
                 return Err("Local preview changed; refresh before installing".into());
+            }
+            return Ok(Self::LocalPreview(path));
+        }
+        #[cfg(target_os = "windows")]
+        if patch.source_type == super::registry_service::SourceType::LocalPreview
+            && patch.download_url == super::games::full_throttle_remastered::URL
+        {
+            let path = super::games::full_throttle_remastered::preview_archive()?
+                .ok_or("Local Full Throttle preview is not enabled")?;
+            if patch.checksum.as_deref() != Some(super::patch_lifecycle::hash(&path)?.as_str()) {
+                return Err("Local Full Throttle preview changed; refresh before installing".into());
             }
             return Ok(Self::LocalPreview(path));
         }
