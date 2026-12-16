@@ -29,11 +29,11 @@ export const featured = ["monkey-se", "sq1", "toonstruck", "undertale", "kathy-r
 
 export function gameGuideTitle(game: CatalogGame, locale: "he" | "en") {
   if (locale === "en")
-    return game.hebrew ? `${game.title} in Hebrew – Translation and installation` : game.title;
+    return game.hebrew ? `${game.title} in Hebrew` : game.title;
   const name = game.title_he || game.title;
   const edition =
     game.id.endsWith("-native") || game.id === "day-of-the-tentacle-remastered"
       ? " (המהדורה המחודשת)"
       : "";
-  return game.hebrew ? `${name}${edition} בעברית – תרגום והתקנה` : name;
+  return game.hebrew ? `${name}${edition} בעברית` : name;
 }
