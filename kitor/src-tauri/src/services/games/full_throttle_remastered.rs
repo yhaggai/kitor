@@ -41,7 +41,7 @@ pub fn preview_archive() -> Result<Option<PathBuf>, String> {
     Ok(Some(path))
 }
 
-pub fn preview_definition(path: &Path) -> Result<GameDefinition, String> {
+pub fn definition(path: Option<&Path>) -> Result<GameDefinition, String> {
     let executable = serde_json::json!({
         "program": "Throttle.exe",
         "required_files": ["full.data"],
@@ -81,6 +81,9 @@ pub fn preview_definition(path: &Path) -> Result<GameDefinition, String> {
     }))
     .map_err(|error| error.to_string())?;
     game.behavior.validate()?;
+    let Some(path) = path else {
+        return Ok(game);
+    };
     game.patches.push(PatchDefinition {
         supported_builds: Vec::new(),
         match_files: [("Throttle.exe".into(), WINDOWS_EXE.into())]

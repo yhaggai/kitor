@@ -299,10 +299,11 @@ pub fn load_registry() -> Result<Registry, String> {
         }
     }
     #[cfg(target_os = "windows")]
-    if let Some(path) = super::games::full_throttle_remastered::preview_archive()? {
-        use super::games::full_throttle_remastered as preview;
-        if !registry.games.iter().any(|game| game.scummvm_id == preview::GAME) {
-            registry.games.push(preview::preview_definition(&path)?);
+    {
+        use super::games::full_throttle_remastered as full_throttle;
+        if !registry.games.iter().any(|game| game.scummvm_id == full_throttle::GAME) {
+            let archive = full_throttle::preview_archive()?;
+            registry.games.push(full_throttle::definition(archive.as_deref())?);
         }
     }
     Ok(registry)
