@@ -1,0 +1,22 @@
+{
+  "game": "broken-sword-reforged",
+  "steam": {"app": 2544110, "platform": "osx", "build": 24431818, "depot": 2544112, "manifest": "2032767318344567236"},
+  "source": {
+    "metadata": "patches-metadata/024_broken_sword_the_shadow_of_the_templars.json",
+    "edition": "Original Broken Sword, ScummVM",
+    "credit": "הרפתקה בעברית",
+    "post": "https://www.facebook.com/groups/200491360554968/posts/893408704596560/",
+    "url": "https://github.com/adventurebrew/HebrewAdventure/releases/download/sword1_v2/bs1-hebrew-installer.exe",
+    "bytes": 13291777,
+    "sha256": "9eca11e0f2f850906b5cc30ff925c88f7fec670f017b022b1224395e75231468",
+    "redistribution": "Unverified. Extract locally. No installer, source catalogs or game archives included."
+  },
+  "artwork": {
+    "verified": "2026-12-16",
+    "source": "https://store.steampowered.com/app/2544110/",
+    "titleEdit": {"method":"OpenAI imagegen","source":"Steam 2544110 logo.png","file":"title-he.png","prompt":"Edit this landscape isolated game logo retaining the original aspect ratio and layout. Transparent empty background. Entire graphic in frame. Replace English title lettering only with exact Hebrew in three groups: large beautiful calligraphic red-orange to pale gold gradient with black outline “חרב שבורה”, white condensed serif with black shadow “צל אבירי המקדש”, smaller amber gold edition text “חושלה מחדש”. Correct Hebrew right to left, no vowels, no English, no quotes. Retain red wax seal, balance lettering like the original."},
+    "coverEdit": {"sha256":"65337e87e0ba415016975cd481acbbb61bfef586064373562343d8b5305e34fa","prompt":"Edit this portrait 2:3 game cover. Preserve EXACT original characters, camera, poses, Paris artwork, and composition below title. Keep lettering in top third only. Replace English title lettering only with exact Hebrew in three groups: large beautiful calligraphic red-orange to pale gold gradient with black outline “חרב שבורה”, white condensed serif with black shadow “צל אבירי המקדש”, smaller amber gold edition text “חושלה מחדש”. Correct Hebrew right to left, no vowels, no English, no quotes. Retain red wax seal, balance lettering like the original."},
+    "originalCover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2544110/6092d0e42b97fc96109c19bcce88c29b19381088/library_600x900.jpg",
+    "textFreeBanner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2544110/f52b49bc93e30927c9c83a8f3414208cb5144dcb/library_hero.jpg"
+  }
+}

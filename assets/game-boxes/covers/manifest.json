@@ -11501,6 +11501,52 @@
       }
     },
     {
+      "game_id": "broken-sword-reforged",
+      "title": "Broken Sword - Shadow of the Templars: Reforged",
+      "covers": {
+        "en": {
+          "file": "covers/broken-sword-reforged/en/7ccf2deeacee.jpg",
+          "source_file": "originals/broken-sword-reforged.jpg",
+          "sha256": "7ccf2deeaceea3a3258c27fd95aefe185bf8ab36731d595df1b5a2852a12bdf2",
+          "bytes": 61942,
+          "width": 300,
+          "height": 450,
+          "object_key": "covers/broken-sword-reforged/en/7ccf2deeacee.jpg",
+          "original_url": "https://assets.kitor.click/covers/broken-sword-reforged/en/7ccf2deeacee.jpg",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/en/7ccf2deeacee.jpg",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/en/7ccf2deeacee.jpg",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/en/7ccf2deeacee.jpg"
+          },
+          "source": "Steam",
+          "source_page": "https://store.steampowered.com/app/2544110/",
+          "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2544110/6092d0e42b97fc96109c19bcce88c29b19381088/library_600x900.jpg",
+          "kind": "digital-library-cover"
+        },
+        "he": {
+          "file": "covers/broken-sword-reforged/he/65337e87e0ba.png",
+          "source_file": "hebrew/broken-sword-reforged.png",
+          "sha256": "65337e87e0ba415016975cd481acbbb61bfef586064373562343d8b5305e34fa",
+          "bytes": 2080460,
+          "width": 1024,
+          "height": 1536,
+          "object_key": "covers/broken-sword-reforged/he/65337e87e0ba.png",
+          "original_url": "https://assets.kitor.click/covers/broken-sword-reforged/he/65337e87e0ba.png",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/he/65337e87e0ba.png",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/he/65337e87e0ba.png",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/he/65337e87e0ba.png"
+          },
+          "source": "AI text localization",
+          "kind": "ai-localized-cover",
+          "derived_from": "originals/broken-sword-reforged.jpg",
+          "method": "OpenAI imagegen",
+          "prompt": "Edit this portrait 2:3 game cover. Preserve EXACT original characters, camera, poses, Paris artwork, and composition below title. Keep lettering in top third only. Replace English title lettering only with exact Hebrew in three groups: large beautiful calligraphic red-orange to pale gold gradient with black outline “חרב שבורה”, white condensed serif with black shadow “צל אבירי המקדש”, smaller amber gold edition text “חושלה מחדש”. Correct Hebrew right to left, no vowels, no English, no quotes. Retain red wax seal, balance lettering like the original.",
+          "note": "Generated artwork differs in faces and background details."
+        }
+      }
+    },
+    {
       "game_id": "oxenfree",
       "title": "OXENFREE",
       "title_he": "אוקסנפרי",
@@ -11551,5 +11597,5 @@
       }
     }
   ],
-  "updated_on": "2026-10-25"
+  "updated_on": "2026-12-16"
 }
