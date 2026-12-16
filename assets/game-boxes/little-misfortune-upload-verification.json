@@ -1,0 +1,88 @@
+{
+  "bucket": "kitor-assets",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "url": "https://assets.kitor.click/covers/little-misfortune/en/90e78404b594.jpg",
+      "sha256": "90e78404b59494e2fabfbf27fb2b7921f236dd3cb5f6bfecedeaee3993b52236",
+      "bytes": 154220,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/little-misfortune/en/90e78404b594.jpg",
+      "sha256": "c1a25f954b97005900ba89538cb470712633c56fa43cfad40bb335bf3de548c4",
+      "bytes": 19425,
+      "width": 240,
+      "height": 360
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/little-misfortune/en/90e78404b594.jpg",
+      "sha256": "a18b89d840d0b40122a7b5d90d9d8f8e3ce40857ca2e2125652b28aaf6e13927",
+      "bytes": 58988,
+      "width": 480,
+      "height": 720
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/little-misfortune/en/90e78404b594.jpg",
+      "sha256": "301b62baa39e88d22190b9cff9d2dc8158fbef18140875fe7c3a5c1021afd1da",
+      "bytes": 84403,
+      "width": 600,
+      "height": 900
+    },
+    {
+      "url": "https://assets.kitor.click/covers/little-misfortune/he/b62bbf382d14.png",
+      "sha256": "b62bbf382d14b6e90209ee711531f75f9f90dc70c116ce548944d98f8c967f01",
+      "bytes": 1925779,
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/little-misfortune/he/b62bbf382d14.png",
+      "sha256": "dbc012a6198d327ff730872b76eff7387f46c600307ab00bf2baa51aae1a5eb7",
+      "bytes": 18231,
+      "width": 240,
+      "height": 360
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/little-misfortune/he/b62bbf382d14.png",
+      "sha256": "5c79690b81ddb6315d465d2160c324dd7b81500cdbdde15fd0f395dfa686b83d",
+      "bytes": 52094,
+      "width": 480,
+      "height": 720
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/little-misfortune/he/b62bbf382d14.png",
+      "sha256": "d712b91c671000234239880f19b36575231d14b2e816fbae763929bebdbb7fae",
+      "bytes": 170516,
+      "width": 960,
+      "height": 1440
+    },
+    {
+      "url": "https://assets.kitor.click/banners/little-misfortune/en/eedd6235de6d.jpg",
+      "sha256": "eedd6235de6d6db5baf9a24a9a78da0127106213ffc6985865c407c2db19ee56",
+      "bytes": 330287,
+      "width": 1920,
+      "height": 620
+    },
+    {
+      "url": "https://assets.kitor.click/banners/little-misfortune/he/9e82d05872fe.png",
+      "sha256": "9e82d05872fe6266ecafd61d8cf2a2bfaa15f92aff3b9192975c6fca3de78f1d",
+      "bytes": 2208354,
+      "width": 2206,
+      "height": 713
+    }
+  ],
+  "manifests": [
+    {
+      "url": "https://assets.kitor.click/covers/manifest.json",
+      "sha256": "6bcde188790ffa687d73d318a00ed915be9466b3ed4cbfa7e039b9742722b825",
+      "bytes": 619577
+    },
+    {
+      "url": "https://assets.kitor.click/banners/manifest.json",
+      "sha256": "32e0ebcd699e07845f70621bb82106fc299d2f020ecfe03681e185f741fad21c",
+      "bytes": 34374
+    }
+  ]
+}

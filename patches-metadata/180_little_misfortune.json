@@ -1,0 +1,21 @@
+{
+  "idx": 180,
+  "name_he": "ליטל מיספורצ׳ן",
+  "name_en": "Little Misfortune",
+  "original_release_date": "2019-09-18",
+  "original_release_date_source": "https://store.steampowered.com/app/714120/",
+  "facebook_post": null,
+  "post_date": null,
+  "description": "הרפתקה סיפורית מאת Killmonday Games. ילדה בת שמונה בשם מיספורצ׳ן יוצאת ליער בחברת מר קול בחיפוש אחר אושר נצחי לאמה. הבחירות שלה משפיעות על הסיפור.",
+  "vm": null,
+  "vm_notes": null,
+  "vm_source": null,
+  "patch_link": "https://github.com/yhaggai/kitor/releases/download/patch-little-misfortune-he-v0.1.2/little-misfortune-he-0.1.2.zip",
+  "patch_links": [
+    "https://github.com/yhaggai/kitor/releases/download/patch-little-misfortune-he-v0.1.2/little-misfortune-he-0.1.2.zip"
+  ],
+  "other_links": [
+    "https://store.steampowered.com/app/714120/"
+  ],
+  "extraction_status": "Original Kitor Hebrew translation."
+}

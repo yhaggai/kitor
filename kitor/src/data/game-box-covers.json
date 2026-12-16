@@ -1,4 +1,13 @@
 {
+  "little-misfortune": {
+    "showEnglishCoverUntilPatched": true,
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/little-misfortune/en/90e78404b594.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/little-misfortune/he/b62bbf382d14.png"
+    }
+  },
   "mutazione": {
     "en": {
       "src": "https://assets.kitor.click/covers/mutazione/en/580c62b3ffe9.jpg"
