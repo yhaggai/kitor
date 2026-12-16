@@ -14,6 +14,9 @@ test("all gallery images use Cloudflare and retain their source attribution", ()
       );
       if (id === "mutazione") {
         expect(image.sourceUrl).toBe("https://store.steampowered.com/app/1080750/");
+      } else if (id === "full-throttle-remastered") {
+        expect(image.sourceUrl).toBe("https://github.com/yhaggai/kitor/pull/175");
+        expect(image).toHaveProperty("altHe");
       } else {
         expect(new URL(image.sourceUrl).hostname).toBe("www.facebook.com");
       }
