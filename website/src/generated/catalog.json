@@ -1332,8 +1332,62 @@
     "hebrew": true,
     "descriptionHe": "בזמן שהן אורזות את חפציה של סבתא, טס ואמה אופל מוצאות בעליית הגג צרור מכתבים ישנים. השתיים יוצאות בעקבות הרמזים למסע בין בתי נופש נטושים, ובדרך מגלות עד כמה שונה הסבתא שהכירה טס מהאמא שאופל זוכרת.",
     "sourceUrl": "https://store.steampowered.com/app/1497360/Open_Roads/",
+    "screenshot": "https://assets.kitor.click/screenshots/open-roads/c8fd2cc70365a674.jpg",
     "translationCredit": "Kitor",
     "steamAppId": 1497360
+  },
+  {
+    "id": "unavowed",
+    "tags": [
+      "indie",
+      "detective",
+      "thriller"
+    ],
+    "added_on": "2026-12-16",
+    "title": "Unavowed",
+    "title_he": "הנסתרים",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/unavowed/en/2d13aeca30cc.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/unavowed/he/8acf39c67f81.png"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "שנה שלמה שלט שד בגופכם. עכשיו אתם שוב חופשיים, אבל אין לכם מושג מה עשיתם בזמן הזה. הצטרפו לנסתרים, בחרו מי ילווה אתכם בכל חקירה וגלו מה מתחבא מתחת לרחובות ניו יורק.",
+    "descriptionEn": "A demon controlled your body for a year. Now you’re free, with no memory of what you did. Join the Unavowed and choose who comes with you to investigate the supernatural side of New York.",
+    "sourceUrl": "https://store.steampowered.com/app/336140/",
+    "screenshot": "https://assets.kitor.click/screenshots/unavowed/f4613169069454a8.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/unavowed/f4613169069454a8.jpg",
+        "alt": "A silhouette above the rain-soaked skyline during the rooftop ritual — Unavowed with pointed Hebrew subtitles",
+        "altHe": "טקס על הגג בגשם מול קו הרקיע של ניו יורק עם כתוביות בעברית מנוקדת"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/unavowed/d69edbc9475a08f4.jpg",
+        "alt": "The Astor Place subway entrance and cube at dusk — Unavowed with pointed Hebrew subtitles",
+        "altHe": "תחנת הרכבת התחתית והקובייה באסטור פלייס עם כתוביות בעברית מנוקדת"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/unavowed/9bebdc61dfe098b3.jpg",
+        "alt": "Under the Bricks Theater in Brooklyn, one year earlier — Unavowed with pointed Hebrew subtitles",
+        "altHe": "התיאטרון בברוקלין שנה קודם לכן עם כתוביות בעברית מנוקדת"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/unavowed/0070442f66b18701.jpg",
+        "alt": "The neon doorway of Sammy’s bar in the Bronx — Unavowed with pointed Hebrew subtitles",
+        "altHe": "שלט הניאון בכניסה לבר של סמי בברונקס עם כתוביות בעברית מנוקדת"
+      }
+    ],
+    "translationCredit": "Kitor",
+    "steamAppId": 336140
   },
   {
     "id": "the-first-tree",

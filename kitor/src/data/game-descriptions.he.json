@@ -241,6 +241,14 @@
     "sourceUrl": "https://store.steampowered.com/app/632470/",
     "communityTranslation": false
   },
+  "unavowed": {
+    "originalReleaseDate": "2018-08-08",
+    "description": "שנה שלמה שלט שד בגופכם. עכשיו אתם שוב חופשיים, אבל אין לכם מושג מה עשיתם בזמן הזה. הצטרפו לנסתרים, בחרו מי ילווה אתכם בכל חקירה וגלו מה מתחבא מתחת לרחובות ניו יורק.",
+    "descriptionEn": "A demon controlled your body for a year. Now you’re free, with no memory of what you did. Join the Unavowed and choose who comes with you to investigate the supernatural side of New York.",
+    "metadataSource": "patches-metadata/178_unavowed.json",
+    "sourceUrl": "https://store.steampowered.com/app/336140/",
+    "communityTranslation": false
+  },
   "shivah": {
     "description": "גופתו של ג'ק לאודר בן הקהילה היהודית במנהטן נמצאה מוטלת ברחובות העיר. החשד נופל על רבו לשעבר הרב ראסל סטון. המניע: סכום כסף לא מבוטל שהוריש לו ג'ק בצוואתו. הרב ראסל שגם ככה בית הכנסת שלו אינו סובל מעודף מתפללים, יוצא למסע לטיהור שמו ומציאת הרוצח האמיתי.",
     "metadataSource": "patches-metadata/097_the_shivah.json",

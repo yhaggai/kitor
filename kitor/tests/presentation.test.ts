@@ -122,6 +122,22 @@ test("The Shivah uses the existing catalog covers and Hebrew synopsis", () => {
   }
 });
 
+test("Unavowed switches cover after patching and keeps its four gameplay captures", () => {
+  for (const installed of [false, true]) {
+    const summary = gameSummary({
+      ...game,
+      scummvm_id: "unavowed",
+      title: "Unavowed",
+      is_patched: installed,
+    });
+    const language = installed ? "he" : "en";
+    expect(summary.coverLanguage).toBe(language);
+    expect(summary.covers?.[language].src).toContain(`/unavowed/${language}/`);
+    expect(summary.screenshots).toHaveLength(4);
+    expect(summary.description).toContain("ניו יורק");
+  }
+});
+
 test("The First Tree beta follows install and rollback across both cover languages", () => {
   for (const installed of [false, true, false]) {
     const summary = gameSummary({

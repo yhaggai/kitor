@@ -5,12 +5,18 @@
     "title": "Trüberbrook",
     "label": "Hebrew",
     "path": "patches-workspace/truberbrook/he/translation-catalog.csv",
-    "header": ["key", "english", "hebrew"],
+    "header": [
+      "key",
+      "english",
+      "hebrew"
+    ],
     "key": 0,
     "speaker": null,
     "context": [],
     "english": 1,
-    "editable": [2],
+    "editable": [
+      2
+    ],
     "skip": 1,
     "tokens": "\\[|\\]|μ|ODN|CIA|BND|HVA|FBI|NSA|%|B23|C3H8|RAM|Acer pseudoplatanus|Sherman\\+\\+|Sven_Q45|SpVgg|\\d+|<[^>]*>|\\{[^}]*\\}|\\n"
   },
@@ -456,6 +462,29 @@
     ],
     "skip": 1,
     "tokens": "</?i>|<br>|<3|\\{[^}]*\\}|\\$?[0-9]+(?:[,:/][0-9]+)*|\\n"
+  },
+  {
+    "id": "unavowed",
+    "game": "unavowed",
+    "title": "Unavowed",
+    "label": "Hebrew with niqqud",
+    "path": "patches-workspace/unavowed/he/unavowed-contributions.csv",
+    "header": [
+      "id",
+      "context",
+      "english",
+      "hebrew"
+    ],
+    "key": 0,
+    "context": [
+      1
+    ],
+    "english": 2,
+    "editable": [
+      3
+    ],
+    "skip": 1,
+    "tokens": "^&[0-9]+ |\\$[A-Za-z_][A-Za-z_0-9]*|%[.0-9]*[disf]|\\[+|[0-9]+"
   },
   {
     "id": "the-first-tree",

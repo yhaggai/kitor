@@ -2075,6 +2075,65 @@
     "copy_depot": true
   },
   {
+    "app_id": 336140,
+    "depot_id": 336141,
+    "platform": "windows",
+    "title": "Unavowed",
+    "importer": "layout",
+    "cache_key": "336140-336141",
+    "games": [
+      {
+        "id": "unavowed",
+        "title": "Unavowed",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Unavowed.exe",
+      "unavowed.ags",
+      "agsteam-unified.dll",
+      "steam_api.dll",
+      "SDL2.dll",
+      "acsetup.cfg",
+      "steam_appid.txt",
+      "speech.vox",
+      "audio.vox"
+    ],
+    "copy_depot": true
+  },
+  {
+    "app_id": 336140,
+    "depot_id": 336142,
+    "title": "Unavowed",
+    "importer": "layout",
+    "cache_key": "336140-336142",
+    "games": [
+      {
+        "id": "unavowed",
+        "title": "Unavowed",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Unavowed.app/Contents/MacOS/AGS",
+      "Unavowed.app/Contents/Resources/ac2game.dat",
+      "Unavowed.app/Contents/Resources/libagsteam-unified.dylib",
+      "Unavowed.app/Contents/Resources/libsteam_api.dylib",
+      "Unavowed.app/Contents/Resources/acsetup.cfg",
+      "Unavowed.app/Contents/Resources/steam_appid.txt",
+      "Unavowed.app/Contents/Resources/speech.vox",
+      "Unavowed.app/Contents/Resources/audio.vox"
+    ],
+    "executable_paths": [
+      "Unavowed.app/Contents/MacOS/AGS"
+    ],
+    "copy_paths": [
+      "Unavowed.app"
+    ]
+  },
+  {
     "app_id": 555150,
     "depot_id": 555152,
     "title": "The First Tree",
