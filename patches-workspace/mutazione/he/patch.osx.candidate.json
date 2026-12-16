@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "release_revision": 1,
+  "scummvm_id": "mutazione",
+  "language": "he",
+  "version": "0.1.0-beta.1",
+  "filename": "mutazione-he-0.1.0-beta.1-osx.zip",
+  "platforms": {
+    "osx": {
+      "files": [
+        {
+          "path": "Mutazione.app/Contents/Resources/Data/resources.assets",
+          "operation": "modify",
+          "original_sha256": "128ddf414e9f106a4737c517a7cfcce9cbbb16c7c9bd7ce9d15927ac3cd3b93b",
+          "installed_sha256": "3023b18a6c6098906cd47e029df49c79ff2a22a42e4919b2493bd476d48bb7d8",
+          "source": {
+            "kind": "xdelta",
+            "input": "Mutazione.app/Contents/Resources/Data/resources.assets",
+            "path": "payload/resources.assets.xdelta",
+            "sha256": "39e2c162ef6df50d9259de68ea18ba7e0d1acdf77b53f06c23d87cd7ee248696",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "Mutazione.app/Contents/Resources/Data/resources.assets.resS",
+          "operation": "modify",
+          "original_sha256": "39af1660e89f5c08f74be73894680ccdd0bf73ef15f8cad8da8db1e3e1f6c1ad",
+          "installed_sha256": "1fa3b21174a0c2dee65c51f5de0263af8c86da9c0ca31dfc51c466b6fde2c3c8",
+          "source": {
+            "kind": "xdelta",
+            "input": "Mutazione.app/Contents/Resources/Data/resources.assets.resS",
+            "path": "payload/resources.assets.resS.xdelta",
+            "sha256": "70fc1b4b64f5e8131f10817c83fd66498b45ccc31827e6fb8ef48d279284f3ce",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "Mutazione.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+          "operation": "modify",
+          "original_sha256": "f8531f8b0801f820fefea0381416aeeb8416bf771ce4ef2acc45d9c70d24538d",
+          "installed_sha256": "6ea86a7c3cf290ec5deb025a540ae28e6add48f281821a51682604d171a4202e",
+          "source": {
+            "kind": "xdelta",
+            "input": "Mutazione.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+            "path": "payload/Managed/Assembly-CSharp.dll.xdelta",
+            "sha256": "0a7df21ccd7029f5b755e76f0d2f755170e4a47dd828b9e6b985fa484f6e9f57",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        }
+      ]
+    }
+  }
+}
