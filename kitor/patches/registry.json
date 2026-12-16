@@ -264,9 +264,7 @@
         "linux": false
       },
       "detection_patterns": {
-        "unique_files": [
-          "Mutazione.app/Contents/MacOS/Mutazione"
-        ],
+        "unique_files": ["Mutazione.app/Contents/MacOS/Mutazione"],
         "file_patterns": []
       },
       "purchase_guide": null,
@@ -349,12 +347,8 @@
                 "method": "executable",
                 "program": "Contents/MacOS/Mutazione",
                 "working_directory": "bundle_resources",
-                "required_files": [
-                  "Contents/Resources/Data/resources.assets"
-                ],
-                "executable_files": [
-                  "Contents/MacOS/Mutazione"
-                ],
+                "required_files": ["Contents/Resources/Data/resources.assets"],
+                "executable_files": ["Contents/MacOS/Mutazione"],
                 "env": {
                   "SteamAppId": "1080750",
                   "SteamGameId": "1080750"
@@ -370,12 +364,8 @@
                 "method": "executable",
                 "program": "Contents/MacOS/Mutazione",
                 "working_directory": "bundle_resources",
-                "required_files": [
-                  "Contents/Resources/Data/resources.assets"
-                ],
-                "executable_files": [
-                  "Contents/MacOS/Mutazione"
-                ],
+                "required_files": ["Contents/Resources/Data/resources.assets"],
+                "executable_files": ["Contents/MacOS/Mutazione"],
                 "env": {
                   "SteamAppId": "1080750",
                   "SteamGameId": "1080750"
@@ -4422,7 +4412,11 @@
       "translation_beta": true,
       "steam_app_id": 1497360,
       "title": "Open Roads",
-      "platforms": { "windows": true, "osx": false, "linux": false },
+      "platforms": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+      },
       "detection_patterns": {
         "unique_files": [
           "OpenRoads.exe",
@@ -4466,7 +4460,10 @@
             "commands": {
               "windows": {
                 "program": "OpenRoads.exe",
-                "env": { "SteamAppId": "1497360", "SteamGameId": "1497360" }
+                "env": {
+                  "SteamAppId": "1497360",
+                  "SteamGameId": "1497360"
+                }
               }
             }
           },
@@ -4474,7 +4471,10 @@
             "commands": {
               "windows": {
                 "program": "OpenRoads.exe",
-                "env": { "SteamAppId": "1497360", "SteamGameId": "1497360" }
+                "env": {
+                  "SteamAppId": "1497360",
+                  "SteamGameId": "1497360"
+                }
               }
             }
           }
@@ -4559,6 +4559,235 @@
           ]
         }
       }
+    },
+    {
+      "scummvm_id": "unavowed",
+      "added_on": "2026-12-16",
+      "tags": ["indie", "detective", "thriller"],
+      "steam_app_id": 336140,
+      "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/unavowed/en/2d13aeca30cc.jpg",
+      "title": "Unavowed",
+      "title_he": "הנסתרים",
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [],
+        "file_patterns": []
+      },
+      "patches": [
+        {
+          "language": "he-x-nikud",
+          "version": "0.1.0",
+          "release_revision": 1,
+          "author": "Kitor",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-unavowed-he-x-nikud-v0.1.0/unavowed-he-x-nikud-0.1.0.zip",
+          "source_type": "github",
+          "checksum": "97e898a29a9d5b46ecd271f5a5e2cf068261a2bbcc91746524e8915d25a0b2be",
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "depot_id": "336141",
+              "manifest_id": "6129550974095151050",
+              "evidence": "patches-workspace/unavowed/he/README.md",
+              "build_id": "24559255"
+            },
+            {
+              "store": "steam",
+              "platform": "osx",
+              "depot_id": "336142",
+              "manifest_id": "3450911913828930184",
+              "evidence": "patches-workspace/unavowed/he/README.md",
+              "build_id": "24559255"
+            }
+          ],
+          "file_size": 5990212,
+          "filename": "unavowed-he-x-nikud-0.1.0.zip",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "description": "תרגום בטא לעברית עם ניקוד. כולל דיאלוגים, אפשרויות בחירה ותפריטים. חלק מהשלטים נשארו באנגלית. המשחק ב־Windows טרם נבדק."
+        },
+        {
+          "language": "he",
+          "version": "0.1.0",
+          "release_revision": 1,
+          "author": "Kitor",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-unavowed-he-v0.1.0/unavowed-he-0.1.0.zip",
+          "source_type": "github",
+          "checksum": "a85620371c2e891045d5d9974ae6fed3c268c93d107f0b2cc4091f409c620dd7",
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "depot_id": "336141",
+              "manifest_id": "6129550974095151050",
+              "evidence": "patches-workspace/unavowed/he/README.md",
+              "build_id": "24559255"
+            },
+            {
+              "store": "steam",
+              "platform": "osx",
+              "depot_id": "336142",
+              "manifest_id": "3450911913828930184",
+              "evidence": "patches-workspace/unavowed/he/README.md",
+              "build_id": "24559255"
+            }
+          ],
+          "file_size": 5990196,
+          "filename": "unavowed-he-0.1.0.zip",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "description": "תרגום בטא לעברית ללא ניקוד. כולל דיאלוגים, אפשרויות בחירה ותפריטים. חלק מהשלטים נשארו באנגלית. המשחק ב־Windows טרם נבדק."
+        }
+      ],
+      "behavior": {
+        "launch": {
+          "original": {
+            "commands": {
+              "windows": {
+                "program": "Unavowed.exe"
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Unavowed.app",
+                "method": "executable",
+                "program": "Contents/MacOS/AGS",
+                "working_directory": "bundle_resources",
+                "required_files": ["Contents/Resources/ac2game.dat"],
+                "executable_files": ["Contents/MacOS/AGS"],
+                "env": {
+                  "SteamAppId": "336140",
+                  "SteamGameId": "336140"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "Unavowed.exe",
+                "args": ["--translation", "Hebrew"]
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Unavowed.app",
+                "method": "executable",
+                "program": "Contents/MacOS/AGS",
+                "working_directory": "bundle_resources",
+                "required_files": ["Contents/Resources/ac2game.dat"],
+                "executable_files": ["Contents/MacOS/AGS"],
+                "env": {
+                  "SteamAppId": "336140",
+                  "SteamGameId": "336140"
+                },
+                "args": ["--translation", "Hebrew"]
+              }
+            }
+          }
+        },
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "required_files": [
+                "Unavowed.exe",
+                "unavowed.ags",
+                "agsteam-unified.dll",
+                "steam_api.dll",
+                "SDL2.dll",
+                "acsetup.cfg",
+                "steam_appid.txt",
+                "speech.vox",
+                "audio.vox"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "steam_appid.txt",
+                  "equals": "336140",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox",
+                "Contents/Info.plist"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Contents/Info.plist",
+                  "algorithm": "sha256",
+                  "values": ["b710c0cd57193d4dbe6089451c4e4ef7a581420b0b5e963080885ee6fcdc4337"]
+                }
+              ]
+            },
+            {
+              "root": "Unavowed.app",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox",
+                "Contents/Info.plist"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Contents/Info.plist",
+                  "algorithm": "sha256",
+                  "values": ["b710c0cd57193d4dbe6089451c4e4ef7a581420b0b5e963080885ee6fcdc4337"]
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox",
+                "Contents/Info.plist"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Contents/Info.plist",
+                  "algorithm": "sha256",
+                  "values": ["b710c0cd57193d4dbe6089451c4e4ef7a581420b0b5e963080885ee6fcdc4337"]
+                }
+              ],
+              "ancestor": 2,
+              "selected_name": "Resources"
+            }
+          ]
+        }
+      },
+      "translation_beta": true
     }
   ],
   "metadata": {

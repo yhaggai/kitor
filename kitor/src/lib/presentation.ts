@@ -26,7 +26,7 @@ const classicTitles: Record<string, string> = {
 };
 
 function coverLanguage(id: string, installed: boolean) {
-  return ["truberbrook", "gemini-rue", "shivah", "broken-sword-reforged"].includes(id) && !installed ? "en" : "he";
+  return ["truberbrook", "gemini-rue", "shivah", "unavowed", "broken-sword-reforged"].includes(id) && !installed ? "en" : "he";
 }
 
 const screenshotsByGame: Record<string, GameSummary["screenshots"]> = { ...galleries, ...captures };
