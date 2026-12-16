@@ -3,8 +3,8 @@
   "release_revision": 1,
   "scummvm_id": "truberbrook",
   "language": "he",
-  "version": "0.1.0-beta.3",
-  "filename": "truberbrook-he-0.1.0-beta.3.zip",
+  "version": "0.1.0-beta.4",
+  "filename": "truberbrook-he-0.1.0-beta.4.zip",
   "platforms": {
     "osx": {
       "files": [
@@ -12,24 +12,24 @@
           "path": "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets",
           "operation": "modify",
           "original_sha256": "ea7fb4a6a8750255e318d81fc029048b7105cbe0bdc882f30c854ced63777f22",
-          "installed_sha256": "5d5e884a97de37185db38ee7583d95fdded3c041ee4f9f3f3dd98a229144f6ba",
+          "installed_sha256": "81a65a82514f0fda74c8cb04f92e2bea36171234610a2aab1bb7d0f2f788807e",
           "source": {
             "kind": "reconstruct",
             "input": "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets",
             "path": "payload/sharedassets0.assets.json",
-            "sha256": "ce8b9713e5e86f3d38e13b10199a83f7a7a9ea7518a558dc9b61e79accbcfd5e"
+            "sha256": "4d923cb4491de19d16bee5dbb74f2db1105b2a2df376c0b4524fcc17b9bd8c5b"
           }
         },
         {
           "path": "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets.resS",
           "operation": "modify",
           "original_sha256": "30366c446063f0842bb02df7b43f670fd6cb0adc309390affe5d60071cc0e21d",
-          "installed_sha256": "7ce2b0bc9dd87c9f873e38aa3f4c495558e86e94ea6e9871f444d26e18b27db8",
+          "installed_sha256": "6556225bc864a5d50ce78f6ff35a7940dee5b053355844dccd2f906da81e5b90",
           "source": {
             "kind": "reconstruct",
             "input": "Truberbrook.app/Contents/Resources/Data/sharedassets0.assets.resS",
             "path": "payload/sharedassets0.assets.resS.json",
-            "sha256": "afc297365e42e0cedc52285bff8bc5efc4fafb6ef917381161be9632a2a4c8d1"
+            "sha256": "b4b4d075b23a0bd1fa633bc0bae0fc523f5ee8b5bf5efc891cb4a2f875578544"
           }
         },
         {
@@ -47,21 +47,21 @@
         {
           "path": "Truberbrook.app/Contents/Resources/Data/Managed/HebrewRuntime.dll",
           "operation": "create",
-          "installed_sha256": "c3218f946afca8c897f61d24768abc4610b1e70410c4c3253b8073d3172101cb",
+          "installed_sha256": "cd8a6e13581cf103dd5fb5aab0bd9912477319ba11d163d7d60369e334f55d60",
           "source": {
             "kind": "copy",
             "path": "payload/Managed/HebrewRuntime.dll",
-            "sha256": "c3218f946afca8c897f61d24768abc4610b1e70410c4c3253b8073d3172101cb"
+            "sha256": "cd8a6e13581cf103dd5fb5aab0bd9912477319ba11d163d7d60369e334f55d60"
           }
         },
         {
           "path": "Truberbrook.app/Contents/Resources/Data/TruberHE.bin",
           "operation": "create",
-          "installed_sha256": "d2921a9bbd06f54d4331034291f6032df911bd7463bbe6ff41d6e305125422d8",
+          "installed_sha256": "2c0fe99bc7f4eeb43170d9795cbb079afcb4c5a327923a374a33ff50a04b3668",
           "source": {
             "kind": "copy",
             "path": "payload/TruberHE.bin",
-            "sha256": "d2921a9bbd06f54d4331034291f6032df911bd7463bbe6ff41d6e305125422d8"
+            "sha256": "2c0fe99bc7f4eeb43170d9795cbb079afcb4c5a327923a374a33ff50a04b3668"
           }
         },
         {

@@ -1,8 +1,8 @@
 # Trüberbrook Hebrew beta for macOS
 
-Steam app 757300, depot 757302, manifest 7269893903435333418, build 20285260, Intel Unity player 2017.4. Tested locally on Apple silicon with Rosetta. Use Options → Subtitle Language → Hebrew and apply. Audio stays in the selected spoken language. Select English to switch back. Hebrew artwork is included in beta 3.
+Steam app 757300, depot 757302, manifest 7269893903435333418, build 20285260, Intel Unity player 2017.4. Tested locally on Apple silicon with Rosetta. Use Options → Subtitle Language → Hebrew and apply. Audio stays in the selected spoken language. Select English to switch back. Beta 4 includes separate Hebrew subtitle options with and without niqqud. Translated artwork is shared between both options.
 
-The personal preview in `dist/TruberHE-Scenes.app` is an APFS clone for this Mac with separate preferences and a separate save location. The test harness is absent. Keep the preview private. Launch its executable with `-show-screen-selector 0` to bypass the launcher if needed. Steam initialization failed during isolated testing, so Steam features are unverified. The original Steam directory was read only. Remove the separate app to discard the preview. It is not an installer.
+The personal preview in `dist/TruberHE-Niqqud.app` is an APFS clone for this Mac with separate preferences and a separate save location. The test harness is absent. Keep the preview private. Launch its executable with `-show-screen-selector 0` to bypass the launcher if needed. Steam initialization failed during isolated testing, so Steam features are unverified. The original Steam directory was read only. Remove the separate app to discard the preview. It is not an installer.
 
 ## Build and edit
 
