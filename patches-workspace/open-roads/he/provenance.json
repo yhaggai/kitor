@@ -1,0 +1,20 @@
+{
+  "game": "Open Roads",
+  "language": "he",
+  "status": "packaged_unverified",
+  "release_ready": false,
+  "version": "0.1.0-beta.1",
+  "source": "Kitor original Hebrew dialogue, PR #167",
+  "steam": {
+    "app_id": 1497360,
+    "build": "20230794",
+    "depot": "1497361",
+    "manifest": "1282042189242100293",
+    "platform": "windows"
+  },
+  "contributions": "translation-catalog.csv",
+  "font": "../../sq6/he/fonts/NotoSansHebrew.ttf",
+  "delta_tool": "../../pajama/he/payload/xdelta3.exe",
+  "delta_tool_source": "https://github.com/jmacd/xdelta/tree/v3.0.11",
+  "validation": "DIALOGUE.md"
+}
