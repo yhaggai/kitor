@@ -12,7 +12,7 @@ import {
 import { resolve } from "node:path";
 import { artwork } from "./artwork.ts";
 
-const destination = resolve("dist/TruberHE-Scenes.app");
+const destination = resolve("dist/TruberHE-Niqqud.app");
 mkdirSync("dist", { recursive: true });
 if (existsSync(destination))
   throw Error("Existing preview retained. Move it aside before rebuilding.");

@@ -103,8 +103,8 @@
       "patches": [
         {
           "language": "he",
-          "version": "0.1.0-beta.3-download1",
-          "release_revision": 2,
+          "version": "0.1.0-beta.4-download2",
+          "release_revision": 3,
           "author": "Kitor",
           "supported_builds": [
             {
@@ -117,12 +117,12 @@
             }
           ],
           "post_install_script": null,
-          "description": "תרגום עברי מנוקד לגרסת Steam ל־macOS. יש לבחור בעברית בתפריט שפת הכתוביות. כולל דיאלוגים, תפריטים, מסמכים ושלטים.",
+          "description": "תרגום עברי לגרסת Steam ל־macOS. בתפריט הכתוביות אפשר לבחור עברית עם ניקוד או בלי ניקוד. כולל דיאלוגים, תפריטים, מסמכים ושלטים.",
           "source_type": "github",
-          "filename": "truberbrook-he-0.1.0-beta.3-download1.zip",
-          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-truberbrook-he-v0.1.0-beta.3-download1/truberbrook-he-0.1.0-beta.3-download1.zip",
-          "checksum": "f4bab62a5366de4feba2d28492b8beeb15afe74db5380a2e475728615485c071",
-          "file_size": 24373202,
+          "filename": "truberbrook-he-0.1.0-beta.4-download2.zip",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-truberbrook-he-v0.1.0-beta.4-download2/truberbrook-he-0.1.0-beta.4-download2.zip",
+          "checksum": "78cde36583bfbccc69723b70aa7945ea436ce5dba96544ff06303f0f1b35f722",
+          "file_size": 24736323,
           "install_manifest": "patch.json"
         }
       ],
@@ -1335,9 +1335,7 @@
                   "kind": "digest",
                   "path": "Contents/Info.plist",
                   "algorithm": "sha256",
-                  "values": [
-                    "084c1369f6f8c7155031bf69aae1b71edf8294d0de64535681824d020121f34c"
-                  ]
+                  "values": ["084c1369f6f8c7155031bf69aae1b71edf8294d0de64535681824d020121f34c"]
                 }
               ]
             },
@@ -1355,9 +1353,7 @@
                   "kind": "digest",
                   "path": "Contents/Info.plist",
                   "algorithm": "sha256",
-                  "values": [
-                    "084c1369f6f8c7155031bf69aae1b71edf8294d0de64535681824d020121f34c"
-                  ]
+                  "values": ["084c1369f6f8c7155031bf69aae1b71edf8294d0de64535681824d020121f34c"]
                 }
               ]
             }

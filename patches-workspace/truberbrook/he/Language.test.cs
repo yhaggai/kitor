@@ -44,7 +44,7 @@ public static class LanguageTest {
   Dump(m,"before");
   yield return new WaitForSecondsRealtime(1);
   var d=m.textLanguageDroppdown;
-  if(d.options.Count!=13||d.options[12].text!="Hebrew"){Debug.LogError("[TEST] picker mismatch");yield break;}
+  if(d.options.Count!=14||d.options[12].text!="Hebrew (with niqqud)"||d.options[13].text!="Hebrew (without niqqud)"){Debug.LogError("[TEST] picker mismatch");yield break;}
   d.value=12;
   m.SetLanguageOptions();
   yield return new WaitForSecondsRealtime(1);
