@@ -271,5 +271,11 @@
     "descriptionEn": "In 1967, American physicist Hans Tannhauser wins a holiday in the German village of Trüberbrook in a lottery he can’t remember entering. When someone steals his research notes from his room at the inn, Hans and an anthropologist named Gretchen set out to find the thief.",
     "sourceUrl": "https://store.steampowered.com/app/757300/",
     "communityTranslation": false
+  },
+  "broken-sword-reforged": {
+    "description": "פיצוץ בבית קפה בפריז מוביל את התייר האמריקאי ג׳ורג׳ סטובארט ואת צלמת העיתונות ניקו בעקבות סודם של אבירי המקדש. הגרסה המחודשת מבוססת על התרגום של הרפתקה בעברית למשחק המקורי.",
+    "metadataSource": "patches-metadata/024_broken_sword_the_shadow_of_the_templars.json",
+    "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/893408704596560/",
+    "communityTranslation": true
   }
 }
