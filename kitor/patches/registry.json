@@ -1300,6 +1300,106 @@
       }
     },
     {
+      "scummvm_id": "broken-sword-reforged",
+      "added_on": "2026-12-16",
+      "steam_app_id": 2544110,
+      "title": "Broken Sword - Shadow of the Templars: Reforged",
+      "title_he": "חרב שבורה: צל אבירי המקדש — Reforged",
+      "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/en/7ccf2deeacee.jpg",
+      "platforms": {
+        "windows": false,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [],
+        "file_patterns": []
+      },
+      "purchase_guide": null,
+      "patches": [],
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": "BS1R.app",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/BS1R",
+                "Contents/Resources/common.vt7a",
+                "Contents/Resources/text.vt7a",
+                "Contents/Resources/graphics_2x.vt7a"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Contents/Info.plist",
+                  "algorithm": "sha256",
+                  "values": [
+                    "084c1369f6f8c7155031bf69aae1b71edf8294d0de64535681824d020121f34c"
+                  ]
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/BS1R",
+                "Contents/Resources/common.vt7a",
+                "Contents/Resources/text.vt7a",
+                "Contents/Resources/graphics_2x.vt7a"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Contents/Info.plist",
+                  "algorithm": "sha256",
+                  "values": [
+                    "084c1369f6f8c7155031bf69aae1b71edf8294d0de64535681824d020121f34c"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "osx": {
+                "program": "Contents/MacOS/BS1R",
+                "required_files": [
+                  "Contents/Resources/common.vt7a",
+                  "Contents/Resources/text.vt7a",
+                  "Contents/Resources/graphics_2x.vt7a"
+                ],
+                "env": {
+                  "SteamAppId": "2544110",
+                  "SteamGameId": "2544110"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "osx": {
+                "program": "Contents/MacOS/BS1R",
+                "required_files": [
+                  "Contents/Resources/common.vt7a",
+                  "Contents/Resources/text.vt7a",
+                  "Contents/Resources/graphics_2x.vt7a"
+                ],
+                "env": {
+                  "SteamAppId": "2544110",
+                  "SteamGameId": "2544110"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "scummvm_id": "sq6",
       "added_on": "2026-11-01",
       "tags": ["classic"],
