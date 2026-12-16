@@ -1005,15 +1005,9 @@
                             ]
                           },
                           "scummvm_detection_file": {
-                            "anyOf": [
-                              {
-                                "type": "string",
-                                "minLength": 1
-                              },
-                              {
-                                "type": "null"
-                              }
-                            ]
+                            "type": "string",
+                            "minLength": 1,
+                            "pattern": "^(?!\\.{1,2}$)[^/\\\\:]+$"
                           }
                         },
                         "additionalProperties": false
@@ -1206,15 +1200,9 @@
                                 ]
                               },
                               "scummvm_detection_file": {
-                                "anyOf": [
-                                  {
-                                    "type": "string",
-                                    "minLength": 1
-                                  },
-                                  {
-                                    "type": "null"
-                                  }
-                                ]
+                                "type": "string",
+                                "minLength": 1,
+                                "pattern": "^(?!\\.{1,2}$)[^/\\\\:]+$"
                               }
                             },
                             "additionalProperties": false
@@ -1410,15 +1398,9 @@
                             ]
                           },
                           "scummvm_detection_file": {
-                            "anyOf": [
-                              {
-                                "type": "string",
-                                "minLength": 1
-                              },
-                              {
-                                "type": "null"
-                              }
-                            ]
+                            "type": "string",
+                            "minLength": 1,
+                            "pattern": "^(?!\\.{1,2}$)[^/\\\\:]+$"
                           }
                         },
                         "additionalProperties": false

@@ -23,7 +23,10 @@ export default function RelatedGames({
   );
   const current = catalog.find((game) => game.id === currentId);
   const suggestions = current
-    ? relatedGames(current, catalog.filter((game) => game.supportsCurrentPlatform !== false))
+    ? relatedGames(
+        current,
+        catalog.filter((game) => game.supportsCurrentPlatform !== false)
+      )
     : [];
   if (!suggestions.length) return null;
   return (
