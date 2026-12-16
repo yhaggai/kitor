@@ -4556,17 +4556,17 @@
             }
           ],
           "language": "he",
-          "version": "1.0.0-steam-kitor2",
+          "version": "1.0.0-steam-kitor3",
           "author": "הרפתקאה בעברית (AdventureBrew)",
-          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-shivah-he-v1.0.0-steam-kitor2/shivah-he-1.0.0-steam-kitor2.zip",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-shivah-he-v1.0.0-steam-kitor3/shivah-he-1.0.0-steam-kitor3.zip",
           "source_type": "github",
-          "checksum": "232f8779da90e49facc9b33b7fbfb6ccc7df39b211c7feca31d65dde46ea44c5",
-          "file_size": 711929,
+          "checksum": "1015098db52ff6adb6185d2945a89e59c834ef2ebcfb9e70d1675f77330302a4",
+          "file_size": 2260460,
           "description": "מאז שנעו הלוחות הטקטוניים ונתגלתה היכולת והתשוקה לקווסטים עבריים, זרמו מים רבים בירדן, אך קווסט אחד יחיד ומיוחד שאין דומה לו בכל העולם שכב לו כדומן על פני השדה זועק לתרגום ואין מושיע. עד לעצם היום הזה, היום בו תחינתו נשמעה וישועתו באה. המשחק המדובר הוא \"השבעה\".\nלמי שלא מכיר אפרט מעט. \"השבעה\" הוא הקווסט היחיד בהיסטוריה שעלילתו כולה סובבת סביב יהדות ויהודים, ופותח בשנת 2006 בידי דייב גילברט, יהודי בעל לב חם מארה\"ב. המשחק עוסק בשאלות הרות גורל כמו שכר ועונש, צדיק ורע לו, מסורת מול קידמה ועוד ועוד. המשחק מלא ברפרנסים יהודיים, בדיחות על יהודים וגויים, פלפולים תורניים, ואפילו קללות באידיש.\nגופתו של ג'ק לאודר בן הקהילה היהודית במנהטן נמצאה מוטלת ברחובות העיר. החשד נופל על רבו לשעבר הרב ראסל סטון. המניע: סכום כסף לא מבוטל שהוריש לו ג'ק בצוואתו. הרב ראסל שגם ככה בית הכנסת שלו אינו סובל מעודף מתפללים, יוצא למסע לטיהור שמו ומציאת הרוצח האמיתי.\nעל התרגום הנפלא עבדו אנשים יקרים שהשקיעו מזמנם וממרצם, ביניהם ניב באר שהוכיח שוב את יכולותיו וכישוריו הבלתי נדלים, כמו גם גל שמש וצביקה הרמתי.",
-          "filename": "shivah-he-1.0.0-steam-kitor2.zip",
+          "filename": "shivah-he-1.0.0-steam-kitor3.zip",
           "install_manifest": "patch.json",
           "post_install_script": null,
-          "release_revision": 1
+          "release_revision": 2
         }
       ],
       "behavior": {
