@@ -371,7 +371,10 @@ export default function TranslationEditor({
     const inputWords = Array.from(requestText.matchAll(hebrewWord), ([token]) => token);
     const responseWords = nakdan.words.flatMap(({ word, options }) => {
       const tokens = Array.from(word.matchAll(hebrewWord), ([token]) => removeHebrewMarks(token));
-      return tokens.map((token) => ({ token, options: tokens.length === 1 ? (options ?? []) : [] }));
+      return tokens.map((token) => ({
+        token,
+        options: tokens.length === 1 ? (options ?? []) : [],
+      }));
     });
     if (
       responseWords.length !== inputWords.length ||
