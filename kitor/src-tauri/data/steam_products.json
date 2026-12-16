@@ -1,5 +1,48 @@
 [
   {
+    "app_id": 1497360,
+    "depot_id": 1497361,
+    "platform": "windows",
+    "title": "Open Roads",
+    "importer": "layout",
+    "cache_key": "1497360-1497361-20230794",
+    "games": [{ "id": "open-roads", "title": "Open Roads", "folder": "", "files": [] }],
+    "required_files": [
+      "OpenRoads.exe",
+      "UnityPlayer.dll",
+      "OpenRoads_Data/app.info",
+      "OpenRoads_Data/resources.assets",
+      "OpenRoads_Data/Managed/Unity.TextMeshPro.dll",
+      "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll"
+    ],
+    "copy_depot": true
+  },
+  {
+    "app_id": 317320,
+    "depot_id": 317321,
+    "platform": "windows",
+    "title": "Nelly Cootalot: The Fowl Fleet",
+    "importer": "layout",
+    "cache_key": "317320-317321-20382796",
+    "games": [
+      {
+        "id": "nelly-cootalot",
+        "title": "Nelly Cootalot: The Fowl Fleet",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Nelly.exe",
+      "UnityPlayer.dll",
+      "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+      "Nelly_Data/app.info",
+      "Nelly_Data/data.unity3d",
+      "Nelly_Data/Managed/Assembly-CSharp.dll"
+    ],
+    "copy_depot": true
+  },
+  {
     "app_id": 6310,
     "depot_id": 6311,
     "title": "The Longest Journey",
@@ -1755,5 +1798,121 @@
       "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle"
     ],
     "copy_paths": ["Summer"]
+  },
+  {
+    "app_id": 252370,
+    "depot_id": 252371,
+    "platform": "windows",
+    "title": "The Shivah",
+    "importer": "layout",
+    "cache_key": "252370-252371",
+    "games": [
+      {
+        "id": "shivah",
+        "title": "The Shivah",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Shivah.exe",
+      "agsteam-unified.dll",
+      "steam_api.dll",
+      "SDL2.dll",
+      "acsetup.cfg",
+      "steam_appid.txt",
+      "speech.vox",
+      "audio.vox"
+    ],
+    "copy_depot": true
+  },
+  {
+    "app_id": 252370,
+    "depot_id": 252372,
+    "title": "The Shivah",
+    "importer": "layout",
+    "cache_key": "252370-252372",
+    "games": [
+      {
+        "id": "shivah",
+        "title": "The Shivah",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Shivah.app/Contents/MacOS/AGS",
+      "Shivah.app/Contents/Resources/ac2game.dat",
+      "Shivah.app/Contents/Resources/libagsteam-unified.dylib",
+      "Shivah.app/Contents/Resources/libsteam_api.dylib",
+      "Shivah.app/Contents/Resources/acsetup.cfg",
+      "Shivah.app/Contents/Resources/steam_appid.txt",
+      "Shivah.app/Contents/Resources/speech.vox",
+      "Shivah.app/Contents/Resources/audio.vox"
+    ],
+    "executable_paths": [
+      "Shivah.app/Contents/MacOS/AGS"
+    ],
+    "copy_paths": [
+      "Shivah.app"
+    ]
+  },
+  {
+    "app_id": 80310,
+    "depot_id": 80311,
+    "platform": "windows",
+    "title": "Gemini Rue",
+    "importer": "layout",
+    "cache_key": "80310-80311",
+    "games": [
+      {
+        "id": "gemini-rue",
+        "title": "Gemini Rue",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Gemini Rue.exe",
+      "agsteam-unified.dll",
+      "steam_api.dll",
+      "SDL2.dll",
+      "acsetup.cfg",
+      "steam_appid.txt",
+      "speech.vox",
+      "audio.vox"
+    ],
+    "copy_depot": true
+  },
+  {
+    "app_id": 80310,
+    "depot_id": 80312,
+    "title": "Gemini Rue",
+    "importer": "layout",
+    "cache_key": "80310-80312",
+    "games": [
+      {
+        "id": "gemini-rue",
+        "title": "Gemini Rue",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "GeminiRue.app/Contents/MacOS/AGS",
+      "GeminiRue.app/Contents/Resources/ac2game.dat",
+      "GeminiRue.app/Contents/Resources/libagsteam-unified.dylib",
+      "GeminiRue.app/Contents/Resources/libsteam_api.dylib",
+      "GeminiRue.app/Contents/Resources/acsetup.cfg",
+      "GeminiRue.app/Contents/Resources/steam_appid.txt",
+      "GeminiRue.app/Contents/Resources/speech.vox",
+      "GeminiRue.app/Contents/Resources/audio.vox"
+    ],
+    "executable_paths": [
+      "GeminiRue.app/Contents/MacOS/AGS"
+    ],
+    "copy_paths": [
+      "GeminiRue.app"
+    ]
   }
 ]

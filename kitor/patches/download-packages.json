@@ -1,4 +1,9 @@
 {
+  "open-roads": {
+    "windows": {
+      "default": "patches-workspace/open-roads/he/patch.windows.candidate.json"
+    }
+  },
   "moomin-midsummer-madness": {
     "windows": {
       "default": "patches-workspace/moomin-midsummer-madness/he/patch.windows.candidate.json"
@@ -59,6 +64,11 @@
   "monkey2-se-native": {
     "windows": {
       "default": "patches-workspace/monkey2-se-native/he/patch.windows.candidate.json"
+    }
+  },
+  "nelly-cootalot": {
+    "windows": {
+      "default": "patches-workspace/nelly-cootalot/he/patch.windows.candidate.json"
     }
   },
   "silver-pines": {

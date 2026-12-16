@@ -88,6 +88,43 @@ async fn live_moomin_scoped_download_and_import_on_worker() {
 }
 
 #[test]
+fn nelly_cootalot_windows_depot_and_detection_agree() {
+    use crate::services::game_service::{detect_game_for_id, detect_game_in_folder};
+
+    let id = "nelly-cootalot";
+    let product = products().into_iter().find(|p| p.app_id == 317320).unwrap();
+    assert_eq!(product.depot_id, 317321);
+    assert_eq!(product.platform.as_deref(), Some("windows"));
+    assert_eq!(product.games[0].id, id);
+    assert!(matches!(product.importer, Importer::Layout));
+    assert!(product.copy_depot);
+    assert_eq!(capabilities(317320, id).supported, cfg!(target_os = "windows"));
+
+    let temp = tempfile::tempdir().unwrap();
+    let root = temp.path().canonicalize().unwrap().join("Nelly Cootalot");
+    for file in &product.required_files {
+        let path = root.join(file.to_ascii_lowercase());
+        std::fs::create_dir_all(path.parent().unwrap()).unwrap();
+        std::fs::write(path, b"fixture").unwrap();
+    }
+    let data = root.join("nelly_data");
+    let info = data.join("app.info");
+    std::fs::write(&info, b"Application Systems Heidelberg\nOther Game").unwrap();
+    assert!(detect_game_for_id(&root, id).unwrap().is_none());
+
+    std::fs::write(info, b"Application Systems Heidelberg\r\nNelly\r\n").unwrap();
+    let found = detect_game_in_folder(&root).unwrap().unwrap();
+    assert_eq!(found.scummvm_id, id);
+    assert_eq!(Path::new(&found.install_path), root);
+    let manual = detect_game_for_id(&data, id).unwrap().unwrap();
+    assert_eq!(Path::new(&manual.install_path), root);
+
+    std::fs::remove_file(data.join("data.unity3d")).unwrap();
+    assert!(detect_game_for_id(&data, id).unwrap().is_none());
+    assert!(detect_game_for_id(&root, id).unwrap().is_none());
+}
+
+#[test]
 fn moomin_steam_product_matches_verified_windows_layout() {
     let product = products()
         .into_iter()

@@ -1,6 +1,269 @@
 {
   "games": [
     {
+      "scummvm_id": "nelly-cootalot",
+      "added_on": "2026-12-16",
+      "title": "Nelly Cootalot: The Fowl Fleet",
+      "title_he": "נלי קוטלוט: צי העופות",
+      "steam_app_id": 317320,
+      "translation_beta": true,
+      "tags": [
+        "indie",
+        "story"
+      ],
+      "cover_url": "https://assets.kitor.click/covers/nelly-cootalot/en/22f979df59e8.jpg",
+      "platforms": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [
+          "Nelly.exe",
+          "Nelly_Data/app.info",
+          "Nelly_Data/data.unity3d",
+          "Nelly_Data/Managed/Assembly-CSharp.dll"
+        ],
+        "file_patterns": []
+      },
+      "discover_without_patch": true,
+      "purchase_guide": "התרגום מיועד לגרסת Steam ל־Windows. יש לבחור באנגלית בתפריט השפה כדי להציג את התרגום לעברית.",
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0-beta.1-download1",
+          "release_revision": 2,
+          "author": "Kitor",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-nelly-cootalot-he-v0.1.0-beta.1-download1/nelly-cootalot-he-0.1.0-beta.1-download1.zip",
+          "source_type": "github",
+          "checksum": "0841adc2bf1ff912abda6cce85deb14c85b585f2977e6791bb2ce4f140495a26",
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": "20382796",
+              "depot_id": "317321",
+              "manifest_id": "1103360707372141201",
+              "evidence": "patches-workspace/nelly-cootalot/he/provenance.json"
+            }
+          ],
+          "file_size": 11837372,
+          "filename": "nelly-cootalot-he-0.1.0-beta.1-download1.zip",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "description": "תרגום עברי מנוקד לגרסת Steam ל־Windows, מהדורה 20382796. יש לבחור באנגלית בתפריט השפה. כולל דיאלוגים, תפריטים, רמזים וכתוביות לפרשנות היוצרים."
+        }
+      ],
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": "",
+              "required_files": [
+                "Nelly.exe",
+                "Nelly_Data/app.info",
+                "Nelly_Data/data.unity3d",
+                "Nelly_Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Nelly_Data/app.info",
+                  "equals": "Application Systems Heidelberg\nNelly",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": "",
+              "selected_name": "Nelly_Data",
+              "ancestor": 1,
+              "required_files": [
+                "Nelly.exe",
+                "Nelly_Data/app.info",
+                "Nelly_Data/data.unity3d",
+                "Nelly_Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Nelly_Data/app.info",
+                  "equals": "Application Systems Heidelberg\nNelly",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "validate_on_import": true,
+            "commands": {
+              "windows": {
+                "program": "Nelly.exe",
+                "required_files": [
+                  "Nelly_Data/app.info"
+                ],
+                "env": {
+                  "SteamAppId": "317320",
+                  "SteamGameId": "317320"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "Nelly.exe",
+                "env": {
+                  "SteamAppId": "317320",
+                  "SteamGameId": "317320"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "scummvm_id": "mutazione",
+      "added_on": "2026-12-16",
+      "title": "Mutazione",
+      "title_he": "מוטציונה",
+      "steam_app_id": 1080750,
+      "translation_beta": true,
+      "tags": ["indie"],
+      "cover_url": "https://assets.kitor.click/covers/mutazione/en/580c62b3ffe9.jpg",
+      "platforms": {
+        "windows": false,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [
+          "Mutazione.app/Contents/MacOS/Mutazione"
+        ],
+        "file_patterns": []
+      },
+      "purchase_guide": null,
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0-beta.1",
+          "release_revision": 1,
+          "author": "Kitor",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-mutazione-he-v0.1.0-beta.1/mutazione-he-0.1.0-beta.1-osx.zip",
+          "source_type": "github",
+          "checksum": "77cc40d0d3ac8e3c053b9cc667c65d93c7de6c94a0142bc3cf315cc375d63999",
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "12954907",
+              "depot_id": "1080752",
+              "manifest_id": "7535731443844476707",
+              "evidence": "patches-workspace/mutazione/he/provenance.json"
+            }
+          ],
+          "file_size": 2172090,
+          "filename": "mutazione-he-0.1.0-beta.1-osx.zip",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "description": "תרגום בטא לגרסת Steam של Mutazione ב־macOS בלבד. בהגדרות השפה אפשר לבחור עברית עם ניקוד או בלי ניקוד ולהחיל את השינויים."
+        }
+      ],
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "required_files": [
+                "Mutazione.app/Contents/MacOS/Mutazione",
+                "Mutazione.app/Contents/Resources/Data/app.info",
+                "Mutazione.app/Contents/Resources/Data/resources.assets",
+                "Mutazione.app/Contents/Resources/Data/resources.assets.resS",
+                "Mutazione.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Mutazione.app/Contents/Resources/Data/app.info",
+                  "equals": "Die Gute Fabrik\nMutazione",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Mutazione.app/Contents/MacOS/Mutazione",
+                "Mutazione.app/Contents/Resources/Data/app.info",
+                "Mutazione.app/Contents/Resources/Data/resources.assets",
+                "Mutazione.app/Contents/Resources/Data/resources.assets.resS",
+                "Mutazione.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Mutazione.app/Contents/Resources/Data/app.info",
+                  "equals": "Die Gute Fabrik\nMutazione",
+                  "normalization": "trim_crlf"
+                }
+              ],
+              "selected_name": "Mutazione.app",
+              "ancestor": 1
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Mutazione.app",
+                "method": "executable",
+                "program": "Contents/MacOS/Mutazione",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/Data/resources.assets"
+                ],
+                "executable_files": [
+                  "Contents/MacOS/Mutazione"
+                ],
+                "env": {
+                  "SteamAppId": "1080750",
+                  "SteamGameId": "1080750"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Mutazione.app",
+                "method": "executable",
+                "program": "Contents/MacOS/Mutazione",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/Data/resources.assets"
+                ],
+                "executable_files": [
+                  "Contents/MacOS/Mutazione"
+                ],
+                "env": {
+                  "SteamAppId": "1080750",
+                  "SteamGameId": "1080750"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "scummvm_id": "undertale",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1456487183?price=undefined%2031.00",
@@ -4321,6 +4584,550 @@
               }
             }
           }
+        }
+      }
+    },
+    {
+      "scummvm_id": "shivah",
+      "added_on": "2026-12-15",
+      "tags": [
+        "indie",
+        "detective",
+        "thriller"
+      ],
+      "steam_app_id": 252370,
+      "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-shivah/en/136f2c23180e.jpg",
+      "title": "The Shivah",
+      "title_he": "השבעה",
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [],
+        "file_patterns": []
+      },
+      "patches": [
+        {
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "depot_id": "252371",
+              "manifest_id": "5476786838798098765",
+              "evidence": "patches-workspace/shivah/he/README.md"
+            },
+            {
+              "store": "steam",
+              "platform": "osx",
+              "depot_id": "252372",
+              "manifest_id": "769425048344350808",
+              "evidence": "patches-workspace/shivah/he/README.md"
+            }
+          ],
+          "language": "he",
+          "version": "1.0.0-steam-kitor3",
+          "author": "הרפתקאה בעברית (AdventureBrew)",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-shivah-he-v1.0.0-steam-kitor3/shivah-he-1.0.0-steam-kitor3.zip",
+          "source_type": "github",
+          "checksum": "1015098db52ff6adb6185d2945a89e59c834ef2ebcfb9e70d1675f77330302a4",
+          "file_size": 2260460,
+          "description": "מאז שנעו הלוחות הטקטוניים ונתגלתה היכולת והתשוקה לקווסטים עבריים, זרמו מים רבים בירדן, אך קווסט אחד יחיד ומיוחד שאין דומה לו בכל העולם שכב לו כדומן על פני השדה זועק לתרגום ואין מושיע. עד לעצם היום הזה, היום בו תחינתו נשמעה וישועתו באה. המשחק המדובר הוא \"השבעה\".\nלמי שלא מכיר אפרט מעט. \"השבעה\" הוא הקווסט היחיד בהיסטוריה שעלילתו כולה סובבת סביב יהדות ויהודים, ופותח בשנת 2006 בידי דייב גילברט, יהודי בעל לב חם מארה\"ב. המשחק עוסק בשאלות הרות גורל כמו שכר ועונש, צדיק ורע לו, מסורת מול קידמה ועוד ועוד. המשחק מלא ברפרנסים יהודיים, בדיחות על יהודים וגויים, פלפולים תורניים, ואפילו קללות באידיש.\nגופתו של ג'ק לאודר בן הקהילה היהודית במנהטן נמצאה מוטלת ברחובות העיר. החשד נופל על רבו לשעבר הרב ראסל סטון. המניע: סכום כסף לא מבוטל שהוריש לו ג'ק בצוואתו. הרב ראסל שגם ככה בית הכנסת שלו אינו סובל מעודף מתפללים, יוצא למסע לטיהור שמו ומציאת הרוצח האמיתי.\nעל התרגום הנפלא עבדו אנשים יקרים שהשקיעו מזמנם וממרצם, ביניהם ניב באר שהוכיח שוב את יכולותיו וכישוריו הבלתי נדלים, כמו גם גל שמש וצביקה הרמתי.",
+          "filename": "shivah-he-1.0.0-steam-kitor3.zip",
+          "install_manifest": "patch.json",
+          "post_install_script": null,
+          "release_revision": 2
+        }
+      ],
+      "behavior": {
+        "launch": {
+          "original": {
+            "commands": {
+              "windows": {
+                "program": "Shivah.exe"
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Shivah.app",
+                "method": "executable",
+                "program": "Contents/MacOS/AGS",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/ac2game.dat"
+                ],
+                "executable_files": [
+                  "Contents/MacOS/AGS"
+                ],
+                "env": {
+                  "SteamAppId": "252370",
+                  "SteamGameId": "252370"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "Shivah.exe"
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Shivah.app",
+                "method": "executable",
+                "program": "Contents/MacOS/AGS",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/ac2game.dat"
+                ],
+                "executable_files": [
+                  "Contents/MacOS/AGS"
+                ],
+                "env": {
+                  "SteamAppId": "252370",
+                  "SteamGameId": "252370"
+                }
+              }
+            }
+          }
+        },
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "required_files": [
+                "Shivah.exe",
+                "agsteam-unified.dll",
+                "steam_api.dll",
+                "SDL2.dll",
+                "acsetup.cfg",
+                "steam_appid.txt",
+                "speech.vox",
+                "audio.vox"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "steam_appid.txt",
+                  "equals": "252370",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "252370",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": "Shivah.app",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "252370",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "252370",
+                  "normalization": "trim_crlf"
+                }
+              ],
+              "ancestor": 2,
+              "selected_name": "Resources"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scummvm_id": "gemini-rue",
+      "added_on": "2026-12-15",
+      "tags": [
+        "indie",
+        "thriller"
+      ],
+      "steam_app_id": 80310,
+      "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/en/92c7d3eaec51.jpg",
+      "title": "Gemini Rue",
+      "title_he": "קללת תאומים",
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [],
+        "file_patterns": []
+      },
+      "patches": [
+        {
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "depot_id": "80311",
+              "manifest_id": "2985250754056623958",
+              "evidence": "patches-workspace/gemini-rue/he/README.md"
+            },
+            {
+              "store": "steam",
+              "platform": "osx",
+              "depot_id": "80312",
+              "manifest_id": "3640305839594094641",
+              "evidence": "patches-workspace/gemini-rue/he/README.md"
+            }
+          ],
+          "language": "he",
+          "version": "1.0.0-steam-kitor1",
+          "author": "Hebrew Adventure",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-gemini-rue-he-v1.0.0-steam-kitor1/gemini-rue-he-1.0.0-steam-kitor1.zip",
+          "source_type": "github",
+          "checksum": "c2e587233df8b743fffda4c6c58165b618b98f71c106f1df316c770c087ff6bc",
+          "file_size": 920237,
+          "description": "אני שמח להכריז על עוד קווסט מפורסם ואהוב שעשה את הבלתי יאומן, ומרגע זה ואילך זמין להורדה בתרגום עברי מלא - הלא הוא המשחק Gemini Rue, או בשמו העברי קללת תאומים.\nעזריאל אודין, מתנקש לשעבר, נקלע לכוכב הלכת שטוף הגשם ברקוס בחיפוש אחר אדם מסתורי. במקביל, בקצה אחר של הגלקסיה, אדם בשם דלתא-שש מתעורר במוסד סגור ללא כל זיכרון, ונאלץ להימלט בטרם יאבד סופית את זהותו ואת חייו. איכשהו דרכיהם של השניים מצטלבות וביחד הם משנסים מותניים ומנסים לשנות את גורלה של הגלקסיה כולה.\nהמשחק פותח במנוע AGS מה שבעצם מפגיש אותנו עם המערכת המשוכללת שבנה גל שמש שמאפשרת תרגום של משחקי המנוע הנ\"ל בקלי קלות. אני רוצה להודות לו על ההשקעה, היצירתיות והתמיכה הרבה שבלעדיהם התרגום הזה כמו רבים אחרים, לא היה רואה אור.",
+          "filename": "gemini-rue-he-1.0.0-steam-kitor1.zip",
+          "install_manifest": "patch.json",
+          "post_install_script": null,
+          "release_revision": 1
+        }
+      ],
+      "behavior": {
+        "launch": {
+          "original": {
+            "commands": {
+              "windows": {
+                "program": "Gemini Rue.exe"
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "GeminiRue.app",
+                "method": "executable",
+                "program": "Contents/MacOS/AGS",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/ac2game.dat"
+                ],
+                "executable_files": [
+                  "Contents/MacOS/AGS"
+                ],
+                "env": {
+                  "SteamAppId": "80310",
+                  "SteamGameId": "80310"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "Gemini Rue.exe"
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "GeminiRue.app",
+                "method": "executable",
+                "program": "Contents/MacOS/AGS",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/ac2game.dat"
+                ],
+                "executable_files": [
+                  "Contents/MacOS/AGS"
+                ],
+                "env": {
+                  "SteamAppId": "80310",
+                  "SteamGameId": "80310"
+                }
+              }
+            }
+          }
+        },
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "required_files": [
+                "Gemini Rue.exe",
+                "agsteam-unified.dll",
+                "steam_api.dll",
+                "SDL2.dll",
+                "acsetup.cfg",
+                "steam_appid.txt",
+                "speech.vox",
+                "audio.vox"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "steam_appid.txt",
+                  "equals": "80310",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "80310",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": "GeminiRue.app",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "80310",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "80310",
+                  "normalization": "trim_crlf"
+                }
+              ],
+              "ancestor": 2,
+              "selected_name": "Resources"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scummvm_id": "open-roads",
+      "added_on": "2026-12-16",
+      "tags": ["indie", "story"],
+      "translation_beta": true,
+      "steam_app_id": 1497360,
+      "title": "Open Roads",
+      "platforms": { "windows": true, "osx": false, "linux": false },
+      "detection_patterns": {
+        "unique_files": [
+          "OpenRoads.exe",
+          "UnityPlayer.dll",
+          "OpenRoads_Data/app.info",
+          "OpenRoads_Data/resources.assets",
+          "OpenRoads_Data/Managed/Unity.TextMeshPro.dll"
+        ],
+        "file_patterns": []
+      },
+      "discover_without_patch": true,
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0-beta.1-download1",
+          "release_revision": 1,
+          "author": "Kitor",
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": "20230794",
+              "depot_id": "1497361",
+              "manifest_id": "1282042189242100293",
+              "evidence": "patches-workspace/open-roads/he/provenance.json"
+            }
+          ],
+          "post_install_script": null,
+          "description": "תרגום עברי מנוקד לדיאלוגים, לאפשרויות התגובה ולתפריט הראשי בגרסת Steam ל־Windows, מהדורה 20230794. יש לבחור באנגלית בשפת המשחק.",
+          "source_type": "github",
+          "filename": "open-roads-he-0.1.0-beta.1-download1.zip",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-open-roads-he-v0.1.0-beta.1-download1/open-roads-he-0.1.0-beta.1-download1.zip",
+          "checksum": "94e4228559c5c3ebe415348aa3ec1fc1bf29323e462fdf23b9f7d9b18c16a7b6",
+          "file_size": 1473925,
+          "install_manifest": "patch.json"
+        }
+      ],
+      "behavior": {
+        "launch": {
+          "original": {
+            "commands": {
+              "windows": {
+                "program": "OpenRoads.exe",
+                "env": { "SteamAppId": "1497360", "SteamGameId": "1497360" }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "OpenRoads.exe",
+                "env": { "SteamAppId": "1497360", "SteamGameId": "1497360" }
+              }
+            }
+          }
+        },
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": "",
+              "required_files": [
+                "OpenRoads.exe",
+                "UnityPlayer.dll",
+                "OpenRoads_Data/app.info",
+                "OpenRoads_Data/resources.assets",
+                "OpenRoads_Data/Managed/Unity.TextMeshPro.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "OpenRoads_Data/app.info",
+                  "equals": "OpenRoadsTeam\nOpen Roads",
+                  "normalization": "trim_crlf"
+                },
+                {
+                  "kind": "digest",
+                  "path": "OpenRoads_Data/resources.assets",
+                  "algorithm": "sha256",
+                  "values": [
+                    "50c10924199f239e95ba67ad47061706b909c2825985df0247b7535408843def",
+                    "4c76caf88ed09d80c53ab37e85fd1cf30e84e67049696ef1043e76c8b2b5f6d4"
+                  ]
+                },
+                {
+                  "kind": "digest",
+                  "path": "OpenRoads_Data/Managed/Unity.TextMeshPro.dll",
+                  "algorithm": "sha256",
+                  "values": [
+                    "5302437ea6a4e5a5af1898a8c4fc6c622ac151becd546c5d715e54eabacec886",
+                    "419cbd8630cb0395616e2daffd246998e89db147a2db3eb87f71946b215ff393"
+                  ]
+                }
+              ]
+            },
+            {
+              "root": "",
+              "required_files": [
+                "OpenRoads.exe",
+                "UnityPlayer.dll",
+                "OpenRoads_Data/app.info",
+                "OpenRoads_Data/resources.assets",
+                "OpenRoads_Data/Managed/Unity.TextMeshPro.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "OpenRoads_Data/app.info",
+                  "equals": "OpenRoadsTeam\nOpen Roads",
+                  "normalization": "trim_crlf"
+                },
+                {
+                  "kind": "digest",
+                  "path": "OpenRoads_Data/resources.assets",
+                  "algorithm": "sha256",
+                  "values": [
+                    "50c10924199f239e95ba67ad47061706b909c2825985df0247b7535408843def",
+                    "4c76caf88ed09d80c53ab37e85fd1cf30e84e67049696ef1043e76c8b2b5f6d4"
+                  ]
+                },
+                {
+                  "kind": "digest",
+                  "path": "OpenRoads_Data/Managed/Unity.TextMeshPro.dll",
+                  "algorithm": "sha256",
+                  "values": [
+                    "5302437ea6a4e5a5af1898a8c4fc6c622ac151becd546c5d715e54eabacec886",
+                    "419cbd8630cb0395616e2daffd246998e89db147a2db3eb87f71946b215ff393"
+                  ]
+                }
+              ],
+              "selected_name": "OpenRoads_Data",
+              "ancestor": 1
+            }
+          ]
         }
       }
     }

@@ -2,25 +2,32 @@
   "catalog_index": 97,
   "title": "The Shivah",
   "owned_stores": ["steam"],
-  "status": "blocked",
+  "status": "release_ready",
   "source_urls": [
-    "https://drive.google.com/file/d/1QeKpJOTf35GzuraQNaT--SF_JZc_IpCz/view?usp=sharing"
+    "https://drive.google.com/file/d/1QeKpJOTf35GzuraQNaT--SF_JZc_IpCz/view?usp=sharing",
+    "https://www.facebook.com/groups/200491360554968?multi_permalinks=1600278030576287"
   ],
-  "catalog_source": "Downloads/json/all_games.json entry 97",
+  "catalog_source": "patches-metadata/097_the_shivah.json",
   "retrieved_at": "2026-10-25",
-  "install_method": null,
-  "uninstall_method": null,
+  "install_method": "Steam archive reconstruction and selective file installation",
+  "uninstall_method": "Kitor journal restoration",
+  "localization": {
+    "model": "GPT-6",
+    "entries": ["room16:482", "room16:483"],
+    "source": "opening.ts"
+  },
   "validation": {
     "windows_gameplay": "not_run",
-    "macos_gameplay": "not_run",
-    "built_platform_archives": [],
-    "zip_integrity": "not_applicable"
+    "macos_gameplay": "AGS 3.6.1.35 on Apple Silicon: Hebrew title and five menu buttons, wrapped introduction subtitle, and Ravnet label and punctuation verified in staged runs.",
+    "built_platform_archives": ["windows", "osx", "universal"],
+    "zip_integrity": "Two independently rebuilt universal ZIPs matched byte-for-byte.",
+    "selective_roundtrip": "Version 1.0.0-steam-kitor3 passed both Steam archive install and rollback plans on macOS.",
+    "save_load": "not_run",
+    "github_actions": "https://github.com/yhaggai/kitor/actions/runs/49650212629",
+    "native_package_checks": "Windows and macOS passed on the Shivah PR commit"
   },
-  "blockers": [
-    "Catalog explicitly requires GOG edition; only Steam edition is owned. Do not apply this patch to Steam.",
-    "No compatible Windows/macOS package enabled."
-  ],
-  "release_ready": false,
+  "blockers": [],
+  "release_ready": true,
   "source_artifacts": [
     {
       "path": "upstream/Shivah-Heb.exe",
@@ -28,5 +35,6 @@
       "sha256": "82e8f88ec2f8aaf598eda8b638d6c8ffc30f0205ddbb366f1e36efff60ed5074"
     }
   ],
-  "target_architectures": "Architecture-independent game data; requires a host-native Kitor and appropriate game/ScummVM runtime."
+  "target_architectures": "Data-only recipes for the Steam AGS runtimes. macOS Apple Silicon tested.",
+  "remaining_validation": ["Native Windows gameplay", "Managed download flow", "In-game save/load"]
 }

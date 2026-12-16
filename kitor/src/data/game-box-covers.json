@@ -1,4 +1,12 @@
 {
+  "mutazione": {
+    "en": {
+      "src": "https://assets.kitor.click/covers/mutazione/en/580c62b3ffe9.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/covers/mutazione/en/580c62b3ffe9.jpg"
+    }
+  },
   "undertale": {
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/undertale/en/9145051fa004.jpg"
@@ -199,6 +207,14 @@
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/drifter/he/3fe049fcedf2.png"
     }
   },
+  "nelly-cootalot": {
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/nelly-cootalot/en/22f979df59e8.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/nelly-cootalot/he/8c8798952b4d.png"
+    }
+  },
   "owlboy": {
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/owlboy/en/20261b2ad2fb.jpg"
@@ -295,6 +311,22 @@
     "he": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/moomin-midsummer-madness/he/03de07ae885a.png",
       "title": "מוּמינים: ההצגה הגדולה"
+    }
+  },
+  "shivah": {
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-shivah/en/136f2c23180e.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-shivah/he/a7605288a35f.png"
+    }
+  },
+  "gemini-rue": {
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/en/92c7d3eaec51.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/he/0f2605865513.png"
     }
   }
 }

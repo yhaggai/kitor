@@ -22,9 +22,11 @@ a catalog change into a patch using a supported copy of the game.
 | Game | Editable CSV | Build notes |
 |---|---|---|
 | Undertale | [Regular](undertale/he/translation-catalog.csv), [niqqud](undertale/he-nikud/translation-catalog.csv) | [Regular](undertale/he/README.md), [niqqud](undertale/he-nikud/README.md) |
+| Nelly Cootalot | [Pointed Hebrew subtitles](nelly-cootalot/he/translation-catalog.csv) | [Build notes](nelly-cootalot/he/README.md) |
 | Owlboy | [Regular and niqqud](owlboy/he/source/translations/catalog.csv) | [Build notes](owlboy/he/README.md) |
 | Disco Elysium | [Dialogue and interface](disco-elysium/he/translations.csv) | [Build notes](disco-elysium/he/README.md) |
 | Moomin: Midsummer Madness | [Regular and niqqud text](moomin-midsummer-madness/he/catalog.csv) | [Build notes](moomin-midsummer-madness/he/README.md) |
+| Open Roads (Windows beta) | [Dialogue and choices](open-roads/he/translation-catalog.csv) | [Build notes](open-roads/he/DIALOGUE.md) |
 | Space Quest 6 (prototype) | [Messages](sq6/he/translation-catalog.csv) | [Build notes](sq6/he/README.md) |
 
 ## Contract
@@ -64,7 +66,7 @@ Portable data packages use Kitor and the appropriate native game/ScummVM runtime
 | 130 | [Space Quest II: Vohaul's Revenge](sq2/he/provenance.json) | steam, gog | Windows + macOS packages; gameplay unverified |
 | 136 | [Space Quest 1: The Sarien Encounter (EGA)](sq1/he/provenance.json) | gog | Windows + macOS packages; gameplay unverified |
 | 160 | [The Drifter](drifter/he/provenance.json) | steam | Bundled Windows + macOS; gameplay unverified |
-| 164 | [Gemini Rue](gemini-rue/he/provenance.json) | steam | Owned edition incompatible with catalog patch |
+| 164 | [Gemini Rue](gemini-rue/he/README.md) | steam | Steam Windows and macOS packages, opening scenes verified on macOS |
 
 ## Build and verification
 

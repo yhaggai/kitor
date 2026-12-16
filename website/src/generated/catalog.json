@@ -1,5 +1,89 @@
 [
   {
+    "id": "nelly-cootalot",
+    "tags": [
+      "indie",
+      "story"
+    ],
+    "added_on": "2026-12-16",
+    "title": "Nelly Cootalot: The Fowl Fleet",
+    "title_he": "נלי קוטלוט: צי העופות",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/nelly-cootalot/en/22f979df59e8.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/nelly-cootalot/he/8c8798952b4d.png"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": false,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "נלי קוטלוט, שודדת ים עם חולשה לציפורים, יוצאת בעקבות הברון רחב־זקן וצי העופות שחטף. בדרך לאוצר הים השביעי תפתרו חידות, תתחרו במרוצי אצילים ותמריאו בספינת אוויר לצד סבסטיאן, עוף המים השנון.",
+    "sourceUrl": "https://store.steampowered.com/app/317320/",
+    "translationCredit": "Kitor",
+    "steamAppId": 317320
+  },
+  {
+    "id": "mutazione",
+    "tags": [
+      "indie"
+    ],
+    "added_on": "2026-12-16",
+    "title": "Mutazione",
+    "title_he": "מוטציונה",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/covers/mutazione/en/580c62b3ffe9.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/covers/mutazione/en/580c62b3ffe9.jpg"
+      }
+    },
+    "platforms": {
+      "windows": false,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "קאי מפליגה למוטציונה כדי לטפל בסבה החולה. בין שיחות עם השכנים לטיפוח גנים מוזיקליים היא מגלה את סודות הקהילה. צילומי המסך מציגים גרסת ניסיון של התרגום לעברית עם ניקוד.",
+    "descriptionEn": "Kai sails to Mutazione to care for her ailing grandfather. Between tending musical gardens and chatting with neighbors, she uncovers the community’s secrets. These screenshots preview the Hebrew translation with vowel marks.",
+    "sourceUrl": "https://store.steampowered.com/app/1080750/",
+    "screenshot": "https://assets.kitor.click/screenshots/mutazione/c8c10a93358a3f78.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/c8c10a93358a3f78.jpg",
+        "alt": "Mutazione — Kai and Gaia say goodbye in Hebrew at the harbor",
+        "altHe": "קאי וגאיה נפרדות בנמל"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/50b68d8f8852684a.jpg",
+        "alt": "Mutazione — Kai reads a letter in Hebrew by the ferry window",
+        "altHe": "קאי קוראת מכתב ליד חלון המעבורת"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/aacd6335ee1c9bf5.jpg",
+        "alt": "Mutazione — Kai talks to the captain in Hebrew",
+        "altHe": "קאי משוחחת עם הקברניט"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/bc789d20565f172c.jpg",
+        "alt": "Mutazione — The ferry at sunset with Hebrew animation credits",
+        "altHe": "המעבורת בשקיעה עם קרדיט להנפשה בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/e75815755424fb56.jpg",
+        "alt": "Mutazione — Kai inspects the fire extinguisher at night with Hebrew dialogue",
+        "altHe": "קאי בוחנת את המטף במעבורת בלילה"
+      }
+    ],
+    "translationCredit": "Kitor",
+    "steamAppId": 1080750
+  },
+  {
     "id": "undertale",
     "tags": [
       "hot-kitor",
@@ -1092,5 +1176,62 @@
     "sourceUrl": "https://store.steampowered.com/app/4463520/",
     "translationCredit": "Kitor",
     "steamAppId": 4463520
+  },
+  {
+    "id": "shivah",
+    "tags": [
+      "indie",
+      "detective",
+      "thriller"
+    ],
+    "added_on": "2026-12-15",
+    "title": "The Shivah",
+    "title_he": "השבעה",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-shivah/en/136f2c23180e.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-shivah/he/a7605288a35f.png"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "גופתו של ג'ק לאודר בן הקהילה היהודית במנהטן נמצאה מוטלת ברחובות העיר. החשד נופל על רבו לשעבר הרב ראסל סטון. המניע: סכום כסף לא מבוטל שהוריש לו ג'ק בצוואתו. הרב ראסל שגם ככה בית הכנסת שלו אינו סובל מעודף מתפללים, יוצא למסע לטיהור שמו ומציאת הרוצח האמיתי.",
+    "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1600278030576287/",
+    "translationCredit": "הרפתקאה בעברית (AdventureBrew)",
+    "steamAppId": 252370
+  },
+  {
+    "id": "gemini-rue",
+    "tags": [
+      "indie",
+      "thriller"
+    ],
+    "added_on": "2026-12-15",
+    "title": "Gemini Rue",
+    "title_he": "קללת תאומים",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/en/92c7d3eaec51.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/he/0f2605865513.png"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "עזריאל אודין, מתנקש לשעבר, נקלע לכוכב הלכת שטוף הגשם ברקוס בחיפוש אחר אדם מסתורי. במקביל, בקצה אחר של הגלקסיה, אדם בשם דלתא-שש מתעורר במוסד סגור ללא כל זיכרון, ונאלץ להימלט בטרם יאבד סופית את זהותו ואת חייו. איכשהו דרכיהם של השניים מצטלבות וביחד הם משנסים מותניים ומנסים לשנות את גורלה של הגלקסיה כולה.",
+    "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/2038544370082982",
+    "translationCredit": "Hebrew Adventure",
+    "steamAppId": 80310
   }
 ]

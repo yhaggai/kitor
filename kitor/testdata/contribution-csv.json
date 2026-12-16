@@ -45,6 +45,19 @@
     }
   },
   {
+    "catalog": "nelly-cootalot",
+    "source": "key,english,hebrew,context\n277,<i>Sigh</i>,<i>אֲנָחָה</i>,Nelly\ncommentary-493.24,ABK: I read the reviews,ABK: קָרָאתִי בִּקֹּרוֹת,Coffee Shop\n1,\"Of course I remember!\",בֶּטַח שֶׁאֲנִי זוֹכֶרֶת!,Nelly\nstatic-1,Left- and Right-Click,לְחִיצָה שְׂמָאלִית וִימָנִית,UI\n",
+    "expected": "key,english,hebrew,context\n277,<i>Sigh</i>,<i>אֲנָחָה כְּבֵדָה</i>,Nelly\ncommentary-493.24,ABK: I read the reviews,\"ABK: כֵּן, קָרָאתִי בִּקֹּרוֹת\",Coffee Shop\n1,\"Of course I remember!\",בֶּטַח שֶׁאֲנִי זוֹכֶרֶת!,Nelly\nstatic-1,Left- and Right-Click,לְחִיצָה שְׂמָאלִית וּלְחִיצָה יְמָנִית,UI\n",
+    "edits": {
+      "2:277": "<i>אֲנָחָה כְּבֵדָה</i>",
+      "2:commentary-493.24": "ABK: כֵּן, קָרָאתִי בִּקֹּרוֹת",
+      "2:static-1": "לְחִיצָה שְׂמָאלִית וּלְחִיצָה יְמָנִית"
+    },
+    "rejected": {
+      "2:commentary-493.24": "RS: קָרָאתִי בִּקֹּרוֹת"
+    }
+  },
+  {
     "catalog": "moomin-midsummer-madness",
     "source": "﻿stable_id,path,category,scene,speaker,en,he_unpointed,he_pointed\r\n\"[\"\"scene\"\",0,\"\"text\"\"]\",\"[\"\"scene\"\",0,\"\"text\"\"]\",dialogue,scene,Moomin,Hi 2,שלום 2,שָׁלוֹם 2\r\nother,\"[\"\"scene\"\",0,\"\"text\"\"]\",dialogue,scene,Moomin,Hi 2,שלום 2,שָׁלוֹם 2",
     "expected": "﻿stable_id,path,category,scene,speaker,en,he_unpointed,he_pointed\r\n\"[\"\"scene\"\",0,\"\"text\"\"]\",\"[\"\"scene\"\",0,\"\"text\"\"]\",dialogue,scene,Moomin,Hi 2,היי 2,הַיְי 2\r\nother,\"[\"\"scene\"\",0,\"\"text\"\"]\",dialogue,scene,Moomin,Hi 2,שלום 2,שָׁלוֹם 2",
@@ -54,6 +67,17 @@
     },
     "rejected": {
       "6:[\"scene\",0,\"text\"]": "שלום 3"
+    }
+  },
+  {
+    "catalog": "open-roads",
+    "source": "key,english,hebrew\nHouseboat/example,Cost $6?,<i>מְחִיר</i> $6?\nHouseboat/second,Cost $6?,מְחִיר $6?\n",
+    "expected": "key,english,hebrew\nHouseboat/example,Cost $6?,<i>עוֹלֶה</i> $6?\nHouseboat/second,Cost $6?,מְחִיר $6?\n",
+    "edits": {
+      "2:Houseboat/example": "<i>עוֹלֶה</i> $6?"
+    },
+    "rejected": {
+      "2:Houseboat/example": "עוֹלֶה $7?"
     }
   }
 ]

@@ -38,6 +38,11 @@ pub fn run() {
                 }
             };
 
+            // Initialize database
+            #[cfg(debug_assertions)]
+            let setup_started = std::time::Instant::now();
+            #[cfg(debug_assertions)]
+            eprintln!("[startup] initializing database");
             #[cfg(not(debug_assertions))]
             services::analytics::record_open(&app_data_dir, app.package_info().version.to_string());
 
@@ -72,6 +77,8 @@ pub fn run() {
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![
+            commands::contribution_commands::export_translation_csv,
+            commands::contribution_commands::import_translation_csv,
             services::analytics::analytics_enabled,
             services::analytics::set_analytics_enabled,
             commands::contribution_commands::export_translation_csv,

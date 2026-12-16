@@ -1,6 +1,7 @@
 import type { Platforms } from "@kitor/registry";
 import type { GameSummary } from "@kitor/ui";
 import banners from "@/data/game-banners.json";
+import captures from "@/data/game-captures.json";
 import galleries from "@/data/game-galleries.json";
 import { gameCredits } from "@/lib/gameCredits";
 import { gameDescription, gameReleaseDate } from "@/lib/gameDescriptions";
@@ -24,12 +25,18 @@ const classicTitles: Record<string, string> = {
   "monkey2-se": "Monkey Island 2: LeChuck's Revenge — Classic",
 };
 
+function coverLanguage(id: string, installed: boolean) {
+  return (id === "gemini-rue" || id === "shivah") && !installed ? "en" : "he";
+}
+
+const screenshotsByGame: Record<string, GameSummary["screenshots"]> = { ...galleries, ...captures };
+
 function artwork(
   id: string,
   cover?: string
 ): Pick<GameSummary, "cover" | "covers" | "banner" | "screenshots"> {
   return {
-    screenshots: (galleries as Record<string, GameSummary["screenshots"]>)[id],
+    screenshots: screenshotsByGame[id],
     banner: (banners as Record<string, GameSummary["banner"]>)[id],
     cover: getCoverSrc(cover) ?? undefined,
     covers: getCatalogCovers(id),
@@ -60,7 +67,7 @@ export function gameSummary(game: Game): GameSummary {
     title: classicTitles[game.scummvm_id] ?? game.title,
     titleHe: game.title_he ?? undefined,
     ...artwork(game.scummvm_id, game.cover_url),
-    coverLanguage: "he",
+    coverLanguage: coverLanguage(game.scummvm_id, patched),
     status: unhealthy
       ? "attention"
       : patched
@@ -88,7 +95,7 @@ export function patchSummary(patch: PatchWithStatus): GameSummary {
     title: classicTitles[patch.scummvm_id] ?? patch.game_title,
     titleHe: patch.title_he ?? undefined,
     ...artwork(patch.scummvm_id, patch.cover_url),
-    coverLanguage: "he",
+    coverLanguage: coverLanguage(patch.scummvm_id, !!patch.patch_installed),
     status: patch.patch_installed ? "ready" : patch.game_installed ? "available" : "unowned",
     description: gameDescription(patch.scummvm_id).description,
     author: gameDescription(patch.scummvm_id).communityTranslation ? undefined : patch.author,
@@ -98,6 +105,7 @@ export function patchSummary(patch: PatchWithStatus): GameSummary {
 }
 
 export type CatalogGame = {
+  translation_beta?: boolean;
   scummvm_id: string;
   tags?: GameSummary["tags"];
   added_on?: string;
@@ -111,6 +119,7 @@ export type CatalogGame = {
 
 export function catalogGameSummary(game: CatalogGame): GameSummary {
   return {
+    translationBeta: game.translation_beta,
     id: game.scummvm_id,
     ...platformDetails(game),
     tags: game.tags,
@@ -121,7 +130,7 @@ export function catalogGameSummary(game: CatalogGame): GameSummary {
     title: game.title,
     titleHe: game.title_he ?? undefined,
     ...artwork(game.scummvm_id, game.cover_url ?? undefined),
-    coverLanguage: "he",
+    coverLanguage: coverLanguage(game.scummvm_id, false),
     status: "original",
     description: gameDescription(game.scummvm_id).description,
   };

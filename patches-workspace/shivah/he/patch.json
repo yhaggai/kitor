@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "release_revision": 2,
+  "scummvm_id": "shivah",
+  "language": "he",
+  "version": "1.0.0-steam-kitor3",
+  "filename": "shivah-he-1.0.0-steam-kitor3.zip",
+  "platforms": {
+    "windows": {
+      "files": [
+        {
+          "path": "Shivah.exe",
+          "operation": "modify",
+          "original_sha256": "ca876905ca42ef194294c949d3e784da8763fc8de6106015076880ecda0b8761",
+          "installed_sha256": "5ffe01e6cb39ad7c12787050d874233f524c69cdf1655e6cd51b1fc76ed4ebc4",
+          "source": {
+            "kind": "reconstruct",
+            "input": "Shivah.exe",
+            "path": "payload/Shivah.exe.json",
+            "sha256": "15791274341de495bf599ecb9e6ac688f72a0c9c1f397abe4593cf63d413ef6a"
+          }
+        },
+        {
+          "path": "acsetup.cfg",
+          "operation": "modify",
+          "original_sha256": "5dab13119f32a61645667bc9d0b0aa7e86fa7a790292742dde55c353240f47a3",
+          "installed_sha256": "fadbba79dc0e3c65b95b324935ac7ed531f20a1518c3e8e4c5868d0b22a2713f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/acsetup.cfg",
+            "sha256": "fadbba79dc0e3c65b95b324935ac7ed531f20a1518c3e8e4c5868d0b22a2713f"
+          }
+        },
+        {
+          "path": "Hebrew.tra",
+          "operation": "install",
+          "installed_sha256": "1be4bc1df7db541f118dc53715bfd46a7527c056b26f7e847ce1312b3ccc3e68",
+          "source": {
+            "kind": "copy",
+            "path": "payload/Hebrew.tra",
+            "sha256": "1be4bc1df7db541f118dc53715bfd46a7527c056b26f7e847ce1312b3ccc3e68"
+          }
+        },
+        {
+          "path": "NotoSansHebrew-OFL.txt",
+          "operation": "install",
+          "installed_sha256": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47",
+          "source": {
+            "kind": "copy",
+            "path": "payload/NotoSansHebrew-OFL.txt",
+            "sha256": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47"
+          }
+        }
+      ]
+    },
+    "osx": {
+      "files": [
+        {
+          "path": "ac2game.dat",
+          "operation": "modify",
+          "original_sha256": "1e58f35712671896946d6e8d874d96a1c32194ed0604e77244bc428f6c823227",
+          "installed_sha256": "dcb954e4d95c1340c6d7ff1bc58c28e175949ef9fedb05d0f3ffa7d21b7984c2",
+          "source": {
+            "kind": "reconstruct",
+            "input": "ac2game.dat",
+            "path": "payload/ac2game.dat.json",
+            "sha256": "1bd880337b1770ba724b0525e6ffadc98968be4f2303728ae800ad275dfd7d75"
+          }
+        },
+        {
+          "path": "acsetup.cfg",
+          "operation": "modify",
+          "original_sha256": "5dab13119f32a61645667bc9d0b0aa7e86fa7a790292742dde55c353240f47a3",
+          "installed_sha256": "fadbba79dc0e3c65b95b324935ac7ed531f20a1518c3e8e4c5868d0b22a2713f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/acsetup.cfg",
+            "sha256": "fadbba79dc0e3c65b95b324935ac7ed531f20a1518c3e8e4c5868d0b22a2713f"
+          }
+        },
+        {
+          "path": "Hebrew.tra",
+          "operation": "install",
+          "installed_sha256": "1be4bc1df7db541f118dc53715bfd46a7527c056b26f7e847ce1312b3ccc3e68",
+          "source": {
+            "kind": "copy",
+            "path": "payload/Hebrew.tra",
+            "sha256": "1be4bc1df7db541f118dc53715bfd46a7527c056b26f7e847ce1312b3ccc3e68"
+          }
+        },
+        {
+          "path": "NotoSansHebrew-OFL.txt",
+          "operation": "install",
+          "installed_sha256": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47",
+          "source": {
+            "kind": "copy",
+            "path": "payload/NotoSansHebrew-OFL.txt",
+            "sha256": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47"
+          }
+        }
+      ]
+    }
+  }
+}
