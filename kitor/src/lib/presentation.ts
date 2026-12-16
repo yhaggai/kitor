@@ -26,7 +26,8 @@ const classicTitles: Record<string, string> = {
 };
 
 function coverLanguage(id: string, installed: boolean) {
-  return (id === "truberbrook" || id === "gemini-rue" || id === "shivah") && !installed
+  return (id === "truberbrook" || id === "gemini-rue" || id === "shivah" || id === "unavowed") &&
+    !installed
     ? "en"
     : "he";
 }
