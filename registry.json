@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_revision": 10,
+  "catalog_revision": 11,
   "patches": [
     {
       "scummvm_id": "disco-elysium",
@@ -78,6 +78,21 @@
       "description": "השבעה — עדכון לתרגום העברי של קהילת הרפתקאה בעברית לגרסת Steam ב־Windows וב־macOS.\n\n- גופן פיקסל עברי חדש עם ריווח רחב יותר ואותיות קריאות בכתוביות.\n- מסך פתיחה, כותרת רבנט, כרטיסי ביקור, תוויות מפה ורמזים גרפיים בעברית.\n- תווית המשתמש ברבנט אינה חופפת לשדה, והנקודתיים מופיעות מימין.\n\nהתפריט, רבנט וכתוביות הפתיחה נבדקו ב־macOS. שתי חבילות הפלטפורמה עברו בדיקות התקנה ושחזור. נדרשים קבצי Steam מקוריים מגרסה 25476221.",
       "platforms": [
         "windows",
+        "osx"
+      ]
+    },
+    {
+      "scummvm_id": "truberbrook",
+      "language": "he",
+      "version": "0.1.0-beta.4-download2",
+      "release_revision": 3,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-truberbrook-he-v0.1.0-beta.4-download2/truberbrook-he-0.1.0-beta.4-download2.zip",
+      "filename": "truberbrook-he-0.1.0-beta.4-download2.zip",
+      "checksum": "78cde36583bfbccc69723b70aa7945ea436ce5dba96544ff06303f0f1b35f722",
+      "file_size": 24736323,
+      "author": "Kitor",
+      "description": "תרגום עברי לגרסת Steam ל־macOS. בתפריט הכתוביות אפשר לבחור עברית עם ניקוד או בלי ניקוד. כולל דיאלוגים, תפריטים, מסמכים ושלטים.",
+      "platforms": [
         "osx"
       ]
     },
