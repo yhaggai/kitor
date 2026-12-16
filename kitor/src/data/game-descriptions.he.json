@@ -245,5 +245,10 @@
     "metadataSource": "patches-metadata/164_gemini_rue.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/2038544370082982",
     "communityTranslation": true
+  },
+  "open-roads": {
+    "description": "בזמן שהן אורזות את חפציה של סבתא, טס ואמה אופל מוצאות בעליית הגג צרור מכתבים ישנים. השתיים יוצאות בעקבות הרמזים למסע בין בתי נופש נטושים, ובדרך מגלות עד כמה שונה הסבתא שהכירה טס מהאמא שאופל זוכרת.",
+    "sourceUrl": "https://store.steampowered.com/app/1497360/Open_Roads/",
+    "communityTranslation": false
   }
 }
