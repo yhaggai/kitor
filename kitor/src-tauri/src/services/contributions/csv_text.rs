@@ -292,6 +292,12 @@ pub fn apply(
             } else {
                 before
             };
+            if config.id == "unavowed"
+                && before.chars().any(unicode_normalization::char::is_combining_mark)
+                && !value.chars().any(unicode_normalization::char::is_combining_mark)
+            {
+                return Err("Keep niqqud in pointed Hebrew lines".into());
+            }
             let preserve_token_order = config.id == "unavowed";
             if (config.id != "drifter"
                 && value.contains([

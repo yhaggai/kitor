@@ -79,7 +79,9 @@ export async function editedRowsMatch(
   if (original === upstream) return true;
   const before = await editedRows(original, edits, config);
   const current = await editedRows(upstream, edits, config);
-  return before.size === current.size && [...before].every(([key, row]) => current.get(key) === row);
+  return (
+    before.size === current.size && [...before].every(([key, row]) => current.get(key) === row)
+  );
 }
 
 export async function apply(
@@ -116,6 +118,8 @@ export async function apply(
       if (value === before) continue;
       if (locked.has(id) || (config.status !== undefined && fields[config.status] === "unchanged"))
         throw new HttpError(400, "This line is not editable in the current patch");
+      if (config.id === "unavowed" && /\p{M}/u.test(before) && !/\p{M}/u.test(value))
+        throw new HttpError(400, "Keep niqqud in pointed Hebrew lines");
       if (
         (config.id !== "drifter" && /[\u202a-\u202e\u2066-\u2069]/.test(value)) ||
         ((config.id.startsWith("undertale") || config.id === "unavowed") && /[\r\n]/.test(value)) ||
