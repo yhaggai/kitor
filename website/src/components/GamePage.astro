@@ -1,12 +1,12 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import GameCard from "./GameCard.astro";
 import { relatedGames } from "../generated/relatedGames";
-import { gameGuideTitle, games, type CatalogGame } from "../lib/catalog";
+import Layout from "../layouts/Layout.astro";
+import { type CatalogGame, gameGuideTitle, games } from "../lib/catalog";
 import { fallbackInstallerUrl, installers } from "../lib/downloads";
 import { gameGuideNotes } from "../lib/game-guide-notes";
 import { platformNames, translationDetails } from "../lib/translation-details";
 import Box from "./Box";
+import GameCard from "./GameCard.astro";
 
 const { game, locale } = Astro.props as { game: CatalogGame; locale: "he" | "en" };
 const en = locale === "en";
@@ -28,8 +28,14 @@ const description = game.hebrew
       `איך לשחק ב־${name} בעברית עם קיטור. בדקו את פרטי המשחק והורידו את האפליקציה.`,
       `Play ${name} in Hebrew with Kitor. Check the game details and download the app.`
     )
-  : t(`${name} בקטלוג קיטור. בדקו את פרטי המהדורה והזמינות.`, `${name} in the Kitor catalog. Check the edition and availability.`);
-const suggestions = relatedGames(game, games.map(entry => ({ ...entry, addedOn: entry.added_on })));
+  : t(
+      `${name} בקטלוג קיטור. בדקו את פרטי המהדורה והזמינות.`,
+      `${name} in the Kitor catalog. Check the edition and availability.`
+    );
+const suggestions = relatedGames(
+  game,
+  games.map((entry) => ({ ...entry, addedOn: entry.added_on }))
+);
 const otherLocale = en ? "he" : "en";
 const boxLanguage = game.covers[locale].src ? locale : otherLocale;
 const note = gameGuideNotes[game.id]?.[locale];
@@ -37,7 +43,9 @@ const gameDescription = en ? game.descriptionEn : game.descriptionHe;
 const translationCreditParts = game.translationCredit?.split(/(\bAdventureBrew\b)/i);
 const adventureBrewGroupUrl = "https://www.facebook.com/groups/hebrewadventure";
 const storeLinks = [
-  ...(game.steamAppId ? [{ name: "Steam", url: `https://store.steampowered.com/app/${game.steamAppId}/` }] : []),
+  ...(game.steamAppId
+    ? [{ name: "Steam", url: `https://store.steampowered.com/app/${game.steamAppId}/` }]
+    : []),
   ...(game.gogSlug ? [{ name: "GOG", url: `https://www.gog.com/en/game/${game.gogSlug}` }] : []),
 ];
 ---
@@ -126,12 +134,23 @@ const storeLinks = [
       {(storeLinks.length > 0 || game.sourceUrl) && (
         <div class="game-guide-links">
           {storeLinks.map(({ name, url }) => <a class="text-link" href={url}><bdi>{name}</bdi></a>)}
-          {game.sourceUrl && <a class="text-link" href={game.sourceUrl}>{t("פרסום מקורי", "Original announcement")}</a>}
+          {game.sourceUrl && !storeLinks.some(link => link.url === game.sourceUrl) && <a class="text-link" href={game.sourceUrl}>{t("פרסום מקורי", "Original announcement")}</a>}
         </div>
       )}
     </section>
 
-    {game.screenshot && (
+    {game.screenshots?.length ? (
+      <section class="game-guide-section">
+        <h2>{t("צילומי מסך", "Screenshots")}</h2>
+        <div class="game-gallery">
+          {game.screenshots.map(image => (
+            <a href={image.src} target="_blank" rel="noopener">
+              <img src={image.src} alt={t(image.altHe, image.alt)} loading="lazy" />
+            </a>
+          ))}
+        </div>
+      </section>
+    ) : game.screenshot && (
       <img class="game-guide-screenshot" src={game.screenshot} alt={t(`צילום מסך מתוך ${name}`, `${name} screenshot`)} loading="lazy" />
     )}
     {suggestions.length > 0 && (
@@ -282,5 +301,9 @@ const storeLinks = [
   .translation-details dd { margin: 4px 0 16px; overflow-wrap: anywhere; }
   .translation-details ul { margin-block: 8px; }
   .game-guide-description { white-space: pre-line; }
+  .game-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 900px; }
+  .game-gallery a:first-child { grid-column: 1 / -1; }
+  .game-gallery img { display: block; width: 100%; border-radius: 8px; }
+  .game-gallery a:is(:hover, :focus-visible) { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 8px; }
   .game-guide-screenshot { display: block; max-width: min(100%, 720px); height: auto; margin-block-start: 24px; }
 </style>

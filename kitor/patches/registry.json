@@ -127,6 +127,143 @@
       }
     },
     {
+      "scummvm_id": "mutazione",
+      "added_on": "2026-12-16",
+      "title": "Mutazione",
+      "title_he": "מוטציונה",
+      "steam_app_id": 1080750,
+      "translation_beta": true,
+      "tags": ["indie"],
+      "cover_url": "https://assets.kitor.click/covers/mutazione/en/580c62b3ffe9.jpg",
+      "platforms": {
+        "windows": false,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [
+          "Mutazione.app/Contents/MacOS/Mutazione"
+        ],
+        "file_patterns": []
+      },
+      "purchase_guide": null,
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0-beta.1",
+          "release_revision": 1,
+          "author": "Kitor",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-mutazione-he-v0.1.0-beta.1/mutazione-he-0.1.0-beta.1-osx.zip",
+          "source_type": "github",
+          "checksum": "77cc40d0d3ac8e3c053b9cc667c65d93c7de6c94a0142bc3cf315cc375d63999",
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "12954907",
+              "depot_id": "1080752",
+              "manifest_id": "7535731443844476707",
+              "evidence": "patches-workspace/mutazione/he/provenance.json"
+            }
+          ],
+          "file_size": 2172090,
+          "filename": "mutazione-he-0.1.0-beta.1-osx.zip",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "description": "תרגום בטא לגרסת Steam של Mutazione ב־macOS בלבד. בהגדרות השפה אפשר לבחור עברית עם ניקוד או בלי ניקוד ולהחיל את השינויים."
+        }
+      ],
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "required_files": [
+                "Mutazione.app/Contents/MacOS/Mutazione",
+                "Mutazione.app/Contents/Resources/Data/app.info",
+                "Mutazione.app/Contents/Resources/Data/resources.assets",
+                "Mutazione.app/Contents/Resources/Data/resources.assets.resS",
+                "Mutazione.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Mutazione.app/Contents/Resources/Data/app.info",
+                  "equals": "Die Gute Fabrik\nMutazione",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Mutazione.app/Contents/MacOS/Mutazione",
+                "Mutazione.app/Contents/Resources/Data/app.info",
+                "Mutazione.app/Contents/Resources/Data/resources.assets",
+                "Mutazione.app/Contents/Resources/Data/resources.assets.resS",
+                "Mutazione.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Mutazione.app/Contents/Resources/Data/app.info",
+                  "equals": "Die Gute Fabrik\nMutazione",
+                  "normalization": "trim_crlf"
+                }
+              ],
+              "selected_name": "Mutazione.app",
+              "ancestor": 1
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Mutazione.app",
+                "method": "executable",
+                "program": "Contents/MacOS/Mutazione",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/Data/resources.assets"
+                ],
+                "executable_files": [
+                  "Contents/MacOS/Mutazione"
+                ],
+                "env": {
+                  "SteamAppId": "1080750",
+                  "SteamGameId": "1080750"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Mutazione.app",
+                "method": "executable",
+                "program": "Contents/MacOS/Mutazione",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/Data/resources.assets"
+                ],
+                "executable_files": [
+                  "Contents/MacOS/Mutazione"
+                ],
+                "env": {
+                  "SteamAppId": "1080750",
+                  "SteamGameId": "1080750"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "scummvm_id": "undertale",
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1456487183?price=undefined%2031.00",
