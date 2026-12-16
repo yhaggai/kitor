@@ -22,6 +22,7 @@ a catalog change into a patch using a supported copy of the game.
 | Game | Editable CSV | Build notes |
 |---|---|---|
 | Undertale | [Regular](undertale/he/translation-catalog.csv), [niqqud](undertale/he-nikud/translation-catalog.csv) | [Regular](undertale/he/README.md), [niqqud](undertale/he-nikud/README.md) |
+| Nelly Cootalot | [Pointed Hebrew subtitles](nelly-cootalot/he/translation-catalog.csv) | [Build notes](nelly-cootalot/he/README.md) |
 | Owlboy | [Regular and niqqud](owlboy/he/source/translations/catalog.csv) | [Build notes](owlboy/he/README.md) |
 | Disco Elysium | [Dialogue and interface](disco-elysium/he/translations.csv) | [Build notes](disco-elysium/he/README.md) |
 | Moomin: Midsummer Madness | [Regular and niqqud text](moomin-midsummer-madness/he/catalog.csv) | [Build notes](moomin-midsummer-madness/he/README.md) |

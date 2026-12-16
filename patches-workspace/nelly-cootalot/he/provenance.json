@@ -1,0 +1,22 @@
+{
+  "scummvm_id": "nelly-cootalot",
+  "language": "he",
+  "status": "packaged_unverified",
+  "release_ready": false,
+  "version": "0.1.0-beta.1",
+  "source": "Kitor original Hebrew localization and renderer, built from an owned Steam installation on 2026-12-16. See README.md for translation and runtime evidence.",
+  "store": "https://store.steampowered.com/app/317320/",
+  "steam": {
+    "app_id": 317320,
+    "build_id": 20382796,
+    "depot_id": 317321,
+    "manifest_id": "1103360707372141201"
+  },
+  "platform": "Windows x86-64, Unity Mono, Steam English language slot",
+  "font": "Hebrew outlines derived from Noto Sans Hebrew under SIL OFL 1.1. See licenses/NotoSansHebrew-OFL.txt.",
+  "install": "Kitor native reconstruction of the three SHA-256 pinned originals and creation of 46 Hebrew-only files. No external delta executable or script runtime needed to install.",
+  "uninstall": "Kitor journaled restoration of three originals and removal of the 46 created files.",
+  "build": "After build.ts, run bun package.ts <original-game> <staged-game> with the build dependencies. An optional --bundle path selects a separately staged compact UnityFS bundle. From the repository root, run bun kitor/tools/build_patch_packages.ts --platform windows --output dist/patches patches-workspace/nelly-cootalot/he/patch.windows.candidate.json. The registry ZIP is built by kitor/tools/build_download_packages.ts.",
+  "validation": "2026-12-16 native Windows validate_owned_games passed selective install and uninstall on a disposable subset. All three modified originals were fingerprinted, backed up and restored. The harness reports partial edition coverage because 46 creation targets have no original files. The download ZIP was rebuilt and checked against the registry.",
+  "limitations": "Only the observed Windows Steam layout is supported. No native macOS build, detection or runtime validation. No complete scene-by-scene playthrough."
+}
