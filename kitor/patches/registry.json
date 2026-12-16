@@ -1372,6 +1372,40 @@
               ]
             }
           ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "osx": {
+                "program": "Contents/MacOS/BS1R",
+                "required_files": [
+                  "Contents/Resources/common.vt7a",
+                  "Contents/Resources/text.vt7a",
+                  "Contents/Resources/graphics_2x.vt7a"
+                ],
+                "env": {
+                  "SteamAppId": "2544110",
+                  "SteamGameId": "2544110"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "osx": {
+                "program": "Contents/MacOS/BS1R",
+                "required_files": [
+                  "Contents/Resources/common.vt7a",
+                  "Contents/Resources/text.vt7a",
+                  "Contents/Resources/graphics_2x.vt7a"
+                ],
+                "env": {
+                  "SteamAppId": "2544110",
+                  "SteamGameId": "2544110"
+                }
+              }
+            }
+          }
         }
       }
     },
