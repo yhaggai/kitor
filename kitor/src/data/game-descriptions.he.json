@@ -1,9 +1,10 @@
 {
-  "broken-sword-reforged": {
-    "description": "פיצוץ בבית קפה בפריז מוביל את התייר האמריקאי ג׳ורג׳ סטובארט ואת צלמת העיתונות ניקו בעקבות סודם של אבירי המקדש. הגרסה המחודשת מבוססת על התרגום של הרפתקה בעברית למשחק המקורי.",
-    "metadataSource": "patches-metadata/024_broken_sword_the_shadow_of_the_templars.json",
-    "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/893408704596560/",
-    "communityTranslation": true
+  "mutazione": {
+    "description": "קאי מפליגה למוטציונה כדי לטפל בסבה החולה. בין שיחות עם השכנים לטיפוח גנים מוזיקליים היא מגלה את סודות הקהילה. צילומי המסך מציגים גרסת ניסיון של התרגום לעברית עם ניקוד.",
+    "descriptionEn": "Kai sails to Mutazione to care for her ailing grandfather. Between tending musical gardens and chatting with neighbors, she uncovers the community’s secrets. These screenshots preview the Hebrew translation with vowel marks.",
+    "metadataSource": "patches-workspace/mutazione/he/README.md",
+    "sourceUrl": "https://store.steampowered.com/app/1080750/",
+    "communityTranslation": false
   },
   "sq1sci": {
     "description": "אנו לוקחים אתכם שוב למסע בזמן אל אותו יום גורלי שדומה במפתיע לקודמיו. רוג'ר, שרת ספינת החלל, שוב נרדם בארון השירות, נותן לאבק הקוסמי להיסחף באקראיות בריק החלל. אולם הפעם משהו בכל זאת שונה, רחשים מבוהלים נשמעים מעבר לדלת, וצפירות אזעקה מחרישות את חלל האוויר. רוג'ר מתעורר בבהלה ויוצא מהארון כשהוא משפשף את עיניו לבדוק את המתרחש. את מה שהוא מגלה שם הוא לא ישכח לעולם ועד, וגם אנחנו לא.",
@@ -256,5 +257,11 @@
     "description": "בזמן שהן אורזות את חפציה של סבתא, טס ואמה אופל מוצאות בעליית הגג צרור מכתבים ישנים. השתיים יוצאות בעקבות הרמזים למסע בין בתי נופש נטושים, ובדרך מגלות עד כמה שונה הסבתא שהכירה טס מהאמא שאופל זוכרת.",
     "sourceUrl": "https://store.steampowered.com/app/1497360/Open_Roads/",
     "communityTranslation": false
+  },
+  "broken-sword-reforged": {
+    "description": "פיצוץ בבית קפה בפריז מוביל את התייר האמריקאי ג׳ורג׳ סטובארט ואת צלמת העיתונות ניקו בעקבות סודם של אבירי המקדש. הגרסה המחודשת מבוססת על התרגום של הרפתקה בעברית למשחק המקורי.",
+    "metadataSource": "patches-metadata/024_broken_sword_the_shadow_of_the_templars.json",
+    "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/893408704596560/",
+    "communityTranslation": true
   }
 }

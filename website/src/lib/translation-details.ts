@@ -5,6 +5,11 @@ export const translationDetails: Partial<Record<string, {
   status?: Localized;
   edition?: string;
 }>> = {
+  mutazione: {
+    scope: ["בהגדרות השפה בחרו עברית עם ניקוד או בלי ניקוד והחילו את השינויים.", "In Settings → Language, choose Hebrew with or without niqqud and apply the changes."],
+    status: ["בטא ל־macOS בלבד. בחלק מהשורות המעוצבות עלולים להופיע סימני שאלה.", "macOS beta. Some styled dialogue may display question marks."],
+    edition: "Steam · macOS · 12954907",
+  },
   undertale: {
     scope: ["טקסט המשחק בעברית ללא ניקוד. הטקסט שבתמונות נשאר באנגלית.", "Game text in Hebrew without vowel marks. Text embedded in images remains in English."],
     status: ["אלפא. בדיקות משחק ב־Windows עדיין ממתינות.", "Alpha. Windows gameplay testing is pending."],
