@@ -1,0 +1,111 @@
+{
+  "game_id": "full-throttle-remastered",
+  "files": [
+    {
+      "local": "kitor/public/game-art/full-throttle-remastered/cover-en.webp",
+      "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228360/library_600x900.jpg",
+      "object_key": "covers/full-throttle-remastered/en/88048ded6298.webp",
+      "url": "https://assets.kitor.click/covers/full-throttle-remastered/en/88048ded6298.webp",
+      "bytes": 32358,
+      "sha256": "88048ded6298354214ecc8117da1f74ec96a217594604954acc9aed3eae28ffb",
+      "width": 300,
+      "height": 450,
+      "variants": {
+        "240": {
+          "url": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/en/88048ded6298.webp",
+          "bytes": 17489,
+          "sha256": "39e100b04061a1de706bdf002f17691e04ae4e3d6ff141096526c073fa5511d4",
+          "width": 240,
+          "height": 360
+        },
+        "480": {
+          "url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/en/88048ded6298.webp",
+          "bytes": 24577,
+          "sha256": "bb9b77ccb2295ec3f27c6f71c244382d36e5bcaa8df1b6fa479592fffe1148d5",
+          "width": 300,
+          "height": 450
+        },
+        "960": {
+          "url": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/en/88048ded6298.webp",
+          "bytes": 24577,
+          "sha256": "bb9b77ccb2295ec3f27c6f71c244382d36e5bcaa8df1b6fa479592fffe1148d5",
+          "width": 300,
+          "height": 450
+        }
+      }
+    },
+    {
+      "local": "kitor/public/game-art/full-throttle-remastered/cover-he.webp",
+      "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228360/library_600x900.jpg",
+      "object_key": "covers/full-throttle-remastered/he/7bcc55dd1542.webp",
+      "url": "https://assets.kitor.click/covers/full-throttle-remastered/he/7bcc55dd1542.webp",
+      "bytes": 33988,
+      "sha256": "7bcc55dd1542a66f4b60bca6086f976c1defff488d360f3009aa5c6c0975c96e",
+      "width": 300,
+      "height": 450,
+      "variants": {
+        "240": {
+          "url": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/he/7bcc55dd1542.webp",
+          "bytes": 19007,
+          "sha256": "39134d74d9b6df8d185f0e00d41b4fe3d574ba13335719927fc78f42432f3109",
+          "width": 240,
+          "height": 360
+        },
+        "480": {
+          "url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/he/7bcc55dd1542.webp",
+          "bytes": 26469,
+          "sha256": "e29903569b54a8042054948e3ade3a75601cf9b1ddaf02e3574f06db2afd83de",
+          "width": 300,
+          "height": 450
+        },
+        "960": {
+          "url": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/he/7bcc55dd1542.webp",
+          "bytes": 26469,
+          "sha256": "e29903569b54a8042054948e3ade3a75601cf9b1ddaf02e3574f06db2afd83de",
+          "width": 300,
+          "height": 450
+        }
+      }
+    },
+    {
+      "local": "kitor/public/game-art/full-throttle-remastered/banner-he.webp",
+      "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228360/library_hero.jpg",
+      "object_key": "banners/full-throttle-remastered/he/5efc54efddb9.webp",
+      "url": "https://assets.kitor.click/banners/full-throttle-remastered/he/5efc54efddb9.webp",
+      "bytes": 151760,
+      "sha256": "5efc54efddb94a1275ee77964aa6f5979f5d542ef6f742a6e4cb66bb521af6d5",
+      "width": 1860,
+      "height": 620
+    },
+    {
+      "local": "kitor/public/game-art/full-throttle-remastered/main-menu.jpg",
+      "source": "Native Windows Steam build 5061015, Hebrew Kitor patch",
+      "object_key": "screenshots/full-throttle-remastered/8a1908d09c9640bc.jpg",
+      "url": "https://assets.kitor.click/screenshots/full-throttle-remastered/8a1908d09c9640bc.jpg",
+      "bytes": 166334,
+      "sha256": "8a1908d09c9640bcf3523b1b36f075f1c754ef14a8add4963f64d2266604f3d0",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "local": "kitor/public/game-art/full-throttle-remastered/opening-canyon.jpg",
+      "source": "Native Windows Steam build 5061015, Hebrew Kitor patch",
+      "object_key": "screenshots/full-throttle-remastered/23db817ba3968b54.jpg",
+      "url": "https://assets.kitor.click/screenshots/full-throttle-remastered/23db817ba3968b54.jpg",
+      "bytes": 200034,
+      "sha256": "23db817ba3968b548eadb9fd87f21268428466652d319ab5559e71f8890a7df7",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "local": "kitor/public/game-art/full-throttle-remastered/opening-first-line.jpg",
+      "source": "Native Windows Steam build 5061015, Hebrew Kitor patch",
+      "object_key": "screenshots/full-throttle-remastered/35964dd5b2a802ca.jpg",
+      "url": "https://assets.kitor.click/screenshots/full-throttle-remastered/35964dd5b2a802ca.jpg",
+      "bytes": 144219,
+      "sha256": "35964dd5b2a802caa6765cc7c6e90a8aa907ae6f2d5666e42f72bbce7d9bbf25",
+      "width": 1280,
+      "height": 720
+    }
+  ]
+}
