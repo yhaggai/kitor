@@ -4,9 +4,9 @@ on:
   workflow_call:
     secrets:
       KITOR_MONITOR_CLOUDFLARE_TOKEN:
-        required: true
+        required: false
       KITOR_MONITOR_TRIGGER_TOKEN:
-        required: true
+        required: false
 
 permissions:
   contents: read
@@ -40,7 +40,10 @@ jobs:
 
   refresh-dashboard:
     needs: publish
-    uses: ./.github/workflows/refresh-build-dashboard.yml
+    permissions:
+      contents: read
+      id-token: write
+    uses: $/.github/workflows/refresh-build-dashboard.yml
     secrets:
-      KITOR_MONITOR_CLOUDFLARE_TOKEN: ${{ secrets.KITOR_MONITOR_CLOUDFLARE_TOKEN }}
-      KITOR_MONITOR_TRIGGER_TOKEN: ${{ secrets.KITOR_MONITOR_TRIGGER_TOKEN }}
+      KITOR_MONITOR_CLOUDFLARE_TOKEN: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.KITOR_MONITOR_CLOUDFLARE_TOKEN || '' }}
+      KITOR_MONITOR_TRIGGER_TOKEN: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.KITOR_MONITOR_TRIGGER_TOKEN || '' }}

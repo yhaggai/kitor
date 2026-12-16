@@ -84,8 +84,7 @@ jobs:
           cache-dependency-path: tools/contribution-worker/package-lock.json
       - run: npm ci
       - name: Fetch deployment secrets from Infisical
-        if: vars.INFISICAL_PROJECT_SLUG != ''
-        uses: Infisical/secrets-action@8802effbe453d0576cd923567dcc2c97a1f54058 # v1.0.15
+        uses: Infisical/secrets-action@d2e351f16c6ca20d17c85e6c992e04bdeb64e87d # v1.0.18
         with:
           method: oidc
           identity-id: ${{ vars.INFISICAL_IDENTITY_ID }}
@@ -97,23 +96,14 @@ jobs:
         run: node scripts/deployment-config.mjs
       - name: Prepare Worker secrets
         env:
-          GOOGLE_CLIENT_ID: ${{ vars.INFISICAL_PROJECT_SLUG == '' && secrets.GOOGLE_CLIENT_ID || env.GOOGLE_CLIENT_ID }}
-          GOOGLE_CLIENT_SECRET: ${{ vars.INFISICAL_PROJECT_SLUG == '' && secrets.GOOGLE_CLIENT_SECRET || env.GOOGLE_CLIENT_SECRET }}
-          BOT_PRIVATE_KEY: ${{ vars.INFISICAL_PROJECT_SLUG == '' && secrets.BOT_PRIVATE_KEY || env.BOT_PRIVATE_KEY }}
-          RESEND_API_KEY: ${{ vars.INFISICAL_PROJECT_SLUG == '' && secrets.RESEND_API_KEY || env.RESEND_API_KEY }}
-          GITHUB_WEBHOOK_SECRET: ${{ vars.INFISICAL_PROJECT_SLUG == '' && secrets.CONTRIBUTION_WEBHOOK_SECRET || env.CONTRIBUTION_WEBHOOK_SECRET }}
-          GA_MEASUREMENT_ID: ${{ vars.INFISICAL_PROJECT_SLUG == '' && vars.GA_MEASUREMENT_ID || env.GA_MEASUREMENT_ID }}
-          GA_API_SECRET: ${{ vars.INFISICAL_PROJECT_SLUG == '' && secrets.GA_API_SECRET || env.GA_API_SECRET }}
+          GITHUB_WEBHOOK_SECRET: ${{ env.CONTRIBUTION_WEBHOOK_SECRET }}
+          GA_MEASUREMENT_ID: ${{ env.GA_MEASUREMENT_ID || vars.GA_MEASUREMENT_ID }}
         run: node scripts/deployment-secrets.mjs
       - name: Validate deployment bundle
         run: npx --no-install wrangler deploy --config wrangler.deploy.json --env "$DEPLOY_ENV" --dry-run --outdir .wrangler/ci-build
       - name: Apply D1 migrations
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ vars.INFISICAL_PROJECT_SLUG == '' && secrets.CLOUDFLARE_API_TOKEN || env.CLOUDFLARE_API_TOKEN }}
         run: npx --no-install wrangler d1 migrations apply DB --remote --config wrangler.deploy.json --env "$DEPLOY_ENV"
       - name: Deploy Worker and secrets
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ vars.INFISICAL_PROJECT_SLUG == '' && secrets.CLOUDFLARE_API_TOKEN || env.CLOUDFLARE_API_TOKEN }}
         run: npx --no-install wrangler deploy --config wrangler.deploy.json --env "$DEPLOY_ENV" --secrets-file .deploy-secrets.json
       - name: Verify deployment
         run: node scripts/check-deployment.mjs

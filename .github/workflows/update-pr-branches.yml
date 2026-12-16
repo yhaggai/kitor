@@ -3,7 +3,8 @@ name: Update pull request branches
 on:
   push:
     branches: [v1]
-  pull_request:
+  # Uses only base-branch workflow code and GitHub API responses. No PR checkout.
+  pull_request_target: # zizmor: ignore[dangerous-triggers]
     branches: [v1]
     types: [opened, reopened, edited, synchronize]
   workflow_dispatch:
@@ -17,15 +18,30 @@ concurrency:
 
 jobs:
   update:
-    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    if: github.event_name != 'pull_request_target' || github.event.pull_request.head.repo.full_name == github.repository
+    permissions:
+      contents: read
+      pull-requests: read
+      id-token: write
     runs-on: ubuntu-latest
     steps:
+      - name: Fetch pr update secrets from Infisical
+        if: vars.INFISICAL_CI_PROJECT_SLUG != ''
+        uses: Infisical/secrets-action@d2e351f16c6ca20d17c85e6c992e04bdeb64e87d # v1.0.18
+        with:
+          method: oidc
+          identity-id: ${{ vars.INFISICAL_PR_UPDATE_IDENTITY_ID }}
+          project-slug: ${{ vars.INFISICAL_CI_PROJECT_SLUG }}
+          env-slug: prod
+          secret-path: /pr-update
+          secret-name: PR_BRANCH_UPDATE_TOKEN
+          include-imports: 'false'
       - name: Update branches behind v1
         env:
           PR_NUMBER: ${{ github.event.pull_request.number }}
           GH_TOKEN: ${{ github.token }}
           # Use an App token or fine-grained PAT so CI runs after each update.
-          UPDATE_TOKEN: ${{ secrets.PR_BRANCH_UPDATE_TOKEN }}
+          UPDATE_TOKEN: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.PR_BRANCH_UPDATE_TOKEN || env.PR_BRANCH_UPDATE_TOKEN }}
         run: |
           set -euo pipefail
           repo="repos/$GITHUB_REPOSITORY"
@@ -45,7 +61,7 @@ jobs:
             fi
 
             if [[ -z "$UPDATE_TOKEN" ]]; then
-              echo '::error::Set PR_BRANCH_UPDATE_TOKEN with Contents and Pull requests write access to enable automatic updates.'
+              echo '::error::Set PR_BRANCH_UPDATE_TOKEN in the configured credential store with Contents and Pull requests write access to enable automatic updates.'
               exit 1
             fi
 

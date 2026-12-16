@@ -27,6 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      id-token: write
     outputs:
       tag: ${{ steps.release.outputs.tag }}
       matrix: ${{ steps.matrix.outputs.matrix }}
@@ -45,9 +46,20 @@ jobs:
         shell: bash
         run: |
           bun -e 'const raw = process.env.KITOR_CONTRIBUTION_API_URL ?? ""; try { const url = new URL(raw); if (url.protocol !== "https:" || !url.hostname || url.username || url.password || url.search || url.hash || (url.pathname !== "" && url.pathname !== "/")) throw Error(); } catch { console.error("Set KITOR_CONTRIBUTION_API_URL to the production Worker HTTPS origin"); process.exit(1); }'
+      - name: Fetch signing secrets from Infisical
+        if: vars.INFISICAL_CI_PROJECT_SLUG != ''
+        uses: Infisical/secrets-action@d2e351f16c6ca20d17c85e6c992e04bdeb64e87d # v1.0.18
+        with:
+          method: oidc
+          identity-id: ${{ vars.INFISICAL_SIGNING_IDENTITY_ID }}
+          project-slug: ${{ vars.INFISICAL_CI_PROJECT_SLUG }}
+          env-slug: prod
+          secret-path: /signing
+          secret-name: TAURI_SIGNING_PRIVATE_KEY
+          include-imports: 'false'
       - name: Require update signing key
         env:
-          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.TAURI_SIGNING_PRIVATE_KEY || env.TAURI_SIGNING_PRIVATE_KEY }}
         shell: bash
         run: test -n "$TAURI_SIGNING_PRIVATE_KEY"
       - name: Verify on-demand patches are published
@@ -73,6 +85,7 @@ jobs:
     needs: prepare
     permissions:
       contents: write
+      id-token: write
     strategy:
       fail-fast: false
       matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
@@ -90,6 +103,26 @@ jobs:
           targets: ${{ matrix.target }}
       - name: Install frontend dependencies
         run: bun install --frozen-lockfile
+      - name: Fetch signing secrets from Infisical
+        if: ${{ vars.INFISICAL_CI_PROJECT_SLUG != '' && (!inputs.verify_macos || runner.os == 'macOS') }}
+        uses: Infisical/secrets-action@d2e351f16c6ca20d17c85e6c992e04bdeb64e87d # v1.0.18
+        with:
+          method: oidc
+          identity-id: ${{ vars.INFISICAL_SIGNING_IDENTITY_ID }}
+          project-slug: ${{ vars.INFISICAL_CI_PROJECT_SLUG }}
+          env-slug: prod
+          secret-path: /signing
+          include-imports: 'false'
+      - name: Fetch macOS signing secrets from Infisical
+        if: ${{ vars.INFISICAL_CI_PROJECT_SLUG != '' && (runner.os == 'macOS') }}
+        uses: Infisical/secrets-action@d2e351f16c6ca20d17c85e6c992e04bdeb64e87d # v1.0.18
+        with:
+          method: oidc
+          identity-id: ${{ vars.INFISICAL_MACOS_SIGNING_IDENTITY_ID }}
+          project-slug: ${{ vars.INFISICAL_CI_PROJECT_SLUG }}
+          env-slug: prod
+          secret-path: /macos-signing
+          include-imports: 'false'
       - name: Build signed installer and update
         if: ${{ !inputs.verify_macos || runner.os == 'macOS' }}
         working-directory: kitor
@@ -97,15 +130,19 @@ jobs:
           BUILD_TARGET: ${{ matrix.target }}
           BUILD_BUNDLES: ${{ matrix.bundles }}
           KITOR_CONTRIBUTION_API_URL: ${{ vars.KITOR_CONTRIBUTION_API_URL }}
-          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
-          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
-          APPLE_CERTIFICATE: ${{ runner.os == 'macOS' && secrets.APPLE_CERTIFICATE || '' }}
-          APPLE_CERTIFICATE_PASSWORD: ${{ runner.os == 'macOS' && secrets.APPLE_CERTIFICATE_PASSWORD || '' }}
-          APPLE_ID: ${{ runner.os == 'macOS' && secrets.APPLE_ID || '' }}
-          APPLE_PASSWORD: ${{ runner.os == 'macOS' && secrets.APPLE_PASSWORD || '' }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.TAURI_SIGNING_PRIVATE_KEY || env.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD || env.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+          APPLE_CERTIFICATE: ${{ runner.os == 'macOS' && (vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.APPLE_CERTIFICATE || env.APPLE_CERTIFICATE) || '' }}
+          APPLE_CERTIFICATE_PASSWORD: ${{ runner.os == 'macOS' && (vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.APPLE_CERTIFICATE_PASSWORD || env.APPLE_CERTIFICATE_PASSWORD) || '' }}
+          APPLE_ID: ${{ runner.os == 'macOS' && (vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.APPLE_ID || env.APPLE_ID) || '' }}
+          APPLE_PASSWORD: ${{ runner.os == 'macOS' && (vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.APPLE_PASSWORD || env.APPLE_PASSWORD) || '' }}
           APPLE_TEAM_ID: ${{ runner.os == 'macOS' && vars.APPLE_TEAM_ID || '' }}
         shell: bash
         run: |
+          if [[ -z "${TAURI_SIGNING_PRIVATE_KEY:-}" ]]; then
+            echo "::error::TAURI_SIGNING_PRIVATE_KEY is missing from the configured credential store"
+            exit 1
+          fi
           if [[ "$RUNNER_OS" == macOS ]]; then
             for name in APPLE_CERTIFICATE APPLE_CERTIFICATE_PASSWORD APPLE_ID APPLE_PASSWORD APPLE_TEAM_ID; do
               if [[ -z "${!name}" ]]; then
@@ -118,8 +155,8 @@ jobs:
       - name: Verify Mac app and notarize disk image
         if: runner.os == 'macOS'
         env:
-          APPLE_ID: ${{ secrets.APPLE_ID }}
-          APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
+          APPLE_ID: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.APPLE_ID || env.APPLE_ID }}
+          APPLE_PASSWORD: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.APPLE_PASSWORD || env.APPLE_PASSWORD }}
           APPLE_TEAM_ID: ${{ vars.APPLE_TEAM_ID }}
           TARGET: ${{ matrix.target }}
         shell: bash

@@ -11,7 +11,7 @@ Open <http://127.0.0.1:4732>. Search for a game, edit its Hebrew description, an
 
 ## Publishing the feed
 
-Set repository variable `CLOUDFLARE_ACCOUNT_ID` and repository secret `KITOR_DESCRIPTION_R2_TOKEN` with Cloudflare Workers R2 Storage edit access to the account that owns `kitor-assets`. Merge the workflow into `v1`, then run **Publish game descriptions** from the Actions tab if the initial push has not already published the feed. The workflow validates description changes on PRs and uploads the latest `v1` catalog on relevant merges. The public feed is served at <https://assets.kitor.click/catalog/game-descriptions-v1.json>.
+Set repository variable `CLOUDFLARE_ACCOUNT_ID` and configure [Infisical access for the publishing job](../../.github/infisical.md). Store `KITOR_DESCRIPTION_R2_TOKEN` in the `prod` environment at `/descriptions` with Cloudflare Workers R2 Storage edit access to the account that owns `kitor-assets`. Merge the workflow into `v1`, then run **Publish game descriptions** from the Actions tab if the initial push has not already published the feed. The workflow validates description changes on PRs and uploads the latest `v1` catalog on relevant merges. The public feed is served at <https://assets.kitor.click/catalog/game-descriptions-v1.json>.
 
 Desktop builds with feed support check on startup and every 15 minutes while open. A successful response updates the visible description and the local cache. Offline, the app uses the last valid cache, then the bundled description for games missing from it. Reverting a description commit and merging the revert republishes the previous text. The website continues to pick up the same source file through its static build.
 

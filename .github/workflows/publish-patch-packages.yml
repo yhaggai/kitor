@@ -1,0 +1,26 @@
+name: Publish patch packages
+
+on:
+  push:
+    branches: [v1, main]
+    # Only a patch or catalog change should start the patch publishing pipeline.
+    paths:
+      - "patches-workspace/**"
+      - "kitor/patches/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    uses: $/.github/workflows/validate-patch-packages.yml
+
+  publish:
+    needs: validate
+    permissions:
+      contents: write
+      id-token: write
+    uses: $/.github/workflows/deploy-patches.yml
+    secrets:
+      KITOR_MONITOR_CLOUDFLARE_TOKEN: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.KITOR_MONITOR_CLOUDFLARE_TOKEN || '' }}
+      KITOR_MONITOR_TRIGGER_TOKEN: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.KITOR_MONITOR_TRIGGER_TOKEN || '' }}
