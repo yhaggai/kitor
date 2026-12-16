@@ -394,6 +394,7 @@ for (const [en, logical] of Object.values(master)) {
 }
 assert(actions.has("Rows of top shelf liquor that you could never afford on a cop's salary."));
 assert.equal(stripWidths.length, actions.size * 2);
+fs.mkdirSync("evidence", { recursive: true });
 fs.writeFileSync("evidence/action-widths.json", JSON.stringify(stripWidths, null, 2) + "\n");
 console.log({ wrapped, maxLines, widest, descriptionsChecked, descriptionsWrapped });
 
