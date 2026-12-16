@@ -54,7 +54,10 @@ function field() {
 }
 const result = new Map<string, string>();
 for (let i = 0; i < bytes.readUInt32LE(); i++) result.set(field(), field());
-assert.equal(result.size, 3670);
+assert.equal(result.size, 7340);
+const subtitle = "se_ks_tana_26_GRE303";
+assert.ok(result.has("plain:" + subtitle));
+assert.notEqual(result.get(subtitle), result.get("plain:" + subtitle));
 assert.equal(offset, bytes.length);
 assert.equal(result.get("s" + key), dialogue(value));
 console.log("Local Worker edit verified in binary dialogue table");

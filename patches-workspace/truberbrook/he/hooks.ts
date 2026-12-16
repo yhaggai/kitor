@@ -2,6 +2,7 @@ import { copyFileSync, readFileSync, realpathSync, writeFileSync } from "node:fs
 import { resolve } from "node:path";
 import { compile, EditorClass, game, managed, temp } from "./bridge.ts";
 import { visual } from "./extend.ts";
+import { withoutNiqqud } from "./glyph.ts";
 import { dialogue } from "./layout.ts";
 
 const root = realpathSync(process.argv[2] ?? ".");
@@ -113,13 +114,17 @@ function field(text: string) {
   }
   return Buffer.concat([Buffer.from([...size, n]), b]);
 }
+const pointed = [...table];
+for (const [key, value] of pointed) {
+  table.set("plain:" + key, withoutNiqqud(value));
+}
 const header = Buffer.alloc(4);
 header.writeInt32LE(table.size);
 const payload = Buffer.concat([
   header,
   ...Array.from(table, ([key, value]) => [
     field(key),
-    field(key.startsWith("s") ? dialogue(value) : visual(value)),
+    field(key.replace(/^plain:/, "").startsWith("s") ? dialogue(value) : visual(value)),
   ]).flat(),
 ]);
 writeFileSync(resolve(dest, "TruberHE.bin"), payload);

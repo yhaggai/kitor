@@ -5,10 +5,36 @@ if (!GlobalFonts.registerFromPath("fonts/NotoSansHebrew.ttf", "TruberHebrew")) t
 const ctx = createCanvas(220, 220).getContext("2d");
 ctx.font = "700 108px TruberHebrew";
 ctx.fillStyle = "white";
+const hebrewMarks = /[\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7]/gu;
+export function withoutNiqqud(text: string) {
+  return text.normalize("NFD").replace(hebrewMarks, "").normalize("NFC");
+}
+
 export function glyph(s: string) {
   ctx.clearRect(0, 0, 220, 220);
   ctx.fillText(s, 50, 145);
   const pixels = ctx.getImageData(0, 0, 220, 220).data;
+  const base = withoutNiqqud(s);
+  if (base !== s && base) {
+    ctx.clearRect(0, 0, 220, 220);
+    ctx.fillText(base, 50, 145);
+    const unpointed = ctx.getImageData(0, 0, 220, 220).data;
+    const pointed = pixels.slice();
+    // Give the small marks enough weight to survive subtitle downsampling.
+    for (let y = 2; y < 218; y++) {
+      for (let x = 2; x < 218; x++) {
+        const alpha = (y * 220 + x) * 4 + 3;
+        if (pointed[alpha]! < 128 || unpointed[alpha]! > 0) continue;
+        for (let dy = -2; dy <= 2; dy++) {
+          for (let dx = -2; dx <= 2; dx++) {
+            if (dx * dx + dy * dy > 4) continue;
+            const target = alpha + (dy * 220 + dx) * 4;
+            pixels[target] = Math.max(pixels[target]!, pointed[alpha]!);
+          }
+        }
+      }
+    }
+  }
   let x = 220,
     y = 220,
     r = 0,
