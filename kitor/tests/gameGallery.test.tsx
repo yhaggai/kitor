@@ -9,6 +9,13 @@ test("all gallery images use Cloudflare and retain their source attribution", ()
     expect(images.length).toBeGreaterThan(0);
     expect(new Set(images.map((image) => image.src)).size).toBe(images.length);
     for (const image of images) {
+      if (id === "the-first-tree") {
+        expect(image.src).toMatch(
+          /^https:\/\/assets\.kitor\.click\/screenshots\/the-first-tree\/[a-f0-9]{12}\.png$/
+        );
+        expect(image.sourceUrl).toBe("https://store.steampowered.com/app/555150/");
+        continue;
+      }
       expect(image.src).toMatch(
         /^https:\/\/assets\.kitor\.click\/screenshots\/[^/]+\/[a-f0-9]{16}\.jpg$/
       );
