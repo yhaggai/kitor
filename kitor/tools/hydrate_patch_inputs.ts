@@ -119,8 +119,44 @@ export function hydrate(
   }
 }
 
+export function hydrateTruberbrook(root: string) {
+  const folder = "patches-workspace/truberbrook/he";
+  const manifest = JSON.parse(readFileSync(join(root, folder, "patch.osx.candidate.json"), "utf8"));
+  const assets = ["TruberArt.bin", "TruberHE.bin"].map((file) => {
+    const source = manifest.platforms.osx.files.find(
+      (item: { source: { path: string } }) => item.source.path === `payload/${file}`
+    )?.source;
+    if (!source || !/^[a-f0-9]{64}$/.test(source.sha256))
+      throw new Error("Invalid translation digest");
+    return {
+      asset: `${source.sha256}.bin`,
+      destination: `${folder}/payload/${file}`,
+      size: file === "TruberArt.bin" ? 14264140 : 341105,
+      sha256: source.sha256,
+    };
+  });
+  hydrate(
+    root,
+    { schema_version: 1, release_tag: "truberbrook", assets },
+    "",
+    (_, __, asset, dir) => {
+      execFileSync("curl", [
+        "-fsS",
+        "--retry",
+        "2",
+        "--max-time",
+        "120",
+        "--output",
+        join(dir, asset),
+        `https://assets.kitor.click/patches/truberbrook/he/${asset}`,
+      ]);
+    }
+  );
+}
+
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const tools = dirname(fileURLToPath(import.meta.url));
+  hydrateTruberbrook(resolve(tools, "../.."));
   const index = process.argv.indexOf("--repo");
   const repository =
     index < 0 ? (process.env.GITHUB_REPOSITORY ?? "yhaggai/kitor") : process.argv[index + 1];

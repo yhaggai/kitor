@@ -164,5 +164,11 @@
     "he": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png",
     "aspectRatio": 3,
     "en": "https://assets.kitor.click/banners/gemini-rue/en/50d8a1363d84.jpg"
+  },
+  "truberbrook": {
+    "controlsRight": true,
+    "en": "https://assets.kitor.click/banners/truberbrook/en/dbffdca61597.jpg",
+    "he": "https://assets.kitor.click/banners/truberbrook/he/458438218335.png",
+    "aspectRatio": 3.096774193548387
   }
 }

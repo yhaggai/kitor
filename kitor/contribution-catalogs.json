@@ -1,5 +1,20 @@
 [
   {
+    "id": "truberbrook",
+    "game": "truberbrook",
+    "title": "Trüberbrook",
+    "label": "Hebrew",
+    "path": "patches-workspace/truberbrook/he/translation-catalog.csv",
+    "header": ["key", "english", "hebrew"],
+    "key": 0,
+    "speaker": null,
+    "context": [],
+    "english": 1,
+    "editable": [2],
+    "skip": 1,
+    "tokens": "\\[|\\]|μ|ODN|CIA|BND|HVA|FBI|NSA|%|B23|C3H8|RAM|Acer pseudoplatanus|Sherman\\+\\+|Sven_Q45|SpVgg|\\d+|<[^>]*>|\\{[^}]*\\}|\\n"
+  },
+  {
     "id": "drifter",
     "game": null,
     "title": "The Drifter",
