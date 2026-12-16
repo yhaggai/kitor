@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import test from "node:test";
+import { dialogueTokens } from "./dialogue-catalog.ts";
 
 const game = process.env.OPEN_ROADS_GAME;
 const preview = join(import.meta.dirname, "preview/dialogue/open-roads/he/preview");
@@ -80,3 +81,11 @@ test(
     assert.equal(pending.size, 0);
   }
 );
+
+test("Carsequence1/39y23 accepts reordered years but protects values and multiplicity", () => {
+  const original = dialogueTokens("זֶה הָיָה בִּשְׁנוֹת הַ־60. נִדְמֶה לִי שֶׁבַּקַּיִץ שֶׁל 68׳.");
+  assert.deepEqual(original, ["60", "68"]);
+  assert.deepEqual(dialogueTokens("בַּקַּיִץ שֶׁל 68׳, בִּשְׁנוֹת הַ־60."), original);
+  for (const invalid of ["68", "68 61", "68 60 60"])
+    assert.notDeepEqual(dialogueTokens(invalid), original);
+});

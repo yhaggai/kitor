@@ -4,7 +4,8 @@ import configs from "../../../kitor/contribution-catalogs.json" with { type: "js
 
 const config = configs.find((c) => c.id === "open-roads")!;
 const pattern = new RegExp(config.tokens, "g");
-const tokens = (s: string) => JSON.stringify(s.match(pattern) ?? []);
+// Compare token counts regardless of word order, like the desktop and Worker.
+export const dialogueTokens = (s: string) => (s.match(pattern) ?? []).sort();
 const csv = readFileSync(join(import.meta.dirname, "translation-catalog.csv"), "utf8");
 const fields = /"((?:[^"]|"")*)"|([^,"\r\n]*)/y;
 let at = 0;
@@ -50,7 +51,11 @@ export function applyDialogue(merged: Record<string, Record<string, string>>, di
     if (!row || en !== row.en || !he.trim())
       throw Error("Invalid source or missing translation " + key);
     const original = merged[row.table]?.[row.id];
-    if (!original || tokens(original) !== tokens(he) || /[\u202a-\u202e\u2066-\u2069]/.test(he))
+    if (
+      !original ||
+      JSON.stringify(dialogueTokens(original)) !== JSON.stringify(dialogueTokens(he)) ||
+      /[\u202a-\u202e\u2066-\u2069]/.test(he)
+    )
       throw Error("Invalid dialogue tokens " + key);
     merged[row.table][row.id] = he;
     remaining.delete(key);
