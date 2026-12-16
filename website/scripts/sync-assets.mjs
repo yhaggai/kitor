@@ -40,6 +40,13 @@ for (const game of [...registry.games, ...localPreviews.filter((game) => !regist
   for (const lang of ["he", "en"]) {
     const src = covers[lang].src;
     if (!src) continue;
+    if (src === `/covers/${game.scummvm_id}/${lang}.webp`) {
+      const publicPath = src.slice(1);
+      const destination = path.join(root, "public", publicPath);
+      await mkdir(path.dirname(destination), { recursive: true });
+      await copyFile(path.join(repo, "kitor/public", publicPath), destination);
+      continue;
+    }
     if (game.scummvm_id === "sq6" && lang === "he" && src === "/cover-sq6-he.jpg") {
       await copyFile(
         path.join(repo, "kitor/public", src.slice(1)),
