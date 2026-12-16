@@ -377,6 +377,10 @@
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/oxenfree/he/04e6e50d39df.png"
     }
   },
+  "open-roads": {
+    "en": { "src": "/covers/open-roads/en.webp" },
+    "he": { "src": "/covers/open-roads/he.webp" }
+  },
   "the-first-tree": {
     "showEnglishCoverUntilPatched": true,
     "en": {
