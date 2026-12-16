@@ -9,6 +9,44 @@
   },
   "games": [
     {
+      "game_id": "truberbrook",
+      "title": "Trüberbrook",
+      "covers": {
+        "en": {
+          "file": "covers/truberbrook/en/64475af8a2f5.jpg",
+          "sha256": "64475af8a2f5507a02361fd5e443a60f745a0a8fc6ed134f12cd818d906f64ff",
+          "bytes": 79680,
+          "width": 300,
+          "height": 450,
+          "object_key": "covers/truberbrook/en/64475af8a2f5.jpg",
+          "original_url": "https://assets.kitor.click/covers/truberbrook/en/64475af8a2f5.jpg",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/truberbrook/en/64475af8a2f5.jpg",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/truberbrook/en/64475af8a2f5.jpg",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/truberbrook/en/64475af8a2f5.jpg"
+          },
+          "source": "Steam library cache",
+          "source_page": "https://store.steampowered.com/app/757300/"
+        },
+        "he": {
+          "file": "covers/truberbrook/he/7a604300385b.png",
+          "sha256": "7a604300385bb8e20c58365d95532e9af333936868d76211d73def0ce68e9018",
+          "bytes": 3403618,
+          "width": 1024,
+          "height": 1536,
+          "object_key": "covers/truberbrook/he/7a604300385b.png",
+          "original_url": "https://assets.kitor.click/covers/truberbrook/he/7a604300385b.png",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/truberbrook/he/7a604300385b.png",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/truberbrook/he/7a604300385b.png",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/truberbrook/he/7a604300385b.png"
+          },
+          "source": "AI-localized adaptation of Steam artwork",
+          "source_page": "https://store.steampowered.com/app/757300/"
+        }
+      }
+    },
+    {
       "game_id": "nelly-cootalot",
       "title": "Nelly Cootalot: The Fowl Fleet",
       "covers": {
