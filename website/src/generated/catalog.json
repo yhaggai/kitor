@@ -1449,5 +1449,47 @@
     ],
     "translationCredit": "Kitor",
     "steamAppId": 336140
+  },
+  {
+    "id": "full-throttle-remastered",
+    "added_on": "2026-12-16",
+    "title": "Full Throttle Remastered",
+    "title_he": "הילוך שיא (המהדורה המחודשת)",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/en/88048ded6298.webp"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/he/7bcc55dd1542.webp"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": false,
+      "linux": false
+    },
+    "hebrew": false,
+    "localPreview": true,
+    "banner": "https://assets.kitor.click/banners/full-throttle-remastered/he/5efc54efddb9.webp",
+    "screenshot": "https://assets.kitor.click/screenshots/full-throttle-remastered/8a1908d09c9640bc.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/full-throttle-remastered/8a1908d09c9640bc.jpg",
+        "alt": "Full Throttle Remastered — Main menu in Hebrew",
+        "altHe": "תפריט ראשי בעברית בהילוך שיא"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/full-throttle-remastered/23db817ba3968b54.jpg",
+        "alt": "Full Throttle Remastered — The canyon in the opening scene with Hebrew subtitles",
+        "altHe": "הקניון בסצנת הפתיחה עם שתי שורות של כתוביות בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/full-throttle-remastered/35964dd5b2a802ca.jpg",
+        "alt": "Full Throttle Remastered — Ben's first line with Hebrew subtitles",
+        "altHe": "השורה הראשונה של בן בסצנת הפתיחה עם כתוביות בעברית"
+      }
+    ],
+    "translationCredit": "Hebrew Adventure; Kitor native adaptation",
+    "steamAppId": 228360
   }
 ]

@@ -10,6 +10,17 @@ export const translationDetails: Partial<
     }
   >
 > = {
+  "full-throttle-remastered": {
+    scope: [
+      "כתוביות, דיאלוגים, תפריטים ומסכי עזרה ובונוס. בדיקת הטקסט בלוח המטוס עדיין ממתינה.",
+      "Subtitles, dialogue, menus, help and bonus screens. The aircraft panel text still awaits in-game verification.",
+    ],
+    status: [
+      "גרסת בדיקה מקומית ל־Windows. חבילת התרגום עדיין אינה זמינה להורדה ציבורית.",
+      "Local Windows preview. The Hebrew patch is pending public release.",
+    ],
+    edition: "Steam · 5061015",
+  },
   unavowed: {
     scope: [
       "דיאלוגים, בחירות ותפריטים בעברית. ברירת המחדל היא עברית מנוקדת ואפשר לבחור גם בגרסה ללא ניקוד. חלק מהשלטים נשארו באנגלית.",

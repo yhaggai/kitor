@@ -4,6 +4,11 @@ import Layout from "../layouts/Layout.astro";
 import { games } from "../lib/catalog";
 const { locale } = Astro.props as { locale: "he" | "en" };
 const en = locale === "en";
+const sortedGames = [...games].sort(
+  (a, b) => (b.added_on ?? "").localeCompare(a.added_on ?? "") ||
+    a.title.localeCompare(b.title, "en") ||
+    a.id.localeCompare(b.id)
+);
 const catalogPath = en ? "/en/games/" : "/games/";
 const t = (hebrew: string, english: string) => (en ? english : hebrew);
 ---
@@ -28,7 +33,7 @@ const t = (hebrew: string, english: string) => (en ? english : hebrew);
       </label>
     </div>
     <div class="game-grid">
-      {games.map((game) => (
+      {sortedGames.map((game) => (
         <article class="game-entry" data-title={`${game.title} ${game.title_he ?? ""} ${game.id}`.toLocaleLowerCase("he")}>
           <GameCard game={game} href={catalogPath + game.id + "/"} {locale} showGuideTitle />
         </article>

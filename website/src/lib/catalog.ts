@@ -10,6 +10,8 @@ export type CatalogGame = {
   covers: GameBoxProps["covers"];
   platforms: Record<string, boolean>;
   hebrew: boolean;
+  localPreview?: boolean;
+  banner?: string;
   descriptionHe?: string;
   descriptionEn?: string;
   sourceUrl?: string;
