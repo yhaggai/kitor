@@ -12,6 +12,19 @@
   },
   "games": [
     {
+      "game_id": "truberbrook",
+      "title": "Trüberbrook",
+      "hebrew_title": "טרוברברוק",
+      "canonical_artwork_id": "truberbrook",
+      "sha256": "4584382183351075a2961ca92f54124360767291b1a072881b378d433e7597a7",
+      "bytes": 2700212,
+      "width": 1920,
+      "height": 620,
+      "object_key": "banners/truberbrook/he/458438218335.png",
+      "url": "https://assets.kitor.click/banners/truberbrook/he/458438218335.png",
+      "english_url": "https://assets.kitor.click/banners/truberbrook/en/dbffdca61597.jpg"
+    },
+    {
       "game_id": "nelly-cootalot",
       "title": "Nelly Cootalot: The Fowl Fleet",
       "hebrew_title": "נלי קוטלוט: צי העופות",

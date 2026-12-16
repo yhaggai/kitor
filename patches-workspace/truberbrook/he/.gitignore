@@ -1,0 +1,12 @@
+/node_modules/
+/dist/
+/runtime.json
+/source-*.json
+/dialogue-by-id.json
+/ui-by-id.json
+/he.json
+/choices.json
+/ui.json
+/payload/TruberArt.bin
+/audit/*.png
+/payload/TruberHE.bin
