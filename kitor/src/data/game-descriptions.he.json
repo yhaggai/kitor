@@ -1,10 +1,9 @@
 {
-  "the-first-tree": {
-    "description": "שועלה מחפשת את גוריה בנופי אלסקה. בדרך אל העץ הראשון היא מוצאת חפצים מילדותו של ג׳וזף, שמספר לרייצ׳ל על אביו ועל המרחק שנפער ביניהם.",
-    "descriptionEn": "A fox searches for her cubs in Alaska. On the way to the First Tree, she uncovers objects from Joseph’s childhood as he tells Rachel about his father and how they grew apart.",
-    "originalReleaseDate": "2017-09-14",
-    "metadataSource": "patches-workspace/the-first-tree/he/provenance.json",
-    "sourceUrl": "https://store.steampowered.com/app/555150/",
+  "mutazione": {
+    "description": "קאי מפליגה למוטציונה כדי לטפל בסבה החולה. בין שיחות עם השכנים לטיפוח גנים מוזיקליים היא מגלה את סודות הקהילה. צילומי המסך מציגים גרסת ניסיון של התרגום לעברית עם ניקוד.",
+    "descriptionEn": "Kai sails to Mutazione to care for her ailing grandfather. Between tending musical gardens and chatting with neighbors, she uncovers the community’s secrets. These screenshots preview the Hebrew translation with vowel marks.",
+    "metadataSource": "patches-workspace/mutazione/he/README.md",
+    "sourceUrl": "https://store.steampowered.com/app/1080750/",
     "communityTranslation": false
   },
   "sq1sci": {
@@ -253,5 +252,18 @@
     "metadataSource": "patches-metadata/164_gemini_rue.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/2038544370082982",
     "communityTranslation": true
+  },
+  "open-roads": {
+    "description": "בזמן שהן אורזות את חפציה של סבתא, טס ואמה אופל מוצאות בעליית הגג צרור מכתבים ישנים. השתיים יוצאות בעקבות הרמזים למסע בין בתי נופש נטושים, ובדרך מגלות עד כמה שונה הסבתא שהכירה טס מהאמא שאופל זוכרת.",
+    "sourceUrl": "https://store.steampowered.com/app/1497360/Open_Roads/",
+    "communityTranslation": false
+  },
+  "the-first-tree": {
+    "description": "שועלה מחפשת את גוריה בנופי אלסקה. בדרך אל העץ הראשון היא מוצאת חפצים מילדותו של ג׳וזף, שמספר לרייצ׳ל על אביו ועל המרחק שנפער ביניהם.",
+    "descriptionEn": "A fox searches for her cubs in Alaska. On the way to the First Tree, she uncovers objects from Joseph’s childhood as he tells Rachel about his father and how they grew apart.",
+    "originalReleaseDate": "2017-09-14",
+    "metadataSource": "patches-workspace/the-first-tree/he/provenance.json",
+    "sourceUrl": "https://store.steampowered.com/app/555150/",
+    "communityTranslation": false
   }
 }

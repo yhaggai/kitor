@@ -1,10 +1,10 @@
 {
-  "the-first-tree": {
+  "mutazione": {
     "en": {
-      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/en/747a0cf04f00.jpg"
+      "src": "https://assets.kitor.click/covers/mutazione/en/580c62b3ffe9.jpg"
     },
     "he": {
-      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/he/d40912457b08.png"
+      "src": "https://assets.kitor.click/covers/mutazione/en/580c62b3ffe9.jpg"
     }
   },
   "undertale": {
@@ -327,6 +327,14 @@
     },
     "he": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/he/0f2605865513.png"
+    }
+  },
+  "the-first-tree": {
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/en/747a0cf04f00.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/he/d40912457b08.png"
     }
   }
 }

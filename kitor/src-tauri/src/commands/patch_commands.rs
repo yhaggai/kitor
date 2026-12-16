@@ -24,6 +24,7 @@ pub async fn get_all_patches(state: State<'_, AppState>) -> Result<Vec<patch_ser
 
 #[derive(serde::Serialize)]
 pub struct CatalogGame {
+    translation_beta: bool,
     scummvm_id: String,
     tags: Vec<registry_service::Tag>,
     title: String,
@@ -44,6 +45,7 @@ pub fn get_catalog_games_without_patches() -> Result<Vec<CatalogGame>, String> {
         .filter(|game| game.discover_without_patch && game.patches.is_empty())
         .filter_map(|game| {
             Some(CatalogGame {
+                translation_beta: game.is_translation_beta(),
                 supports_current_platform: game.supports_current_platform(),
                 platforms: game.platforms,
                 tags: game.tags,

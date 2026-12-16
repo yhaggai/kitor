@@ -70,6 +70,17 @@
     }
   },
   {
+    "catalog": "open-roads",
+    "source": "key,english,hebrew\nHouseboat/example,Cost $6?,<i>מְחִיר</i> $6?\nHouseboat/second,Cost $6?,מְחִיר $6?\n",
+    "expected": "key,english,hebrew\nHouseboat/example,Cost $6?,<i>עוֹלֶה</i> $6?\nHouseboat/second,Cost $6?,מְחִיר $6?\n",
+    "edits": {
+      "2:Houseboat/example": "<i>עוֹלֶה</i> $6?"
+    },
+    "rejected": {
+      "2:Houseboat/example": "עוֹלֶה $7?"
+    }
+  },
+  {
     "catalog": "the-first-tree",
     "source": "id,context,english,hebrew\r\n01_intro_01,rachel,Are you awake? I thought I heard you get up.,אַתָּה עֵר? נִדְמֶה לִי שֶׁשָּׁמַעְתִּי אוֹתְךָ קָם.\r\nlevel0/1618,UI,Version {version},גִּרְסָה {version}\r\n",
     "expected": "id,context,english,hebrew\r\n01_intro_01,rachel,Are you awake? I thought I heard you get up.,עֵר? נִדְמֶה לִי שֶׁשָּׁמַעְתִּי אוֹתְךָ קָם.\r\nlevel0/1618,UI,Version {version},גִּרְסָה {version}\r\n",
