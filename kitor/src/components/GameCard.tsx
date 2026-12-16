@@ -480,8 +480,8 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
                       }[game.health.patch_status]
                     }
                   </p>
-                  {game.health.details.map((detail, index) => (
-                    <p key={`${index}-${detail}`}>{detail}</p>
+                  {[...new Set(game.health.details)].map((detail) => (
+                    <p key={detail}>{detail}</p>
                   ))}
                   <p>
                     {t("Checked")} {new Date(game.health.checked_at).toLocaleTimeString()}
@@ -748,9 +748,13 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
 
       <InstallPatchDialog
         gameId={game.scummvm_id}
-        onCancel={patchInstallRunId ? () => {
-          void invoke("cancel_game_install", { runId: patchInstallRunId });
-        } : undefined}
+        onCancel={
+          patchInstallRunId
+            ? () => {
+                void invoke("cancel_game_install", { runId: patchInstallRunId });
+              }
+            : undefined
+        }
         updating={!!updatePatch}
         gameTitle={displayTitle}
         open={state.showInstallDialog}

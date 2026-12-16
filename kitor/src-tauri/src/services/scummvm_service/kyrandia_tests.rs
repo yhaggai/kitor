@@ -98,11 +98,14 @@ async fn running_game_reports_exit() {
 }
 
 #[test]
-fn launch_signature_is_isolated_and_refreshed_after_patching() {
+fn launch_signature_is_isolated_and_refreshed_with_a_legacy_cache() {
     let root = tempfile::tempdir().unwrap();
     let data = root.path().join("data");
     let staging = root.path().join("launch");
     std::fs::create_dir(&data).unwrap();
+    std::fs::create_dir(&staging).unwrap();
+    let legacy_cache = staging.join("GEMCUT.PAK");
+    std::fs::write(&legacy_cache, b"legacy").unwrap();
     let behavior = for_game("kyra1-cd").unwrap();
     let original = behavior.launch_profile(false);
     let patched = behavior.launch_profile(true);
@@ -111,6 +114,7 @@ fn launch_signature_is_isolated_and_refreshed_after_patching() {
     std::fs::write(data.join("gemcut.pak"), b"original").unwrap();
     std::fs::write(data.join("FATE.PAK"), b"conflicting signature").unwrap();
     let (launch, extra) = scummvm_paths(&original, &data, &staging).unwrap();
+    assert_eq!(launch, staging.join("scummvm-detection"));
     assert_eq!(extra.as_deref(), Some(data.as_path()));
     assert_eq!(std::fs::read(launch.join("GEMCUT.PAK")).unwrap(), b"original");
     assert!(!launch.join("FATE.PAK").exists());
@@ -121,5 +125,6 @@ fn launch_signature_is_isolated_and_refreshed_after_patching() {
         (launch.clone(), Some(data.clone()))
     );
     assert_eq!(std::fs::read(launch.join("GEMCUT.PAK")).unwrap(), b"patched");
+    assert_eq!(std::fs::read(legacy_cache).unwrap(), b"legacy");
     assert!(data.join("FATE.PAK").exists());
 }

@@ -29,8 +29,14 @@ test("upstream changes outside edited rows are kept and edited rows must still m
   const config = catalog("undertale");
   const upstream = source.replace("other,Hi/", "other,Hello/");
   assert.ok(await editedRowsMatch(source, upstream, edits, config));
-  assert.equal(await apply(upstream, edits, config), fixtures[0].expected.replace("other,Hi/", "other,Hello/"));
-  assert.equal(await editedRowsMatch(source, source.replace("demo,Hi/", "demo,Hello/"), edits, config), false);
+  assert.equal(
+    await apply(upstream, edits, config),
+    fixtures[0].expected.replace("other,Hi/", "other,Hello/")
+  );
+  assert.equal(
+    await editedRowsMatch(source, source.replace("demo,Hi/", "demo,Hello/"), edits, config),
+    false
+  );
   const removed = source.replace("demo,Hi/,שלום/,draft,\r\n", "");
   assert.equal(await editedRowsMatch(source, removed, edits, config), false);
   assert.equal(await editedRowsMatch(removed, source, edits, config), false);
@@ -53,7 +59,11 @@ test("canonical source resolves the default branch head and preserves the review
     endpoints.delete(url);
     return response;
   });
-  assert.deepEqual(await canonical(base, "token", config), { branch: "v1", sha: head, csv: fixtures[0].source });
+  assert.deepEqual(await canonical(base, "token", config), {
+    branch: "v1",
+    sha: head,
+    csv: fixtures[0].source,
+  });
   assert.equal(endpoints.size, 0);
 });
 
@@ -77,7 +87,9 @@ test("an existing PR can accept edits only if its fork has the same edited rows"
     assert.ok(url.endsWith(`/contents/${config.path}?ref=${fork}`));
     return new Response(source);
   });
-  assert.ok(await canAppendPR(pr, input, source.replace("other,Hi/", "other,Hello/"), "token", config));
+  assert.ok(
+    await canAppendPR(pr, input, source.replace("other,Hi/", "other,Hello/"), "token", config)
+  );
   assert.equal(
     await canAppendPR(pr, input, source.replace("demo,Hi/", "demo,Hello/"), "token", config),
     false

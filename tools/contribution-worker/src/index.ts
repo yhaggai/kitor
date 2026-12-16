@@ -2,7 +2,15 @@ import { recordAppOpen } from "./analytics";
 import { auth, user } from "./auth";
 import { catalog, catalogIds } from "./catalogs";
 import { apply, editedRowsMatch, validate } from "./csv";
-import { appendPR, canAppendPR, canonical, findOpenPR, installation, openPR, source } from "./github";
+import {
+  appendPR,
+  canAppendPR,
+  canonical,
+  findOpenPR,
+  installation,
+  openPR,
+  source,
+} from "./github";
 import { drainNotifications, reconcileReleases, webhook } from "./notifications";
 import { saveConsent, setContributionEmails, unsubscribe } from "./preferences";
 import { body, type Env, HttpError, hash, json, limit, now, random } from "./shared";
@@ -73,24 +81,27 @@ export default {
           if (csv === original) throw new HttpError(400, "No corrections to submit");
           if ((await hash(csv)) !== input.digest)
             throw new HttpError(409, "Preview differs from canonical corrections");
-          const upstream = sha === input.base_sha ? original : await source(config.path, sha, token);
+          const upstream =
+            sha === input.base_sha ? original : await source(config.path, sha, token);
           let current = input;
           if (sha !== input.base_sha) {
             if (!(await editedRowsMatch(original, upstream, input.edits, config)))
-              throw new HttpError(409, "An edited line changed upstream. Reopen the draft and review that correction.");
+              throw new HttpError(
+                409,
+                "An edited line changed upstream. Reopen the draft and review that correction."
+              );
             csv = await apply(upstream, input.edits, config);
             current = { ...input, base_sha: sha, digest: await hash(csv) };
           }
           stage = "github-pr";
           const candidate = await findOpenPR(env, contributor.id, branch, token, config);
-          const open = candidate && await canAppendPR(candidate, current, upstream, token, config)
-            ? candidate
-            : undefined;
+          const open =
+            candidate && (await canAppendPR(candidate, current, upstream, token, config))
+              ? candidate
+              : undefined;
           if (open) csv = "";
           // A retry must never reuse an orphaned branch built from a different upstream commit.
-          let id = sha === input.base_sha
-            ? fingerprint
-            : await hash(`${fingerprint}:${sha}`);
+          let id = sha === input.base_sha ? fingerprint : await hash(`${fingerprint}:${sha}`);
           for (;;) {
             const previous = await env.DB.prepare(
               "SELECT url FROM submissions WHERE id=? AND status='complete'"
