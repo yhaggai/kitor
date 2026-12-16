@@ -16,7 +16,7 @@ The package builder verifies and assembles the checked-in deltas. The three inpu
 
 The 12 I2 tables in resources.assets each append he-IL (pointed) and he (plain) after the original language columns. NonSystemStrings also has two new menu terms. Assembly-CSharp.dll registers both names and codes in LanguageSettingSelector, extends the non-Latin and RTL lists and selects the shared font. The texture in resources.assets.resS retains the Arabic glyphs. [The atlas map](audit/clusters.json) indexes the 376 additional clusters from U+E100 in order. See [glyph bounds](audit/bounds.json) and [the atlas proof](audit/proof.png).
 
-Both Hebrew columns were decoded and compared against 11,124 source entries. All 189,477 original language values survived. Forward and reverse deltas were checked on copies. The staged macOS app launched. Switching between both modes, persistence, dialogue wrapping and reveal still need gameplay verification. Hebrew uses a single regular face. No public release is registered.
+Both Hebrew columns were decoded and compared against 11,124 source entries. All 189,477 original language values survived. Forward and reverse deltas were checked on copies. The staged macOS app launched. Switching between both modes, persistence, dialogue wrapping and reveal still need gameplay verification. Hebrew uses a single regular face. [Download the macOS beta](https://github.com/yhaggai/kitor/releases/download/patch-mutazione-he-v0.1.0-beta.1/mutazione-he-0.1.0-beta.1-osx.zip). Pointed Hebrew was checked at the harbor and on the ferry. Some styled text showed question marks.
 
 ## Pronunciation and voices
 
