@@ -312,5 +312,13 @@
     "he": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/he/0f2605865513.png"
     }
+  },
+  "broken-sword-reforged": {
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/en/7ccf2deeacee.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/he/65337e87e0ba.png"
+    }
   }
 }

@@ -48,8 +48,37 @@ export async function labelHebrew(path: string) {
     assert.equal(writeSync(fd,updated,0,updated.length,offset),updated.length)
     dir.writeUInt32LE(offset,p+4)
     dir.writeUInt32LE(updated.length,p+8)
+    let replaced=0
+    for(let i=16;i<dir.length;i+=16){
+      const key=dir.readUInt32LE(i)
+      if(!titles.has(key)) continue
+      assert.equal(dir.readUInt32LE(i+12),0)
+      const title=await hebrewTitle(key,read(dir.readUInt32LE(i+4),dir.readUInt32LE(i+8)))
+      assert(title)
+      const end=fstatSync(fd).size
+      assert.equal(writeSync(fd,title,0,title.length,end),title.length)
+      dir.writeUInt32LE(end,i+4)
+      dir.writeUInt32LE(title.length,i+8)
+      replaced++
+    }
+    assert.equal(replaced,1)
     assert.equal(writeSync(fd,dir,0,dir.length,0),dir.length)
     console.log(path,frame)
     return true
   } finally {closeSync(fd)}
+}
+
+const titles = new Map<number,[number,number]>([
+  [0x21deff02,[421,181]], [0xd16e5cad,[632,272]],
+  [0x80fdba58,[843,363]], [0xe01c75ae,[1264,544]],
+  [0x215dde20,[1517,655]], [0xffbb9f34,[1517,655]]
+])
+
+export async function hebrewTitle(key:number, original:Buffer) {
+  const size=titles.get(key)
+  if(!size) return
+  const {width,height,format}=await sharp(original).metadata()
+  assert.deepEqual([width,height,format],[...size,'webp'])
+  return sharp('title-he.png').trim().resize(...size,{fit:'contain',background:'#00000000'})
+    .webp({lossless:true}).toBuffer()
 }

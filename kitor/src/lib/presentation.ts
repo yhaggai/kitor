@@ -25,7 +25,7 @@ const classicTitles: Record<string, string> = {
 };
 
 function coverLanguage(id: string, installed: boolean) {
-  return (id === "gemini-rue" || id === "shivah") && !installed ? "en" : "he";
+  return (id === "broken-sword-reforged" || id === "gemini-rue" || id === "shivah") && !installed ? "en" : "he";
 }
 
 function artwork(
