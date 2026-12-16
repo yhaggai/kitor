@@ -57,7 +57,9 @@ const storeLinks = [
       <div class="game-guide-copy">
         <h1><bdi>{searchTitle}</bdi></h1>
         {!en && game.title_he && <p class="quiet"><bdi>{game.title}</bdi></p>}
-        <p class="lead">{game.hebrew
+        <p class="lead">{game.localPreview && details?.status
+          ? status
+          : game.hebrew
           ? t("רוצים לשחק בעברית? הורידו את קיטור והוסיפו את העותק שלכם של המשחק לקיטור.", "Want to play in Hebrew? Download Kitor and add your own copy of the game.")
           : t("רוצים לשחק? הורידו את קיטור והוסיפו את העותק שלכם של המשחק לקיטור. למשחק הזה אין כרגע תרגום בקיטור.", "Want to play? Download Kitor and add your own copy of the game. Kitor does not currently offer a Hebrew patch for this title.")}
         </p>
@@ -109,7 +111,7 @@ const storeLinks = [
         <dd>{status}</dd>
         <dt>{t("גרסאות נתמכות", "Supported editions")}</dt>
         <dd>
-          {game.hebrew ? (
+          {game.hebrew || game.localPreview ? (
             <>
               {details?.edition && <div><bdi>{details.edition}</bdi></div>}
               {platforms.length > 0 && <div><bdi>{platforms.join(" · ")}</bdi></div>}
@@ -139,6 +141,9 @@ const storeLinks = [
       )}
     </section>
 
+    {game.banner && (
+      <img class="game-guide-screenshot" src={game.banner} alt="" loading="lazy" />
+    )}
     {game.screenshots?.length ? (
       <section class="game-guide-section">
         <h2>{t("צילומי מסך", "Screenshots")}</h2>
