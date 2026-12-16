@@ -1,0 +1,16 @@
+[
+  {
+    "id": "room16.crm.539946",
+    "english": "Bugd",
+    "script": "oBugs",
+    "index": 2,
+    "sprite": 6777
+  },
+  {
+    "id": "room65.crm.561234",
+    "english": "Fireground",
+    "script": "oForeground",
+    "index": 0,
+    "sprite": 9666
+  }
+]

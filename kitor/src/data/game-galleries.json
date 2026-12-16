@@ -1,4 +1,30 @@
 {
+  "unavowed": [
+    {
+      "src": "https://assets.kitor.click/screenshots/unavowed/f4613169069454a8.jpg",
+      "alt": "A silhouette above the rain-soaked skyline during the rooftop ritual — Unavowed with pointed Hebrew subtitles",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/unavowed/he/README.md#gallery",
+      "altHe": "טקס על הגג בגשם מול קו הרקיע של ניו יורק עם כתוביות בעברית מנוקדת"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/unavowed/d69edbc9475a08f4.jpg",
+      "alt": "The Astor Place subway entrance and cube at dusk — Unavowed with pointed Hebrew subtitles",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/unavowed/he/README.md#gallery",
+      "altHe": "תחנת הרכבת התחתית והקובייה באסטור פלייס עם כתוביות בעברית מנוקדת"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/unavowed/9bebdc61dfe098b3.jpg",
+      "alt": "Under the Bricks Theater in Brooklyn, one year earlier — Unavowed with pointed Hebrew subtitles",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/unavowed/he/README.md#gallery",
+      "altHe": "התיאטרון בברוקלין שנה קודם לכן עם כתוביות בעברית מנוקדת"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/unavowed/0070442f66b18701.jpg",
+      "alt": "The neon doorway of Sammy’s bar in the Bronx — Unavowed with pointed Hebrew subtitles",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/unavowed/he/README.md#gallery",
+      "altHe": "שלט הניאון בכניסה לבר של סמי בברונקס עם כתוביות בעברית מנוקדת"
+    }
+  ],
   "sq1sci": [
     {
       "src": "https://assets.kitor.click/screenshots/sq1sci/6c041c3b9983892c.jpg",

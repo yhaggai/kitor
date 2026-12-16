@@ -851,6 +851,31 @@
           "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/80310/header.jpg"
         }
       ]
+    },
+    {
+      "game_id": "unavowed",
+      "title": "Unavowed",
+      "hebrew_title": "הנסתרים",
+      "canonical_artwork_id": "unavowed",
+      "local_file": "publish/banners/unavowed/he/2fe2ea8151e7.png",
+      "object_key": "banners/unavowed/he/2fe2ea8151e7.png",
+      "bytes": 2607139,
+      "width": 2172,
+      "height": 724,
+      "sha256": "2fe2ea8151e7769acaa8eb01b080a5b1e733378f8ca84fdcd2505a207cebb72f",
+      "url": "https://assets.kitor.click/banners/unavowed/he/2fe2ea8151e7.png",
+      "sources": [
+        {
+          "source": "Steam",
+          "source_page": "https://store.steampowered.com/app/336140/",
+          "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/336140/library_hero.jpg"
+        }
+      ],
+      "generation_tool": "OpenAI ImageGen",
+      "generated_on": "2026-12-16",
+      "review": "Hebrew title and framing visually inspected. AI adaptation with differences in faces, lighting and fine details.",
+      "generation_prompt": "Produce a very wide 3:1 landscape game-page banner. The first image is the original wide Steam hero. Preserve its four figures, exact positions, faces, palette, magic and stormy skyline. Add the elegant title plaque from the second image in the lower center across the torsos below the faces, with the same luminous Hebrew word הנסתרים exactly, right to left. Use only the title plaque from the second image. Keep the entire plaque within the middle 45% of the width and within the middle 65% of the height. Keep all four heads well inside the frame. No other lettering.",
+      "title_reference": "covers/unavowed/he/8acf39c67f81.png"
     }
   ]
 }

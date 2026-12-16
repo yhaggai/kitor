@@ -9917,6 +9917,56 @@
           "edit_target": "covers/moomin-midsummer-madness/en/889e60283031.png"
         }
       }
+    },
+    {
+      "game_id": "unavowed",
+      "title": "Unavowed",
+      "title_he": "הנסתרים",
+      "covers": {
+        "en": {
+          "file": "covers/unavowed/en/2d13aeca30cc.jpg",
+          "object_key": "covers/unavowed/en/2d13aeca30cc.jpg",
+          "bytes": 74186,
+          "width": 300,
+          "height": 450,
+          "sha256": "2d13aeca30ccbd614f2dc49eee2b683c3110fcbba8ede46a913f76da0aee9b71",
+          "original_url": "https://assets.kitor.click/covers/unavowed/en/2d13aeca30cc.jpg",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/unavowed/en/2d13aeca30cc.jpg",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/unavowed/en/2d13aeca30cc.jpg",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/unavowed/en/2d13aeca30cc.jpg"
+          },
+          "source": "Steam library portrait",
+          "source_page": "https://store.steampowered.com/app/336140/",
+          "source_image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/336140/library_600x900.jpg",
+          "kind": "original",
+          "retrieved_on": "2026-12-16"
+        },
+        "he": {
+          "file": "covers/unavowed/he/8acf39c67f81.png",
+          "object_key": "covers/unavowed/he/8acf39c67f81.png",
+          "bytes": 2068594,
+          "width": 1024,
+          "height": 1536,
+          "sha256": "8acf39c67f81ea778f376f949981b9017df8a9d0b2bc6e3261c5bd31d29053ad",
+          "original_url": "https://assets.kitor.click/covers/unavowed/he/8acf39c67f81.png",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/unavowed/he/8acf39c67f81.png",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/unavowed/he/8acf39c67f81.png",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/unavowed/he/8acf39c67f81.png"
+          },
+          "source": "Steam library portrait",
+          "source_page": "https://store.steampowered.com/app/336140/",
+          "source_image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/336140/library_600x900.jpg",
+          "kind": "ai-localized-artwork",
+          "generation_tool": "OpenAI ImageGen",
+          "generated_on": "2026-12-16",
+          "review": "Hebrew title and framing visually inspected. AI adaptation with differences in faces, lighting and fine details.",
+          "hebrew_title": "הנסתרים",
+          "edit_target": "covers/unavowed/en/2d13aeca30cc.jpg",
+          "generation_prompt": "Edit this official Unavowed portrait cover for its Hebrew localization. Preserve the exact portrait 2:3 framing, original artwork, facial likenesses, four characters, lighting, magic, rain and colors, and the ornate black title plaque. Change only the English Unavowed title inside the black plaque to the single Hebrew word הנסתרים (right-to-left letters ה נ ס ת ר י ם), no vowel marks. Beautiful legible fantasy Hebrew lettering with luminous white gold core and copper red outlines and the same ornamental serifs. No additional text or logos."
+        }
+      }
     }
   ],
   "updated_on": "2026-10-25"

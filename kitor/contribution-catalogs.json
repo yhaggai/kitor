@@ -333,5 +333,19 @@
     "context": [0],
     "skip": 1,
     "tokens": "\\|[^|]+\\||%[sdif]|\\\\[0-9a-fA-F]{2}"
+  },
+  {
+    "id": "unavowed",
+    "game": "unavowed",
+    "title": "Unavowed",
+    "label": "Hebrew with niqqud",
+    "path": "patches-workspace/unavowed/he/unavowed-contributions.csv",
+    "header": ["id", "context", "english", "hebrew"],
+    "key": 0,
+    "context": [1],
+    "english": 2,
+    "editable": [3],
+    "skip": 1,
+    "tokens": "^&[0-9]+|%[sdif]|\\{[^{}\\r\\n]+\\}"
   }
 ]
