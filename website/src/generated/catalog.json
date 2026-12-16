@@ -1,5 +1,48 @@
 [
   {
+    "id": "little-misfortune",
+    "tags": [
+      "hot-kitor",
+      "indie",
+      "story"
+    ],
+    "added_on": "2026-12-16",
+    "title": "Little Misfortune",
+    "title_he": "ליטל מיספורצ׳ן",
+    "covers": {
+      "showEnglishCoverUntilPatched": true,
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/little-misfortune/en/90e78404b594.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/little-misfortune/he/b62bbf382d14.png"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "הרפתקה סיפורית מאת Killmonday Games. ילדה בת שמונה בשם מיספורצ׳ן יוצאת ליער בחברת מר קול בחיפוש אחר אושר נצחי לאמה. הבחירות שלה משפיעות על הסיפור.",
+    "sourceUrl": "https://store.steampowered.com/app/714120/",
+    "screenshot": "/screenshots/little-misfortune/bedroom.jpg",
+    "screenshots": [
+      {
+        "src": "/screenshots/little-misfortune/bedroom.jpg",
+        "alt": "Misfortune in her bedroom as the narrator introduces her, with pointed Hebrew subtitles",
+        "altHe": "מיספורצ׳ן בחדרה כשהמספר מציג אותה, עם כתוביות בעברית מנוקדת"
+      },
+      {
+        "src": "/screenshots/little-misfortune/pause-menu.jpg",
+        "alt": "The Hebrew pause menu over Misfortune’s bedroom",
+        "altHe": "תפריט ההשהיה בעברית בחדרה של מיספורצ׳ן"
+      }
+    ],
+    "translationCredit": "Kitor",
+    "steamAppId": 714120
+  },
+  {
     "id": "truberbrook",
     "tags": [
       "hot-kitor",

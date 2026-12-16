@@ -1,0 +1,29 @@
+{
+  "menu": {
+    "originalLabel": "SUBTITLES",
+    "hebrew": "כְּתוּבִיּוֹת"
+  },
+  "subtitle": {
+    "hebrew": "רֶגַע, מַר קוֹל! קָרָאתִי אֶת <b>Steam</b>, וְזֶה כָּתוּב בְּעַמּוּד 12. אַתָּה בָּא אִתִּי לַיַּעַר?",
+    "narrowLayout": true
+  },
+  "choice": {
+    "hebrew": "<i>לֹא, תּוֹדָה.</i>"
+  },
+  "menuLabels": {
+    "NEW GAME": "מִשְׂחָק חָדָשׁ",
+    "CONTINUE": "הֶמְשֵׁךְ",
+    "OPTIONS": "אֶפְשָׁרוּיוֹת",
+    "LANGUAGE": "שָׂפָה",
+    "HEBREW": "עִבְרִית",
+    "Move with WASD or DIRECTIONAL KEYS.": "לְהֲלִיכָה: WASD אוֹ מַקְשֵׁי הַחִצִּים.",
+    "Interact with E or SPACEBAR.": "לִפְעֻלָּה: E אוֹ מַקֵּשׁ הָרֶוַח.",
+    "Throw glitter with F.": "לִזְרִיקַת נַצְנַצִּים: F.",
+    "Click on LEFT MOUSE BUTTON to walk.": "לְהֲלִיכָה: לַחְצָן שְׂמָאלִי בָּעַכְבָּר.",
+    "Press on LEFT MOUSE BUTTON to interact.": "לִפְעֻלָּה: לַחְצָן שְׂמָאלִי בָּעַכְבָּר.",
+    "Click on Misfortune to throw glitter.": "לִזְרִיקַת נַצְנַצִּים: לַחֲצוּ עַל מִיסְפוֹרְצֶ׳ן.",
+    "Move LEFT STICK to walk.": "לְהֲלִיכָה: הָזִיזוּ אֶת הַסְּטִיק הַשְּׂמָאלִי.",
+    "Press A to interact.": "לִפְעֻלָּה: לַחֲצוּ עַל A.",
+    "Press Y to throw glitter.": "לִזְרִיקַת נַצְנַצִּים: לַחֲצוּ עַל Y."
+  }
+}
