@@ -1,0 +1,36 @@
+{
+  "status": "packaged_unverified",
+  "release_ready": false,
+  "game_id": "little-misfortune",
+  "catalog": "patches-metadata/180_little_misfortune.json",
+  "date": "2026-12-15",
+  "source": "https://store.steampowered.com/app/714120/",
+  "translation": "Original Kitor Hebrew localization, see TRANSLATION.md for model provenance. No upstream patch.",
+  "supported_builds": [
+    {
+      "store": "steam",
+      "platform": "osx",
+      "build_id": "4197939",
+      "depot_id": "714123",
+      "manifest_id": "5294680053252111094",
+      "evidence": "patches-workspace/little-misfortune/he/provenance.json"
+    },
+    {
+      "store": "steam",
+      "platform": "windows",
+      "build_id": "4197939",
+      "depot_id": "714121",
+      "manifest_id": "7662918906800596140",
+      "evidence": "patches-workspace/little-misfortune/he/provenance.json"
+    }
+  ],
+  "architecture": "x86_64",
+  "runtime": "Unity 2018.3.5f1 Mono, Steam, xdelta3",
+  "license": "Assistant OFL included. Bundled xdelta3 from pajama payload. Redistribution review pending.",
+  "checks": "Install and uninstall verified for both original assemblies on macOS. All nine bedroom tutorial mappings verified in pointed and unpointed Hebrew. Native gameplay validation pending.",
+  "version": "0.1.2",
+  "filename": "little-misfortune-he-0.1.2.zip",
+  "checksum": "1710ad4197bbb3aca745fd58d8ec5ff66e1a9e22f0dc99e9c84c2450209b4e6a",
+  "file_size": 2180199,
+  "release_revision": 3
+}

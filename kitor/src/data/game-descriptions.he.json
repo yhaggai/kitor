@@ -1,4 +1,10 @@
 {
+  "little-misfortune": {
+    "description": "הרפתקה סיפורית מאת Killmonday Games. ילדה בת שמונה בשם מיספורצ׳ן יוצאת ליער בחברת מר קול בחיפוש אחר אושר נצחי לאמה. הבחירות שלה משפיעות על הסיפור.",
+    "metadataSource": "patches-metadata/180_little_misfortune.json",
+    "sourceUrl": "https://store.steampowered.com/app/714120/",
+    "communityTranslation": false
+  },
   "mutazione": {
     "description": "קאי מפליגה למוטציונה כדי לטפל בסבה החולה. בין שיחות עם השכנים לטיפוח גנים מוזיקליים היא מגלה את סודות הקהילה. צילומי המסך מציגים גרסת ניסיון של התרגום לעברית עם ניקוד.",
     "descriptionEn": "Kai sails to Mutazione to care for her ailing grandfather. Between tending musical gardens and chatting with neighbors, she uncovers the community’s secrets. These screenshots preview the Hebrew translation with vowel marks.",
