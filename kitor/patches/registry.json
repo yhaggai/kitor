@@ -4499,14 +4499,16 @@
               "platform": "windows",
               "depot_id": "388881",
               "manifest_id": "3021993810711723171",
-              "evidence": "patches-workspace/oxenfree/he/provenance.json"
+              "evidence": "patches-workspace/oxenfree/he/provenance.json",
+              "build_id": "21724823"
             },
             {
               "store": "steam",
               "platform": "osx",
               "depot_id": "388882",
               "manifest_id": "2676463719963793922",
-              "evidence": "patches-workspace/oxenfree/he/provenance.json"
+              "evidence": "patches-workspace/oxenfree/he/provenance.json",
+              "build_id": "21724823"
             }
           ]
         }

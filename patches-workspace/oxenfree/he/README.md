@@ -49,6 +49,6 @@ was observed using Hebrew via the saved preference before packaging. That sessio
 logged a ForceUIUpdate exception on menu initialization and Steam errors outside
 Steam. Check both during the packaged gameplay pass.
 
-Pending before release are native Windows testing, patched gameplay on both systems,
-subtitle timing and choice rendering, save/load, managed downloads in the desktop UI,
-and release publication. The registry URL is reserved for the future release.
+The GitHub release asset matches the registry URL, SHA-256, and size.
+Native Windows testing, patched gameplay on both systems, subtitle timing and
+choice rendering, save/load, and managed desktop downloads still need verification.
