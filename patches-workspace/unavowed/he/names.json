@@ -1,0 +1,1878 @@
+{
+  "Eli": {
+    "אילי": "אִילַי",
+    "status": "audio reviewed",
+    "source": "room4.crm.774715",
+    "audio": ["eli349.ogg"]
+  },
+  "Mandy": {
+    "מנדי": "מַנְדִי",
+    "status": "audio reviewed",
+    "source": "room4.crm.775178",
+    "aliasOf": "Mandana",
+    "audio": ["eli1789.ogg"]
+  },
+  "Serena": {
+    "סרינה": "סֶרִינָה",
+    "status": "audio reviewed",
+    "source": "dialog.2.2",
+    "audio": ["mher25.ogg", "fher25.ogg"]
+  },
+  "Zack": {
+    "זק": "זַק",
+    "status": "audio reviewed",
+    "source": "dialog.2.5",
+    "audio": ["mher27.ogg", "fher27.ogg"]
+  },
+  "Morey": {
+    "מורי": "מוֹרִי",
+    "status": "audio reviewed",
+    "source": "dialog.2.11",
+    "audio": ["zack32.ogg"]
+  },
+  "Broadway": {
+    "ברודווי": "בְּרוֹדְוֵי",
+    "status": "audio reviewed",
+    "source": "dialog.5.15",
+    "audio": ["zack42.ogg"]
+  },
+  "Brooklyn": {
+    "ברוקלין": "בְּרוּקְלִין",
+    "status": "audio reviewed",
+    "source": "gui.8303507",
+    "audio": ["mand575.ogg", "vick803.ogg"]
+  },
+  "Logan": {
+    "לוגן": "לוֹגָן",
+    "status": "audio reviewed",
+    "source": "dialog.6.1",
+    "audio": ["eli2203.ogg"]
+  },
+  "Jonah": {
+    "ג'ונה": "גּ'וֹנָה",
+    "status": "audio reviewed",
+    "source": "dialog.7.6",
+    "audio": ["samm13.ogg"]
+  },
+  "Sammy": {
+    "סמי": "סַמִּי",
+    "status": "audio reviewed",
+    "source": "dialog.7.19",
+    "audio": ["loga1262.ogg"]
+  },
+  "Sammy LaGuardia": {
+    "סמי לה גוארדיה": "סַמִּי לָה גּוּאַרְדְיָה",
+    "status": "inferred, verify audio",
+    "source": "game28.dta.4658032"
+  },
+  "The Bronx": {
+    "הברונקס": "הַבְּרוֹנְקְס",
+    "status": "audio reviewed",
+    "source": "room7.crm.527738",
+    "audio": ["eli1445.ogg"]
+  },
+  "Bellevue": {
+    "בלוויו": "בֶּלְוְיוּ",
+    "status": "audio reviewed",
+    "source": "game28.dta.3590239",
+    "audio": ["jona64.ogg"]
+  },
+  "Melkhiresa": {
+    "מלקרסה": "מֶלְקֶרֶסָה",
+    "status": "audio reviewed",
+    "source": "room10.crm.502914",
+    "audio": ["eli2171.ogg", "doug78.ogg", "mher11.ogg", "fher11.ogg"]
+  },
+  "Staten Island": {
+    "status": "audio reviewed",
+    "source": "room6.crm.494183",
+    "audio": ["eli1446.ogg", "kala172.ogg"],
+    "סטטן אילנד": "סְטַטֶן אַיְלֶנְד"
+  },
+  "Eternox": {
+    "אטרנוקס": "אִטֶרְנוֹקְס",
+    "status": "audio reviewed",
+    "source": "room6.crm.494183",
+    "audio": ["harr47.ogg", "donn30.ogg"]
+  },
+  "Under the Bricks Theater": {
+    "תיאטרון מתחת ללבנים": "תֵּאַטְרוֹן מִתַּחַת לַלְּבֵנִים",
+    "status": "inferred, verify audio",
+    "source": "room29.crm.438951"
+  },
+  "Manhattan": {
+    "מנהטן": "מַנְהָטֶן",
+    "status": "audio reviewed",
+    "source": "room19.crm.577027",
+    "audio": ["vick803.ogg"]
+  },
+  "Astor Place": {
+    "אסטור פלייס": "אַסְטוֹר פְּלֵייס",
+    "status": "audio reviewed",
+    "source": "room19.crm.577027",
+    "audio": ["kala109.ogg"]
+  },
+  "Gun Hill Road": {
+    "גאן היל רוד": "גַּאן הִיל רוֹד",
+    "status": "inferred, verify audio",
+    "source": "room31.crm.528202"
+  },
+  "St. George": {
+    "סנט ג'ורג'": "סֵנְט גּ'וֹרְג'",
+    "status": "inferred, verify audio",
+    "source": "room45.crm.462328"
+  },
+  "Hoyt-Schermerhorn": {
+    "הויט-שרמרהורן": "הוֹיְט-שֶׁרְמֶרְהוֹרְן",
+    "status": "inferred, verify audio",
+    "source": "room61.crm.431858"
+  },
+  "Wall Street": {
+    "וול סטריט": "ווֹל סְטְרִיט",
+    "status": "audio reviewed",
+    "source": "room72.crm.602772",
+    "audio": ["vick1041.ogg"]
+  },
+  "Bowling Green": {
+    "בולינג גרין": "בּוֹלִינְג גְּרִין",
+    "status": "inferred, verify audio",
+    "source": "room72.crm.602772"
+  },
+  "Vicki Santina": {
+    "ויקי סנטינה": "וִיקִי סַנְטִינָה",
+    "status": "audio reviewed",
+    "source": "dialog.16.19",
+    "audio": ["mori101.ogg"]
+  },
+  "Franco Morino": {
+    "פרנקו מורינו": "פְרַנְקוֹ מוֹרִינוֹ",
+    "status": "audio reviewed",
+    "source": "dialog.12.7",
+    "audio": ["vick1160.ogg"]
+  },
+  "Elana Loris": {
+    "status": "audio reviewed",
+    "source": "room11.crm.522313",
+    "אלנה לוריס": "אַלָנָה לוֹרִיס",
+    "audio": ["lori25.ogg"]
+  },
+  "Loris": {
+    "לוריס": "לוֹרִיס",
+    "status": "audio reviewed",
+    "source": "game28.dta.3593118",
+    "audio": ["lori31.ogg"]
+  },
+  "Bruce Lee": {
+    "ברוס לי": "בְּרוּס לִי",
+    "status": "audio reviewed",
+    "source": "game28.dta.3593559",
+    "audio": ["vick211.ogg"]
+  },
+  "Calliope": {
+    "status": "audio reviewed",
+    "source": "game28.dta.3578598",
+    "קליאפי": "קַלַיְאַפִּי",
+    "audio": ["call16.ogg"]
+  },
+  "Calli": {
+    "קאלי": "קָאלִי",
+    "status": "audio reviewed",
+    "source": "game28.dta.3581159",
+    "audio": ["zack53.ogg", "zack67.ogg"]
+  },
+  "Zachary": {
+    "זקרי": "זַקֶרִי",
+    "status": "audio reviewed",
+    "source": "game28.dta.3578786",
+    "audio": ["call21.ogg", "call24.ogg"]
+  },
+  "Mara": {
+    "מארה": "מָארָה",
+    "status": "audio reviewed",
+    "source": "game28.dta.3576400",
+    "audio": ["more23.ogg"]
+  },
+  "Audrey Hepburn": {
+    "אודרי הפברן": "אוֹדְרִי הֶפְּבֶּרְן",
+    "status": "audio reviewed",
+    "source": "game28.dta.3583279",
+    "audio": ["sere16.ogg"]
+  },
+  "Mandana": {
+    "מנדנה": "מַנְדָנָה",
+    "status": "audio reviewed",
+    "source": "game28.dta.3607284",
+    "audio": ["eli349.ogg", "eli534.ogg"]
+  },
+  "Unavowed": {
+    "הנסתרים": "הַנִּסְתָּרִים",
+    "status": "audio reviewed",
+    "source": "game28.dta.3607333",
+    "note": "Localized organization name. The literal English pronunciation is not used. See game28.dta.3649806.",
+    "audio": ["kala208.ogg"]
+  },
+  "ligamental": {
+    "גידון": "גִּידוֹן",
+    "status": "audio reviewed",
+    "source": "game28.dta.3603399",
+    "audio": ["eli325.ogg"]
+  },
+  "Kalash": {
+    "קלאש": "קָלָאשׁ",
+    "source": "game28.dta.3624932",
+    "status": "audio reviewed",
+    "audio": ["mand423.ogg", "eli534.ogg"]
+  },
+  "KayKay": {
+    "קי-קי": "קֵי-קֵי",
+    "source": "game28.dta.3619108",
+    "status": "audio reviewed",
+    "audio": ["kayk56.ogg", "vick1147.ogg"]
+  },
+  "Beckett": {
+    "בקט": "בֶּקֶט",
+    "source": "game28.dta.3607544",
+    "status": "audio reviewed",
+    "audio": ["eli1336.ogg"]
+  },
+  "Ulster": {
+    "אלסטר": "אַלְסְטֶר",
+    "source": "game28.dta.3612215",
+    "status": "audio reviewed",
+    "audio": ["mand485.ogg"]
+  },
+  "East Village": {
+    "איסט וילג'": "אִיסְט וִילֶג'",
+    "source": "dialog.98.1",
+    "status": "audio reviewed",
+    "audio": ["kala109.ogg"]
+  },
+  "North Grove": {
+    "החורשה הצפונית": "הַחֻרְשָׁה הַצְּפוֹנִית",
+    "source": "dialog.98.6",
+    "status": "inferred, verify audio"
+  },
+  "Central Park": {
+    "סנטרל פארק": "סֶנְטְרַל פַּארְק",
+    "source": "dialog.98.6",
+    "status": "audio reviewed",
+    "audio": ["loga1197.ogg"]
+  },
+  "Canal Street": {
+    "קנאל סטריט": "קָנָאל סְטְרִיט",
+    "source": "dialog.98.7",
+    "status": "audio reviewed",
+    "audio": ["mand1253.ogg"]
+  },
+  "Chinatown": {
+    "צ'ינטאון": "צַ'יְנָטָאוּן",
+    "source": "dialog.98.7",
+    "status": "audio reviewed",
+    "audio": ["loga1242.ogg", "vick803.ogg"]
+  },
+  "Aldin": {
+    "אלדן": "אָלְדֶן",
+    "status": "audio reviewed",
+    "source": "game28.dta.3628753",
+    "audio": ["eli518.ogg", "eli527.ogg", "eli1716.ogg", "mand1074.ogg"]
+  },
+  "Elijah": {
+    "איליג'ה": "אִילַיְגָ'ה",
+    "status": "audio reviewed",
+    "source": "game28.dta.3648223",
+    "audio": ["eli1381.ogg", "trav11.ogg", "loga792.ogg"]
+  },
+  "Robin Goodfellow": {
+    "רובין גודפלו": "רוֹבִּין גּוּדְפֶלוֹ",
+    "status": "audio reviewed",
+    "source": "game28.dta.3648223",
+    "audio": ["fell6.ogg"]
+  },
+  "Unseelie Court": {
+    "חצר האנסילי": "חֲצַר הָאַנְסִילִי",
+    "status": "audio reviewed",
+    "source": "game28.dta.3629429",
+    "audio": ["fell74.ogg"]
+  },
+  "Hudson River": {
+    "נהר ההדסון": "נְהַר הַהַדְסוֹן",
+    "status": "audio reviewed",
+    "source": "game28.dta.3629174",
+    "audio": ["eli516.ogg"]
+  },
+  "Times Square": {
+    "טימס סקור": "טַיְמְס סְקְוֵר",
+    "status": "audio reviewed",
+    "source": "game28.dta.3649712",
+    "audio": ["eli449.ogg"]
+  },
+  "Nixon": {
+    "ניקסון": "נִיקְסוֹן",
+    "status": "audio reviewed",
+    "source": "game28.dta.3650607",
+    "audio": ["eli460.ogg"]
+  },
+  "Dublin": {
+    "דבלין": "דַּבְּלִין",
+    "status": "audio reviewed",
+    "source": "game28.dta.3656218",
+    "audio": ["kala121.ogg"]
+  },
+  "Lady Aralax": {
+    "לידי ארלקס": "לֵיְדִי אַרָלַקְס",
+    "status": "audio reviewed",
+    "source": "game28.dta.3658960",
+    "audio": ["kala121.ogg"]
+  },
+  "Jordon": {
+    "ג'ורדן": "גּ'וֹרְדֶן",
+    "status": "audio reviewed",
+    "source": "game28.dta.3661772",
+    "audio": ["eli2204.ogg"]
+  },
+  "Harrison": {
+    "הריסון": "הֶרִיסוֹן",
+    "source": "game28.dta.3621460",
+    "status": "audio reviewed",
+    "audio": ["harr9.ogg", "vick415.ogg"]
+  },
+  "Stan Bates": {
+    "סטן ביטס": "סְטַן בֵּיְטְס",
+    "source": "game28.dta.3622486",
+    "status": "audio reviewed",
+    "audio": ["mand216.ogg"]
+  },
+  "Kevin": {
+    "קוין": "קֶוִין",
+    "source": "game28.dta.3623371",
+    "status": "audio reviewed",
+    "audio": ["doug65.ogg", "drag25.ogg"]
+  },
+  "Winter Court": {
+    "חצר החרף": "חֲצַר הַחֹרֶף",
+    "source": "game28.dta.3623845",
+    "status": "audio reviewed",
+    "audio": ["fell84.ogg"]
+  },
+  "Julie": {
+    "ג'ולי": "גּ'וּלִי",
+    "source": "game28.dta.3643832",
+    "status": "audio reviewed",
+    "audio": ["mand1354.ogg"]
+  },
+  "Gloria": {
+    "גלוריה": "גְּלוֹרְיָה",
+    "source": "game28.dta.3643832",
+    "status": "audio reviewed",
+    "audio": ["mand1354.ogg"]
+  },
+  "Wiesel": {
+    "source": "game28.dta.3642447",
+    "status": "audio reviewed",
+    "ויזל": "וַיְזֶל",
+    "audio": ["eli361.ogg"]
+  },
+  "Meltzer": {
+    "מלצר": "מֶלְצֶר",
+    "source": "game28.dta.3642447",
+    "status": "audio reviewed",
+    "audio": ["eli361.ogg"]
+  },
+  "Sherman": {
+    "שרמן": "שֶׁרְמָן",
+    "source": "game28.dta.3642447",
+    "status": "audio reviewed",
+    "audio": ["eli361.ogg"]
+  },
+  "Donna": {
+    "דונה": "דּוֹנָה",
+    "source": "game28.dta.3639445",
+    "status": "audio reviewed",
+    "audio": ["eli84.ogg"]
+  },
+  "Travis Cook": {
+    "טראויס קוק": "טְרָאוִיס קוּק",
+    "source": "game28.dta.3637929",
+    "status": "audio reviewed",
+    "audio": ["loga795.ogg"]
+  },
+  "Hugh Kravitz": {
+    "יו קרביץ": "יוּ קְרָבִיץ",
+    "source": "dialog.153.4",
+    "status": "audio reviewed",
+    "audio": ["mand118.ogg", "loga74.ogg"]
+  },
+  "Grant City Trust": {
+    "גרנט סיטי טראסט": "גְּרַנְט סִיטִי טְרַאסְט",
+    "source": "dialog.153.5",
+    "status": "audio reviewed",
+    "audio": ["winn15.ogg", "loga775.ogg"]
+  },
+  "Amos Fennel": {
+    "source": "game28.dta.3635744",
+    "status": "audio reviewed",
+    "אימס פנל": "אֵיְמֶס פֶנֶל",
+    "audio": ["may34.ogg", "eli1093.ogg", "stan39.ogg"]
+  },
+  "Illinois": {
+    "אילינוי": "אִילִינוֹי",
+    "source": "game28.dta.3635824",
+    "status": "audio reviewed",
+    "audio": ["eli1094.ogg"]
+  },
+  "Florida": {
+    "פלורידה": "פְלוֹרִידָה",
+    "source": "game28.dta.3639964",
+    "status": "audio reviewed",
+    "audio": ["eli1366.ogg"]
+  },
+  "Midtown": {
+    "מידטאון": "מִידְטָאוּן",
+    "source": "game28.dta.3641792",
+    "status": "audio reviewed",
+    "audio": ["durk13.ogg"]
+  },
+  "Jason Grant": {
+    "ג'יסון גרנט": "גֵּ'יסוֹן גְּרַנְט",
+    "source": "dialog.154.23",
+    "status": "audio reviewed",
+    "audio": ["eli1240.ogg"]
+  },
+  "Roy Fellows": {
+    "רוי פלוז": "רוֹי פֶלוֹז",
+    "source": "dialog.145.17",
+    "status": "audio reviewed",
+    "audio": ["eli1364.ogg"]
+  },
+  "Logan Brown": {
+    "לוגן בראון": "לוֹגָן בְּרָאוּן",
+    "source": "game28.dta.3905058",
+    "status": "audio reviewed",
+    "audio": ["loga577.ogg"]
+  },
+  "Winnie Cook": {
+    "ויני קוק": "וִינִי קוּק",
+    "source": "gui.8398997",
+    "status": "audio reviewed",
+    "audio": ["eli2214.ogg"]
+  },
+  "Cedar Key": {
+    "סידר קי": "סִידֶר קִי",
+    "source": "game28.dta.3908670",
+    "status": "audio reviewed",
+    "audio": ["winn72.ogg"]
+  },
+  "Win": {
+    "וין": "וִין",
+    "source": "game28.dta.3910237",
+    "status": "audio reviewed",
+    "audio": ["trav80.ogg"]
+  },
+  "Santa Claus": {
+    "סנטה קלאוס": "סַנְטָה קְלָאוּס",
+    "source": "game28.dta.3918669",
+    "status": "audio reviewed",
+    "audio": ["fell19.ogg"]
+  },
+  "Sam Durkin": {
+    "סם דרקין": "סַם דֶּרְקִין",
+    "source": "game28.dta.3930114",
+    "status": "audio reviewed",
+    "audio": ["durk13.ogg"]
+  },
+  "Midtown South": {
+    "מידטאון סאות'": "מִידְטָאוּן סָאוּת'",
+    "source": "game28.dta.3930114",
+    "status": "audio reviewed",
+    "audio": ["durk13.ogg"]
+  },
+  "Wing": {
+    "וינג": "וִינְג",
+    "source": "dialog.165.5",
+    "status": "audio reviewed",
+    "audio": ["durk75.ogg"]
+  },
+  "Kevin Huang": {
+    "קוין הואנג": "קֶוִין הְוַאנְג",
+    "source": "dialog.165.8",
+    "status": "audio reviewed",
+    "audio": ["doug65.ogg", "drag25.ogg"]
+  },
+  "Weimin Huang": {
+    "ויימין הואנג": "וִימִין הְוַאנְג",
+    "source": "game28.dta.3937414",
+    "status": "audio reviewed",
+    "audio": ["wing28.ogg"],
+    "note": "Wing uses a different vowel in Huang. Keep a shared surname with Kevin in Hebrew."
+  },
+  "Doug Wang": {
+    "דאג ואנג": "דָּאג וַאנְג",
+    "source": "dialog.170.2",
+    "status": "audio reviewed",
+    "audio": ["doug23.ogg"]
+  },
+  "Dragon Tree": {
+    "עץ הדרקון": "עֵץ הַדְּרָקוֹן",
+    "source": "dialog.165.6",
+    "status": "audio reviewed",
+    "audio": ["doug66.ogg"]
+  },
+  "Ba Jiao Gui": {
+    "source": "dialog.165.14",
+    "status": "audio reviewed",
+    "בא ג'יאו גוי": "בָּא גְּ'יָאוֹ גְּוֵי",
+    "audio": ["wing30.ogg", "mand105.ogg", "eli107.ogg"]
+  },
+  "Tombs": {
+    "טומז": "טוּמְז",
+    "source": "game28.dta.3931328",
+    "status": "audio reviewed",
+    "audio": ["sun4.ogg"]
+  },
+  "Sun": {
+    "סן": "סַן",
+    "source": "game28.dta.3946094",
+    "status": "audio reviewed",
+    "audio": ["vick906.ogg"]
+  },
+  "Officer Chan": {
+    "הסוהרת צ'אן": "הַסּוֹהֶרֶת צָ'אן",
+    "source": "game28.dta.3947498",
+    "status": "audio reviewed",
+    "audio": ["kevi18.ogg", "kevi19.ogg"],
+    "note": "Kevin says Chan in both variants. The Sun Chen credit is a separate source string."
+  },
+  "Donny": {
+    "דוני": "דּוֹנִי",
+    "source": "game28.dta.3944228",
+    "status": "audio reviewed",
+    "audio": ["vick186.ogg"]
+  },
+  "Mitch": {
+    "מיטש": "מִיטְשׁ",
+    "source": "game28.dta.3946515",
+    "status": "audio reviewed",
+    "audio": ["vick738.ogg"]
+  },
+  "Lana Turner": {
+    "לאנה טרנר": "לָאנָה טֶרְנֶר",
+    "source": "game28.dta.3939188",
+    "status": "audio reviewed",
+    "audio": ["eli1483.ogg"]
+  },
+  "Hibiscus Rue": {
+    "פיגם היביסקוסי": "פֵּיגָם הִיבִּיסְקוּסִי",
+    "source": "game28.dta.3944050",
+    "status": "audio reviewed",
+    "audio": ["eli1496.ogg", "mand1152.ogg", "doug46.ogg"],
+    "note": "Use the translated herb name in speech, inventory and the purchase choice. Half a rue retains the short form."
+  },
+  "Smiling Fruit Grocery": {
+    "הפרי המחיך": "הַפְּרִי הַמְּחַיֵּךְ",
+    "source": "game28.dta.4893566",
+    "status": "inferred, verify audio"
+  },
+  "Leland": {
+    "לילנד": "לִילַנְד",
+    "source": "game28.dta.3958374",
+    "status": "audio reviewed",
+    "audio": ["kevi53.ogg"]
+  },
+  "Trollgate": {
+    "טרולגייט": "טְרוֹלְגֵּייט",
+    "source": "game28.dta.3957744",
+    "status": "audio reviewed",
+    "audio": ["kayk139.ogg"]
+  },
+  "Gaol of the Gauvinites": {
+    "כלא הגווינים": "כֶּלֶא הַגּוֹוִינִים",
+    "source": "dialog.180.15",
+    "status": "audio reviewed",
+    "audio": ["kayk138.ogg"]
+  },
+  "Coronis": {
+    "קורוניס": "קוֹרוֹנִיס",
+    "source": "game28.dta.3966266",
+    "status": "audio reviewed",
+    "audio": ["mand1256.ogg"]
+  },
+  "Collect Pond": {
+    "אגם קולקט": "אֲגַם קוֹלֶקְט",
+    "source": "dialog.195.2",
+    "status": "audio reviewed",
+    "audio": ["mand1255.ogg"]
+  },
+  "Flushing": {
+    "פלאשינג": "פְלַאשִׁינְג",
+    "source": "game28.dta.3967822",
+    "status": "audio reviewed",
+    "audio": ["vick803.ogg"]
+  },
+  "Mott Street": {
+    "מוט סטריט": "מוֹט סְטְרִיט",
+    "source": "room94.crm.441255",
+    "status": "inferred, verify audio"
+  },
+  "Vinny": {
+    "ויני": "וִינִי",
+    "source": "dialog.189.10",
+    "status": "audio reviewed",
+    "audio": ["eli971.ogg"]
+  },
+  "Marlene": {
+    "מרלין": "מַרְלִין",
+    "source": "dialog.189.10",
+    "status": "audio reviewed",
+    "audio": ["loga474.ogg"]
+  },
+  "Macbeth": {
+    "מקבת": "מַקְבֶּת",
+    "source": "game28.dta.3969749",
+    "status": "audio reviewed",
+    "audio": ["fher98.ogg"]
+  },
+  "Solitude Begins": {
+    "הבדידות מתחילה": "הַבְּדִידוּת מַתְחִילָה",
+    "source": "game28.dta.3977638",
+    "status": "audio reviewed",
+    "audio": ["loga907.ogg"]
+  },
+  "Prospect Park": {
+    "פרוספקט פארק": "פְּרוֹסְפֶּקְט פַּארְק",
+    "source": "game28.dta.3982509",
+    "status": "audio reviewed",
+    "audio": ["eli128.ogg"]
+  },
+  "Galene": {
+    "גלן": "גָּלֶן",
+    "source": "dialog.207.4",
+    "status": "audio reviewed",
+    "audio": ["kala196.ogg", "kala305.ogg", "kala317.ogg"]
+  },
+  "Mel": {
+    "מל": "מֶל",
+    "aliasOf": "Melkhiresa",
+    "status": "audio reviewed",
+    "source": "dialog.217.14",
+    "audio": ["mand1688.ogg"]
+  },
+  "Shakespeare": {
+    "שיקספיר": "שֵׁיְקְסְפִּיר",
+    "source": "game28.dta.3992023",
+    "status": "audio reviewed",
+    "audio": ["call204.ogg"]
+  },
+  "Coney Island": {
+    "קוני אילנד": "קוֹנִי אַיְלֶנְד",
+    "source": "game28.dta.3992023",
+    "status": "audio reviewed",
+    "audio": ["eli1079.ogg"]
+  },
+  "Zarug": {
+    "זרוג": "זָרוּג",
+    "source": "game28.dta.4001443",
+    "status": "audio reviewed",
+    "audio": ["fakm22.ogg", "fakf24.ogg"]
+  },
+  "North Woods": {
+    "היער הצפוני": "הַיַּעַר הַצְּפוֹנִי",
+    "source": "game28.dta.4001628",
+    "status": "audio reviewed",
+    "audio": ["kala297.ogg"]
+  },
+  "Empire State Building": {
+    "אמפיר סטיט בילדינג": "אֶמְפַּיְר סְטֵיְט בִּילְדִינְג",
+    "source": "game28.dta.3999955",
+    "status": "audio reviewed",
+    "audio": ["vick1164.ogg"]
+  },
+  "Astoria": {
+    "אסטוריה": "אַסְטוֹרְיָה",
+    "source": "dialog.223.11",
+    "status": "inferred, verify audio"
+  },
+  "Steinway": {
+    "סטינוי": "סְטַיְנְוֵי",
+    "source": "dialog.223.12",
+    "status": "inferred, verify audio"
+  },
+  "Flushing Meadows": {
+    "פלאשינג מדוז": "פְלַאשִׁינְג מֶדוֹז",
+    "source": "dialog.223.13",
+    "status": "inferred, verify audio"
+  },
+  "Eddings": {
+    "אדינגס": "אֶדִינְגְס",
+    "source": "dialog.229.7",
+    "status": "audio reviewed",
+    "audio": ["vick113.ogg"]
+  },
+  "Village Eye": {
+    "וילג' אי": "וִילֶג' אַי",
+    "source": "room117.crm.527513",
+    "status": "audio reviewed",
+    "audio": ["wend5.ogg"]
+  },
+  "Bea Arthur": {
+    "בי ארתור": "בִּי אַרְתּוּר",
+    "source": "room112.crm.474241",
+    "status": "inferred, verify audio"
+  },
+  "Zack Tiller": {
+    "זק טילר": "זַק טִילֶר",
+    "source": "room119.crm.409709",
+    "status": "audio reviewed",
+    "audio": ["zack110.ogg"]
+  },
+  "Stanley Bates": {
+    "סטנלי ביטס": "סְטַנְלִי בֵּיְטְס",
+    "source": "room119.crm.410076",
+    "status": "audio reviewed",
+    "aliasOf": "Stan Bates",
+    "audio": ["stan70.ogg"]
+  },
+  "Dave": {
+    "דיב": "דֵּיְב",
+    "source": "room122.crm.494051",
+    "status": "inferred, verify audio"
+  },
+  "Boston": {
+    "בוסטון": "בּוֹסְטוֹן",
+    "source": "room125.crm.170327",
+    "status": "audio reviewed",
+    "audio": ["vick1178.ogg"]
+  },
+  "Red Hook": {
+    "רד הוק": "רֶד הוּק",
+    "source": "room125.crm.170623",
+    "status": "audio reviewed",
+    "audio": ["vick1181.ogg"]
+  },
+  "Paris": {
+    "פריז": "פָּרִיז",
+    "source": "room125.crm.172971",
+    "status": "audio reviewed",
+    "audio": ["mand607.ogg"]
+  },
+  "Urelai": {
+    "אורלאי": "אוּרֶלַאי",
+    "source": "room125.crm.174379",
+    "status": "audio reviewed",
+    "audio": ["mons1.ogg"]
+  },
+  "Frank": {
+    "פרנק": "פְרַנְק",
+    "source": "room14.crm.586133",
+    "status": "inferred, verify audio"
+  },
+  "Axis of Weevil": {
+    "ציר הרמש": "צִיר הָרֶמֶשׂ",
+    "source": "room15.crm.561146",
+    "status": "adapted wordplay"
+  },
+  "La Fontaine": {
+    "לה פונטן": "לָה פוֹנְטֵן",
+    "source": "room15.crm.561375",
+    "status": "inferred, verify audio"
+  },
+  "Siam": {
+    "סיאם": "סִיאָם",
+    "source": "room15.crm.561522",
+    "status": "inferred, verify audio"
+  },
+  "Sandra Espinoza": {
+    "סנדרה אספינוזה": "סַנְדְרָה אֶסְפִּינוֹזָה",
+    "source": "room16.crm.527042",
+    "status": "inferred, verify audio"
+  },
+  "Wendy": {
+    "ונדי": "וֶנְדִּי",
+    "source": "dialog.43.9",
+    "status": "audio reviewed",
+    "audio": ["eli1881.ogg"]
+  },
+  "Jersey": {
+    "source": "game28.dta.3691039",
+    "status": "audio reviewed",
+    "ג'רזי": "גֶּ'רְזִי",
+    "audio": ["wend129.ogg"]
+  },
+  "Cory Palmer": {
+    "קורי פלמר": "קוֹרִי פַּלְמֶר",
+    "source": "room20.crm.480937",
+    "status": "inferred, verify audio"
+  },
+  "Alphabet City": {
+    "אלפבט סיטי": "אַלְפָבֶּט סִיטִי",
+    "source": "room20.crm.480962",
+    "status": "inferred, verify audio"
+  },
+  "Beth Israel": {
+    "בית ישראל": "בֵּית יִשְׂרָאֵל",
+    "source": "game28.dta.3692622",
+    "status": "audio reviewed",
+    "audio": ["cory43.ogg"]
+  },
+  "St. Marks": {
+    "סנט מרקס": "סֵנְט מַרְקְס",
+    "source": "room27.crm.437692",
+    "status": "inferred, verify audio"
+  },
+  "Riverdale": {
+    "ריברדייל": "רִיבֶרְדֵייל",
+    "source": "room27.crm.440425",
+    "status": "inferred, verify audio"
+  },
+  "Gaia": {
+    "גאיה": "גַּאיָה",
+    "source": "dialog.70.1",
+    "status": "mythological name, verify against ritual clue"
+  },
+  "Galatea": {
+    "גלטיאה": "גָּלָטֵיאָה",
+    "source": "dialog.70.2",
+    "status": "mythological name, verify against ritual clue"
+  },
+  "Hera": {
+    "הרה": "הֵרָה",
+    "source": "dialog.70.3",
+    "status": "mythological name, verify against ritual clue"
+  },
+  "Harry Taylor": {
+    "הארי טילור": "הָארִי טֵיְלוֹר",
+    "source": "game28.dta.3713184",
+    "status": "audio reviewed",
+    "audio": ["loga586.ogg"]
+  },
+  "Miracle-Gro": {
+    "מירקל-גרו": "מִירָקֶל-גְּרוֹ",
+    "source": "game28.dta.3716289",
+    "status": "audio reviewed",
+    "audio": ["vick527.ogg"]
+  },
+  "Keara": {
+    "קירה": "קִירָה",
+    "source": "game28.dta.646459",
+    "status": "initial consonant uncertain",
+    "audio": ["kala284.ogg", "kala323.ogg"],
+    "note": "Vowels supported by both clips. Initial qof follows the spelling in the GUI and credits."
+  },
+  "Richard Cobbett": {
+    "ריצ'רד קובט": "רִיצָ'רְד קוֹבֶּט",
+    "source": "room60.crm.728565",
+    "status": "inferred, verify audio"
+  },
+  "Diego": {
+    "דיגו": "דְּיֵגוֹ",
+    "source": "game28.dta.3827342",
+    "status": "audio reviewed",
+    "audio": ["vick872.ogg"]
+  },
+  "May Stein": {
+    "source": "game28.dta.3826878",
+    "status": "audio reviewed",
+    "מיי סטין": "מֵיי סְטַיְן",
+    "audio": ["may99.ogg", "may97.ogg", "eli1121.ogg"]
+  },
+  "Clay": {
+    "קליי": "קְלֵיי",
+    "source": "dialog.124.19",
+    "status": "audio reviewed",
+    "audio": ["dieg55.ogg"]
+  },
+  "Chipman": {
+    "צ'יפמן": "צִ'יפְּמֶן",
+    "source": "game28.dta.3826181",
+    "status": "audio reviewed",
+    "audio": ["mand977.ogg"]
+  },
+  "June": {
+    "ג'ון": "גּ'וּן",
+    "source": "room62.crm.522833",
+    "status": "audio reviewed",
+    "audio": ["may122.ogg"]
+  },
+  "Junie": {
+    "ג'וני": "גּ'וּנִי",
+    "source": "room62.crm.522539",
+    "status": "audio reviewed",
+    "aliasOf": "June",
+    "audio": ["may124.ogg"]
+  },
+  "Junebug": {
+    "ג'וניל'ה": "גּ'וּנִילֶ'ה",
+    "source": "room62.crm.522712",
+    "status": "audio reviewed",
+    "aliasOf": "June",
+    "audio": ["may120.ogg"]
+  },
+  "Juninator": {
+    "ג'וניניטור": "גּ'וּנִינֵיְטוֹר",
+    "source": "room62.crm.523444",
+    "status": "audio reviewed",
+    "aliasOf": "June",
+    "audio": ["may134.ogg"]
+  },
+  "Miranda": {
+    "מירנדה": "מִירַנְדָּה",
+    "source": "room62.crm.522134",
+    "status": "inferred, verify audio"
+  },
+  "Willy Wonka": {
+    "וילי וונקה": "וִילִי ווֹנְקָה",
+    "source": "room65.crm.554494",
+    "status": "inferred, verify audio"
+  },
+  "Clay Chipman": {
+    "קליי צ'יפמן": "קְלֵיי צִ'יפְּמֶן",
+    "source": "game28.dta.649420",
+    "status": "audio reviewed",
+    "audio": ["mand977.ogg"]
+  },
+  "Kingsway": {
+    "קינגסויי": "קִינְגְסְוֵיי",
+    "source": "game28.dta.3832765",
+    "status": "audio reviewed",
+    "audio": ["eli1071.ogg"]
+  },
+  "Brighton beach": {
+    "בריטון ביץ'": "בְּרַיְטוֹן בִּיץ'",
+    "source": "game28.dta.3832765",
+    "status": "audio reviewed",
+    "audio": ["eli1071.ogg"]
+  },
+  "Sherlock Holmes": {
+    "שרלוק הולמס": "שֶׁרְלוֹק הוֹלְמְס",
+    "source": "game28.dta.3842279",
+    "status": "audio reviewed",
+    "audio": ["vick555.ogg"]
+  },
+  "Havana": {
+    "הונה": "הָוָנָה",
+    "status": "audio reviewed",
+    "source": "game28.dta.3861776",
+    "audio": ["call258.ogg"]
+  },
+  "All Saint's church": {
+    "כנסית כל הקדושים": "כְּנֵסִיַּת כָּל הַקְּדוֹשִׁים",
+    "source": "game28.dta.3877488",
+    "status": "audio reviewed",
+    "audio": ["loga738.ogg"]
+  },
+  "Greenwood Cemetery": {
+    "בית הקברות גרינווד": "בֵּית הַקְּבָרוֹת גְּרִינְווּד",
+    "source": "game28.dta.3880448",
+    "status": "audio reviewed",
+    "audio": ["loga917.ogg"]
+  },
+  "Jack": {
+    "ג'ק": "גַּ'ק",
+    "source": "game28.dta.3880785",
+    "status": "audio reviewed",
+    "audio": ["loga922.ogg"]
+  },
+  "Dodgers": {
+    "דודג'רס": "דּוֹדְגֶּ'רְס",
+    "source": "game28.dta.3880970",
+    "status": "audio reviewed",
+    "audio": ["vick799.ogg"]
+  },
+  "Los Angeles": {
+    "לוס אנג'לס": "לוֹס אַנְגֶ'לֶס",
+    "source": "game28.dta.3880970",
+    "status": "audio reviewed",
+    "audio": ["vick799.ogg"]
+  },
+  "Robby Siegel": {
+    "source": "game28.dta.3887057",
+    "status": "audio reviewed",
+    "רובי סיגל": "רוֹבִּי סִיגֶל",
+    "audio": ["vick880.ogg"]
+  },
+  "Elijah Cook": {
+    "איליג'ה קוק": "אִילַיְגָ'ה קוּק",
+    "source": "game28.dta.3886848",
+    "status": "audio reviewed",
+    "audio": ["loga792.ogg"]
+  },
+  "Beijing": {
+    "ביג'ינג": "בֵּיְגִ'ינְג",
+    "source": "game28.dta.3889267",
+    "status": "audio reviewed",
+    "audio": ["robb4.ogg"]
+  },
+  "Australia": {
+    "אוסטרליה": "אוֹסְטְרַלְיָה",
+    "source": "game28.dta.3889267",
+    "status": "audio reviewed",
+    "audio": ["robb4.ogg"]
+  },
+  "HomeFed": {
+    "הום פד": "הוֹם פֶד",
+    "source": "game28.dta.3894222",
+    "status": "audio reviewed",
+    "audio": ["eli1237.ogg"]
+  },
+  "Downey": {
+    "דאוני": "דָּאוּנִי",
+    "source": "game28.dta.3894222",
+    "status": "audio reviewed",
+    "audio": ["eli1237.ogg"]
+  },
+  "Gibraltar": {
+    "גיברלטר": "גִּיבְּרַלְטָר",
+    "source": "game28.dta.3894222",
+    "status": "audio reviewed",
+    "audio": ["eli1237.ogg"]
+  },
+  "Richard Gere": {
+    "ריצ'רד גיר": "רִיצַ'רְד גִּיר",
+    "source": "game28.dta.3897952",
+    "status": "audio reviewed",
+    "audio": ["ghos122.ogg"]
+  },
+  "Paul Newman": {
+    "פול ניומן": "פּוֹל נְיוּמֶן",
+    "source": "game28.dta.3898094",
+    "status": "audio reviewed",
+    "audio": ["ghos124.ogg"]
+  },
+  "John Travolta": {
+    "ג'ון טרבולטה": "גּ'וֹן טְרָבוֹלְטָה",
+    "source": "game28.dta.3898131",
+    "status": "audio reviewed",
+    "audio": ["ghos125.ogg"]
+  },
+  "Al Pacino": {
+    "אל פצ'ינו": "אַל פָּצִ'ינוֹ",
+    "source": "game28.dta.3898161",
+    "status": "audio reviewed",
+    "audio": ["ghos126.ogg"]
+  },
+  "Haut-Brion": {
+    "source": "game28.dta.3903446",
+    "status": "audio reviewed",
+    "הוט-בריון": "הוֹט-בְּרִיוֹן",
+    "audio": ["eli2050.ogg", "loga88.ogg", "ghos188.ogg"]
+  },
+  "Trav": {
+    "טרב": "טְרָב",
+    "source": "room72.crm.603579",
+    "status": "audio reviewed",
+    "aliasOf": "Travis Cook",
+    "audio": ["winn84.ogg"]
+  },
+  "Statue of Liberty": {
+    "פסל החרות": "פֶּסֶל הַחֵרוּת",
+    "source": "room72.crm.601676",
+    "status": "audio reviewed",
+    "audio": ["harr40.ogg"]
+  },
+  "Charging Bull": {
+    "השור המסתער": "הַשּׁוֹר הַמִּסְתַּעֵר",
+    "source": "room73.crm.557551",
+    "status": "audio reviewed",
+    "audio": ["loga71.ogg", "mand114.ogg"]
+  },
+  "Fearless Girl": {
+    "הילדה ללא חת": "הַיַּלְדָּה לְלֹא חַת",
+    "source": "room73.crm.557276",
+    "status": "provisional, verify context"
+  },
+  "Broad Street": {
+    "רחוב ברוד": "רְחוֹב בְּרוֹד",
+    "source": "room74.crm.467314",
+    "status": "provisional, verify context"
+  },
+  "Elliot": {
+    "אליוט": "אֶלְיוֹט",
+    "source": "room77.crm.425356",
+    "status": "audio reviewed",
+    "audio": ["eli2015.ogg"]
+  },
+  "Zuccotti Park": {
+    "פארק זוקוטי": "פַּארְק זוּקוֹטִי",
+    "source": "room77.crm.424339",
+    "status": "inferred, verify audio"
+  },
+  "Renoir": {
+    "רנואר": "רֶנוּאָר",
+    "source": "room78.crm.427788",
+    "status": "inferred, verify audio"
+  },
+  "Griff": {
+    "גריף": "גְּרִיף",
+    "source": "room78.crm.430773",
+    "status": "audio reviewed",
+    "audio": ["vick1055.ogg"]
+  },
+  "Tony Meltzer": {
+    "טוני מלצר": "טוֹנִי מֶלְצֶר",
+    "source": "room79.crm.411185",
+    "status": "inferred, verify audio"
+  },
+  "Peter Chan": {
+    "פיטר צ'אן": "פִּיטֶר צָ'אן",
+    "source": "room84.crm.362810",
+    "status": "provisional, verify context"
+  },
+  "Charlie McGee": {
+    "צ'רלי מקגי": "צַ'רְלִי מַקְגִּי",
+    "source": "room85.crm.391440",
+    "status": "provisional, verify context"
+  },
+  "Fairyland": {
+    "ארץ הפיות": "אֶרֶץ הַפֵּיוֹת",
+    "source": "room87.crm.595783",
+    "status": "audio reviewed",
+    "audio": ["loga1127.ogg"]
+  },
+  "Shelly": {
+    "שלי": "שֶׁלִי",
+    "source": "room91.crm.384694",
+    "status": "likely developer comment, verify against credits"
+  },
+  "Randy": {
+    "רנדי": "רַנְדִי",
+    "source": "room93.crm.509388",
+    "status": "audio reviewed",
+    "audio": ["sun91.ogg"]
+  },
+  "Bridge of Sighs": {
+    "גשר האנחות": "גֶּשֶׁר הָאֲנָחוֹת",
+    "source": "room92.crm.489666",
+    "status": "inferred, verify context and audio"
+  },
+  "Manhattan Detention Complex": {
+    "בית המעצר של מנהטן": "בֵּית הַמַּעֲצָר שֶׁל מַנְהָטֶן",
+    "source": "room92.crm.489582",
+    "status": "inferred, verify context and audio"
+  },
+  "mega million": {
+    "מגה מיליונס": "מֶגָה מִילְיוֹנְס",
+    "source": "room97.crm.561165",
+    "status": "audio reviewed",
+    "audio": ["kevi166.ogg"]
+  },
+  "Dara": {
+    "דארה": "דָּארָה",
+    "source": "room101.crm.442872",
+    "status": "inferred, verify audio"
+  },
+  "Whittikan": {
+    "source": "room100.crm.429880",
+    "status": "audio reviewed",
+    "ויטיקן": "וִיטִיקֶן",
+    "audio": ["kayk139.ogg"]
+  },
+  "Gauvinites": {
+    "הגווינים": "הַגּוֹוִינִים",
+    "source": "room100.crm.429880",
+    "status": "audio reviewed",
+    "audio": ["kayk138.ogg", "kayk139.ogg"]
+  },
+  "Art": {
+    "ארט": "אַרְט",
+    "source": "game28.dta.3737105",
+    "status": "audio reviewed",
+    "audio": ["loga316.ogg", "loga319.ogg"]
+  },
+  "Jess": {
+    "ג'ס": "גֶּ'ס",
+    "source": "game28.dta.3737105",
+    "status": "audio reviewed",
+    "audio": ["loga316.ogg", "loga319.ogg"]
+  },
+  "Dana": {
+    "דיינה": "דֵּיינָה",
+    "source": "game28.dta.3737105",
+    "status": "audio reviewed",
+    "audio": ["loga316.ogg", "loga319.ogg"]
+  },
+  "Arabelle": {
+    "ארבל": "אַרָבֶּל",
+    "source": "game28.dta.3739876",
+    "status": "audio reviewed",
+    "audio": ["loga353.ogg"]
+  },
+  "Eli Beckett": {
+    "אילי בקט": "אִילַי בֶּקֶט",
+    "source": "game28.dta.3732071",
+    "status": "audio reviewed",
+    "audio": ["eli1336.ogg"]
+  },
+  "Mary Jane": {
+    "מרי ג'יין": "מֶרִי גֵּ'יין",
+    "source": "game28.dta.3741446",
+    "status": "audio reviewed",
+    "audio": ["loga380.ogg"]
+  },
+  "Markus": {
+    "מרקוס": "מַרְקוּס",
+    "source": "game28.dta.639450",
+    "status": "audio reviewed",
+    "audio": ["vick861.ogg"]
+  },
+  "Morgan Ave": {
+    "שדרות מורגן": "שְׂדֵרוֹת מוֹרְגָּן",
+    "source": "room33.crm.549440",
+    "status": "audio reviewed",
+    "audio": ["mark39.ogg"]
+  },
+  "MTA": {
+    "רשות התחבורה": "רָשׁוּת הַתַּחְבּוּרָה",
+    "source": "game28.dta.3748262",
+    "status": "audio reviewed",
+    "audio": ["vick313.ogg"]
+  },
+  "Bob Marley": {
+    "בוב מארלי": "בּוֹב מַארְלִי",
+    "source": "room42.crm.372334",
+    "status": "inferred, verify audio"
+  },
+  "Paul Lynde": {
+    "פול לינד": "פּוֹל לִינְד",
+    "source": "room37.crm.338538",
+    "status": "inferred, verify audio"
+  },
+  "Daryl": {
+    "דריל": "דָּרִיל",
+    "source": "room42.crm.372153",
+    "status": "inferred, verify audio"
+  },
+  "naga": {
+    "נאגה": "נָאגָה",
+    "source": "game28.dta.3757214",
+    "status": "audio reviewed",
+    "audio": ["mand1167.ogg"]
+  },
+  "Yankees": {
+    "יאנקיז": "יַאנְקִיז",
+    "source": "game28.dta.3758365",
+    "status": "audio reviewed",
+    "audio": ["vick747.ogg"]
+  },
+  "Staten Island Gazette": {
+    "סטטן אילנד גזט": "סְטַטֶן אַיְלֶנְד גָּזֶט",
+    "source": "dialog.99.2",
+    "status": "inferred, verify audio"
+  },
+  "Silas": {
+    "סילס": "סַיְלָס",
+    "source": "dialog.100.6",
+    "status": "inferred, verify audio"
+  },
+  "Marlene DeMarco": {
+    "מרלין דה מרקו": "מַרְלִין דֶּה מַרְקוֹ",
+    "source": "game28.dta.3766091",
+    "status": "audio reviewed",
+    "audio": ["vick357.ogg"]
+  },
+  "Crystal": {
+    "קריסטל": "קְרִיסְטַל",
+    "source": "game28.dta.3768715",
+    "status": "audio reviewed",
+    "audio": ["loga437.ogg"]
+  },
+  "Janey": {
+    "ג'ייני": "גֵּ'יינִי",
+    "source": "game28.dta.3771839",
+    "status": "audio reviewed",
+    "audio": ["donn55.ogg"]
+  },
+  "Joy Harrison": {
+    "ג'וי הריסון": "גּ'וֹי הֶרִיסוֹן",
+    "source": "gui.8398599",
+    "status": "audio reviewed",
+    "audio": ["harr9.ogg"]
+  },
+  "Guy Lapuda": {
+    "גי לפודה": "גַּי לַפּוּדָה",
+    "source": "game28.dta.3772899",
+    "status": "audio reviewed",
+    "audio": ["harr11.ogg"]
+  },
+  "Richmond Terrace": {
+    "ריצ'מונד טרס": "רִיצְ'מוֹנְד טֶרַס",
+    "source": "room51.crm.496457",
+    "status": "inferred, verify audio"
+  },
+  "Captain Billop": {
+    "source": "dialog.112.6",
+    "status": "audio reviewed",
+    "רב החובל בילפ": "רַב הַחוֹבֵל בִּילֶפּ",
+    "audio": ["mand858.ogg"]
+  },
+  "Christopher Billop": {
+    "source": "game28.dta.3792853",
+    "status": "audio reviewed",
+    "כריסטופר בילפ": "כְּרִיסְטוֹפֶר בִּילֶפּ",
+    "audio": ["mand863.ogg"]
+  },
+  "Beisht Kione": {
+    "source": "game28.dta.3793055",
+    "status": "audio reviewed",
+    "ביש קאן": "בִּישׁ קָאן",
+    "audio": ["mand865.ogg"]
+  },
+  "New Jersey": {
+    "ניו ג'רזי": "נְיוּ גֶּ'רְזִי",
+    "source": "game28.dta.3792610",
+    "status": "audio reviewed",
+    "audio": ["mand861.ogg"]
+  },
+  "Richmond County": {
+    "מחוז ריצ'מונד": "מְחוֹז רִיצְ'מוֹנְד",
+    "source": "game28.dta.3791013",
+    "status": "audio reviewed",
+    "audio": ["eli1016.ogg"]
+  },
+  "Metropolitan Avenue": {
+    "שדרות מטרופוליטן": "שְׂדֵרוֹת מֶטְרוֹפּוֹלִיטֶן",
+    "source": "game28.dta.3673996",
+    "status": "audio reviewed",
+    "audio": ["eli1444.ogg"]
+  },
+  "Arthur Ave.": {
+    "שדרות ארתור": "שְׂדֵרוֹת אַרְתּוּר",
+    "source": "game28.dta.3674040",
+    "status": "audio reviewed",
+    "audio": ["eli1445.ogg"]
+  },
+  "Henderson Ave.": {
+    "שדרות הנדרסון": "שְׂדֵרוֹת הֶנְדֶּרְסוֹן",
+    "source": "game28.dta.3674077",
+    "status": "audio reviewed",
+    "audio": ["eli1446.ogg"]
+  },
+  "Metrocard": {
+    "source": "game28.dta.3683462",
+    "status": "audio reviewed",
+    "מטרוקארד": "מֶטְרוֹקַארְד",
+    "audio": ["vick1119.ogg"]
+  },
+  "Niagara Falls": {
+    "מפלי הניאגרה": "מַפְּלֵי הַנִּיאָגָרָה",
+    "source": "game28.dta.5987089",
+    "status": "audio reviewed",
+    "audio": ["eli248.ogg"]
+  },
+  "Mary Popsicle": {
+    "מרי פופסיקל": "מֶרִי פּוֹפְּסִיקֶל",
+    "source": "game28.dta.5986400",
+    "status": "audio reviewed",
+    "audio": ["vick206.ogg"]
+  },
+  "Queens": {
+    "קווינס": "קְווִינְס",
+    "source": "game28.dta.6007525",
+    "status": "audio reviewed",
+    "audio": ["mher59.ogg"]
+  },
+  "The Story of Tonight": {
+    "ספורו של הלילה": "סִפּוּרוֹ שֶׁל הַלַּיְלָה",
+    "source": "game28.dta.6003772",
+    "status": "audio reviewed",
+    "audio": ["call7.ogg"]
+  },
+  "Epi-Fish": {
+    "אפי-פיש": "אֶפִּי-פִישׁ",
+    "source": "game28.dta.639116",
+    "status": "audio reviewed",
+    "audio": ["goth4.ogg"]
+  },
+  "Road Runner": {
+    "רוד ראנר": "רוֹד רָאנֶר",
+    "source": "game28.dta.6466151",
+    "status": "audio reviewed",
+    "audio": ["vick970.ogg"]
+  },
+  "Jahannam": {
+    "ג'הנם": "גַּ'הַנַּם",
+    "source": "game28.dta.6470088",
+    "status": "audio reviewed",
+    "audio": ["kala295.ogg"]
+  },
+  "Library of Alexandria": {
+    "ספרית אלכסנדריה": "סִפְרִיַּת אֲלֶכְּסַנְדְּרִיָּה",
+    "source": "game28.dta.6482595",
+    "status": "audio reviewed",
+    "audio": ["eli53.ogg"]
+  },
+  "Hugh Grant": {
+    "יו קרביץ": "יוּ קְרָבִיץ",
+    "aliasOf": "Hugh Kravitz",
+    "source": "game28.dta.6502794",
+    "status": "audio reviewed",
+    "audio": ["loga74.ogg"],
+    "note": "Only this English subtitle says Hugh Grant. Logan says Hugh Kravitz."
+  },
+  "Rick Santina": {
+    "ריק סנטינה": "רִיק סַנְטִינָה",
+    "source": "game28.dta.651446",
+    "status": "audio reviewed",
+    "audio": ["robb70.ogg"]
+  },
+  "Debra Abu": {
+    "דברה אבו": "דֶּבְּרָה אַבּוּ",
+    "source": "game28.dta.654987",
+    "status": "inferred from correspondence"
+  },
+  "Deb": {
+    "דב": "דֶּבּ",
+    "source": "game28.dta.655476",
+    "aliasOf": "Debra Abu",
+    "status": "email signature"
+  },
+  "Tiffany": {
+    "טיפני": "טִיפָנִי",
+    "source": "room18.crm.574038",
+    "status": "inferred from lamp description"
+  },
+  "Tompkins Square Park": {
+    "פארק טומפקינס סקור": "פַּארְק טוֹמְפְּקִינְס סְקְוֵר",
+    "source": "room21.crm.515000",
+    "status": "inferred from park description"
+  },
+  "Temperance Fountain": {
+    "מזרקת ההנזרות מאלכוהול": "מִזְרֶקֶת הַהִנָּזְרוּת מֵאַלְכּוֹהוֹל",
+    "source": "room25.crm.548420",
+    "status": "descriptive translation for the joke about bars"
+  },
+  "Lowlands Away": {
+    "לולנדס אוי": "לוֹלַנְדְס אַוֵי",
+    "source": "room45.crm.461106",
+    "status": "song title, inferred pronunciation"
+  },
+  "Lower East Side": {
+    "לואר איסט סיד": "לוֹאֶר אִיסְט סַיְד",
+    "source": "room47.crm.868904",
+    "status": "audio reviewed",
+    "audio": ["eli1948.ogg"]
+  },
+  "D": {
+    "די": "דִּי",
+    "aliasOf": "Donny",
+    "source": "room47.crm.867119",
+    "status": "audio reviewed",
+    "audio": ["vick988.ogg"]
+  },
+  "V": {
+    "וי": "וִי",
+    "aliasOf": "Vicki Santina",
+    "source": "room48.crm.488469",
+    "status": "audio reviewed",
+    "audio": ["donn98.ogg"]
+  },
+  "Karen's Karbombs": {
+    "קארבומבס של קארן": "קָארְבּוֹמְבְּס שֶׁל קָארֶן",
+    "source": "room50.crm.401312",
+    "status": "monthly drink notice, verify against bar artwork"
+  },
+  "Vinny's Vodka Martini": {
+    "וודקה מרטיני של ויני": "ווֹדְקָה מַרְטִינִי שֶׁל וִינִי",
+    "source": "room50.crm.401386",
+    "status": "monthly drink notice, verify against bar artwork"
+  },
+  "Larry Island Iced Tea": {
+    "לארי אילנד איס טי": "לָארִי אַיְלֶנְד אַיְס טִי",
+    "source": "room50.crm.401466",
+    "status": "monthly drink notice, verify against bar artwork"
+  },
+  "Blue Rum Shots": {
+    "שוטים של רום כחל": "שׁוֹטִים שֶׁל רוּם כָּחֹל",
+    "source": "room50.crm.401548",
+    "status": "monthly drink notice, verify against bar artwork"
+  },
+  "Barbados": {
+    "ברבדוס": "בַּרְבָּדוֹס",
+    "source": "room61.crm.430390",
+    "status": "subway recollection"
+  },
+  "St Patty's Day": {
+    "יום פטריק הקדוש": "יוֹם פַּטְרִיק הַקָּדוֹשׁ",
+    "source": "room61.crm.429990",
+    "status": "subway recollection"
+  },
+  "Toucan Tom": {
+    "טום הטוקן": "טוֹם הַטּוּקָן",
+    "source": "room29.crm.438357",
+    "status": "check audio or artwork"
+  },
+  "Draft Week": {
+    "שבוע הגיוס": "שְׁבוּעַ הַגִּיּוּס",
+    "source": "room30.crm.224822",
+    "status": "check audio or artwork"
+  },
+  "Squirrel Team": {
+    "צות סנאי": "צֶוֶת סְנָאִי",
+    "source": "room30.crm.226493",
+    "status": "check audio or artwork"
+  },
+  "Wellard": {
+    "ולארד": "וֶלַארְד",
+    "source": "room30.crm.228134",
+    "status": "check audio or artwork"
+  },
+  "Sox": {
+    "סוקס": "סוֹקְס",
+    "source": "room30.crm.226859",
+    "status": "check audio or artwork"
+  },
+  "Mets": {
+    "מטס": "מֶטְס",
+    "source": "room30.crm.227053",
+    "status": "check audio or artwork"
+  },
+  "Alamo": {
+    "אלמו": "אָלָמוֹ",
+    "source": "room19.crm.576515",
+    "status": "verify with artwork"
+  },
+  "The Cube": {
+    "הקביה": "הַקֻּבִּיָּה",
+    "source": "room19.crm.576515",
+    "status": "verify with artwork"
+  },
+  "J&M Storage": {
+    "מחסני J&M": "מַחְסְנֵי J&M",
+    "source": "room54.crm.274633",
+    "status": "verify with artwork"
+  },
+  "Frank Todaro": {
+    "פרנק טודארו": "פְרַנְק טוֹדָארוֹ",
+    "source": "room17.crm.516957",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "SungWon Cho": {
+    "סונג וון צ'ו": "סוּנְג ווֹן צ'וֹ",
+    "source": "room18.crm.573985",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "Logan Cunningham": {
+    "לוגן קנינגהם": "לוֹגָן קַנִינְגְהָם",
+    "source": "room41.crm.399112",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "Arielle Siegel": {
+    "אריאל סיגל": "אֲרִיאֵל סִיגַל",
+    "source": "room53.crm.421978",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "Dave Gilbert": {
+    "דיב גילברט": "דֵּיְב גִּילְבֶּרְט",
+    "source": "game28.dta.4273889",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "Ben Chandler": {
+    "בן צ'נדלר": "בֶּן צַ'נְדְלֶר",
+    "source": "game28.dta.4273925",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "Shelly Shenoy": {
+    "שלי שנוי": "שֶׁלִי שֶׁנוֹי",
+    "source": "game28.dta.4274193",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "Abigail Wahl": {
+    "אביגייל ואל": "אַבִּיגֵייל וָאל",
+    "source": "game28.dta.4274244",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "Ivy Dupler": {
+    "איבי דופלר": "אַיְבִי דּוּפְּלֶר",
+    "source": "game28.dta.4274277",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "Daryl Lathon": {
+    "דריל לייתון": "דָּרִיל לֵייתוֹן",
+    "source": "game28.dta.4274309",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "Miranda Gauvin": {
+    "מירנדה גובן": "מִירַנְדָּה גוֹבֶן",
+    "source": "game28.dta.4274373",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "Abe Goldfarb": {
+    "אייב גולדפרב": "אֵייבּ גּוֹלְדְפַרְבּ",
+    "source": "game28.dta.4274429",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "Andy Manjuck": {
+    "אנדי מנג'וק": "אַנְדִּי מַנְג'וּק",
+    "source": "game28.dta.4274487",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "Edwyn Tiong": {
+    "אדוין טיונג": "אֶדְוִין טִיוֹנְג",
+    "source": "game28.dta.4274512",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "Tiana Camacho": {
+    "טיאנה קמאצ'ו": "טִיאָנָה קָמָאצ'וֹ",
+    "source": "game28.dta.4274573",
+    "status": "commentary credit, confirm pronunciation with audio"
+  },
+  "Gloria Cook": {
+    "גלוריה קוק": "גְּלוֹרְיָה קוּק",
+    "source": "game28.dta.4687008",
+    "status": "check against game UI and audio"
+  },
+  "Julie Beckett": {
+    "ג'ולי בקט": "גּ'וּלִי בֶּקֶט",
+    "source": "game28.dta.4687808",
+    "status": "check against game UI and audio"
+  },
+  "Auntie Jewel": {
+    "דודה ג'ול": "דּוֹדָה גּ'וּל",
+    "source": "game28.dta.4687834",
+    "status": "check against game UI and audio"
+  },
+  "Mr. Spookyface": {
+    "מר פרצופון המפחיד": "מַר פַּרְצוּפוֹן הַמַּפְחִיד",
+    "source": "game28.dta.4687834",
+    "status": "check against game UI and audio"
+  },
+  "Tomo": {
+    "טומו": "טוֹמוֹ",
+    "source": "game28.dta.4687756",
+    "status": "check against game UI and audio"
+  },
+  "Donny Santina": {
+    "דוני סנטינה": "דּוֹנִי סַנְטִינָה",
+    "source": "game28.dta.4660638",
+    "status": "check against game UI and audio"
+  },
+  "Violet Young": {
+    "וילט יאנג": "וַיְלֶט יַאנְג",
+    "source": "game28.dta.6008826",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Mike Polluck": {
+    "מיק פולוק": "מַיְק פּוֹלוֹק",
+    "source": "game28.dta.6008951",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Andy Chmelko": {
+    "אנדי חמלקו": "אַנְדִּי חְמֶלְקוֹ",
+    "source": "game28.dta.6009150",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Cyrus Nemati": {
+    "סירוס נמאטי": "סַיְרוּס נֶמָאטִי",
+    "source": "game28.dta.6009481",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Julie Park": {
+    "ג'ולי פארק": "גּ'וּלִי פַּארְק",
+    "source": "game28.dta.6009544",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Ben Britton": {
+    "בן בריטון": "בֶּן בְּרִיטוֹן",
+    "source": "game28.dta.6009593",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Francisco Gonzalez": {
+    "פרנסיסקו גונזלס": "פְרַנְסִיסְקוֹ גּוֹנְזָלֶס",
+    "source": "game28.dta.6009655",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Ally Murphy": {
+    "אלי מרפי": "אַלִי מֶרְפִי",
+    "source": "game28.dta.6009719",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Roots Cafe": {
+    "רוטס קפה": "רוּטְס קָפֶה",
+    "source": "game28.dta.6011217",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Muse Cafe": {
+    "מיוז קפה": "מְיוּז קָפֶה",
+    "source": "game28.dta.6011255",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Sir D's Lounge": {
+    "סר דיז לאונג'": "סֶר דִּיז לָאוּנְג'",
+    "source": "game28.dta.6011292",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "The Marlton": {
+    "המרלטון": "הַמַּרְלְטוֹן",
+    "source": "game28.dta.6011328",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Think Cafe": {
+    "תינק קפה": "תִּינְק קָפֶה",
+    "source": "game28.dta.6011364",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Starbucks": {
+    "סטארבקס": "סְטַארְבָּקְס",
+    "source": "game28.dta.6011430",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Cosi's": {
+    "קוזיז": "קוֹזִיז",
+    "source": "game28.dta.6011504",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Crespella": {
+    "קרספלה": "קְרֶסְפֶּלָה",
+    "source": "game28.dta.6011587",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Teavana": {
+    "טיוואנה": "טִיוָואנָה",
+    "source": "game28.dta.6011630",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Tea Lounge": {
+    "טי לאונג'": "טִי לָאוּנְג'",
+    "source": "game28.dta.6011671",
+    "status": "inferred credit spelling, pronunciation pending"
+  },
+  "Yu": {
+    "יו": "יוּ",
+    "source": "gui.8397452",
+    "status": "character display label, pronunciation pending audio review"
+  },
+  "Jonah Brown": {
+    "ג'ונה בראון": "גּ'וֹנָה בְּרָאוּן",
+    "source": "gui.8397633",
+    "status": "character display label, pronunciation pending audio review"
+  },
+  "Elana Lorris": {
+    "source": "gui.8397685",
+    "status": "audio reviewed",
+    "aliasOf": "Elana Loris",
+    "אלנה לוריס": "אַלָנָה לוֹרִיס",
+    "audio": ["lori25.ogg", "lori31.ogg"]
+  },
+  "Krust": {
+    "קראסט": "קְרַאסְט",
+    "source": "gui.8398237",
+    "status": "character display label, pronunciation pending audio review"
+  },
+  "Cory": {
+    "קורי": "קוֹרִי",
+    "source": "gui.8398364",
+    "status": "audio reviewed",
+    "audio": ["vick928.ogg"]
+  },
+  "Joy": {
+    "ג'וי": "גּ'וֹי",
+    "source": "gui.8398450",
+    "status": "audio reviewed",
+    "audio": ["harr9.ogg"]
+  },
+  "General Zarug": {
+    "הגנרל זרוג": "הַגֶּנֶרָל זָרוּג",
+    "source": "gui.8398652",
+    "status": "audio reviewed",
+    "audio": ["fakm22.ogg", "fakf24.ogg"]
+  },
+  "Robin": {
+    "רובין": "רוֹבִּין",
+    "source": "gui.8399069",
+    "status": "audio reviewed",
+    "audio": ["fell6.ogg"]
+  },
+  "Durkin": {
+    "דרקין": "דֶּרְקִין",
+    "source": "gui.8399087",
+    "status": "audio reviewed",
+    "audio": ["durk13.ogg"]
+  },
+  "Doug": {
+    "דאג": "דָּאג",
+    "source": "gui.8399123",
+    "status": "audio reviewed",
+    "audio": ["mand1148.ogg"]
+  },
+  "Sharona": {
+    "שרונה": "שָׁרוֹנָה",
+    "source": "gui.8399217",
+    "status": "character display label, pronunciation pending audio review"
+  },
+  "Williamsburg": {
+    "ויליאמסבורג": "וִילְיָאמְסְבּוּרְג",
+    "source": "room66.crm.288",
+    "status": "room label, confirm against artwork and audio"
+  },
+  "Rockcamp": {
+    "רוקקמפ": "רוֹקְקֶמְפּ",
+    "source": "room19.crm.297",
+    "status": "room label, confirm against artwork and audio"
+  },
+  "Spookyface": {
+    "פרצופון המפחיד": "פַּרְצוּפוֹן הַמַּפְחִיד",
+    "source": "room77.crm.326",
+    "status": "room label, confirm against artwork and audio"
+  },
+  "JM Storage": {
+    "מחסני J&M": "מַחְסְנֵי J&M",
+    "source": "room49.crm.349",
+    "status": "room label, confirm against artwork and audio"
+  },
+  "Rachel": {
+    "רייצ'ל": "רֵייצֶ'ל",
+    "source": "gui.8301780",
+    "status": "GUI default only, inferred"
+  },
+  "Pictabaloopa": {
+    "פיקטבלופה": "פִּיקְטַבָּלוּפָּה",
+    "source": "room63.crm.484263",
+    "status": "inferred, check commentary"
+  },
+  "Amos": {
+    "אימס": "אֵיְמֶס",
+    "source": "game28.dta.3635744",
+    "audio": ["eli1121.ogg", "eli1093.ogg"],
+    "status": "audio reviewed"
+  },
+  "Stein": {
+    "סטין": "סְטַיְן",
+    "source": "game28.dta.3826878",
+    "audio": ["may97.ogg"],
+    "status": "audio reviewed"
+  },
+  "Elana": {
+    "אלנה": "אַלָנָה",
+    "source": "room11.crm.522313",
+    "audio": ["lori25.ogg", "lori31.ogg"],
+    "status": "audio reviewed"
+  },
+  "Travis": {
+    "טראויס": "טְרָאוִיס",
+    "source": "dialog.153.26",
+    "audio": ["loga795.ogg"],
+    "status": "audio reviewed"
+  },
+  "Fennel": {
+    "פנל": "פֶנֶל",
+    "source": "game28.dta.3635744",
+    "audio": ["eli1093.ogg"],
+    "status": "audio reviewed"
+  },
+  "Aralax": {
+    "ארלקס": "אַרָלַקְס",
+    "source": "game28.dta.3658960",
+    "audio": ["kala121.ogg"],
+    "status": "audio reviewed"
+  },
+  "Goodfellow": {
+    "גודפלו": "גּוּדְפֶלוֹ",
+    "source": "game28.dta.3914103",
+    "audio": ["fell6.ogg"],
+    "status": "audio reviewed"
+  },
+  "Billop": {
+    "source": "game28.dta.3793205",
+    "בילפ": "בִּילֶפּ",
+    "audio": ["mand858.ogg", "mand863.ogg", "mand865.ogg"],
+    "status": "audio reviewed"
+  }
+}

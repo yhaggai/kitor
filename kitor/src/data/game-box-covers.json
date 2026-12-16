@@ -348,6 +348,15 @@
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/he/7bcc55dd1542.webp"
     }
   },
+  "unavowed": {
+    "showEnglishCoverUntilPatched": true,
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/unavowed/en/2d13aeca30cc.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/unavowed/he/8acf39c67f81.png"
+    }
+  },
   "oxenfree": {
     "showEnglishCoverUntilPatched": true,
     "en": {

@@ -201,9 +201,11 @@ pub fn rows(config: &Catalog, source: &str) -> Result<Vec<Row>, String> {
     Ok(result)
 }
 
-fn tokens<'a>(pattern: &Regex, text: &'a str) -> Vec<&'a str> {
+fn tokens<'a>(pattern: &Regex, text: &'a str, preserve_order: bool) -> Vec<&'a str> {
     let mut result: Vec<_> = pattern.find_iter(text).map(|m| m.as_str()).collect();
-    result.sort_unstable();
+    if !preserve_order {
+        result.sort_unstable();
+    }
     result
 }
 
@@ -290,16 +292,25 @@ pub fn apply(
             } else {
                 before
             };
+            if config.id == "unavowed"
+                && before.chars().any(unicode_normalization::char::is_combining_mark)
+                && !value.chars().any(unicode_normalization::char::is_combining_mark)
+            {
+                return Err("Keep niqqud in pointed Hebrew lines".into());
+            }
+            let preserve_token_order = config.id == "unavowed";
             if (config.id != "drifter"
                 && value.contains([
                     '\u{202a}', '\u{202b}', '\u{202c}', '\u{202d}', '\u{202e}', '\u{2066}',
                     '\u{2067}', '\u{2068}', '\u{2069}',
                 ]))
-                || (config.id.starts_with("undertale") && value.contains(['\r', '\n']))
+                || ((config.id.starts_with("undertale") || config.id == "unavowed")
+                    && value.contains(['\r', '\n']))
                 || (config.id == "owlboy"
                     && before.split_once('|').map(|(_, suffix)| suffix)
                         != value.split_once('|').map(|(_, suffix)| suffix))
-                || tokens(&pattern, baseline) != tokens(&pattern, value)
+                || tokens(&pattern, baseline, preserve_token_order)
+                    != tokens(&pattern, value, preserve_token_order)
             {
                 return Err("Keep existing formatting and control tokens".into());
             }

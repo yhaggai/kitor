@@ -1,0 +1,13 @@
+inventory.jsonl
+gui-controls.json
+button-artwork.json
+script-uses.jsonl
+
+/local-play/
+
+/evidence/
+/*.tra
+/proof.otf
+/bounds.json
+/coverage.json
+/node_modules/

@@ -18,7 +18,10 @@ const read = async (p) => JSON.parse(await readFile(path.join(repo, p), "utf8"))
 const registry = await read("kitor/patches/registry.json");
 const artwork = await read("kitor/src/data/game-box-covers.json");
 const descriptions = await read("kitor/src/data/game-descriptions.he.json");
-const galleries = await read("kitor/src/data/game-galleries.json");
+const galleries = {
+  ...(await read("kitor/src/data/game-galleries.json")),
+  ...(await read("kitor/src/data/game-captures.json")),
+};
 const catalog = [];
 for (const game of registry.games) {
   const covers = artwork[game.scummvm_id] ?? { he: { src: "" }, en: { src: "" } };

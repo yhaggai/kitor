@@ -123,6 +123,11 @@
     }
   },
   "games": {
+    "unavowed": {
+      "originalDevelopers": ["wadjet-eye"],
+      "publishers": ["Wadjet Eye Games"],
+      "source": "https://store.steampowered.com/app/336140/"
+    },
     "shivah": {
       "originalDevelopers": ["wadjet-eye"],
       "publishers": ["Wadjet Eye Games"],
