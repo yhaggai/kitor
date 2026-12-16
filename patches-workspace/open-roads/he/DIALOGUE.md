@@ -134,6 +134,8 @@ npm run typecheck
 node stage-dialogue.ts "$game" --audit
 node font-audit.ts "$game"
 node package.ts "$game"
+$env:OPEN_ROADS_GAME = $game
+npm test
 bun ../../../kitor/tools/build_patch_packages.ts --platform windows --output preview/packages patch.windows.candidate.json
 ```
 
