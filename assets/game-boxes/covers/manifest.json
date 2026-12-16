@@ -9,6 +9,48 @@
   },
   "games": [
     {
+      "game_id": "nelly-cootalot",
+      "title": "Nelly Cootalot: The Fowl Fleet",
+      "covers": {
+        "en": {
+          "file": "covers/nelly-cootalot/en/22f979df59e8.jpg",
+          "source_file": "assets/game-boxes/covers/nelly-cootalot/en/22f979df59e8.jpg",
+          "sha256": "22f979df59e8049015ec74fff97f80ffe2c8f26084a95ddbf56a0e8735eaa3c9",
+          "bytes": 66913,
+          "width": 300,
+          "height": 450,
+          "object_key": "covers/nelly-cootalot/en/22f979df59e8.jpg",
+          "original_url": "https://assets.kitor.click/covers/nelly-cootalot/en/22f979df59e8.jpg",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/nelly-cootalot/en/22f979df59e8.jpg",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/nelly-cootalot/en/22f979df59e8.jpg",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/nelly-cootalot/en/22f979df59e8.jpg"
+          },
+          "source": "Steam library cache",
+          "source_page": "https://store.steampowered.com/app/317320/",
+          "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/317320/library_600x900.jpg"
+        },
+        "he": {
+          "file": "covers/nelly-cootalot/he/8c8798952b4d.png",
+          "source_file": "assets/game-boxes/covers/nelly-cootalot/he/8c8798952b4d.png",
+          "sha256": "8c8798952b4dadc4fdcbb2440dc20e3ebe5de59495d9a5e2c6c47eaaa5faefea",
+          "bytes": 1989937,
+          "width": 1024,
+          "height": 1536,
+          "object_key": "covers/nelly-cootalot/he/8c8798952b4d.png",
+          "original_url": "https://assets.kitor.click/covers/nelly-cootalot/he/8c8798952b4d.png",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/nelly-cootalot/he/8c8798952b4d.png",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/nelly-cootalot/he/8c8798952b4d.png",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/nelly-cootalot/he/8c8798952b4d.png"
+          },
+          "source": "AI-localized adaptation of Steam artwork",
+          "source_page": "https://store.steampowered.com/app/317320/",
+          "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/317320/library_600x900.jpg"
+        }
+      }
+    },
+    {
       "game_id": "undertale",
       "title": "UNDERTALE",
       "covers": {
