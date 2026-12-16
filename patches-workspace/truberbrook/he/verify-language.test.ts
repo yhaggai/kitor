@@ -7,7 +7,7 @@ if (!root || !/^\/private\/tmp\/TruberHE-[\w-]+$/.test(root))
   throw Error("Expected isolated test root");
 const log = readFileSync(root + "/switch.log", "utf8");
 assert.doesNotMatch(log, /Exception:|\[HE\] missing|picker mismatch/);
-assert.match(log, /\[HE\] loaded 3670/);
+assert.match(log, /\[HE\] loaded 7340/);
 assert.match(log, /\[TEST\] end/);
 const labels: Record<string, string> = JSON.parse(readFileSync("ui.json", "utf8"));
 const phases = log.split("[TEST] ").filter((s) => /^(before|hebrew|english) /.test(s));
