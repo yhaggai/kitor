@@ -118,7 +118,7 @@ export async function apply(
         throw new HttpError(400, "This line is not editable in the current patch");
       if (
         (config.id !== "drifter" && /[\u202a-\u202e\u2066-\u2069]/.test(value)) ||
-        (config.id.startsWith("undertale") && /[\r\n]/.test(value)) ||
+        ((config.id.startsWith("undertale") || config.id === "unavowed") && /[\r\n]/.test(value)) ||
         (config.id === "owlboy" &&
           before.match(/\|[\s\S]*$/)?.[0] !== value.match(/\|[\s\S]*$/)?.[0]) ||
         tokens(value) !==
