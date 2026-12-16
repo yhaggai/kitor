@@ -298,6 +298,13 @@ pub fn load_registry() -> Result<Registry, String> {
             game.patches = vec![super::games::disco_elysium::preview_definition(&path)?];
         }
     }
+    #[cfg(target_os = "windows")]
+    if let Some(path) = super::games::full_throttle_remastered::preview_archive()? {
+        use super::games::full_throttle_remastered as preview;
+        if !registry.games.iter().any(|game| game.scummvm_id == preview::GAME) {
+            registry.games.push(preview::preview_definition(&path)?);
+        }
+    }
     Ok(registry)
 }
 

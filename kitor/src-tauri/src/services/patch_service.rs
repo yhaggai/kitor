@@ -412,7 +412,7 @@ pub async fn download_and_install_patch(
             )
             .await?;
         }
-        #[cfg(debug_assertions)]
+        #[cfg(any(debug_assertions, target_os = "windows"))]
         super::package_source::PackageSource::LocalPreview(path) => {
             std::fs::copy(path, &download_path).map_err(|e| e.to_string())?;
         }
