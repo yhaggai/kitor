@@ -272,6 +272,12 @@
     "sourceUrl": "https://store.steampowered.com/app/757300/",
     "communityTranslation": false
   },
+  "broken-sword-reforged": {
+    "description": "פיצוץ בבית קפה בפריז מוביל את התייר האמריקאי ג׳ורג׳ סטובארט ואת צלמת העיתונות ניקו בעקבות סודם של אבירי המקדש. הגרסה המחודשת מבוססת על התרגום של הרפתקה בעברית למשחק המקורי.",
+    "metadataSource": "patches-metadata/024_broken_sword_the_shadow_of_the_templars.json",
+    "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/893408704596560/",
+    "communityTranslation": true
+  },
   "the-first-tree": {
     "description": "שועלה מחפשת את גוריה בנופי אלסקה. בדרך אל העץ הראשון היא מוצאת חפצים מילדותו של ג׳וזף, שמספר לרייצ׳ל על אביו ועל המרחק שנפער ביניהם.",
     "descriptionEn": "A fox searches for her cubs in Alaska. On the way to the First Tree, she uncovers objects from Joseph’s childhood as he tells Rachel about his father and how they grew apart.",

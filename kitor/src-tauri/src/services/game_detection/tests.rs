@@ -105,6 +105,38 @@ fn symlinks_do_not_establish_identity() {
 }
 
 #[test]
+fn broken_sword_reforged_steam_bundle_and_manual_selection() {
+    let catalog: serde_json::Value =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let def: GameDefinition = serde_json::from_value(
+        catalog["games"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .find(|g| g["scummvm_id"] == "broken-sword-reforged")
+            .unwrap()
+            .clone(),
+    )
+    .unwrap();
+    let temp = tempfile::tempdir().unwrap();
+    let bundle = temp.path().join("BS1R.app");
+    put(&bundle, "Contents/MacOS/BS1R", b"runner");
+    assert!(detect(&def, temp.path()).is_none());
+    for name in ["common.vt7a", "text.vt7a", "graphics_2x.vt7a"] {
+        put(&bundle, &format!("Contents/Resources/{name}"), b"data");
+    }
+    put(&bundle, "Contents/Info.plist", b"unrelated");
+    assert!(detect(&def, &bundle).is_none());
+    if let Some(root) = std::env::var_os("KITOR_BS1R_STEAM_ROOT") {
+        let root = PathBuf::from(root);
+        let app = root.join("BS1R.app").canonicalize().unwrap();
+        for candidate in [&root, &app, &root] {
+            assert_eq!(detect(&def, candidate), Some(app.clone()));
+        }
+    }
+}
+
+#[test]
 fn first_tree_requires_the_runner_and_unity_assets() {
     let catalog: serde_json::Value =
         serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();

@@ -489,6 +489,29 @@
     "steamAppId": 10110
   },
   {
+    "id": "broken-sword-reforged",
+    "added_on": "2026-12-16",
+    "title": "Broken Sword - Shadow of the Templars: Reforged",
+    "title_he": "חרב שבורה: צל אבירי המקדש — Reforged",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/en/7ccf2deeacee.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/he/65337e87e0ba.png"
+      }
+    },
+    "platforms": {
+      "windows": false,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": false,
+    "descriptionHe": "פיצוץ בבית קפה בפריז מוביל את התייר האמריקאי ג׳ורג׳ סטובארט ואת צלמת העיתונות ניקו בעקבות סודם של אבירי המקדש. הגרסה המחודשת מבוססת על התרגום של הרפתקה בעברית למשחק המקורי.",
+    "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/893408704596560/",
+    "steamAppId": 2544110
+  },
+  {
     "id": "sq6",
     "tags": [
       "classic"
