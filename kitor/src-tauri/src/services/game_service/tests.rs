@@ -412,3 +412,34 @@ async fn disco_owned_scan_is_repeatable_and_manual_root_matches() {
     let library=get_games_with_patches(&db,tmp.path().to_path_buf()).await.unwrap();
     assert_eq!(library.len(),1);assert!(!library[0].requires_scummvm);
 }
+
+#[tokio::test]
+async fn oxenfree_manual_selection_and_library_scan_agree() {
+    let temp = tempfile::tempdir().unwrap();
+    let db = crate::db::init_db(&temp.path().join("db")).await.unwrap();
+    let app = if let Some(path) = std::env::var_os("KITOR_OX_MAC") {
+        PathBuf::from(path)
+    } else {
+        let app = temp.path().join("Steam/OXENFREE.app");
+        let data = app.join("Contents/Resources/Data");
+        std::fs::create_dir_all(data.join("Managed")).unwrap();
+        std::fs::create_dir_all(app.join("Contents/MacOS")).unwrap();
+        std::fs::write(app.join("Contents/MacOS/OXENFREE"), []).unwrap();
+        std::fs::write(data.join("resources.assets"), []).unwrap();
+        std::fs::write(data.join("Managed/Assembly-CSharp.dll"), []).unwrap();
+        std::fs::write(data.join("app.info"), "Night School Studio\nOXENFREE").unwrap();
+        app
+    };
+    let manual = detect_game_for_id(&app.join("Contents/Resources/Data"), "oxenfree")
+        .unwrap().unwrap();
+    assert_eq!(PathBuf::from(&manual.install_path), app.canonicalize().unwrap());
+    for expected in [1, 0] {
+        let root = app.parent().unwrap().to_str().unwrap();
+        let games = scan_directory(&db, root, temp.path().into()).await.unwrap();
+        assert_eq!(games.len(), expected);
+        if let Some(first) = games.first() {
+            assert_eq!(first.install_path, manual.install_path);
+            assert_eq!(first.scummvm_id, "oxenfree");
+        }
+    }
+}

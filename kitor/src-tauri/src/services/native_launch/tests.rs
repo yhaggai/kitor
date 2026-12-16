@@ -291,3 +291,25 @@ fn capability_platform_mismatches_are_rejected_before_filesystem_access() {
     };
     assert!(invalid_import.validate().is_err());
 }
+
+#[test]
+fn oxenfree_uses_the_detected_steam_copy_before_and_after_patching() {
+    for (platform, exe, data) in [
+        (Platform::Windows, "OXENFREE.exe", "OXENFREE_Data"),
+        (Platform::MacOS, "Contents/MacOS/OXENFREE", "Contents/Resources/Data"),
+    ] {
+        let root = tempfile::tempdir().unwrap();
+        put(root.path(), exe, b"runner");
+        for file in ["app.info", "resources.assets", "Managed/Assembly-CSharp.dll"] {
+            put(root.path(), &format!("{data}/{file}"), b"fixture");
+        }
+        for patched in [false, true] {
+            let profile = catalog_command("oxenfree", patched, platform);
+            let cmd = command_for_platform(&profile, root.path(), platform).unwrap();
+            assert_eq!(cmd.get_program(), root.path().join(exe));
+            assert!(cmd.get_envs().any(|(key, value)| {
+                key == "SteamAppId" && value == Some(std::ffi::OsStr::new("388880"))
+            }));
+        }
+    }
+}

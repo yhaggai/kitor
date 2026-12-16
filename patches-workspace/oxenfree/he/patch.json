@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "release_revision": 1,
+  "scummvm_id": "oxenfree",
+  "language": "he",
+  "version": "1.0.0",
+  "filename": "oxenfree-he-1.0.0.zip",
+  "platforms": {
+    "windows": {
+      "files": [
+        {
+          "path": "OXENFREE_Data/Managed/Assembly-CSharp.dll",
+          "operation": "modify",
+          "original_sha256": "ce9cac3ca5752186ac16d148fe433c95824db2df41a0781910fb80e22836aebc",
+          "installed_sha256": "412a5e21071302c847e6c2ad72bd4307c33f20ea936dbf5f43723bf34788488d",
+          "source": {
+            "kind": "reconstruct",
+            "input": "OXENFREE_Data/Managed/Assembly-CSharp.dll",
+            "path": "payload/windows.json",
+            "sha256": "dfe8db95b1f2bfed9414e76522cc7144a67952e3448342998f59379d4202d188"
+          }
+        }
+      ]
+    },
+    "osx": {
+      "files": [
+        {
+          "path": "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+          "operation": "modify",
+          "original_sha256": "4c246c77a9eb9df2b1549cf99125643c6e17ea7ef5a164f7396d68597a21c217",
+          "installed_sha256": "4b7e6af8233b26d6008b2a3a14c23f46de66acd688144bbf691a01995a55f02e",
+          "source": {
+            "kind": "reconstruct",
+            "input": "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+            "path": "payload/osx.json",
+            "sha256": "f8ffb1ac517a6f64fb4cd057f8f36222390a877f1e57cf9b643a52e349c5426e"
+          }
+        }
+      ]
+    }
+  }
+}

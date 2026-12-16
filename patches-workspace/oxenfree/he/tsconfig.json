@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "types": ["node"],
+    "strict": true,
+    "module": "NodeNext",
+    "target": "ES2023",
+    "noEmit": true
+  },
+  "include": ["*.ts"]
+}

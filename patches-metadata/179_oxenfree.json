@@ -1,0 +1,17 @@
+{
+  "idx": 179,
+  "name_he": "אוקסנפרי",
+  "name_en": "OXENFREE",
+  "original_release_date": "2016-01-15",
+  "original_release_date_source": "https://store.steampowered.com/app/388880/",
+  "facebook_post": null,
+  "post_date": null,
+  "description": "אלכס וחבריה מגיעים למסיבה באי אדוארדס ופותחים בטעות שער לעולם הרוחות. התוסף מפעיל את התרגום העברי המובנה במשחק.",
+  "vm": null,
+  "vm_notes": null,
+  "vm_source": null,
+  "patch_link": null,
+  "patch_links": [],
+  "other_links": ["https://store.steampowered.com/app/388880/"],
+  "extraction_status": "Built-in Hebrew verified in Steam build 21724823. Kitor enables it at startup."
+}
