@@ -10,13 +10,15 @@ execFileSync(process.execPath, ["hooks.ts", root], { stdio: "inherit" });
 const dest = root + "/TruberHE.app/Contents/Resources/Data/Managed/";
 writeFileSync(dest + "../TruberArt.bin", artwork());
 const gameplay = process.argv.includes("--gameplay");
-const suite = process.argv.includes("--scenes")
-  ? "Scenes"
-  : process.argv.includes("--art")
-    ? "Artwork"
-    : gameplay
-      ? "Gameplay"
-      : "Language";
+const suite = process.argv.includes("--subtitle-scale")
+  ? "SubtitleScale"
+  : process.argv.includes("--scenes")
+    ? "Scenes"
+    : process.argv.includes("--art")
+      ? "Artwork"
+      : gameplay
+        ? "Gameplay"
+        : "Language";
 if (suite === "Artwork") {
   const folder = root + "/TruberHE.app/Contents/ArtFixtures/";
   mkdirSync(folder, { recursive: true });
@@ -60,6 +62,7 @@ const editor = new EditorClass(file, lib);
 editor.Prefix("ConstrastSetup", "Update", suite + "Test", "Apply", true);
 editor.Prefix("MainMenu", "Start", suite + "Test", "Start", true);
 if (gameplay) editor.Prefix("AGGui", "Start", "GameplayTest", "Scene", true);
+if (suite === "SubtitleScale") editor.Prefix("AGGui", "Start", "SubtitleScaleTest", "Scene", true);
 if (suite === "Artwork") editor.Prefix("CutsceneControlls", "Start", "ArtworkTest", "Film", true);
 editor.Write(temp + "/test.dll");
 copyFileSync(temp + "/test.dll", file);

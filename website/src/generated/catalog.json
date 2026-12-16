@@ -2,6 +2,7 @@
   {
     "id": "truberbrook",
     "tags": [
+      "hot-kitor",
       "indie",
       "puzzle",
       "sci-fi",
@@ -76,6 +77,7 @@
   {
     "id": "nelly-cootalot",
     "tags": [
+      "hot-kitor",
       "indie",
       "story"
     ],
@@ -104,6 +106,7 @@
   {
     "id": "mutazione",
     "tags": [
+      "hot-kitor",
       "indie"
     ],
     "added_on": "2026-12-16",
@@ -487,6 +490,32 @@
     "screenshot": "https://assets.kitor.click/screenshots/sq5/da4611d35005409a.jpg",
     "translationCredit": "AdventureBrew",
     "steamAppId": 10110
+  },
+  {
+    "id": "broken-sword-reforged",
+    "tags": [
+      "hot-kitor"
+    ],
+    "added_on": "2026-12-16",
+    "title": "Broken Sword - Shadow of the Templars: Reforged",
+    "title_he": "חרב שבורה: צל אבירי המקדש — Reforged",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/en/7ccf2deeacee.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/he/65337e87e0ba.png"
+      }
+    },
+    "platforms": {
+      "windows": false,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": false,
+    "descriptionHe": "פיצוץ בבית קפה בפריז מוביל את התייר האמריקאי ג׳ורג׳ סטובארט ואת צלמת העיתונות ניקו בעקבות סודם של אבירי המקדש. הגרסה המחודשת מבוססת על התרגום של הרפתקה בעברית למשחק המקורי.",
+    "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/893408704596560/",
+    "steamAppId": 2544110
   },
   {
     "id": "sq6",
@@ -1254,6 +1283,7 @@
   {
     "id": "shivah",
     "tags": [
+      "hot-kitor",
       "indie",
       "detective",
       "thriller"
@@ -1283,6 +1313,7 @@
   {
     "id": "gemini-rue",
     "tags": [
+      "hot-kitor",
       "indie",
       "thriller"
     ],
@@ -1305,12 +1336,41 @@
     "hebrew": true,
     "descriptionHe": "עזריאל אודין, מתנקש לשעבר, נקלע לכוכב הלכת שטוף הגשם ברקוס בחיפוש אחר אדם מסתורי. במקביל, בקצה אחר של הגלקסיה, אדם בשם דלתא-שש מתעורר במוסד סגור ללא כל זיכרון, ונאלץ להימלט בטרם יאבד סופית את זהותו ואת חייו. איכשהו דרכיהם של השניים מצטלבות וביחד הם משנסים מותניים ומנסים לשנות את גורלה של הגלקסיה כולה.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/2038544370082982",
+    "screenshot": "https://assets.kitor.click/screenshots/gemini-rue/b377b7c0741c4800.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/gemini-rue/b377b7c0741c4800.jpg",
+        "alt": "Gemini Rue — Hebrew subtitles in a dim room with cables and medical equipment",
+        "altHe": "כתוביות בעברית בחדר חשוך עם כבלים וציוד רפואי"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/gemini-rue/337b53fb8fe1ee22.jpg",
+        "alt": "Gemini Rue — Two characters talk in a nighttime alley, with dialogue in Hebrew",
+        "altHe": "שתי דמויות משוחחות בסמטה בלילה, עם דיאלוג בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/gemini-rue/943b89667487046f.jpg",
+        "alt": "Gemini Rue — Hebrew dialogue in a room with two round openings",
+        "altHe": "דיאלוג בעברית בחדר עם שני פתחים עגולים"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/gemini-rue/c69e7fa489eece22.jpg",
+        "alt": "Gemini Rue — A woman speaks in Hebrew in a corridor beneath a security camera",
+        "altHe": "אישה מדברת בעברית במסדרון מתחת למצלמת אבטחה"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/gemini-rue/d9eaa2f8c7fca12a.jpg",
+        "alt": "Gemini Rue — A character lies on the floor of the rehabilitation center beneath a Hebrew welcome message",
+        "altHe": "דמות שוכבת על רצפת מרכז השיקום מתחת להודעת ברכה בעברית"
+      }
+    ],
     "translationCredit": "Hebrew Adventure",
     "steamAppId": 80310
   },
   {
     "id": "open-roads",
     "tags": [
+      "hot-kitor",
       "indie",
       "story"
     ],
@@ -1339,6 +1399,7 @@
   {
     "id": "unavowed",
     "tags": [
+      "hot-kitor",
       "indie",
       "detective",
       "thriller"
@@ -1388,5 +1449,47 @@
     ],
     "translationCredit": "Kitor",
     "steamAppId": 336140
+  },
+  {
+    "id": "full-throttle-remastered",
+    "added_on": "2026-12-16",
+    "title": "Full Throttle Remastered",
+    "title_he": "הילוך שיא (המהדורה המחודשת)",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/en/88048ded6298.webp"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/he/7bcc55dd1542.webp"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": false,
+      "linux": false
+    },
+    "hebrew": false,
+    "localPreview": true,
+    "banner": "https://assets.kitor.click/banners/full-throttle-remastered/he/5efc54efddb9.webp",
+    "screenshot": "https://assets.kitor.click/screenshots/full-throttle-remastered/8a1908d09c9640bc.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/full-throttle-remastered/8a1908d09c9640bc.jpg",
+        "alt": "Full Throttle Remastered — Main menu in Hebrew",
+        "altHe": "תפריט ראשי בעברית בהילוך שיא"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/full-throttle-remastered/23db817ba3968b54.jpg",
+        "alt": "Full Throttle Remastered — The canyon in the opening scene with Hebrew subtitles",
+        "altHe": "הקניון בסצנת הפתיחה עם שתי שורות של כתוביות בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/full-throttle-remastered/35964dd5b2a802ca.jpg",
+        "alt": "Full Throttle Remastered — Ben's first line with Hebrew subtitles",
+        "altHe": "השורה הראשונה של בן בסצנת הפתיחה עם כתוביות בעברית"
+      }
+    ],
+    "translationCredit": "Hebrew Adventure; Kitor native adaptation",
+    "steamAppId": 228360
   }
 ]
