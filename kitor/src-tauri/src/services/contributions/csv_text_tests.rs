@@ -37,6 +37,41 @@ fn beta_catalog_csv_matches_worker_fixtures() {
 }
 
 #[test]
+fn nelly_subtitle_catalog_preserves_control_tokens_and_read_only_fields() {
+    let config = catalog("nelly-cootalot").unwrap();
+    let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..").join(&config.path);
+    let source = std::fs::read_to_string(path).unwrap();
+    let entries = rows(config, &source).unwrap();
+    assert_eq!(entries.len(), 6964);
+    for key in ["2:277", "2:commentary-493.24", "2:static-1"] {
+        assert!(entries.iter().any(|row| row.key == key && !row.context.is_empty()));
+    }
+    for (key, value) in [
+        ("1:277", "Different source"),
+        ("3:277", "Different context"),
+        ("2:454", "Password"),
+        ("2:7124", "123"),
+        ("2:277", "אֲנָחָה"),
+        ("2:commentary-493.24", "RS: מָה?"),
+        ("2:static-1", "שׁוּרָה\nחֲדָשָׁה"),
+    ] {
+        let edits = BTreeMap::from([(key.to_owned(), value.to_owned())]);
+        assert!(apply(config, &source, &edits, true).is_err(), "{key}");
+    }
+    let edits = BTreeMap::from([("2:277".into(), "<i>אֲנָחָה כְּבֵדָה</i>".into())]);
+    let preview = apply(config, &source, &edits, true).unwrap();
+    let edited = rows(config, &preview).unwrap();
+    assert_eq!(entries.len(), edited.len());
+    for (before, after) in entries.iter().zip(edited) {
+        assert_eq!(before.key, after.key);
+        assert_eq!(before.english, after.english);
+        assert_eq!(before.context, after.context);
+        assert_eq!(after.hebrew, edits.get(&before.key).unwrap_or(&before.hebrew).as_str());
+    }
+    println!("Nelly preview SHA-256 {}", hash(preview.as_bytes()));
+}
+
+#[test]
 fn desktop_loads_all_beta_sources() {
     let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
     for config in CATALOGS.iter().filter(|c| c.id != "drifter") {
