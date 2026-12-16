@@ -139,13 +139,13 @@ const storeLinks = [
       )}
     </section>
 
-    {game.gallery?.length ? (
-      <section class="game-shots">
-        <h2>{t("צילומי מסך מהמשחק", "Gameplay screenshots")}</h2>
-        <div>
-          {game.gallery.map(image => (
-            <a href={image.src} aria-label={t("הגדלת התמונה", "Enlarge image") + " — " + t(image.altHe, image.alt)}>
-              <img src={image.src} alt={t(image.altHe, image.alt)} width="1280" height="720" loading="lazy" />
+    {game.screenshots?.length ? (
+      <section class="game-guide-section">
+        <h2>{t("צילומי מסך", "Screenshots")}</h2>
+        <div class="game-gallery">
+          {game.screenshots.map(image => (
+            <a href={image.src} target="_blank" rel="noopener">
+              <img src={image.src} alt={t(image.altHe, image.alt)} loading="lazy" />
             </a>
           ))}
         </div>
@@ -301,8 +301,9 @@ const storeLinks = [
   .translation-details dd { margin: 4px 0 16px; overflow-wrap: anywhere; }
   .translation-details ul { margin-block: 8px; }
   .game-guide-description { white-space: pre-line; }
-  .game-shots > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; }
-  .game-shots a { cursor: zoom-in; }
-  .game-shots img { display: block; width: 100%; height: auto; border-radius: 8px; }
+  .game-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 900px; }
+  .game-gallery a:first-child { grid-column: 1 / -1; }
+  .game-gallery img { display: block; width: 100%; border-radius: 8px; }
+  .game-gallery a:is(:hover, :focus-visible) { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 8px; }
   .game-guide-screenshot { display: block; max-width: min(100%, 720px); height: auto; margin-block-start: 24px; }
 </style>

@@ -21,6 +21,17 @@ export const translationDetails: Partial<
     ],
     edition: "Steam",
   },
+  mutazione: {
+    scope: [
+      "בהגדרות השפה בחרו עברית עם ניקוד או בלי ניקוד והחילו את השינויים.",
+      "In Settings → Language, choose Hebrew with or without niqqud and apply the changes.",
+    ],
+    status: [
+      "בטא ל־macOS בלבד. בחלק מהשורות המעוצבות עלולים להופיע סימני שאלה.",
+      "macOS beta. Some styled dialogue may display question marks.",
+    ],
+    edition: "Steam · macOS · 12954907",
+  },
   undertale: {
     scope: [
       "טקסט המשחק בעברית ללא ניקוד. הטקסט שבתמונות נשאר באנגלית.",

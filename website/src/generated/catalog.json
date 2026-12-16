@@ -25,6 +25,60 @@
     "steamAppId": 317320
   },
   {
+    "id": "mutazione",
+    "tags": ["indie"],
+    "added_on": "2026-12-16",
+    "title": "Mutazione",
+    "title_he": "מוטציונה",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/covers/mutazione/en/580c62b3ffe9.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/covers/mutazione/en/580c62b3ffe9.jpg"
+      }
+    },
+    "platforms": {
+      "windows": false,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "קאי מפליגה למוטציונה כדי לטפל בסבה החולה. בין שיחות עם השכנים לטיפוח גנים מוזיקליים היא מגלה את סודות הקהילה. צילומי המסך מציגים גרסת ניסיון של התרגום לעברית עם ניקוד.",
+    "descriptionEn": "Kai sails to Mutazione to care for her ailing grandfather. Between tending musical gardens and chatting with neighbors, she uncovers the community’s secrets. These screenshots preview the Hebrew translation with vowel marks.",
+    "sourceUrl": "https://store.steampowered.com/app/1080750/",
+    "screenshot": "https://assets.kitor.click/screenshots/mutazione/c8c10a93358a3f78.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/c8c10a93358a3f78.jpg",
+        "alt": "Mutazione — Kai and Gaia say goodbye in Hebrew at the harbor",
+        "altHe": "קאי וגאיה נפרדות בנמל"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/50b68d8f8852684a.jpg",
+        "alt": "Mutazione — Kai reads a letter in Hebrew by the ferry window",
+        "altHe": "קאי קוראת מכתב ליד חלון המעבורת"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/aacd6335ee1c9bf5.jpg",
+        "alt": "Mutazione — Kai talks to the captain in Hebrew",
+        "altHe": "קאי משוחחת עם הקברניט"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/bc789d20565f172c.jpg",
+        "alt": "Mutazione — The ferry at sunset with Hebrew animation credits",
+        "altHe": "המעבורת בשקיעה עם קרדיט להנפשה בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/mutazione/e75815755424fb56.jpg",
+        "alt": "Mutazione — Kai inspects the fire extinguisher at night with Hebrew dialogue",
+        "altHe": "קאי בוחנת את המטף במעבורת בלילה"
+      }
+    ],
+    "translationCredit": "Kitor",
+    "steamAppId": 1080750
+  },
+  {
     "id": "undertale",
     "tags": ["hot-kitor", "indie", "story"],
     "added_on": "2026-10-25",
@@ -1087,7 +1141,7 @@
     "descriptionEn": "A demon controlled your body for a year. Now you’re free, with no memory of what you did. Join the Unavowed and choose who comes with you to investigate the supernatural side of New York.",
     "sourceUrl": "https://store.steampowered.com/app/336140/",
     "screenshot": "https://assets.kitor.click/screenshots/unavowed/f4613169069454a8.jpg",
-    "gallery": [
+    "screenshots": [
       {
         "src": "https://assets.kitor.click/screenshots/unavowed/f4613169069454a8.jpg",
         "alt": "A silhouette above the rain-soaked skyline during the rooftop ritual — Unavowed with pointed Hebrew subtitles",
