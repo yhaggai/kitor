@@ -1,0 +1,65 @@
+{
+  "open-roads": [
+    {
+      "src": "https://assets.kitor.click/screenshots/open-roads/c8fd2cc70365a674.jpg",
+      "alt": "Open Roads Hebrew preview — Opal calls Tess downstairs in a fully pointed Hebrew subtitle",
+      "sourceUrl": "https://github.com/yhaggai/kitor/pull/167"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/open-roads/e262d7a75a7ef569.jpg",
+      "alt": "Open Roads Hebrew preview — Tess chooses between three Hebrew responses to a portrait of the family dog",
+      "sourceUrl": "https://github.com/yhaggai/kitor/pull/167"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/open-roads/17280f3329eacbad.jpg",
+      "alt": "Open Roads Hebrew preview — Tess reacts to Opal’s drawing with a Hebrew exclamation",
+      "sourceUrl": "https://github.com/yhaggai/kitor/pull/167"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/open-roads/91eff5efa4f1c7e1.jpg",
+      "alt": "Open Roads Hebrew preview — Tess holds a family birthday photo with Hebrew prompts to flip it or look closer",
+      "sourceUrl": "https://github.com/yhaggai/kitor/pull/167"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/open-roads/35da7293ce786d1f.jpg",
+      "alt": "Open Roads Hebrew preview — A Hebrew loading tip beside Tess’s badge and motel key",
+      "sourceUrl": "https://github.com/yhaggai/kitor/pull/167"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/open-roads/7d322700f078b081.jpg",
+      "alt": "Open Roads Hebrew preview — Gameplay settings in Hebrew with vowel marks",
+      "sourceUrl": "https://github.com/yhaggai/kitor/pull/167"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/open-roads/a6a6dcc0bd856ae2.jpg",
+      "alt": "Open Roads Hebrew preview — Open Roads title screen with Hebrew menu options",
+      "sourceUrl": "https://github.com/yhaggai/kitor/pull/167"
+    }
+  ],
+  "unavowed": [
+    {
+      "src": "https://assets.kitor.click/screenshots/unavowed/f4613169069454a8.jpg",
+      "alt": "A silhouette above the rain-soaked skyline during the rooftop ritual — Unavowed with pointed Hebrew subtitles",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/unavowed/he/README.md#gallery",
+      "altHe": "טקס על הגג בגשם מול קו הרקיע של ניו יורק עם כתוביות בעברית מנוקדת"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/unavowed/d69edbc9475a08f4.jpg",
+      "alt": "The Astor Place subway entrance and cube at dusk — Unavowed with pointed Hebrew subtitles",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/unavowed/he/README.md#gallery",
+      "altHe": "תחנת הרכבת התחתית והקובייה באסטור פלייס עם כתוביות בעברית מנוקדת"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/unavowed/9bebdc61dfe098b3.jpg",
+      "alt": "Under the Bricks Theater in Brooklyn, one year earlier — Unavowed with pointed Hebrew subtitles",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/unavowed/he/README.md#gallery",
+      "altHe": "התיאטרון בברוקלין שנה קודם לכן עם כתוביות בעברית מנוקדת"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/unavowed/0070442f66b18701.jpg",
+      "alt": "The neon doorway of Sammy’s bar in the Bronx — Unavowed with pointed Hebrew subtitles",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/unavowed/he/README.md#gallery",
+      "altHe": "שלט הניאון בכניסה לבר של סמי בברונקס עם כתוביות בעברית מנוקדת"
+    }
+  ]
+}

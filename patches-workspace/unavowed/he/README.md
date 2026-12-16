@@ -25,7 +25,7 @@ For the optional real-data lifecycle test, set UNAVOWED_MAC to the original Cont
 
 ## Gallery
 
-Captured in AGS 3.6.1.35 on macOS using the pointed build. The four frames show the rooftop ritual (room 4), Astor Place (19), the Brooklyn theater (29) and Sammy’s bar exterior (7). The subtitle and location text came directly from the game. The macOS title bar was excluded and the 16:9 frames exported at 1280 × 720. The content-addressed URLs are in kitor/src/data/game-galleries.json.
+Captured in AGS 3.6.1.35 on macOS using the pointed build. The four frames show the rooftop ritual (room 4), Astor Place (19), the Brooklyn theater (29) and Sammy’s bar exterior (7). The subtitle and location text came directly from the game. The macOS title bar was excluded and the 16:9 frames exported at 1280 × 720. The content-addressed URLs are in kitor/src/data/game-captures.json.
 
 ## Steam detection
 

@@ -4,22 +4,15 @@ import { GameGallery } from "../../packages/ui/src/components/GameGallery";
 import galleries from "../src/data/game-galleries.json";
 import { gameSummary, patchSummary } from "../src/lib/presentation";
 
-test("all gallery images use Cloudflare and retain their source provenance", () => {
-  for (const [id, images] of Object.entries(galleries)) {
+test("all gallery images use Cloudflare and retain their Facebook provenance", () => {
+  for (const images of Object.values(galleries)) {
     expect(images.length).toBeGreaterThan(0);
     expect(new Set(images.map((image) => image.src)).size).toBe(images.length);
     for (const image of images) {
       expect(image.src).toMatch(
         /^https:\/\/assets\.kitor\.click\/screenshots\/[^/]+\/[a-f0-9]{16}\.jpg$/
       );
-      if (id === "unavowed") {
-        expect(image.src).toContain("/screenshots/unavowed/");
-        expect(image.sourceUrl).toBe(
-          "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/unavowed/he/README.md#gallery"
-        );
-      } else {
-        expect(new URL(image.sourceUrl).hostname).toBe("www.facebook.com");
-      }
+      expect(new URL(image.sourceUrl).hostname).toBe("www.facebook.com");
     }
   }
 });

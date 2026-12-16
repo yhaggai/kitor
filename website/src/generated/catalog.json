@@ -1039,6 +1039,31 @@
     "steamAppId": 80310
   },
   {
+    "id": "open-roads",
+    "tags": ["indie", "story"],
+    "added_on": "2026-12-16",
+    "title": "Open Roads",
+    "covers": {
+      "he": {
+        "src": ""
+      },
+      "en": {
+        "src": ""
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": false,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "בזמן שהן אורזות את חפציה של סבתא, טס ואמה אופל מוצאות בעליית הגג צרור מכתבים ישנים. השתיים יוצאות בעקבות הרמזים למסע בין בתי נופש נטושים, ובדרך מגלות עד כמה שונה הסבתא שהכירה טס מהאמא שאופל זוכרת.",
+    "sourceUrl": "https://store.steampowered.com/app/1497360/Open_Roads/",
+    "screenshot": "https://assets.kitor.click/screenshots/open-roads/c8fd2cc70365a674.jpg",
+    "translationCredit": "Kitor",
+    "steamAppId": 1497360
+  },
+  {
     "id": "unavowed",
     "tags": ["indie", "detective", "thriller"],
     "added_on": "2026-12-16",
