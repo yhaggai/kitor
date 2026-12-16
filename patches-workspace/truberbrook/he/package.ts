@@ -98,7 +98,7 @@ const files = [
     },
   };
 });
-const version = "0.1.0-beta.3";
+const version = "0.1.0-beta.4";
 const manifest = {
   schema_version: 1,
   release_revision: 1,

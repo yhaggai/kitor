@@ -1,7 +1,8 @@
 import { homedir } from "node:os";
 export const dir =
+  process.env.KITOR_TRUBER_SOURCE ??
   homedir() +
-  "/Library/Application Support/Steam/steamapps/common/Truberbrook/Truberbrook.app/Contents/Resources/Data/";
+    "/Library/Application Support/Steam/steamapps/common/Truberbrook/Truberbrook.app/Contents/Resources/Data/";
 export function objects(b: Buffer) {
   if (b.readUInt32BE(8) !== 17 || b.readUInt32BE(4) !== b.length)
     throw Error("Unexpected Unity format");
