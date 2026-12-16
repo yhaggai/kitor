@@ -1355,7 +1355,7 @@
     "platforms": {
       "windows": true,
       "osx": true,
-      "linux": true
+      "linux": false
     },
     "hebrew": true,
     "descriptionHe": "שועלה מחפשת את גוריה בנופי אלסקה. בדרך אל העץ הראשון היא מוצאת חפצים מילדותו של ג׳וזף, שמספר לרייצ׳ל על אביו ועל המרחק שנפער ביניהם.",
