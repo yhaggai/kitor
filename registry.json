@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_revision": 9,
+  "catalog_revision": 10,
   "patches": [
     {
       "scummvm_id": "disco-elysium",
@@ -68,14 +68,14 @@
     {
       "scummvm_id": "shivah",
       "language": "he",
-      "version": "1.0.0-steam-kitor2",
-      "release_revision": 1,
-      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-shivah-he-v1.0.0-steam-kitor2/shivah-he-1.0.0-steam-kitor2.zip",
-      "filename": "shivah-he-1.0.0-steam-kitor2.zip",
-      "checksum": "232f8779da90e49facc9b33b7fbfb6ccc7df39b211c7feca31d65dde46ea44c5",
-      "file_size": 711929,
+      "version": "1.0.0-steam-kitor3",
+      "release_revision": 2,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-shivah-he-v1.0.0-steam-kitor3/shivah-he-1.0.0-steam-kitor3.zip",
+      "filename": "shivah-he-1.0.0-steam-kitor3.zip",
+      "checksum": "1015098db52ff6adb6185d2945a89e59c834ef2ebcfb9e70d1675f77330302a4",
+      "file_size": 2260460,
       "author": "הרפתקאה בעברית (AdventureBrew)",
-      "description": "השבעה — תרגום קהילת הרפתקה בעברית לגרסת Steam מספר 25476221. בין המתרגמים ניב באר, גל שמש וצביקה הרמתי. ההתקנה דורשת את קובצי המשחק וההגדרות המקוריים. החבילה אינה מיועדת לגרסת GOG.\n\nהתפריט וכתוביות הפתיחה נבדקו ב־macOS. גם בדיחת הפתיחה מופיעה כעת בעברית. המשחק עצמו טרם נבדק ב־Windows.",
+      "description": "השבעה — עדכון לתרגום העברי של קהילת הרפתקאה בעברית לגרסת Steam ב־Windows וב־macOS.\n\n- גופן פיקסל עברי חדש עם ריווח רחב יותר ואותיות קריאות בכתוביות.\n- מסך פתיחה, כותרת רבנט, כרטיסי ביקור, תוויות מפה ורמזים גרפיים בעברית.\n- תווית המשתמש ברבנט אינה חופפת לשדה, והנקודתיים מופיעות מימין.\n\nהתפריט, רבנט וכתוביות הפתיחה נבדקו ב־macOS. שתי חבילות הפלטפורמה עברו בדיקות התקנה ושחזור. נדרשים קבצי Steam מקוריים מגרסה 25476221.",
       "platforms": [
         "windows",
         "osx"
