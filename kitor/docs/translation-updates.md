@@ -15,7 +15,7 @@ Transaction storage is outside the game, under the app data directory's `patch-t
 3. Open a PR. The existing validation workflow builds and tests both platforms. After a trusted push to `main` or `v1` passes that workflow, Deploy Patches checks out that exact validated SHA and runs `publish_patch_releases.ts`. GitHub `workflow_run` workflows must exist on the repository's default branch to trigger; land this workflow there before expecting automatic publication from another supported branch.
 4. The publisher builds the deterministic package, creates a draft release tagged `patch-<game>-<language>-v<version>` at the validated commit, uploads the archive, verifies publication, and makes it public. An existing asset must match byte-for-byte; it is never overwritten. Failed draft uploads can be retried.
 5. Once packages are published, merge the editable catalog changes into `v1`.
-   The signed catalog workflow proposes a new snapshot in a publication PR.
+   Sign the updated registry and open a publication PR.
    See the [signed desktop catalog instructions](../../tools/registry/README.md#signed-desktop-catalog).
 
 Official app builds fetch `games.signed.json` from `v1` and verify its Ed25519

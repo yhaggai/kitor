@@ -243,7 +243,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           APP_RELEASE_TAG: ${{ github.event.release.tag_name }}
-          KITOR_REGISTRY_PUBLIC_KEY: ${{ vars.KITOR_REGISTRY_PUBLIC_KEY }}
         run: |
           set -euo pipefail
           legacy_ref=$(git ls-remote origin refs/heads/patch-registry)
@@ -263,10 +262,9 @@ jobs:
           legacy_sha=${legacy_ref%%$'\t'*}
           behind=$(gh api "repos/$GITHUB_REPOSITORY/compare/$legacy_sha...v1" --jq .behind_by)
           test "$behind" -eq 0
-          bun install --frozen-lockfile
-          served_catalog=$(mktemp)
-          trap 'rm -f "$served_catalog"' EXIT
-          curl --fail --silent --show-error "$catalog_url/games.signed.json" -o "$served_catalog"
-          bun kitor/tools/verify_game_registry.ts "$served_catalog" games.signed.provenance.json
+          if ! curl --fail --silent --show-error "$catalog_url/games.signed.json" | cmp -s games.signed.json -; then
+            echo 'The published catalog does not match the reviewed v1 snapshot.'
+            exit 1
+          fi
           gh auth setup-git
           git push --force-with-lease="refs/heads/patch-registry:$legacy_sha" origin :refs/heads/patch-registry
