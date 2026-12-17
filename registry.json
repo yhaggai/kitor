@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "catalog_revision": 14,
+  "patches": [
+    {
+      "scummvm_id": "disco-elysium",
+      "language": "he",
+      "version": "0.1.2",
+      "release_revision": 3,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-disco-elysium-he-v0.1.2/Disco-Elysium-Hebrew-0.1.2.zip",
+      "filename": "Disco-Elysium-Hebrew-0.1.2.zip",
+      "checksum": "231744c20dd09aee30585066706e8bebf4a2ba2ae51e612281a19c4fb34a536b",
+      "file_size": 23748456,
+      "author": "Kitor",
+      "description": "Partial Hebrew translation for the Steam edition of Disco Elysium – The Final Cut on Windows and macOS. Includes 75,021 translated entries, a heavier Hebrew font, and translated startup, saving, and interface labels. Select HEBREW in the game's language settings after installing. The illustrated scene transition displays Loading in English. Some unfinished content can still appear in Arabic. Python 3 is required.",
+      "platforms": [
+        "windows",
+        "osx"
+      ]
+    },
+    {
+      "scummvm_id": "gemini-rue",
+      "language": "he",
+      "version": "1.0.0-steam-kitor1",
+      "release_revision": 1,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-gemini-rue-he-v1.0.0-steam-kitor1/gemini-rue-he-1.0.0-steam-kitor1.zip",
+      "filename": "gemini-rue-he-1.0.0-steam-kitor1.zip",
+      "checksum": "c2e587233df8b743fffda4c6c58165b618b98f71c106f1df316c770c087ff6bc",
+      "file_size": 920237,
+      "author": "Hebrew Adventure",
+      "description": "תרגום עברי לקללת תאומים (Gemini Rue) לגרסת Steam ב־Windows וב־macOS, על בסיס תרגום קהילת הרפתקה עברית וכלי התרגום של גל שמש. החבילה כוללת כתוביות ותפריטים בעברית וגופן מותאם. נדרשת התקנה מקורית של המשחק בגרסה 26213509 עם קובץ ההגדרות המקורי.\n\nהתפריטים וכתוביות הפתיחה נבדקו ב־macOS. ההתקנה וההסרה נבדקו על קובצי שתי הגרסאות. המשחק עצמו טרם נבדק ב־Windows.",
+      "platforms": [
+        "windows",
+        "osx"
+      ]
+    },
+    {
+      "scummvm_id": "jenny-leclue",
+      "language": "he",
+      "version": "0.4.6",
+      "release_revision": 11,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-jenny-leclue-he-v0.4.6/jenny-leclue-he-0.4.6.zip",
+      "filename": "jenny-leclue-he-0.4.6.zip",
+      "checksum": "6a73d922d5ac25468938df57ebfedd9fe8088619a1630b8717636f417512a01f",
+      "file_size": 11370871,
+      "author": "Kitor",
+      "description": "# Jenny LeClue – Detectivu: Hebrew patch 0.4.6\n\nHebrew localization for the supported Steam editions on Windows and macOS.\nIncludes 5,511 dialogue catalog entries and 1,931 UI entries, with optional nikud\navailable in the game’s language settings. The game starts in plain Hebrew.\n\nDialogue, choices, menus and the classroom typewriter use the game’s native RTL\nprocessing. This release fixes reversed settings values while preserving numeric\nresolutions and Latin language names. It also includes Hebrew journal/letter\nfonts and reviewed proper-name nikud overrides.\n\n## Install or remove\n\nInstall through Kitor for your owned Steam copy. The ZIP contains Kitor’s\nWindows and macOS installation plans; it is not a standalone installer.\nPython 3 is required. Kitor verifies supported original-file hashes, backs up\nonly affected files, and restores those originals when the patch is removed.\nAn unsupported game build is rejected rather than overwritten.\n\n## Verification and limitations\n\nWindows and macOS package/lifecycle checks and Kitor installer builds passed.\nNative macOS checks covered menus, language switching, dialogue, intro typing\nand fade; the user confirmed the intro and corrected settings screen.\nNative Windows gameplay and a full story playthrough remain unverified.\nTranslation and generated nikud may still need editorial corrections.\nLatin/digit runs display correctly but can reveal in reverse order within the run.",
+      "platforms": [
+        "windows",
+        "osx"
+      ]
+    },
+    {
+      "language": "he",
+      "version": "0.1.0",
+      "release_revision": 1,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-little-misfortune-he-v0.1.0/little-misfortune-he-0.1.0.zip",
+      "filename": "little-misfortune-he-0.1.0.zip",
+      "checksum": "06a6e6363023ea2de9f3c660e6101c35406fe9e98127ca1fc6721080175f23dc",
+      "file_size": 2179365,
+      "author": "Kitor",
+      "description": "תרגום עברי לגרסת Steam עם ניקוד ובלי ניקוד.",
+      "scummvm_id": "little-misfortune",
+      "platforms": [
+        "windows",
+        "osx"
+      ]
+    },
+    {
+      "scummvm_id": "owlboy",
+      "language": "he",
+      "version": "1",
+      "release_revision": 1,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-owlboy-he-v1/owlboy-he-1-osx.zip",
+      "filename": "owlboy-he-1-osx.zip",
+      "checksum": "e833e1fe5cc9fab54a7aef535c4fc808af97a344ece08748f9ed1ad4822f7ab0",
+      "file_size": 2833876,
+      "author": "Kitor demo",
+      "description": "Local demonstration for the macOS Owlboy edition. Opening dialogue line 0010 now adds “העדכון הצליח!” (“The update worked!”). Existing Hebrew and niqqud content is preserved. Windows is not supported by this demo.",
+      "platforms": [
+        "osx"
+      ]
+    },
+    {
+      "scummvm_id": "shivah",
+      "language": "he",
+      "version": "1.0.0-steam-kitor3",
+      "release_revision": 2,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-shivah-he-v1.0.0-steam-kitor3/shivah-he-1.0.0-steam-kitor3.zip",
+      "filename": "shivah-he-1.0.0-steam-kitor3.zip",
+      "checksum": "1015098db52ff6adb6185d2945a89e59c834ef2ebcfb9e70d1675f77330302a4",
+      "file_size": 2260460,
+      "author": "הרפתקאה בעברית (AdventureBrew)",
+      "description": "השבעה — עדכון לתרגום העברי של קהילת הרפתקאה בעברית לגרסת Steam ב־Windows וב־macOS.\n\n- גופן פיקסל עברי חדש עם ריווח רחב יותר ואותיות קריאות בכתוביות.\n- מסך פתיחה, כותרת רבנט, כרטיסי ביקור, תוויות מפה ורמזים גרפיים בעברית.\n- תווית המשתמש ברבנט אינה חופפת לשדה, והנקודתיים מופיעות מימין.\n\nהתפריט, רבנט וכתוביות הפתיחה נבדקו ב־macOS. שתי חבילות הפלטפורמה עברו בדיקות התקנה ושחזור. נדרשים קבצי Steam מקוריים מגרסה 25476221.",
+      "platforms": [
+        "windows",
+        "osx"
+      ]
+    },
+    {
+      "scummvm_id": "the-first-tree",
+      "language": "he",
+      "version": "0.1.0-beta.1",
+      "release_revision": 1,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-the-first-tree-he-v0.1.0-beta.1/the-first-tree-he-0.1.0-beta.1.zip",
+      "filename": "the-first-tree-he-0.1.0-beta.1.zip",
+      "checksum": "2a1e75ee1b27327a614cda1b9165a23ea3b7ac4ef7a83fddde6df16c259e0c35",
+      "file_size": 9092192,
+      "author": "Kitor",
+      "description": "העץ הראשון — גרסת בטא בעברית מנוקדת ל־Steam ב־Windows וב־macOS.\n\nהתרגום כולל את כל 96 הכתוביות ו־87 פריטי ממשק. יש לבחור באנגלית ב־Steam ולהפעיל כתוביות בתפריט האפשרויות. לחיצה על F8 מחליפה שפה. הדיבוב נשאר באנגלית.\n\nSteam build 4680982. Install the universal ZIP through Kitor. The macOS version was sampled in-game. Installation and rollback were tested with both platforms’ game files on macOS. Native Windows gameplay and a full playthrough are pending.",
+      "platforms": [
+        "windows",
+        "osx"
+      ]
+    },
+    {
+      "scummvm_id": "truberbrook",
+      "language": "he",
+      "version": "0.1.0-beta.4-download2",
+      "release_revision": 3,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-truberbrook-he-v0.1.0-beta.4-download2/truberbrook-he-0.1.0-beta.4-download2.zip",
+      "filename": "truberbrook-he-0.1.0-beta.4-download2.zip",
+      "checksum": "78cde36583bfbccc69723b70aa7945ea436ce5dba96544ff06303f0f1b35f722",
+      "file_size": 24736323,
+      "author": "Kitor",
+      "description": "תרגום עברי לגרסת Steam ל־macOS. בתפריט הכתוביות אפשר לבחור עברית עם ניקוד או בלי ניקוד. כולל דיאלוגים, תפריטים, מסמכים ושלטים.",
+      "platforms": [
+        "osx"
+      ]
+    },
+    {
+      "scummvm_id": "unavowed",
+      "language": "he",
+      "version": "0.1.0",
+      "release_revision": 1,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-unavowed-he-v0.1.0/unavowed-he-0.1.0.zip",
+      "filename": "unavowed-he-0.1.0.zip",
+      "checksum": "a85620371c2e891045d5d9974ae6fed3c268c93d107f0b2cc4091f409c620dd7",
+      "file_size": 5990196,
+      "author": "Kitor",
+      "description": "הנסתרים — גרסת בטא ללא ניקוד ל־Steam ב־macOS וב־Windows.\n\nהתרגום כולל דיאלוגים, בחירות ותפריטים. חלק מהשלטים נשארו באנגלית. המשחק נבדק ב־macOS בלבד.",
+      "platforms": [
+        "windows",
+        "osx"
+      ]
+    },
+    {
+      "scummvm_id": "unavowed",
+      "language": "he-x-nikud",
+      "version": "0.1.0",
+      "release_revision": 1,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-unavowed-he-x-nikud-v0.1.0/unavowed-he-x-nikud-0.1.0.zip",
+      "filename": "unavowed-he-x-nikud-0.1.0.zip",
+      "checksum": "97e898a29a9d5b46ecd271f5a5e2cf068261a2bbcc91746524e8915d25a0b2be",
+      "file_size": 5990212,
+      "author": "Kitor",
+      "description": "הנסתרים — גרסת בטא עם ניקוד ל־Steam ב־macOS וב־Windows.\n\nהתרגום כולל דיאלוגים, בחירות ותפריטים. חלק מהשלטים נשארו באנגלית. המשחק נבדק ב־macOS בלבד.",
+      "platforms": [
+        "windows",
+        "osx"
+      ]
+    },
+    {
+      "scummvm_id": "undertale",
+      "language": "he",
+      "version": "alpha2-steam-kitor6",
+      "release_revision": 4,
+      "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-undertale-he-valpha2-steam-kitor6/Undertale-Hebrew-alpha2-steam-kitor6.zip",
+      "filename": "Undertale-Hebrew-alpha2-steam-kitor6.zip",
+      "checksum": "22e1a7095949cae495ae586369f357eae0f22415c27a8e4ba61c0e6f6aa26eb2",
+      "file_size": 37291181,
+      "author": "yhaggai",
+      "description": "Hebrew without nikud for UNDERTALE on Steam for Windows and macOS.\n\nDialogue now uses feminine Hebrew in more scenes where characters address\nthe child. This release includes rebuilt game patches for both platforms.\n\nSelect Hebrew in Kitor and keep English selected in-game. The translation\nremains a draft. A complete playthrough and native Windows gameplay testing\nare still outstanding.\n\nThis revision keeps the ACT menu's last choice beside the heart, makes room\nfor the heart in Toriel's choice menu, and fits Froggit's dialogue to its\nspeech bubble. Toriel now says \"תחזרי לחדר\".\n\nPapyrus uses tighter spacing around narrow Hebrew letters.",
+      "platforms": [
+        "windows",
+        "osx"
+      ]
+    }
+  ]
+}
