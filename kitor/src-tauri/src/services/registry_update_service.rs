@@ -1,7 +1,7 @@
 use super::registry_service::{signed_registry, updates};
 use std::{io::Write, time::Duration};
 
-const REGISTRY_BASE: &str = "https://raw.githubusercontent.com/yhaggai/kitor/patch-registry";
+const REGISTRY_BASE: &str = "https://raw.githubusercontent.com/yhaggai/kitor/v1";
 static REFRESH: tokio::sync::Mutex<()> = tokio::sync::Mutex::const_new(());
 
 pub async fn refresh() -> Result<(), String> {

@@ -1,4 +1,4 @@
-/** Publish immutable reviewed packages and advance the patch registry. */
+/** Publish immutable reviewed packages referenced by the signed game catalog. */
 import { execFileSync, spawnSync } from "node:child_process";
 import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -240,17 +240,9 @@ export function main(): void {
       );
     }
   });
-  const branch = "patch-registry";
-  const existing = optionalApi(`repos/${repo}/contents/registry.json?ref=${branch}`);
-  const catalog = existing
-    ? JSON.parse(Buffer.from(existing.content, "base64").toString())
-    : { schema_version: 1, catalog_revision: 0, patches: [] };
-  requirePackage(catalog.schema_version === 1, "Unsupported registry schema");
+  const catalog = JSON.parse(readFileSync("registry.json", "utf8"));
+  requirePackage(catalog.schema_version === 1, "Unsupported legacy registry schema");
   const registry = JSON.parse(readFileSync("kitor/patches/registry.json", "utf8"));
-  let changed = false;
-  for (const release of singlePlatformReleases) {
-    changed = mergeRelease(catalog, release) || changed;
-  }
   const root = "patches-workspace";
   for (const folder of readdirSync(root)
     .flatMap((game) => {
@@ -302,33 +294,9 @@ export function main(): void {
         description: notes,
         platforms: ["windows", "osx"],
       };
-      const didChange = mergeRelease(catalog, release);
+      mergeRelease(catalog, release);
       publishAsset(repo, commit, tag, artifact, `${notes}\n\nSource: ${repo}@${commit}`);
-      changed = changed || didChange;
     });
   }
-  if (!changed) {
-    console.log("No new reviewed releases. Registry unchanged.");
-    return;
-  }
-  catalog.catalog_revision++;
-  if (!optionalApi(`repos/${repo}/git/ref/heads/${branch}`))
-    ghInput(
-      { ref: `refs/heads/${branch}`, sha: commit },
-      "api",
-      `repos/${repo}/git/refs`,
-      "--method",
-      "POST",
-      "--input",
-      "-"
-    );
-  const body: Json = {
-    message: `Publish translation catalog revision ${catalog.catalog_revision}`,
-    branch,
-    content: Buffer.from(`${JSON.stringify(catalog, null, 2)}\n`).toString("base64"),
-  };
-  if (existing) body.sha = existing.sha;
-  ghInput(body, "api", `repos/${repo}/contents/registry.json`, "--method", "PUT", "--input", "-");
-  console.log(`Published translation catalog revision ${catalog.catalog_revision}`);
 }
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();

@@ -160,26 +160,35 @@ digest, normalization, path-style, and edition enums from `@kitor/registry`.
 
 Kitor builds with `KITOR_REGISTRY_PUBLIC_KEY` accept an Ed25519-signed game
 catalog. Set the GitHub Actions repository variable with that name to the raw
-32-byte public key in standard base64 before building the first official app
-with this feature. The production private key is stored in the Kitor Infisical project under
-`prod /registry-signing` as `KITOR_REGISTRY_PRIVATE_KEY`. Retrieve it only
-when signing a reviewed catalog, using a temporary file with owner-only access.
+32-byte public key in standard base64. The production private key is stored in
+Infisical (`prod /registry-signing`).
 
-Prepare a catalog from the reviewed registry using a new, increasing revision.
-The signer prints the public key to use for the build.
+1. Review and merge changes to `kitor/patches/registry.json` in a PR to `v1`.
+   Publish any referenced patch packages before listing them.
+2. From a clean checkout of the reviewed `v1` commit, use the existing signer.
+   Point `KITOR_REGISTRY_PRIVATE_KEY_FILE` at an owner-only temporary PEM file
+   and compare the public key printed by the signer with the configured key.
 
-```sh
-KITOR_REGISTRY_PRIVATE_KEY_FILE=/path/to/registry-key.pem \
-  bun kitor/tools/sign_game_registry.ts 1 /tmp/games.signed.json
-```
+   ```sh
+   revision=$(( $(jq -er .revision games.signed.provenance.json) + 1 ))
+   bun kitor/tools/sign_game_registry.ts "$revision" games.signed.json
+   jq -n --argjson revision "$revision" --arg source_commit "$(git rev-parse HEAD)" \
+     '{revision: $revision, source_commit: $source_commit}' > games.signed.provenance.json
+   ```
 
-Publish the resulting file as `games.signed.json` at the root of the
-`patch-registry` branch in `yhaggai/kitor`. Publish referenced patch packages
-before listing them. For later updates, use the same key and increment the
-revision. Clients check the signature on download and on cache read. Offline
-clients use the last verified snapshot, or the bundled registry if there is
-no valid cached snapshot. Builds without a configured key keep the legacy
-patch-only refresh.
+3. Open a publication PR to `v1` with `games.signed.json` and
+   `games.signed.provenance.json`. Review the source commit and the revision
+   before merging. Remove the temporary PEM file after signing. To roll back,
+   revert the readable registry through a PR and publish a higher revision.
+
+The catalog migration PR must be merged with **Create a merge commit** to retain
+the old publication commits in `v1` history. After the first stable app release
+that fetches from `v1` reaches the update feed, confirm that the public `v1` URL
+serves the reviewed signed catalog and that the latest `patch-registry` tip is
+reachable from `v1`. Then delete `patch-registry` manually. Older apps can
+continue using their cached or bundled catalogs. The legacy `registry.json`
+and `builds.json` on `v1` are frozen snapshots for builds without a configured
+signing key.
 
 Set `"publish": false` on a patch in `kitor/patches/registry.json` to keep it
 available in local development while omitting it from signed snapshots,
