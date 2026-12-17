@@ -182,12 +182,13 @@ Infisical (`prod /registry-signing`).
    revert the readable registry through a PR and publish a higher revision.
 
 The catalog migration PR must be merged with **Create a merge commit** to retain
-the old publication commits in `v1` history. When the first stable app release
-that uses the new URL advances the update feed, the release workflow verifies
-that `v1` serves the reviewed catalog and contains the old branch tip before deleting
-`patch-registry`. Older apps can continue using their cached or bundled catalogs.
-The legacy `registry.json` and `builds.json` on `v1` are frozen snapshots for
-builds without a configured signing key.
+the old publication commits in `v1` history. After the first stable app release
+that fetches from `v1` reaches the update feed, confirm that the public `v1` URL
+serves the reviewed signed catalog and that the latest `patch-registry` tip is
+reachable from `v1`. Then delete `patch-registry` manually. Older apps can
+continue using their cached or bundled catalogs. The legacy `registry.json`
+and `builds.json` on `v1` are frozen snapshots for builds without a configured
+signing key.
 
 Set `"publish": false` on a patch in `kitor/patches/registry.json` to keep it
 available in local development while omitting it from signed snapshots,

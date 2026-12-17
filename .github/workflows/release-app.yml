@@ -239,32 +239,3 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           APP_RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: bun kitor/tools/app_release.ts publish-feed --tag "$APP_RELEASE_TAG"
-      - name: Retire the imported catalog branch
-        env:
-          GH_TOKEN: ${{ github.token }}
-          APP_RELEASE_TAG: ${{ github.event.release.tag_name }}
-        run: |
-          set -euo pipefail
-          legacy_ref=$(git ls-remote origin refs/heads/patch-registry)
-          if [[ -z "$legacy_ref" ]]; then
-            exit 0
-          fi
-
-          client_path=kitor/src-tauri/src/services/registry_update_service.rs
-          client_source=$(gh api --method GET "repos/$GITHUB_REPOSITORY/contents/$client_path" \
-            -f ref="$APP_RELEASE_TAG" -H 'Accept: application/vnd.github.raw+json')
-          catalog_url="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/v1"
-          if [[ "$client_source" != *"\"$catalog_url\""* ]]; then
-            echo 'This release still uses the old catalog branch.'
-            exit 0
-          fi
-
-          legacy_sha=${legacy_ref%%$'\t'*}
-          behind=$(gh api "repos/$GITHUB_REPOSITORY/compare/$legacy_sha...v1" --jq .behind_by)
-          test "$behind" -eq 0
-          if ! curl --fail --silent --show-error "$catalog_url/games.signed.json" | cmp -s games.signed.json -; then
-            echo 'The published catalog does not match the reviewed v1 snapshot.'
-            exit 1
-          fi
-          gh auth setup-git
-          git push --force-with-lease="refs/heads/patch-registry:$legacy_sha" origin :refs/heads/patch-registry
