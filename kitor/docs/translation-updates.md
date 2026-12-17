@@ -14,13 +14,14 @@ Transaction storage is outside the game, under the app data directory's `patch-t
 2. Write `release-notes.md` alongside the manifest. Describe translation changes separately from packaging/runtime fixes. Record compatibility and native validation evidence in the existing provenance file; set `release_ready: true` only after the package is reviewed and validated on both platforms.
 3. Open a PR. The existing validation workflow builds and tests both platforms. After a trusted push to `main` or `v1` passes that workflow, Deploy Patches checks out that exact validated SHA and runs `publish_patch_releases.ts`. GitHub `workflow_run` workflows must exist on the repository's default branch to trigger; land this workflow there before expecting automatic publication from another supported branch.
 4. The publisher builds the deterministic package, creates a draft release tagged `patch-<game>-<language>-v<version>` at the validated commit, uploads the archive, verifies publication, and makes it public. An existing asset must match byte-for-byte; it is never overwritten. Failed draft uploads can be retried.
-5. Only after all referenced packages are published does the publisher update `registry.json` on the `patch-registry` branch. This branch is created on first publication. Catalog updates use optimistic concurrency and an increasing catalog revision. Previously published entries are retained. A publication failure leaves the previous catalog intact.
+5. Once packages are published, merge the editable catalog changes into `v1`.
+   The signed catalog workflow proposes a new snapshot in a publication PR.
+   See the [signed desktop catalog instructions](../../tools/registry/README.md#signed-desktop-catalog).
 
-The app reads `registry.json` from the `patch-registry` branch through GitHub’s Contents API at startup and from **Check Translation Updates**. The repository is currently private; public distribution starts after its owner makes it public. The publisher refuses private-only distribution and this PR does not change repository visibility. Public downloads need no token. For private repository access, users can save a repository-scoped token in Settings; no token is shipped with the app. Before the first approved publication, a missing endpoint is treated as an unavailable check and bundled/cached translations remain usable. Deploying this code does not itself mark any existing unverified translations release-ready.
-
-The feed contains only patch release data for game/language pairs already known to the app. It cannot replace launch commands, detection rules, or installer scripts. Each entry includes platform support, release revision, immutable versioned GitHub URL, package SHA-256, file size, author and release notes. Downloads are checksum-checked and manifest identity/revision must match the registry before installation. Registry schema 1 requires this updater-capable app; adding unknown games or new installer formats still needs an app release.
-
-The current trust root is the fixed HTTPS GitHub repository, with SHA-256 binding the catalog to package bytes. This is not a cryptographically signed catalog. Cache validation rejects revision rollback or changing a published revision in place. Offline/network/validation failure preserves the last valid cache. Signing/key rotation and release withdrawal are future extensions; this version intentionally rejects removing published catalog entries.
+Official app builds fetch `games.signed.json` from `v1` and verify its Ed25519
+signature with the embedded public key. The app retains the last verified
+catalog on network or validation failure. Downloads are checksum-checked, and
+the manifest identity and revision must match the registry before installation.
 
 ## Updating safely
 
