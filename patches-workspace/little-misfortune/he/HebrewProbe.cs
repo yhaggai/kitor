@@ -33,6 +33,82 @@ public static class LittleMisfortuneHebrewMenu
         new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
     private static readonly Dictionary<TextMeshProUGUI, string> changedLabels =
         new Dictionary<TextMeshProUGUI, string>();
+    private static readonly Dictionary<Sprite, Sprite> localizedSprites = new Dictionary<Sprite, Sprite>();
+    private static readonly Dictionary<UnityEngine.UI.Image, Sprite> changedImages =
+        new Dictionary<UnityEngine.UI.Image, Sprite>();
+    private static readonly Dictionary<SpriteRenderer, Sprite> changedRenderers =
+        new Dictionary<SpriteRenderer, Sprite>();
+    private static HashSet<string> artworkNames;
+
+    private static Sprite LocalizeSprite(Sprite original)
+    {
+        if (original == null) return null;
+        if (artworkNames == null)
+        {
+            artworkNames = new HashSet<string>(StringComparer.Ordinal);
+            var directory = Path.Combine(AssetDirectory, "art");
+            if (Directory.Exists(directory))
+                foreach (var file in Directory.GetFiles(directory, "*.png"))
+                    artworkNames.Add(Path.GetFileNameWithoutExtension(file));
+        }
+        var artworkName = original.name + "@" + (int)original.rect.width + "x" + (int)original.rect.height;
+        if (!artworkNames.Contains(artworkName)) artworkName = original.name;
+        if (!artworkNames.Contains(artworkName)) return original;
+        Sprite translated;
+        if (localizedSprites.TryGetValue(original, out translated)) return translated;
+        var path = Path.Combine(AssetDirectory, "art", artworkName + ".png");
+        var texture = new Texture2D(2, 2, TextureFormat.RGBA32, false);
+        if (!ImageConversion.LoadImage(texture, File.ReadAllBytes(path)) ||
+            texture.width != (int)original.rect.width || texture.height != (int)original.rect.height)
+        {
+            UnityEngine.Object.Destroy(texture);
+            Debug.LogWarning("Kitor artwork has incorrect dimensions: " + original.name);
+            return original;
+        }
+        texture.wrapMode = TextureWrapMode.Clamp;
+        var pivot = new Vector2(original.pivot.x / original.rect.width, original.pivot.y / original.rect.height);
+        translated = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height),
+            pivot, original.pixelsPerUnit, 0, SpriteMeshType.FullRect, original.border);
+        translated.name = original.name + " (Hebrew)";
+        localizedSprites.Add(original, translated);
+        Debug.Log("Kitor Hebrew artwork: " + original.name);
+        return translated;
+    }
+
+    // The game's ImageTranslator dictionary only contains the original languages.
+    // Supply the Hebrew sprite whenever present, with the original English image as fallback.
+    public static bool TranslateImage(UnityEngine.UI.Image target, Dictionary<string, Sprite> images, int language)
+    {
+        if (!IsHebrew(language)) return false;
+        if (target == null) return true;
+        foreach (var entry in images)
+        {
+            if (!string.Equals(entry.Key, "English", StringComparison.OrdinalIgnoreCase)) continue;
+            target.sprite = LocalizeSprite(entry.Value);
+            return true;
+        }
+        return true;
+    }
+
+    private static void RefreshArtwork()
+    {
+        foreach (var image in UnityEngine.Object.FindObjectsOfType<UnityEngine.UI.Image>())
+        {
+            var original = image.sprite;
+            var replacement = LocalizeSprite(original);
+            if (replacement == original) continue;
+            changedImages[image] = original;
+            image.sprite = replacement;
+        }
+        foreach (var renderer in UnityEngine.Object.FindObjectsOfType<SpriteRenderer>())
+        {
+            var original = renderer.sprite;
+            var replacement = LocalizeSprite(original);
+            if (replacement == original) continue;
+            changedRenderers[renderer] = original;
+            renderer.sprite = replacement;
+        }
+    }
     private static readonly Dictionary<int, string> lineMarkers = new Dictionary<int, string>();
     private static readonly Dictionary<string, string> lineSamples = new Dictionary<string, string>();
     private static readonly Dictionary<string, string> lineFallbacks = new Dictionary<string, string>();
@@ -46,6 +122,33 @@ public static class LittleMisfortuneHebrewMenu
 
     private const string MenuMarker = "\ueffe";
     private const string SpeechMarker = "\ueffd";
+    private static string ReadField(string text)
+    {
+        return text.Replace("\\r", "\r").Replace("\\n", "\n").Replace("\\t", "\t");
+    }
+
+    // Tutorial panels are enabled by the game before the periodic menu update.
+    // Translate their actual serialized TMP labels as soon as the English panel opens.
+    public static void TranslateTutorial(GameObject panel, int language)
+    {
+        if (!IsHebrew(language) || panel == null) return;
+        LoadText();
+        foreach (var label in panel.GetComponentsInChildren<TextMeshProUGUI>(true))
+            TranslateStaticLabel(label, language);
+    }
+
+    private static void TranslateStaticLabel(TextMeshProUGUI label, int language)
+    {
+        string original = label.text;
+        if (string.IsNullOrEmpty(original)) return;
+        string key = original.Trim();
+        string translated;
+        if (!menuLabels.TryGetValue(key, out translated) || !PrepareFont(label)) return;
+        if (!changedLabels.ContainsKey(label))
+            Debug.Log("Kitor Hebrew menu label: " + key.Replace("\n", " ") + " (" + label.name + ")");
+        changedLabels[label] = original;
+        label.text = language == PlainIndex ? Plain(translated) : translated;
+    }
 
     public static void Register(List<string> names, List<bool> directions)
     {
@@ -92,6 +195,14 @@ public static class LittleMisfortuneHebrewMenu
     {
         if (language != activeLanguage)
         {
+            foreach (var entry in changedImages)
+                if (entry.Key != null && entry.Key.sprite == LocalizeSprite(entry.Value))
+                    entry.Key.sprite = entry.Value;
+            foreach (var entry in changedRenderers)
+                if (entry.Key != null && entry.Key.sprite == LocalizeSprite(entry.Value))
+                    entry.Key.sprite = entry.Value;
+            changedImages.Clear();
+            changedRenderers.Clear();
             foreach (var entry in changedLabels)
             {
                 string translated;
@@ -108,18 +219,9 @@ public static class LittleMisfortuneHebrewMenu
         if (Time.unscaledTime < nextMenuRefresh) return;
         nextMenuRefresh = Time.unscaledTime + 0.25f;
         LoadText();
+        RefreshArtwork();
         foreach (var label in UnityEngine.Object.FindObjectsOfType<TextMeshProUGUI>())
-        {
-            string original = label.text;
-            if (string.IsNullOrEmpty(original)) continue;
-            string key = original.Trim();
-            string translated;
-            if (!menuLabels.TryGetValue(key, out translated) || !PrepareFont(label)) continue;
-            if (!changedLabels.ContainsKey(label))
-                Debug.Log("Kitor Hebrew menu label: " + key + " (" + label.name + ")");
-            changedLabels[label] = original;
-            label.text = language == PlainIndex ? Plain(translated) : translated;
-        }
+            TranslateStaticLabel(label, language);
     }
 
     public static void SetText(TMP_Text target, string text)
@@ -202,7 +304,7 @@ public static class LittleMisfortuneHebrewMenu
         foreach (var line in File.ReadAllLines(Path.Combine(directory, "menu.tsv")))
         {
             var pair = line.Split('\t');
-            menuLabels[pair[0]] = pair[1];
+            menuLabels[ReadField(pair[0])] = ReadField(pair[1]);
         }
         foreach (var line in File.ReadAllLines(Path.Combine(directory, "plain.tsv")))
         {

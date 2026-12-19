@@ -63,6 +63,16 @@ Prefix(loadAudio,
     Instruction.Create(OpCodes.Starg_S, loadAudio.Parameters[0]));
 
 var optionsLanguage = Method("AC.Options", "GetLanguage");
+var imageTranslator = Method("ImageTranslator", "UpdateImageSprite");
+Prefix(imageTranslator,
+    Instruction.Create(OpCodes.Ldarg_0),
+    Instruction.Create(OpCodes.Ldfld, imageTranslator.DeclaringType.Fields.Single(f => f.Name == "_image")),
+    Instruction.Create(OpCodes.Ldarg_0),
+    Instruction.Create(OpCodes.Ldfld, imageTranslator.DeclaringType.Fields.Single(f => f.Name == "_translatedImages")),
+    Instruction.Create(OpCodes.Call, optionsLanguage),
+    Instruction.Create(OpCodes.Call, Hook("TranslateImage")),
+    Instruction.Create(OpCodes.Brfalse_S, imageTranslator.Body.Instructions[0]),
+    Instruction.Create(OpCodes.Ret));
 // The tutorial uses a serialized array of original-language GameObjects.
 var tutorial = Method("TutorialLanguages", "OnEnable");
 var tutorialLookup = tutorial.Body.Instructions.Single(i =>
@@ -76,6 +86,12 @@ tutorialIl.InsertBefore(tutorialIndex, Instruction.Create(OpCodes.Call, Hook("Is
 tutorialIl.InsertBefore(tutorialIndex, Instruction.Create(OpCodes.Brfalse_S, tutorialIndex));
 tutorialIl.InsertBefore(tutorialIndex, Instruction.Create(OpCodes.Pop));
 tutorialIl.InsertBefore(tutorialIndex, Instruction.Create(OpCodes.Ldc_I4_0));
+var activateTutorial = tutorial.Body.Instructions.Single(i =>
+    i.Operand is MethodReference method && method.FullName == "System.Void UnityEngine.GameObject::SetActive(System.Boolean)");
+tutorialIl.InsertAfter(tutorialIndex, Instruction.Create(OpCodes.Dup));
+var tutorialLanguage = Instruction.Create(OpCodes.Call, optionsLanguage);
+tutorialIl.InsertAfter(activateTutorial, tutorialLanguage);
+tutorialIl.InsertAfter(tutorialLanguage, Instruction.Create(OpCodes.Call, Hook("TranslateTutorial")));
 
 var update = Method("AC.StateHandler", "Update");
 Prefix(update,

@@ -2052,6 +2052,145 @@
     ]
   },
   {
+    "app_id": 1055540,
+    "depot_id": 1055542,
+    "title": "A Short Hike",
+    "importer": "layout",
+    "cache_key": "1055540-1055542-20289045",
+    "games": [
+      {
+        "id": "a-short-hike",
+        "title": "A Short Hike",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "AShortHike.app/Contents/MacOS/A Short Hike",
+      "AShortHike.app/Contents/Info.plist",
+      "AShortHike.app/Contents/Frameworks/UnityPlayer.dylib",
+      "AShortHike.app/Contents/Resources/Data/app.info",
+      "AShortHike.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll"
+    ],
+    "executable_paths": [
+      "AShortHike.app/Contents/MacOS/A Short Hike"
+    ],
+    "copy_paths": [
+      "AShortHike.app"
+    ]
+  },
+  {
+    "app_id": 1080750,
+    "depot_id": 1080752,
+    "title": "Mutazione",
+    "importer": "layout",
+    "cache_key": "1080750-1080752-12954907",
+    "games": [
+      {
+        "id": "mutazione",
+        "title": "Mutazione",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Mutazione.app/Contents/MacOS/Mutazione",
+      "Mutazione.app/Contents/Info.plist",
+      "Mutazione.app/Contents/Frameworks/UnityPlayer.dylib",
+      "Mutazione.app/Contents/Resources/Data/app.info",
+      "Mutazione.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+      "Mutazione.app/Contents/Resources/Data/resources.assets",
+      "Mutazione.app/Contents/Resources/Data/resources.assets.resS"
+    ],
+    "executable_paths": [
+      "Mutazione.app/Contents/MacOS/Mutazione"
+    ],
+    "copy_paths": [
+      "Mutazione.app"
+    ]
+  },
+  {
+    "app_id": 2544110,
+    "depot_id": 2544112,
+    "title": "Broken Sword - Shadow of the Templars: Reforged",
+    "importer": "layout",
+    "cache_key": "2544110-2544112-24431818",
+    "games": [
+      {
+        "id": "broken-sword-reforged",
+        "title": "Broken Sword - Shadow of the Templars: Reforged",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "BS1R.app/Contents/Info.plist",
+      "BS1R.app/Contents/MacOS/BS1R",
+      "BS1R.app/Contents/MacOS/libsteam_api.dylib",
+      "BS1R.app/Contents/Resources/common.vt7a",
+      "BS1R.app/Contents/Resources/text.vt7a",
+      "BS1R.app/Contents/Resources/graphics_2x.vt7a"
+    ],
+    "executable_paths": [
+      "BS1R.app/Contents/MacOS/BS1R"
+    ],
+    "copy_paths": [
+      "BS1R.app"
+    ]
+  },
+  {
+    "app_id": 714120,
+    "depot_id": 714123,
+    "title": "Little Misfortune",
+    "importer": "layout",
+    "cache_key": "714120-714123-4197939",
+    "games": [
+      {
+        "id": "little-misfortune",
+        "title": "Little Misfortune",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Little Misfortune.app/Contents/MacOS/Little Misfortune",
+      "Little Misfortune.app/Contents/Info.plist",
+      "Little Misfortune.app/Contents/Frameworks/UnityPlayer.dylib",
+      "Little Misfortune.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+      "Little Misfortune.app/Contents/Resources/Data/Managed/Unity.TextMeshPro.dll",
+      "Little Misfortune.app/Contents/Resources/Data/resources.assets"
+    ],
+    "executable_paths": [
+      "Little Misfortune.app/Contents/MacOS/Little Misfortune"
+    ],
+    "copy_depot": true
+  },
+  {
+    "app_id": 714120,
+    "depot_id": 714121,
+    "platform": "windows",
+    "title": "Little Misfortune",
+    "importer": "layout",
+    "cache_key": "714120-714121-4197939",
+    "games": [
+      {
+        "id": "little-misfortune",
+        "title": "Little Misfortune",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Little Misfortune.exe",
+      "UnityPlayer.dll",
+      "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+      "Little Misfortune_Data/Managed/Assembly-CSharp.dll",
+      "Little Misfortune_Data/Managed/Unity.TextMeshPro.dll",
+      "Little Misfortune_Data/resources.assets"
+    ],
+    "copy_depot": true
+  },
+  {
     "app_id": 757300,
     "depot_id": 757302,
     "title": "Trüberbrook",

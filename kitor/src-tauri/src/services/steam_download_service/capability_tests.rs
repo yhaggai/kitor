@@ -37,6 +37,37 @@ fn recipe_platforms(product: &SteamProduct) -> &'static [&'static str] {
 }
 
 #[test]
+fn recent_steam_games_have_a_recipe_for_each_advertised_platform() {
+    let registry: serde_json::Value = serde_json::from_str(include_str!(
+        "../../../../patches/registry.json"
+    )).unwrap();
+    let products = products();
+    let games = registry["games"].as_array().unwrap();
+    for game in games.iter().filter(|game| {
+        game["added_on"].as_str().is_some_and(|date| date >= "2026-12-12")
+            && game["steam_app_id"].is_number()
+    }) {
+        let id = game["scummvm_id"].as_str().unwrap();
+        let app_id = game["steam_app_id"].as_u64().unwrap() as u32;
+        for (registry_platform, os) in [("osx", "macos"), ("windows", "windows")] {
+            if game["platforms"][registry_platform].as_bool() != Some(true) {
+                continue;
+            }
+            let matching = products.iter().filter(|product| {
+                product.app_id == app_id && recipe_platforms(product).contains(&os)
+                    && product.games.iter().any(|recipe| recipe.id == id)
+            }).collect::<Vec<_>>();
+            assert_eq!(matching.len(), 1, "{id} needs exactly one Steam recipe on {os}");
+            let product = matching[0];
+            assert!(!product.required_files.is_empty(), "{id}");
+            if os == std::env::consts::OS {
+                assert!(capabilities(app_id, id).supported, "{id}");
+            }
+        }
+    }
+}
+
+#[test]
 fn all_product_paths_are_contained_and_layouts_are_explicit() {
     let root = tempfile::tempdir().unwrap();
     let mut ids = std::collections::HashSet::new();
