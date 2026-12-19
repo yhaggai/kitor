@@ -1,9 +1,9 @@
 {
-  "status": "packaged_unverified",
+  "status": "packaged_beta",
   "release_ready": false,
   "game_id": "little-misfortune",
   "catalog": "patches-metadata/180_little_misfortune.json",
-  "date": "2026-12-15",
+  "date": "2026-12-19",
   "source": "https://store.steampowered.com/app/714120/",
   "translation": "Original Kitor Hebrew localization, see TRANSLATION.md for model provenance. No upstream patch.",
   "supported_builds": [
@@ -26,11 +26,22 @@
   ],
   "architecture": "x86_64",
   "runtime": "Unity 2018.3.5f1 Mono, Steam, xdelta3",
-  "license": "Assistant OFL included. Bundled xdelta3 from pajama payload. Redistribution review pending.",
-  "checks": "Install and uninstall verified for both original assemblies on macOS. All nine bedroom tutorial mappings verified in pointed and unpointed Hebrew. Native gameplay validation pending.",
-  "version": "0.1.2",
-  "filename": "little-misfortune-he-0.1.2.zip",
-  "checksum": "1710ad4197bbb3aca745fd58d8ec5ff66e1a9e22f0dc99e9c84c2450209b4e6a",
-  "file_size": 2180199,
-  "release_revision": 3
+  "license": "Assistant, Playpen Sans Hebrew and Noto Serif Hebrew OFL licenses included. Bundled xdelta3 from pajama payload. Artwork derives from the installed game. Redistribution review pending.",
+  "checks": "65 localized sprite images audited in both owned platform asset layouts, 17 tutorial prompts validated, complete install/uninstall roundtrip verified with the original Windows and macOS assemblies on macOS. The earlier isolated macOS runtime observed all 10 Misfortune diary sprite substitutions; final scene-by-scene gameplay and native Windows rendering remain pending.",
+  "version": "0.1.3",
+  "filename": "little-misfortune-he-0.1.3.zip",
+  "checksum": "7ce63bdc565048ecc2fc761842a19f848fb58fe033036f2f3ebcb15742e4577e",
+  "file_size": 21968222,
+  "release_revision": 4,
+  "artwork": {
+    "editable": "artwork-text.ts",
+    "sourceInventory": "18,013 named sprites, textures, fonts and TextAssets across the Steam Windows build",
+    "handwriting": "Playpen Sans Hebrew, SIL OFL",
+    "handwritingSource": "https://github.com/google/fonts/tree/c096172221ed3cfdcce0a68225c4ffebe387c83d/ofl/playpensanshebrew",
+    "printed": "Assistant and Noto Serif Hebrew, SIL OFL",
+    "niqqud": false,
+    "model": "OpenAI Codex GPT-6",
+    "sprites": 65,
+    "tutorialPrompts": 17
+  }
 }

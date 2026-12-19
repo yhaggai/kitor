@@ -2,9 +2,9 @@
   "schema_version": 1,
   "scummvm_id": "little-misfortune",
   "language": "he",
-  "version": "0.1.2",
-  "release_revision": 3,
-  "filename": "little-misfortune-he-0.1.2.zip",
+  "version": "0.1.3",
+  "release_revision": 4,
+  "filename": "little-misfortune-he-0.1.3.zip",
   "platforms": {
     "osx": {
       "files": [
@@ -12,12 +12,12 @@
           "path": "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
           "operation": "modify",
           "original_sha256": "e5385546edd5527cfff2cc7acb54e1fc6f914469bca723f832193e9fbb0fa4eb",
-          "installed_sha256": "34eea6790d55d707c9eb8bc9a7c4082bc182ac091c6dc9833f862ea982223fa1",
+          "installed_sha256": "56ec4f4cc77035008d6599c669525c3b3d69198b3de620b61e83dfb96ec9418b",
           "source": {
             "kind": "xdelta",
             "input": "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
             "path": "payload/osx.xdelta",
-            "sha256": "0e90f4d0e3fc10a47b70d56cc8baf0f19fd73128b3cf6e0f9d0c7992a292aa2d",
+            "sha256": "159a6dd75036804e8fd9a2d8c5fd4146fbaba931e9296d1ce914d0f5d8215408",
             "windows_tool": "payload/xdelta3.exe",
             "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
           }
@@ -25,11 +25,11 @@
         {
           "path": "Contents/Resources/Data/Managed/LittleMisfortuneHebrewMenu.dll",
           "operation": "create",
-          "installed_sha256": "a61f49bdd44559b070d41247f5602e44628c06e351a7bc3d152a7364c7accb3f",
+          "installed_sha256": "1033c5a1ec088f0d4d911a12d38c732313447650ad1fb2e3ea3921ce1cd20df0",
           "source": {
             "kind": "copy",
             "path": "payload/LittleMisfortuneHebrewMenu.dll",
-            "sha256": "a61f49bdd44559b070d41247f5602e44628c06e351a7bc3d152a7364c7accb3f"
+            "sha256": "1033c5a1ec088f0d4d911a12d38c732313447650ad1fb2e3ea3921ce1cd20df0"
           }
         },
         {
@@ -45,11 +45,11 @@
         {
           "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/menu.tsv",
           "operation": "create",
-          "installed_sha256": "eb141d6dcde71a18eb981d8c24216ccf6639974c5e8a6f57f1191cca6abb0279",
+          "installed_sha256": "03a3072a9cb18147e36e2976494a65a8e75b276f1cb15e58f3e77e99fc3c8389",
           "source": {
             "kind": "copy",
             "path": "payload/menu.tsv",
-            "sha256": "eb141d6dcde71a18eb981d8c24216ccf6639974c5e8a6f57f1191cca6abb0279"
+            "sha256": "03a3072a9cb18147e36e2976494a65a8e75b276f1cb15e58f3e77e99fc3c8389"
           }
         },
         {
@@ -93,6 +93,656 @@
           }
         },
         {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/00_INTRO-04_BACKYARD-02_poster_01.png",
+          "operation": "create",
+          "installed_sha256": "000d73c043c0c6a8609d47ea5362b20e0a95ccdaee10d815184035bf7fa5a100",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/00_INTRO-04_BACKYARD-02_poster_01.png",
+            "sha256": "000d73c043c0c6a8609d47ea5362b20e0a95ccdaee10d815184035bf7fa5a100"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/01_Bedrum_ColorCorrected-02_benjamin_poster_01.png",
+          "operation": "create",
+          "installed_sha256": "8314d279942225303e5d5c3228febeb489a51e28b0a838e77a189d2a1afdc40f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/01_Bedrum_ColorCorrected-02_benjamin_poster_01.png",
+            "sha256": "8314d279942225303e5d5c3228febeb489a51e28b0a838e77a189d2a1afdc40f"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/11_Openfields_06_BigPoster_Angelica_01.png",
+          "operation": "create",
+          "installed_sha256": "0367c04b59fd8b78d27e59edcf6dd7758468b07e21844b07397a48791798f39e",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/11_Openfields_06_BigPoster_Angelica_01.png",
+            "sha256": "0367c04b59fd8b78d27e59edcf6dd7758468b07e21844b07397a48791798f39e"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/13_Petcemetery_export-2_Missingposters_01.png",
+          "operation": "create",
+          "installed_sha256": "98bbe42b9847b080c88b01961f8d67b54ea5c25c27a747f58a2ff1010a1defea",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/13_Petcemetery_export-2_Missingposters_01.png",
+            "sha256": "98bbe42b9847b080c88b01961f8d67b54ea5c25c27a747f58a2ff1010a1defea"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/17,2_closeup-note.png",
+          "operation": "create",
+          "installed_sha256": "fea919797ec64b0ce92d5e9a1ddf559bfbb183149dfa5d5e812a80d809e57dcf",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/17,2_closeup-note.png",
+            "sha256": "fea919797ec64b0ce92d5e9a1ddf559bfbb183149dfa5d5e812a80d809e57dcf"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/17,5_walkingtoCarnival-exp01_missingkid_01.png",
+          "operation": "create",
+          "installed_sha256": "daff96d4cc01ee639d7ff01a61f5a5ce2ed0411a81b2ab07d5ba75000ce72608",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/17,5_walkingtoCarnival-exp01_missingkid_01.png",
+            "sha256": "daff96d4cc01ee639d7ff01a61f5a5ce2ed0411a81b2ab07d5ba75000ce72608"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/17,5_walkingtoCarnival-exp01_missingkid_02.png",
+          "operation": "create",
+          "installed_sha256": "7507819f6900c5f5246d8e66311c5a8b277b0ed26231f9695fc3075160a4ca6b",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/17,5_walkingtoCarnival-exp01_missingkid_02.png",
+            "sha256": "7507819f6900c5f5246d8e66311c5a8b277b0ed26231f9695fc3075160a4ca6b"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/17,5_walkingtoCarnival-exp01_missingkid_03.png",
+          "operation": "create",
+          "installed_sha256": "24e6d4b4a8b4be43d3b591100e5f7e041e9ed7939ed6d49d3c77c0b30a8b7765",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/17,5_walkingtoCarnival-exp01_missingkid_03.png",
+            "sha256": "24e6d4b4a8b4be43d3b591100e5f7e041e9ed7939ed6d49d3c77c0b30a8b7765"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/17,5_walkingtoCarnival-exp01_missingkid_ontree_01.png",
+          "operation": "create",
+          "installed_sha256": "b446ad6b39be2da8a9032a6b5c521b5f40623f13d9bf3d996f4052d637a4638a",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/17,5_walkingtoCarnival-exp01_missingkid_ontree_01.png",
+            "sha256": "b446ad6b39be2da8a9032a6b5c521b5f40623f13d9bf3d996f4052d637a4638a"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/17,5_walkingtoCarnival-exp01_missingkid_ontree_02.png",
+          "operation": "create",
+          "installed_sha256": "1b9a3f9f5b7edb4a9d29069ede827f0dc4dc6244fb5840d499c2c92ababc9708",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/17,5_walkingtoCarnival-exp01_missingkid_ontree_02.png",
+            "sha256": "1b9a3f9f5b7edb4a9d29069ede827f0dc4dc6244fb5840d499c2c92ababc9708"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/18,6_phantasmagoriaboat_07_lightsletters_01.png",
+          "operation": "create",
+          "installed_sha256": "dcce7da552abfaacd471740486015829d70802360cd2b693b654c4c99a279bcc",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/18,6_phantasmagoriaboat_07_lightsletters_01.png",
+            "sha256": "dcce7da552abfaacd471740486015829d70802360cd2b693b654c4c99a279bcc"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/18,6_phantasmagoriaboat_07_vendingmachine_text_01.png",
+          "operation": "create",
+          "installed_sha256": "6f99a9afcc035e8cf4f345d7ade8b7f11aedf835b8daf5e901487ee833564d4e",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/18,6_phantasmagoriaboat_07_vendingmachine_text_01.png",
+            "sha256": "6f99a9afcc035e8cf4f345d7ade8b7f11aedf835b8daf5e901487ee833564d4e"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/18,6_phantasmagoriaboat_07_vendingmachine_text_02.png",
+          "operation": "create",
+          "installed_sha256": "088fadea0ef16bcd348ddf1f16dabf29b1f6897914d9373b83d0e5ff25cf48a0",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/18,6_phantasmagoriaboat_07_vendingmachine_text_02.png",
+            "sha256": "088fadea0ef16bcd348ddf1f16dabf29b1f6897914d9373b83d0e5ff25cf48a0"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/26,2_insidethetrain_04_dimma_message_01.png",
+          "operation": "create",
+          "installed_sha256": "4cad837750570a2d2dd3037a4e4186472858bcc4cfccda07ccccce622f0fb2fe",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/26,2_insidethetrain_04_dimma_message_01.png",
+            "sha256": "4cad837750570a2d2dd3037a4e4186472858bcc4cfccda07ccccce622f0fb2fe"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/Aninteractivestory.png",
+          "operation": "create",
+          "installed_sha256": "2596935fa7660dfba2177fa7998e09514ab13eb0a05bdf9871b0dc37455aa72c",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Aninteractivestory.png",
+            "sha256": "2596935fa7660dfba2177fa7998e09514ab13eb0a05bdf9871b0dc37455aa72c"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/Box_opening_message.png",
+          "operation": "create",
+          "installed_sha256": "e4f0220d3351b8fce5e60aacae027e4b8173c16d66e8a2eac15b4c543ae41dda",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Box_opening_message.png",
+            "sha256": "e4f0220d3351b8fce5e60aacae027e4b8173c16d66e8a2eac15b4c543ae41dda"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/Closeup_map_Karta.png",
+          "operation": "create",
+          "installed_sha256": "aa438e2031e8b58eecf07af5faa52c80024883bea91e60724f8acf37bbfe46f1",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Closeup_map_Karta.png",
+            "sha256": "aa438e2031e8b58eecf07af5faa52c80024883bea91e60724f8acf37bbfe46f1"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/Missing_Smink.png",
+          "operation": "create",
+          "installed_sha256": "d3fa1ac487f9acd279e5d7224539fbb63c9614ef6ef1c9f33c3fc9aea72d138a",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Missing_Smink.png",
+            "sha256": "d3fa1ac487f9acd279e5d7224539fbb63c9614ef6ef1c9f33c3fc9aea72d138a"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/Missingchildren_outsidezoo.png",
+          "operation": "create",
+          "installed_sha256": "9a625aa082d48820d5fcdaa16bd9a1ff1bba93318ec3741619045a0522128c78",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Missingchildren_outsidezoo.png",
+            "sha256": "9a625aa082d48820d5fcdaa16bd9a1ff1bba93318ec3741619045a0522128c78"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/Page10_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "138fe03f1438ada71a0eeec867c9de6909d31352eadd53dccd700fa496c2a7ff",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page10_Engelska.png",
+            "sha256": "138fe03f1438ada71a0eeec867c9de6909d31352eadd53dccd700fa496c2a7ff"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/Page2_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "cf5fc0779e60daa0cf5068575b282bca989f7edba9f22917a72dc154aeb954e4",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page2_Engelska.png",
+            "sha256": "cf5fc0779e60daa0cf5068575b282bca989f7edba9f22917a72dc154aeb954e4"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/Page3_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "284b96aadcac1e8616b67e07f38aa8d6633be593e91fc4356b54f774a47f9e90",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page3_Engelska.png",
+            "sha256": "284b96aadcac1e8616b67e07f38aa8d6633be593e91fc4356b54f774a47f9e90"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/Page4_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "679ce56434d35bf5ab46a0482f93001be68341846e804959e493728f8503925c",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page4_Engelska.png",
+            "sha256": "679ce56434d35bf5ab46a0482f93001be68341846e804959e493728f8503925c"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/Page5_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "7d14c077e47b9bd21d1491a080a064ead47fa8802064fa4ca4978ed534d91e62",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page5_Engelska.png",
+            "sha256": "7d14c077e47b9bd21d1491a080a064ead47fa8802064fa4ca4978ed534d91e62"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/Page6_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "be1d5b862470bf1b7300a056aa9dd76a8f25360cf71c9a01cdd78936069fead1",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page6_Engelska.png",
+            "sha256": "be1d5b862470bf1b7300a056aa9dd76a8f25360cf71c9a01cdd78936069fead1"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/Page7_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "83bcbc50b565f3071344b5043f8ff031d21c0b5beba6dae56e9fae49f6f8c159",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page7_Engelska.png",
+            "sha256": "83bcbc50b565f3071344b5043f8ff031d21c0b5beba6dae56e9fae49f6f8c159"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/Page9_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "26982a3ddb4fd4203554aab2435b573102851090d39756d36050a5ddf2a66e65",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page9_Engelska.png",
+            "sha256": "26982a3ddb4fd4203554aab2435b573102851090d39756d36050a5ddf2a66e65"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/PosterZOO.png",
+          "operation": "create",
+          "installed_sha256": "b32a32b457a17623fb387a2cf21f1cd9c567ab4cbe69c7b5d09541fa8aeb8f53",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/PosterZOO.png",
+            "sha256": "b32a32b457a17623fb387a2cf21f1cd9c567ab4cbe69c7b5d09541fa8aeb8f53"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/Wolf_Poster_ENGLISH.png",
+          "operation": "create",
+          "installed_sha256": "870407d8c2ba1326614582b62f132d21e85e45790b2c54955130afb5206b2a0c",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Wolf_Poster_ENGLISH.png",
+            "sha256": "870407d8c2ba1326614582b62f132d21e85e45790b2c54955130afb5206b2a0c"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/aware-poster.png",
+          "operation": "create",
+          "installed_sha256": "407fda081a55aa07fa25b334e25117f76ad9b7de99a3f7f8d94c93c42bb886f5",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/aware-poster.png",
+            "sha256": "407fda081a55aa07fa25b334e25117f76ad9b7de99a3f7f8d94c93c42bb886f5"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/doll_text_01.png",
+          "operation": "create",
+          "installed_sha256": "c88be519088c332160d18669b709f0370fcad72b039a94288e88971101d6500d",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_01.png",
+            "sha256": "c88be519088c332160d18669b709f0370fcad72b039a94288e88971101d6500d"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/doll_text_02.png",
+          "operation": "create",
+          "installed_sha256": "a04eb4086e3920ba0c5e2aa4fbf2d0c5d50477d9c59bcb8a46d7ad4f90baeea9",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_02.png",
+            "sha256": "a04eb4086e3920ba0c5e2aa4fbf2d0c5d50477d9c59bcb8a46d7ad4f90baeea9"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/doll_text_03.png",
+          "operation": "create",
+          "installed_sha256": "3f3feafd99506b40ba6361b74a07c29c2b86b0146e2fda0ed858e23fe454e5c9",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_03.png",
+            "sha256": "3f3feafd99506b40ba6361b74a07c29c2b86b0146e2fda0ed858e23fe454e5c9"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/doll_text_04.png",
+          "operation": "create",
+          "installed_sha256": "03cee972372791ba672a065397e5cb46abf256edffc75439b713149ec7354c8a",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_04.png",
+            "sha256": "03cee972372791ba672a065397e5cb46abf256edffc75439b713149ec7354c8a"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/doll_text_05.png",
+          "operation": "create",
+          "installed_sha256": "6665aa7ed053e609242d48b416e046cfcac7294d35b5045f3bedefd325177d5b",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_05.png",
+            "sha256": "6665aa7ed053e609242d48b416e046cfcac7294d35b5045f3bedefd325177d5b"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/doll_text_06.png",
+          "operation": "create",
+          "installed_sha256": "5acd5268411887bc4613168c2384c3034c931e62948f0313f925648b81ea8750",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_06.png",
+            "sha256": "5acd5268411887bc4613168c2384c3034c931e62948f0313f925648b81ea8750"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/doll_text_07.png",
+          "operation": "create",
+          "installed_sha256": "052f23834da5aeb80bdb3edf5b4be6c152ad7fa72bdf7b5afac1fb634cc6f5d9",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_07.png",
+            "sha256": "052f23834da5aeb80bdb3edf5b4be6c152ad7fa72bdf7b5afac1fb634cc6f5d9"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/doll_text_08.png",
+          "operation": "create",
+          "installed_sha256": "626b08f0b583dca62a83fdf32ffc8eeb53a1752b3ba389187ab4e9936cc9dbf5",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_08.png",
+            "sha256": "626b08f0b583dca62a83fdf32ffc8eeb53a1752b3ba389187ab4e9936cc9dbf5"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/doll_text_09.png",
+          "operation": "create",
+          "installed_sha256": "bc873ed6365dabcab3fb913cfe3d5de1230f10e46e3baa39088952954caf9a5f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_09.png",
+            "sha256": "bc873ed6365dabcab3fb913cfe3d5de1230f10e46e3baa39088952954caf9a5f"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/english_fuckedilious-text.png",
+          "operation": "create",
+          "installed_sha256": "a8db5b3d1d5de14a1ffcb7bfb44d88c3a826595ba118f7a02ec0bae846e27919",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/english_fuckedilious-text.png",
+            "sha256": "a8db5b3d1d5de14a1ffcb7bfb44d88c3a826595ba118f7a02ec0bae846e27919"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/english_owl-text.png",
+          "operation": "create",
+          "installed_sha256": "7d6f2e426d2aa54f1bfd40ca3ad5ccfdae05404244e6737415244d194bf7100d",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/english_owl-text.png",
+            "sha256": "7d6f2e426d2aa54f1bfd40ca3ad5ccfdae05404244e6737415244d194bf7100d"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/english_parrot-text.png",
+          "operation": "create",
+          "installed_sha256": "d1aaaa8c48e2400009b8ba87479d263b8fce43fe1d59c7fd0d15d4d0721cd79f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/english_parrot-text.png",
+            "sha256": "d1aaaa8c48e2400009b8ba87479d263b8fce43fe1d59c7fd0d15d4d0721cd79f"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/litte_misfortune_logo@1191x842.png",
+          "operation": "create",
+          "installed_sha256": "bb60d997e5a52bd3c049e5f06e39fae4989e4eb654ef7e293cd1b055cf04a8a7",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/litte_misfortune_logo@1191x842.png",
+            "sha256": "bb60d997e5a52bd3c049e5f06e39fae4989e4eb654ef7e293cd1b055cf04a8a7"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/litte_misfortune_logo@2048x1024.png",
+          "operation": "create",
+          "installed_sha256": "d7841694f2bd5eecfe869c54ee625c3ca58ad92bbf088d38d0a5de62eb75bf71",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/litte_misfortune_logo@2048x1024.png",
+            "sha256": "d7841694f2bd5eecfe869c54ee625c3ca58ad92bbf088d38d0a5de62eb75bf71"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/newspaper_english.png",
+          "operation": "create",
+          "installed_sha256": "7823f725d1600384928e4b622bb8d23d4739d7605f021b1eb61ea0702bf71980",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/newspaper_english.png",
+            "sha256": "7823f725d1600384928e4b622bb8d23d4739d7605f021b1eb61ea0702bf71980"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/page10text_English.png",
+          "operation": "create",
+          "installed_sha256": "b569a646f530afd22113df897ee0990d14eb882f18086988b2f2813ddd2d32d7",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page10text_English.png",
+            "sha256": "b569a646f530afd22113df897ee0990d14eb882f18086988b2f2813ddd2d32d7"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/page1_English.png",
+          "operation": "create",
+          "installed_sha256": "ad95736677c989852608a1dbcd42455f4873075a648a35f92ef92e7bfc5cdc54",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page1_English.png",
+            "sha256": "ad95736677c989852608a1dbcd42455f4873075a648a35f92ef92e7bfc5cdc54"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/page2text_English.png",
+          "operation": "create",
+          "installed_sha256": "608739a457ec376f82ca82ae13a1c10be1823a5362e98fb65f51c751b67018bf",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page2text_English.png",
+            "sha256": "608739a457ec376f82ca82ae13a1c10be1823a5362e98fb65f51c751b67018bf"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/page3text_English.png",
+          "operation": "create",
+          "installed_sha256": "dc38d9dfd60c9f900122770fade3337e2bca11eecf0b263529edcb2618d0b2e2",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page3text_English.png",
+            "sha256": "dc38d9dfd60c9f900122770fade3337e2bca11eecf0b263529edcb2618d0b2e2"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/page4text_English.png",
+          "operation": "create",
+          "installed_sha256": "49f3502686c25128dd5e576990669ee27a0e61109dffd7502c04ade3e6aa9aec",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page4text_English.png",
+            "sha256": "49f3502686c25128dd5e576990669ee27a0e61109dffd7502c04ade3e6aa9aec"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/page5text_English.png",
+          "operation": "create",
+          "installed_sha256": "35b0d8b7e35505458ea8cc7e2848f94d262e45ee82a678b0a0ebeac634355777",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page5text_English.png",
+            "sha256": "35b0d8b7e35505458ea8cc7e2848f94d262e45ee82a678b0a0ebeac634355777"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/page6text_English.png",
+          "operation": "create",
+          "installed_sha256": "4f24a107b2c250dde2ea653fbb0ba0d412c041a0e1e2e10ef3eeb8e6d1e374f5",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page6text_English.png",
+            "sha256": "4f24a107b2c250dde2ea653fbb0ba0d412c041a0e1e2e10ef3eeb8e6d1e374f5"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/page7text_English.png",
+          "operation": "create",
+          "installed_sha256": "09d8736337e8cd2bfca3ceaf1fe2d124958dc37aada4b0fec45db3641e4825a5",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page7text_English.png",
+            "sha256": "09d8736337e8cd2bfca3ceaf1fe2d124958dc37aada4b0fec45db3641e4825a5"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/page8_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "103fdb65217594f1d93d5848a8a6c14d3a46e44ef417adcc5d06afc32e4eb613",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page8_Engelska.png",
+            "sha256": "103fdb65217594f1d93d5848a8a6c14d3a46e44ef417adcc5d06afc32e4eb613"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/page8text_English.png",
+          "operation": "create",
+          "installed_sha256": "4eabb17dd4dfa2d23d15cf9a04f6a09613b3b9831b654e53541fc431f6231a4f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page8text_English.png",
+            "sha256": "4eabb17dd4dfa2d23d15cf9a04f6a09613b3b9831b654e53541fc431f6231a4f"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/page9text_English.png",
+          "operation": "create",
+          "installed_sha256": "ba4f60de255bde7ebd726de649df4a2e926e7c9d1c4a73c4fb64dbead02530c8",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page9text_English.png",
+            "sha256": "ba4f60de255bde7ebd726de649df4a2e926e7c9d1c4a73c4fb64dbead02530c8"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/paper_page_01.png",
+          "operation": "create",
+          "installed_sha256": "682229c614f9369a62489c2a66b2e459f8b248d68b429e037f2f8c7910bff554",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/paper_page_01.png",
+            "sha256": "682229c614f9369a62489c2a66b2e459f8b248d68b429e037f2f8c7910bff554"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/paper_page_02.png",
+          "operation": "create",
+          "installed_sha256": "9e1912528f6cfa94c6f782ce121a09d3f9ea3983368b66edc7262aae731a052a",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/paper_page_02.png",
+            "sha256": "9e1912528f6cfa94c6f782ce121a09d3f9ea3983368b66edc7262aae731a052a"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/paper_page_03.png",
+          "operation": "create",
+          "installed_sha256": "511e3d5c19fd49feccb5e3a86f6329cfc2089df048eac59610367724eecbac25",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/paper_page_03.png",
+            "sha256": "511e3d5c19fd49feccb5e3a86f6329cfc2089df048eac59610367724eecbac25"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/paper_page_04.png",
+          "operation": "create",
+          "installed_sha256": "533921d2fd849aea2c965806091d0974876f118bbac9aa7554b9595713e6a064",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/paper_page_04.png",
+            "sha256": "533921d2fd849aea2c965806091d0974876f118bbac9aa7554b9595713e6a064"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/paper_page_05.png",
+          "operation": "create",
+          "installed_sha256": "ecbcf8aa5336a99c784da9de95d7f930eb07de09b7e8830e08dcd969e9dbd2d7",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/paper_page_05.png",
+            "sha256": "ecbcf8aa5336a99c784da9de95d7f930eb07de09b7e8830e08dcd969e9dbd2d7"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/paper_page_06.png",
+          "operation": "create",
+          "installed_sha256": "a67ed2163d4961df4b8b279a359e99c4486bbeb42f19692a9eba6b6bc860360d",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/paper_page_06.png",
+            "sha256": "a67ed2163d4961df4b8b279a359e99c4486bbeb42f19692a9eba6b6bc860360d"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/paper_page_07.png",
+          "operation": "create",
+          "installed_sha256": "500f1b8beb3a9c053860fc5e95cb4fd03fee9fbc8c1bd7f4eff013613a8390e3",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/paper_page_07.png",
+            "sha256": "500f1b8beb3a9c053860fc5e95cb4fd03fee9fbc8c1bd7f4eff013613a8390e3"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/postercloseup_phantasmagoria.png",
+          "operation": "create",
+          "installed_sha256": "2ca66fe253a17f53f70fa246cf6036e11ae880f4da7164275ae2c6e499655490",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/postercloseup_phantasmagoria.png",
+            "sha256": "2ca66fe253a17f53f70fa246cf6036e11ae880f4da7164275ae2c6e499655490"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/KitorHebrewProbe/art/tinyposter.png",
+          "operation": "create",
+          "installed_sha256": "d468d53e2d435be3d5482edfe33b7ccf1a34ce661a905c1fab3c9f5e50d8bafa",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/tinyposter.png",
+            "sha256": "d468d53e2d435be3d5482edfe33b7ccf1a34ce661a905c1fab3c9f5e50d8bafa"
+          }
+        },
+        {
           "path": "Contents/MacOS/steam_appid.txt",
           "operation": "create",
           "installed_sha256": "7f32298693c7af5ba73540adf0640e8a304b91643ff4afd22b1e4a9cea00cc6c",
@@ -110,12 +760,12 @@
           "path": "Little Misfortune_Data/Managed/Assembly-CSharp.dll",
           "operation": "modify",
           "original_sha256": "80871d4b6d7636c03080cdd8e4b52fce92d8be6c446f6d7c51b7bc6bafb90503",
-          "installed_sha256": "2178ca50596145ee41e14c204f0e99e9aafb77a15dec24cf41050f945bb18daa",
+          "installed_sha256": "8b21b76cb39f8a41190d72920813fe33f6433e1b7f69df86f3911f524d627ea5",
           "source": {
             "kind": "xdelta",
             "input": "Little Misfortune_Data/Managed/Assembly-CSharp.dll",
             "path": "payload/windows.xdelta",
-            "sha256": "1f1fa6039861170e7d1bad8914eb848ad1a4b9a62f8568781b64339e04c6acf3",
+            "sha256": "e2680116db03f044415c5e000ce09a151dab82c5b046a1e62070084462be36bc",
             "windows_tool": "payload/xdelta3.exe",
             "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
           }
@@ -123,11 +773,11 @@
         {
           "path": "Little Misfortune_Data/Managed/LittleMisfortuneHebrewMenu.dll",
           "operation": "create",
-          "installed_sha256": "a61f49bdd44559b070d41247f5602e44628c06e351a7bc3d152a7364c7accb3f",
+          "installed_sha256": "1033c5a1ec088f0d4d911a12d38c732313447650ad1fb2e3ea3921ce1cd20df0",
           "source": {
             "kind": "copy",
             "path": "payload/LittleMisfortuneHebrewMenu.dll",
-            "sha256": "a61f49bdd44559b070d41247f5602e44628c06e351a7bc3d152a7364c7accb3f"
+            "sha256": "1033c5a1ec088f0d4d911a12d38c732313447650ad1fb2e3ea3921ce1cd20df0"
           }
         },
         {
@@ -143,11 +793,11 @@
         {
           "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/menu.tsv",
           "operation": "create",
-          "installed_sha256": "eb141d6dcde71a18eb981d8c24216ccf6639974c5e8a6f57f1191cca6abb0279",
+          "installed_sha256": "03a3072a9cb18147e36e2976494a65a8e75b276f1cb15e58f3e77e99fc3c8389",
           "source": {
             "kind": "copy",
             "path": "payload/menu.tsv",
-            "sha256": "eb141d6dcde71a18eb981d8c24216ccf6639974c5e8a6f57f1191cca6abb0279"
+            "sha256": "03a3072a9cb18147e36e2976494a65a8e75b276f1cb15e58f3e77e99fc3c8389"
           }
         },
         {
@@ -188,6 +838,656 @@
             "kind": "copy",
             "path": "payload/atlas.png",
             "sha256": "a402cdf77b3e0c198807d1caf25cbb1a7bd88911821d34bbfe19e94e4356e7c3"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/00_INTRO-04_BACKYARD-02_poster_01.png",
+          "operation": "create",
+          "installed_sha256": "000d73c043c0c6a8609d47ea5362b20e0a95ccdaee10d815184035bf7fa5a100",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/00_INTRO-04_BACKYARD-02_poster_01.png",
+            "sha256": "000d73c043c0c6a8609d47ea5362b20e0a95ccdaee10d815184035bf7fa5a100"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/01_Bedrum_ColorCorrected-02_benjamin_poster_01.png",
+          "operation": "create",
+          "installed_sha256": "8314d279942225303e5d5c3228febeb489a51e28b0a838e77a189d2a1afdc40f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/01_Bedrum_ColorCorrected-02_benjamin_poster_01.png",
+            "sha256": "8314d279942225303e5d5c3228febeb489a51e28b0a838e77a189d2a1afdc40f"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/11_Openfields_06_BigPoster_Angelica_01.png",
+          "operation": "create",
+          "installed_sha256": "0367c04b59fd8b78d27e59edcf6dd7758468b07e21844b07397a48791798f39e",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/11_Openfields_06_BigPoster_Angelica_01.png",
+            "sha256": "0367c04b59fd8b78d27e59edcf6dd7758468b07e21844b07397a48791798f39e"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/13_Petcemetery_export-2_Missingposters_01.png",
+          "operation": "create",
+          "installed_sha256": "98bbe42b9847b080c88b01961f8d67b54ea5c25c27a747f58a2ff1010a1defea",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/13_Petcemetery_export-2_Missingposters_01.png",
+            "sha256": "98bbe42b9847b080c88b01961f8d67b54ea5c25c27a747f58a2ff1010a1defea"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/17,2_closeup-note.png",
+          "operation": "create",
+          "installed_sha256": "fea919797ec64b0ce92d5e9a1ddf559bfbb183149dfa5d5e812a80d809e57dcf",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/17,2_closeup-note.png",
+            "sha256": "fea919797ec64b0ce92d5e9a1ddf559bfbb183149dfa5d5e812a80d809e57dcf"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/17,5_walkingtoCarnival-exp01_missingkid_01.png",
+          "operation": "create",
+          "installed_sha256": "daff96d4cc01ee639d7ff01a61f5a5ce2ed0411a81b2ab07d5ba75000ce72608",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/17,5_walkingtoCarnival-exp01_missingkid_01.png",
+            "sha256": "daff96d4cc01ee639d7ff01a61f5a5ce2ed0411a81b2ab07d5ba75000ce72608"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/17,5_walkingtoCarnival-exp01_missingkid_02.png",
+          "operation": "create",
+          "installed_sha256": "7507819f6900c5f5246d8e66311c5a8b277b0ed26231f9695fc3075160a4ca6b",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/17,5_walkingtoCarnival-exp01_missingkid_02.png",
+            "sha256": "7507819f6900c5f5246d8e66311c5a8b277b0ed26231f9695fc3075160a4ca6b"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/17,5_walkingtoCarnival-exp01_missingkid_03.png",
+          "operation": "create",
+          "installed_sha256": "24e6d4b4a8b4be43d3b591100e5f7e041e9ed7939ed6d49d3c77c0b30a8b7765",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/17,5_walkingtoCarnival-exp01_missingkid_03.png",
+            "sha256": "24e6d4b4a8b4be43d3b591100e5f7e041e9ed7939ed6d49d3c77c0b30a8b7765"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/17,5_walkingtoCarnival-exp01_missingkid_ontree_01.png",
+          "operation": "create",
+          "installed_sha256": "b446ad6b39be2da8a9032a6b5c521b5f40623f13d9bf3d996f4052d637a4638a",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/17,5_walkingtoCarnival-exp01_missingkid_ontree_01.png",
+            "sha256": "b446ad6b39be2da8a9032a6b5c521b5f40623f13d9bf3d996f4052d637a4638a"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/17,5_walkingtoCarnival-exp01_missingkid_ontree_02.png",
+          "operation": "create",
+          "installed_sha256": "1b9a3f9f5b7edb4a9d29069ede827f0dc4dc6244fb5840d499c2c92ababc9708",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/17,5_walkingtoCarnival-exp01_missingkid_ontree_02.png",
+            "sha256": "1b9a3f9f5b7edb4a9d29069ede827f0dc4dc6244fb5840d499c2c92ababc9708"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/18,6_phantasmagoriaboat_07_lightsletters_01.png",
+          "operation": "create",
+          "installed_sha256": "dcce7da552abfaacd471740486015829d70802360cd2b693b654c4c99a279bcc",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/18,6_phantasmagoriaboat_07_lightsletters_01.png",
+            "sha256": "dcce7da552abfaacd471740486015829d70802360cd2b693b654c4c99a279bcc"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/18,6_phantasmagoriaboat_07_vendingmachine_text_01.png",
+          "operation": "create",
+          "installed_sha256": "6f99a9afcc035e8cf4f345d7ade8b7f11aedf835b8daf5e901487ee833564d4e",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/18,6_phantasmagoriaboat_07_vendingmachine_text_01.png",
+            "sha256": "6f99a9afcc035e8cf4f345d7ade8b7f11aedf835b8daf5e901487ee833564d4e"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/18,6_phantasmagoriaboat_07_vendingmachine_text_02.png",
+          "operation": "create",
+          "installed_sha256": "088fadea0ef16bcd348ddf1f16dabf29b1f6897914d9373b83d0e5ff25cf48a0",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/18,6_phantasmagoriaboat_07_vendingmachine_text_02.png",
+            "sha256": "088fadea0ef16bcd348ddf1f16dabf29b1f6897914d9373b83d0e5ff25cf48a0"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/26,2_insidethetrain_04_dimma_message_01.png",
+          "operation": "create",
+          "installed_sha256": "4cad837750570a2d2dd3037a4e4186472858bcc4cfccda07ccccce622f0fb2fe",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/26,2_insidethetrain_04_dimma_message_01.png",
+            "sha256": "4cad837750570a2d2dd3037a4e4186472858bcc4cfccda07ccccce622f0fb2fe"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/Aninteractivestory.png",
+          "operation": "create",
+          "installed_sha256": "2596935fa7660dfba2177fa7998e09514ab13eb0a05bdf9871b0dc37455aa72c",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Aninteractivestory.png",
+            "sha256": "2596935fa7660dfba2177fa7998e09514ab13eb0a05bdf9871b0dc37455aa72c"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/Box_opening_message.png",
+          "operation": "create",
+          "installed_sha256": "e4f0220d3351b8fce5e60aacae027e4b8173c16d66e8a2eac15b4c543ae41dda",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Box_opening_message.png",
+            "sha256": "e4f0220d3351b8fce5e60aacae027e4b8173c16d66e8a2eac15b4c543ae41dda"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/Closeup_map_Karta.png",
+          "operation": "create",
+          "installed_sha256": "aa438e2031e8b58eecf07af5faa52c80024883bea91e60724f8acf37bbfe46f1",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Closeup_map_Karta.png",
+            "sha256": "aa438e2031e8b58eecf07af5faa52c80024883bea91e60724f8acf37bbfe46f1"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/Missing_Smink.png",
+          "operation": "create",
+          "installed_sha256": "d3fa1ac487f9acd279e5d7224539fbb63c9614ef6ef1c9f33c3fc9aea72d138a",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Missing_Smink.png",
+            "sha256": "d3fa1ac487f9acd279e5d7224539fbb63c9614ef6ef1c9f33c3fc9aea72d138a"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/Missingchildren_outsidezoo.png",
+          "operation": "create",
+          "installed_sha256": "9a625aa082d48820d5fcdaa16bd9a1ff1bba93318ec3741619045a0522128c78",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Missingchildren_outsidezoo.png",
+            "sha256": "9a625aa082d48820d5fcdaa16bd9a1ff1bba93318ec3741619045a0522128c78"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/Page10_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "138fe03f1438ada71a0eeec867c9de6909d31352eadd53dccd700fa496c2a7ff",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page10_Engelska.png",
+            "sha256": "138fe03f1438ada71a0eeec867c9de6909d31352eadd53dccd700fa496c2a7ff"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/Page2_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "cf5fc0779e60daa0cf5068575b282bca989f7edba9f22917a72dc154aeb954e4",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page2_Engelska.png",
+            "sha256": "cf5fc0779e60daa0cf5068575b282bca989f7edba9f22917a72dc154aeb954e4"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/Page3_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "284b96aadcac1e8616b67e07f38aa8d6633be593e91fc4356b54f774a47f9e90",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page3_Engelska.png",
+            "sha256": "284b96aadcac1e8616b67e07f38aa8d6633be593e91fc4356b54f774a47f9e90"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/Page4_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "679ce56434d35bf5ab46a0482f93001be68341846e804959e493728f8503925c",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page4_Engelska.png",
+            "sha256": "679ce56434d35bf5ab46a0482f93001be68341846e804959e493728f8503925c"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/Page5_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "7d14c077e47b9bd21d1491a080a064ead47fa8802064fa4ca4978ed534d91e62",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page5_Engelska.png",
+            "sha256": "7d14c077e47b9bd21d1491a080a064ead47fa8802064fa4ca4978ed534d91e62"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/Page6_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "be1d5b862470bf1b7300a056aa9dd76a8f25360cf71c9a01cdd78936069fead1",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page6_Engelska.png",
+            "sha256": "be1d5b862470bf1b7300a056aa9dd76a8f25360cf71c9a01cdd78936069fead1"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/Page7_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "83bcbc50b565f3071344b5043f8ff031d21c0b5beba6dae56e9fae49f6f8c159",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page7_Engelska.png",
+            "sha256": "83bcbc50b565f3071344b5043f8ff031d21c0b5beba6dae56e9fae49f6f8c159"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/Page9_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "26982a3ddb4fd4203554aab2435b573102851090d39756d36050a5ddf2a66e65",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Page9_Engelska.png",
+            "sha256": "26982a3ddb4fd4203554aab2435b573102851090d39756d36050a5ddf2a66e65"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/PosterZOO.png",
+          "operation": "create",
+          "installed_sha256": "b32a32b457a17623fb387a2cf21f1cd9c567ab4cbe69c7b5d09541fa8aeb8f53",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/PosterZOO.png",
+            "sha256": "b32a32b457a17623fb387a2cf21f1cd9c567ab4cbe69c7b5d09541fa8aeb8f53"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/Wolf_Poster_ENGLISH.png",
+          "operation": "create",
+          "installed_sha256": "870407d8c2ba1326614582b62f132d21e85e45790b2c54955130afb5206b2a0c",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/Wolf_Poster_ENGLISH.png",
+            "sha256": "870407d8c2ba1326614582b62f132d21e85e45790b2c54955130afb5206b2a0c"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/aware-poster.png",
+          "operation": "create",
+          "installed_sha256": "407fda081a55aa07fa25b334e25117f76ad9b7de99a3f7f8d94c93c42bb886f5",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/aware-poster.png",
+            "sha256": "407fda081a55aa07fa25b334e25117f76ad9b7de99a3f7f8d94c93c42bb886f5"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/doll_text_01.png",
+          "operation": "create",
+          "installed_sha256": "c88be519088c332160d18669b709f0370fcad72b039a94288e88971101d6500d",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_01.png",
+            "sha256": "c88be519088c332160d18669b709f0370fcad72b039a94288e88971101d6500d"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/doll_text_02.png",
+          "operation": "create",
+          "installed_sha256": "a04eb4086e3920ba0c5e2aa4fbf2d0c5d50477d9c59bcb8a46d7ad4f90baeea9",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_02.png",
+            "sha256": "a04eb4086e3920ba0c5e2aa4fbf2d0c5d50477d9c59bcb8a46d7ad4f90baeea9"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/doll_text_03.png",
+          "operation": "create",
+          "installed_sha256": "3f3feafd99506b40ba6361b74a07c29c2b86b0146e2fda0ed858e23fe454e5c9",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_03.png",
+            "sha256": "3f3feafd99506b40ba6361b74a07c29c2b86b0146e2fda0ed858e23fe454e5c9"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/doll_text_04.png",
+          "operation": "create",
+          "installed_sha256": "03cee972372791ba672a065397e5cb46abf256edffc75439b713149ec7354c8a",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_04.png",
+            "sha256": "03cee972372791ba672a065397e5cb46abf256edffc75439b713149ec7354c8a"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/doll_text_05.png",
+          "operation": "create",
+          "installed_sha256": "6665aa7ed053e609242d48b416e046cfcac7294d35b5045f3bedefd325177d5b",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_05.png",
+            "sha256": "6665aa7ed053e609242d48b416e046cfcac7294d35b5045f3bedefd325177d5b"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/doll_text_06.png",
+          "operation": "create",
+          "installed_sha256": "5acd5268411887bc4613168c2384c3034c931e62948f0313f925648b81ea8750",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_06.png",
+            "sha256": "5acd5268411887bc4613168c2384c3034c931e62948f0313f925648b81ea8750"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/doll_text_07.png",
+          "operation": "create",
+          "installed_sha256": "052f23834da5aeb80bdb3edf5b4be6c152ad7fa72bdf7b5afac1fb634cc6f5d9",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_07.png",
+            "sha256": "052f23834da5aeb80bdb3edf5b4be6c152ad7fa72bdf7b5afac1fb634cc6f5d9"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/doll_text_08.png",
+          "operation": "create",
+          "installed_sha256": "626b08f0b583dca62a83fdf32ffc8eeb53a1752b3ba389187ab4e9936cc9dbf5",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_08.png",
+            "sha256": "626b08f0b583dca62a83fdf32ffc8eeb53a1752b3ba389187ab4e9936cc9dbf5"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/doll_text_09.png",
+          "operation": "create",
+          "installed_sha256": "bc873ed6365dabcab3fb913cfe3d5de1230f10e46e3baa39088952954caf9a5f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/doll_text_09.png",
+            "sha256": "bc873ed6365dabcab3fb913cfe3d5de1230f10e46e3baa39088952954caf9a5f"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/english_fuckedilious-text.png",
+          "operation": "create",
+          "installed_sha256": "a8db5b3d1d5de14a1ffcb7bfb44d88c3a826595ba118f7a02ec0bae846e27919",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/english_fuckedilious-text.png",
+            "sha256": "a8db5b3d1d5de14a1ffcb7bfb44d88c3a826595ba118f7a02ec0bae846e27919"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/english_owl-text.png",
+          "operation": "create",
+          "installed_sha256": "7d6f2e426d2aa54f1bfd40ca3ad5ccfdae05404244e6737415244d194bf7100d",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/english_owl-text.png",
+            "sha256": "7d6f2e426d2aa54f1bfd40ca3ad5ccfdae05404244e6737415244d194bf7100d"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/english_parrot-text.png",
+          "operation": "create",
+          "installed_sha256": "d1aaaa8c48e2400009b8ba87479d263b8fce43fe1d59c7fd0d15d4d0721cd79f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/english_parrot-text.png",
+            "sha256": "d1aaaa8c48e2400009b8ba87479d263b8fce43fe1d59c7fd0d15d4d0721cd79f"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/litte_misfortune_logo@1191x842.png",
+          "operation": "create",
+          "installed_sha256": "bb60d997e5a52bd3c049e5f06e39fae4989e4eb654ef7e293cd1b055cf04a8a7",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/litte_misfortune_logo@1191x842.png",
+            "sha256": "bb60d997e5a52bd3c049e5f06e39fae4989e4eb654ef7e293cd1b055cf04a8a7"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/litte_misfortune_logo@2048x1024.png",
+          "operation": "create",
+          "installed_sha256": "d7841694f2bd5eecfe869c54ee625c3ca58ad92bbf088d38d0a5de62eb75bf71",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/litte_misfortune_logo@2048x1024.png",
+            "sha256": "d7841694f2bd5eecfe869c54ee625c3ca58ad92bbf088d38d0a5de62eb75bf71"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/newspaper_english.png",
+          "operation": "create",
+          "installed_sha256": "7823f725d1600384928e4b622bb8d23d4739d7605f021b1eb61ea0702bf71980",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/newspaper_english.png",
+            "sha256": "7823f725d1600384928e4b622bb8d23d4739d7605f021b1eb61ea0702bf71980"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/page10text_English.png",
+          "operation": "create",
+          "installed_sha256": "b569a646f530afd22113df897ee0990d14eb882f18086988b2f2813ddd2d32d7",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page10text_English.png",
+            "sha256": "b569a646f530afd22113df897ee0990d14eb882f18086988b2f2813ddd2d32d7"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/page1_English.png",
+          "operation": "create",
+          "installed_sha256": "ad95736677c989852608a1dbcd42455f4873075a648a35f92ef92e7bfc5cdc54",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page1_English.png",
+            "sha256": "ad95736677c989852608a1dbcd42455f4873075a648a35f92ef92e7bfc5cdc54"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/page2text_English.png",
+          "operation": "create",
+          "installed_sha256": "608739a457ec376f82ca82ae13a1c10be1823a5362e98fb65f51c751b67018bf",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page2text_English.png",
+            "sha256": "608739a457ec376f82ca82ae13a1c10be1823a5362e98fb65f51c751b67018bf"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/page3text_English.png",
+          "operation": "create",
+          "installed_sha256": "dc38d9dfd60c9f900122770fade3337e2bca11eecf0b263529edcb2618d0b2e2",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page3text_English.png",
+            "sha256": "dc38d9dfd60c9f900122770fade3337e2bca11eecf0b263529edcb2618d0b2e2"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/page4text_English.png",
+          "operation": "create",
+          "installed_sha256": "49f3502686c25128dd5e576990669ee27a0e61109dffd7502c04ade3e6aa9aec",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page4text_English.png",
+            "sha256": "49f3502686c25128dd5e576990669ee27a0e61109dffd7502c04ade3e6aa9aec"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/page5text_English.png",
+          "operation": "create",
+          "installed_sha256": "35b0d8b7e35505458ea8cc7e2848f94d262e45ee82a678b0a0ebeac634355777",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page5text_English.png",
+            "sha256": "35b0d8b7e35505458ea8cc7e2848f94d262e45ee82a678b0a0ebeac634355777"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/page6text_English.png",
+          "operation": "create",
+          "installed_sha256": "4f24a107b2c250dde2ea653fbb0ba0d412c041a0e1e2e10ef3eeb8e6d1e374f5",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page6text_English.png",
+            "sha256": "4f24a107b2c250dde2ea653fbb0ba0d412c041a0e1e2e10ef3eeb8e6d1e374f5"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/page7text_English.png",
+          "operation": "create",
+          "installed_sha256": "09d8736337e8cd2bfca3ceaf1fe2d124958dc37aada4b0fec45db3641e4825a5",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page7text_English.png",
+            "sha256": "09d8736337e8cd2bfca3ceaf1fe2d124958dc37aada4b0fec45db3641e4825a5"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/page8_Engelska.png",
+          "operation": "create",
+          "installed_sha256": "103fdb65217594f1d93d5848a8a6c14d3a46e44ef417adcc5d06afc32e4eb613",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page8_Engelska.png",
+            "sha256": "103fdb65217594f1d93d5848a8a6c14d3a46e44ef417adcc5d06afc32e4eb613"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/page8text_English.png",
+          "operation": "create",
+          "installed_sha256": "4eabb17dd4dfa2d23d15cf9a04f6a09613b3b9831b654e53541fc431f6231a4f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page8text_English.png",
+            "sha256": "4eabb17dd4dfa2d23d15cf9a04f6a09613b3b9831b654e53541fc431f6231a4f"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/page9text_English.png",
+          "operation": "create",
+          "installed_sha256": "ba4f60de255bde7ebd726de649df4a2e926e7c9d1c4a73c4fb64dbead02530c8",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/page9text_English.png",
+            "sha256": "ba4f60de255bde7ebd726de649df4a2e926e7c9d1c4a73c4fb64dbead02530c8"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/paper_page_01.png",
+          "operation": "create",
+          "installed_sha256": "682229c614f9369a62489c2a66b2e459f8b248d68b429e037f2f8c7910bff554",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/paper_page_01.png",
+            "sha256": "682229c614f9369a62489c2a66b2e459f8b248d68b429e037f2f8c7910bff554"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/paper_page_02.png",
+          "operation": "create",
+          "installed_sha256": "9e1912528f6cfa94c6f782ce121a09d3f9ea3983368b66edc7262aae731a052a",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/paper_page_02.png",
+            "sha256": "9e1912528f6cfa94c6f782ce121a09d3f9ea3983368b66edc7262aae731a052a"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/paper_page_03.png",
+          "operation": "create",
+          "installed_sha256": "511e3d5c19fd49feccb5e3a86f6329cfc2089df048eac59610367724eecbac25",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/paper_page_03.png",
+            "sha256": "511e3d5c19fd49feccb5e3a86f6329cfc2089df048eac59610367724eecbac25"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/paper_page_04.png",
+          "operation": "create",
+          "installed_sha256": "533921d2fd849aea2c965806091d0974876f118bbac9aa7554b9595713e6a064",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/paper_page_04.png",
+            "sha256": "533921d2fd849aea2c965806091d0974876f118bbac9aa7554b9595713e6a064"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/paper_page_05.png",
+          "operation": "create",
+          "installed_sha256": "ecbcf8aa5336a99c784da9de95d7f930eb07de09b7e8830e08dcd969e9dbd2d7",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/paper_page_05.png",
+            "sha256": "ecbcf8aa5336a99c784da9de95d7f930eb07de09b7e8830e08dcd969e9dbd2d7"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/paper_page_06.png",
+          "operation": "create",
+          "installed_sha256": "a67ed2163d4961df4b8b279a359e99c4486bbeb42f19692a9eba6b6bc860360d",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/paper_page_06.png",
+            "sha256": "a67ed2163d4961df4b8b279a359e99c4486bbeb42f19692a9eba6b6bc860360d"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/paper_page_07.png",
+          "operation": "create",
+          "installed_sha256": "500f1b8beb3a9c053860fc5e95cb4fd03fee9fbc8c1bd7f4eff013613a8390e3",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/paper_page_07.png",
+            "sha256": "500f1b8beb3a9c053860fc5e95cb4fd03fee9fbc8c1bd7f4eff013613a8390e3"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/postercloseup_phantasmagoria.png",
+          "operation": "create",
+          "installed_sha256": "2ca66fe253a17f53f70fa246cf6036e11ae880f4da7164275ae2c6e499655490",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/postercloseup_phantasmagoria.png",
+            "sha256": "2ca66fe253a17f53f70fa246cf6036e11ae880f4da7164275ae2c6e499655490"
+          }
+        },
+        {
+          "path": "Little Misfortune_Data/Managed/KitorHebrewProbe/art/tinyposter.png",
+          "operation": "create",
+          "installed_sha256": "d468d53e2d435be3d5482edfe33b7ccf1a34ce661a905c1fab3c9f5e50d8bafa",
+          "source": {
+            "kind": "copy",
+            "path": "payload/art/tinyposter.png",
+            "sha256": "d468d53e2d435be3d5482edfe33b7ccf1a34ce661a905c1fab3c9f5e50d8bafa"
           }
         },
         {

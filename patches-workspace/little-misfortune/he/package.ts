@@ -1,8 +1,9 @@
-import fs from "node:fs";
-import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import fs from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+
 const [mac, win, work] = process.argv.slice(2).map((x) => resolve(x));
 process.chdir(fileURLToPath(new URL(".", import.meta.url)));
 const sha = (file: string) => createHash("sha256").update(fs.readFileSync(file)).digest("hex");
@@ -21,9 +22,9 @@ const pkg = {
   schema_version: 1,
   scummvm_id: "little-misfortune",
   language: "he",
-  version: "0.1.2",
-  release_revision: 3,
-  filename: "little-misfortune-he-0.1.2.zip",
+  version: "0.1.3",
+  release_revision: 4,
+  filename: "little-misfortune-he-0.1.3.zip",
   platforms,
 };
 fs.mkdirSync("payload", { recursive: true });
@@ -40,6 +41,13 @@ const assets = [
   "atlas.png",
 ];
 for (const name of assets) fs.copyFileSync(join(work, "atlas-final", name), "payload/" + name);
+fs.mkdirSync("payload/art", { recursive: true });
+const art = fs
+  .readdirSync(join(work, "art-he"))
+  .filter((name) => name.endsWith(".png"))
+  .sort();
+if (art.length === 0) throw Error("No localized artwork generated");
+for (const name of art) fs.copyFileSync(join(work, "art-he", name), join("payload/art", name));
 fs.writeFileSync("payload/steam_appid.txt", "714120\n");
 for (const [platform, root, dir, build, expected] of [
   [
@@ -92,6 +100,7 @@ for (const [platform, root, dir, build, expected] of [
   }
   add(dir + helper, helper);
   for (const name of assets) add(dir + "KitorHebrewProbe/" + name, name);
+  for (const name of art) add(dir + "KitorHebrewProbe/art/" + name, "art/" + name);
   add((platform === "osx" ? "Contents/MacOS/" : "") + "steam_appid.txt", "steam_appid.txt");
   pkg.platforms[platform] = { files };
 }

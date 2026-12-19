@@ -1,6 +1,97 @@
 {
   "games": [
     {
+      "scummvm_id": "a-short-hike",
+      "title": "A Short Hike",
+      "title_he": "טִיּוּל קָצָר",
+      "added_on": "2026-12-17",
+      "steam_app_id": 1055540,
+      "discover_without_patch": true,
+      "platforms": {
+        "osx": true
+      },
+      "detection_patterns": {
+        "unique_files": [
+          "AShortHike.app/Contents/MacOS/A Short Hike"
+        ],
+        "file_patterns": []
+      },
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": "AShortHike.app",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/A Short Hike",
+                "Contents/Resources/Data/app.info",
+                "Contents/Resources/Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/Data/app.info",
+                  "equals": "adamgryu\nA Short Hike",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/A Short Hike",
+                "Contents/Resources/Data/app.info",
+                "Contents/Resources/Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/Data/app.info",
+                  "equals": "adamgryu\nA Short Hike",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "osx": {
+                "program": "Contents/MacOS/A Short Hike",
+                "required_files": [
+                  "Contents/Resources/Data/app.info",
+                  "Contents/Resources/Data/Managed/Assembly-CSharp.dll"
+                ],
+                "env": {
+                  "SteamAppId": "1055540",
+                  "SteamGameId": "1055540"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "osx": {
+                "program": "Contents/MacOS/A Short Hike",
+                "required_files": [
+                  "Contents/Resources/Data/app.info",
+                  "Contents/Resources/Data/Managed/Assembly-CSharp.dll"
+                ],
+                "env": {
+                  "SteamAppId": "1055540",
+                  "SteamGameId": "1055540"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patches": []
+    },
+    {
       "scummvm_id": "little-misfortune",
       "title": "Little Misfortune",
       "title_he": "ליטל מיספורצ׳ן",
@@ -152,8 +243,8 @@
       },
       "patches": [
         {
-          "version": "0.1.2",
-          "release_revision": 3,
+          "version": "0.1.3",
+          "release_revision": 4,
           "supported_builds": [
             {
               "store": "steam",
@@ -172,15 +263,15 @@
               "evidence": "patches-workspace/little-misfortune/he/provenance.json"
             }
           ],
-          "filename": "little-misfortune-he-0.1.2.zip",
-          "checksum": "1710ad4197bbb3aca745fd58d8ec5ff66e1a9e22f0dc99e9c84c2450209b4e6a",
-          "file_size": 2180199,
+          "filename": "little-misfortune-he-0.1.3.zip",
+          "checksum": "7ce63bdc565048ecc2fc761842a19f848fb58fe033036f2f3ebcb15742e4577e",
+          "file_size": 21968222,
           "language": "he",
           "author": "Kitor",
           "source_type": "github",
-          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-little-misfortune-he-v0.1.2/little-misfortune-he-0.1.2.zip",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-little-misfortune-he-v0.1.3/little-misfortune-he-0.1.3.zip",
           "install_manifest": "patch.json",
-          "description": "תרגום עברי לגרסת Steam עם ניקוד ובלי ניקוד."
+          "description": "תרגום עברי לגרסת Steam עם ניקוד ובלי ניקוד, כולל יומנים, מכתבים, טקסטים באיורים והדרכות המשחק."
         }
       ]
     },
@@ -1829,7 +1920,8 @@
             }
           }
         }
-      }
+      },
+      "discover_without_patch": true
     },
     {
       "scummvm_id": "sq6",

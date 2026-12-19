@@ -3,6 +3,8 @@ import path from "node:path";
 import { createCanvas, GlobalFonts } from "@napi-rs/canvas";
 import bidiFactory from "bidi-js";
 import probe from "./rendering-probe.json" with { type: "json" };
+import staticUI from "./static-ui.json" with { type: "json" };
+
 const bidi = bidiFactory();
 
 const destination = process.argv[2];
@@ -43,7 +45,7 @@ function displayLine(logical: string) {
 
 const menu = displayLine(probe.menu.hebrew);
 const subtitle = displayLine(probe.subtitle.hebrew);
-const menus = new Map(Object.entries(probe.menuLabels));
+const menus = new Map([...Object.entries(probe.menuLabels), ...Object.entries(staticUI)]);
 const source: Line[] = process.argv[3] ? JSON.parse(fs.readFileSync(process.argv[3], "utf8")) : [];
 const byId = new Map(source.map((row) => [row.id, row]));
 const entries = source.length
@@ -87,7 +89,12 @@ if (
     entries.length !== source.filter((row) => !/^\[(?:local)?var:\d+\]$/.test(row.english)).length)
 )
   throw new Error("Incomplete or duplicate translation IDs");
-const menuLabels = Array.from(menus, ([original, logical]) => [original, displayLine(logical)]);
+const escapeField = (text: string) =>
+  text.replace(/\r/g, "\\r").replace(/\n/g, "\\n").replace(/\t/g, "\\t");
+const menuLabels = Array.from(menus, ([original, logical]) => [
+  escapeField(original.trim()),
+  escapeField(logical.split("\n").map(displayLine).join("\n")),
+]);
 const size = points.size <= 81 ? 512 : points.size <= 324 ? 1024 : 2048;
 const cell = 56;
 const canvas = createCanvas(size, size);

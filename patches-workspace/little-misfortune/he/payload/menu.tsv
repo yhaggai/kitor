@@ -3,15 +3,34 @@ CONTINUE	
 OPTIONS	תיר
 LANGUAGE	ה
 HEBREW	תי
-Move with WASD or DIRECTIONAL KEYS.	.םי י א WASD :הי
-Interact with E or SPACEBAR.	.ח  א E :ה
-Throw glitter with F.	.F :םי תי
-Click on LEFT MOUSE BUTTON to walk.	.ר יא ן :הי
-Press on LEFT MOUSE BUTTON to interact.	.ר יא ן :ה
-Click on Misfortune to throw glitter.	.ןפי ל צ :םי תי
-Move LEFT STICK to walk.	.יא קי ת זי :הי
-Press A to interact.	.A ל צ :ה
-Press Y to throw glitter.	.Y ל צ :םי תי
+Move with WASD or DIRECTIONAL KEYS.	.םיצחה ישקמב וא WASD-ב ושמתשה ,תכלל ידכ
+Interact with E or SPACEBAR.	.חוור וא E וצחל ,הלועפ עצבל ידכ
+Throw glitter with F.	.F וצחל ,םיצנצנ רזפל ידכ
+Click on LEFT MOUSE BUTTON to walk.	.ילאמשה רבכעה ןצחל לע וצחל ,תכלל ידכ
+Press on LEFT MOUSE BUTTON to interact.	.ילאמשה רבכעה ןצחל לע וצחל ,הלועפ עצבל ידכ
+Click on Misfortune to throw glitter.	.ןצרופסימ לע וצחל ,םיצנצנ רזפל ידכ
+Move LEFT STICK to walk.	.ילאמשה קיטסה תא וזיזה ,תכלל ידכ
+Press A to interact.	.A וצחל ,הלועפ עצבל ידכ
+Press Y to throw glitter.	.Y וצחל ,םיצנצנ רזפל ידכ
+Hold SHIFT and move to run.	.ומדקתהו SHIFT וקיזחה ,ץורל ידכ
+DOUBLE-CLICK to run.	.הלופכ הציחל וצחל ,ץורל ידכ
+Hold RT and move to run.	.ומדקתהו RT וקיזחה ,ץורל ידכ
+Aim with MOUSE and shoot with LEFT MOUSE BUTTON.	.ילאמשה רבכעה ןצחלב וריו רבכעב ונווכ
+Aim with LEFT STICK and shoot with A.	.A םע וריו ילאמשה קיטסב ונווכ
+Aim with (UP, DOWN) or (W,S) and shoot with SPACE.	.חוור םע ורי .W/S וא הטמל/הלעמל ץח םע ונווכ
+Hit correct key and follow the rhythm!	!בצקה יפל ןוכנה שקמה לע וצחל
+Move LEFT STICK to match direction and rhythm	.םימיאתמה בצקבו ןוויכב ילאמשה קיטסה תא וזיזה
+INPUT DEVICE	טלק ןקתה
+LOAD 1	1 הניעט
+LOAD 2	2 הניעט
+LOAD 3	3 הניעט
+ENTER CODE	דוק וניזה
+Loading...	...ןעוט
+01 Benjamin	ןימגנב 01
+YES	ןכ
+NO	אל
+Killmonday Games AB© and Little Misfortune© 2019 version 1.0	1.0 הסרג ,2019 © ןצרופסימ לטילו ©Killmonday Games AB
+Yesterday\n\nUrania_Orwell: Hi, u there? (14:24)\n\nBladderbloat: Yeah. I was in the toilet (16:31)\n\nUrania_Orwell: Lol, omgwtf. xD No need that info. (16:31)\n\nUrania_Orwell: :) How's that ear infection? (16:37)\n\nBladderbloat: It's fine (16:38)\n\nUrania_Orwell: :) :) Super! we can talk some other time, take care! <3 (16:40)\n\nBladderbloat: B========D (16:42)\n\nBladderbloat: I forgot to tell you about there's a spare key inside the safe, if you need it sometime. It opens all the doors and cages. code 27581\n\nUrania_Orwell: Ok. I don't think I need it atm, I already have one. but thanxs\n\n\nToday\n\nBladderbloat: Feeling much better today. How's the bear doing?\n\nUrania_Orwell: It keeps sucking that popsicle... Is that normal?\n\nBladderbloat: I'm not sure... but I like to watch ;D\n\nUrania_Orwell: lol. Gotta go fix Calvin's cage <3	לומתא\n\n(14:24) ?והשימ הפ שי ,ייה :Urania_Orwell\n\n(16:31) םיתורישב יתייה .ןכ :Bladderbloat\n\n(16:31) .הז תא תעדל ךירצ אל xD .םירידא םיהולא ,חחח :Urania_Orwell\n\n(16:37) ?ךלש םיינזואה תקלד םע המ (: :Urania_Orwell\n\n(16:38) רדסב לוכה :Bladderbloat\n\n(16:40) 3> !ךמצע לע רומש ,תרחא םעפב רבדנ !הלועמ (: (: :Urania_Orwell\n\nBladderbloat: B========D (16:42)\n\n27581 דוקה .םיבולכהו תותלדה לכ תא חתופ אוה .ותוא יכרטצתש הרקמל ,תפסכב יברזר חתפמ שיש רפסל יתחכש :Bladderbloat\n\nהדות לבא .דחא יל שי רבכ ,עגרכ ותוא הכירצ ינאש תבשוח אל ינא .בוט :Urania_Orwell\n\n\nםויה\n\n?בודה ךיא .םויה בוט רתוי הברה שיגרמ :Bladderbloat\n\n?ילמרונ הז ...הזה קיטראה תא ץוצמל ךישממ אוה :Urania_Orwell\n\nD; לכתסהל בהוא ינא לבא ...חוטב אל ינא :Bladderbloat\n\n3> ןיוולק לש בולכה תא ןקתל תכלל הכירצ .חחח :Urania_Orwell
 LOAD	הי
 EXTRAS	תפ
 EXIT	הי
