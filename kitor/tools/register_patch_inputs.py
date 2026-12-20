@@ -34,9 +34,14 @@ def write_manifest(manifest):
     IGNORE.write_text(original + '\n\n' + MARKER + '\n' + '\n'.join(entries) + '\n', encoding='utf-8')
 
 
-def register(paths, output):
+def register(paths, output, repack=False):
     manifest = json.loads(MANIFEST.read_text(encoding='utf-8'))
     assets = {asset['destination']: asset for asset in manifest['assets']}
+    selected = {path.as_posix() for path in paths}
+    by_content = {}
+    for asset in assets.values():
+        if not repack or asset['destination'] not in selected:
+            by_content.setdefault((asset['sha256'], asset['size']), asset['segments'])
     output.mkdir(parents=True, exist_ok=True)
     for _, group in itertools.groupby(sorted(paths), key=lambda path: path.parts[1]):
         buffer = bytearray()
@@ -56,18 +61,23 @@ def register(paths, output):
 
         for path in group:
             source = ROOT / path
-            chunks = []
-            digest = hashlib.sha256()
+            size = source.stat().st_size
             with source.open('rb') as stream:
-                while chunk := stream.read(LIMIT - len(buffer)):
-                    digest.update(chunk)
-                    segment = {'offset': len(buffer), 'size': len(chunk)}
-                    chunks.append(segment)
-                    segments.append(segment)
-                    buffer.extend(chunk)
-                    if len(buffer) == LIMIT:
-                        flush()
-            assets[path.as_posix()] = {'destination': path.as_posix(), 'size': source.stat().st_size, 'sha256': digest.hexdigest(), 'executable': bool(source.stat().st_mode & 0o111), 'segments': chunks}
+                digest = hashlib.file_digest(stream, 'sha256').hexdigest()
+            identity = (digest, size)
+            chunks = by_content.get(identity)
+            if chunks is None:
+                chunks = []
+                with source.open('rb') as stream:
+                    while chunk := stream.read(LIMIT - len(buffer)):
+                        segment = {'offset': len(buffer), 'size': len(chunk)}
+                        chunks.append(segment)
+                        segments.append(segment)
+                        buffer.extend(chunk)
+                        if len(buffer) == LIMIT:
+                            flush()
+                by_content[identity] = chunks
+            assets[path.as_posix()] = {'destination': path.as_posix(), 'size': size, 'sha256': digest, 'executable': bool(source.stat().st_mode & 0o111), 'segments': chunks}
         flush()
     manifest['assets'] = [assets[path] for path in sorted(assets)]
     referenced = {segment['bundle'] for asset in manifest['assets'] for segment in asset['segments']}
@@ -78,6 +88,7 @@ def register(paths, output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=pathlib.Path, required=True, help='Directory for immutable bundle files')
+    parser.add_argument('--repack', action='store_true', help='Build new bundles for selected content instead of reusing its current ranges')
     parser.add_argument('assets', nargs='+', type=pathlib.Path, help='Generated asset paths relative to the repository root')
     args = parser.parse_args()
     paths = set()
@@ -88,7 +99,7 @@ def main():
         if subprocess.run(['git', '-C', str(ROOT), 'ls-files', '--error-unmatch', str(path)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0:
             print(f'Tracked input: remove from Git index after uploading and verifying: {path}')
         paths.add(path)
-    register(paths, args.output)
+    register(paths, args.output, args.repack)
 
 
 if __name__ == '__main__':

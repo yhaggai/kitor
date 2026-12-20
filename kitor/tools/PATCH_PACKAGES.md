@@ -72,7 +72,7 @@ The bundle endpoint is `https://assets.kitor.click/patch-build-inputs/v2/`.
 Both CI workflows hydrate all inputs before running tests or publishing packages.
 
 For a new or revised generated asset, use `register_patch_inputs.py` to produce
-new immutable bundles and update the pinned manifest and ignore list. Upload the
+new immutable bundles and update the pinned manifest and ignore list. Identical files, including the shared Windows `xdelta3.exe` decoder, reuse the same verified bundle ranges across games. Each package still receives its required copy of the decoder. Upload the
 bundles to `kitor-assets/patch-build-inputs/v2/`, verify SHA-256 through the public
 endpoint, and commit the manifest and ignore list. For example, run
 

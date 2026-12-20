@@ -9,7 +9,7 @@ Every Kitor patch must provide usable Windows and macOS builds, an install metho
 
 ## Cloudflare R2 build inputs
 
-Store generated patch assets in `kitor-assets` R2 with the SHA-256-pinned `patch-build-inputs.json` manifest. Use `register_patch_inputs.py` as documented in `kitor/tools/PATCH_PACKAGES.md`, verify the uploaded bundles, and clean-checkout build both supported platforms. Keep editable source, licenses and provenance in Git. Generated binaries stay out of Git and runtime assets are included in the final patch packages.
+Store generated patch assets in `kitor-assets` R2 with the SHA-256-pinned `patch-build-inputs.json` manifest. Use `register_patch_inputs.py` as documented in `kitor/tools/PATCH_PACKAGES.md`, verify the uploaded bundles, and clean-checkout build both supported platforms. Keep editable source, licenses and provenance in Git. Generated binaries stay out of Git and runtime assets are included in the final patch packages. Identical inputs such as the Windows xdelta3 decoder must reuse one content-addressed R2 object.
 
 ## Platform deliverables
 
