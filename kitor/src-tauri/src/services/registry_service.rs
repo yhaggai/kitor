@@ -8,13 +8,15 @@ use std::{collections::BTreeMap, path::Path};
 pub mod updates;
 #[path = "signed_registry.rs"]
 pub mod signed_registry;
+#[path = "steam_recipes.rs"]
+pub(crate) mod steam_recipes;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Registry {
     pub games: Vec<GameDefinition>,
     pub metadata: RegistryMetadata,
     #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub(super) steam_products: Option<Vec<super::steam_download_service::SteamProduct>>,
+    pub(crate) steam_products: Option<Vec<steam_recipes::SteamProduct>>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
