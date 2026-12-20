@@ -3,6 +3,12 @@ import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { join } from "node:path";
+import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
+
+hydrateSourceInputs(
+  new URL("./patch.json", import.meta.url),
+  new URL("../../sq6/he/patch.json", import.meta.url)
+);
 
 const hash = (bytes: Buffer) => createHash("sha256").update(bytes).digest("hex");
 const windows = process.argv[2];

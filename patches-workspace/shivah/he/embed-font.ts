@@ -7,6 +7,9 @@ import { localizeOpening } from "./opening.ts";
 import { localizeRavnetBanner } from "./ravnet.ts";
 import { remap } from "./remap.ts";
 import { localizeTextSprites } from "./text-sprites.ts";
+import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
+
+hydrateSourceInputs(new URL("../../sq6/he/patch.json", import.meta.url));
 
 // Steam macOS build 25476221, standalone CLIB v30. Offsets are relative
 // to the archive start. Keep the original data and redirect only TTF entries.

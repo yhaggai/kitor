@@ -6,6 +6,9 @@ import { createCanvas, Path2D } from "@napi-rs/canvas";
 import { openSync } from "fontkit";
 import { readEntry, withArchive } from "./archive.ts";
 import { hebrewSlots } from "./render-hebrew.ts";
+import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
+
+hydrateSourceInputs(new URL("../../day-of-the-tentacle-remastered/he/patch.json", import.meta.url));
 
 const fontPath = fileURLToPath(
   new URL(

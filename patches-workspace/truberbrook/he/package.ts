@@ -6,6 +6,9 @@ import { dirname } from "node:path";
 import { artwork } from "./artwork.ts";
 import { extend } from "./extend.ts";
 import { dir } from "./unity.ts";
+import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
+
+hydrateSourceInputs(new URL("./patch.json", import.meta.url));
 
 const sha = (b: Buffer) => createHash("sha256").update(b).digest("hex");
 const stage = mkdtempSync("/private/tmp/TruberHE-");

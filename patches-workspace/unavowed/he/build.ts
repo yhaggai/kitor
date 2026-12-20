@@ -15,6 +15,9 @@ import { lookupKey, separateLabels } from "./labels.ts";
 import { drawButton, drawSettings, menu } from "./menu.ts";
 import { clusters, visualClusters } from "./rtl.ts";
 import { measureSpeech, wrapSpeech } from "./subtitles.ts";
+import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
+
+hydrateSourceInputs(new URL("../../sq6/he/patch.json", import.meta.url));
 
 const root = process.argv[2];
 assert(root?.startsWith("/private/tmp/unavowed-hebrew."));
