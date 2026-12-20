@@ -194,6 +194,7 @@ export const GameSchema = z.strictObject({
     .strictObject({
       id: uint,
       slug: nullableText,
+      direct_install: z.array(z.enum(["windows", "osx"])).optional(),
       title: nullableText,
       installers: z.array(z.strictObject({ id: z.string(), name: text, path: z.url() })).nullish(),
     })
@@ -216,8 +217,47 @@ export const GameSchema = z.strictObject({
     .nullish(),
   purchase_guide: nullableText,
 });
+const steamPath = relativePath.refine((value) =>
+  value
+    .split("/")
+    .every(
+      (part) =>
+        !/[. ]$|[<>"|?*]/u.test(part) &&
+        [...part].every(
+          (character) => character.charCodeAt(0) >= 32 && character.charCodeAt(0) !== 127
+        ) &&
+        !/^(CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])(?:\..*)?$/iu.test(part)
+    )
+);
+const steamComponent = steamPath.refine((value) => !value.includes("/"));
+const steamId = uint.min(1).max(4294967295);
+export const SteamProductSchema = z.strictObject({
+  app_id: steamId,
+  depot_id: steamId,
+  additional_depots: z.array(steamId).optional(),
+  platform: z.enum(["windows", "desktop"]).optional(),
+  title: text,
+  importer: z.enum(["layout", "verified_files"]),
+  cache_key: steamComponent,
+  games: z
+    .array(
+      z.strictObject({
+        id: steamComponent,
+        title: text,
+        folder: z.union([z.literal(""), steamPath]),
+        files: z.array(z.strictObject({ name: steamComponent, sha256: hash })),
+      })
+    )
+    .min(1),
+  required_files: z.array(steamPath).optional(),
+  copy_paths: z.array(steamPath).optional(),
+  lowercase_copy_paths: z.boolean().optional(),
+  copy_depot: z.boolean().optional(),
+  executable_paths: z.array(steamPath).optional(),
+});
 export const RegistrySchema = z.strictObject({
   games: z.array(GameSchema),
+  steam_products: z.array(SteamProductSchema).optional(),
   metadata: z.strictObject({ version: text, last_updated: date, source: text }),
 });
 export type Registry = z.infer<typeof RegistrySchema>;
@@ -228,6 +268,34 @@ export type { Platform, Tag } from "./index";
 // Keep cross-record checks separate so the structural schema can also be exported to JSON Schema.
 export function validateRegistry(input: unknown): Registry {
   const registry = RegistrySchema.parse(input);
+  const recipeIdentities = new Set<string>();
+  for (const product of registry.steam_products ?? []) {
+    const platforms =
+      product.platform === "desktop" ? ["windows", "osx"] : [product.platform ?? "osx"];
+    if (
+      product.importer === "layout" &&
+      (product.games.length !== 1 ||
+        !product.required_files?.length ||
+        Boolean(product.copy_depot) === Boolean(product.copy_paths?.length))
+    ) {
+      throw new Error(`Invalid Steam layout: ${product.app_id}`);
+    }
+    for (const recipe of product.games) {
+      if (
+        !registry.games.some(
+          (game) => game.scummvm_id === recipe.id && game.steam_app_id === product.app_id
+        ) ||
+        (product.importer === "verified_files" && !recipe.files.length)
+      ) {
+        throw new Error(`Invalid Steam game mapping: ${recipe.id}`);
+      }
+      for (const platform of platforms) {
+        const identity = `${product.app_id}/${platform}/${recipe.id}`;
+        if (recipeIdentities.has(identity)) throw new Error(`Duplicate Steam recipe: ${identity}`);
+        recipeIdentities.add(identity);
+      }
+    }
+  }
   const ids = new Set<string>();
   for (const game of registry.games) {
     if (ids.has(game.scummvm_id)) throw new Error(`Duplicate game ID: ${game.scummvm_id}`);

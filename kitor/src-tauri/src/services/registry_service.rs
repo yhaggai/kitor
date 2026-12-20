@@ -8,11 +8,15 @@ use std::{collections::BTreeMap, path::Path};
 pub mod updates;
 #[path = "signed_registry.rs"]
 pub mod signed_registry;
+#[path = "steam_recipes.rs"]
+pub(crate) mod steam_recipes;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Registry {
     pub games: Vec<GameDefinition>,
     pub metadata: RegistryMetadata,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub(crate) steam_products: Option<Vec<steam_recipes::SteamProduct>>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -31,6 +35,16 @@ pub struct GogInfo {
     pub title: Option<String>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub installers: Option<Vec<GogInstaller>>,
+    /// Platforms verified for the English Windows offline installer/importer.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub direct_install: Option<Vec<GogInstallPlatform>>,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum GogInstallPlatform {
+    Windows,
+    Osx,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
