@@ -71,13 +71,13 @@ restored file before an atomic install, and verifies existing local files.
 The bundle endpoint is `https://assets.kitor.click/patch-build-inputs/v2/`.
 Both CI workflows hydrate all inputs before running tests or publishing packages.
 
-For a new or revised generated asset, use `register_patch_inputs.py` to produce
+For a new or revised generated asset, use `register_patch_inputs.ts` to produce
 new immutable bundles and update the pinned manifest and ignore list. Identical files, including the shared Windows `xdelta3.exe` decoder, reuse the same verified bundle ranges across games. Each package still receives its required copy of the decoder. Upload the
 bundles to `kitor-assets/patch-build-inputs/v2/`, verify SHA-256 through the public
 endpoint, and commit the manifest and ignore list. For example, run
 
 ```sh
-python3 kitor/tools/register_patch_inputs.py --output dist/r2-inputs patches-workspace/<game>/he/payload/<file>
+bun kitor/tools/register_patch_inputs.ts --output dist/r2-inputs patches-workspace/<game>/he/payload/<file>
 wrangler r2 object put kitor-assets/patch-build-inputs/v2/<sha256>.bin --remote --file dist/r2-inputs/<sha256>.bin
 curl -fsSL https://assets.kitor.click/patch-build-inputs/v2/<sha256>.bin | shasum -a 256
 ```
