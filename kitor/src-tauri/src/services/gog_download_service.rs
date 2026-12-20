@@ -10,9 +10,15 @@ use tokio::io::AsyncWriteExt;
 static INSTALL: tokio::sync::Mutex<()> = tokio::sync::Mutex::const_new(());
 
 fn supported(def: &registry_service::GameDefinition) -> bool {
-    def.gog.is_some()
-        && (!def.behavior.launch_profile(false).is_native()
-            || (cfg!(target_os = "windows") && def.scummvm_id == "grim-fandango-remastered"))
+    let Some(gog) = &def.gog else { return false; };
+    if let Some(platforms) = &gog.direct_install {
+        use registry_service::GogInstallPlatform;
+        return (cfg!(target_os = "windows") && platforms.contains(&GogInstallPlatform::Windows))
+            || (cfg!(target_os = "macos") && platforms.contains(&GogInstallPlatform::Osx)
+                && !def.behavior.launch_profile(false).is_native());
+    }
+    !def.behavior.launch_profile(false).is_native()
+            || (cfg!(target_os = "windows") && def.scummvm_id == "grim-fandango-remastered")
 }
 
 pub fn capabilities(id: i64, game_id: &str) -> Result<bool, String> {
@@ -216,9 +222,13 @@ pub async fn install(
     let _guard = INSTALL
         .try_lock()
         .map_err(|_| "Another GOG installation is running")?;
-    if !capabilities(id, &game_id)? {
+    let def = registry_service::load_registry()?.games.into_iter().find(|g| {
+        g.scummvm_id == game_id && g.gog.as_ref().is_some_and(|g| g.id == id)
+            && cfg!(any(target_os = "macos", target_os = "windows")) && supported(g)
+    });
+    let Some(def) = def else {
         return Err("This game does not support automatic GOG installation on this platform".into());
-    }
+    };
     if let Some(game) = game_service::get_all_games(&state.db)
         .await?
         .into_iter()
@@ -232,11 +242,6 @@ pub async fn install(
                 .into(),
         );
     }
-    let def = registry_service::load_registry()?
-        .games
-        .into_iter()
-        .find(|g| g.scummvm_id == game_id)
-        .ok_or("Game not found")?;
     let games = install_root.unwrap_or_else(|| state.app_data_dir.join("games"));
     if !games.is_absolute() {
         return Err("Choose an absolute installation folder".into());
@@ -614,3 +619,7 @@ mod torin_tests {
         println!("Verified registered, unpatched Torin with original ScummVM launch profile: {}", game.install_path);
     }
 }
+
+#[cfg(test)]
+#[path = "gog_download_service/remote_catalog_tests.rs"]
+mod remote_catalog_tests;
