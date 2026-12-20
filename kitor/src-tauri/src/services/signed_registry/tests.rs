@@ -70,3 +70,26 @@ fn signed_registry_adds_little_misfortune_and_its_detection_rules() {
     std::fs::write(&cache, tampered.to_string()).unwrap();
     assert!(load_from(&cache, &public, &bundled).is_none());
 }
+
+#[test]
+fn signed_store_recipes_are_verified_and_backward_compatible() {
+    let bundled: Registry = serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let mut registry = serde_json::to_value(&bundled).unwrap();
+    let products: serde_json::Value = serde_json::from_str(include_str!("../../../data/steam_products.json")).unwrap();
+    registry["steam_products"] = products.clone();
+    let key = Ed25519KeyPair::from_seed_unchecked(&[2; 32]).unwrap();
+    let public = STANDARD.encode(key.public_key().as_ref());
+    let envelope = |registry: &serde_json::Value| {
+        let payload = json!({"schema_version": 1, "revision": 3, "registry": registry}).to_string();
+        json!({"signature": STANDARD.encode(key.sign(payload.as_bytes()).as_ref()), "payload": payload}).to_string()
+    };
+    let (_, loaded) = verify(envelope(&registry).as_bytes(), &public, &bundled).unwrap();
+    assert_eq!(loaded.steam_products.unwrap().len(), products.as_array().unwrap().len());
+    assert!(loaded.games.iter().find(|game| game.scummvm_id == "sky").unwrap().gog.as_ref().unwrap().direct_install.is_some());
+    registry["steam_products"][0]["cache_key"] = json!("../outside");
+    assert!(verify(envelope(&registry).as_bytes(), &public, &bundled).is_err());
+    registry["steam_products"] = json!([]);
+    assert!(verify(envelope(&registry).as_bytes(), &public, &bundled).unwrap().1.steam_products.unwrap().is_empty());
+    registry.as_object_mut().unwrap().remove("steam_products");
+    assert!(verify(envelope(&registry).as_bytes(), &public, &bundled).unwrap().1.steam_products.is_none());
+}

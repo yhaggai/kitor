@@ -105,3 +105,16 @@ fn all_product_paths_are_contained_and_layouts_are_explicit() {
         }
     }
 }
+
+#[test]
+fn capabilities_use_the_active_recipe_list() {
+    let mut active = bundled_products();
+    let product = active.iter_mut().find(|product| product.supports_current_platform());
+    if let Some(product) = product {
+        let id = product.games[0].id.clone();
+        let app_id = product.app_id;
+        product.title = "Updated catalog title".into();
+        assert_eq!(capabilities_from(active, app_id, &id).title, "Updated catalog title");
+        assert!(!capabilities_from(vec![], app_id, &id).supported);
+    }
+}

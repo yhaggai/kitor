@@ -57,11 +57,15 @@ fn verify(bytes: &[u8], key: &str, bundled: &Registry) -> Result<(u64, Registry)
     }
     let mut ids = HashSet::new();
     for game in &snapshot.registry.games {
-        if game.scummvm_id.is_empty() || !ids.insert(&game.scummvm_id) {
+        if game.scummvm_id.is_empty() || !ids.insert(&game.scummvm_id)
+            || (game.gog.is_some() && (!super::super::steam_download_service::safe_recipe_path(&game.scummvm_id) || game.scummvm_id.contains('/'))) {
             return Err("Invalid or duplicate game registry ID".into());
         }
     }
     prepare_behaviors(&mut snapshot.registry, bundled)?;
+    if let Some(products) = &snapshot.registry.steam_products {
+        super::super::steam_download_service::validate_products(products, &snapshot.registry.games)?;
+    }
     Ok((snapshot.revision, snapshot.registry))
 }
 

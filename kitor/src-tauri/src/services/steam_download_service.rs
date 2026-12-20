@@ -540,23 +540,26 @@ mod tests;
 #[cfg(all(test, target_os = "macos"))]
 mod live_test;
 
-#[derive(serde::Deserialize)]
+#[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]
+#[serde(deny_unknown_fields)]
 struct ImportFile {
     name: String,
     sha256: String,
 }
-#[derive(serde::Deserialize)]
+#[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]
+#[serde(deny_unknown_fields)]
 struct ImportRecipe {
     id: String,
     title: String,
     folder: String,
     files: Vec<ImportFile>,
 }
-#[derive(serde::Deserialize)]
+#[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]
 #[serde(rename_all = "snake_case")]
 enum Importer { Layout, VerifiedFiles }
-#[derive(serde::Deserialize)]
-struct SteamProduct {
+#[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]
+#[serde(deny_unknown_fields)]
+pub(super) struct SteamProduct {
     app_id: u32,
     depot_id: u32,
     #[serde(default)]
@@ -575,7 +578,6 @@ struct SteamProduct {
     lowercase_copy_paths: bool,
     #[serde(default)]
     copy_depot: bool,
-    #[cfg(unix)]
     #[serde(default)]
     executable_paths: Vec<String>,
 }
@@ -589,33 +591,83 @@ impl SteamProduct {
         }
     }
 }
-fn products() -> Vec<SteamProduct> {
+fn bundled_products() -> Vec<SteamProduct> {
     serde_json::from_str(include_str!("../../data/steam_products.json")).expect("reviewed Steam products")
 }
-// Steam libraries list collections as one installation. Probe the curated
-// game subdirectories, then let each game's detector verify its own files.
+
+fn products() -> Vec<SteamProduct> {
+    // Consult only the signature-verified snapshot, never a development or legacy catalog.
+    let bundled = serde_json::from_str(include_str!("../../../patches/registry.json"))
+        .expect("reviewed registry");
+    super::registry_service::signed_registry::cached(&bundled)
+        .and_then(|registry| registry.steam_products)
+        .unwrap_or_else(bundled_products)
+}
+
+pub(super) fn safe_recipe_path(path: &str) -> bool {
+    !path.is_empty() && !path.contains(['\\', ':', '<', '>', '"', '|', '?', '*'])
+        && !path.chars().any(char::is_control)
+        && path.split('/').all(|part| {
+            !part.is_empty() && part != "." && part != ".."
+                && !part.ends_with(['.', ' '])
+                && !matches!(part.split('.').next().unwrap_or_default().to_ascii_uppercase().as_str(),
+                    "CON" | "PRN" | "AUX" | "NUL" | "COM1" | "COM2" | "COM3" | "COM4" | "COM5" |
+                    "COM6" | "COM7" | "COM8" | "COM9" | "LPT1" | "LPT2" | "LPT3" | "LPT4" | "LPT5" |
+                    "LPT6" | "LPT7" | "LPT8" | "LPT9")
+        })
+}
+
+pub(super) fn validate_products(products: &[SteamProduct], games: &[super::registry_service::GameDefinition]) -> Result<(), String> {
+    let mut identities = std::collections::HashSet::new();
+    for product in products {
+        let platforms: &[&str] = match product.platform.as_deref() {
+            None => &["macos"],
+            Some("windows") => &["windows"],
+            Some("desktop") => &["macos", "windows"],
+            _ => return Err("Unknown Steam recipe platform".into()),
+        };
+        if product.app_id == 0 || product.depot_id == 0 || product.additional_depots.contains(&0)
+            || product.title.is_empty() || product.games.is_empty()
+            || !safe_recipe_path(&product.cache_key) || product.cache_key.contains('/')
+            || !product.required_files.iter().chain(&product.copy_paths).chain(&product.executable_paths).all(|path| safe_recipe_path(path))
+            || (matches!(product.importer, Importer::Layout)
+                && (product.games.len() != 1 || product.required_files.is_empty()
+                    || product.copy_depot == !product.copy_paths.is_empty()))
+        {
+            return Err(format!("Invalid Steam recipe for {}", product.app_id));
+        }
+        for game in &product.games {
+            if !safe_recipe_path(&game.id) || game.id.contains('/') || game.title.is_empty()
+                || (!game.folder.is_empty() && !safe_recipe_path(&game.folder))
+                || !games.iter().any(|def| def.scummvm_id == game.id && def.steam_app_id == Some(product.app_id))
+                || (matches!(product.importer, Importer::VerifiedFiles) && game.files.is_empty())
+                || !game.files.iter().all(|file| safe_recipe_path(&file.name) && !file.name.contains('/')
+                    && file.sha256.len() == 64 && file.sha256.bytes().all(|byte| byte.is_ascii_hexdigit()))
+                || !platforms.iter().all(|platform| identities.insert((product.app_id, *platform, &game.id)))
+            {
+                return Err(format!("Invalid or overlapping Steam recipe for {}", game.id));
+            }
+        }
+    }
+    Ok(())
+}
+
+// Recompute from the active snapshot so a refresh also changes collection detection.
 pub(super) fn collection_game_folders(root: &Path) -> Vec<PathBuf> {
-    use std::{collections::HashMap, sync::OnceLock};
-    static FOLDERS: OnceLock<HashMap<String, Vec<PathBuf>>> = OnceLock::new();
     let Some(name) = root.file_name().and_then(|n| n.to_str()) else {
         return Vec::new();
     };
-    let collections = FOLDERS.get_or_init(|| products().into_iter()
-        .filter(|p| matches!(p.importer, Importer::VerifiedFiles))
-        .map(|p| {
-            let mut folders = Vec::new();
-            for recipe in p.games {
-                let folder = PathBuf::from(recipe.folder);
-                folders.push(folder.clone());
-                // Earlier Space Quest Collection releases install sq2-sq6
-                // directly below the collection. Prefer the 2016 copy when both exist.
-                if let Ok(legacy) = folder.strip_prefix("2016_SpaceQuestCollection") {
-                    folders.push(legacy.to_owned());
-                }
+    products().into_iter()
+        .filter(|p| matches!(p.importer, Importer::VerifiedFiles) && p.title.eq_ignore_ascii_case(name))
+        .flat_map(|p| p.games)
+        .flat_map(|recipe| {
+            let folder = PathBuf::from(recipe.folder);
+            let mut folders = vec![folder.clone()];
+            if let Ok(legacy) = folder.strip_prefix("2016_SpaceQuestCollection") {
+                folders.push(legacy.to_owned());
             }
-            (p.title.to_ascii_lowercase(), folders)
-        }).collect());
-    collections.get(&name.to_ascii_lowercase()).into_iter().flatten()
+            folders
+        })
         .map(|folder| root.join(folder))
         .filter(|path| path.is_dir())
         .collect()
@@ -634,7 +686,11 @@ pub struct DownloadCapabilities {
 #[derive(serde::Serialize)]
 struct DownloadGame { id: String, title: String }
 pub fn capabilities(app_id: u32, game_id: &str) -> DownloadCapabilities {
-    let product = products().into_iter().find(|p| p.app_id == app_id && p.supports_current_platform() && p.games.iter().any(|g| g.id == game_id));
+    capabilities_from(products(), app_id, game_id)
+}
+
+fn capabilities_from(products: Vec<SteamProduct>, app_id: u32, game_id: &str) -> DownloadCapabilities {
+    let product = products.into_iter().find(|p| p.app_id == app_id && p.supports_current_platform() && p.games.iter().any(|g| g.id == game_id));
     match product {
         Some(product) => DownloadCapabilities { supported: product.supports_current_platform(), title: product.title,
             games: product.games.into_iter().map(|g| DownloadGame { id: g.id, title: g.title }).collect() },

@@ -5,7 +5,9 @@ import { validateRegistry } from "../../packages/registry/src/schema";
 const [, , revisionText, output, registryPath = "kitor/patches/registry.json"] = process.argv;
 const revision = Number(revisionText);
 if (!Number.isSafeInteger(revision) || revision < 1 || !output) {
-  throw new Error("Usage: bun kitor/tools/sign_game_registry.ts <revision> <output> [registry.json]");
+  throw new Error(
+    "Usage: bun kitor/tools/sign_game_registry.ts <revision> <output> [registry.json]"
+  );
 }
 const keyPath = process.env.KITOR_REGISTRY_PRIVATE_KEY_FILE;
 if (!keyPath) throw new Error("Set KITOR_REGISTRY_PRIVATE_KEY_FILE to an Ed25519 PEM file");
@@ -18,9 +20,18 @@ registry.games = registry.games.flatMap((game) => {
     ? []
     : [{ ...game, patches }];
 });
-const payload = JSON.stringify({ schema_version: 1, revision, registry });
-const envelope = JSON.stringify({ payload, signature: sign(null, Buffer.from(payload), key).toString("base64") });
+// Keep the field inside registry so older clients continue to read the same signed envelope.
+const steam_products = JSON.parse(
+  readFileSync(new URL("../src-tauri/data/steam_products.json", import.meta.url), "utf8")
+);
+const signedRegistry = validateRegistry({ ...registry, steam_products });
+const payload = JSON.stringify({ schema_version: 1, revision, registry: signedRegistry });
+const envelope = JSON.stringify({
+  payload,
+  signature: sign(null, Buffer.from(payload), key).toString("base64"),
+});
 if (Buffer.byteLength(envelope) > 8_000_000) throw new Error("Signed game registry is too large");
 writeFileSync(output, envelope);
-console.log(createPublicKey(key).export({ format: "jwk" }).x!
-  .replace(/-/g, "+").replace(/_/g, "/") + "=");
+const publicKey = createPublicKey(key).export({ format: "jwk" }).x;
+if (!publicKey) throw new Error("Could not export the registry public key");
+console.log(Buffer.from(publicKey, "base64url").toString("base64"));

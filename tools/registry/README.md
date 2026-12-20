@@ -163,7 +163,16 @@ catalog. Set the GitHub Actions repository variable with that name to the raw
 32-byte public key in standard base64. The production private key is stored in
 Infisical (`prod /registry-signing`).
 
-1. Review and merge changes to `kitor/patches/registry.json` in a PR to `v1`.
+The signed registry also contains `steam_products` from
+`kitor/src-tauri/data/steam_products.json` and per-game GOG product IDs and
+`gog.direct_install` platform lists from the source registry. Steam recipes
+specify application/depot IDs, platform, required files and import layout.
+GOG uses authenticated English Windows offline installers; enable only the
+verified client platforms. An empty platform list disables GOG direct install.
+Older snapshots without the Steam field use the bundled recipes; older GOG
+entries without the platform list use the previous capability rules.
+
+1. Review and merge changes to `kitor/patches/registry.json` and/or the Steam recipe source in a PR to `v1`.
    Publish any referenced patch packages before listing them.
 2. From a clean checkout of the reviewed `v1` commit, use the existing signer.
    Point `KITOR_REGISTRY_PRIVATE_KEY_FILE` at an owner-only temporary PEM file
