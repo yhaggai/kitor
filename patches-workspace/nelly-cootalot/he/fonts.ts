@@ -4,6 +4,9 @@ import { join } from "node:path";
 import * as hb from "harfbuzzjs";
 import { FontIo, Ot } from "ot-builder";
 import { readCatalog, root } from "./catalogRows";
+import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
+
+hydrateSourceInputs(new URL("../../day-of-the-tentacle-remastered/he/patch.json", import.meta.url));
 
 export const stage = join(root, "stage");
 export const digits = /[א-ת][\u05b0-\u05bd\u05bf\u05c1\u05c2\u05c7]*/g;

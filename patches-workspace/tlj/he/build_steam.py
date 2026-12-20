@@ -47,6 +47,10 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
 
+    subprocess.run(
+        ["bun", str(PACKAGER.with_name("hydrate_patch_inputs.ts")), "--manifest", str(HERE / "patch.json")],
+        check=True,
+    )
     package = json.loads((HERE / "patch.json").read_bytes())
     package["version"] = VERSION
     package["filename"] = f"tlj-he-{VERSION}.zip"
