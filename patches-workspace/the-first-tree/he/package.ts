@@ -2,6 +2,9 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
+import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
+
+hydrateSourceInputs(new URL("./patch.json", import.meta.url));
 
 const sha = (bytes: Buffer) => createHash("sha256").update(bytes).digest("hex");
 function save(path: string, bytes: Buffer) {

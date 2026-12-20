@@ -103,6 +103,8 @@ jobs:
         with:
           bun-version: '1.3.2'
           no-cache: true
+      - name: Hydrate verified Cloudflare R2 patch inputs
+        run: bun kitor/tools/hydrate_patch_inputs.ts
       - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
         with:
           targets: ${{ matrix.target }}

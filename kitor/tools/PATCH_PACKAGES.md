@@ -64,13 +64,28 @@ every archive without changing the install file plan. Symlinks and binary files
 are rejected. Original and installed MD5 guards are supported for legacy
 publishers; payload assets remain SHA256-verified.
 
-The local fixture runner and CI include Windows candidates by default. CI first
-hydrates the two large Git-ignored payloads from the private GitHub build-input
-release `patch-build-inputs-20261025`; `patch-build-inputs.json` pins their exact
-sizes and SHA256 hashes. `hydrate_patch_inputs.ts` uses authenticated `gh release
-download`, verifies every byte, and never executes upstream installers. Missing
-or altered inputs fail the job. Upload the pinned source assets before running
-CI. Existing local inputs are verified without downloading.
+The package builder automatically hydrates missing inputs from Cloudflare R2.
+`patch-build-inputs.json` pins each file's SHA-256, size and content-addressed
+bundle ranges. `hydrate_patch_inputs.ts` verifies every downloaded bundle and
+restored file before an atomic install, and verifies existing local files.
+The bundle endpoint is `https://assets.kitor.click/patch-build-inputs/v2/`.
+Both CI workflows hydrate all inputs before running tests or publishing packages.
+
+For a new or revised generated asset, use `register_patch_inputs.py` to produce
+new immutable bundles and update the pinned manifest and ignore list. Upload the
+bundles to `kitor-assets/patch-build-inputs/v2/`, verify SHA-256 through the public
+endpoint, and commit the manifest and ignore list. For example, run
+
+```sh
+python3 kitor/tools/register_patch_inputs.py --output dist/r2-inputs patches-workspace/<game>/he/payload/<file>
+wrangler r2 object put kitor-assets/patch-build-inputs/v2/<sha256>.bin --remote --file dist/r2-inputs/<sha256>.bin
+curl -fsSL https://assets.kitor.click/patch-build-inputs/v2/<sha256>.bin | shasum -a 256
+```
+
+Replace placeholders and verify the returned digest against the bundle filename.
+Use `git rm --cached <file>` for any previously tracked generated input. Keep source code, editable
+translation catalogs and licenses in Git. Do not commit generated binary inputs
+or final ZIPs. The final package contains the declared runtime files and licenses.
 
 Pushes to `v1`/`main`, pull requests, and manual dispatch build artifact-only
 Windows/macOS packages plus Windows candidate archives. Tests and package builds
@@ -78,8 +93,7 @@ are required on every run. Uploading the ZIPs is optional: enable `upload_artifa
 on a manual dispatch to retain `unverified-patch-builds-*` for one day. Requested
 upload failures still fail that manual run; ordinary validation does not consume
 artifact storage. Building packages never changes `release_ready` or publishes a release. Native CI fixtures do not certify gameplay or edition
-compatibility. Fork PRs without access to the private input release cannot hydrate
-those files and will fail explicitly.
+compatibility. The public R2 endpoint also supports fork PRs without credentials.
 
 To focus a local payload check, set `KITOR_PAYLOAD_GAME` to one game directory
 name or comma-separated names. Leave it unset for the full copy payload suite.

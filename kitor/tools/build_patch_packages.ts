@@ -11,6 +11,7 @@ import {
 } from "node:fs";
 import { dirname, extname, join, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
+import { hydratePatchInputs } from "./hydrate_patch_inputs";
 import { writeStoredZip } from "./zip_store";
 
 // Manifests are validated field by field below before any ZIP is written.
@@ -70,6 +71,7 @@ export function validate(
   manifestPath: string,
   platform: string
 ): { manifest: Json; assets: Map<string, Buffer> } {
+  hydratePatchInputs(manifestPath);
   const root = realpathSync(dirname(manifestPath));
   requirePackage(!isSymlink(manifestPath), "Manifest cannot be a symlink");
   const provenancePath = join(root, "provenance.json");

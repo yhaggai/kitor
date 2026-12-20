@@ -7,6 +7,10 @@ description: Build, update, or review Kitor game patches with Windows and macOS 
 
 Every Kitor patch must provide usable Windows and macOS builds, an install method, and an uninstall method. Apply this contract to each patch, including changes performed by bundled tools and post-install scripts.
 
+## Cloudflare R2 build inputs
+
+Store generated patch assets in `kitor-assets` R2 with the SHA-256-pinned `patch-build-inputs.json` manifest. Use `register_patch_inputs.py` as documented in `kitor/tools/PATCH_PACKAGES.md`, verify the uploaded bundles, and clean-checkout build both supported platforms. Keep editable source, licenses and provenance in Git. Generated binaries stay out of Git and runtime assets are included in the final patch packages.
+
 ## Platform deliverables
 
 - Produce patch artifacts for both Windows and macOS. Compile platform-specific executables and dependencies for their intended targets; a Windows executable alone does not satisfy macOS support.

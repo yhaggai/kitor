@@ -3,6 +3,12 @@ import { createHash } from "node:crypto";
 import fs from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
+
+hydrateSourceInputs(
+  new URL("./patch.json", import.meta.url),
+  new URL("../../pajama/he/patch.json", import.meta.url)
+);
 
 const [mac, win, work] = process.argv.slice(2).map((x) => resolve(x));
 process.chdir(fileURLToPath(new URL(".", import.meta.url)));

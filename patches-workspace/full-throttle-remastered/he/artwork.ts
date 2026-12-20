@@ -4,6 +4,9 @@ import { createCanvas, Path2D, type SKRSContext2D } from "@napi-rs/canvas";
 import { parse } from "csv-parse/sync";
 import { openSync } from "fontkit";
 import type { RgbaImage } from "./ui-atlas.ts";
+import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
+
+hydrateSourceInputs(new URL("../../day-of-the-tentacle-remastered/he/patch.json", import.meta.url));
 
 export type Rect = readonly [left: number, top: number, right: number, bottom: number];
 export type Pixel = readonly [red: number, green: number, blue: number, alpha: number];

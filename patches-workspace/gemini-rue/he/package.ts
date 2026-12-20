@@ -5,6 +5,12 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
+import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
+
+hydrateSourceInputs(
+  new URL("./patch.json", import.meta.url),
+  new URL("../../sq6/he/patch.json", import.meta.url)
+);
 
 const [translation, mac, windows] = process.argv.slice(2);
 if (!windows) throw Error("Usage: node package.ts Hebrew.tra mac-resources windows-directory");

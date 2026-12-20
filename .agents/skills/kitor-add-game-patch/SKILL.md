@@ -28,7 +28,7 @@ Download the actual upstream patch into `patches-workspace/<game-id>/he/`, follo
 
 Prepare declarative `patch.json` and referenced payloads for Kitor's actual lifecycle schema. Include original edition fingerprints where available, installed output hashes, dependencies, architectures and supported runtime versions. Do not include base game files, credentials, unrelated files or raw upstream installers in distributable patch archives.
 
-Inspect `.gitignore` and Git file-size limits. Large ignored build inputs must be reproducibly available to CI: use the current `kitor/tools/patch-build-inputs.json` and `hydrate_patch_inputs.ts` mechanism with pinned sizes/hashes, and ensure the configured input assets exist when upload is authorized. Local availability alone does not establish a clean checkout can build.
+Store all generated game patch assets in the existing Cloudflare R2 `kitor-assets` bucket, using the documented `register_patch_inputs.py` workflow and `patch-build-inputs.json` SHA-256-pinned manifest. Keep generated payloads, artwork, fonts, deltas, and archives out of Git; preserve editable source code, translation catalogs, licenses and provenance. The shared package builder and CI automatically hydrate inputs with `hydrate_patch_inputs.ts`. Verify each uploaded bundle through the public asset endpoint, rebuild from a clean checkout, and include runtime assets only in the final package ZIP. Local availability alone does not establish a clean checkout can build.
 
 ## Windows-only games and macOS execution
 
