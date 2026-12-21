@@ -46,3 +46,58 @@ describe("Moomin package metadata", () => {
     ).toBe(`${folder}/patch.windows.candidate.json`);
   });
 });
+
+describe("Moomin native macOS support", () => {
+  test("connects the native Steam depot, both launch commands and the new catalog", () => {
+    const id = "moomin-midsummer-madness";
+    const folder = `patches-workspace/${id}/he`;
+    const game = json("kitor/patches/registry.json").games.find(
+      (g: { scummvm_id: string }) => g.scummvm_id === id
+    );
+    const product = json("kitor/src-tauri/data/steam_products.json").find(
+      (p: { app_id: number; depot_id: number }) => p.app_id === 4463520 && p.depot_id === 4463522
+    );
+    const evidence = json(`${folder}/compatibility.osx.json`);
+    const source = json("kitor/patches/download-packages.json")[id].osx.default;
+    const manifest = json(source);
+    const exe = "Contents/MacOS/Moomin";
+    expect(product.platform).toBeUndefined();
+    expect(product.copy_paths).toEqual(["Summer_mac.app"]);
+    expect(product.executable_paths).toEqual([`Summer_mac.app/${exe}`]);
+    expect(game.platforms.osx).toBe(true);
+    expect(game.patches[0].supported_builds).toContainEqual(
+      expect.objectContaining({
+        platform: "osx",
+        depot_id: String(product.depot_id),
+        build_id: evidence.build_id,
+        manifest_id: evidence.depot_manifest_id,
+        match_files: Object.fromEntries(
+          manifest.platforms.osx.files.map((f: { path: string; original_sha256: string }) => [
+            f.path,
+            f.original_sha256,
+          ])
+        ),
+      })
+    );
+    expect(game.patches[0].version).toBe(`${manifest.version}-download1`);
+    expect(manifest.platforms.osx.files).toHaveLength(5);
+    for (const file of manifest.platforms.osx.files) {
+      expect(product.required_files).toContain(`Summer_mac.app/${file.path}`);
+      expect(evidence.files).toContainEqual({
+        path: file.path,
+        original_sha256: file.original_sha256,
+        installed_sha256: file.installed_sha256,
+      });
+    }
+    for (const mode of ["original", "patched"]) {
+      const command = game.behavior.launch[mode].commands.osx;
+      expect(command.program).toBe(exe);
+      expect(command.env.SteamAppId).toBe("4463520");
+    }
+    const digest = new Bun.CryptoHasher("sha256")
+      .update(readFileSync(join(ROOT, folder, "catalog.csv")))
+      .digest("hex");
+    expect(evidence.catalog_sha256).toBe(digest);
+    expect(json(`${folder}/compatibility.json`).catalog_sha256).toBe(digest);
+  });
+});

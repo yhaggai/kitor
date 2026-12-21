@@ -1,22 +1,22 @@
 {
   "game": "moomin-midsummer-madness",
-  "patch_version": "0.1.4",
-  "release_revision": 7,
-  "verified_on": "2026-11-30",
   "store": "steam",
   "app_id": 4463520,
-  "depot_id": 4463521,
-  "depot_manifest_id": "8434829911156213579",
   "build_id": "26887812",
   "released_on": "2026-11-24",
   "release_date_source": "https://steamdb.info/patchnotes/26887812/",
+  "verified_on": "2026-12-20",
+  "download_version": "0.1.5-download1",
+  "download_release_revision": 10,
   "platform": "windows",
   "architecture": "x86_64",
+  "depot_id": 4463521,
+  "depot_manifest_id": "8434829911156213579",
   "files": [
     {
       "path": "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle",
       "original_sha256": "832123f7f3da7a7aab962abeb435f0e007613e8a9b135a56e834133a96a5f728",
-      "installed_sha256": "241ee99c0ac5de59567cde9caffdb55062a5187eb38cda3ff2fe7ae534b350bf"
+      "installed_sha256": "8f54fe00e7d7e802db489d2dfd2f65b239708d60dd971031ec1c1f951144dd40"
     },
     {
       "path": "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/fonts_assets_all_2ab40165824cec60e96eea3c37ae678d.bundle",
@@ -31,7 +31,7 @@
     {
       "path": "Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin",
       "original_sha256": "36df88e1556c7df2c4f7739551c4a35ca858cfc954429780067e161543702f5e",
-      "installed_sha256": "0b2c2d894d333ca9aca281dfbf3857147c7ab0e83a7fe8f0f5c2e50358b8714c"
+      "installed_sha256": "e744c1ab21ed1445282b0a9740ef3d8142170bd4b2c9da458ba5c8ca990a2c04"
     },
     {
       "path": "Summer/Adventure_UE5_Data/Managed/Assembly-CSharp.dll",
@@ -39,48 +39,17 @@
       "installed_sha256": "ad4943bbf15c4a43672e56f1e6213f3f7c7a1ba26f1a04ad5d27ff8c546d6207"
     }
   ],
-  "package": {
-    "filename": "moomin-midsummer-madness-he-0.1.4-download1.zip",
-    "sha256": "4874250d2bc0b029ace66174a61e309b1b5006b3660ae40858dd1b1be78c678a",
-    "size": 23583494
-  },
-  "source_evidence": {
-    "database_catalog_assembly": "Inputs staged from Windows Steam build 26887812, depot manifest 8434829911156213579.",
-    "fonts_sharedassets": "Original and patched inputs match the previously verified fingerprints.",
-    "text_changes": "All 4,692 original text fields match the prior source inventory. Hebrew was rebuilt from the canonical CSV with the reviewed niqqud corrections.",
-    "source_database_sha256": "832123f7f3da7a7aab962abeb435f0e007613e8a9b135a56e834133a96a5f728"
-  },
-  "validation": {
-    "database": "All 4,692 fields rebuilt and reopened; IDs, formatting, source and base wording checked by the builder.",
-    "font_assets": "Both font copies reopened; four faces each with 300 composites and 27 base letters; unique indices, bounds and minimum two-pixel side margins verified.",
-    "preview": "niqqud-font-preview.png; offline atlas comparison, equal rendering scale, no change to font size or baseline; lower marks moved 2 atlas px in regular and 3 in bold.",
-    "delta_roundtrips": "passed for all five files",
-    "catalog_crcs": {
-      "database_original": "f770d057",
-      "database_installed": "d99b626e",
-      "fonts_original": "18adf005",
-      "fonts_installed": "93ea01b0"
+  "patch_version": "0.1.5",
+  "release_revision": 9,
+  "catalog_sha256": "0a0b76cbc413a10b7cb413f3fe8746331f69bbc67a9b058041df8ef1144eab95",
+  "catalog_crcs": [
+    {
+      "original": "57d070f7",
+      "installed": "2daac8fe"
     },
-    "native_windows_lifecycle": {
-      "affectedFiles": 5,
-      "backedUpFiles": 5,
-      "copiedOriginalFiles": 5,
-      "editionValidation": "declared_original_fingerprints_matched",
-      "gameplay": "not_run",
-      "guardedFileCount": 5,
-      "selectiveRoundtrip": "passed",
-      "warning": "Pass means disposable install/uninstall roundtrip only; game ownership, complete edition compatibility, and gameplay are not verified"
-    },
-    "startup": "Not run for 0.1.4.",
-    "saves": "not accessed",
-    "live_visual": "not verified; offline font assets inspected",
-    "load_saved_game": "not tested",
-    "macos": "macOS package and validation pending.",
-    "speakers": "3,866 explicit character references resolved; all CSV labels match the persisted context map.",
-    "agreement": "123 targeted dialogue corrections across speaker/addressee gender, singular/plural and pointed forms; evidence and limitations in agreement-review.json.",
-    "save_glyphs": "All 300 previously assigned composite codes retained. Future clusters append without reassigning old codes; unused legacy clusters remain available."
-  },
-  "publication": "On-demand GitHub download. Availability and checksum are gated before app publication.",
-  "download_version": "0.1.4-download1",
-  "download_release_revision": 8
+    {
+      "original": "05f0ad18",
+      "installed": "b001ea93"
+    }
+  ]
 }

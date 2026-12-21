@@ -88,14 +88,9 @@
         "files": []
       }
     ],
-    "required_files": [
-      "stanley.exe",
-      "thestanleyparable/gameinfo.txt"
-    ],
+    "required_files": ["stanley.exe", "thestanleyparable/gameinfo.txt"],
     "copy_depot": true,
-    "additional_depots": [
-      221912
-    ]
+    "additional_depots": [221912]
   },
   {
     "app_id": 261510,
@@ -159,12 +154,7 @@
       "LifeIsStrangeGame/Localization/INT/CU_E1_1A.INT"
     ],
     "copy_depot": true,
-    "additional_depots": [
-      329880,
-      329910,
-      329920,
-      329930
-    ]
+    "additional_depots": [329880, 329910, 329920, 329930]
   },
   {
     "app_id": 620,
@@ -181,16 +171,9 @@
         "files": []
       }
     ],
-    "required_files": [
-      "portal2.exe",
-      "portal2/bin/client.dll",
-      "portal2/gameinfo.txt"
-    ],
+    "required_files": ["portal2.exe", "portal2/bin/client.dll", "portal2/gameinfo.txt"],
     "copy_depot": true,
-    "additional_depots": [
-      622,
-      624
-    ]
+    "additional_depots": [622, 624]
   },
   {
     "app_id": 220090,
@@ -207,10 +190,7 @@
         "files": []
       }
     ],
-    "required_files": [
-      "JourneyDown1.exe",
-      "jd1.gob"
-    ],
+    "required_files": ["JourneyDown1.exe", "jd1.gob"],
     "copy_depot": true
   },
   {
@@ -228,10 +208,7 @@
         "files": []
       }
     ],
-    "required_files": [
-      "KathyRainDirectorsCut.exe",
-      "KathyRainDirectorsCut_Data/resources.assets"
-    ],
+    "required_files": ["KathyRainDirectorsCut.exe", "KathyRainDirectorsCut_Data/resources.assets"],
     "copy_depot": true
   },
   {
@@ -270,10 +247,7 @@
         "files": []
       }
     ],
-    "required_files": [
-      "TheDrifter.exe",
-      "TheDrifter_Data/globalgamemanagers"
-    ],
+    "required_files": ["TheDrifter.exe", "TheDrifter_Data/globalgamemanagers"],
     "copy_depot": true
   },
   {
@@ -291,10 +265,7 @@
         "files": []
       }
     ],
-    "required_files": [
-      "UNDERTALE.exe",
-      "data.win"
-    ],
+    "required_files": ["UNDERTALE.exe", "data.win"],
     "copy_depot": true
   },
   {
@@ -337,10 +308,7 @@
         "files": []
       }
     ],
-    "required_files": [
-      "Dott.exe",
-      "tenta.cle"
-    ],
+    "required_files": ["Dott.exe", "tenta.cle"],
     "copy_depot": true
   },
   {
@@ -358,10 +326,7 @@
         "files": []
       }
     ],
-    "required_files": [
-      "Dott.exe",
-      "tenta.cle"
-    ],
+    "required_files": ["Dott.exe", "tenta.cle"],
     "copy_depot": true
   },
   {
@@ -400,17 +365,8 @@
         "files": []
       }
     ],
-    "required_files": [
-      "MISE.exe",
-      "Monkey1.pak",
-      "audio/SFXOriginal.xwb"
-    ],
-    "copy_paths": [
-      "MISE.exe",
-      "Monkey1.pak",
-      "audio",
-      "directx"
-    ],
+    "required_files": ["MISE.exe", "Monkey1.pak", "audio/SFXOriginal.xwb"],
+    "copy_paths": ["MISE.exe", "Monkey1.pak", "audio", "directx"],
     "platform": "windows"
   },
   {
@@ -427,11 +383,7 @@
         "files": []
       }
     ],
-    "required_files": [
-      "Monkey2.exe",
-      "monkey2.pak",
-      "audio/SFXOriginal.xwb"
-    ],
+    "required_files": ["Monkey2.exe", "monkey2.pak", "audio/SFXOriginal.xwb"],
     "copy_paths": [
       "Monkey2.exe",
       "monkey2.pak",
@@ -456,17 +408,8 @@
         "files": []
       }
     ],
-    "required_files": [
-      "MISE.exe",
-      "Monkey1.pak",
-      "audio/SFXOriginal.xwb"
-    ],
-    "copy_paths": [
-      "MISE.exe",
-      "Monkey1.pak",
-      "audio",
-      "directx"
-    ],
+    "required_files": ["MISE.exe", "Monkey1.pak", "audio/SFXOriginal.xwb"],
+    "copy_paths": ["MISE.exe", "Monkey1.pak", "audio", "directx"],
     "platform": "windows"
   },
   {
@@ -483,11 +426,7 @@
         "files": []
       }
     ],
-    "required_files": [
-      "Monkey2.exe",
-      "monkey2.pak",
-      "audio/SFXOriginal.xwb"
-    ],
+    "required_files": ["Monkey2.exe", "monkey2.pak", "audio/SFXOriginal.xwb"],
     "copy_paths": [
       "Monkey2.exe",
       "monkey2.pak",
@@ -512,16 +451,8 @@
         "files": []
       }
     ],
-    "required_files": [
-      "MISE.exe",
-      "Monkey1.pak",
-      "audio/SFXOriginal.xwb"
-    ],
-    "copy_paths": [
-      "MISE.exe",
-      "Monkey1.pak",
-      "audio"
-    ]
+    "required_files": ["MISE.exe", "Monkey1.pak", "audio/SFXOriginal.xwb"],
+    "copy_paths": ["MISE.exe", "Monkey1.pak", "audio"]
   },
   {
     "app_id": 1170570,
@@ -541,12 +472,8 @@
       "TheDrifter.app/Contents/MacOS/The Drifter",
       "TheDrifter.app/Contents/Resources/Data/globalgamemanagers"
     ],
-    "executable_paths": [
-      "TheDrifter.app/Contents/MacOS/The Drifter"
-    ],
-    "copy_paths": [
-      "TheDrifter.app"
-    ]
+    "executable_paths": ["TheDrifter.app/Contents/MacOS/The Drifter"],
+    "copy_paths": ["TheDrifter.app"]
   },
   {
     "app_id": 388210,
@@ -562,16 +489,9 @@
         "files": []
       }
     ],
-    "required_files": [
-      "Dott.app/Contents/MacOS/Dott",
-      "Dott.app/Contents/Resources/tenta.cle"
-    ],
-    "executable_paths": [
-      "Dott.app/Contents/MacOS/Dott"
-    ],
-    "copy_paths": [
-      "Dott.app"
-    ]
+    "required_files": ["Dott.app/Contents/MacOS/Dott", "Dott.app/Contents/Resources/tenta.cle"],
+    "executable_paths": ["Dott.app/Contents/MacOS/Dott"],
+    "copy_paths": ["Dott.app"]
   },
   {
     "app_id": 388210,
@@ -587,16 +507,9 @@
         "files": []
       }
     ],
-    "required_files": [
-      "Dott.app/Contents/MacOS/Dott",
-      "Dott.app/Contents/Resources/tenta.cle"
-    ],
-    "executable_paths": [
-      "Dott.app/Contents/MacOS/Dott"
-    ],
-    "copy_paths": [
-      "Dott.app"
-    ]
+    "required_files": ["Dott.app/Contents/MacOS/Dott", "Dott.app/Contents/Resources/tenta.cle"],
+    "executable_paths": ["Dott.app/Contents/MacOS/Dott"],
+    "copy_paths": ["Dott.app"]
   },
   {
     "app_id": 319870,
@@ -617,12 +530,8 @@
       "Jenny LeClue - Detectivu.app/Contents/Resources/Data/data.unity3d",
       "Jenny LeClue - Detectivu.app/Contents/Resources/Data/Managed/DialogueSystem.dll"
     ],
-    "executable_paths": [
-      "Jenny LeClue - Detectivu.app/Contents/MacOS/Jenny LeClue - Detectivu"
-    ],
-    "copy_paths": [
-      "Jenny LeClue - Detectivu.app"
-    ]
+    "executable_paths": ["Jenny LeClue - Detectivu.app/Contents/MacOS/Jenny LeClue - Detectivu"],
+    "copy_paths": ["Jenny LeClue - Detectivu.app"]
   },
   {
     "app_id": 391540,
@@ -643,12 +552,8 @@
       "UNDERTALE.app/Contents/MacOS/Mac_Runner",
       "UNDERTALE.app/Contents/Resources/game.ios"
     ],
-    "executable_paths": [
-      "UNDERTALE.app/Contents/MacOS/Mac_Runner"
-    ],
-    "copy_paths": [
-      "UNDERTALE.app"
-    ]
+    "executable_paths": ["UNDERTALE.app/Contents/MacOS/Mac_Runner"],
+    "copy_paths": ["UNDERTALE.app"]
   },
   {
     "app_id": 283980,
@@ -665,18 +570,8 @@
         "files": []
       }
     ],
-    "required_files": [
-      "SPYFOX.HE0",
-      "SPYFOX.HE1",
-      "SPYFOX.HE2",
-      "SPYFOX.HE4"
-    ],
-    "copy_paths": [
-      "SPYFOX.HE0",
-      "SPYFOX.HE1",
-      "SPYFOX.HE2",
-      "SPYFOX.HE4"
-    ],
+    "required_files": ["SPYFOX.HE0", "SPYFOX.HE1", "SPYFOX.HE2", "SPYFOX.HE4"],
+    "copy_paths": ["SPYFOX.HE0", "SPYFOX.HE1", "SPYFOX.HE2", "SPYFOX.HE4"],
     "lowercase_copy_paths": true
   },
   {
@@ -697,12 +592,8 @@
       "Owlboy.app/Contents/MacOS/Owlboy",
       "Owlboy.app/Contents/Resources/Owlboy.exe"
     ],
-    "executable_paths": [
-      "Owlboy.app/Contents/MacOS/Owlboy"
-    ],
-    "copy_paths": [
-      "Owlboy.app"
-    ]
+    "executable_paths": ["Owlboy.app/Contents/MacOS/Owlboy"],
+    "copy_paths": ["Owlboy.app"]
   },
   {
     "app_id": 32460,
@@ -718,11 +609,7 @@
         "files": []
       }
     ],
-    "required_files": [
-      "Monkey2.exe",
-      "monkey2.pak",
-      "audio/SFXOriginal.xwb"
-    ],
+    "required_files": ["Monkey2.exe", "monkey2.pak", "audio/SFXOriginal.xwb"],
     "copy_paths": [
       "Monkey2.exe",
       "monkey2.pak",
@@ -1913,29 +1800,6 @@
     ]
   },
   {
-    "app_id": 4463520,
-    "depot_id": 4463521,
-    "platform": "windows",
-    "title": "Moomin: Midsummer Madness",
-    "importer": "layout",
-    "cache_key": "4463520-4463521-26887812",
-    "games": [
-      {
-        "id": "moomin-midsummer-madness",
-        "title": "Moomin: Midsummer Madness",
-        "folder": "",
-        "files": []
-      }
-    ],
-    "required_files": [
-      "Summer/Adventure_UE5.exe",
-      "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle"
-    ],
-    "copy_paths": [
-      "Summer"
-    ]
-  },
-  {
     "app_id": 252370,
     "depot_id": 252371,
     "platform": "windows",
@@ -1986,12 +1850,8 @@
       "Shivah.app/Contents/Resources/speech.vox",
       "Shivah.app/Contents/Resources/audio.vox"
     ],
-    "executable_paths": [
-      "Shivah.app/Contents/MacOS/AGS"
-    ],
-    "copy_paths": [
-      "Shivah.app"
-    ]
+    "executable_paths": ["Shivah.app/Contents/MacOS/AGS"],
+    "copy_paths": ["Shivah.app"]
   },
   {
     "app_id": 80310,
@@ -2044,12 +1904,8 @@
       "GeminiRue.app/Contents/Resources/speech.vox",
       "GeminiRue.app/Contents/Resources/audio.vox"
     ],
-    "executable_paths": [
-      "GeminiRue.app/Contents/MacOS/AGS"
-    ],
-    "copy_paths": [
-      "GeminiRue.app"
-    ]
+    "executable_paths": ["GeminiRue.app/Contents/MacOS/AGS"],
+    "copy_paths": ["GeminiRue.app"]
   },
   {
     "app_id": 1055540,
@@ -2072,12 +1928,8 @@
       "AShortHike.app/Contents/Resources/Data/app.info",
       "AShortHike.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll"
     ],
-    "executable_paths": [
-      "AShortHike.app/Contents/MacOS/A Short Hike"
-    ],
-    "copy_paths": [
-      "AShortHike.app"
-    ]
+    "executable_paths": ["AShortHike.app/Contents/MacOS/A Short Hike"],
+    "copy_paths": ["AShortHike.app"]
   },
   {
     "app_id": 1080750,
@@ -2102,12 +1954,8 @@
       "Mutazione.app/Contents/Resources/Data/resources.assets",
       "Mutazione.app/Contents/Resources/Data/resources.assets.resS"
     ],
-    "executable_paths": [
-      "Mutazione.app/Contents/MacOS/Mutazione"
-    ],
-    "copy_paths": [
-      "Mutazione.app"
-    ]
+    "executable_paths": ["Mutazione.app/Contents/MacOS/Mutazione"],
+    "copy_paths": ["Mutazione.app"]
   },
   {
     "app_id": 2544110,
@@ -2131,12 +1979,8 @@
       "BS1R.app/Contents/Resources/text.vt7a",
       "BS1R.app/Contents/Resources/graphics_2x.vt7a"
     ],
-    "executable_paths": [
-      "BS1R.app/Contents/MacOS/BS1R"
-    ],
-    "copy_paths": [
-      "BS1R.app"
-    ]
+    "executable_paths": ["BS1R.app/Contents/MacOS/BS1R"],
+    "copy_paths": ["BS1R.app"]
   },
   {
     "app_id": 714120,
@@ -2160,9 +2004,7 @@
       "Little Misfortune.app/Contents/Resources/Data/Managed/Unity.TextMeshPro.dll",
       "Little Misfortune.app/Contents/Resources/Data/resources.assets"
     ],
-    "executable_paths": [
-      "Little Misfortune.app/Contents/MacOS/Little Misfortune"
-    ],
+    "executable_paths": ["Little Misfortune.app/Contents/MacOS/Little Misfortune"],
     "copy_depot": true
   },
   {
@@ -2265,12 +2107,8 @@
       "Unavowed.app/Contents/Resources/speech.vox",
       "Unavowed.app/Contents/Resources/audio.vox"
     ],
-    "executable_paths": [
-      "Unavowed.app/Contents/MacOS/AGS"
-    ],
-    "copy_paths": [
-      "Unavowed.app"
-    ]
+    "executable_paths": ["Unavowed.app/Contents/MacOS/AGS"],
+    "copy_paths": ["Unavowed.app"]
   },
   {
     "app_id": 388880,
@@ -2315,12 +2153,8 @@
       "OXENFREE.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
       "OXENFREE.app/Contents/Resources/Data/app.info"
     ],
-    "executable_paths": [
-      "OXENFREE.app/Contents/MacOS/OXENFREE"
-    ],
-    "copy_paths": [
-      "OXENFREE.app"
-    ]
+    "executable_paths": ["OXENFREE.app/Contents/MacOS/OXENFREE"],
+    "copy_paths": ["OXENFREE.app"]
   },
   {
     "app_id": 555150,
@@ -2341,12 +2175,8 @@
       "TheFirstTree.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
       "TheFirstTree.app/Contents/Resources/Data/StreamingAssets/subtitles_en.xml"
     ],
-    "executable_paths": [
-      "TheFirstTree.app/Contents/MacOS/TheFirstTree"
-    ],
-    "copy_paths": [
-      "TheFirstTree.app"
-    ]
+    "executable_paths": ["TheFirstTree.app/Contents/MacOS/TheFirstTree"],
+    "copy_paths": ["TheFirstTree.app"]
   },
   {
     "app_id": 555150,
@@ -2369,5 +2199,54 @@
     ],
     "platform": "windows",
     "copy_depot": true
+  },
+  {
+    "app_id": 4463520,
+    "depot_id": 4463521,
+    "platform": "windows",
+    "title": "Moomin: Midsummer Madness",
+    "importer": "layout",
+    "cache_key": "4463520-4463521-26887812",
+    "games": [
+      {
+        "id": "moomin-midsummer-madness",
+        "title": "Moomin: Midsummer Madness",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Summer/Adventure_UE5.exe",
+      "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle"
+    ],
+    "copy_paths": ["Summer"]
+  },
+  {
+    "app_id": 4463520,
+    "depot_id": 4463522,
+    "title": "Moomin: Midsummer Madness",
+    "importer": "layout",
+    "cache_key": "4463520-4463522-26887812",
+    "games": [
+      {
+        "id": "moomin-midsummer-madness",
+        "title": "Moomin: Midsummer Madness",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Summer_mac.app/Contents/MacOS/Moomin",
+      "Summer_mac.app/Contents/Info.plist",
+      "Summer_mac.app/Contents/Frameworks/UnityPlayer.dylib",
+      "Summer_mac.app/Contents/Resources/Data/app.info",
+      "Summer_mac.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+      "Summer_mac.app/Contents/Resources/Data/sharedassets0.assets",
+      "Summer_mac.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle",
+      "Summer_mac.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/fonts_assets_all_3ae674a3ed20eb5206180bd7ed665ae4.bundle",
+      "Summer_mac.app/Contents/Resources/Data/StreamingAssets/aa/catalog.bin"
+    ],
+    "copy_paths": ["Summer_mac.app"],
+    "executable_paths": ["Summer_mac.app/Contents/MacOS/Moomin"]
   }
 ]

@@ -36,7 +36,7 @@ class AgreementTests(unittest.TestCase):
         def text(scene, phrase):
             return next(row['he_unpointed'] for row in rows
                         if json.loads(row['path']) == [scene, 'phrases', phrase, 'phrase', 'text'])
-        self.assertEqual(text('dialogue_chapter2_pier_cutscene_both_boarding_pier', 0), 'אני אוהבת ספינה כזאת!')
+        self.assertEqual(text('dialogue_chapter2_pier_cutscene_both_boarding_pier', 0), 'ספינות כאלה אני אוהבת!')
         self.assertIn('מצאתם', text('dialogue_chapter4_stage_repeatquest_mamma', 0))
         collectives = json.loads((BASE/'speaker-agreement.json').read_text(encoding='utf-8'))['collectives']
         self.assertEqual(collectives['police_chief_disguise']['role_number'], 'singular')

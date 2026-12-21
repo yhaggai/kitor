@@ -305,6 +305,18 @@
                   "items": {
                     "type": "object",
                     "properties": {
+                      "match_files": {
+                        "type": "object",
+                        "propertyNames": {
+                          "type": "string",
+                          "minLength": 1,
+                          "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
+                        },
+                        "additionalProperties": {
+                          "type": "string",
+                          "pattern": "^[a-fA-F0-9]{64}$"
+                        }
+                      },
                       "store": {
                         "type": "string",
                         "enum": [

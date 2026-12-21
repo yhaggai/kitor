@@ -1,0 +1,17 @@
+{
+  "name": "moomin-native",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --strict --noEmit --types node --module nodenext --allowImportingTsExtensions *.ts",
+    "build": "node build.ts"
+  },
+  "dependencies": {
+    "@types/node": "26.6.12",
+    "bidi-js": "1.0.3",
+    "bsdiff-wasm": "0.1.4",
+    "csv-parse": "7.0.3",
+    "koffi": "3.5.1",
+    "typescript": "7.1.2"
+  }
+}

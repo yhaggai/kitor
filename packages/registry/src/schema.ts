@@ -144,6 +144,7 @@ export const BehaviorSchema = z.strictObject({
   manual_patch_manifest: nullableText,
 });
 export const SupportedBuildSchema = z.strictObject({
+  match_files: z.record(relativePath, hash).optional(),
   store: StoreSchema,
   platform: PlatformSchema,
   build_id: nullableText,

@@ -17,6 +17,25 @@ impl PackageSource {
         id: &str,
         target: &Path,
     ) -> Result<Self, String> {
+        // Allow an unpublished dual-platform build to exercise the normal
+        // installer locally. Keep the registry checksum mandatory.
+        #[cfg(debug_assertions)]
+        if id == "moomin-midsummer-madness"
+            && patch.language == "he"
+            && patch.source_type == super::registry_service::SourceType::GitHub
+        {
+            let name = format!("moomin-midsummer-madness-he-{}.zip", patch.version);
+            if patch.filename.as_deref() == Some(name.as_str())
+                && Path::new(&name).file_name().and_then(|n| n.to_str()) == Some(name.as_str())
+            {
+                let path = Path::new(env!("CARGO_MANIFEST_DIR"))
+                    .join("../../patches-workspace/moomin-midsummer-madness/he/native/dist")
+                    .join(name);
+                if path.is_file() && patch.checksum.as_deref() == Some(super::patch_lifecycle::hash(&path)?.as_str()) {
+                    return Ok(Self::LocalPreview(path));
+                }
+            }
+        }
         if cfg!(target_os = "windows")
             && id == "owlboy"
             && patch.version == "0.2.0-beta.2-kitor2-download1"

@@ -70,7 +70,7 @@ pub async fn get_patches_for_game(
         .ok_or("Game not found in registry")?;
 
     let translation_beta = game_def.is_translation_beta();
-    let installed = if game_def.patches.iter().any(|patch| !patch.match_files.is_empty()) {
+    let installed = if game_def.patches.iter().any(|patch| !patch.fingerprints().is_empty()) {
         reconcile_patches(db, &game, &game_def.behavior, false).await?
     } else {
         Vec::new()

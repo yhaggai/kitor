@@ -226,7 +226,7 @@ fn moomin_build_feed_detects_new_layout_and_matches_only_verified_original_files
         .patches_for_target(installation.path(), std::iter::empty::<&Path>())
         .is_empty());
     assert_eq!(
-        game.compatible_patches(|path| old.match_files.get(path).cloned())[0].version,
+        game.compatible_patches(|path| old.fingerprints().get(path).cloned())[0].version,
         old.version
     );
 }

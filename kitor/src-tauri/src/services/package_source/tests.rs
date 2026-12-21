@@ -182,3 +182,52 @@ fn full_throttle_local_archive_stages_through_kitor() {
     altered.checksum = Some("0".repeat(64));
     assert!(PackageSource::resolve(&altered, &game.behavior).is_err());
 }
+
+#[cfg(target_os = "macos")]
+#[test]
+#[ignore = "Requires MOOMIN_APP and the locally built two-platform archive"]
+fn moomin_mac_install_and_restore() {
+    use crate::services::{game_detection, patch_lifecycle as lifecycle, registry_service};
+    let registry = registry_service::load_registry().unwrap();
+    let id = "moomin-midsummer-madness";
+    let game = registry.games.iter().find(|g| g.scummvm_id == id).unwrap();
+    let patch = &game.patches[0];
+    let original = Path::new(&std::env::var_os("MOOMIN_APP").unwrap()).canonicalize().unwrap();
+    assert_eq!(game_detection::detect(game, &original), Some(original.clone()));
+    assert_eq!(game_detection::detect(game, original.parent().unwrap()), Some(original.clone()));
+    let d = tempfile::tempdir().unwrap();
+    let target = d.path().join("Summer_mac.app");
+    let staging = d.path().join("staging");
+    fs::create_dir(&staging).unwrap();
+    let evidence: serde_json::Value = serde_json::from_str(include_str!(
+        "../../../../../patches-workspace/moomin-midsummer-madness/he/compatibility.osx.json"
+    )).unwrap();
+    let files = evidence["files"].as_array().unwrap();
+    for item in files {
+        let path = item["path"].as_str().unwrap();
+        fs::create_dir_all(target.join(path).parent().unwrap()).unwrap();
+        fs::copy(original.join(path), target.join(path)).unwrap();
+    }
+    let offers = game.patches_for_target(&target, std::iter::empty::<&Path>());
+    assert_eq!(offers.len(), 1);
+    assert_eq!(offers[0].version, patch.version);
+    let source = PackageSource::resolve_for_target(patch, &game.behavior, id, &target).unwrap();
+    let PackageSource::LocalPreview(archive) = &source else { panic!("Missing local archive") };
+    source.stage(&staging, archive, id, "he", &patch.version, &target).unwrap();
+    fs::write(target.join("save.dat"), b"original").unwrap();
+    let journal = lifecycle::install(&staging, "patch.json", &target, &d.path().join("backups"),
+        id, "he", &patch.version, "osx").unwrap();
+    assert_eq!(fs::read_dir(journal.join("originals")).unwrap().count(), files.len());
+    for item in files {
+        let path = target.join(item["path"].as_str().unwrap());
+        assert_eq!(lifecycle::hash(&path).unwrap(), item["installed_sha256"]);
+    }
+    fs::write(target.join("later.dat"), b"later").unwrap();
+    lifecycle::uninstall(&journal, &target).unwrap();
+    for item in files {
+        let path = target.join(item["path"].as_str().unwrap());
+        assert_eq!(lifecycle::hash(&path).unwrap(), item["original_sha256"]);
+    }
+    assert_eq!(fs::read(target.join("save.dat")).unwrap(), b"original");
+    assert_eq!(fs::read(target.join("later.dat")).unwrap(), b"later");
+}

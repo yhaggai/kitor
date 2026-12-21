@@ -270,6 +270,7 @@ fn merge_build(
     apply_release(&mut patch, release);
     patch.match_files = build.match_files.clone();
     patch.supported_builds = vec![SupportedBuild {
+        match_files: Default::default(),
         store: Store::Steam,
         platform,
         build_id: Some(build_id),
