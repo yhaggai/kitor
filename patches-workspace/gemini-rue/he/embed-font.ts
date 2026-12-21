@@ -2,6 +2,9 @@ import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { remap } from "./legacy-hebrew.ts";
+import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
+
+hydrateSourceInputs(new URL("../../sq6/he/patch.json", import.meta.url));
 
 // Steam macOS build 26213509, standalone CLIB v30. Offsets are relative
 // to the archive start. Keep the original data and redirect only TTF entries.

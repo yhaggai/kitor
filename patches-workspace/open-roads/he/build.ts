@@ -3,6 +3,9 @@ import { createHash } from "node:crypto";
 import * as fk from "fontkit";
 import ot from "opentype.js";
 import translations from "./he.json" with { type: "json" };
+import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
+
+hydrateSourceInputs(new URL("../../sq6/he/patch.json", import.meta.url));
 
 const root = "preview/overlay/OpenRoads_Data/";
 const source = readFileSync(process.argv[2] + "/OpenRoads_Data/resources.assets");

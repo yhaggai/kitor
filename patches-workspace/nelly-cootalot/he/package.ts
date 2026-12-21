@@ -3,6 +3,12 @@ import { strict as assert } from "node:assert";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { Bundle, digest, originalBundle } from "./compact";
+import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
+
+hydrateSourceInputs(
+  new URL("./patch.json", import.meta.url),
+  new URL("../../day-of-the-tentacle-remastered/he/patch.json", import.meta.url)
+);
 
 const version = "0.1.0-beta.1";
 const originals = new Map([

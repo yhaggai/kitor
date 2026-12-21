@@ -3,68 +3,82 @@ import { createHash } from "node:crypto";
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { hydrate, safeName } from "./hydrate_patch_inputs";
+import { type BuildInputs, hydrate, safeName } from "./hydrate_patch_inputs";
 
-describe("build input hydration", () => {
+function sha(bytes: Buffer) {
+  return createHash("sha256").update(bytes).digest("hex");
+}
+const bytes = Buffer.from("known payload");
+const first = Buffer.from("prefix-known ");
+const second = Buffer.from("payload-suffix");
+const asset = {
+  destination: "patches-workspace/game/he/payload/source.bin",
+  size: bytes.length,
+  sha256: sha(bytes),
+  executable: false,
+  segments: [
+    { bundle: sha(first), offset: 7, size: 6 },
+    { bundle: sha(second), offset: 0, size: 7 },
+  ],
+};
+const specification: BuildInputs = {
+  schema_version: 2,
+  assets: [asset],
+  bundles: Object.fromEntries(
+    [first, second].map((data) => [
+      sha(data),
+      { key: `patch-build-inputs/v2/${sha(data)}.bin`, size: data.length },
+    ])
+  ),
+};
+
+describe("R2 build input hydration", () => {
   test("rejects traversal and Windows reserved paths", () => {
-    for (const name of ["../file", "folder//file", "CON.txt", "file:", "file."]) {
+    for (const name of ["../file", "folder//file", "CON.txt", "file:", "file."])
       expect(() => safeName(name)).toThrow();
-    }
   });
-
-  test("verifies downloaded content before installing and accepts an existing verified input", () => {
-    const root = mkdtempSync(join(tmpdir(), "kitor-hydrate-test-"));
-    const bytes = Buffer.from("known payload");
-    const entry = {
-      asset: "source.bin",
-      destination: "assets/source.bin",
-      size: bytes.length,
-      sha256: createHash("sha256").update(bytes).digest("hex"),
-    };
+  test("verifies bundles and reconstructed assets, then reuses verified files", () => {
+    const root = mkdtempSync(join(tmpdir(), "kitor-r2-test-"));
     try {
-      const spec = { schema_version: 1, release_tag: "inputs", assets: [entry] };
       expect(() =>
-        hydrate(root, spec, "yhaggai/kitor", (_, __, asset, dir) => {
-          writeFileSync(join(dir, asset), "wrong payload");
-        })
+        hydrate(root, specification, "", (_, destination) =>
+          writeFileSync(destination, "wrong payload")
+        )
       ).toThrow();
-      expect(() => readFileSync(join(root, entry.destination))).toThrow();
-      hydrate(root, spec, "yhaggai/kitor", (_, __, asset, dir) => {
-        writeFileSync(join(dir, asset), bytes);
+      expect(() => readFileSync(join(root, asset.destination))).toThrow();
+      hydrate(root, specification, "", (key, destination) =>
+        writeFileSync(destination, key.includes(sha(first)) ? first : second)
+      );
+      expect(readFileSync(join(root, asset.destination))).toEqual(bytes);
+      hydrate(root, specification, "", () => {
+        throw new Error("Unexpected download");
       });
-      expect(readFileSync(join(root, entry.destination))).toEqual(bytes);
-      hydrate(root, spec, "yhaggai/kitor", () => {
-        throw new Error("should not download");
-      });
+      writeFileSync(join(root, asset.destination), "revised local output");
+      hydrate(
+        root,
+        specification,
+        "",
+        () => {
+          throw new Error("Source generators should preserve their local output");
+        },
+        false
+      );
+      expect(readFileSync(join(root, asset.destination), "utf8")).toBe("revised local output");
+      expect(() => hydrate(root, specification)).toThrow("Invalid SHA256 or size");
     } finally {
       rmSync(root, { recursive: true, force: true });
     }
   });
-
-  test("refuses symlink destinations", () => {
-    const root = mkdtempSync(join(tmpdir(), "kitor-hydrate-test-"));
+  test("refuses symlink destinations and invalid bundle keys", () => {
+    const root = mkdtempSync(join(tmpdir(), "kitor-r2-test-"));
     try {
-      mkdirSync(join(root, "assets"));
-      symlinkSync(root, join(root, "assets/link"));
-      expect(() =>
-        hydrate(
-          root,
-          {
-            schema_version: 1,
-            release_tag: "inputs",
-            assets: [
-              {
-                asset: "source.bin",
-                destination: "assets/link/source.bin",
-                size: 0,
-                sha256: "",
-              },
-            ],
-          },
-          "yhaggai/kitor",
-          () => {}
-        )
-      ).toThrow("Symlink build destination refused");
+      mkdirSync(join(root, "patches-workspace"));
+      symlinkSync(root, join(root, "patches-workspace/game"), "junction");
+      expect(() => hydrate(root, specification)).toThrow("Symlink build destination refused");
+      const bad = structuredClone(specification);
+      bad.assets[0].destination = "patches-workspace/other/source.bin";
+      bad.bundles[sha(first)].key = "untrusted";
+      expect(() => hydrate(root, bad)).toThrow("Invalid bundle segment");
     } finally {
       rmSync(root, { recursive: true, force: true });
     }

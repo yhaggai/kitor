@@ -83,7 +83,7 @@ bun kitor/tools/update_owned_patch_catalog.ts
 
 The [machine-readable inventory](owned-catalog.json) records local artifact paths and SHA-256 hashes. The [validation record](validation.json) distinguishes fixture results from native gameplay checks.
 
-Journey Down and Portal 2 have payloads exceeding GitHub single-file limits. Those assets are excluded from Git and hydrated from private, SHA256-pinned build-input release assets. CI builds both dual-platform packages and Windows candidates.
+Generated patch assets are excluded from Git and hydrated automatically from SHA-256-pinned Cloudflare R2 bundles by the package builder. Run `bun kitor/tools/hydrate_patch_inputs.ts` before working with standalone game builders or tests. See [patch build inputs](../kitor/tools/PATCH_PACKAGES.md) for publishing new immutable inputs. CI builds both dual-platform packages and Windows candidates.
 
 Release automation requires explicit release_ready=true in provenance.json and validated dual-platform manifests. All imported entries remain false. Raw upstream installers and ownership metadata are excluded from release ZIPs.
 
