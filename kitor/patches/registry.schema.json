@@ -71,7 +71,10 @@
             }
           },
           "translation_beta": {
-            "type": ["boolean", "null"]
+            "type": [
+              "boolean",
+              "null"
+            ]
           },
           "cover_url": {
             "anyOf": [
@@ -90,7 +93,11 @@
                 "type": "object",
                 "propertyNames": {
                   "type": "string",
-                  "enum": ["windows", "osx", "linux"]
+                  "enum": [
+                    "windows",
+                    "osx",
+                    "linux"
+                  ]
                 },
                 "additionalProperties": {
                   "type": "boolean"
@@ -126,7 +133,10 @@
                     "type": "array",
                     "items": {
                       "type": "string",
-                      "enum": ["windows", "osx"]
+                      "enum": [
+                        "windows",
+                        "osx"
+                      ]
                     }
                   },
                   "title": {
@@ -159,7 +169,11 @@
                               "format": "uri"
                             }
                           },
-                          "required": ["id", "name", "path"],
+                          "required": [
+                            "id",
+                            "name",
+                            "path"
+                          ],
                           "additionalProperties": false
                         }
                       },
@@ -169,7 +183,9 @@
                     ]
                   }
                 },
-                "required": ["id"],
+                "required": [
+                  "id"
+                ],
                 "additionalProperties": false
               },
               {
@@ -217,7 +233,10 @@
                 ]
               }
             },
-            "required": ["unique_files", "file_patterns"],
+            "required": [
+              "unique_files",
+              "file_patterns"
+            ],
             "additionalProperties": false
           },
           "patches": {
@@ -235,11 +254,18 @@
                     "properties": {
                       "store": {
                         "type": "string",
-                        "enum": ["steam", "gog"]
+                        "enum": [
+                          "steam",
+                          "gog"
+                        ]
                       },
                       "platform": {
                         "type": "string",
-                        "enum": ["windows", "osx", "linux"]
+                        "enum": [
+                          "windows",
+                          "osx",
+                          "linux"
+                        ]
                       },
                       "depot_id": {
                         "type": "string",
@@ -293,11 +319,18 @@
                       },
                       "store": {
                         "type": "string",
-                        "enum": ["steam", "gog"]
+                        "enum": [
+                          "steam",
+                          "gog"
+                        ]
                       },
                       "platform": {
                         "type": "string",
-                        "enum": ["windows", "osx", "linux"]
+                        "enum": [
+                          "windows",
+                          "osx",
+                          "linux"
+                        ]
                       },
                       "build_id": {
                         "anyOf": [
@@ -372,7 +405,11 @@
                         ]
                       }
                     },
-                    "required": ["store", "platform", "evidence"],
+                    "required": [
+                      "store",
+                      "platform",
+                      "evidence"
+                    ],
                     "additionalProperties": false
                   }
                 },
@@ -405,7 +442,10 @@
                 },
                 "language": {
                   "type": "string",
-                  "enum": ["he", "he-x-nikud"]
+                  "enum": [
+                    "he",
+                    "he-x-nikud"
+                  ]
                 },
                 "version": {
                   "type": "string",
@@ -421,7 +461,11 @@
                 },
                 "source_type": {
                   "type": "string",
-                  "enum": ["github", "bundled", "local-preview"]
+                  "enum": [
+                    "github",
+                    "bundled",
+                    "local-preview"
+                  ]
                 },
                 "checksum": {
                   "anyOf": [
@@ -466,7 +510,11 @@
                       "type": "object",
                       "propertyNames": {
                         "type": "string",
-                        "enum": ["windows", "osx", "linux"]
+                        "enum": [
+                          "windows",
+                          "osx",
+                          "linux"
+                        ]
                       },
                       "additionalProperties": {
                         "anyOf": [
@@ -508,7 +556,10 @@
                 "properties": {
                   "mode": {
                     "type": "string",
-                    "enum": ["patterns", "layouts"]
+                    "enum": [
+                      "patterns",
+                      "layouts"
+                    ]
                   },
                   "priority": {
                     "type": "integer",
@@ -539,7 +590,10 @@
                         },
                         "path_style": {
                           "type": "string",
-                          "enum": ["canonical", "preserve"]
+                          "enum": [
+                            "canonical",
+                            "preserve"
+                          ]
                         },
                         "ancestor": {
                           "type": "integer",
@@ -570,7 +624,10 @@
                         },
                         "edition": {
                           "type": "string",
-                          "enum": ["classic", "remastered"]
+                          "enum": [
+                            "classic",
+                            "remastered"
+                          ]
                         },
                         "required_files": {
                           "minItems": 1,
@@ -611,10 +668,17 @@
                                   },
                                   "normalization": {
                                     "type": "string",
-                                    "enum": ["exact", "trim_crlf"]
+                                    "enum": [
+                                      "exact",
+                                      "trim_crlf"
+                                    ]
                                   }
                                 },
-                                "required": ["kind", "path", "equals"],
+                                "required": [
+                                  "kind",
+                                  "path",
+                                  "equals"
+                                ],
                                 "additionalProperties": false
                               },
                               {
@@ -645,7 +709,11 @@
                                     "maximum": 9007199254740991
                                   }
                                 },
-                                "required": ["kind", "path", "bytes"],
+                                "required": [
+                                  "kind",
+                                  "path",
+                                  "bytes"
+                                ],
                                 "additionalProperties": false
                               },
                               {
@@ -662,7 +730,10 @@
                                   },
                                   "algorithm": {
                                     "type": "string",
-                                    "enum": ["sha256", "md5"]
+                                    "enum": [
+                                      "sha256",
+                                      "md5"
+                                    ]
                                   },
                                   "bytes": {
                                     "type": "integer",
@@ -683,7 +754,12 @@
                                     }
                                   }
                                 },
-                                "required": ["kind", "path", "algorithm", "values"],
+                                "required": [
+                                  "kind",
+                                  "path",
+                                  "algorithm",
+                                  "values"
+                                ],
                                 "additionalProperties": false
                               },
                               {
@@ -704,14 +780,21 @@
                                     "maximum": 9007199254740991
                                   }
                                 },
-                                "required": ["kind", "path", "min"],
+                                "required": [
+                                  "kind",
+                                  "path",
+                                  "min"
+                                ],
                                 "additionalProperties": false
                               }
                             ]
                           }
                         }
                       },
-                      "required": ["root", "required_files"],
+                      "required": [
+                        "root",
+                        "required_files"
+                      ],
                       "additionalProperties": false
                     }
                   },
@@ -729,7 +812,9 @@
                 "anyOf": [
                   {
                     "type": "string",
-                    "enum": ["tentacle"]
+                    "enum": [
+                      "tentacle"
+                    ]
                   },
                   {
                     "type": "null"
@@ -749,7 +834,10 @@
               },
               "target": {
                 "type": "string",
-                "enum": ["game_directory", "drifter_user_data"]
+                "enum": [
+                  "game_directory",
+                  "drifter_user_data"
+                ]
               },
               "launch": {
                 "anyOf": [
@@ -766,7 +854,11 @@
                             "type": "object",
                             "propertyNames": {
                               "type": "string",
-                              "enum": ["windows", "osx", "linux"]
+                              "enum": [
+                                "windows",
+                                "osx",
+                                "linux"
+                              ]
                             },
                             "additionalProperties": {
                               "type": "object",
@@ -778,11 +870,17 @@
                                 },
                                 "method": {
                                   "type": "string",
-                                  "enum": ["executable", "app_bundle"]
+                                  "enum": [
+                                    "executable",
+                                    "app_bundle"
+                                  ]
                                 },
                                 "root": {
                                   "type": "string",
-                                  "enum": ["game_directory", "app_bundle"]
+                                  "enum": [
+                                    "game_directory",
+                                    "app_bundle"
+                                  ]
                                 },
                                 "bundle_name": {
                                   "type": "string",
@@ -791,7 +889,11 @@
                                 },
                                 "working_directory": {
                                   "type": "string",
-                                  "enum": ["root", "bundle_parent", "bundle_resources"]
+                                  "enum": [
+                                    "root",
+                                    "bundle_parent",
+                                    "bundle_resources"
+                                  ]
                                 },
                                 "executable_files": {
                                   "type": "array",
@@ -830,13 +932,18 @@
                                         }
                                       }
                                     },
-                                    "required": ["path", "prefix"],
+                                    "required": [
+                                      "path",
+                                      "prefix"
+                                    ],
                                     "additionalProperties": false
                                   }
                                 },
                                 "preparation": {
                                   "type": "string",
-                                  "enum": ["grim_hebrew_preferences"]
+                                  "enum": [
+                                    "grim_hebrew_preferences"
+                                  ]
                                 },
                                 "args": {
                                   "type": "array",
@@ -863,7 +970,9 @@
                                   }
                                 }
                               },
-                              "required": ["program"],
+                              "required": [
+                                "program"
+                              ],
                               "additionalProperties": false
                             }
                           },
@@ -910,7 +1019,10 @@
                             "anyOf": [
                               {
                                 "type": "string",
-                                "enum": ["kyrandia_signature", "tentacle_classic"]
+                                "enum": [
+                                  "kyrandia_signature",
+                                  "tentacle_classic"
+                                ]
                               },
                               {
                                 "type": "null"
@@ -937,7 +1049,11 @@
                                 "type": "object",
                                 "propertyNames": {
                                   "type": "string",
-                                  "enum": ["windows", "osx", "linux"]
+                                  "enum": [
+                                    "windows",
+                                    "osx",
+                                    "linux"
+                                  ]
                                 },
                                 "additionalProperties": {
                                   "type": "object",
@@ -949,11 +1065,17 @@
                                     },
                                     "method": {
                                       "type": "string",
-                                      "enum": ["executable", "app_bundle"]
+                                      "enum": [
+                                        "executable",
+                                        "app_bundle"
+                                      ]
                                     },
                                     "root": {
                                       "type": "string",
-                                      "enum": ["game_directory", "app_bundle"]
+                                      "enum": [
+                                        "game_directory",
+                                        "app_bundle"
+                                      ]
                                     },
                                     "bundle_name": {
                                       "type": "string",
@@ -962,7 +1084,11 @@
                                     },
                                     "working_directory": {
                                       "type": "string",
-                                      "enum": ["root", "bundle_parent", "bundle_resources"]
+                                      "enum": [
+                                        "root",
+                                        "bundle_parent",
+                                        "bundle_resources"
+                                      ]
                                     },
                                     "executable_files": {
                                       "type": "array",
@@ -1001,13 +1127,18 @@
                                             }
                                           }
                                         },
-                                        "required": ["path", "prefix"],
+                                        "required": [
+                                          "path",
+                                          "prefix"
+                                        ],
                                         "additionalProperties": false
                                       }
                                     },
                                     "preparation": {
                                       "type": "string",
-                                      "enum": ["grim_hebrew_preferences"]
+                                      "enum": [
+                                        "grim_hebrew_preferences"
+                                      ]
                                     },
                                     "args": {
                                       "type": "array",
@@ -1034,7 +1165,9 @@
                                       }
                                     }
                                   },
-                                  "required": ["program"],
+                                  "required": [
+                                    "program"
+                                  ],
                                   "additionalProperties": false
                                 }
                               },
@@ -1081,7 +1214,10 @@
                                 "anyOf": [
                                   {
                                     "type": "string",
-                                    "enum": ["kyrandia_signature", "tentacle_classic"]
+                                    "enum": [
+                                      "kyrandia_signature",
+                                      "tentacle_classic"
+                                    ]
                                   },
                                   {
                                     "type": "null"
@@ -1111,7 +1247,11 @@
                             "type": "object",
                             "propertyNames": {
                               "type": "string",
-                              "enum": ["windows", "osx", "linux"]
+                              "enum": [
+                                "windows",
+                                "osx",
+                                "linux"
+                              ]
                             },
                             "additionalProperties": {
                               "type": "object",
@@ -1123,11 +1263,17 @@
                                 },
                                 "method": {
                                   "type": "string",
-                                  "enum": ["executable", "app_bundle"]
+                                  "enum": [
+                                    "executable",
+                                    "app_bundle"
+                                  ]
                                 },
                                 "root": {
                                   "type": "string",
-                                  "enum": ["game_directory", "app_bundle"]
+                                  "enum": [
+                                    "game_directory",
+                                    "app_bundle"
+                                  ]
                                 },
                                 "bundle_name": {
                                   "type": "string",
@@ -1136,7 +1282,11 @@
                                 },
                                 "working_directory": {
                                   "type": "string",
-                                  "enum": ["root", "bundle_parent", "bundle_resources"]
+                                  "enum": [
+                                    "root",
+                                    "bundle_parent",
+                                    "bundle_resources"
+                                  ]
                                 },
                                 "executable_files": {
                                   "type": "array",
@@ -1175,13 +1325,18 @@
                                         }
                                       }
                                     },
-                                    "required": ["path", "prefix"],
+                                    "required": [
+                                      "path",
+                                      "prefix"
+                                    ],
                                     "additionalProperties": false
                                   }
                                 },
                                 "preparation": {
                                   "type": "string",
-                                  "enum": ["grim_hebrew_preferences"]
+                                  "enum": [
+                                    "grim_hebrew_preferences"
+                                  ]
                                 },
                                 "args": {
                                   "type": "array",
@@ -1208,7 +1363,9 @@
                                   }
                                 }
                               },
-                              "required": ["program"],
+                              "required": [
+                                "program"
+                              ],
                               "additionalProperties": false
                             }
                           },
@@ -1255,7 +1412,10 @@
                             "anyOf": [
                               {
                                 "type": "string",
-                                "enum": ["kyrandia_signature", "tentacle_classic"]
+                                "enum": [
+                                  "kyrandia_signature",
+                                  "tentacle_classic"
+                                ]
                               },
                               {
                                 "type": "null"
@@ -1271,7 +1431,10 @@
                         "additionalProperties": false
                       }
                     },
-                    "required": ["original", "patched"],
+                    "required": [
+                      "original",
+                      "patched"
+                    ],
                     "additionalProperties": false
                   },
                   {
@@ -1360,7 +1523,12 @@
             ]
           }
         },
-        "required": ["scummvm_id", "title", "detection_patterns", "patches"],
+        "required": [
+          "scummvm_id",
+          "title",
+          "detection_patterns",
+          "patches"
+        ],
         "additionalProperties": false
       }
     },
@@ -1389,7 +1557,10 @@
           },
           "platform": {
             "type": "string",
-            "enum": ["windows", "desktop"]
+            "enum": [
+              "windows",
+              "desktop"
+            ]
           },
           "title": {
             "type": "string",
@@ -1397,7 +1568,10 @@
           },
           "importer": {
             "type": "string",
-            "enum": ["layout", "verified_files"]
+            "enum": [
+              "layout",
+              "verified_files"
+            ]
           },
           "cache_key": {
             "type": "string",
@@ -1447,12 +1621,20 @@
                         "pattern": "^[a-fA-F0-9]{64}$"
                       }
                     },
-                    "required": ["name", "sha256"],
+                    "required": [
+                      "name",
+                      "sha256"
+                    ],
                     "additionalProperties": false
                   }
                 }
               },
-              "required": ["id", "title", "folder", "files"],
+              "required": [
+                "id",
+                "title",
+                "folder",
+                "files"
+              ],
               "additionalProperties": false
             }
           },
@@ -1487,7 +1669,14 @@
             }
           }
         },
-        "required": ["app_id", "depot_id", "title", "importer", "cache_key", "games"],
+        "required": [
+          "app_id",
+          "depot_id",
+          "title",
+          "importer",
+          "cache_key",
+          "games"
+        ],
         "additionalProperties": false
       }
     },
@@ -1508,10 +1697,17 @@
           "minLength": 1
         }
       },
-      "required": ["version", "last_updated", "source"],
+      "required": [
+        "version",
+        "last_updated",
+        "source"
+      ],
       "additionalProperties": false
     }
   },
-  "required": ["games", "metadata"],
+  "required": [
+    "games",
+    "metadata"
+  ],
   "additionalProperties": false
 }
