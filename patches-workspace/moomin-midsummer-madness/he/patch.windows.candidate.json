@@ -60,11 +60,11 @@
           "path": "Summer/Adventure_UE5_Data/Managed/Assembly-CSharp.dll",
           "operation": "modify",
           "original_sha256": "fdf466abd36765c9e7f2b201a9e3228bebd701cf5b40baebd77818f5b449ab31",
-          "installed_sha256": "ad4943bbf15c4a43672e56f1e6213f3f7c7a1ba26f1a04ad5d27ff8c546d6207",
+          "installed_sha256": "37ffa779ec439265986596302ad4c274f6dcd16998d61dd583eca3a077b5ab23",
           "source": {
             "kind": "bsdiff",
-            "path": "deltas/04-Assembly-CSharp.dll.bsdiff",
-            "sha256": "0ab79ae306b0da9c077d09f2e231ebeb71e59aea54ce523267b224a5191f071c",
+            "path": "deltas/windows/Assembly-CSharp.dll.bsdiff",
+            "sha256": "dd953df8096bce9e278d63751b5c2b146e2efa2dd3e97c04587275f9976cc808",
             "input": "Summer/Adventure_UE5_Data/Managed/Assembly-CSharp.dll"
           }
         }

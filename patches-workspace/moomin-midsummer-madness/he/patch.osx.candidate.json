@@ -60,11 +60,11 @@
           "path": "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
           "operation": "modify",
           "original_sha256": "e63e5d3d538b023930e603b08378004eb9a0ae2025a56a4304ed7f6a012924ee",
-          "installed_sha256": "1f7f75ecc4c0251d17d4435cc60cd4bf55014a561da34130bb95b96738b1df09",
+          "installed_sha256": "0f0a8fd8ee88fb0d7152bfd98470860b09f4bae519e641c556057c9414872cc1",
           "source": {
             "kind": "bsdiff",
             "path": "deltas/osx/Assembly-CSharp.dll.bsdiff",
-            "sha256": "78bdb68bba40aa31c3530e80001e499b12e0275c59e5fbc65f2a503c34793212",
+            "sha256": "589538867764b1454560c766e46747ddf5bdc7fa66410bf7c044d5bb7cdfc031",
             "input": "Contents/Resources/Data/Managed/Assembly-CSharp.dll"
           }
         }

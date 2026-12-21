@@ -17,9 +17,22 @@ Addressables catalog and save validator. Mac font objects retain native
 script references. File fingerprints are in compatibility.osx.json and
 compatibility.json. Recorded CRCs are little-endian bytes in catalog.bin.
 
+### Hebrew text animation
+
+The catalog stores each line in visual order. The speech bubble and journal
+title animations reveal glyphs from the right edge of each line, keeping
+the original wrapping and timing. Skipping restores full visibility.
+Other languages keep the original TextMeshPro visibility setting.
+
+The builder compiles the reveal helper against each depot’s Unity assemblies
+and merges it into the save-repaired Assembly-CSharp.dll. It checks all six
+animation call sites before writing the delta. The Windows save repair stays
+pinned as a separate build input so repeated builds never patch the RTL
+output twice.
+
 ### Rebuild locally
 
-Use Node 26.15.1 on macOS with /usr/bin/bspatch and Homebrew liblz4 1.11.1
+Use the .NET 9 SDK and Node 26.15.1 on macOS with /usr/bin/bspatch and Homebrew liblz4 1.11.1
 (set LZ4_LIB for another location). Use pristine Steam installations. The
 Windows root contains Summer/Adventure_UE5.exe. The Mac path ends in
 Summer_mac.app. The existing Windows deltas 01, 02 and 04 supply the verified
@@ -29,6 +42,7 @@ font objects and Windows save validator. From this directory run
 cd native
 npm ci
 npm run typecheck
+dotnet run --project rtl/tests
 npm run build -- "$WINDOWS_DEPOT" "$MOOMIN_APP"
 ```
 
