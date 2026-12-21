@@ -7,6 +7,9 @@
   "moomin-midsummer-madness": {
     "windows": {
       "default": "patches-workspace/moomin-midsummer-madness/he/patch.windows.candidate.json"
+    },
+    "osx": {
+      "default": "patches-workspace/moomin-midsummer-madness/he/patch.osx.candidate.json"
     }
   },
   "sq4": {

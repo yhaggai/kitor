@@ -1,0 +1,54 @@
+{
+  "game": "moomin-midsummer-madness",
+  "store": "steam",
+  "app_id": 4463520,
+  "build_id": "26887812",
+  "released_on": "2026-11-24",
+  "release_date_source": "https://steamdb.info/patchnotes/26887812/",
+  "verified_on": "2026-12-20",
+  "download_version": "0.1.5-download1",
+  "download_release_revision": 10,
+  "platform": "osx",
+  "depot_id": 4463522,
+  "depot_manifest_id": "1085223756521198691",
+  "files": [
+    {
+      "path": "Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle",
+      "original_sha256": "3b99d435e67895b184f03149915013c59c2d4ccb5e15cf289062f15779f0f47a",
+      "installed_sha256": "bde3356b88c38a7b0f7b3092a96e4fb72095fe24a8b63173386baa51efa9f495"
+    },
+    {
+      "path": "Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/fonts_assets_all_3ae674a3ed20eb5206180bd7ed665ae4.bundle",
+      "original_sha256": "e8b98f1f5fb432a944a1fe15e62380608526c9983e0cb8948c66bef93fb33b1d",
+      "installed_sha256": "48ac5d961ba4a8ea215b70f9483e725e72f46a4b36f4cb3cf509e8e8ebf47903"
+    },
+    {
+      "path": "Contents/Resources/Data/sharedassets0.assets",
+      "original_sha256": "bebe111a458229af1817a58be1ce281660fac688e0b8182c63ceeb4e7ce35aef",
+      "installed_sha256": "7e852fdf60f708e60ceedd014e6ecfba561d720132655a52647202c9f92d2e32"
+    },
+    {
+      "path": "Contents/Resources/Data/StreamingAssets/aa/catalog.bin",
+      "original_sha256": "9f4181eecbf18b7f47f9d6aeb425935d59f79ef9d05c1cea90cb19428aebfdb2",
+      "installed_sha256": "c0b3634c020ef33d7ba9fad13ab94b69e4a9b88776281731a46ba1215f14f4d9"
+    },
+    {
+      "path": "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+      "original_sha256": "e63e5d3d538b023930e603b08378004eb9a0ae2025a56a4304ed7f6a012924ee",
+      "installed_sha256": "1f7f75ecc4c0251d17d4435cc60cd4bf55014a561da34130bb95b96738b1df09"
+    }
+  ],
+  "patch_version": "0.1.5",
+  "release_revision": 9,
+  "catalog_sha256": "0a0b76cbc413a10b7cb413f3fe8746331f69bbc67a9b058041df8ef1144eab95",
+  "catalog_crcs": [
+    {
+      "original": "e10e6c50",
+      "installed": "6fdc7d75"
+    },
+    {
+      "original": "494a2b08",
+      "installed": "820ab6ed"
+    }
+  ]
+}

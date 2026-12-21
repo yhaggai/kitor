@@ -2,9 +2,9 @@
   "schema_version": 1,
   "scummvm_id": "moomin-midsummer-madness",
   "language": "he",
-  "version": "0.1.4",
-  "release_revision": 7,
-  "filename": "moomin-midsummer-madness-he-0.1.4-windows.zip",
+  "version": "0.1.5",
+  "release_revision": 9,
+  "filename": "moomin-midsummer-madness-he-0.1.5-windows.zip",
   "platforms": {
     "windows": {
       "files": [
@@ -12,11 +12,11 @@
           "path": "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle",
           "operation": "modify",
           "original_sha256": "832123f7f3da7a7aab962abeb435f0e007613e8a9b135a56e834133a96a5f728",
-          "installed_sha256": "241ee99c0ac5de59567cde9caffdb55062a5187eb38cda3ff2fe7ae534b350bf",
+          "installed_sha256": "8f54fe00e7d7e802db489d2dfd2f65b239708d60dd971031ec1c1f951144dd40",
           "source": {
             "kind": "bsdiff",
-            "path": "deltas/00-database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle.bsdiff",
-            "sha256": "f8d757580cae03a82c08dbff017f11fe4d8661609e2aaab3fdc2040233388eed",
+            "path": "deltas/windows/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle.bsdiff",
+            "sha256": "673e69267c9d03217b0e63268c1585a27a45bb67c08d8b0fe75c355ce9e84f49",
             "input": "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle"
           }
         },
@@ -48,11 +48,11 @@
           "path": "Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin",
           "operation": "modify",
           "original_sha256": "36df88e1556c7df2c4f7739551c4a35ca858cfc954429780067e161543702f5e",
-          "installed_sha256": "0b2c2d894d333ca9aca281dfbf3857147c7ab0e83a7fe8f0f5c2e50358b8714c",
+          "installed_sha256": "e744c1ab21ed1445282b0a9740ef3d8142170bd4b2c9da458ba5c8ca990a2c04",
           "source": {
             "kind": "bsdiff",
-            "path": "deltas/03-catalog.bin.bsdiff",
-            "sha256": "42dbfaefe57d060b55ad9541716bcdafba4b93b4c9dfa1b36d92e393c7044b73",
+            "path": "deltas/windows/catalog.bin.bsdiff",
+            "sha256": "a01c90ba92bb31d8c529338045e9d48d3864501f98a348a25df8276e1d72ddcb",
             "input": "Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin"
           }
         },

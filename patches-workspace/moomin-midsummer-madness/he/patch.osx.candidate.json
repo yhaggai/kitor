@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "scummvm_id": "moomin-midsummer-madness",
+  "language": "he",
+  "version": "0.1.5",
+  "release_revision": 9,
+  "filename": "moomin-midsummer-madness-he-0.1.5-osx.zip",
+  "platforms": {
+    "osx": {
+      "files": [
+        {
+          "path": "Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle",
+          "operation": "modify",
+          "original_sha256": "3b99d435e67895b184f03149915013c59c2d4ccb5e15cf289062f15779f0f47a",
+          "installed_sha256": "bde3356b88c38a7b0f7b3092a96e4fb72095fe24a8b63173386baa51efa9f495",
+          "source": {
+            "kind": "bsdiff",
+            "path": "deltas/osx/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle.bsdiff",
+            "sha256": "698d049579b4d9cc9204516d221ed059fad3f0346ebda160e09ed614c427bb42",
+            "input": "Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/fonts_assets_all_3ae674a3ed20eb5206180bd7ed665ae4.bundle",
+          "operation": "modify",
+          "original_sha256": "e8b98f1f5fb432a944a1fe15e62380608526c9983e0cb8948c66bef93fb33b1d",
+          "installed_sha256": "48ac5d961ba4a8ea215b70f9483e725e72f46a4b36f4cb3cf509e8e8ebf47903",
+          "source": {
+            "kind": "bsdiff",
+            "path": "deltas/osx/fonts_assets_all_3ae674a3ed20eb5206180bd7ed665ae4.bundle.bsdiff",
+            "sha256": "08d7c50cc9c52b0c5b6a4462e144f3205abc61a8e95a0014cf8c6ff45fc26a73",
+            "input": "Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/fonts_assets_all_3ae674a3ed20eb5206180bd7ed665ae4.bundle"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/sharedassets0.assets",
+          "operation": "modify",
+          "original_sha256": "bebe111a458229af1817a58be1ce281660fac688e0b8182c63ceeb4e7ce35aef",
+          "installed_sha256": "7e852fdf60f708e60ceedd014e6ecfba561d720132655a52647202c9f92d2e32",
+          "source": {
+            "kind": "bsdiff",
+            "path": "deltas/osx/sharedassets0.assets.bsdiff",
+            "sha256": "667051c8fa6e0e1b33ded35d32ea82316ef6d7456ec2c1305ee6a16d37ce30c0",
+            "input": "Contents/Resources/Data/sharedassets0.assets"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/StreamingAssets/aa/catalog.bin",
+          "operation": "modify",
+          "original_sha256": "9f4181eecbf18b7f47f9d6aeb425935d59f79ef9d05c1cea90cb19428aebfdb2",
+          "installed_sha256": "c0b3634c020ef33d7ba9fad13ab94b69e4a9b88776281731a46ba1215f14f4d9",
+          "source": {
+            "kind": "bsdiff",
+            "path": "deltas/osx/catalog.bin.bsdiff",
+            "sha256": "6e113f8c9aa7b74b8e783091a42373ffc486b4428e1c0373ce8d6f8aa1657a68",
+            "input": "Contents/Resources/Data/StreamingAssets/aa/catalog.bin"
+          }
+        },
+        {
+          "path": "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+          "operation": "modify",
+          "original_sha256": "e63e5d3d538b023930e603b08378004eb9a0ae2025a56a4304ed7f6a012924ee",
+          "installed_sha256": "1f7f75ecc4c0251d17d4435cc60cd4bf55014a561da34130bb95b96738b1df09",
+          "source": {
+            "kind": "bsdiff",
+            "path": "deltas/osx/Assembly-CSharp.dll.bsdiff",
+            "sha256": "78bdb68bba40aa31c3530e80001e499b12e0275c59e5fbc65f2a503c34793212",
+            "input": "Contents/Resources/Data/Managed/Assembly-CSharp.dll"
+          }
+        }
+      ]
+    }
+  }
+}

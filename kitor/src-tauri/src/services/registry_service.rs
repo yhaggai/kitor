@@ -139,6 +139,14 @@ pub struct PatchDefinition {
     pub post_install_script: Option<PostInstallScript>,
 }
 
+impl PatchDefinition {
+    pub fn fingerprints(&self) -> &BTreeMap<String, String> {
+        self.supported_builds.iter()
+            .find(|build| build.platform == Platform::current() && !build.match_files.is_empty())
+            .map_or(&self.match_files, |build| &build.match_files)
+    }
+}
+
 impl GameDefinition {
     pub fn supports_current_platform(&self) -> bool {
         self.platforms.as_ref().is_none_or(|platforms| match Platform::current() {
@@ -150,7 +158,7 @@ impl GameDefinition {
 
     pub fn uses_file_matching(&self, language: &str) -> bool {
         self.patches.iter().any(|patch| {
-            patch.language == language && !patch.match_files.is_empty()
+            patch.language == language && !patch.fingerprints().is_empty()
         })
     }
 
@@ -163,7 +171,7 @@ impl GameDefinition {
         let mut hashes = BTreeMap::new();
         let mut best = BTreeMap::<&str, usize>::new();
         for (index, patch) in self.patches.iter().enumerate() {
-            if patch.match_files.is_empty() || !patch.match_files.iter().all(|(path, expected)| {
+            if patch.fingerprints().is_empty() || !patch.fingerprints().iter().all(|(path, expected)| {
                 hashes.entry(path.as_str()).or_insert_with(|| fingerprint(path))
                     .as_ref().is_some_and(|actual| actual.eq_ignore_ascii_case(expected))
             }) {
@@ -190,7 +198,7 @@ impl GameDefinition {
         journals: impl IntoIterator<Item = impl AsRef<Path>>,
     ) -> Vec<&PatchDefinition> {
         use super::patch_lifecycle;
-        if self.patches.iter().all(|patch| patch.match_files.is_empty()) {
+        if self.patches.iter().all(|patch| patch.fingerprints().is_empty()) {
             return self.patches.iter().collect();
         }
         let originals: Vec<_> = journals.into_iter().filter_map(|dir| {
@@ -226,6 +234,9 @@ impl GameDefinition {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct SupportedBuild {
+    /// Override the package fingerprints when a native build uses a different layout.
+    #[serde(default, skip_serializing_if = "BTreeMap::is_empty")]
+    pub match_files: BTreeMap<String, String>,
     pub store: Store,
     pub platform: Platform,
     #[serde(skip_serializing_if = "Option::is_none")]
