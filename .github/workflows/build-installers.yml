@@ -45,7 +45,7 @@ jobs:
           persist-credentials: false
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
         with:
-          bun-version: '1.3.2'
+          bun-version: "1.3.2"
       - name: Hydrate verified Cloudflare R2 patch inputs
         run: bun kitor/tools/hydrate_patch_inputs.ts
       - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
@@ -60,7 +60,7 @@ jobs:
         run: |
           bun test kitor/tests/appUpdates.test.ts
           bun test kitor/tools/app_release.test.ts
-          bun test kitor/tools/app_release_matrix.test.ts
+          bun test kitor/tools/app_release_matrix.test.ts kitor/tools/release_checks.test.ts kitor/tools/workflow_scripts.test.ts
           bun kitor/tools/app_release.ts validate
       - name: Test installation coordination
         working-directory: kitor/src-tauri
@@ -68,9 +68,7 @@ jobs:
       - name: Smoke test bundled GOG extractor on Windows
         if: runner.os == 'Windows'
         shell: pwsh
-        run: |
-          & ./kitor/src-tauri/vendor/innoextract/innoextract-x86_64-pc-windows-msvc.exe --version
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+        run: ./kitor/src-tauri/vendor/innoextract/innoextract-x86_64-pc-windows-msvc.exe --version
       - name: Build installer
         working-directory: kitor
         env:
@@ -78,9 +76,7 @@ jobs:
         run: bun run tauri build --bundles "$INSTALLER_BUNDLE" -- --locked
       - name: Verify the macOS bundle contains a working GOG extractor
         if: runner.os == 'macOS'
-        run: |
-          tool=kitor/src-tauri/target/release/bundle/macos/Kitor.app/Contents/MacOS/innoextract
-          env PATH=/usr/bin:/bin "$tool" --version
+        run: env PATH=/usr/bin:/bin kitor/src-tauri/target/release/bundle/macos/Kitor.app/Contents/MacOS/innoextract --version
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: github.event_name == 'workflow_dispatch' && inputs.upload_artifacts
         with:
