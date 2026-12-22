@@ -145,7 +145,7 @@ pub fn platform() -> &'static str {
     } else if cfg!(target_os = "macos") {
         "osx"
     } else {
-        "linux"
+        "unsupported"
     }
 }
 pub fn hash(path: &Path) -> Result<String> {

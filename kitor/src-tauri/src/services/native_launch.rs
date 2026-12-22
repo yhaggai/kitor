@@ -16,7 +16,7 @@ pub fn native_command(profile: &LaunchProfile, root: &Path) -> Result<Option<Com
     if profile.commands.is_empty() {
         return Ok(None);
     }
-    let platform = Platform::current();
+    let platform = Platform::current().ok_or("Native launch is not supported on this platform")?;
     let config = profile
         .commands
         .get(&platform)

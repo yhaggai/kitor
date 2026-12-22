@@ -1,6 +1,6 @@
 use super::{
     game_discovery_service::{steam_install_root, steam_installation},
-    install_cancellation, patch_lifecycle,
+    install_cancellation,
     registry_service::{GameDefinition, PatchDefinition, Platform, Store},
 };
 use std::{path::Path, time::Duration};
@@ -9,12 +9,7 @@ const CONTINUE_INSTALLED: &str = "Steam installed build is supported:";
 
 fn steam_builds(patch: &PatchDefinition) -> impl Iterator<Item = u64> + '_ {
     patch.supported_builds.iter().filter_map(|entry| {
-        let platform = match entry.platform {
-            Platform::Windows => "windows",
-            Platform::MacOS => "osx",
-            Platform::Linux => "linux",
-        };
-        if entry.store != Store::Steam || platform != patch_lifecycle::platform() {
+        if entry.store != Store::Steam || Some(entry.platform) != Platform::current() {
             return None;
         }
         entry.build_id.as_deref()?.parse().ok()

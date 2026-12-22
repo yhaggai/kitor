@@ -15,7 +15,7 @@ function platformDetails(entry: {
 }) {
   const { platforms } = entry;
   return {
-    windowsOnly: !!platforms?.windows && !platforms.osx && !platforms.linux,
+    windowsOnly: !!platforms?.windows && !platforms.osx,
     supportsCurrentPlatform: entry.supports_current_platform,
   };
 }

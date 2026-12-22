@@ -136,13 +136,7 @@ pub async fn get_purchase_guide(
 }
 #[tauri::command]
 pub fn get_os() -> String {
-    if cfg!(target_os = "windows") {
-        "windows".to_string()
-    } else if cfg!(target_os = "macos") {
-        "osx".to_string()
-    } else {
-        "linux".to_string()
-    }
+    crate::services::patch_lifecycle::platform().to_string()
 }
 
 #[tauri::command]
