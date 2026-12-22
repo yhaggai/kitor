@@ -149,7 +149,9 @@ pub fn parse(bytes: &[u8], builds: bool) -> Result<Catalog, String> {
 }
 
 pub fn merge(registry: &mut Registry, catalog: &Catalog) {
-    let platform = Platform::current();
+    let Some(platform) = Platform::current() else {
+        return;
+    };
     for release in &catalog.patches {
         if !release.platforms.contains(&platform) {
             continue;

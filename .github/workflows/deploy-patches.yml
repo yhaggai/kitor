@@ -20,6 +20,8 @@ jobs:
     permissions:
       contents: write
     runs-on: ubuntu-latest
+    outputs:
+      superseding_branch: ${{ steps.publish.outputs.superseding_branch }}
     steps:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
         with:
@@ -31,13 +33,28 @@ jobs:
       - name: Hydrate verified Cloudflare R2 patch inputs
         run: bun kitor/tools/hydrate_patch_inputs.ts
       - name: Publish immutable packages and advance registry
+        id: publish
         env:
           GH_TOKEN: ${{ github.token }}
           PATCH_SOURCE_SHA: ${{ github.sha }}
         run: bun kitor/tools/publish_patch_releases.ts
 
+  revalidate:
+    needs: publish
+    if: needs.publish.outputs.superseding_branch != ''
+    permissions:
+      actions: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch validation and publishing on the new default branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ needs.publish.outputs.superseding_branch }}
+        run: gh workflow run publish-patch-packages.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH"
+
   refresh-dashboard:
     needs: publish
+    if: needs.publish.outputs.superseding_branch == ''
     permissions:
       contents: read
       id-token: write

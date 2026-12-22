@@ -142,18 +142,18 @@ pub struct PatchDefinition {
 impl PatchDefinition {
     pub fn fingerprints(&self) -> &BTreeMap<String, String> {
         self.supported_builds.iter()
-            .find(|build| build.platform == Platform::current() && !build.match_files.is_empty())
+            .find(|build| Some(build.platform) == Platform::current() && !build.match_files.is_empty())
             .map_or(&self.match_files, |build| &build.match_files)
     }
 }
 
 impl GameDefinition {
     pub fn supports_current_platform(&self) -> bool {
-        self.platforms.as_ref().is_none_or(|platforms| match Platform::current() {
-            Platform::Windows => platforms.windows,
-            Platform::MacOS => platforms.osx,
-            Platform::Linux => platforms.linux,
-        })
+        match Platform::current() {
+            Some(Platform::Windows) => self.platforms.as_ref().is_none_or(|platforms| platforms.windows),
+            Some(Platform::MacOS) => self.platforms.as_ref().is_none_or(|platforms| platforms.osx),
+            _ => false,
+        }
     }
 
     pub fn uses_file_matching(&self, language: &str) -> bool {

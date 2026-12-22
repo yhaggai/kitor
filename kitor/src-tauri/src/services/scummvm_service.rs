@@ -112,6 +112,9 @@ pub async fn launch_game(
     app_handle: &tauri::AppHandle,
     on_exit: impl FnOnce() + Send + 'static,
 ) -> Result<(), String> {
+    if !cfg!(any(target_os = "windows", target_os = "macos")) {
+        return Err("Unsupported platform".to_string());
+    }
     let _operation = super::patch_service::PATCH_OPERATION.try_lock()
         .map_err(|_| "A translation operation is running. Launch after it finishes.")?;
     // Recover an interrupted update before launching through Kitor.
@@ -210,9 +213,9 @@ pub async fn launch_game(
         .await?;
     }
     
-    #[cfg(not(target_os = "macos"))]
+    #[cfg(target_os = "windows")]
     {
-        // On Windows and Linux, launch the executable directly
+        // On Windows, launch the executable directly
         let mut cmd = Command::new(game_runtime_path(app_data_dir, &profile,
             PathBuf::from(&scummvm_path)));
         
@@ -428,6 +431,9 @@ pub async fn open_scummvm_app(
     app_data_dir: &PathBuf,
     app_handle: &tauri::AppHandle,
 ) -> Result<(), String> {
+    if !cfg!(any(target_os = "windows", target_os = "macos")) {
+        return Err("Unsupported platform".to_string());
+    }
     #[allow(unused_variables)]
     let scummvm_path = get_or_download_scummvm(db, app_data_dir, app_handle).await?;
     
@@ -467,9 +473,9 @@ pub async fn open_scummvm_app(
         }
     }
     
-    #[cfg(not(target_os = "macos"))]
+    #[cfg(target_os = "windows")]
     {
-        // On Windows and Linux, launch the executable directly
+        // On Windows, launch the executable directly
         if !Path::new(&scummvm_path).exists() {
             return Err("ScummVM executable not found".to_string());
         }
@@ -507,15 +513,7 @@ pub async fn open_scummvm_folder(
             .map_err(|e| format!("Failed to open folder: {}", e))?;
     }
 
-    #[cfg(target_os = "linux")]
-    {
-        Command::new("xdg-open")
-            .arg(&scummvm_dir)
-            .spawn()
-            .map_err(|e| format!("Failed to open folder: {}", e))?;
-    }
-
-    #[cfg(not(any(target_os = "windows", target_os = "linux", target_os = "macos")))]
+    #[cfg(not(any(target_os = "windows", target_os = "macos")))]
     {
         return Err("Unsupported platform".to_string());
     }
@@ -532,25 +530,20 @@ fn get_embedded_scummvm_path(app_data_dir: &PathBuf) -> Result<String, String> {
         return Ok(exe_path.to_string_lossy().to_string());
     }
 
-    #[cfg(target_os = "linux")]
-    {
-        let exe_path = scummvm_dir.join("scummvm");
-        return Ok(exe_path.to_string_lossy().to_string());
-    }
-
     #[cfg(target_os = "macos")]
     {
         let exe_path = scummvm_dir.join("ScummVM.app").join("Contents").join("MacOS").join("scummvm");
         return Ok(exe_path.to_string_lossy().to_string());
     }
 
-    #[cfg(not(any(target_os = "windows", target_os = "linux", target_os = "macos")))]
+    #[cfg(not(any(target_os = "windows", target_os = "macos")))]
     {
         Err("Unsupported platform".to_string())
     }
 }
 
 async fn get_download_url_and_name() -> Result<(String, String), String> {
+    #[cfg(any(target_os = "windows", target_os = "macos"))]
     let version = fetch_latest_scummvm_version().await?;
     
     #[cfg(target_os = "windows")]
@@ -560,16 +553,6 @@ async fn get_download_url_and_name() -> Result<(String, String), String> {
             version, version
         );
         let name = format!("scummvm-{}-win32.zip", version);
-        return Ok((url, name));
-    }
-
-    #[cfg(target_os = "linux")]
-    {
-        let url = format!(
-            "https://www.scummvm.org/frs/scummvm/{}/scummvm-{}-linux-x86_64.tar.xz",
-            version, version
-        );
-        let name = format!("scummvm-{}-linux.tar.xz", version);
         return Ok((url, name));
     }
 
@@ -583,7 +566,7 @@ async fn get_download_url_and_name() -> Result<(String, String), String> {
         return Ok((url, name));
     }
 
-    #[cfg(not(any(target_os = "windows", target_os = "linux", target_os = "macos")))]
+    #[cfg(not(any(target_os = "windows", target_os = "macos")))]
     {
         Err("Unsupported platform".to_string())
     }
@@ -634,23 +617,6 @@ fn extract_scummvm_archive(archive_path: &Path, dest_dir: &Path) -> Result<(), S
         
         // Clean up temp
         super::runtime_cleanup::remove_owned_tree(&temp_extract)?;
-        
-        Ok(())
-    }
-
-    #[cfg(target_os = "linux")]
-    {
-        // Extract tar.xz
-        use std::process::Command;
-        
-        let output = Command::new("tar")
-            .args(["xf", &archive_path.to_string_lossy(), "-C", &dest_dir.to_string_lossy(), "--strip-components=1"])
-            .output()
-            .map_err(|e| format!("Failed to extract archive: {}", e))?;
-        
-        if !output.status.success() {
-            return Err(format!("tar extraction failed: {}", String::from_utf8_lossy(&output.stderr)));
-        }
         
         Ok(())
     }
@@ -745,7 +711,7 @@ fn extract_scummvm_archive(archive_path: &Path, dest_dir: &Path) -> Result<(), S
         Ok(())
     }
 
-    #[cfg(not(any(target_os = "windows", target_os = "linux", target_os = "macos")))]
+    #[cfg(not(any(target_os = "windows", target_os = "macos")))]
     {
         let _ = (archive_path, dest_dir); // Acknowledge parameters for unused warning
         Err("Unsupported platform".to_string())

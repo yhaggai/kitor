@@ -151,27 +151,15 @@ pub(super) fn registry_paths(key: &str, value: &str, recursive: bool) -> Vec<Pat
 pub fn discover_locations() -> (Vec<PathBuf>, Vec<String>) {
     let mut steam = Vec::new();
     let mut gog = Vec::new();
+    #[cfg(target_os = "macos")]
     if let Some(home) = std::env::var_os("HOME") {
         let home = PathBuf::from(home);
-        #[cfg(target_os = "macos")]
-        {
-            steam.push(home.join("Library/Application Support/Steam"));
-            gog.extend([
-                home.join("GOG Games"),
-                home.join("Applications"),
-                PathBuf::from("/Applications"),
-            ]);
-        }
-        #[cfg(target_os = "linux")]
-        {
-            steam.extend([
-                home.join(".steam/steam"),
-                home.join(".local/share/Steam"),
-                home.join(".var/app/com.valvesoftware.Steam/.local/share/Steam"),
-                home.join("snap/steam/common/.local/share/Steam"),
-            ]);
-            gog.extend([home.join("GOG Games"), home.join("Games")]);
-        }
+        steam.push(home.join("Library/Application Support/Steam"));
+        gog.extend([
+            home.join("GOG Games"),
+            home.join("Applications"),
+            PathBuf::from("/Applications"),
+        ]);
     }
     #[cfg(target_os = "windows")]
     {

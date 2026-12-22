@@ -181,9 +181,9 @@ impl From<SourceType> for CatalogSourceType {
 }
 
 impl Platform {
-    pub const fn current() -> Self {
-        if cfg!(target_os = "windows") { Self::Windows }
-        else if cfg!(target_os = "macos") { Self::MacOS }
-        else { Self::Linux }
+    pub const fn current() -> Option<Self> {
+        if cfg!(target_os = "windows") { Some(Self::Windows) }
+        else if cfg!(target_os = "macos") { Some(Self::MacOS) }
+        else { None }
     }
 }

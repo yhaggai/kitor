@@ -46,7 +46,7 @@ fn executable_capabilities_work_without_a_game_identity() {
 #[test]
 fn missing_native_platform_never_falls_back_to_scummvm() {
     let platform = match Platform::current() {
-        Platform::Windows => "osx",
+        Some(Platform::Windows) => "osx",
         _ => "windows",
     };
     let profile =

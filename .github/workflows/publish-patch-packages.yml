@@ -9,17 +9,21 @@ on:
       - "kitor/patches/**"
       - "kitor/tools/patch-build-inputs.json"
 
+  workflow_dispatch:
+
 permissions:
   contents: read
 
 jobs:
   validate:
+    if: github.ref == 'refs/heads/v1' || github.ref == 'refs/heads/main'
     uses: $/.github/workflows/validate-patch-packages.yml
 
   publish:
     needs: validate
     permissions:
       contents: write
+      actions: write
       id-token: write
     uses: $/.github/workflows/deploy-patches.yml
     secrets:
