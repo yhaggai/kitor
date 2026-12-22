@@ -2,7 +2,26 @@
 
 import type { Game, Patch } from "../../../kitor/src/store/store";
 import type { GameSummary } from "../../ui/src/types";
-import { CatalogSourceType, PatchLanguage, Platform, SourceType, Store, Tag } from "./index";
+import {
+  CatalogSourceType,
+  GameId,
+  isGameId,
+  PatchLanguage,
+  Platform,
+  SourceType,
+  Store,
+  Tag,
+} from "./index";
+
+const gameId: GameId = GameId.Moomin;
+// @ts-expect-error An unvalidated string cannot be used as a game ID.
+const unvalidatedGameId: GameId = "moomin-midsummer-madnes";
+const discovered: string = "new-game";
+if (isGameId(discovered)) {
+  const validatedGameId: GameId = discovered;
+  void validatedGameId;
+}
+void [gameId, unvalidatedGameId];
 
 const tag: Tag = Tag.Detective;
 const store: Store = Store.Steam;

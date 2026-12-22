@@ -1,8 +1,15 @@
 import { describe, expect, test } from "bun:test";
-import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { buildDownload, compatibilityDownloads, digest, ROOT } from "./build_download_packages";
+import { GameId } from "../../packages/registry/src/index";
+import {
+  buildAll,
+  buildDownload,
+  compatibilityDownloads,
+  digest,
+  ROOT,
+} from "./build_download_packages";
 import { parseJson } from "./check_translation_pr";
 
 const readSource = (path: string) => readFileSync(join(ROOT, path), "utf8");
@@ -11,7 +18,10 @@ describe("download packages", () => {
   test("rejects duplicate registry fields and keeps patches out of the desktop bundle", () => {
     const registry = parseJson(readSource("kitor/patches/registry.json"));
     expect(JSON.parse(readSource("kitor/patches/bundled-assets.json"))).toEqual({});
-    for (const path of ["kitor/src-tauri/build.rs", "kitor/src-tauri/src/services/package_source.rs"]) {
+    for (const path of [
+      "kitor/src-tauri/build.rs",
+      "kitor/src-tauri/src/services/package_source.rs",
+    ]) {
       const source = readSource(path);
       expect(source).not.toContain("include_bytes!");
       expect(source).not.toContain("embedded_assets(");
@@ -36,7 +46,7 @@ describe("download packages", () => {
         readFileSync(join(ROOT, "kitor/patches/download-packages.json"), "utf8")
       );
       const game = registry.games.find(
-        (entry: { scummvm_id: string }) => entry.scummvm_id === "sq4"
+        (entry: { scummvm_id: string }) => entry.scummvm_id === GameId.SpaceQuest4
       );
       const patch = game.patches.find((entry: { language: string }) => entry.language === "he");
       const [path, metadata] = buildDownload(game, patch, index.sq4, directory);
@@ -49,6 +59,19 @@ describe("download packages", () => {
         download_url: patch.download_url,
       });
       expect(() => buildDownload(game, patch, {}, directory)).toThrow("Download platforms differ");
+    } finally {
+      rmSync(directory, { recursive: true, force: true });
+    }
+  });
+
+  test("builds only selected game downloads and skips unrelated compatibility archives", () => {
+    const directory = mkdtempSync(join(tmpdir(), "kitor-download-scope-test-"));
+    try {
+      const selected = new Set([GameId.SpaceQuest4]);
+      const results = buildAll(directory, false, selected);
+      expect(results.map(([, game]) => game.scummvm_id)).toEqual([GameId.SpaceQuest4]);
+      expect(compatibilityDownloads(directory, selected)).toEqual([]);
+      expect(readdirSync(directory)).toEqual([results[0][2].filename]);
     } finally {
       rmSync(directory, { recursive: true, force: true });
     }
