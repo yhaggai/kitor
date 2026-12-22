@@ -6,8 +6,8 @@
   "released_on": "2026-11-24",
   "release_date_source": "https://steamdb.info/patchnotes/26887812/",
   "verified_on": "2026-12-20",
-  "download_version": "0.1.5-download1",
-  "download_release_revision": 10,
+  "download_version": "0.1.6-download1",
+  "download_release_revision": 12,
   "platform": "osx",
   "depot_id": 4463522,
   "depot_manifest_id": "1085223756521198691",
@@ -35,11 +35,11 @@
     {
       "path": "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
       "original_sha256": "e63e5d3d538b023930e603b08378004eb9a0ae2025a56a4304ed7f6a012924ee",
-      "installed_sha256": "0f0a8fd8ee88fb0d7152bfd98470860b09f4bae519e641c556057c9414872cc1"
+      "installed_sha256": "d74fdde73ce1f75326fd6c34549b8d40cbc32cdf4222015ce872796f4d4c9fb2"
     }
   ],
-  "patch_version": "0.1.5",
-  "release_revision": 9,
+  "patch_version": "0.1.6",
+  "release_revision": 11,
   "catalog_sha256": "0a0b76cbc413a10b7cb413f3fe8746331f69bbc67a9b058041df8ef1144eab95",
   "catalog_crcs": [
     {

@@ -11,8 +11,8 @@ import { unpack } from "./unity.ts";
 const base = resolve(import.meta.dirname, "..");
 const [win, mac] = process.argv.slice(2);
 assert(win && mac, "Provide the Windows depot root and the native Summer_mac.app");
-const version = "0.1.5",
-  release_revision = 9;
+const version = "0.1.6",
+  release_revision = 11;
 const load = (name: string) => JSON.parse(read(join(base, name), "utf8"));
 const write = (name: string, obj: unknown) =>
   writeFileSync(join(base, name), JSON.stringify(obj, null, 2) + "\n");
@@ -114,6 +114,8 @@ for (const platform of ["windows", "osx"] as const) {
   write(evidence, {
     ...load(evidence),
     patch_version: version,
+    download_version: version + "-download1",
+    download_release_revision: release_revision + 1,
     release_revision,
     files: files.map(({ path, original_sha256, installed_sha256 }) => ({
       path,

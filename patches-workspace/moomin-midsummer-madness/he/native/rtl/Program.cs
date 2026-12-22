@@ -38,4 +38,10 @@ foreach (var (type, expected) in new[] {
         call.Operand = show;
     }
 }
+var manager = module.GetTypes().Single(t => t.Name == "DialogueManager");
+var tick = manager.Methods.Single(m => m.Name == "Tick");
+tick.Body.GetILProcessor().InsertBefore(tick.Body.Instructions[0],
+    Instruction.Create(OpCodes.Call, module.GetType("KitorArt").Methods.Single(m => m.Name == "Tick")));
+if (module.Resources.Count(r => r.Name.StartsWith("KitorArt.")) != 11)
+    throw new InvalidDataException("Missing embedded artwork");
 assembly.Write(args[2], new WriterParameters { Timestamp = 0, DeterministicMvid = true });

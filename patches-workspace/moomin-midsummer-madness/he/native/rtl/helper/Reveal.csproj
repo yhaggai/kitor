@@ -7,8 +7,9 @@
     <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="$(Managed)/mscorlib.dll;$(Managed)/netstandard.dll;$(Managed)/Unity.TextMeshPro.dll;$(Managed)/UnityEngine.UI.dll;$(Managed)/UnityEngine.UIModule.dll;$(Managed)/UnityEngine.CoreModule.dll">
+    <Reference Include="$(Managed)/mscorlib.dll;$(Managed)/System.Core.dll;$(Managed)/UnityEngine.ImageConversionModule.dll;$(Managed)/netstandard.dll;$(Managed)/Unity.TextMeshPro.dll;$(Managed)/UnityEngine.UI.dll;$(Managed)/UnityEngine.UIModule.dll;$(Managed)/UnityEngine.CoreModule.dll">
       <Private>false</Private>
     </Reference>
+    <EmbeddedResource Include="artwork/*.png" LogicalName="KitorArt.%(Filename)%(Extension)" />
   </ItemGroup>
 </Project>

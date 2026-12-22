@@ -1,0 +1,159 @@
+{
+  "game": "Moomin: Midsummer Madness",
+  "steam_build": 26887812,
+  "method": "Original Unity artwork localized using image generation, aligned to source sprite geometry and alpha; final assets only.",
+  "text": {
+    "TEMP_Logo": "מומינים / ההצגה הגדולה",
+    "game_logo": "סיפורים / מעמק המומינים",
+    "Sign": "פארק",
+    "poster": "כלות האריה / מאת מומינאבא"
+  },
+  "sources": [
+    {
+      "name": "Sign",
+      "source": "StreamingAssets/aa/StandaloneOSX/ch3_location_field_q3_assets_all_397c471e1644d565e2b21c14718fe541.bundle",
+      "path_id": 959388301945563984,
+      "type": "Sprite",
+      "size": [
+        531,
+        473
+      ]
+    },
+    {
+      "name": "TEMP_Logo",
+      "source": "StreamingAssets/aa/StandaloneOSX/defaultlocalgroup_assets_all_5a215decf5162e6e016e5d8b2cc4889e.bundle",
+      "path_id": -1160055260604240139,
+      "type": "Sprite",
+      "size": [
+        1024,
+        395
+      ]
+    },
+    {
+      "name": "Sign",
+      "source": "StreamingAssets/aa/StandaloneOSX/ch3_location_field_q2_assets_all_e8a394254436e180a3effd6e2173a31f.bundle",
+      "path_id": 7846103903197220087,
+      "type": "Sprite",
+      "size": [
+        531,
+        473
+      ]
+    },
+    {
+      "name": "poster_part_7",
+      "source": "StreamingAssets/aa/StandaloneOSX/minigames_assets_all_b09cdd0485152d0e718f96df33bdbbf0.bundle",
+      "path_id": -7964780034384427948,
+      "type": "Sprite",
+      "size": [
+        304,
+        342
+      ]
+    },
+    {
+      "name": "poster_part_2",
+      "source": "StreamingAssets/aa/StandaloneOSX/minigames_assets_all_b09cdd0485152d0e718f96df33bdbbf0.bundle",
+      "path_id": 3499546695507232077,
+      "type": "Sprite",
+      "size": [
+        279,
+        285
+      ]
+    },
+    {
+      "name": "poster_part_6",
+      "source": "StreamingAssets/aa/StandaloneOSX/minigames_assets_all_b09cdd0485152d0e718f96df33bdbbf0.bundle",
+      "path_id": 6115840135493901407,
+      "type": "Sprite",
+      "size": [
+        303,
+        332
+      ]
+    },
+    {
+      "name": "poster_part_3",
+      "source": "StreamingAssets/aa/StandaloneOSX/minigames_assets_all_b09cdd0485152d0e718f96df33bdbbf0.bundle",
+      "path_id": 8998994543759025792,
+      "type": "Sprite",
+      "size": [
+        289,
+        272
+      ]
+    },
+    {
+      "name": "game_logo",
+      "source": "StreamingAssets/aa/StandaloneOSX/ch1_location_roof_scenes_all_7ff5afc19d36e86697968c8a0169b6e5.bundle",
+      "path_id": 74,
+      "type": "Texture2D",
+      "size": [
+        1182,
+        438
+      ]
+    },
+    {
+      "name": "item_poster_piece_1",
+      "source": "StreamingAssets/aa/StandaloneOSX/ch3_inventory_assets_all_43264c9ec4830a74a385f7908951e8d4.bundle",
+      "path_id": -7789227176046648216,
+      "type": "Sprite",
+      "size": [
+        220,
+        200
+      ]
+    },
+    {
+      "name": "item_poster_piece_2",
+      "source": "StreamingAssets/aa/StandaloneOSX/ch3_inventory_assets_all_43264c9ec4830a74a385f7908951e8d4.bundle",
+      "path_id": -7191174771234624379,
+      "type": "Sprite",
+      "size": [
+        220,
+        200
+      ]
+    },
+    {
+      "name": "item_poster_pieces",
+      "source": "StreamingAssets/aa/StandaloneOSX/ch3_inventory_assets_all_43264c9ec4830a74a385f7908951e8d4.bundle",
+      "path_id": -7047900702328652887,
+      "type": "Sprite",
+      "size": [
+        200,
+        220
+      ]
+    },
+    {
+      "name": "item_combined_poster",
+      "source": "StreamingAssets/aa/StandaloneOSX/ch3_inventory_assets_all_43264c9ec4830a74a385f7908951e8d4.bundle",
+      "path_id": 4279393438790478944,
+      "type": "Sprite",
+      "size": [
+        220,
+        200
+      ]
+    }
+  ],
+  "puzzle_layout": {
+    "poster_part_2": [
+      0,
+      17,
+      279,
+      285
+    ],
+    "poster_part_3": [
+      256,
+      0,
+      289,
+      272
+    ],
+    "poster_part_6": [
+      10,
+      251,
+      303,
+      332
+    ],
+    "poster_part_7": [
+      258,
+      245,
+      304,
+      342
+    ]
+  }
+}

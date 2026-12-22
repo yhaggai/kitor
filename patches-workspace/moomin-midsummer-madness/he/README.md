@@ -1,6 +1,6 @@
 # Moomin: Midsummer Madness — Hebrew localization
 
-## Native macOS and Windows candidate 0.1.5
+## Native macOS and Windows candidate 0.1.6
 
 Steam app 4463520, build 26887812. The Windows depot is 4463521 and the
 macOS depot is 4463522. The native Mac binary is universal. Kitor accepts
@@ -29,6 +29,14 @@ and merges it into the save-repaired Assembly-CSharp.dll. It checks all six
 animation call sites before writing the delta. The Windows save repair stays
 pinned as a separate build input so repeated builds never patch the RTL
 output twice.
+
+### Hebrew artwork
+
+Eleven final PNG replacements are embedded in the managed assembly. They
+localize the two title graphics, park direction sign, four inventory poster
+variants and four theater puzzle pieces. The four puzzle pieces share one
+Hebrew rendering and retain their original transparent silhouettes, dimensions,
+and prefab positions. The source objects are listed in the artwork manifest.
 
 ### Rebuild locally
 
@@ -64,7 +72,7 @@ if(meta.checksum !== patch.checksum) throw Error("Review changed package before 
 
 The debug installer accepts the local archive only when its digest matches
 the registry. Keep native/dist in place. The two-platform local archive is
-0.1.5-download1 (revision 10). Generated deltas and ZIP are local only.
+0.1.6-download1 (revision 12). Generated deltas and ZIP are local only.
 Register generated inputs and publish the verified archive before release.
 
 The native Apple silicon test reached the tutorial and loaded the Hebrew
