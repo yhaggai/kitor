@@ -37,7 +37,7 @@ jobs:
         id: classify
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
-        run: python3 kitor/tools/check_pr_scope.py "$BASE_SHA" >> "$GITHUB_OUTPUT"
+        run: bun kitor/tools/check_pr_scope.ts "$BASE_SHA" >> "$GITHUB_OUTPUT"
 
   installers:
     needs: classify

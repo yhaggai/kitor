@@ -74,7 +74,7 @@ jobs:
         run: bun install --frozen-lockfile --ignore-scripts
       - name: Test TypeScript build tools
         if: env.KITOR_PACKAGE_GAMES == '*'
-        run: bun test kitor/tools/register_patch_inputs.test.ts kitor/tools/hydrate_patch_inputs.test.ts kitor/tools/build_patch_packages.test.ts kitor/tools/build_download_packages.test.ts kitor/tools/publish_patch_releases.test.ts kitor/tools/check_translation_pr.test.ts kitor/tools/moomin_package.test.ts kitor/tools/update_owned_patch_catalog.test.ts kitor/tools/build_windows_validation_bundle.test.ts
+        run: bun test kitor/tools/register_patch_inputs.test.ts kitor/tools/hydrate_patch_inputs.test.ts kitor/tools/build_patch_packages.test.ts kitor/tools/build_download_packages.test.ts kitor/tools/publish_patch_releases.test.ts kitor/tools/check_translation_pr.test.ts kitor/tools/check_pr_scope.test.ts kitor/tools/moomin_package.test.ts kitor/tools/update_owned_patch_catalog.test.ts kitor/tools/build_windows_validation_bundle.test.ts
       - name: Test legacy delta conversion
         if: env.KITOR_PACKAGE_GAMES == '*'
         run: bun test kitor/tools/convert_legacy_delta.test.ts
