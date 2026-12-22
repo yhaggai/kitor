@@ -1,5 +1,6 @@
 """Route PR checks using the same shallow comparison as translation validation."""
 
+import json
 import re
 import subprocess
 import sys
@@ -12,8 +13,11 @@ INSTALLERS_PATHS = (
     'kitor/native-steam/**',
     'kitor/public/**',
     'packages/ui/**',
-    'kitor/patches/**',
-    'patches-workspace/**',
+    # Downloadable patch data and catalog release metadata are validated by
+    # package CI. Keep the trusted Windows decoder and app-specific tables.
+    'kitor/patches/bundled-assets.json',
+    'kitor/patches/compat-downloads.json',
+    'patches-workspace/pajama/he/payload/xdelta3.exe',
     'kitor/tests/**',
     'kitor/tools/app_release.ts',
     'kitor/tools/app_release.test.ts',
@@ -65,12 +69,32 @@ def translation_only(base):
     return output.strip() == "true"
 
 
+PATCH_INPUTS = "kitor/tools/patch-build-inputs.json"
+WINDOWS_DECODER = "patches-workspace/pajama/he/payload/xdelta3.exe"
+
+
+def decoder_changed(base):
+    """The trusted decoder is embedded in the Windows installer via R2."""
+    def decoder_at(revision):
+        manifest = json.loads(git("show", f"{revision}:{PATCH_INPUTS}"))
+        return next(
+            (asset["sha256"] for asset in manifest["assets"]
+             if asset["destination"] == WINDOWS_DECODER),
+            None,
+        )
+
+    return decoder_at(base) != decoder_at("HEAD")
+
+
 def classify(base):
     changed = git("diff", "--name-only", "--no-renames", "-z", base, "HEAD")
     paths = changed.decode().split("\0")[:-1]
     return {
         "translation_only": translation_only(base),
-        "installers": paths_match(paths, INSTALLERS_PATHS),
+        "installers": (
+            paths_match(paths, INSTALLERS_PATHS)
+            or (PATCH_INPUTS in paths and decoder_changed(base))
+        ),
         "packages": paths_match(paths, PACKAGES_PATHS),
         "workflow_or_docs_only": bool(paths) and all(
             path.endswith(".md")

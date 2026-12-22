@@ -1,5 +1,6 @@
 """PR routing coverage independent of GitHub runner execution."""
 
+import json
 import unittest
 from unittest.mock import patch
 
@@ -14,7 +15,7 @@ class PrScopeTests(unittest.TestCase):
 
     def test_translation_only_is_shared_with_both_build_routes(self):
         result = self.classify(['patches-workspace/game/he/catalog.csv'], True)
-        self.assertEqual(result, {'translation_only': True, 'installers': True, 'packages': True,
+        self.assertEqual(result, {'translation_only': True, 'installers': False, 'packages': True,
                                   'workflow_or_docs_only': False})
 
     def test_frontend_change_only_routes_installers(self):
@@ -22,11 +23,48 @@ class PrScopeTests(unittest.TestCase):
                          {'translation_only': False, 'installers': True, 'packages': False,
                           'workflow_or_docs_only': False})
 
-    def test_backend_and_deleted_patch_files_route_both_builds(self):
-        for path in ['kitor/src-tauri/src/lib.rs', 'patches-workspace/game/he/deleted.bin']:
+    def test_backend_change_routes_both_builds(self):
+        result = self.classify(['kitor/src-tauri/src/lib.rs'])
+        self.assertTrue(result['installers'])
+        self.assertTrue(result['packages'])
+
+    def test_downloadable_patch_changes_route_packages_only(self):
+        for path in [
+            'patches-workspace/game/he/deleted.bin',
+            'patches-workspace/moomin-midsummer-madness/he/native/rtl/helper/Art.cs',
+            'kitor/patches/registry.json',
+            'kitor/patches/download-packages.json',
+        ]:
+            with self.subTest(path=path):
+                result = self.classify([path])
+                self.assertFalse(result['installers'])
+                self.assertTrue(result['packages'])
+
+    def test_app_patch_tables_and_direct_decoder_changes_route_both(self):
+        for path in ['kitor/patches/bundled-assets.json',
+                     'kitor/patches/compat-downloads.json',
+                     scope.WINDOWS_DECODER]:
             with self.subTest(path=path):
                 result = self.classify([path])
                 self.assertTrue(result['installers'])
+                self.assertTrue(result['packages'])
+
+    def test_r2_manifest_routes_installers_only_if_decoder_bytes_change(self):
+        def manifest(digest, other):
+            return json.dumps({'assets': [
+                {'destination': scope.WINDOWS_DECODER, 'sha256': digest},
+                {'destination': 'patches-workspace/game/he/patch.bin', 'sha256': other},
+            ]}).encode()
+
+        before = manifest('a', 'x')
+        for after, installers in [(manifest('a', 'y'), False),
+                                  (manifest('b', 'x'), True)]:
+            with self.subTest(installers=installers):
+                with patch.object(scope, 'git', side_effect=[
+                    (scope.PATCH_INPUTS + '\0').encode(), before, after,
+                ]), patch.object(scope, 'translation_only', return_value=False):
+                    result = scope.classify('base')
+                self.assertEqual(result['installers'], installers)
                 self.assertTrue(result['packages'])
 
     def test_unrelated_docs_do_not_route_builds(self):
