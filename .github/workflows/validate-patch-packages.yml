@@ -74,7 +74,7 @@ jobs:
         run: bun install --frozen-lockfile --ignore-scripts
       - name: Test TypeScript build tools
         if: env.KITOR_PACKAGE_GAMES == '*'
-        run: bun test kitor/tools/register_patch_inputs.test.ts kitor/tools/hydrate_patch_inputs.test.ts kitor/tools/build_patch_packages.test.ts kitor/tools/build_download_packages.test.ts kitor/tools/publish_patch_releases.test.ts kitor/tools/check_translation_pr.test.ts kitor/tools/check_pr_scope.test.ts kitor/tools/moomin_package.test.ts kitor/tools/update_owned_patch_catalog.test.ts kitor/tools/build_windows_validation_bundle.test.ts
+        run: bun test kitor/tools/register_patch_inputs.test.ts kitor/tools/hydrate_patch_inputs.test.ts kitor/tools/build_patch_packages.test.ts kitor/tools/build_download_packages.test.ts kitor/tools/publish_patch_releases.test.ts kitor/tools/check_translation_pr.test.ts kitor/tools/check_pr_scope.test.ts kitor/tools/validate_game_packages.test.ts kitor/tools/moomin_package.test.ts kitor/tools/update_owned_patch_catalog.test.ts kitor/tools/build_windows_validation_bundle.test.ts
       - name: Test legacy delta conversion
         if: env.KITOR_PACKAGE_GAMES == '*'
         run: bun test kitor/tools/convert_legacy_delta.test.ts
@@ -100,57 +100,8 @@ jobs:
           cargo test --lib services::package_source::
           cargo test --lib services::patch_state::
           cargo test --lib services::steam_download_service::capability_tests
-      - name: Hydrate selected game inputs and test affected game tooling
-        if: env.KITOR_PACKAGE_GAMES != '*'
-        shell: python
-        run: |
-          import os, pathlib, subprocess, sys
-          games = set(os.environ["KITOR_PACKAGE_GAMES"].split(","))
-          for game in sorted(games):
-              root = pathlib.Path("patches-workspace") / game
-              if root.is_dir():
-                  subprocess.run(["bun", "kitor/tools/hydrate_patch_inputs.ts", "--manifest", str(root / "patch.json")], check=True)
-          if "moomin-midsummer-madness" in games:
-              subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "kitor/tools", "-p", "test_moomin_*.py"], check=True)
-              subprocess.run(["bun", "test", "kitor/tools/moomin_package.test.ts"], check=True)
-          if "undertale" in games:
-              subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "kitor/tools", "-p", "test_undertale_options.py"], check=True)
-      - name: Validate and build selected installable manifests
-        shell: python
-        run: |
-          import os, pathlib, subprocess, sys
-          scope = os.environ["KITOR_PACKAGE_GAMES"]
-          games = None if scope == "*" else set(scope.split(","))
-          def selected(pattern):
-              return sorted(p for p in pathlib.Path("patches-workspace").glob(pattern)
-                            if games is None or p.parts[1] in games)
-          manifests = selected('*/*/patch.json')
-          if games is None and not manifests:
-              raise SystemExit('No installable manifests found')
-          for manifest in manifests:
-              subprocess.run(['bun', 'kitor/tools/build_patch_packages.ts', str(manifest), '--output', 'dist/patches'], check=True)
-          for manifest in selected('*/he/patch.remastered-source.json'):
-              subprocess.run(['bun', 'kitor/tools/build_patch_packages.ts', str(manifest), '--universal', '--output', 'dist/patches'], check=True)
-          for manifest in selected('*/he/patch.windows.candidate.json'):
-              subprocess.run(['bun', 'kitor/tools/build_patch_packages.ts', str(manifest), '--platform', 'windows', '--output', 'dist/candidates'], check=True)
-          for manifest in selected('*/he/patch.osx.candidate.json'):
-              subprocess.run(['bun', 'kitor/tools/build_patch_packages.ts', str(manifest), '--platform', 'osx', '--output', 'dist/candidates'], check=True)
-      - name: Rebuild the Steam-specific Longest Journey package
-        if: env.KITOR_PACKAGE_GAMES == '*' || contains(format(',{0},', env.KITOR_PACKAGE_GAMES), ',tlj,')
-        shell: python
-        run: |
-          import hashlib, json, pathlib, subprocess, sys
-          subprocess.run([sys.executable, 'patches-workspace/tlj/he/build_steam.py', '--output', 'dist/patches'], check=True)
-          registry = json.loads(pathlib.Path('kitor/patches/registry.json').read_text(encoding='utf-8'))
-          game = next(game for game in registry['games'] if game['scummvm_id'] == 'tlj')
-          patch = next(patch for patch in game['patches'] if patch['version'] == 'catalog-20261025-steam1')
-          archive = pathlib.Path('dist/patches') / patch['filename']
-          with archive.open('rb') as stream:
-              checksum = hashlib.file_digest(stream, 'sha256').hexdigest()
-          if checksum != patch['checksum'] or archive.stat().st_size != patch['file_size']:
-              raise SystemExit('Steam patch archive does not match the registry')
-      - name: Validate on-demand archive checksums and catalog coverage
-        run: bun kitor/tools/build_download_packages.ts
+      - name: Validate and build selected game packages
+        run: bun kitor/tools/validate_game_packages.ts
       - name: Upload requested unverified package builds
         if: github.event_name == 'workflow_dispatch' && inputs.upload_artifacts
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

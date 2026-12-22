@@ -25,6 +25,18 @@ const COMPAT_INDEX = join(ROOT, "kitor/patches/compat-downloads.json");
 const json = (path: string): Json => JSON.parse(readFileSync(path, "utf8"));
 export const digest = (data: Uint8Array): string => createHash("sha256").update(data).digest("hex");
 
+export function selectedPackageGames(
+  scope = process.env.KITOR_PACKAGE_GAMES
+): Set<string> | undefined {
+  if (!scope || scope === "*") return undefined;
+  const games = scope.split(",");
+  requirePackage(
+    games.every((game) => /^[a-zA-Z0-9_-]+$/u.test(game)),
+    "Invalid package game scope"
+  );
+  return new Set(games);
+}
+
 export function compatibilityDownloads(output: string, games?: Set<string>): [string, Json][] {
   const results: [string, Json][] = [];
   mkdirSync(output, { recursive: true });
@@ -198,8 +210,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     : join(ROOT, "dist/download-patches");
   if (args.includes("--verify-published")) verifyPublished();
   else {
-    const scope = process.env.KITOR_PACKAGE_GAMES;
-    const games = scope && scope !== "*" ? new Set(scope.split(",")) : undefined;
+    const games = selectedPackageGames();
     for (const [artifact] of buildAll(output, args.includes("--update-registry"), games))
       console.log(artifact);
     for (const [artifact] of compatibilityDownloads(output, games)) console.log(artifact);
