@@ -1,6 +1,6 @@
 # Moomin: Midsummer Madness — Hebrew localization
 
-## Native macOS and Windows candidate 0.1.5
+## Native macOS and Windows candidate 0.1.6
 
 Steam app 4463520, build 26887812. The Windows depot is 4463521 and the
 macOS depot is 4463522. The native Mac binary is universal. Kitor accepts
@@ -17,9 +17,30 @@ Addressables catalog and save validator. Mac font objects retain native
 script references. File fingerprints are in compatibility.osx.json and
 compatibility.json. Recorded CRCs are little-endian bytes in catalog.bin.
 
+### Hebrew text animation
+
+The catalog stores each line in visual order. The speech bubble and journal
+title animations reveal glyphs from the right edge of each line, keeping
+the original wrapping and timing. Skipping restores full visibility.
+Other languages keep the original TextMeshPro visibility setting.
+
+The builder compiles the reveal helper against each depot’s Unity assemblies
+and merges it into the save-repaired Assembly-CSharp.dll. It checks all six
+animation call sites before writing the delta. The Windows save repair stays
+pinned as a separate build input so repeated builds never patch the RTL
+output twice.
+
+### Hebrew artwork
+
+Eleven final PNG replacements are embedded in the managed assembly. They
+localize the two title graphics, park direction sign, four inventory poster
+variants and four theater puzzle pieces. The four puzzle pieces share one
+Hebrew rendering and retain their original transparent silhouettes, dimensions,
+and prefab positions. The source objects are listed in the artwork manifest.
+
 ### Rebuild locally
 
-Use Node 26.15.1 on macOS with /usr/bin/bspatch and Homebrew liblz4 1.11.1
+Use the .NET 9 SDK and Node 26.15.1 on macOS with /usr/bin/bspatch and Homebrew liblz4 1.11.1
 (set LZ4_LIB for another location). Use pristine Steam installations. The
 Windows root contains Summer/Adventure_UE5.exe. The Mac path ends in
 Summer_mac.app. The existing Windows deltas 01, 02 and 04 supply the verified
@@ -29,6 +50,7 @@ font objects and Windows save validator. From this directory run
 cd native
 npm ci
 npm run typecheck
+dotnet run --project rtl/tests
 npm run build -- "$WINDOWS_DEPOT" "$MOOMIN_APP"
 ```
 
@@ -50,7 +72,7 @@ if(meta.checksum !== patch.checksum) throw Error("Review changed package before 
 
 The debug installer accepts the local archive only when its digest matches
 the registry. Keep native/dist in place. The two-platform local archive is
-0.1.5-download1 (revision 10). Generated deltas and ZIP are local only.
+0.1.6-download1 (revision 12). Generated deltas and ZIP are local only.
 Register generated inputs and publish the verified archive before release.
 
 The native Apple silicon test reached the tutorial and loaded the Hebrew

@@ -2,9 +2,9 @@
   "schema_version": 1,
   "scummvm_id": "moomin-midsummer-madness",
   "language": "he",
-  "version": "0.1.5",
-  "release_revision": 9,
-  "filename": "moomin-midsummer-madness-he-0.1.5-windows.zip",
+  "version": "0.1.6",
+  "release_revision": 11,
+  "filename": "moomin-midsummer-madness-he-0.1.6-windows.zip",
   "platforms": {
     "windows": {
       "files": [
@@ -60,11 +60,11 @@
           "path": "Summer/Adventure_UE5_Data/Managed/Assembly-CSharp.dll",
           "operation": "modify",
           "original_sha256": "fdf466abd36765c9e7f2b201a9e3228bebd701cf5b40baebd77818f5b449ab31",
-          "installed_sha256": "ad4943bbf15c4a43672e56f1e6213f3f7c7a1ba26f1a04ad5d27ff8c546d6207",
+          "installed_sha256": "df5a9e132fcd5ea26a6d2e9518db6f192b3d26b47f4bdd229db228577a45a759",
           "source": {
             "kind": "bsdiff",
-            "path": "deltas/04-Assembly-CSharp.dll.bsdiff",
-            "sha256": "0ab79ae306b0da9c077d09f2e231ebeb71e59aea54ce523267b224a5191f071c",
+            "path": "deltas/windows/Assembly-CSharp.dll.bsdiff",
+            "sha256": "d388950972a7054de6a3233ffce4279bf177d568575e57ba960e77f2a78c6d6f",
             "input": "Summer/Adventure_UE5_Data/Managed/Assembly-CSharp.dll"
           }
         }

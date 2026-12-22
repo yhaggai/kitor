@@ -6,8 +6,8 @@
   "released_on": "2026-11-24",
   "release_date_source": "https://steamdb.info/patchnotes/26887812/",
   "verified_on": "2026-12-20",
-  "download_version": "0.1.5-download1",
-  "download_release_revision": 10,
+  "download_version": "0.1.6-download1",
+  "download_release_revision": 12,
   "platform": "windows",
   "architecture": "x86_64",
   "depot_id": 4463521,
@@ -36,11 +36,11 @@
     {
       "path": "Summer/Adventure_UE5_Data/Managed/Assembly-CSharp.dll",
       "original_sha256": "fdf466abd36765c9e7f2b201a9e3228bebd701cf5b40baebd77818f5b449ab31",
-      "installed_sha256": "ad4943bbf15c4a43672e56f1e6213f3f7c7a1ba26f1a04ad5d27ff8c546d6207"
+      "installed_sha256": "df5a9e132fcd5ea26a6d2e9518db6f192b3d26b47f4bdd229db228577a45a759"
     }
   ],
-  "patch_version": "0.1.5",
-  "release_revision": 9,
+  "patch_version": "0.1.6",
+  "release_revision": 11,
   "catalog_sha256": "0a0b76cbc413a10b7cb413f3fe8746331f69bbc67a9b058041df8ef1144eab95",
   "catalog_crcs": [
     {
