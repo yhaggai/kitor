@@ -48,6 +48,8 @@ PACKAGES_PATHS = (
     '.github/workflows/deploy-patches.yml',
     'kitor/tools/check_pr_scope.py',
     'kitor/tools/test_check_pr_scope.py',
+    'package.json',
+    'bun.lock',
 )
 
 
@@ -86,6 +88,57 @@ def decoder_changed(base):
     return decoder_at(base) != decoder_at("HEAD")
 
 
+REGISTRY = "kitor/patches/registry.json"
+DOWNLOAD_INDEX = "kitor/patches/download-packages.json"
+
+
+def changed_entries(before, after):
+    return {key for key in before.keys() | after.keys()
+            if before.get(key) != after.get(key)}
+
+
+def package_games(base, paths):
+    """Return comma-separated game directories, or '*' for shared changes."""
+    games = set()
+    for path in paths:
+        if path.startswith("patches-workspace/"):
+            parts = path.split("/")
+            if len(parts) < 3 or path == WINDOWS_DECODER:
+                return "*"
+            games.add(parts[1])
+        elif path in (PATCH_INPUTS, REGISTRY, DOWNLOAD_INDEX):
+            before = json.loads(git("show", f"{base}:{path}"))
+            after = json.loads(git("show", f"HEAD:{path}"))
+            if path == PATCH_INPUTS:
+                old_assets = {a["destination"]: a for a in before["assets"]}
+                new_assets = {a["destination"]: a for a in after["assets"]}
+                affected = changed_entries(old_assets, new_assets)
+                for destination in affected:
+                    if destination == WINDOWS_DECODER or not destination.startswith("patches-workspace/"):
+                        return "*"
+                    games.add(destination.split("/")[1])
+            elif path == REGISTRY:
+                old_games = {g["scummvm_id"]: g for g in before.pop("games")}
+                new_games = {g["scummvm_id"]: g for g in after.pop("games")}
+                if before != after:
+                    return "*"
+                games.update(changed_entries(old_games, new_games))
+            else:
+                for identity in changed_entries(before, after):
+                    games.add(identity)
+                    for plans in (before.get(identity, {}), after.get(identity, {})):
+                        for editions in plans.values():
+                            for source in editions.values():
+                                if not source.startswith("patches-workspace/"):
+                                    return "*"
+                                games.add(source.split("/")[1])
+        elif paths_match([path], PACKAGES_PATHS):
+            return "*"
+    if any(not re.fullmatch(r"[a-zA-Z0-9_-]+", game) for game in games):
+        return "*"
+    return ",".join(sorted(games)) or "*"
+
+
 def classify(base):
     changed = git("diff", "--name-only", "--no-renames", "-z", base, "HEAD")
     paths = changed.decode().split("\0")[:-1]
@@ -105,5 +158,8 @@ def classify(base):
 
 
 if __name__ == "__main__":
-    for name, enabled in classify(sys.argv[1]).items():
+    base = sys.argv[1]
+    for name, enabled in classify(base).items():
         print(f"{name}={str(enabled).lower()}")
+    changed = git("diff", "--name-only", "--no-renames", "-z", base, "HEAD")
+    print(f"package_games={package_games(base, changed.decode().split(chr(0))[:-1])}")

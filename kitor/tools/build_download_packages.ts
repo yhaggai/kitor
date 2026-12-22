@@ -25,10 +25,11 @@ const COMPAT_INDEX = join(ROOT, "kitor/patches/compat-downloads.json");
 const json = (path: string): Json => JSON.parse(readFileSync(path, "utf8"));
 export const digest = (data: Uint8Array): string => createHash("sha256").update(data).digest("hex");
 
-export function compatibilityDownloads(output: string): [string, Json][] {
+export function compatibilityDownloads(output: string, games?: Set<string>): [string, Json][] {
   const results: [string, Json][] = [];
   mkdirSync(output, { recursive: true });
   for (const [identity, entry] of Object.entries(json(COMPAT_INDEX)) as [string, Json][]) {
+    if (games && !games.has(identity) && !games.has(entry.source.split("/")[1])) continue;
     const source = resolve(ROOT, entry.source);
     requirePackage(source.startsWith(ROOT + sep), "Compatibility package escapes repository");
     requirePackage(
@@ -115,11 +116,23 @@ export function buildDownload(
   return [destination, metadata];
 }
 
-export function buildAll(output: string, updateRegistry = false): [string, Json, Json][] {
+export function buildAll(
+  output: string,
+  updateRegistry = false,
+  games?: Set<string>
+): [string, Json, Json][] {
   const previous = readFileSync(REGISTRY, "utf8");
   const registry = JSON.parse(previous);
   const results: [string, Json, Json][] = [];
   for (const [identity, plans] of Object.entries(json(INDEX)) as [string, Json][]) {
+    if (
+      games &&
+      !games.has(identity) &&
+      !Object.values(plans).some((editions: Json) =>
+        Object.values(editions).some((source) => games.has(String(source).split("/")[1]))
+      )
+    )
+      continue;
     const game = registry.games.find((entry: Json) => entry.scummvm_id === identity);
     const patch = game.patches.find((entry: Json) => entry.language === "he");
     const [artifact, metadata] = buildDownload(game, patch, plans, output);
@@ -142,9 +155,11 @@ export function verifyPublished(): void {
   const identities = json(INDEX);
   const entries = json(REGISTRY)
     .games.filter((game: Json) => game.scummvm_id in identities)
-    .flatMap((game: Json) => game.patches
-      .filter((patch: Json) => patch.publish !== false)
-      .map((patch: Json) => [game.scummvm_id, patch]));
+    .flatMap((game: Json) =>
+      game.patches
+        .filter((patch: Json) => patch.publish !== false)
+        .map((patch: Json) => [game.scummvm_id, patch])
+    );
   entries.push(...Object.entries(json(COMPAT_INDEX)));
   for (const [identity, patch] of entries) {
     const tag = patch.download_url.split("/download/")[1].split("/")[0];
@@ -183,8 +198,10 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     : join(ROOT, "dist/download-patches");
   if (args.includes("--verify-published")) verifyPublished();
   else {
-    for (const [artifact] of buildAll(output, args.includes("--update-registry")))
+    const scope = process.env.KITOR_PACKAGE_GAMES;
+    const games = scope && scope !== "*" ? new Set(scope.split(",")) : undefined;
+    for (const [artifact] of buildAll(output, args.includes("--update-registry"), games))
       console.log(artifact);
-    for (const [artifact] of compatibilityDownloads(output)) console.log(artifact);
+    for (const [artifact] of compatibilityDownloads(output, games)) console.log(artifact);
   }
 }

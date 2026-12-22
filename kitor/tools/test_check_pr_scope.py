@@ -67,6 +67,44 @@ class PrScopeTests(unittest.TestCase):
                 self.assertEqual(result['installers'], installers)
                 self.assertTrue(result['packages'])
 
+    def test_package_scope_for_patch_paths_and_shared_changes(self):
+        self.assertEqual(scope.package_games('base', [
+            '.gitignore',
+            'patches-workspace/moomin-midsummer-madness/he/native/rtl/helper/Art.cs',
+            'patches-workspace/undertale/he/patch.json',
+        ]), 'moomin-midsummer-madness,undertale')
+        for shared in ['kitor/tools/build_download_packages.ts',
+                       'kitor/src-tauri/src/lib.rs', 'bun.lock',
+                       scope.WINDOWS_DECODER]:
+            with self.subTest(shared=shared):
+                self.assertEqual(scope.package_games('base', [
+                    'patches-workspace/game/he/patch.json', shared,
+                ]), '*')
+
+    def test_package_scope_for_r2_asset_updates_and_removals(self):
+        def assets(*entries):
+            return json.dumps({'assets': [
+                {'destination': path, 'sha256': checksum} for path, checksum in entries
+            ]}).encode()
+        before = assets(('patches-workspace/game/he/old.png', 'old'),
+                        ('patches-workspace/other/he/unchanged.png', 'same'))
+        after = assets(('patches-workspace/game/he/new.png', 'new'),
+                       ('patches-workspace/other/he/unchanged.png', 'same'))
+        with patch.object(scope, 'git', side_effect=[before, after]):
+            self.assertEqual(scope.package_games('base', [scope.PATCH_INPUTS]), 'game')
+
+    def test_package_scope_for_registry_and_download_plan_changes(self):
+        before = json.dumps({'games': [{'scummvm_id': 'game', 'patches': []},
+                                       {'scummvm_id': 'other', 'patches': []}]}).encode()
+        after = json.dumps({'games': [{'scummvm_id': 'game', 'patches': [{'version': '2'}]},
+                                      {'scummvm_id': 'other', 'patches': []}]}).encode()
+        with patch.object(scope, 'git', side_effect=[before, after]):
+            self.assertEqual(scope.package_games('base', [scope.REGISTRY]), 'game')
+        plans = json.dumps({'game': {'windows': {'default':
+                           'patches-workspace/source/he/patch.json'}}}).encode()
+        with patch.object(scope, 'git', side_effect=[b'{}', plans]):
+            self.assertEqual(scope.package_games('base', [scope.DOWNLOAD_INDEX]), 'game,source')
+
     def test_unrelated_docs_do_not_route_builds(self):
         result = self.classify(['README.md'])
         self.assertFalse(result['installers'])

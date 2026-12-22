@@ -95,6 +95,12 @@ upload failures still fail that manual run; ordinary validation does not consume
 artifact storage. Building packages never changes `release_ready` or publishes a release. Native CI fixtures do not certify gameplay or edition
 compatibility. The public R2 endpoint also supports fork PRs without credentials.
 
+PR package CI derives the affected game IDs from changed workspace paths,
+registry and download-plan entries, and the R2 input manifest. Game-only
+changes hydrate and validate the affected packages on both platforms. Shared
+packaging, application, lifecycle, and CI infrastructure changes retain full
+validation; manual workflow dispatch also runs the full suite.
+
 To focus a local payload check, set `KITOR_PAYLOAD_GAME` to one game directory
 name or comma-separated names. Leave it unset for the full copy payload suite.
 `KITOR_SKIP_CANDIDATES=1` remains available for an explicit restricted local run.
