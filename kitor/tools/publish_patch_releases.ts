@@ -1,6 +1,14 @@
 /** Publish immutable reviewed packages referenced by the signed game catalog. */
 import { execFileSync, spawnSync } from "node:child_process";
-import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from "node:fs";
+import {
+  appendFileSync,
+  existsSync,
+  mkdtempSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  statSync,
+} from "node:fs";
 import { tmpdir } from "node:os";
 import { basename, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -299,4 +307,61 @@ export function main(): void {
     });
   }
 }
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
+/**
+ * GitHub's workflow token cannot create a release at an older commit whose
+ * workflow files differ from the default branch. Only requeue when the
+ * current trusted default branch actually supersedes the validated source.
+ */
+export function supersedingBranch(repo: string, commit: string, command: Gh = gh): string | null {
+  const { default_branch: branch } = JSON.parse(command("api", `repos/${repo}`));
+  const {
+    object: { sha: head },
+  } = JSON.parse(command("api", `repos/${repo}/git/ref/heads/${branch}`));
+  if (head === commit) return null;
+  const { status } = JSON.parse(command("api", `repos/${repo}/compare/${commit}...${head}`));
+  if (status !== "ahead") return null;
+
+  const workflows = (ref: string): string =>
+    JSON.stringify(
+      JSON.parse(command("api", `repos/${repo}/contents/.github/workflows?ref=${ref}`))
+        .map(({ name, sha }: { name: string; sha: string }) => [name, sha])
+        .sort()
+    );
+  return workflows(commit) !== workflows(head) ? branch : null;
+}
+
+export function publishWithRecovery(
+  publish: () => void,
+  superseded: () => string | null
+): string | null {
+  const branch = superseded();
+  if (branch) return branch;
+  try {
+    publish();
+    return null;
+  } catch (error) {
+    // The default branch may have advanced after the initial check.
+    if (error instanceof Error && error.message.includes("HTTP 403")) {
+      const replacement = superseded();
+      if (replacement) return replacement;
+    }
+    throw error;
+  }
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const repo = process.env.GITHUB_REPOSITORY;
+  const commit = process.env.PATCH_SOURCE_SHA;
+  const output = process.env.GITHUB_OUTPUT;
+  if (!output || repo !== "yhaggai/kitor" || !commit || !/^[0-9a-f]{40}$/u.test(commit)) {
+    main();
+  } else {
+    const branch = publishWithRecovery(main, () => supersedingBranch(repo, commit));
+    if (branch) {
+      console.log(
+        `Validated commit ${commit} was superseded by workflow changes; revalidate ${branch}.`
+      );
+      appendFileSync(output, `superseding_branch=${branch}\n`);
+    }
+  }
+}
