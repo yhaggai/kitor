@@ -1,19 +1,65 @@
-/** Game IDs referenced by application and packaging logic. The catalog may add new IDs. */
+/** Game IDs used by the patch workspace and registry. */
 export const GameId = {
+  AShortHike: "a-short-hike",
+  BrokenSwordReforged: "broken-sword-reforged",
+  DayOfTheTentacleRemastered: "day-of-the-tentacle-remastered",
+  DiscoElysium: "disco-elysium",
+  Drifter: "drifter",
+  EthanCarter: "ethan-carter",
+  FullThrottleRemastered: "full-throttle-remastered",
+  GeminiRue: "gemini-rue",
+  Gobliins2: "gob2",
+  GrimFandangoRemastered: "grim-fandango-remastered",
+  JennyLeClue: "jenny-leclue",
+  JourneyDown1: "journey-down1",
+  KathyRainDirectorsCut: "kathy-rain-dc",
+  Kyrandia1CD: "kyra1-cd",
+  LifeIsStrange: "life-is-strange",
+  LittleMisfortune: "little-misfortune",
+  MonkeyIslandSpecialEdition: "monkey-se",
+  MonkeyIslandSpecialEditionNative: "monkey-se-native",
+  MonkeyIsland2SpecialEdition: "monkey2-se",
+  MonkeyIsland2SpecialEditionNative: "monkey2-se-native",
   Moomin: "moomin-midsummer-madness",
-  Undertale: "undertale",
-  TheLongestJourney: "tlj",
-  DayOfTheTentacle: "tentacle",
+  Mutazione: "mutazione",
+  NellyCootalot: "nelly-cootalot",
+  OpenRoads: "open-roads",
+  Owlboy: "owlboy",
+  Oxenfree: "oxenfree",
   PajamaSam: "pajama",
+  Portal2: "portal2",
+  PoliceQuest1: "pq1",
+  SheSeesRed: "she-sees-red",
+  Shivah: "shivah",
+  SilverPines: "silver-pines",
+  SimonTheSorcerer25th: "simon1-25th",
+  BeneathASteelSky: "sky",
+  SpyFox: "spyfox",
+  SpaceQuest1: "sq1",
+  SpaceQuest1SCI: "sq1sci",
+  SpaceQuest2: "sq2",
+  SpaceQuest3: "sq3",
   SpaceQuest4: "sq4",
+  SpaceQuest5: "sq5",
+  SpaceQuest6: "sq6",
+  StanleyParable: "stanley-parable",
+  DayOfTheTentacle: "tentacle",
+  TeslaEffect: "tesla-effect",
+  TheFirstTree: "the-first-tree",
+  TheLongestJourney: "tlj",
+  Toonstruck: "toonstruck",
+  TorinsPassage: "torin",
+  Truberbrook: "truberbrook",
+  Unavowed: "unavowed",
+  Undertale: "undertale",
 } as const;
-type KnownGameId = (typeof GameId)[keyof typeof GameId];
-declare const gameIdBrand: unique symbol;
-export type GameId = KnownGameId | (string & { readonly [gameIdBrand]: true });
+export type GameId = (typeof GameId)[keyof typeof GameId];
+
+const knownGameIds: ReadonlySet<string> = new Set(Object.values(GameId));
 
 /** Validate IDs discovered from registry JSON, paths, or CI inputs. */
 export function isGameId(value: string): value is GameId {
-  return /^[a-zA-Z0-9_-]+$/u.test(value);
+  return knownGameIds.has(value);
 }
 
 /** Shared registry vocabulary. Wire values remain compatible with the Rust API. */

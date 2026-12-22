@@ -1,4 +1,7 @@
 import { describe, expect, test } from "bun:test";
+import { readdirSync, readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { GameId, isGameId } from "../../packages/registry/src/index";
 import {
   classify,
   DOWNLOAD_INDEX,
@@ -22,13 +25,47 @@ const route = (
   });
 
 describe("PR scope", () => {
+  test("game enum covers every registry and patch workspace game", () => {
+    const root = resolve(import.meta.dir, "../..");
+    const registry = JSON.parse(readFileSync(resolve(root, REGISTRY), "utf8")) as {
+      games: { scummvm_id: string }[];
+    };
+    const workspaceGames = readdirSync(resolve(root, "patches-workspace"), { withFileTypes: true })
+      .filter((entry) => entry.isDirectory() && !entry.name.startsWith("."))
+      .map((entry) => entry.name);
+    const plans = Object.keys(JSON.parse(readFileSync(resolve(root, DOWNLOAD_INDEX), "utf8")));
+    const r2 = JSON.parse(readFileSync(resolve(root, PATCH_INPUTS), "utf8")) as {
+      assets: { destination: string }[];
+    };
+    const r2Games = r2.assets
+      .filter((asset) => asset.destination.startsWith("patches-workspace/"))
+      .map((asset) => asset.destination.split("/")[1]);
+    const owned = JSON.parse(
+      readFileSync(resolve(root, "patches-workspace/owned-catalog.json"), "utf8")
+    ) as { entries: { game_id: string }[] };
+    const expected = new Set([
+      ...registry.games.map((game) => game.scummvm_id),
+      ...workspaceGames,
+      ...plans,
+      ...r2Games,
+      ...owned.entries.map((entry) => entry.game_id),
+    ]);
+    expect([...new Set(Object.values(GameId))].sort()).toEqual([...expected].sort());
+    expect(Object.values(GameId)).toHaveLength(expected.size);
+    expect(isGameId("moomin")).toBe(false);
+  });
+
+  test("unregistered game changes fall back to full validation", () => {
+    expect(route(["patches-workspace/new-game/he/patch.json"]).package_games).toBe("*");
+  });
+
   test("translation-only changes retain package scope", () => {
-    expect(route(["patches-workspace/game/he/catalog.csv"], true)).toEqual({
+    expect(route([`patches-workspace/${GameId.Moomin}/he/catalog.csv`], true)).toEqual({
       translation_only: true,
       installers: false,
       packages: true,
       workflow_or_docs_only: false,
-      package_games: "game",
+      package_games: GameId.Moomin,
     });
   });
 
@@ -52,8 +89,8 @@ describe("PR scope", () => {
 
   test("downloadable patch changes route packages only", () => {
     for (const path of [
-      "patches-workspace/game/he/deleted.bin",
-      "patches-workspace/moomin-midsummer-madness/he/native/rtl/helper/Art.cs",
+      `patches-workspace/${GameId.Moomin}/he/deleted.bin`,
+      `patches-workspace/${GameId.Moomin}/he/native/rtl/helper/Art.cs`,
     ])
       expect(route([path])).toMatchObject({ installers: false, packages: true });
     for (const [path, document] of [
@@ -82,21 +119,24 @@ describe("PR scope", () => {
   });
 
   test("R2 manifest routes installers only if decoder bytes change", () => {
-    const before = assets([WINDOWS_DECODER, "a"], ["patches-workspace/game/he/patch.bin", "x"]);
+    const before = assets(
+      [WINDOWS_DECODER, "a"],
+      [`patches-workspace/${GameId.Moomin}/he/patch.bin`, "x"]
+    );
     expect(
       route(
         [PATCH_INPUTS],
         false,
         before,
-        assets([WINDOWS_DECODER, "a"], ["patches-workspace/game/he/patch.bin", "y"])
+        assets([WINDOWS_DECODER, "a"], [`patches-workspace/${GameId.Moomin}/he/patch.bin`, "y"])
       )
-    ).toMatchObject({ installers: false, packages: true, package_games: "game" });
+    ).toMatchObject({ installers: false, packages: true, package_games: GameId.Moomin });
     expect(
       route(
         [PATCH_INPUTS],
         false,
         before,
-        assets([WINDOWS_DECODER, "b"], ["patches-workspace/game/he/patch.bin", "x"])
+        assets([WINDOWS_DECODER, "b"], [`patches-workspace/${GameId.Moomin}/he/patch.bin`, "x"])
       )
     ).toMatchObject({ installers: true, packages: true, package_games: "*" });
   });
@@ -105,30 +145,32 @@ describe("PR scope", () => {
     expect(
       route([
         ".gitignore",
-        "patches-workspace/moomin-midsummer-madness/he/native/rtl/helper/Art.cs",
-        "patches-workspace/undertale/he/patch.json",
+        `patches-workspace/${GameId.Moomin}/he/native/rtl/helper/Art.cs`,
+        `patches-workspace/${GameId.Undertale}/he/patch.json`,
       ]).package_games
-    ).toBe("moomin-midsummer-madness,undertale");
+    ).toBe([GameId.Moomin, GameId.Undertale].join(","));
     for (const shared of [
       "kitor/tools/build_download_packages.ts",
       "kitor/src-tauri/src/lib.rs",
       "bun.lock",
       WINDOWS_DECODER,
     ]) {
-      expect(route(["patches-workspace/game/he/patch.json", shared]).package_games).toBe("*");
+      expect(
+        route([`patches-workspace/${GameId.Moomin}/he/patch.json`, shared]).package_games
+      ).toBe("*");
     }
   });
 
   test("selects games whose R2 assets are updated or removed", () => {
     const before = assets(
-      ["patches-workspace/game/he/old.png", "old"],
-      ["patches-workspace/other/he/unchanged.png", "same"]
+      [`patches-workspace/${GameId.Moomin}/he/old.png`, "old"],
+      [`patches-workspace/${GameId.Undertale}/he/unchanged.png`, "same"]
     );
     const after = assets(
-      ["patches-workspace/game/he/new.png", "new"],
-      ["patches-workspace/other/he/unchanged.png", "same"]
+      [`patches-workspace/${GameId.Moomin}/he/new.png`, "new"],
+      [`patches-workspace/${GameId.Undertale}/he/unchanged.png`, "same"]
     );
-    expect(route([PATCH_INPUTS], false, before, after).package_games).toBe("game");
+    expect(route([PATCH_INPUTS], false, before, after).package_games).toBe(GameId.Moomin);
   });
 
   test("selects games from registry and download plan changes", () => {
@@ -138,26 +180,30 @@ describe("PR scope", () => {
         false,
         {
           games: [
-            { scummvm_id: "game", patches: [] },
-            { scummvm_id: "other", patches: [] },
+            { scummvm_id: GameId.Moomin, patches: [] },
+            { scummvm_id: GameId.Undertale, patches: [] },
           ],
         },
         {
           games: [
-            { scummvm_id: "game", patches: [{ version: "2" }] },
-            { scummvm_id: "other", patches: [] },
+            { scummvm_id: GameId.Moomin, patches: [{ version: "2" }] },
+            { scummvm_id: GameId.Undertale, patches: [] },
           ],
         }
       ).package_games
-    ).toBe("game");
+    ).toBe(GameId.Moomin);
     expect(
       route(
         [DOWNLOAD_INDEX],
         false,
         {},
-        { game: { windows: { default: "patches-workspace/source/he/patch.json" } } }
+        {
+          [GameId.Moomin]: {
+            windows: { default: `patches-workspace/${GameId.Owlboy}/he/patch.json` },
+          },
+        }
       ).package_games
-    ).toBe("game,source");
+    ).toBe([GameId.Moomin, GameId.Owlboy].sort().join(","));
   });
 
   test("unrelated docs do not route builds", () => {
@@ -178,7 +224,9 @@ describe("PR scope", () => {
   });
 
   test("mixed changes cannot skip build checks", () => {
-    expect(route(["patches-workspace/game/he/catalog.csv", "kitor/src/App.tsx"])).toMatchObject({
+    expect(
+      route([`patches-workspace/${GameId.Moomin}/he/catalog.csv`, "kitor/src/App.tsx"])
+    ).toMatchObject({
       translation_only: false,
       installers: true,
       packages: true,
