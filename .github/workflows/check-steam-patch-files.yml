@@ -2,7 +2,7 @@ name: Check Steam patch files
 
 on:
   schedule:
-    - cron: '3 6 * * *'
+    - cron: "3 6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -42,7 +42,7 @@ jobs:
           project-slug: ${{ vars.INFISICAL_CI_PROJECT_SLUG }}
           env-slug: prod
           secret-path: /monitor
-          include-imports: 'false'
+          include-imports: "false"
       - name: Fetch steam secrets from Infisical
         if: vars.INFISICAL_CI_PROJECT_SLUG != ''
         uses: Infisical/secrets-action@d2e351f16c6ca20d17c85e6c992e04bdeb64e87d # v1.0.18
@@ -53,7 +53,7 @@ jobs:
           env-slug: prod
           secret-path: /steam
           secret-name: KITOR_STEAM_CLOUD_SESSION
-          include-imports: 'false'
+          include-imports: "false"
       - name: Refresh stores and compare GOG patch files
         if: github.event_name == 'workflow_dispatch'
         env:
@@ -68,12 +68,7 @@ jobs:
           KITOR_STEAM_CLOUD_SESSION: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.KITOR_STEAM_CLOUD_SESSION || env.KITOR_STEAM_CLOUD_SESSION }}
           CLOUDFLARE_API_TOKEN: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.KITOR_MONITOR_CLOUDFLARE_TOKEN || env.KITOR_MONITOR_CLOUDFLARE_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.KITOR_MONITOR_CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          if [[ -z "$KITOR_STEAM_CLOUD_SESSION" || -z "$CLOUDFLARE_API_TOKEN" || -z "$CLOUDFLARE_ACCOUNT_ID" ]]; then
-            echo "The cloud Steam runner credentials are missing."
-            exit 1
-          fi
-          node tools/game-build-monitor/run-steam-checks.mjs
+        run: bash .github/scripts/compare-steam-depots.sh
       - name: Send new patch alerts
         if: github.event_name == 'workflow_dispatch'
         env:
