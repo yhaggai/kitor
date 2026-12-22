@@ -5,7 +5,7 @@ on:
   push:
     branches: [v1]
   schedule:
-    - cron: '23 3 * * *'
+    - cron: "23 3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -21,13 +21,7 @@ jobs:
       - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
       - name: Reject Chrono in resolved dependencies
         working-directory: kitor/src-tauri
-        run: |
-          cargo tree --locked --all-features --target all --edges normal,build,dev --prefix none --format '{p}' > dependencies.txt
-          if grep -Eq '^chrono v' dependencies.txt; then
-            echo '::error::Chrono is a build dependency. Remove it before relying on the optional-dependency advisory exception.'
-            exit 1
-          fi
-
+        run: bash ../../.github/scripts/reject-chrono.sh
   scan-pr:
     needs: verify-no-chrono
     permissions:
