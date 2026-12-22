@@ -11,6 +11,17 @@ use std::{
 use tokio::sync::Mutex;
 static DOWNLOAD: Mutex<()> = Mutex::const_new(());
 
+impl SteamProduct {
+    pub(crate) fn supports_current_platform(&self) -> bool {
+        match self.platform.as_deref() {
+            Some("windows") => cfg!(target_os = "windows"),
+            Some("desktop") => cfg!(any(target_os = "macos", target_os = "windows")),
+            None => cfg!(target_os = "macos"),
+            _ => false,
+        }
+    }
+}
+
 fn completion(line: &str, app: u32, depot: u32) -> bool {
     line.contains("Depot download complete :")
         && line
@@ -661,7 +672,7 @@ fn import_recipe_transfer(source: &Path, destination: &Path, recipe: &ImportReci
 
 /// A store product is a download source, not a Kitor game identity.
 /// Serialize imports too, so two cards cannot replace one another's installation.
-#[cfg(test)]
+#[cfg(all(test, target_os = "macos"))]
 pub async fn download(
     app_id: u32,
     game_ids: Vec<String>,
@@ -670,7 +681,7 @@ pub async fn download(
     download_to(app_id, game_ids, state, None).await
 }
 
-#[cfg(test)]
+#[cfg(all(test, target_os = "macos"))]
 pub async fn download_to(
     app_id: u32,
     game_ids: Vec<String>,

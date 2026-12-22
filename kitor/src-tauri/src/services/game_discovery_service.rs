@@ -151,6 +151,7 @@ pub(super) fn registry_paths(key: &str, value: &str, recursive: bool) -> Vec<Pat
 pub fn discover_locations() -> (Vec<PathBuf>, Vec<String>) {
     let mut steam = Vec::new();
     let mut gog = Vec::new();
+    #[cfg(any(target_os = "macos", target_os = "linux"))]
     if let Some(home) = std::env::var_os("HOME") {
         let home = PathBuf::from(home);
         #[cfg(target_os = "macos")]

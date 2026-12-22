@@ -38,11 +38,6 @@ pub fn run() {
                 }
             };
 
-            // Initialize database
-            #[cfg(debug_assertions)]
-            let setup_started = std::time::Instant::now();
-            #[cfg(debug_assertions)]
-            eprintln!("[startup] initializing database");
             #[cfg(not(debug_assertions))]
             services::analytics::record_open(&app_data_dir, app.package_info().version.to_string());
 

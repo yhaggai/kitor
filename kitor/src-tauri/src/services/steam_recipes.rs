@@ -42,16 +42,6 @@ pub(crate) struct SteamProduct {
     #[serde(default)]
     pub(crate) executable_paths: Vec<String>,
 }
-impl SteamProduct {
-    pub(crate) fn supports_current_platform(&self) -> bool {
-        match self.platform.as_deref() {
-            Some("windows") => cfg!(target_os = "windows"),
-            Some("desktop") => cfg!(any(target_os = "macos", target_os = "windows")),
-            None => cfg!(target_os = "macos"),
-            _ => false,
-        }
-    }
-}
 
 pub(crate) fn safe_recipe_path(path: &str) -> bool {
     !path.is_empty()
