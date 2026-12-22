@@ -8,6 +8,7 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <PropertyGroup><DefaultItemExcludes>$(DefaultItemExcludes);native/rtl/**</DefaultItemExcludes></PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Mono.Cecil" Version="0.11.6" />
   </ItemGroup>

@@ -1,17 +1,18 @@
 import assert from "node:assert/strict";
 import { existsSync, mkdirSync, readFileSync as read, writeFileSync } from "node:fs";
-import { basename, join, resolve } from "node:path";
+import { basename, dirname, join, resolve } from "node:path";
 import { crc32 } from "node:zlib";
 import { saves, translate } from "./database.ts";
 import { apply, delta, hash } from "./delta.ts";
 import { fonts } from "./fonts.ts";
+import { reveal } from "./reveal.ts";
 import { unpack } from "./unity.ts";
 
 const base = resolve(import.meta.dirname, "..");
 const [win, mac] = process.argv.slice(2);
 assert(win && mac, "Provide the Windows depot root and the native Summer_mac.app");
-const version = "0.1.5",
-  release_revision = 9;
+const version = "0.1.6",
+  release_revision = 11;
 const load = (name: string) => JSON.parse(read(join(base, name), "utf8"));
 const write = (name: string, obj: unknown) =>
   writeFileSync(join(base, name), JSON.stringify(obj, null, 2) + "\n");
@@ -24,7 +25,18 @@ type FileSpec = {
 };
 const windows: FileSpec[] = manifest.platforms.windows.files;
 const donor = (i: number) => {
-  const item = windows[i],
+  // Keep the pre-RTL Windows save repair as a fixed input across rebuilds.
+  const item =
+      i === 4
+        ? {
+            ...windows[i],
+            installed_sha256: "ad4943bbf15c4a43672e56f1e6213f3f7c7a1ba26f1a04ad5d27ff8c546d6207",
+            source: {
+              path: "deltas/04-Assembly-CSharp.dll.bsdiff",
+              sha256: "0ab79ae306b0da9c077d09f2e231ebeb71e59aea54ce523267b224a5191f071c",
+            },
+          }
+        : windows[i],
     original = join(win, item.path),
     patch = join(base, item.source.path);
   assert.equal(hash(read(original)), item.original_sha256);
@@ -57,7 +69,7 @@ for (const platform of ["windows", "osx"] as const) {
         : donors.get(i)!
     ),
     Buffer.from(original[3]),
-    native ? saves(original[4]) : donors.get(4)!,
+    reveal(dirname(inputs[4]), native ? saves(original[4]) : donors.get(4)!),
   ];
   const checks = [];
   for (const i of [0, 1]) {
@@ -73,7 +85,7 @@ for (const platform of ["windows", "osx"] as const) {
   for (const [i, { path, original_sha256 }] of paths.entries()) {
     const installed_sha256 = hash(installed[i]);
     const asset =
-      !native && donors.has(i)
+      !native && i !== 4 && donors.has(i)
         ? windows[i].source.path
         : "deltas/" + platform + "/" + basename(path) + ".bsdiff";
     const dest = join(base, asset);
@@ -102,6 +114,8 @@ for (const platform of ["windows", "osx"] as const) {
   write(evidence, {
     ...load(evidence),
     patch_version: version,
+    download_version: version + "-download1",
+    download_release_revision: release_revision + 1,
     release_revision,
     files: files.map(({ path, original_sha256, installed_sha256 }) => ({
       path,

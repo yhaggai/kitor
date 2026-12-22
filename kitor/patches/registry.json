@@ -4277,17 +4277,17 @@
             }
           ],
           "language": "he",
-          "version": "0.1.5-download1",
-          "release_revision": 10,
+          "version": "0.1.6-download1",
+          "release_revision": 12,
           "author": "Kitor",
-          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-moomin-midsummer-madness-he-v0.1.5-download1/moomin-midsummer-madness-he-0.1.5-download1.zip",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-moomin-midsummer-madness-he-v0.1.6-download1/moomin-midsummer-madness-he-0.1.6-download1.zip",
           "source_type": "github",
-          "checksum": "d2841019a3a74410d230bfb3bccecc151f65f13e2b66ff2709dd2886544abd5e",
-          "file_size": 34182332,
-          "filename": "moomin-midsummer-madness-he-0.1.5-download1.zip",
+          "checksum": "b314c36a365530e630470cc31edce1e023ad0930943f37d4b0cbfd6343ff718d",
+          "file_size": 36453395,
+          "filename": "moomin-midsummer-madness-he-0.1.6-download1.zip",
           "post_install_script": null,
           "install_manifest": "patch.json",
-          "description": "Fresh Hebrew translation with niqqud and right-to-left layout for macOS and Windows Steam build 26887812. Includes dialogue, menus, journal, credits and fonts."
+          "description": "Fresh Hebrew translation with niqqud and right-to-left layout for macOS and Windows Steam build 26887812. Includes dialogue, menus, journal, credits, fonts, and localized artwork."
         }
       ],
       "behavior": {
