@@ -191,6 +191,7 @@ describe("PR scope", () => {
       "kitor/tools/check_translation_pr.ts",
       "kitor/tools/check_pr_scope.ts",
       "kitor/tools/check_pr_scope.test.ts",
+      "packages/registry/src/index.ts",
     ]) {
       expect(route([path])).toMatchObject({ installers: true, packages: true, package_games: "*" });
     }

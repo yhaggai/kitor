@@ -1,12 +1,15 @@
 /** Build and validate the game packages selected by PR classification. */
+
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { GameId, Platform } from "../../packages/registry/src/index";
 import {
   buildAll,
   compatibilityDownloads,
   digest,
+  isSelectedGame,
   ROOT,
   selectedPackageGames,
 } from "./build_download_packages";
@@ -23,20 +26,20 @@ const manifestTypes = [
   {
     pattern: "*/he/patch.windows.candidate.json",
     output: "dist/candidates",
-    options: { platform: "windows" },
+    options: { platform: Platform.Windows },
   },
   {
     pattern: "*/he/patch.osx.candidate.json",
     output: "dist/candidates",
-    options: { platform: "osx" },
+    options: { platform: Platform.MacOS },
   },
 ];
 
-export function packageBuildPlan(workspace: string, games?: ReadonlySet<string>) {
+export function packageBuildPlan(workspace: string, games?: ReadonlySet<GameId>) {
   return manifestTypes.flatMap(({ pattern, output, options }) =>
     [...new Bun.Glob(pattern).scanSync({ cwd: workspace, onlyFiles: true })]
       .sort()
-      .filter((path) => !games || games.has(path.replaceAll("\\", "/").split("/")[0]))
+      .filter((path) => !games || isSelectedGame(games, path.replaceAll("\\", "/").split("/")[0]))
       .map((path) => ({ manifest: join(workspace, path), output, options }))
   );
 }
@@ -44,18 +47,18 @@ export function packageBuildPlan(workspace: string, games?: ReadonlySet<string>)
 const run = (command: string, args: string[]) =>
   execFileSync(command, args, { cwd: ROOT, stdio: "inherit" });
 
-function prepareSelectedGames(games: ReadonlySet<string>) {
+function prepareSelectedGames(games: ReadonlySet<GameId>) {
   for (const game of [...games].sort()) {
     const root = join(ROOT, "patches-workspace", game);
     if (existsSync(root) && statSync(root).isDirectory()) {
       hydratePatchInputs(join(root, "patch.json"));
     }
   }
-  if (games.has("moomin-midsummer-madness")) {
+  if (games.has(GameId.Moomin)) {
     run("python", ["-m", "unittest", "discover", "-s", "kitor/tools", "-p", "test_moomin_*.py"]);
     run("bun", ["test", "kitor/tools/moomin_package.test.ts"]);
   }
-  if (games.has("undertale")) {
+  if (games.has(GameId.Undertale)) {
     run("python", [
       "-m",
       "unittest",
@@ -69,7 +72,11 @@ function prepareSelectedGames(games: ReadonlySet<string>) {
 }
 
 function rebuildLongestJourney() {
-  run("python", ["patches-workspace/tlj/he/build_steam.py", "--output", "dist/patches"]);
+  run("python", [
+    `patches-workspace/${GameId.TheLongestJourney}/he/build_steam.py`,
+    "--output",
+    "dist/patches",
+  ]);
   const registry = JSON.parse(readFileSync(join(ROOT, "kitor/patches/registry.json"), "utf8")) as {
     games: {
       scummvm_id: string;
@@ -77,7 +84,7 @@ function rebuildLongestJourney() {
     }[];
   };
   const patch = registry.games
-    .find((game) => game.scummvm_id === "tlj")
+    .find((game) => game.scummvm_id === GameId.TheLongestJourney)
     ?.patches.find((entry) => entry.version === "catalog-20261025-steam1");
   requirePackage(patch, "Missing Steam-specific Longest Journey registry patch");
   const archive = join(ROOT, "dist/patches", patch.filename);
@@ -96,7 +103,7 @@ function validateGamePackages(games = selectedPackageGames()) {
   for (const { manifest, output, options } of plan) {
     for (const artifact of build(manifest, join(ROOT, output), options)) console.log(artifact);
   }
-  if (!games || games.has("tlj")) rebuildLongestJourney();
+  if (!games || games.has(GameId.TheLongestJourney)) rebuildLongestJourney();
   const downloads = join(ROOT, "dist/download-patches");
   for (const [artifact] of buildAll(downloads, false, games)) console.log(artifact);
   for (const [artifact] of compatibilityDownloads(downloads, games)) console.log(artifact);

@@ -1,3 +1,21 @@
+/** Game IDs referenced by application and packaging logic. The catalog may add new IDs. */
+export const GameId = {
+  Moomin: "moomin-midsummer-madness",
+  Undertale: "undertale",
+  TheLongestJourney: "tlj",
+  DayOfTheTentacle: "tentacle",
+  PajamaSam: "pajama",
+  SpaceQuest4: "sq4",
+} as const;
+type KnownGameId = (typeof GameId)[keyof typeof GameId];
+declare const gameIdBrand: unique symbol;
+export type GameId = KnownGameId | (string & { readonly [gameIdBrand]: true });
+
+/** Validate IDs discovered from registry JSON, paths, or CI inputs. */
+export function isGameId(value: string): value is GameId {
+  return /^[a-zA-Z0-9_-]+$/u.test(value);
+}
+
 /** Shared registry vocabulary. Wire values remain compatible with the Rust API. */
 export const Platform = {
   Windows: "windows",

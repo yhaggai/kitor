@@ -2,6 +2,7 @@ import { describe, expect, test } from "bun:test";
 import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { GameId } from "../../packages/registry/src/index";
 import {
   buildAll,
   buildDownload,
@@ -45,7 +46,7 @@ describe("download packages", () => {
         readFileSync(join(ROOT, "kitor/patches/download-packages.json"), "utf8")
       );
       const game = registry.games.find(
-        (entry: { scummvm_id: string }) => entry.scummvm_id === "sq4"
+        (entry: { scummvm_id: string }) => entry.scummvm_id === GameId.SpaceQuest4
       );
       const patch = game.patches.find((entry: { language: string }) => entry.language === "he");
       const [path, metadata] = buildDownload(game, patch, index.sq4, directory);
@@ -66,9 +67,9 @@ describe("download packages", () => {
   test("builds only selected game downloads and skips unrelated compatibility archives", () => {
     const directory = mkdtempSync(join(tmpdir(), "kitor-download-scope-test-"));
     try {
-      const selected = new Set(["sq4"]);
+      const selected = new Set([GameId.SpaceQuest4]);
       const results = buildAll(directory, false, selected);
-      expect(results.map(([, game]) => game.scummvm_id)).toEqual(["sq4"]);
+      expect(results.map(([, game]) => game.scummvm_id)).toEqual([GameId.SpaceQuest4]);
       expect(compatibilityDownloads(directory, selected)).toEqual([]);
       expect(readdirSync(directory)).toEqual([results[0][2].filename]);
     } finally {

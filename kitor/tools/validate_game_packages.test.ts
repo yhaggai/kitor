@@ -2,6 +2,7 @@ import { describe, expect, test } from "bun:test";
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, relative } from "node:path";
+import { GameId } from "../../packages/registry/src/index";
 import { selectedPackageGames } from "./build_download_packages";
 import { packageBuildPlan } from "./validate_game_packages";
 
@@ -9,7 +10,7 @@ describe("game package validation plan", () => {
   test("scope parses game IDs and rejects paths", () => {
     expect(selectedPackageGames("*")).toBeUndefined();
     expect(selectedPackageGames("moomin,undertale,moomin")).toEqual(
-      new Set(["moomin", "undertale"])
+      new Set(["moomin", GameId.Undertale])
     );
     expect(() => selectedPackageGames("../game")).toThrow("Invalid package game scope");
   });
@@ -28,7 +29,7 @@ describe("game package validation plan", () => {
         mkdirSync(dirname(manifest), { recursive: true });
         writeFileSync(manifest, "{}");
       }
-      const plan = packageBuildPlan(workspace, new Set(["moomin"]));
+      const plan = packageBuildPlan(workspace, selectedPackageGames("moomin"));
       expect(
         plan.map((entry) => ({
           ...entry,
@@ -48,9 +49,11 @@ describe("game package validation plan", () => {
       ]);
       expect(packageBuildPlan(workspace).length).toBe(5);
       expect(
-        packageBuildPlan(workspace, new Set(["tentacle"])).map((entry) => entry.options)
+        packageBuildPlan(workspace, new Set([GameId.DayOfTheTentacle])).map(
+          (entry) => entry.options
+        )
       ).toEqual([{}, { universal: true }]);
-      expect(packageBuildPlan(workspace, new Set(["missing"]))).toEqual([]);
+      expect(packageBuildPlan(workspace, selectedPackageGames("missing"))).toEqual([]);
     } finally {
       rmSync(workspace, { recursive: true, force: true });
     }

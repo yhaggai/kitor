@@ -1,4 +1,5 @@
 /** Package formerly embedded translations without changing platform or edition plans. */
+
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import {
@@ -13,6 +14,7 @@ import {
 import { tmpdir } from "node:os";
 import { basename, dirname, join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
+import { GameId, isGameId } from "../../packages/registry/src/index";
 import { requirePackage, validate } from "./build_patch_packages";
 import { writeStoredZip } from "./zip_store";
 
@@ -27,21 +29,30 @@ export const digest = (data: Uint8Array): string => createHash("sha256").update(
 
 export function selectedPackageGames(
   scope = process.env.KITOR_PACKAGE_GAMES
-): Set<string> | undefined {
+): Set<GameId> | undefined {
   if (!scope || scope === "*") return undefined;
   const games = scope.split(",");
-  requirePackage(
-    games.every((game) => /^[a-zA-Z0-9_-]+$/u.test(game)),
-    "Invalid package game scope"
-  );
+  requirePackage(games.every(isGameId), "Invalid package game scope");
   return new Set(games);
 }
 
-export function compatibilityDownloads(output: string, games?: Set<string>): [string, Json][] {
+export function isSelectedGame(games: ReadonlySet<GameId>, id: string): boolean {
+  return isGameId(id) && games.has(id);
+}
+
+export function compatibilityDownloads(
+  output: string,
+  games?: ReadonlySet<GameId>
+): [string, Json][] {
   const results: [string, Json][] = [];
   mkdirSync(output, { recursive: true });
   for (const [identity, entry] of Object.entries(json(COMPAT_INDEX)) as [string, Json][]) {
-    if (games && !games.has(identity) && !games.has(entry.source.split("/")[1])) continue;
+    if (
+      games &&
+      !isSelectedGame(games, identity) &&
+      !isSelectedGame(games, entry.source.split("/")[1])
+    )
+      continue;
     const source = resolve(ROOT, entry.source);
     requirePackage(source.startsWith(ROOT + sep), "Compatibility package escapes repository");
     requirePackage(
@@ -85,7 +96,8 @@ export function buildDownload(
     "Download platforms differ from catalog support"
   );
   for (const [platform, editions] of Object.entries(plans) as [string, Json][]) {
-    const expected = game.scummvm_id === "tentacle" ? ["classic", "remastered"] : ["default"];
+    const expected =
+      game.scummvm_id === GameId.DayOfTheTentacle ? ["classic", "remastered"] : ["default"];
     requirePackage(
       JSON.stringify(Object.keys(editions).sort()) === JSON.stringify(expected.sort()),
       "Unexpected edition selection"
@@ -131,7 +143,7 @@ export function buildDownload(
 export function buildAll(
   output: string,
   updateRegistry = false,
-  games?: Set<string>
+  games?: ReadonlySet<GameId>
 ): [string, Json, Json][] {
   const previous = readFileSync(REGISTRY, "utf8");
   const registry = JSON.parse(previous);
@@ -139,9 +151,11 @@ export function buildAll(
   for (const [identity, plans] of Object.entries(json(INDEX)) as [string, Json][]) {
     if (
       games &&
-      !games.has(identity) &&
+      !isSelectedGame(games, identity) &&
       !Object.values(plans).some((editions: Json) =>
-        Object.values(editions).some((source) => games.has(String(source).split("/")[1]))
+        Object.values(editions).some((source) =>
+          isSelectedGame(games, String(source).split("/")[1])
+        )
       )
     )
       continue;

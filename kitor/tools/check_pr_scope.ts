@@ -1,8 +1,10 @@
 /** Route PR checks using the same shallow comparison as translation validation. */
+
 import { execFileSync } from "node:child_process";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { isDeepStrictEqual } from "node:util";
+import { GameId, isGameId } from "../../packages/registry/src/index";
 import { parseJson, translationOnly } from "./check_translation_pr";
 
 const INSTALLERS_PATHS = [
@@ -13,11 +15,12 @@ const INSTALLERS_PATHS = [
   "kitor/native-steam/**",
   "kitor/public/**",
   "packages/ui/**",
+  "packages/registry/**",
   // Downloadable patch data and catalog release metadata are validated by
   // package CI. Keep the trusted Windows decoder and app-specific tables.
   "kitor/patches/bundled-assets.json",
   "kitor/patches/compat-downloads.json",
-  "patches-workspace/pajama/he/payload/xdelta3.exe",
+  `patches-workspace/${GameId.PajamaSam}/he/payload/xdelta3.exe`,
   "kitor/tests/**",
   "kitor/tools/app_release.ts",
   "kitor/tools/app_release.test.ts",
@@ -42,6 +45,7 @@ const PACKAGES_PATHS = [
   "kitor/tools/check_translation_pr.ts",
   "patches-workspace/**",
   "kitor/tools/**",
+  "packages/registry/**",
   "kitor/src-tauri/**",
   "kitor/patches/**",
   ".github/workflows/validate-patch-packages.yml",
@@ -53,7 +57,7 @@ const PACKAGES_PATHS = [
 ];
 
 export const PATCH_INPUTS = "kitor/tools/patch-build-inputs.json";
-export const WINDOWS_DECODER = "patches-workspace/pajama/he/payload/xdelta3.exe";
+export const WINDOWS_DECODER = `patches-workspace/${GameId.PajamaSam}/he/payload/xdelta3.exe`;
 export const REGISTRY = "kitor/patches/registry.json";
 export const DOWNLOAD_INDEX = "kitor/patches/download-packages.json";
 
@@ -164,9 +168,7 @@ export function classify({ paths, translationOnly: only, readRevision, base }: C
           path.endsWith(".md") || (path.startsWith(".github/workflows/") && /\.ya?ml$/u.test(path))
       ),
     package_games:
-      allGames || [...games].some((game) => !/^[a-zA-Z0-9_-]+$/u.test(game))
-        ? "*"
-        : [...games].sort().join(",") || "*",
+      allGames || ![...games].every(isGameId) ? "*" : [...games].sort().join(",") || "*",
   };
 }
 
