@@ -3,6 +3,10 @@ name: Validate patch packages
 on:
   workflow_call:
     inputs:
+      games:
+        description: Comma-separated affected game IDs, or '*' for all
+        type: string
+        default: "*"
       upload_artifacts:
         description: Upload unverified artifacts
         type: boolean
@@ -29,20 +33,25 @@ jobs:
       matrix:
         os: [windows-latest, macos-latest]
     runs-on: ${{ matrix.os }}
+    env:
+      KITOR_PACKAGE_GAMES: ${{ inputs.games || '*' }}
     steps:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
         with:
           persist-credentials: false
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
-          python-version: '3.12'
+          python-version: "3.12"
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
         with:
-          bun-version: '1.3.2'
+          bun-version: "1.3.2"
       - name: Hydrate verified Cloudflare R2 patch inputs
+        if: env.KITOR_PACKAGE_GAMES == '*'
         run: bun kitor/tools/hydrate_patch_inputs.ts
       - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
+        if: env.KITOR_PACKAGE_GAMES == '*'
       - name: Cache Cargo dependencies
+        if: env.KITOR_PACKAGE_GAMES == '*'
         uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
         with:
           key: ${{ matrix.os }}
@@ -50,69 +59,49 @@ jobs:
             kitor/src-tauri
             kitor/tools/lifecycle-harness
       - name: Build disposable validation CLI
+        if: env.KITOR_PACKAGE_GAMES == '*'
         run: cargo build --manifest-path kitor/tools/lifecycle-harness/Cargo.toml --locked --bin validate_owned_games
       - name: Compile native classic Tentacle installer
+        if: env.KITOR_PACKAGE_GAMES == '*'
         run: cargo build --release --locked --manifest-path kitor/tools/lifecycle-harness/Cargo.toml --bin tentacle_patch
       - name: Compile native Mac remastered candidate
-        if: runner.os == 'macOS'
+        if: runner.os == 'macOS' && env.KITOR_PACKAGE_GAMES == '*'
         run: cargo build --release --locked --manifest-path kitor/tools/lifecycle-harness/Cargo.toml --bin tentacle_remastered_patch
       - name: Test remaining Python tools and game builders
+        if: env.KITOR_PACKAGE_GAMES == '*'
         run: python -m unittest discover -s kitor/tools -p "test_*.py"
       - name: Install TypeScript tool dependencies
         run: bun install --frozen-lockfile --ignore-scripts
       - name: Test TypeScript build tools
-        run: bun test kitor/tools/register_patch_inputs.test.ts kitor/tools/hydrate_patch_inputs.test.ts kitor/tools/build_patch_packages.test.ts kitor/tools/build_download_packages.test.ts kitor/tools/publish_patch_releases.test.ts kitor/tools/check_translation_pr.test.ts kitor/tools/moomin_package.test.ts kitor/tools/update_owned_patch_catalog.test.ts kitor/tools/build_windows_validation_bundle.test.ts
+        if: env.KITOR_PACKAGE_GAMES == '*'
+        run: bun test kitor/tools/register_patch_inputs.test.ts kitor/tools/hydrate_patch_inputs.test.ts kitor/tools/build_patch_packages.test.ts kitor/tools/build_download_packages.test.ts kitor/tools/publish_patch_releases.test.ts kitor/tools/check_translation_pr.test.ts kitor/tools/check_pr_scope.test.ts kitor/tools/validate_game_packages.test.ts kitor/tools/moomin_package.test.ts kitor/tools/update_owned_patch_catalog.test.ts kitor/tools/build_windows_validation_bundle.test.ts
       - name: Test legacy delta conversion
+        if: env.KITOR_PACKAGE_GAMES == '*'
         run: bun test kitor/tools/convert_legacy_delta.test.ts
       - name: Test native selective installation and restoration fixtures
+        if: env.KITOR_PACKAGE_GAMES == '*'
         run: bun kitor/tools/run_lifecycle_tests.ts
       - name: Test translation update database recovery
+        if: env.KITOR_PACKAGE_GAMES == '*'
         working-directory: kitor/src-tauri
         env:
-          CARGO_PROFILE_TEST_DEBUG: '0'
-          CARGO_INCREMENTAL: '0'
+          CARGO_PROFILE_TEST_DEBUG: "0"
+          CARGO_INCREMENTAL: "0"
         run: cargo test --lib restore_tests::update_reconciles_stale_database_and_restore_preserves_unrelated_files
       - name: Test catalog behavior and package dispatch
+        if: env.KITOR_PACKAGE_GAMES == '*'
         working-directory: kitor/src-tauri
         shell: bash
         env:
-          CARGO_PROFILE_TEST_DEBUG: '0'
-          CARGO_INCREMENTAL: '0'
+          CARGO_PROFILE_TEST_DEBUG: "0"
+          CARGO_INCREMENTAL: "0"
         run: |
           cargo test --lib services::game_behavior::
           cargo test --lib services::package_source::
           cargo test --lib services::patch_state::
           cargo test --lib services::steam_download_service::capability_tests
-      - name: Validate and build all installable manifests
-        shell: python
-        run: |
-          import pathlib, subprocess, sys
-          manifests = sorted(pathlib.Path('patches-workspace').glob('*/*/patch.json'))
-          if not manifests:
-              raise SystemExit('No installable manifests found')
-          for manifest in manifests:
-              subprocess.run(['bun', 'kitor/tools/build_patch_packages.ts', str(manifest), '--output', 'dist/patches'], check=True)
-          for manifest in sorted(pathlib.Path('patches-workspace').glob('*/he/patch.remastered-source.json')):
-              subprocess.run(['bun', 'kitor/tools/build_patch_packages.ts', str(manifest), '--universal', '--output', 'dist/patches'], check=True)
-          for manifest in sorted(pathlib.Path('patches-workspace').glob('*/he/patch.windows.candidate.json')):
-              subprocess.run(['bun', 'kitor/tools/build_patch_packages.ts', str(manifest), '--platform', 'windows', '--output', 'dist/candidates'], check=True)
-          for manifest in sorted(pathlib.Path('patches-workspace').glob('*/he/patch.osx.candidate.json')):
-              subprocess.run(['bun', 'kitor/tools/build_patch_packages.ts', str(manifest), '--platform', 'osx', '--output', 'dist/candidates'], check=True)
-      - name: Rebuild the Steam-specific Longest Journey package
-        shell: python
-        run: |
-          import hashlib, json, pathlib, subprocess, sys
-          subprocess.run([sys.executable, 'patches-workspace/tlj/he/build_steam.py', '--output', 'dist/patches'], check=True)
-          registry = json.loads(pathlib.Path('kitor/patches/registry.json').read_text(encoding='utf-8'))
-          game = next(game for game in registry['games'] if game['scummvm_id'] == 'tlj')
-          patch = next(patch for patch in game['patches'] if patch['version'] == 'catalog-20261025-steam1')
-          archive = pathlib.Path('dist/patches') / patch['filename']
-          with archive.open('rb') as stream:
-              checksum = hashlib.file_digest(stream, 'sha256').hexdigest()
-          if checksum != patch['checksum'] or archive.stat().st_size != patch['file_size']:
-              raise SystemExit('Steam patch archive does not match the registry')
-      - name: Validate on-demand archive checksums and catalog coverage
-        run: bun kitor/tools/build_download_packages.ts
+      - name: Validate and build selected game packages
+        run: bun kitor/tools/validate_game_packages.ts
       - name: Upload requested unverified package builds
         if: github.event_name == 'workflow_dispatch' && inputs.upload_artifacts
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
