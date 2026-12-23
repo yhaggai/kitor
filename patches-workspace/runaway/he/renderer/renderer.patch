@@ -32,7 +32,7 @@
   *
   */
  
-+#ifdef MACOSX
++#if defined(MACOSX) || defined(_WIN32)
 +#include "hollywood/runaway/runaway1/hebrew_render.h"
 +#endif
 +
@@ -44,7 +44,7 @@
  		Choice &choice = _choices[i - 1];
  		choice.lines.clear();
 -		font.wordWrapText(texts[i - 1], textWidth, choice.lines);
-+		#ifdef MACOSX
++		#if defined(MACOSX) || defined(_WIN32)
 +		if (hasHebrew(texts[i - 1]))
 +			wrapHebrew(texts[i - 1], textWidth, choice.lines);
 +		else
@@ -58,7 +58,7 @@
  	for (const Choice &choice : _choices) {
  		const uint16 color = RunawayFont::getColor(pointerEnabled && choice.rect.contains(mouse) ? 16 : 15);
 -		font.drawChar(screen.surfacePtr(), '~', kChoiceLeft, choice.rect.top, color);
-+#ifdef MACOSX
++#if defined(MACOSX) || defined(_WIN32)
 +		if (!choice.lines.empty() && hasHebrew(choice.lines.front())) {
 +			const int x = screen.w - kChoiceLeft - 1;
 +			for (int dy = -4; dy <= 4; ++dy)
@@ -69,7 +69,7 @@
  		int y = choice.rect.top;
  		for (const Common::U32String &line : choice.lines) {
 -			font.drawString(screen.surfacePtr(), line, kChoiceLeft + markerWidth, y, screen.w - 2 * kChoiceLeft - markerWidth, color);
-+			#ifdef MACOSX
++			#if defined(MACOSX) || defined(_WIN32)
 +			if (hasHebrew(line))
 +				drawHebrewLine(screen.surfacePtr(), line, kChoiceLeft, y, screen.w - 2 * kChoiceLeft - markerWidth, color, Graphics::kTextAlignRight);
 +			else
@@ -82,7 +82,7 @@
  
  void drawRunawayCaption(Graphics::ManagedSurface &screen, const RunawayFont &font, const Common::U32String &text,
  		uint16 color, int offset) {
-+#ifdef MACOSX
++#if defined(MACOSX) || defined(_WIN32)
 +    if (hasHebrew(text)) {
 +        drawHebrewLine(screen.surfacePtr(), text, kTextMargin, kTextTop + offset, screen.w - 2 * kTextMargin, color, Graphics::kTextAlignCenter);
 +        return;
@@ -97,7 +97,7 @@
  		uint16 color, int lineHeight) {
  	Common::Array<Common::U32String> lines;
 -	font.wordWrapText(text, screen.w - 2 * kTextMargin, lines);
-+	#ifdef MACOSX
++	#if defined(MACOSX) || defined(_WIN32)
 +	if (hasHebrew(text)) {
 +		wrapHebrew(text, screen.w - 2 * kTextMargin, lines);
 +	} else
@@ -113,7 +113,7 @@
   *
   */
 +
-+#ifdef MACOSX
++#if defined(MACOSX) || defined(_WIN32)
 +#include "hollywood/runaway/runaway1/hebrew_render.h"
 +#endif
  
@@ -124,7 +124,7 @@
  }
  
 +int RunawayFont::getStringWidth(const Common::U32String &text) const {
-+#ifdef MACOSX
++#if defined(MACOSX) || defined(_WIN32)
 +	if (hasHebrew(text))
 +		return hebrewWidth(text);
 +#endif
@@ -138,7 +138,7 @@
  
  void RunawayFont::drawMenuString(Graphics::Surface *dst, const Common::U32String &text, int x, int y, int width,
  		uint16 color, Graphics::TextAlign align) const {
-+#ifdef MACOSX
++#if defined(MACOSX) || defined(_WIN32)
 +    if (hasHebrew(text)) {
 +        drawHebrewLine(dst, text, x, y, width, color, align);
 +        return;
@@ -391,7 +391,7 @@
   *
   */
  
-+#ifdef MACOSX
++#if defined(MACOSX) || defined(_WIN32)
 +#include "hollywood/runaway/runaway1/hebrew_render.h"
 +#endif
 +#include "hollywood/runaway/runaway1/strings.h"
@@ -411,7 +411,7 @@
  	if (_step == kMontage)
  		_video.draw(screen, Common::Rect(256, 232, 656, 466));
  	if (!_chapterTitle.empty() && (_step == kChapter || _step == kChapterGesture || _step == kChapterExpression)) {
-+#ifdef MACOSX
++#if defined(MACOSX) || defined(_WIN32)
 +		if (drawHebrewChapter(screen.surfacePtr(), RunawayStrings::chapterTitle(_chapter), kRunawayViewportTop))
 +			return;
 +#endif
@@ -489,3 +489,9 @@
  		const uint16 readyCue = 248;
  		if ((cue == readyCue || cue == readyCue + 1) && !strcmp(archive, "DATAACA0.000")) {
  			// The English dub puts "Ready..." and "No need to put any more gunpowder on it."
+--- a/engines/hollywood/module.mk
++++ b/engines/hollywood/module.mk
+@@ -151,1 +151,2 @@
+-	runaway/runaway1/font.o \
++	runaway/runaway1/font.o \
++	runaway/runaway1/hebrew_win32.o \

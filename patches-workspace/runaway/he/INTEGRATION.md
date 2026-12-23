@@ -9,7 +9,8 @@ Install the owned Windows Steam edition directly through Kitor on both macOS and
 - [ ] Render the bilingual box and banner at library and detail sizes.
 - [x] macOS Steam import, folder detection and repeat scanning on the owned edition.
 - [ ] Validate patch installation, launch and rollback on macOS through Kitor.
-- [ ] Build a Windows Hebrew renderer and verify native playback.
+- [ ] Verify native Windows playback.
+- [x] Cross-compile the Windows x64 renderer and confirm Uniscribe imports.
 - [ ] Validate patch installation, launch and rollback on Windows through Kitor.
 
 Standalone macOS tests covered the Hebrew menu, chapter cards, choices, subtitles and persistence across restarts. Kitor launch is a separate verification gate.

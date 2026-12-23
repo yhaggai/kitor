@@ -1,8 +1,10 @@
-// macOS experimental Hebrew rendering for Runaway.
+// Hebrew text shaping for the Steam Windows edition on macOS and Windows.
 #ifndef HOLLYWOOD_RUNAWAY_HEBREW_RENDER_H
 #define HOLLYWOOD_RUNAWAY_HEBREW_RENDER_H
+#ifdef MACOSX
 #include <CoreText/CoreText.h>
 #include <CoreGraphics/CoreGraphics.h>
+#endif
 #include "common/array.h"
 
 #include "common/ustr.h"
@@ -17,6 +19,12 @@ inline bool hasHebrew(const Common::U32String &text) {
     return false;
 }
 
+#ifdef _WIN32
+int windowsHebrewLine(const char *, int, unsigned char *, int, int, int);
+inline int hebrewWidth(const Common::U32String &text) {
+    return windowsHebrewLine(text.encode().c_str(), 20, nullptr, 0, 0, 0);
+}
+#else
 inline CTLineRef hebrewLine(const Common::U32String &text, int size = 20) {
     const Common::String utf8 = text.encode();
     CFStringRef str = CFStringCreateWithBytes(kCFAllocatorDefault,
@@ -45,6 +53,7 @@ inline int hebrewWidth(const Common::U32String &text) {
     return width;
 }
 
+#endif
 inline void wrapHebrew(const Common::U32String &text, int width, Common::Array<Common::U32String> &lines) {
     Common::U32String line, word;
     for (uint i = 0; i <= text.size(); ++i) {
@@ -79,17 +88,24 @@ inline void drawHebrewLine(Graphics::Surface *dst, const Common::U32String &text
         int x, int y, int width, uint16 color, Graphics::TextAlign align, int size = 20) {
     if (width <= 0 || dst->format.bytesPerPixel != 2 || text.empty())
         return;
+    const int left = x;
+#ifndef _WIN32
     CTLineRef line = hebrewLine(text, size);
     int advance = (int)(CTLineGetTypographicBounds(line, nullptr, nullptr, nullptr) + 1);
-    int left = x;
     if (align == Graphics::kTextAlignCenter)
         x += (width - advance) / 2;
     else if (align == Graphics::kTextAlignRight)
         x += width - advance;
+#endif
     const int height = size * 7 / 5;
     Common::Array<byte> mask;
     mask.resize(width * height);
     memset(mask.data(), 0, mask.size());
+#ifdef _WIN32
+    const int alignment = align == Graphics::kTextAlignCenter ? 1 : align == Graphics::kTextAlignRight ? 2 : 0;
+    windowsHebrewLine(text.encode().c_str(), size, mask.data(), width, height, alignment);
+    {
+#else
     CGColorSpaceRef space = CGColorSpaceCreateDeviceGray();
     CGContextRef context = CGBitmapContextCreate(mask.data(), width, height, 8, width, space, kCGImageAlphaNone);
     CGColorSpaceRelease(space);
@@ -99,6 +115,7 @@ inline void drawHebrewLine(Graphics::Surface *dst, const Common::U32String &text
         CGContextSetTextPosition(context, x - left, height - size);
         CTLineDraw(line, context);
         CGContextRelease(context);
+#endif
         for (int row = 0; row < height; ++row) {
             if (y + row < 0 || y + row >= dst->h)
                 continue;
@@ -118,7 +135,9 @@ inline void drawHebrewLine(Graphics::Surface *dst, const Common::U32String &text
             }
         }
     }
+#ifndef _WIN32
     CFRelease(line);
+#endif
 }
 
 // The retail lettering is a separate patch centered at (380,220) in the viewport.
