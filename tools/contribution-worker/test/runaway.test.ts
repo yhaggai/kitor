@@ -80,9 +80,9 @@ test("Runaway desktop catalog corrections reach the Worker and produce a single 
       .bind(await hash(token), Math.floor(Date.now() / 1000) + 3600)
       .run();
     for (const [id, key, value] of [
-      ["runaway", "stage202-large.572", "יֵשׁ לְמַלֵּא אֶת הַגִּלָּיוֹן הָרְפוּאִי תְּחִלָּה."],
-      ["runaway-interface", "action.2020.look.1", "מַבָּט עַל @"],
-      ["runaway-chapters", "chapter.4", "מִפְגָּשִׁים מֵהַסּוּג\nהָרְבִיעִי!"],
+      ["runaway", "stage202-large.572", "יש למלא את הגיליון הרפואי תחילה."],
+      ["runaway-interface", "action.2020.look.1", "מבט על @"],
+      ["runaway-chapters", "chapter.4", "מפגשים מהסוג\nהרביעי!"],
     ]) {
       const config = catalog(id);
       path = config.path;

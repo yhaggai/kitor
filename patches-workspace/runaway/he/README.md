@@ -12,6 +12,8 @@ bun kitor/tools/build_patch_packages.ts --output dist/patches --universal patche
 
 The resulting archive is `runaway-he-0.1.0-resource-beta.1.zip`. Its manifest verifies both original resources before applying the deltas and verifies the installed hashes. Kitor's lifecycle retains exactly those two originals for uninstall. Windows uses the reviewed xdelta3 decoder and macOS uses xdelta3. No custom ScummVM executable or complete game resource is bundled.
 
+The local candidate has no published registry download yet. Add it to `kitor/patches/download-packages.json` when its reviewed release and registry patch record are ready.
+
 See the [resource-only builder](resource-probe/README.md) and [Windows verification](resource-probe/windows-test/WINDOWS-RESULTS.md) for rebuilding and testing with the owned Steam edition. The pointed sample and earlier custom renderer remain historical experiments; the package contains only the unpointed deltas.
 
 ## Earlier custom ScummVM experiment
@@ -20,7 +22,7 @@ The playable Hebrew draft covers 2,009 interface and action entries, 5,592 dialo
 
 ## Editable catalogs
 
-Use Node 24.10.0 in this directory. The three authoritative UTF-8 CSVs share the header `id,source,translation`. Edit only `translation` in logical Hebrew order with full niqqud. Keep whitespace, placeholders and title line breaks intact. The original English dialogue uses % for apostrophes. Use ordinary Hebrew punctuation in its translation.
+Use Node 24.10.0 in this directory. The three authoritative UTF-8 CSVs share the header `id,source,translation`. Edit only `translation` in logical Hebrew order. Niqqud is optional; the current resource-only package strips it from the dialogue catalog. Keep whitespace, placeholders and title line breaks intact. The original English dialogue uses % for apostrophes. Use ordinary Hebrew punctuation in its translation.
 
 | Kitor catalog     | File                                   | Editable rows |
 | ----------------- | -------------------------------------- | ------------: |

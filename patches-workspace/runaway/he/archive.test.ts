@@ -1,8 +1,11 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { readFileSync } from "node:fs";
+import { copyFileSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, resolve } from "node:path";
 import test from "node:test";
 import { parse } from "csv-parse/sync";
+import { stringify } from "csv-stringify/sync";
 
 const original = "local/Runaway.app/Contents/Resources/hollywood.dat";
 const overlay = "local/he/hollywood.dat";
@@ -65,4 +68,41 @@ test("all packaged ID and text pairs match the three editable catalogs", () => {
   }
   assert.equal(expected.size, 0);
   assert.equal(offset, data.length);
+});
+
+test("the historical overlay builder accepts unpointed contributor corrections", () => {
+  const directory = mkdtempSync(join(tmpdir(), "runaway-hebrew-test-"));
+  try {
+    for (const name of ["dialogue.source.csv", "source.en.po"]) {
+      copyFileSync(name, join(directory, name));
+    }
+    const corrections = [
+      ["dialogue.csv", "stage202-large.572", "יש למלא את הגיליון הרפואי תחילה."],
+      ["catalog.csv", "action.2020.look.1", "מבט על @"],
+      ["chapters.csv", "chapter.1", "העירו אותי לפני שאמות"],
+    ] as const;
+    for (const [file, key, translation] of corrections) {
+      const rows: { id: string; source: string; translation: string }[] = parse(
+        readFileSync(file),
+        {
+          columns: true,
+        }
+      );
+      const row = rows.find((entry) => entry.id === key);
+      assert(row);
+      row.translation = translation;
+      writeFileSync(join(directory, file), stringify(rows, { header: true }));
+    }
+    execFileSync(
+      process.execPath,
+      [resolve("build.ts"), resolve(original), join(directory, "he")],
+      {
+        cwd: directory,
+      }
+    );
+    const data = extract(join(directory, "he/hollywood.dat"), member);
+    for (const [, , translation] of corrections) assert(data.includes(Buffer.from(translation)));
+  } finally {
+    rmSync(directory, { recursive: true, force: true });
+  }
 });

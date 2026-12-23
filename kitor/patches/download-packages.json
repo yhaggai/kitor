@@ -91,13 +91,5 @@
     "osx": {
       "default": "patches-workspace/truberbrook/he/patch.osx.candidate.json"
     }
-  },
-  "runaway": {
-    "windows": {
-      "default": "patches-workspace/runaway/he/patch.json"
-    },
-    "osx": {
-      "default": "patches-workspace/runaway/he/patch.json"
-    }
   }
 }

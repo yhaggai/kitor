@@ -51,8 +51,6 @@ for (const { id, source: original, translation } of rows) {
   const markers = (text: string) =>
     (text.match(dialogue ? /[@#]/g : /%[duis]|[%@#]/g) ?? []).join("|");
   if (markers(original) !== markers(translation)) throw Error("Changed placeholders " + id);
-  if (/[א-ת]/.test(translation) && !/[\u05b0-\u05bc\u05c7]/.test(translation))
-    throw Error("Missing niqqud " + id);
   const key = Buffer.from(id);
   const text = Buffer.from(translation);
   const sizes = Buffer.alloc(4);
