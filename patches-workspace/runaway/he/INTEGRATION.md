@@ -1,0 +1,25 @@
+# Runaway — הרפתקה בדרכים
+
+## Integration goal
+
+Install the owned Windows Steam edition directly through Kitor on both macOS and Windows. Apply and remove the Hebrew overlay reversibly. Launch the matching Hebrew-capable ScummVM from Kitor, validate RTL and niqqud in both environments, and verify the library and details artwork. The integration is under review in a draft PR. The artwork is hosted on Cloudflare. No authenticated Steam CI runs or patch release are authorized.
+
+## Verification gates
+
+- [ ] Render the bilingual box and banner at library and detail sizes.
+- [x] macOS Steam import, folder detection and repeat scanning on the owned edition.
+- [ ] Validate patch installation, launch and rollback on macOS through Kitor.
+- [ ] Build a Windows Hebrew renderer and verify native playback.
+- [ ] Validate patch installation, launch and rollback on Windows through Kitor.
+
+Standalone macOS tests covered the Hebrew menu, chapter cards, choices, subtitles and persistence across restarts. Kitor launch is a separate verification gate.
+
+## macOS Steam verification
+
+On 2026-12-23 the live Kitor test downloaded app 7210 depot 7213 through the local Steam session, registered the managed game directory in a temporary database, detected its installation root and retained a single entry through two scans and a second install request. The test took 62.20 seconds. The temporary library used a canonical path to satisfy installation safety checks. Run from kitor/src-tauri with an entitled account and sufficient free disk space.
+
+```sh
+cargo test --locked --lib runaway_steam_download_and_register -- --ignored
+```
+
+All four artwork objects matched their local bytes on two public checks. Six transformed cover responses decoded successfully. The production manifests retained their previous entries. See assets/game-boxes/runaway-upload-verification.json.

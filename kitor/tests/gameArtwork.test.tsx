@@ -55,3 +55,16 @@ test.each([
   expect(html).toContain(`src="${hebrewUrl}"`);
   expect(html).toContain('data-language="he"');
 });
+
+test("Runaway resolves both Cloudflare covers for the Steam edition", () => {
+  const covers = getCatalogCovers("runaway");
+  const html = renderToStaticMarkup(
+    <GameCover game={{ id: "runaway", title: "Runaway", status: "available", covers }} />
+  );
+  for (const language of ["en", "he"] as const) {
+    const src = covers?.[language].src;
+    expect(src).toStartWith("https://assets.kitor.click/cdn-cgi/image/");
+    expect(src).toContain(`/covers/runaway/${language}/`);
+    expect(html).toContain(`src="${src}"`);
+  }
+});

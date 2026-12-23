@@ -1,0 +1,126 @@
+--- a/engines/hollywood/runaway/runaway1/strings.cpp
++++ b/engines/hollywood/runaway/runaway1/strings.cpp
+@@ -100,7 +100,7 @@
+ 	return Common::U32String(store.largeTextRecord(id), page);
+ }
+ 
+-bool RunawayStrings::load() {
++bool RunawayStrings::load(bool enableHebrew) {
+ 	_text.clear();
+ 	hebrewDialogue.clear();
+ 	Common::ScopedPtr<Common::Archive> archive(Common::makeZipArchive("hollywood.dat"));
+@@ -136,7 +136,8 @@
+ 	if (language && !loadCatalog(*archive, "runaway", language)) {
+ 		return false;
+ 	}
+-	if (_language == Common::EN_ANY && archive->hasFile(Common::Path("runaway/he.dat"))) {
++	_hasHebrewOption = _language == Common::EN_ANY && archive->hasFile(Common::Path("runaway/he.dat"));
++	if (_hasHebrewOption && enableHebrew) {
+ 		if (!loadCatalog(*archive, "runaway", "he"))
+ 			return false;
+ 		for (const auto &entry : _text) {
+--- a/engines/hollywood/runaway/runaway1/strings.h
++++ b/engines/hollywood/runaway/runaway1/strings.h
+@@ -65,7 +65,8 @@
+ 	Common::Language language() const { return _language; }
+ 	Common::CodePage codePage() const { return codePage(_language); }
+ 	static Common::CodePage codePage(Common::Language language);
+-	bool load();
++	bool load(bool enableHebrew = true);
++	bool hasHebrewOption() const { return _hasHebrewOption; }
+ 	static Common::U32String chapterTitle(byte chapter);
+ 	static Common::U32String dialogue(const SceneTextStore &store, uint16 id, Common::CodePage page);
+ 	bool loadTurtleDemo();
+@@ -84,6 +85,7 @@
+ 	bool loadCatalog(const Common::Archive &archive, const char *game, const char *language);
+ 	Common::U32String lookup(const Common::String &key) const;
+ 	Common::Language _language;
++	bool _hasHebrewOption = false;
+ 	Common::HashMap<Common::String, Common::U32String> _text;
+ };
+ 
+--- a/engines/hollywood/runaway/runaway1/engine.cpp
++++ b/engines/hollywood/runaway/runaway1/engine.cpp
+@@ -306,8 +306,9 @@
+ 			break;
+ 		if (openMenu) {
+ 			const Common::Language previous = _language;
++			const bool wasEnglish = RunawayStrings::chapterTitle(1).empty();
+ 			pauseMenu(menu, intro.screen());
+-			if (previous != _language)
++			if (previous != _language || wasEnglish != RunawayStrings::chapterTitle(1).empty())
+ 				intro.reloadChapterTitle();
+ 			continue;
+ 		}
+@@ -387,7 +388,9 @@
+ Common::Error RunawayEngine::run() {
+ 	if (_ios && !_ios->setLanguage(_language))
+ 		return Common::Error(Common::kReadingFailed, _s("Cannot load the Runaway iOS speech cues."));
+-	if (!_strings.load()) {
++	const bool allowHebrew = !_ios && _game == kRunawayFullGame;
++	const bool useHebrew = allowHebrew && (!ConfMan.hasKey("runaway_hebrew") || ConfMan.getBool("runaway_hebrew"));
++	if (!_strings.load(useHebrew)) {
+ 		return Common::Error(Common::kReadingFailed, "Cannot load Runaway text. Please use the matching hollywood.dat file.");
+ 	}
+ 	AchMan.setActiveDomain(getMetaEngine()->getAchievementsInfo(_targetName));
+@@ -423,7 +426,7 @@
+ 	setDebugger(new RunawayConsole(this));
+ 	syncSoundSettings();
+ 	RunawayMenu menu(_mixer, _strings);
+-	if (!menu.load(_game, _ios.get() != nullptr, _restoredContent))
++	if (!menu.load(_game, _ios.get() != nullptr || (allowHebrew && _strings.hasHebrewOption()), _restoredContent))
+ 		return Common::Error(Common::kReadingFailed, "Cannot load the Runaway menu");
+ 	_ui.reset(new RunawayUI(_mixer, *_inventory, _strings));
+ 	if (!_scene->load(_state.scene) || !_ui->load(_game, _state.chapter()))
+@@ -718,6 +721,23 @@
+ }
+ 
+ bool RunawayEngine::changeLanguage(Common::Language language) {
++	// The Windows release keeps English speech and resources in both text modes.
++	if (!_ios && _strings.hasHebrewOption()) {
++		const bool hebrew = language == Common::HE_ISR;
++		const bool previous = !RunawayStrings::chapterTitle(1).empty();
++		if (previous == hebrew)
++			return true;
++		if (!_strings.load(hebrew) || !_scene->refreshLanguage()) {
++			_strings.load(previous);
++			_scene->refreshLanguage();
++			return false;
++		}
++		_scene->refreshActionCaption();
++		_ui->refreshLanguage();
++		ConfMan.setBool("runaway_hebrew", hebrew, Common::ConfigManager::kApplicationDomain);
++		ConfMan.flushToDisk();
++		return true;
++	}
+ 	if (language == _language)
+ 		return true;
+ 	RunawayStrings strings(language);
+--- a/engines/hollywood/runaway/runaway1/menu.cpp
++++ b/engines/hollywood/runaway/runaway1/menu.cpp
+@@ -351,6 +351,8 @@
+ }
+ 
+ Common::Language RunawayMenu::nextLanguage(bool forward) const {
++	if (_strings.hasHebrewOption())
++		return RunawayStrings::chapterTitle(1).empty() ? Common::HE_ISR : Common::EN_ANY;
+ 	const int count = ARRAYSIZE(kRunawayIOSLanguages);
+ 	const int index = runawayIOSLanguageIndex(_strings.language());
+ 	return kRunawayIOSLanguages[(index + (forward ? 1 : count - 1)) % count].language;
+@@ -941,11 +943,14 @@
+ 		if (!_museum) {
+ 			if (_multilingual) {
+ 				const RunawayIOSLanguage &language = kRunawayIOSLanguages[runawayIOSLanguageIndex(_strings.language())];
++				const bool he = _strings.hasHebrewOption() && !RunawayStrings::chapterTitle(1).empty();
++				const Common::U32String label = he ? _strings.translate("menu.textLanguage") : Common::U32String(language.label);
++				const Common::U32String name = he ? _strings.translate("menu.hebrew") : Common::U32String(language.name);
+ 				const bool enabled = _confirmation == kNoConfirmation && _dragging == kNoControl;
+-				_font.drawMenuString(screen.surfacePtr(), Common::U32String(language.label), 415, 287, 300, enabled ? kNormal : kDisabled);
++				_font.drawMenuString(screen.surfacePtr(), label, 415, 287, 300, enabled ? kNormal : kDisabled);
+ 				const Common::Rect back = languageArrow(false), forward = languageArrow(true);
+ 				// The menu font uses dots for the arrows and cedilla. The caption font contains all three glyphs.
+-				_captionFont.drawMenuString(screen.surfacePtr(), Common::U32String(language.name), back.right, back.top,
++				_captionFont.drawMenuString(screen.surfacePtr(), name, back.right, back.top,
+ 					forward.left - back.right, enabled ? kShortcut : kDisabled, Graphics::kTextAlignCenter);
+ 				for (uint i = 0; i < 2; ++i) {
+ 					const Common::Rect &arrow = i ? forward : back;
