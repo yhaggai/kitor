@@ -11,8 +11,8 @@ import GameLibrary from "@/components/GameLibrary";
 import PatchBrowser from "@/components/PatchBrowser";
 import Settings from "@/components/Settings";
 import TranslationRequestDialog from "@/components/TranslationRequestDialog";
-
 import { refreshDescriptionFeed } from "@/lib/descriptionFeed";
+import { refreshRegistryArtwork } from "@/lib/registryArtwork";
 import { appUpdateStore } from "@/store/appUpdates";
 import { useGogLibrary } from "@/store/gog";
 import { useSteamStore } from "@/store/steam";
@@ -75,6 +75,7 @@ function LibraryApp() {
 
   const loadGames = useCallback(async () => {
     try {
+      await refreshRegistryArtwork();
       const games = await invoke<Game[]>("get_games_with_patches");
       setGames(games);
       setLibraryStatus("ready");

@@ -256,7 +256,49 @@ export const SteamProductSchema = z.strictObject({
   copy_depot: z.boolean().optional(),
   executable_paths: z.array(steamPath).optional(),
 });
+const artworkUrl = z
+  .string()
+  .url()
+  .refine((value) => {
+    const url = new URL(value);
+    return url.origin === "https://assets.kitor.click";
+  });
+const coverSide = z.strictObject({
+  src: artworkUrl.or(z.literal("")),
+  fallbackSrc: artworkUrl.optional(),
+  title: z.string().optional(),
+});
+const ArtworkSchema = z.strictObject({
+  covers: z
+    .strictObject({
+      en: coverSide,
+      he: coverSide,
+      showEnglishCoverUntilPatched: z.boolean().optional(),
+    })
+    .optional(),
+  banner: z
+    .strictObject({
+      en: artworkUrl.optional(),
+      he: artworkUrl.optional(),
+      logo: artworkUrl.optional(),
+      controlsRight: z.boolean().optional(),
+      aspectRatio: z.number().positive().optional(),
+    })
+    .optional(),
+  screenshots: z
+    .array(
+      z.strictObject({
+        src: artworkUrl,
+        alt: z.string().optional(),
+        altHe: z.string().optional(),
+        sourceUrl: z.string().url().optional(),
+      })
+    )
+    .optional(),
+});
+export type RegistryArtwork = z.infer<typeof ArtworkSchema>;
 export const RegistrySchema = z.strictObject({
+  artwork: z.record(z.string(), ArtworkSchema).optional(),
   games: z.array(GameSchema),
   steam_products: z.array(SteamProductSchema).optional(),
   metadata: z.strictObject({ version: text, last_updated: date, source: text }),

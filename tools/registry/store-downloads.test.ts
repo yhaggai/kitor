@@ -33,6 +33,11 @@ test("signer publishes both stores and keeps the existing envelope format", () =
     expect(snapshot.revision).toBe(42);
     const signed = validateRegistry(snapshot.registry);
     expect(signed.steam_products).toEqual(products);
+    const runaway = signed.artwork?.runaway;
+    expect(runaway?.covers?.en.src).toContain("/covers/runaway/en/");
+    expect(runaway?.covers?.he.src).toContain("/covers/runaway/he/");
+    expect(runaway?.banner?.he).toContain("/banners/runaway/he/");
+    expect(runaway?.screenshots?.length).toBe(9);
     expect(signed.games.filter((game) => game.gog).map((game) => game.gog)).toEqual(
       registry.games.filter((game) => game.gog).map((game) => game.gog)
     );
@@ -52,6 +57,15 @@ test("rejects invalid remote store recipes", () => {
     validateRegistry({
       ...registry,
       steam_products: [{ ...products[0], app_id: 1 }],
+    })
+  ).toThrow();
+});
+
+test("remote artwork rejects non-Kitor image URLs", () => {
+  expect(() =>
+    validateRegistry({
+      ...registry,
+      artwork: { runaway: { screenshots: [{ src: "https://example.com/image.jpg" }] } },
     })
   ).toThrow();
 });

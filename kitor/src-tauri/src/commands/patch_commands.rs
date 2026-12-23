@@ -5,6 +5,11 @@ use crate::AppState;
 use std::path::Path;
 
 #[tauri::command]
+pub fn get_registry_artwork() -> Result<std::collections::BTreeMap<String, serde_json::Value>, String> {
+    Ok(registry_service::load_registry()?.artwork.unwrap_or_default())
+}
+
+#[tauri::command]
 pub async fn refresh_patch_registry() -> Result<(), String> {
     crate::services::registry_update_service::refresh().await
 }
