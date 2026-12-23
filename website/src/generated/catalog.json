@@ -1430,28 +1430,11 @@
   {
     "id": "runaway",
     "tags": ["classic", "story"],
-    "steamTags": [
-      "Adventure",
-      "Point & Click",
-      "Singleplayer",
-      "Mystery",
-      "Puzzle",
-      "Story Rich",
-      "Comedy",
-      "Funny",
-      "2D",
-      "Classic",
-      "Retro",
-      "Great Soundtrack",
-      "Casual",
-      "Cartoony",
-      "Third Person",
-      "Escape Room"
-    ],
     "added_on": "2026-12-23",
     "title": "Runaway: A Road Adventure",
     "title_he": "Runaway — הרפתקה בדרכים",
     "covers": {
+      "showEnglishCoverUntilPatched": true,
       "en": {
         "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/runaway/en/505b03a7b7d8.jpg"
       },
@@ -1465,6 +1448,54 @@
       "linux": false
     },
     "hebrew": false,
+    "screenshot": "https://assets.kitor.click/screenshots/runaway/c9621cd0c7e0d2d3.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/runaway/c9621cd0c7e0d2d3.jpg",
+        "alt": "Runaway — Brian recalls his escape in a subtitled close-up",
+        "altHe": "בריאן מתאר את הבריחה בתקריב עם כתוביות בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/runaway/136619a2bf2f1566.jpg",
+        "alt": "Runaway — A warning about the crucifix during the opening cinematic",
+        "altHe": "אזהרה על הצלב בסצנת הפתיחה"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/runaway/e7e23db440c91017.jpg",
+        "alt": "Runaway — Susan explains the stone mask and its ruby in the museum lab",
+        "altHe": "סוזן מתארת את מסכת האבן ואת אבן האודם במעבדת המוזאון"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/runaway/1b8e2ca7ec8369e6.jpg",
+        "alt": "Runaway — Chapter 2 — The Mysterious Crucifix, with Hebrew narration subtitles",
+        "altHe": "פרק 2 — הצלב המסתורי, עם כתוביות קריינות בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/runaway/935b78981a1f0f2a.jpg",
+        "alt": "Runaway — Nighttime cutscene outside the museum",
+        "altHe": "סצנת לילה מחוץ למוזאון"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/runaway/9b5f9151b4e5ecf6.jpg",
+        "alt": "Runaway — Five right-aligned conversation choices in the museum",
+        "altHe": "חמש אפשרויות שיחה בעברית במוזאון"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/runaway/b3d0c92025259a2c.jpg",
+        "alt": "Runaway — Brian jokes about an oil change in the desert",
+        "altHe": "בריאן מתבדח על החלפת שמן במדבר"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/runaway/2e587c255531c4a5.jpg",
+        "alt": "Runaway — Brian reads the lettering on the saloon window",
+        "altHe": "בריאן קורא את הכיתוב על חלון המסבאה"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/runaway/201ea48e7518ad1c.jpg",
+        "alt": "Runaway — Chapter 6 — The Indian, the Nun and the Finger",
+        "altHe": "פרק 6 — האינדיאני, הנזירה והאצבע"
+      }
+    ],
     "steamAppId": 7210
   }
 ]

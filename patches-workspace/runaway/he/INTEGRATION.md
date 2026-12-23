@@ -23,3 +23,7 @@ cargo test --locked --lib runaway_steam_download_and_register -- --ignored
 ```
 
 All four artwork objects matched their local bytes on two public checks. Six transformed cover responses decoded successfully. The production manifests retained their previous entries. See assets/game-boxes/runaway-upload-verification.json.
+
+## Game gallery
+
+Nine screenshots were exported from actual Runaway windows in the Hebrew ScummVM build. The gallery includes two opening cinematic close-ups, the Chapter 2 and 6 title cards, a nighttime museum exterior, the laboratory conversation and its five choices, the oil well and the saloon. Some captures use isolated scene or inventory test hooks. The captions are in-game text. All nine hosted JPEGs were compared byte for byte with the exported files.
