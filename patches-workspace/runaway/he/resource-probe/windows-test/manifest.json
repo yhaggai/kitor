@@ -1,0 +1,36 @@
+{
+  "steamAppId": 7210,
+  "steamDepotId": 7213,
+  "steamManifestId": "4586120946186974236",
+  "originalExeSha256": "097cc177f49d75ba46e249e77a857fc5670ad0e8ac25ffdfef69a0c5f6dcd134",
+  "resources": [
+    {
+      "path": "Resource/Resource.000",
+      "originalSha256": "75faf209b26388dde04090ec5063b60836789f410d2436f881192f4799fd4e75",
+      "plain": {
+        "delta": "Resource.000.xdelta",
+        "deltaSha256": "aafeec647cd2f28d05d0c2564a224249250bc0ab1d053519c7a7338d36cc8be9",
+        "resultSha256": "0cfa426a2e623b7d649ea0fac06e4957276a990a49b1d2805260e5cf366c7234"
+      },
+      "pointed-sample": {
+        "delta": "pointed-sample/Resource.000.xdelta",
+        "deltaSha256": "dfc9733ac5e5cf78c110343315d6b02c2ccbf1be822ed001b3fafc363335af61",
+        "resultSha256": "12948ac86785c602c604db210a09b983f08a0250afa919951e908c45f8673adc"
+      }
+    },
+    {
+      "path": "Resource/RESOURCE.003",
+      "originalSha256": "5738084d1d6626bcb575ad0bcff5e8ead9d981490497944dde86891a907b3b1b",
+      "plain": {
+        "delta": "RESOURCE.003.xdelta",
+        "deltaSha256": "2083167a10dd58ff432785d64844af4886650c7c6e16b1212a1d5c2d65bdaa70",
+        "resultSha256": "62f544f74eabbaabaab95c072a4d6cf24f3bc85d81041094ebeb566161e88bf8"
+      },
+      "pointed-sample": {
+        "delta": "pointed-sample/RESOURCE.003.xdelta",
+        "deltaSha256": "ef2c0bbf6d7fa78c8e33a97e59143e290ed4b355707e7151df152d4510f872cb",
+        "resultSha256": "fb2d4506d6f8c7f4a320e63b930108d5ddcbabc72db606d8728f2219bddf9c57"
+      }
+    }
+  ]
+}
