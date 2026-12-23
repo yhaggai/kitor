@@ -1,5 +1,21 @@
 # Runaway Hebrew localization
 
+## Resource-only unpointed Hebrew beta
+
+The current patch candidate installs 5,592 unpointed Hebrew dialogue and inventory entries using two resource deltas and the original game fonts' 27 repurposed high-byte glyph slots. Menu labels and chapter artwork remain English. The executable stays original, and the official ScummVM Hollywood engine can load the same modified resources.
+
+From the repository root, build the local candidate with:
+
+```sh
+bun kitor/tools/build_patch_packages.ts --output dist/patches --universal patches-workspace/runaway/he/patch.json
+```
+
+The resulting archive is `runaway-he-0.1.0-resource-beta.1.zip`. Its manifest verifies both original resources before applying the deltas and verifies the installed hashes. Kitor's lifecycle retains exactly those two originals for uninstall. Windows uses the reviewed xdelta3 decoder and macOS uses xdelta3. No custom ScummVM executable or complete game resource is bundled.
+
+See the [resource-only builder](resource-probe/README.md) and [Windows verification](resource-probe/windows-test/WINDOWS-RESULTS.md) for rebuilding and testing with the owned Steam edition. The pointed sample and earlier custom renderer remain historical experiments; the package contains only the unpointed deltas.
+
+## Earlier custom ScummVM experiment
+
 The playable Hebrew draft covers 2,009 interface and action entries, 5,592 dialogue and subtitle entries, and six chapter titles. Run `./play.command` to use the last choice (initially Hebrew). In Options use the arrows beside עִבְרִית or English to switch text languages. Voices remain English. To force a language at launch use `./play.command he` or `./play.command en`. The beta is local only.
 
 ## Editable catalogs

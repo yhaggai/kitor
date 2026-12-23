@@ -1,6 +1,6 @@
 # Runaway resource-only localization experiment
 
-The approved pointed Hebrew dialogue CSV in the parent directory remains the source of truth. This experiment generates visual-order Hebrew in the stock Windows retail resources without modifying Runaway.exe or ScummVM. It is an experimental alternative to the custom ScummVM runtime.
+The approved Hebrew dialogue CSV in the parent directory remains the source of truth. The unpointed candidate generates visual-order Hebrew in the stock Windows retail resources without modifying Runaway.exe or ScummVM. It is the resource-only package defined by `../patch.json`. The pointed sample below is retained as experimental evidence.
 
 ## Findings
 
@@ -27,7 +27,7 @@ From the parent he directory, install the locked Node.js dependencies, then run:
 node resource-probe/build-plain.ts "/path/to/owned/depot_7213" local/resource-probe/next resource-probe/plain-glyphs.json
 ```
 
-Requires Node 24.10.0 and the FriBidi CLI. The included glyph JSON is a generated 18-pixel Arial Bold sample. GlyphSample.swift regenerates it on macOS. The builder creates an isolated directory, validates source SHA-256 and source text, and writes the two patched resources with the other original files linked. Do not use that symlinked directory as a native game installation. The experimental sample tools and generated sample glyphs make the technical work reproducible.
+Requires Node 24.10.0 and the FriBidi CLI. The included glyph JSON is a generated 18-pixel Arial Bold sample. GlyphSample.swift regenerates it on macOS. The builder creates an isolated directory, verifies source SHA-256 and source text, requires all dialogue rows to fit, and outputs only the two patched resources. This output is for generating deltas against the owned edition. The sample tools and generated glyphs make the technical work reproducible.
 
 ## Windows handoff
 

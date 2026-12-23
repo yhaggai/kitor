@@ -39,3 +39,17 @@ Both patched files were staged outside the Steam directory and checked against t
 | `Resource/RESOURCE.003` | `5738084d1d6626bcb575ad0bcff5e8ead9d981490497944dde86891a907b3b1b` |
 
 The original executable was never replaced. The decoded full resources, local logs, and resource-level previews were kept on the testing machine.
+
+## Final unpointed package retest
+
+The unpointed resource-only package `runaway-he-0.1.0-resource-beta.1.zip` was built locally from the two verified deltas. It contains only `patch.json`, those deltas, and the existing shared Windows xdelta3 decoder. The universal archive declares Windows and macOS plans for the same owned Windows data. Its SHA-256 is `ad8f8f73fcea68a2211a995d25b0566247a109644f6ee1e5d55e91d665f49542` (806,124 bytes).
+
+- A Windows rebuild using Node 24.10.0 and FriBidi 1.0.18 wrote all 5,592 entries with no skips. Both generated resources matched the package's installed SHA-256 values exactly.
+- The owned-game Windows lifecycle validator passed, verifying both original fingerprints, two selective backups, correct installed output, uninstall, and unrelated file preservation. The dedicated Runaway detection regression also passed with both original and patched resources.
+- The original Windows Steam launch was retried through the running client. Direct `Runaway.exe` continued to show `Application error` on the unmodified installation, including with process-only Windows XP and 16-bit color compatibility options. Applying the final package to the installed Steam data gave the same error.
+- Official 32-bit ScummVM `2026.4.1git38121-g848ccca952a` detected the final patched Steam installation, opened the Runaway window, and initialized the Hollywood engine using the expected three resource signatures. Subtitles were enabled. On-screen text and later gameplay are still awaiting visual verification.
+- After the final package test, the original two resource files and executable were checked again and matched the original manifest byte for byte.
+
+The packaged translation is unpointed only. The pointed sample is historical evidence and is excluded from the archive. The local validator ran on Windows; a native macOS package lifecycle round-trip remains pending.
+
+The existing package and hydration test suite passed six of seven tests locally. The remaining generic test could not create a temporary symbolic link because the Windows account returned `EPERM`; the same failure occurred outside the sandbox. The Runaway-specific package build and lifecycle regression both passed.

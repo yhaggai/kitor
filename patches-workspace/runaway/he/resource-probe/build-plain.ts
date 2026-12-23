@@ -1,13 +1,6 @@
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import {
-  existsSync,
-  mkdirSync,
-  readdirSync,
-  readFileSync,
-  symlinkSync,
-  writeFileSync,
-} from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { parse } from "csv-parse/sync";
 import iconv from "iconv-lite";
@@ -20,7 +13,7 @@ const output = resolve(outputArg);
 if (existsSync(output)) throw Error("Use a fresh isolated output directory");
 const hash = (data: Buffer) => createHash("sha256").update(data).digest("hex");
 const originalText = readFileSync(join(source, "Resource/RESOURCE.003"));
-const originalFont = readFileSync(join(source, "Resource/RESOURCE.000"));
+const originalFont = readFileSync(join(source, "Resource/Resource.000"));
 if (
   hash(originalText) !== "5738084d1d6626bcb575ad0bcff5e8ead9d981490497944dde86891a907b3b1b" ||
   hash(originalFont) !== "75faf209b26388dde04090ec5063b60836789f410d2436f881192f4799fd4e75"
@@ -96,7 +89,9 @@ const result = execFileSync("fribidi", ["--rtl", "--nopad", "--nobreak", "--clea
   input: logical.flat().join("\n") + "\n",
   encoding: "utf8",
   maxBuffer: 16 * 1024 * 1024,
-}).split("\n");
+})
+  .replace(/\r\n/g, "\n")
+  .split("\n");
 if (result.at(-1) === "") result.pop();
 if (result.length !== logical.reduce((sum, lines) => sum + lines.length, 0))
   throw Error("Bidi output did not preserve rows");
@@ -161,6 +156,10 @@ for (let stage = 0; stage < 0xff4 / 4; stage++) {
   }
 }
 if (previousEnd !== text.length || byId.size !== 0) throw Error("Incomplete source traversal");
+if (skipped.length || written !== rows.length)
+  throw Error(
+    `Incomplete Hebrew dialogue build: ${written}/${rows.length}; ${JSON.stringify(skipped)}`
+  );
 const font = Buffer.from(originalFont);
 const h = font.readUInt32LE(10) === 4010 ? 10 : 20;
 for (const [pixelsChunk, metricsChunk] of [
@@ -212,14 +211,8 @@ for (const [old, next] of [
     throw Error("Detection region changed");
 }
 mkdirSync(join(output, "Resource"), { recursive: true });
-for (const entry of readdirSync(source))
-  if (entry !== "Resource") symlinkSync(join(source, entry), join(output, entry));
-for (const entry of readdirSync(join(source, "Resource"))) {
-  const dest = join(output, "Resource", entry);
-  if (entry.toUpperCase() === "RESOURCE.000") writeFileSync(dest, font);
-  else if (entry.toUpperCase() === "RESOURCE.003") writeFileSync(dest, text);
-  else symlinkSync(join(source, "Resource", entry), dest);
-}
+writeFileSync(join(output, "Resource/Resource.000"), font);
+writeFileSync(join(output, "Resource/RESOURCE.003"), text);
 const report = { written, total: rows.length, skipped, fonts: hash(font), text: hash(text) };
 writeFileSync(output + "-report.json", JSON.stringify(report, null, 2) + "\n");
 console.log({

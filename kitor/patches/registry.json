@@ -5526,7 +5526,10 @@
                   "kind": "digest",
                   "path": "Resource/RESOURCE.003",
                   "algorithm": "sha256",
-                  "values": ["5738084d1d6626bcb575ad0bcff5e8ead9d981490497944dde86891a907b3b1b"]
+                  "values": [
+                    "5738084d1d6626bcb575ad0bcff5e8ead9d981490497944dde86891a907b3b1b",
+                    "62f544f74eabbaabaab95c072a4d6cf24f3bc85d81041094ebeb566161e88bf8"
+                  ]
                 }
               ],
               "path_style": "preserve"
