@@ -1,15 +1,16 @@
 --- a/engines/hollywood/runaway/runaway1/strings.cpp
 +++ b/engines/hollywood/runaway/runaway1/strings.cpp
-@@ -100,7 +100,7 @@
+@@ -100,7 +100,8 @@
  	return Common::U32String(store.largeTextRecord(id), page);
  }
  
 -bool RunawayStrings::load() {
-+bool RunawayStrings::load(bool enableHebrew) {
++bool RunawayStrings::load(bool enableHebrew, bool pointed) {
++	_pointed = pointed;
  	_text.clear();
  	hebrewDialogue.clear();
  	Common::ScopedPtr<Common::Archive> archive(Common::makeZipArchive("hollywood.dat"));
-@@ -136,7 +136,8 @@
+@@ -136,9 +137,21 @@
  	if (language && !loadCatalog(*archive, "runaway", language)) {
  		return false;
  	}
@@ -18,52 +19,68 @@
 +	if (_hasHebrewOption && enableHebrew) {
  		if (!loadCatalog(*archive, "runaway", "he"))
  			return false;
++		if (!pointed) {
++			for (auto &entry : _text) {
++				Common::U32String plain;
++				for (uint i = 0; i < entry._value.size(); ++i) {
++					const uint32 c = entry._value[i];
++					if ((c >= 0x591 && c <= 0x5bd) || c == 0x5bf || c == 0x5c1 || c == 0x5c2 || c == 0x5c4 || c == 0x5c5 || c == 0x5c7) continue;
++					plain += c;
++				}
++				entry._value = plain;
++			}
++		}
  		for (const auto &entry : _text) {
+ 			if (entry._key.hasPrefix("chapter.") || entry._key.hasPrefix("stage") || entry._key.hasPrefix("static0-"))
+ 				hebrewDialogue[entry._key] = entry._value;
 --- a/engines/hollywood/runaway/runaway1/strings.h
 +++ b/engines/hollywood/runaway/runaway1/strings.h
-@@ -65,7 +65,8 @@
+@@ -65,7 +65,9 @@
  	Common::Language language() const { return _language; }
  	Common::CodePage codePage() const { return codePage(_language); }
  	static Common::CodePage codePage(Common::Language language);
 -	bool load();
-+	bool load(bool enableHebrew = true);
++	bool load(bool enableHebrew = true, bool pointed = true);
++	bool pointed() const { return _pointed; }
 +	bool hasHebrewOption() const { return _hasHebrewOption; }
  	static Common::U32String chapterTitle(byte chapter);
  	static Common::U32String dialogue(const SceneTextStore &store, uint16 id, Common::CodePage page);
  	bool loadTurtleDemo();
-@@ -84,6 +85,7 @@
+@@ -84,6 +86,8 @@
  	bool loadCatalog(const Common::Archive &archive, const char *game, const char *language);
  	Common::U32String lookup(const Common::String &key) const;
  	Common::Language _language;
 +	bool _hasHebrewOption = false;
++	bool _pointed = true;
  	Common::HashMap<Common::String, Common::U32String> _text;
  };
  
 --- a/engines/hollywood/runaway/runaway1/engine.cpp
 +++ b/engines/hollywood/runaway/runaway1/engine.cpp
-@@ -306,8 +306,9 @@
+@@ -306,8 +306,10 @@
  			break;
  		if (openMenu) {
  			const Common::Language previous = _language;
 +			const bool wasEnglish = RunawayStrings::chapterTitle(1).empty();
++			const bool wasPointed = _strings.pointed();
  			pauseMenu(menu, intro.screen());
 -			if (previous != _language)
-+			if (previous != _language || wasEnglish != RunawayStrings::chapterTitle(1).empty())
++			if (previous != _language || wasEnglish != RunawayStrings::chapterTitle(1).empty() || wasPointed != _strings.pointed())
  				intro.reloadChapterTitle();
  			continue;
  		}
-@@ -387,7 +388,9 @@
+@@ -387,7 +389,9 @@
  Common::Error RunawayEngine::run() {
  	if (_ios && !_ios->setLanguage(_language))
  		return Common::Error(Common::kReadingFailed, _s("Cannot load the Runaway iOS speech cues."));
 -	if (!_strings.load()) {
 +	const bool allowHebrew = !_ios && _game == kRunawayFullGame;
 +	const bool useHebrew = allowHebrew && (!ConfMan.hasKey("runaway_hebrew") || ConfMan.getBool("runaway_hebrew"));
-+	if (!_strings.load(useHebrew)) {
++	if (!_strings.load(useHebrew, !ConfMan.hasKey("runaway_pointed") || ConfMan.getBool("runaway_pointed"))) {
  		return Common::Error(Common::kReadingFailed, "Cannot load Runaway text. Please use the matching hollywood.dat file.");
  	}
  	AchMan.setActiveDomain(getMetaEngine()->getAchievementsInfo(_targetName));
-@@ -423,7 +426,7 @@
+@@ -423,7 +427,7 @@
  	setDebugger(new RunawayConsole(this));
  	syncSoundSettings();
  	RunawayMenu menu(_mixer, _strings);
@@ -72,24 +89,27 @@
  		return Common::Error(Common::kReadingFailed, "Cannot load the Runaway menu");
  	_ui.reset(new RunawayUI(_mixer, *_inventory, _strings));
  	if (!_scene->load(_state.scene) || !_ui->load(_game, _state.chapter()))
-@@ -718,6 +721,23 @@
+@@ -718,6 +722,26 @@
  }
  
  bool RunawayEngine::changeLanguage(Common::Language language) {
 +	// The Windows release keeps English speech and resources in both text modes.
 +	if (!_ios && _strings.hasHebrewOption()) {
-+		const bool hebrew = language == Common::HE_ISR;
++		const bool hebrew = language != Common::EN_ANY;
++		const bool pointed = language != Common::EN_GRB;
++		const bool previousPointed = _strings.pointed();
 +		const bool previous = !RunawayStrings::chapterTitle(1).empty();
-+		if (previous == hebrew)
++		if (previous == hebrew && (!hebrew || previousPointed == pointed))
 +			return true;
-+		if (!_strings.load(hebrew) || !_scene->refreshLanguage()) {
-+			_strings.load(previous);
++		if (!_strings.load(hebrew, pointed) || !_scene->refreshLanguage()) {
++			_strings.load(previous, previousPointed);
 +			_scene->refreshLanguage();
 +			return false;
 +		}
 +		_scene->refreshActionCaption();
 +		_ui->refreshLanguage();
 +		ConfMan.setBool("runaway_hebrew", hebrew, Common::ConfigManager::kApplicationDomain);
++		ConfMan.setBool("runaway_pointed", pointed, Common::ConfigManager::kApplicationDomain);
 +		ConfMan.flushToDisk();
 +		return true;
 +	}
@@ -98,22 +118,34 @@
  	RunawayStrings strings(language);
 --- a/engines/hollywood/runaway/runaway1/menu.cpp
 +++ b/engines/hollywood/runaway/runaway1/menu.cpp
-@@ -351,6 +351,8 @@
+@@ -36,7 +36,7 @@
+ Common::Rect inventoryRect() { return Common::Rect(312, 0, 412, 74); }
+ 
+ Common::Rect languageArrow(bool next) {
+-	const int x = next ? 872 : 733;
++	const int x = next ? 872 : 676;
+ 	return Common::Rect(x - 18, 287, x + 19, 315);
+ }
+ 
+@@ -351,6 +351,11 @@
  }
  
  Common::Language RunawayMenu::nextLanguage(bool forward) const {
-+	if (_strings.hasHebrewOption())
-+		return RunawayStrings::chapterTitle(1).empty() ? Common::HE_ISR : Common::EN_ANY;
++	if (_strings.hasHebrewOption()) {
++		const int mode = RunawayStrings::chapterTitle(1).empty() ? 0 : _strings.pointed() ? 1 : 2;
++		const Common::Language modes[] = {Common::EN_ANY, Common::HE_ISR, Common::EN_GRB};
++		return modes[(mode + (forward ? 1 : 2)) % 3];
++	}
  	const int count = ARRAYSIZE(kRunawayIOSLanguages);
  	const int index = runawayIOSLanguageIndex(_strings.language());
  	return kRunawayIOSLanguages[(index + (forward ? 1 : count - 1)) % count].language;
-@@ -941,11 +943,14 @@
+@@ -941,11 +946,14 @@
  		if (!_museum) {
  			if (_multilingual) {
  				const RunawayIOSLanguage &language = kRunawayIOSLanguages[runawayIOSLanguageIndex(_strings.language())];
 +				const bool he = _strings.hasHebrewOption() && !RunawayStrings::chapterTitle(1).empty();
-+				const Common::U32String label = he ? _strings.translate("menu.textLanguage") : Common::U32String(language.label);
-+				const Common::U32String name = he ? _strings.translate("menu.hebrew") : Common::U32String(language.name);
++				const Common::U32String label = he ? Common::U32String(_strings.pointed() ? U"שָׂפָה" : U"שפה") : Common::U32String(language.label);
++				const Common::U32String name = he ? Common::U32String(_strings.pointed() ? U"עִבְרִית מְנֻקֶּדֶת" : U"עברית בלי ניקוד") : Common::U32String(language.name);
  				const bool enabled = _confirmation == kNoConfirmation && _dragging == kNoControl;
 -				_font.drawMenuString(screen.surfacePtr(), Common::U32String(language.label), 415, 287, 300, enabled ? kNormal : kDisabled);
 +				_font.drawMenuString(screen.surfacePtr(), label, 415, 287, 300, enabled ? kNormal : kDisabled);

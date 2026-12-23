@@ -22,3 +22,7 @@ npm test
 ```
 
 The build needs the local app described in [renderer notes](renderer/README.md). Run `./play.command` to resume the saved language. Switch languages in Options.
+
+## Hebrew with and without niqqud
+
+The Options language arrows cycle through English, pointed Hebrew and unpointed Hebrew. The same Hebrew archive and three contribution CSVs serve both Hebrew modes. The engine derives the unpointed text when loading the catalog by removing Hebrew combining marks, preserving letters, punctuation, numbers and layout controls. The selected mode is saved in the profile. Use `./play.command he`, `./play.command he-plain` or `./play.command en` to select a mode explicitly on startup.

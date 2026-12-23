@@ -7,13 +7,15 @@ profile="${RUNAWAY_PROFILE:-$PWD/local}"
 ini="$profile/runaway.ini"
 data="$PWD/local/he"
 preference=""
+pointed=true
 ini_input=/dev/null
 [[ ! -f "$ini" ]] || ini_input="$ini"
 case ${1:-auto} in
     auto) ;;
     he) preference=true ;;
+    he-plain) preference=true; pointed=false ;;
     en) preference=false ;;
-    *) echo "Usage: ./play.command [he|en]" >&2; exit 2 ;;
+    *) echo "Usage: ./play.command [he|he-plain|en]" >&2; exit 2 ;;
 esac
 if [[ ! -s "$data/hollywood.dat" && "${1:-}" == en ]]; then
     data="$app/Resources"
@@ -22,12 +24,12 @@ fi
 if [[ -n "${preference:-}" ]]; then
     mkdir -p "$profile"
     tmp=$(mktemp "$profile/runaway.ini.XXXXXX")
-    awk -v value="$preference" '
+    awk -v value="$preference" -v pointed="$pointed" '
         /^\[/ { active = ($0 == "[scummvm]") }
-        active && /^runaway_hebrew=/ { next }
+        active && /^runaway_(hebrew|pointed)=/ { next }
         { print }
-        active && $0 == "[scummvm]" { print "runaway_hebrew=" value; found=1 }
-        END { if (!found) print "[scummvm]\nrunaway_hebrew=" value }
+        active && $0 == "[scummvm]" { print "runaway_hebrew=" value; print "runaway_pointed=" pointed; found=1 }
+        END { if (!found) print "[scummvm]\nrunaway_hebrew=" value "\nrunaway_pointed=" pointed }
     ' "${ini_input:-/dev/null}" > "$tmp"
     mv "$tmp" "$ini"
 fi

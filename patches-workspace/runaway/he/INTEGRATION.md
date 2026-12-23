@@ -28,3 +28,7 @@ All four artwork objects matched their local bytes on two public checks. Six tra
 ## Game gallery
 
 Nine screenshots were exported from actual Runaway windows in the Hebrew ScummVM build. The gallery includes two opening cinematic close-ups, the Chapter 2 and 6 title cards, a nighttime museum exterior, the laboratory conversation and its five choices, the oil well and the saloon. Some captures use isolated scene or inventory test hooks. The captions are in-game text. All nine hosted JPEGs were compared byte for byte with the exported files.
+
+## Three text modes
+
+The macOS test opened Options during chapter 5 and sent a right-arrow click through the game menu handler. Each of three fresh processes loaded the previous saved choice, then switched to the next language. The captured menu and chapter title showed unpointed Hebrew, English, and pointed Hebrew in sequence. The same overlay was used throughout. The last profile stored both Hebrew and pointed settings as true. Temporary input hooks were removed from the clean executable. Windows playback remains pending.
