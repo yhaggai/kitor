@@ -7,9 +7,8 @@ export function GameBanner({ game }: { game: GameSummary }) {
   const { t, language: appLanguage } = useTranslation();
   const title = gameTitle(game, appLanguage);
   const titleIsHebrew = /[\u0590-\u05FF]/.test(title);
-  const [language, setLanguage] = useState<"he" | "en">(game.banner?.he ? "he" : "en");
   const [failedSrc, setFailedSrc] = useState<string>();
-  const activeLanguage = game.banner?.[language] ? language : game.banner?.he ? "he" : "en";
+  const activeLanguage = game.banner?.he ? "he" : "en";
   const src = game.banner?.[activeLanguage];
   const failed = !!src && failedSrc === src;
   return (
@@ -40,34 +39,6 @@ export function GameBanner({ game }: { game: GameSummary }) {
         >
           {title}
         </div>
-      )}
-      {game.banner?.he && game.banner?.en && (
-        <fieldset
-          style={game.banner.controlsRight ? { insetInlineEnd: "auto", right: 14 } : undefined}
-          className="kt-banner-language"
-          aria-label={t("Banner language")}
-        >
-          <button
-            type="button"
-            aria-pressed={activeLanguage === "he"}
-            onClick={() => {
-              setLanguage("he");
-              setFailedSrc(undefined);
-            }}
-          >
-            עברית
-          </button>
-          <button
-            type="button"
-            aria-pressed={activeLanguage === "en"}
-            onClick={() => {
-              setLanguage("en");
-              setFailedSrc(undefined);
-            }}
-          >
-            {t("English")}{" "}
-          </button>
-        </fieldset>
       )}
     </div>
   );

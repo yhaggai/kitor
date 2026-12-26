@@ -33,3 +33,20 @@ test("Hebrew-only banners render without an English selector or logo", () => {
   expect(html).not.toContain("fieldset");
   expect(html).not.toContain("kt-game-banner-logo");
 });
+
+test("bilingual banners show the Hebrew artwork without language controls", () => {
+  const html = renderToStaticMarkup(
+    <GameBanner
+      game={{
+        id: "truberbrook",
+        title: "Trüberbrook",
+        status: "available",
+        banner: banners["truberbrook"],
+      }}
+    />
+  );
+  expect(html).toContain(banners["truberbrook"].he);
+  expect(html).not.toContain(banners["truberbrook"].en);
+  expect(html).not.toContain("fieldset");
+  expect(html).not.toContain("button");
+});

@@ -16,7 +16,6 @@ export type GameSummary = {
     en?: string;
     he?: string;
     logo?: string;
-    controlsRight?: boolean;
     aspectRatio?: number;
   };
   covers?: Record<"en" | "he", { src: string; fallbackSrc?: string; title?: string }>;

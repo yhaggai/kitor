@@ -159,9 +159,8 @@ failed-install retry, download hide/resume/library handoff, and keyboard navigat
 of the gear dropdown. Existing zoom/back, catalog retry and 3D-box stories remain.
 
 `GameBanner` adds a wide Steam-style hero above the command bar while retaining
-`GameBox` in the details body. Jenny LeClue has the original Steam hero/logo and a
-generated Hebrew banner, switchable in the preview. Other games currently use the
-text fallback until their artwork is sourced and reviewed. Asset provenance and
+`GameBox` in the details body. It displays the Hebrew banner when available
+and otherwise uses the English artwork with its logo, if supplied. Asset provenance and
 the localization prompt are in `public/banners/sources.json`.
 
 ## Desktop banner integration
