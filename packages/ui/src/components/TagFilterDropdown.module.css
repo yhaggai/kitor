@@ -1,0 +1,84 @@
+.filterBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-block-start: 10px;
+  font-size: 0.875rem;
+}
+.filterBar:empty {
+  display: none;
+}
+.tagFilter {
+  display: flex;
+  max-inline-size: 100%;
+  border: 1px solid var(--kt-border);
+  border-radius: 10px;
+  background: var(--kt-surface);
+}
+.filterBar button {
+  display: flex;
+  align-items: stretch;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--kt-muted);
+  cursor: pointer;
+}
+.tagFilter button {
+  min-inline-size: 0;
+  color: var(--kt-text);
+}
+.tagFilter button > span,
+.tagFilter button + button {
+  padding: 8px 10px;
+  align-items: center;
+  align-self: stretch;
+  overflow-wrap: anywhere;
+}
+.tagFilter button > span + span,
+.tagFilter button + button {
+  border-inline-start: 1px solid var(--kt-border);
+}
+.tagFilter button > span:nth-child(2) {
+  color: var(--kt-muted);
+}
+.filterBar button:hover,
+.tagFilter button[aria-expanded="true"] {
+  color: var(--kt-accent);
+}
+.tagFilter button[aria-haspopup] {
+  position: relative;
+}
+.preview {
+  display: none;
+  position: absolute;
+  inset-block-start: calc(100% + 8px);
+  inset-inline-start: 0;
+  width: max-content;
+  max-width: min(360px, 80vw);
+  padding: 6px 10px;
+  border: 1px solid var(--kt-border);
+  border-radius: 9px;
+  background: var(--kt-surface);
+  color: var(--kt-text);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 25%);
+  text-align: start;
+  pointer-events: none;
+}
+.tagFilter button[aria-expanded="false"]:is(:hover, :focus-visible) .preview {
+  display: block;
+}
+.checkbox {
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border: 1px solid var(--kt-muted);
+  border-radius: 4px;
+}
+[data-state="checked"] > .checkbox {
+  background: var(--kt-accent);
+  border-color: var(--kt-accent);
+  color: var(--kt-accent-ink);
+}
