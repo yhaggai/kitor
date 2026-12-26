@@ -28,17 +28,21 @@ const classicTitles: Record<string, string> = {
 
 const screenshotsByGame: Record<string, GameSummary["screenshots"]> = { ...galleries, ...captures };
 
-function artwork(
-  { scummvm_id: id, artwork: remote, cover_url }: Game | PatchWithStatus | CatalogGame,
-  patched = false
-): Pick<GameSummary, "cover" | "covers" | "coverLanguage" | "banner" | "screenshots"> {
+function artwork({
+  scummvm_id: id,
+  artwork: remote,
+  cover_url,
+}: Game | PatchWithStatus | CatalogGame): Pick<
+  GameSummary,
+  "cover" | "covers" | "coverLanguage" | "banner" | "screenshots"
+> {
   const covers = getCatalogCovers(id, remote?.covers);
   return {
     screenshots: remote?.screenshots ?? screenshotsByGame[id],
     banner: remote?.banner ?? (banners as Record<string, GameSummary["banner"]>)[id],
     cover: getCoverSrc(cover_url) ?? undefined,
     covers,
-    coverLanguage: covers?.showEnglishCoverUntilPatched && !patched ? "en" : "he",
+    coverLanguage: "he",
   };
 }
 
@@ -65,7 +69,7 @@ export function gameSummary(game: Game): GameSummary {
     searchTerms: `${game.scummvm_id} ${game.title} ${game.title_he ?? ""}`,
     title: classicTitles[game.scummvm_id] ?? game.title,
     titleHe: game.title_he ?? undefined,
-    ...artwork(game, patched),
+    ...artwork(game),
     status: unhealthy
       ? "attention"
       : patched
@@ -97,7 +101,7 @@ export function patchSummary(patch: PatchWithStatus): GameSummary {
     translationBeta: patch.translation_beta,
     title: classicTitles[patch.scummvm_id] ?? patch.game_title,
     titleHe: patch.title_he ?? undefined,
-    ...artwork(patch, !!patch.patch_installed),
+    ...artwork(patch),
     status: patch.patch_installed ? "ready" : patch.game_installed ? "available" : "unowned",
     description: gameDescription(patch.scummvm_id).description,
     author: gameDescription(patch.scummvm_id).communityTranslation ? undefined : patch.author,
