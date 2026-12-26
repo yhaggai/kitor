@@ -315,3 +315,30 @@ fn oxenfree_uses_the_detected_steam_copy_before_and_after_patching() {
         }
     }
 }
+
+#[test]
+fn comi_windows_hd_launch_uses_the_game_root_and_separate_settings() {
+    use super::super::registry_service::Registry;
+    let registry: Registry =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry.games.iter().find(|g| g.scummvm_id == "curse-of-monkey-island").unwrap();
+    let temp = tempfile::tempdir().unwrap();
+    let root = temp.path().join("Monkey Island HD");
+    let layout = game.behavior.detection.layouts.iter()
+        .find(|layout| layout.required_files.iter().any(|file| file == "scummvm.exe"))
+        .unwrap();
+    for file in &layout.required_files {
+        put(&root, file, b"fixture");
+    }
+    put(&root, "kitor-hebrew.ini", include_bytes!("../../../../../patches-workspace/curse-of-monkey-island/he/hd/hebrew.ini"));
+    let profile = game.behavior.launch_profile_for_root(&root, true);
+    let command = command_for_platform(&profile.commands[&Platform::Windows], &root, Platform::Windows).unwrap();
+    assert_eq!(command.get_program(), root.join("scummvm.exe"));
+    assert_eq!(command.get_current_dir(), Some(root.as_path()));
+    let config = command.get_args().next().unwrap().to_str().unwrap().strip_prefix("--config=").unwrap();
+    assert!(!Path::new(config).starts_with(&root));
+    let settings = fs::read_to_string(config).unwrap();
+    assert!(settings.contains(&format!("hd_language_dir={}", root.join("Game/lang").display())));
+    assert!(settings.contains("hd_language=he"));
+    assert_eq!(command.get_args().last().unwrap(), "comi");
+}

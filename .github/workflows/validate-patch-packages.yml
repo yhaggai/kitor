@@ -58,6 +58,17 @@ jobs:
       - name: Build disposable validation CLI
         if: env.KITOR_PACKAGE_GAMES == '*'
         run: cargo build --manifest-path kitor/tools/lifecycle-harness/Cargo.toml --locked --bin validate_owned_games
+      - name: Build Windows Monkey Island preview installer
+        if: runner.os == 'Windows' && env.KITOR_PACKAGE_GAMES == '*'
+        run: cargo build --release --locked --manifest-path kitor/tools/lifecycle-harness/Cargo.toml --bin comi_patch
+      - name: Upload Windows Monkey Island preview installer
+        if: runner.os == 'Windows' && env.KITOR_PACKAGE_GAMES == '*'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: comi-preview-windows
+          path: kitor/tools/lifecycle-harness/target/release/comi_patch.exe
+          if-no-files-found: error
+          retention-days: 7
       - name: Compile native classic Tentacle installer
         if: env.KITOR_PACKAGE_GAMES == '*'
         run: cargo build --release --locked --manifest-path kitor/tools/lifecycle-harness/Cargo.toml --bin tentacle_patch
