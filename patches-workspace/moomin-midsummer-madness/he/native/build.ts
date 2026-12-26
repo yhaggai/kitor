@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, mkdirSync, readFileSync as read, writeFileSync } from "node:fs";
 import { basename, dirname, join, resolve } from "node:path";
 import { crc32 } from "node:zlib";
+import { updateCatalog } from "./catalog_crc.ts";
 import { saves, translate } from "./database.ts";
 import { apply, delta, hash } from "./delta.ts";
 import { fonts } from "./fonts.ts";
@@ -68,18 +69,18 @@ for (const platform of ["windows", "osx"] as const) {
         ? fonts(original[i], read(join(win, windows[i].path)), donors.get(i)!, i === 1)
         : donors.get(i)!
     ),
-    Buffer.from(original[3]),
+    original[3],
     reveal(dirname(inputs[4]), native ? saves(original[4]) : donors.get(4)!),
   ];
-  const checks = [];
-  for (const i of [0, 1]) {
-    const old = crc(original[i]),
-      updated = crc(installed[i]);
-    const offset = original[3].indexOf(old);
-    assert(offset >= 0 && offset === original[3].lastIndexOf(old) && old.readUInt32LE() !== 0);
-    updated.copy(installed[3], offset);
-    checks.push({ original: old.toString("hex"), installed: updated.toString("hex") });
-  }
+  const replacements = [0, 1].map((i) => ({
+    original: crc(original[i]),
+    installed: crc(installed[i]),
+  }));
+  installed[3] = updateCatalog(original[3], replacements);
+  const checks = replacements.map(({ original, installed }) => ({
+    original: original.toString("hex"),
+    installed: installed.toString("hex"),
+  }));
   const files = [];
   mkdirSync(join(base, "deltas", platform), { recursive: true });
   for (const [i, { path, original_sha256 }] of paths.entries()) {
