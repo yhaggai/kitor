@@ -25,7 +25,7 @@ pass only concrete installable manifests, never a provenance descriptor.
 
 Installation uses Kitor's journaled lifecycle; uninstallation uses its recorded
 selective restoration. Data-only copy patches need no compiler. BSDIFF plans
-require Python 3 on the target; Xdelta plans require the declared hashed Windows
+use the built-in Rust decoder. Xdelta plans require the declared hashed Windows
 tool or `xdelta3` on macOS. Bundling a verified tool does not prove its native
 compatibility, architecture, provenance, or functionality. Those facts belong in
 each patch's provenance and require separate testing.

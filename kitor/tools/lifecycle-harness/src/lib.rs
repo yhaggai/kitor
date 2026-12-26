@@ -1,7 +1,6 @@
+include!("validation_lib.rs");
 #[path = "../../../src-tauri/src/services/games/mod.rs"]
 pub mod games;
-#[path = "../../../src-tauri/src/services/patch_lifecycle.rs"]
-pub mod patch_lifecycle;
 #[path = "../../../src-tauri/src/services/registry_service.rs"]
 pub mod registry_service;
 #[path = "../../../src-tauri/src/services/game_behavior.rs"]
@@ -134,9 +133,3 @@ mod payload_tests {
         assert!(exercised > 0);
     }
 }
-
-#[path = "../../../src-tauri/src/services/reconstruction.rs"]
-pub mod reconstruction;
-
-#[path = "../../../src-tauri/src/services/runtime_cleanup.rs"]
-pub mod runtime_cleanup;
