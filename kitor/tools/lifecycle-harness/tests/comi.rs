@@ -12,7 +12,7 @@ fn comi_preview_packages_restore_only_their_own_files() {
         let selected = game.patches_for_target(&root, std::iter::empty::<&Path>());
         assert_eq!(selected.len(), 1);
         let patch = selected[0];
-        let package = workspace.join(id).join("he/dist");
+        let package = workspace.join("curse-of-monkey-island/he").join(if id.ends_with("-hd") { "hd/dist" } else { "dist" });
         let zip = package.join(patch.filename.as_ref().unwrap());
         assert_eq!(lifecycle::hash(&zip).unwrap(), patch.checksum.as_ref().unwrap().as_str());
         let manifest = if id.ends_with("-hd") { "patch.json" } else { "patch.candidate.json" };

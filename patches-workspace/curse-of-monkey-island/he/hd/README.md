@@ -6,8 +6,8 @@ Run from the repository root on macOS with Bun, 7-Zip, xdelta3, FFmpeg with libx
 
 ```sh
 bun patches-workspace/curse-of-monkey-island/he/fetch.ts "$MONKEY3" patches-workspace/curse-of-monkey-island/he/dist
-npm ci --prefix patches-workspace/curse-of-monkey-island-hd/he
-bun patches-workspace/curse-of-monkey-island-hd/he/build.ts "$HD_GAME" "$HEBREW_MONKEY3" patches-workspace/curse-of-monkey-island-hd/he/dist
+npm ci --prefix patches-workspace/curse-of-monkey-island/he/hd
+bun patches-workspace/curse-of-monkey-island/he/hd/build.ts "$HD_GAME" "$HEBREW_MONKEY3" patches-workspace/curse-of-monkey-island/he/hd/dist
 ```
 
 Use empty output locations. For the Hebrew input, use a disposable copy of the English game patched with the regular ZIP. The HD directory contains game, hd and lang. On Mac it is inside Contents/Resources. Check the generated ZIP digests against the local-preview entries in the registry. Kitor uses the HD application root for the native engine, the artwork and the immutable language template. The running engine writes settings in a separate profile. Uninstall before updating the remaster because its updater replaces game files.

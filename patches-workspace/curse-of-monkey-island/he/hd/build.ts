@@ -2,14 +2,14 @@ import { execFileSync } from "node:child_process";
 import { mkdir, mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
-import { hydratePatchInputs } from "../../../kitor/tools/hydrate_patch_inputs";
+import { hydratePatchInputs } from "../../../../kitor/tools/hydrate_patch_inputs";
 
 const [game, translated, destination] = process.argv.slice(2);
 if (!game || !translated || !destination) {
   throw new Error("Usage: bun build.ts HD_GAME_DIRECTORY HEBREW_MONKEY3 NEW_OUTPUT_DIRECTORY");
 }
 const root = import.meta.dirname;
-hydratePatchInputs(join(root, "../../pajama/he/patch.json"));
+hydratePatchInputs(join(root, "../../../pajama/he/patch.json"));
 const work = await mkdtemp(join(tmpdir(), "comi-hd-"));
 const art = join(work, "art");
 const rooms = join(work, "rooms");

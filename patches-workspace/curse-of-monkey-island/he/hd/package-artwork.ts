@@ -2,7 +2,7 @@ import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { copyFile, mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
-import { build } from "../../../kitor/tools/build_patch_packages";
+import { build } from "../../../../kitor/tools/build_patch_packages";
 
 const [game, artwork, output] = process.argv.slice(2).map((path) => resolve(path));
 const payload = join(output, "payload");
@@ -67,7 +67,7 @@ const path = "hd/videos/OPENING.mp4";
 const delta = "payload/opening.xdelta";
 const decoder = "payload/xdelta3.exe";
 await copyFile(
-  join(import.meta.dirname, "../../pajama/he/payload/xdelta3.exe"),
+  join(import.meta.dirname, "../../../pajama/he/payload/xdelta3.exe"),
   join(output, decoder)
 );
 execFileSync("xdelta3", [

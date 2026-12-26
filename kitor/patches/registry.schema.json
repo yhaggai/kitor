@@ -1424,231 +1424,6 @@
                           }
                         ]
                       },
-                      "patched": {
-                        "type": "object",
-                        "properties": {
-                          "validate_on_import": {
-                            "type": "boolean"
-                          },
-                          "translation_variants": {
-                            "type": "array",
-                            "items": {
-                              "type": "object",
-                              "properties": {
-                                "language": {
-                                  "type": "string",
-                                  "enum": [
-                                    "he",
-                                    "he-x-nikud"
-                                  ]
-                                },
-                                "args": {
-                                  "type": "array",
-                                  "items": {
-                                    "type": "string"
-                                  }
-                                },
-                                "required_file": {
-                                  "type": "string",
-                                  "minLength": 1,
-                                  "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
-                                }
-                              },
-                              "required": [
-                                "language",
-                                "args"
-                              ],
-                              "additionalProperties": false
-                            }
-                          },
-                          "commands": {
-                            "type": "object",
-                            "propertyNames": {
-                              "type": "string",
-                              "enum": [
-                                "windows",
-                                "osx",
-                                "linux"
-                              ]
-                            },
-                            "additionalProperties": {
-                              "type": "object",
-                              "properties": {
-                                "program": {
-                                  "type": "string",
-                                  "minLength": 1,
-                                  "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
-                                },
-                                "method": {
-                                  "type": "string",
-                                  "enum": [
-                                    "executable",
-                                    "app_bundle"
-                                  ]
-                                },
-                                "root": {
-                                  "type": "string",
-                                  "enum": [
-                                    "game_directory",
-                                    "app_bundle"
-                                  ]
-                                },
-                                "bundle_name": {
-                                  "type": "string",
-                                  "minLength": 1,
-                                  "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
-                                },
-                                "working_directory": {
-                                  "type": "string",
-                                  "enum": [
-                                    "root",
-                                    "bundle_parent",
-                                    "bundle_resources"
-                                  ]
-                                },
-                                "executable_files": {
-                                  "type": "array",
-                                  "items": {
-                                    "type": "string",
-                                    "minLength": 1,
-                                    "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
-                                  }
-                                },
-                                "required_directories": {
-                                  "type": "array",
-                                  "items": {
-                                    "type": "string",
-                                    "minLength": 1,
-                                    "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
-                                  }
-                                },
-                                "signatures": {
-                                  "type": "array",
-                                  "items": {
-                                    "type": "object",
-                                    "properties": {
-                                      "path": {
-                                        "type": "string",
-                                        "minLength": 1,
-                                        "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
-                                      },
-                                      "prefix": {
-                                        "minItems": 1,
-                                        "maxItems": 4096,
-                                        "type": "array",
-                                        "items": {
-                                          "type": "integer",
-                                          "minimum": 0,
-                                          "maximum": 255
-                                        }
-                                      }
-                                    },
-                                    "required": [
-                                      "path",
-                                      "prefix"
-                                    ],
-                                    "additionalProperties": false
-                                  }
-                                },
-                                "preparation": {
-                                  "type": "string",
-                                  "enum": [
-                                    "grim_hebrew_preferences",
-                                    "comi_hd_hebrew"
-                                  ]
-                                },
-                                "args": {
-                                  "type": "array",
-                                  "items": {
-                                    "type": "string"
-                                  }
-                                },
-                                "env": {
-                                  "type": "object",
-                                  "propertyNames": {
-                                    "type": "string",
-                                    "minLength": 1
-                                  },
-                                  "additionalProperties": {
-                                    "type": "string"
-                                  }
-                                },
-                                "required_files": {
-                                  "type": "array",
-                                  "items": {
-                                    "type": "string",
-                                    "minLength": 1,
-                                    "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
-                                  }
-                                }
-                              },
-                              "required": [
-                                "program"
-                              ],
-                              "additionalProperties": false
-                            }
-                          },
-                          "subdirectory": {
-                            "anyOf": [
-                              {
-                                "type": "string",
-                                "minLength": 1
-                              },
-                              {
-                                "type": "null"
-                              }
-                            ]
-                          },
-                          "args": {
-                            "type": "array",
-                            "items": {
-                              "type": "string"
-                            }
-                          },
-                          "runtime": {
-                            "anyOf": [
-                              {
-                                "type": "string",
-                                "minLength": 1
-                              },
-                              {
-                                "type": "null"
-                              }
-                            ]
-                          },
-                          "runtime_data": {
-                            "anyOf": [
-                              {
-                                "type": "string",
-                                "minLength": 1
-                              },
-                              {
-                                "type": "null"
-                              }
-                            ]
-                          },
-                          "preparation": {
-                            "anyOf": [
-                              {
-                                "type": "string",
-                                "enum": [
-                                  "kyrandia_signature",
-                                  "tentacle_classic"
-                                ]
-                              },
-                              {
-                                "type": "null"
-                              }
-                            ]
-                          },
-                          "scummvm_detection_file": {
-                            "type": "string",
-                            "minLength": 1,
-                            "pattern": "^(?!\\.{1,2}$)[^/\\\\:]+$"
-                          }
-                        },
-                        "additionalProperties": false
-                      },
                       "remastered_original": {
                         "anyOf": [
                           {
@@ -2112,6 +1887,231 @@
                             "type": "null"
                           }
                         ]
+                      },
+                      "patched": {
+                        "type": "object",
+                        "properties": {
+                          "validate_on_import": {
+                            "type": "boolean"
+                          },
+                          "translation_variants": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "language": {
+                                  "type": "string",
+                                  "enum": [
+                                    "he",
+                                    "he-x-nikud"
+                                  ]
+                                },
+                                "args": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string"
+                                  }
+                                },
+                                "required_file": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
+                                }
+                              },
+                              "required": [
+                                "language",
+                                "args"
+                              ],
+                              "additionalProperties": false
+                            }
+                          },
+                          "commands": {
+                            "type": "object",
+                            "propertyNames": {
+                              "type": "string",
+                              "enum": [
+                                "windows",
+                                "osx",
+                                "linux"
+                              ]
+                            },
+                            "additionalProperties": {
+                              "type": "object",
+                              "properties": {
+                                "program": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
+                                },
+                                "method": {
+                                  "type": "string",
+                                  "enum": [
+                                    "executable",
+                                    "app_bundle"
+                                  ]
+                                },
+                                "root": {
+                                  "type": "string",
+                                  "enum": [
+                                    "game_directory",
+                                    "app_bundle"
+                                  ]
+                                },
+                                "bundle_name": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
+                                },
+                                "working_directory": {
+                                  "type": "string",
+                                  "enum": [
+                                    "root",
+                                    "bundle_parent",
+                                    "bundle_resources"
+                                  ]
+                                },
+                                "executable_files": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
+                                  }
+                                },
+                                "required_directories": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
+                                  }
+                                },
+                                "signatures": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "path": {
+                                        "type": "string",
+                                        "minLength": 1,
+                                        "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
+                                      },
+                                      "prefix": {
+                                        "minItems": 1,
+                                        "maxItems": 4096,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "integer",
+                                          "minimum": 0,
+                                          "maximum": 255
+                                        }
+                                      }
+                                    },
+                                    "required": [
+                                      "path",
+                                      "prefix"
+                                    ],
+                                    "additionalProperties": false
+                                  }
+                                },
+                                "preparation": {
+                                  "type": "string",
+                                  "enum": [
+                                    "grim_hebrew_preferences",
+                                    "comi_hd_hebrew"
+                                  ]
+                                },
+                                "args": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string"
+                                  }
+                                },
+                                "env": {
+                                  "type": "object",
+                                  "propertyNames": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  },
+                                  "additionalProperties": {
+                                    "type": "string"
+                                  }
+                                },
+                                "required_files": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
+                                  }
+                                }
+                              },
+                              "required": [
+                                "program"
+                              ],
+                              "additionalProperties": false
+                            }
+                          },
+                          "subdirectory": {
+                            "anyOf": [
+                              {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ]
+                          },
+                          "args": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "runtime": {
+                            "anyOf": [
+                              {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ]
+                          },
+                          "runtime_data": {
+                            "anyOf": [
+                              {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ]
+                          },
+                          "preparation": {
+                            "anyOf": [
+                              {
+                                "type": "string",
+                                "enum": [
+                                  "kyrandia_signature",
+                                  "tentacle_classic"
+                                ]
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ]
+                          },
+                          "scummvm_detection_file": {
+                            "type": "string",
+                            "minLength": 1,
+                            "pattern": "^(?!\\.{1,2}$)[^/\\\\:]+$"
+                          }
+                        },
+                        "additionalProperties": false
                       }
                     },
                     "required": [

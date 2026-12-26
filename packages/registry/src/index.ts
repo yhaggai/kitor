@@ -51,6 +51,7 @@ export const GameId = {
   Toonstruck: "toonstruck",
   TorinsPassage: "torin",
   Truberbrook: "truberbrook",
+  CurseOfMonkeyIsland: "curse-of-monkey-island",
   Unavowed: "unavowed",
   Undertale: "undertale",
 } as const;
