@@ -1,4 +1,5 @@
 ---
+
 name: kitor-add-game-patch
 description: Add a new game patch to Kitor from the JSON catalog, including Hebrew box art, local source import, Windows and macOS packaging and runtime compatibility, registry integration, direct Steam or GOG downloads, and GitHub Actions verification. Use for onboarding a game; use kitor-patches for isolated patch lifecycle changes.
 ---
@@ -100,14 +101,12 @@ When a new beta translation will accept contributions in Kitor, set up its edita
 
 Read `kitor/tools/PATCH_PACKAGES.md` and `WINDOWS_VALIDATION.md`. Use the current tools from the repository root:
 
-On Windows, use `py -3` in place of `python3` below.
-
 ```sh
 bun kitor/tools/build_patch_packages.ts --check patches-workspace/<game-id>/he/patch.json
 bun kitor/tools/build_patch_packages.ts --output dist/patches patches-workspace/<game-id>/he/patch.json
 bun kitor/tools/build_patch_packages.ts --universal --output dist/patches patches-workspace/<game-id>/he/patch.json
-bun test kitor/tools/*.test.ts
-python3 -m unittest discover -s kitor/tools -p 'test_*.py'
+cargo build --locked --manifest-path kitor/tools/lifecycle-harness/Cargo.toml --bin validate_owned_games
+bun test ./kitor/tools/*.test.ts
 bun kitor/tools/run_lifecycle_tests.ts
 ```
 

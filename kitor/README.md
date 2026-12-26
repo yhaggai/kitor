@@ -16,14 +16,15 @@ A desktop application built with Tauri + React for managing ScummVM games and co
 Before running Kitor, you need to install:
 
 1. **Rust** - Required for Tauri backend
+
    ```bash
    # Windows (PowerShell)
    winget install Rustlang.Rustup
-   
-   # Or download from: https://rustup.rs/
+      # Or download from: https://rustup.rs/
    ```
 
 2. **Bun** - JavaScript runtime and package manager
+
    ```bash
    # Already installed at: C:\Users\haggai\.bun\bin\bun.exe
    # Add to PATH or restart terminal
@@ -36,18 +37,21 @@ Before running Kitor, you need to install:
 ## Development Setup
 
 1. **Install Rust dependencies**:
+
    ```bash
    cd kitor/src-tauri
    cargo check
    ```
 
 2. **Install frontend dependencies** (already done):
+
    ```bash
    cd kitor
    bun install
    ```
 
 3. **Run development server**:
+
    ```bash
    bun tauri:dev
    ```
@@ -65,10 +69,10 @@ infisical init
 Set `KITOR_CONTRIBUTION_API_URL` in the Infisical environment that matches the
 Worker you want to use. Keep each `/desktop` folder limited to desktop configuration.
 
-| Infisical location | URL | Desktop command |
-| --- | --- | --- |
-| `dev` → `/desktop` | `http://127.0.0.1:8787` with the local Worker running | `bun run tauri:dev:infisical` |
-| `staging` → `/desktop` | Staging Worker's HTTPS origin | `bun run tauri:dev:staging` |
+| Infisical location     | URL                                                   | Desktop command               |
+| ---------------------- | ----------------------------------------------------- | ----------------------------- |
+| `dev` → `/desktop`     | `http://127.0.0.1:8787` with the local Worker running | `bun run tauri:dev:infisical` |
+| `staging` → `/desktop` | Staging Worker's HTTPS origin                         | `bun run tauri:dev:staging`   |
 
 Infisical passes the URL to Tauri and Cargo. Restart the dev command to pick up
 changes. To set the local URL directly, use
@@ -135,6 +139,7 @@ kitor/
 ## Tech Stack
 
 **Frontend:**
+
 - React + TypeScript
 - Vite (build tool)
 - TailwindCSS + shadcn/ui
@@ -142,6 +147,7 @@ kitor/
 - Lucide Icons
 
 **Backend:**
+
 - Tauri 2.x
 - Rust
 - SeaORM (SQLite ORM)
@@ -227,6 +233,7 @@ game data directory. No wildcards, absolute paths, traversal or symlinks are
 accepted. Case-insensitive matches preserve the existing filename's spelling.
 
 Operations:
+
 - `install`: replace an existing file or add it if absent, recording which occurred.
 - `modify`: require and replace an existing file.
 - `create`: require an absent target; an existing file is a conflict.
@@ -238,7 +245,7 @@ and SHA-256. Delta sources also declare an `input` path relative to the game.
 Undertale requires both. Xdelta validates the source through its delta decoder.
 Windows xdelta tools are bundled and checksum-verified; macOS requires `xdelta3`
 on PATH. Kitor does not auto-install dependencies or run package install scripts.
-BSDIFF uses Kitor's decoder with Python 3 (`py -3` on Windows).
+BSDIFF uses Kitor’s built-in Rust decoder.
 
 All outputs are generated in temporary staging before game files change. Only
 manifest outputs are installed: package scripts, source catalogs, tools, and
@@ -272,6 +279,7 @@ Synthetic Windows/macOS layout tests are not native Windows runtime validation.
 ## Database
 
 Kitor uses SQLite to store:
+
 - Game library (titles, paths, metadata)
 - Patch information (versions, download URLs)
 - Installation history (backups, status)
@@ -291,7 +299,7 @@ Contributions welcome! Please feel free to submit a Pull Request.
 The catalog includes the Steam macOS and Windows patch. Add `UNDERTALE.app`,
 its containing folder, or the Windows game folder. Kitor detects the archive,
 backs up only the game archive, applies the verified delta, and launches the native
-game. Python 3.10+ is required (`python3` on macOS; `py -3` on Windows).
+game.
 Save and close the game before installing or restoring. Keep English selected.
 Only the original archive hashes in the bundled manifests are supported.
 The translation is a draft; upstream Windows runtime testing is still pending.
@@ -352,7 +360,6 @@ Validation: `cargo test steam_download_service --lib`. An opt-in live test downl
 using the current Steam account and imports into a temporary library:
 `cargo test steam_download_and_register --lib -- --ignored --nocapture`.
 
-
 ### Space Quest Collection on macOS
 
 The Steam buttons for SQ1 EGA (`sq1`), SQ1 VGA (`sq1sci`), SQ2, SQ3,
@@ -390,7 +397,6 @@ cargo test --manifest-path src-tauri/Cargo.toml live_collection_imports_and_reus
 The separate `import_collection_into_explicit_library` opt-in helper writes to
 an explicitly supplied `KITOR_STEAM_IMPORT_LIBRARY` directory. Normal tests never
 write to the user's library. The app's Steam dialog is the normal import entry point.
-
 
 ### Catalog-driven game behavior
 
