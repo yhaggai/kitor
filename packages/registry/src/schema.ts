@@ -69,6 +69,19 @@ export const CommandSchema = z.strictObject({
 export const LaunchProfileSchema = z
   .strictObject({
     validate_on_import: z.boolean().optional(),
+    translation_variants: z
+      .array(
+        z.strictObject({
+          language: LanguageSchema,
+          args: z.array(z.string()),
+          required_file: relativePath.optional(),
+        })
+      )
+      .refine(
+        (variants) => new Set(variants.map((v) => v.language)).size === variants.length,
+        "Duplicate translation language"
+      )
+      .optional(),
     commands: z.partialRecord(PlatformSchema, CommandSchema).optional(),
     subdirectory: nullableText,
     args: z.array(z.string()).optional(),

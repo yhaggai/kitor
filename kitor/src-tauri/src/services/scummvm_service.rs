@@ -108,6 +108,7 @@ async fn start_game_process(
 pub async fn launch_game(
     db: &DatabaseConnection,
     game_id: i32,
+    translation_language: Option<String>,
     app_data_dir: &PathBuf,
     app_handle: &tauri::AppHandle,
     on_exit: impl FnOnce() + Send + 'static,
@@ -137,7 +138,8 @@ pub async fn launch_game(
     }
     let behavior = definition.map(|definition| definition.behavior).unwrap_or_default();
     let state = super::patch_state::resolve(db, &game, app_data_dir, &behavior, false).await?;
-    let profile = behavior.launch_profile(state.is_patched());
+    let profile = behavior.launch_profile(state.is_patched())
+        .select_translation(Path::new(&game.install_path), translation_language.as_deref())?;
     if let Some(mut cmd) = super::game_adapters::native_command(&profile, Path::new(&game.install_path))? {
         return start_game_process(
             &mut cmd,

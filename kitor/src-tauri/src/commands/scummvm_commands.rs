@@ -26,6 +26,7 @@ impl Drop for GameLaunch {
 pub async fn launch_game(
     game_id: i32,
     on_exit: Option<JavaScriptChannelId>,
+    translation_language: Option<String>,
     webview: tauri::Webview,
     state: State<'_, AppState>,
     app_handle: tauri::AppHandle,
@@ -43,6 +44,7 @@ pub async fn launch_game(
     let result = scummvm_service::launch_game(
         &state.db,
         game_id,
+        translation_language,
         &state.app_data_dir,
         &app_handle,
         move || drop(launch),

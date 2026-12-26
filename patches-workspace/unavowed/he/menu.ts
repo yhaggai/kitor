@@ -124,16 +124,11 @@ export async function drawButton(
 
 // gOptions uses a single full-screen sprite. The sliders, text and clickable
 // controls are separate AGS objects and retain their original coordinates.
-export async function drawSettings(
-  data: Buffer,
-  plain: boolean,
-  font: Font,
-  glyphs: Map<string, string>
-) {
+export async function drawSettings(data: Buffer, font: Font, glyphs: Map<string, string>) {
   const at = 86361361 + 1441929405;
   assert.equal(data.subarray(at, at + 12).toString("hex"), "0400ff0180026801154c0b00");
   const title = menu.get(3541)!;
-  const text = visualClusters(plain ? title.replace(/\p{M}/gu, "") : title)
+  const text = visualClusters(title)
     .map((c) => {
       const code = glyphs.get(c);
       assert(code, c);

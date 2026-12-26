@@ -3500,10 +3500,9 @@
     "original_release_date": "2018-08-08",
     "original_release_date_source": "https://store.steampowered.com/app/336140/",
     "description": "שנה שלמה שלט שד בגופכם. עכשיו אתם שוב חופשיים, אבל אין לכם מושג מה עשיתם בזמן הזה. הצטרפו לנסתרים, בחרו מי ילווה אתכם בכל חקירה וגלו מה מתחבא מתחת לרחובות ניו יורק.",
-    "patch_link": "https://github.com/yhaggai/kitor/releases/download/patch-unavowed-he-x-nikud-v0.1.0/unavowed-he-x-nikud-0.1.0.zip",
+    "patch_link": "https://github.com/yhaggai/kitor/releases/download/patch-unavowed-he-v0.2.0/unavowed-he-0.2.0.zip",
     "patch_links": [
-      "https://github.com/yhaggai/kitor/releases/download/patch-unavowed-he-x-nikud-v0.1.0/unavowed-he-x-nikud-0.1.0.zip",
-      "https://github.com/yhaggai/kitor/releases/download/patch-unavowed-he-v0.1.0/unavowed-he-0.1.0.zip"
+      "https://github.com/yhaggai/kitor/releases/download/patch-unavowed-he-v0.2.0/unavowed-he-0.2.0.zip"
     ],
     "other_links": ["https://store.steampowered.com/app/336140/"],
     "vm": "Native AGS",

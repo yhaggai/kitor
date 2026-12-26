@@ -80,6 +80,7 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
   const displayTitle = language === "he" ? game.title_he?.trim() || game.title : game.title;
   const [refreshing, setRefreshing] = useState(false);
   const [updateConfirmationOpen, setUpdateConfirmationOpen] = useState(false);
+  const [launchChoice, setLaunchChoice] = useState<PatchLanguage>();
   const [translationChoice, setTranslationChoice] = useState<PatchLanguage | "">("");
   const { state, actions } = useGameCardState();
   const { isScummVMReady } = useAppStore();
@@ -214,7 +215,7 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
     }
 
     try {
-      await launchGame(game.id);
+      await launchGame(game.id, launchLanguage);
     } catch (error) {
       console.error("Failed to launch game:", error);
 
@@ -404,6 +405,9 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
   const hasPatch = game.health
     ? game.health.patch_status === "installed"
     : (game.is_patched ?? false);
+  const patchLanguages = game.available_patches?.map((patch) => patch.language);
+  const variants = game.translation_variants ?? [];
+  const launchLanguage = variants.find((language) => language === launchChoice);
   const canInstall =
     gameReady &&
     game.has_available_patch &&
@@ -491,6 +495,28 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
             {!busy && !hasPatch && !canInstall && patchBlockReasons.length > 0 && (
               <BugReportDialog game={displayTitle} details={blockedPatchDetails} />
             )}
+            {variants.length > 1 && (
+              <div className="w-full space-y-2">
+                <label className="block text-sm" htmlFor={`game-language-${game.id}`}>
+                  {t("Language")}
+                </label>
+                <select
+                  id={`game-language-${game.id}`}
+                  className="w-full rounded-md border bg-background px-3 py-2 text-sm"
+                  value={launchLanguage ?? variants[0]}
+                  disabled={busy || launchActive}
+                  onChange={(event) =>
+                    setLaunchChoice(variants.find((language) => language === event.target.value))
+                  }
+                >
+                  {variants.map((language) => (
+                    <option key={language} value={language}>
+                      {t(patchOptionLabel(language, variants))}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
             {(game.available_patches?.length ?? 0) > 1 && (
               <div className="w-full space-y-2">
                 <label className="block text-sm" htmlFor={`translation-${game.id}`}>
@@ -510,13 +536,13 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
                 >
                   {game.available_patches?.map((patch) => (
                     <option key={patch.language} value={patch.language}>
-                      {t(patchOptionLabel(patch.language, game.scummvm_id))}
+                      {t(patchOptionLabel(patch.language, patchLanguages))}
                     </option>
                   ))}
                 </select>
                 {activePatch?.language && (
                   <p className="text-xs text-muted-foreground">
-                    {t("Installed:")} {t(patchOptionLabel(activePatch.language, game.scummvm_id))}
+                    {t("Installed:")} {t(patchOptionLabel(activePatch.language, patchLanguages))}
                   </p>
                 )}
 

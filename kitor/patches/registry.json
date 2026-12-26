@@ -4974,45 +4974,13 @@
       },
       "patches": [
         {
-          "language": "he-x-nikud",
-          "version": "0.1.0",
-          "release_revision": 1,
-          "author": "Kitor",
-          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-unavowed-he-x-nikud-v0.1.0/unavowed-he-x-nikud-0.1.0.zip",
-          "source_type": "github",
-          "checksum": "97e898a29a9d5b46ecd271f5a5e2cf068261a2bbcc91746524e8915d25a0b2be",
-          "supported_builds": [
-            {
-              "store": "steam",
-              "platform": "windows",
-              "depot_id": "336141",
-              "manifest_id": "6129550974095151050",
-              "evidence": "patches-workspace/unavowed/he/README.md",
-              "build_id": "24559255"
-            },
-            {
-              "store": "steam",
-              "platform": "osx",
-              "depot_id": "336142",
-              "manifest_id": "3450911913828930184",
-              "evidence": "patches-workspace/unavowed/he/README.md",
-              "build_id": "24559255"
-            }
-          ],
-          "file_size": 5990212,
-          "filename": "unavowed-he-x-nikud-0.1.0.zip",
-          "post_install_script": null,
-          "install_manifest": "patch.json",
-          "description": "תרגום בטא לעברית עם ניקוד. כולל דיאלוגים, אפשרויות בחירה ותפריטים. חלק מהשלטים נשארו באנגלית. המשחק ב־Windows טרם נבדק."
-        },
-        {
           "language": "he",
-          "version": "0.1.0",
-          "release_revision": 1,
+          "version": "0.2.0",
+          "release_revision": 2,
           "author": "Kitor",
-          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-unavowed-he-v0.1.0/unavowed-he-0.1.0.zip",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-unavowed-he-v0.2.0/unavowed-he-0.2.0.zip",
           "source_type": "github",
-          "checksum": "a85620371c2e891045d5d9974ae6fed3c268c93d107f0b2cc4091f409c620dd7",
+          "checksum": "a3a24d78c711d016a8c9f4f68cc220c521f5ffae3bd1072b9cfafeb7fb4b8200",
           "supported_builds": [
             {
               "store": "steam",
@@ -5031,11 +4999,11 @@
               "build_id": "24559255"
             }
           ],
-          "file_size": 5990196,
-          "filename": "unavowed-he-0.1.0.zip",
+          "file_size": 8493106,
+          "filename": "unavowed-he-0.2.0.zip",
           "post_install_script": null,
           "install_manifest": "patch.json",
-          "description": "תרגום בטא לעברית ללא ניקוד. כולל דיאלוגים, אפשרויות בחירה ותפריטים. חלק מהשלטים נשארו באנגלית. המשחק ב־Windows טרם נבדק."
+          "description": "תרגום בטא לעברית עם ניקוד וללא ניקוד. אפשר לבחור את השפה לפני ההפעלה. חלק מהשלטים נשארו באנגלית."
         }
       ],
       "behavior": {
@@ -5061,10 +5029,17 @@
             }
           },
           "patched": {
+            "translation_variants": [
+              { "language": "he-x-nikud", "args": ["--translation", "Hebrew"] },
+              {
+                "language": "he",
+                "args": ["--translation", "HebrewPlain"],
+                "required_file": "HebrewPlain.tra"
+              }
+            ],
             "commands": {
               "windows": {
-                "program": "Unavowed.exe",
-                "args": ["--translation", "Hebrew"]
+                "program": "Unavowed.exe"
               },
               "osx": {
                 "root": "app_bundle",
@@ -5077,8 +5052,7 @@
                 "env": {
                   "SteamAppId": "336140",
                   "SteamGameId": "336140"
-                },
-                "args": ["--translation", "Hebrew"]
+                }
               }
             }
           }

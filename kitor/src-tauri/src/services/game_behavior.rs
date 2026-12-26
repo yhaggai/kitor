@@ -34,6 +34,8 @@ pub struct LaunchProfiles {
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 #[serde(default, deny_unknown_fields)]
 pub struct LaunchProfile {
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub translation_variants: Vec<TranslationVariant>,
     pub validate_on_import: bool,
     pub commands: std::collections::BTreeMap<Platform, NativeCommand>,
     pub subdirectory: Option<String>,
@@ -130,7 +132,49 @@ impl NativeCommand {
     }
 }
 
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct TranslationVariant {
+    pub language: String,
+    pub args: Vec<String>,
+    pub required_file: Option<String>,
+}
+
 impl LaunchProfile {
+    pub fn available_variants<'a>(
+        &'a self,
+        root: &'a Path,
+    ) -> impl Iterator<Item = &'a TranslationVariant> {
+        self.translation_variants.iter().filter(move |variant| {
+            variant.required_file.as_ref().is_none_or(|file| {
+                super::patch_lifecycle::safe_path(root, file).is_ok_and(|path| path.is_file())
+            })
+        })
+    }
+
+    pub fn select_translation(
+        mut self,
+        root: &Path,
+        language: Option<&str>,
+    ) -> Result<Self, String> {
+        let selected = self
+            .available_variants(root)
+            .find(|v| language.is_none_or(|key| key == v.language));
+        if let Some(variant) = selected {
+            let args = variant.args.clone();
+            if self.is_native() {
+                for command in self.commands.values_mut() {
+                    command.args.extend_from_slice(&args);
+                }
+            } else {
+                self.args.extend(args);
+            }
+        } else if language.is_some() {
+            return Err("The selected translation is unavailable".into());
+        }
+        Ok(self)
+    }
+
     pub fn is_native(&self) -> bool {
         !self.commands.is_empty()
     }
@@ -168,6 +212,15 @@ impl GameBehavior {
                 .into_iter()
                 .chain(profiles.original_macos.iter())
             {
+                let mut languages = std::collections::HashSet::new();
+                for variant in &profile.translation_variants {
+                    if variant.language.trim().is_empty() || !languages.insert(&variant.language) {
+                        return Err("Invalid or duplicate translation language".into());
+                    }
+                    if let Some(file) = &variant.required_file {
+                        validate_relative(file)?;
+                    }
+                }
                 for path in profile
                     .subdirectory
                     .iter()

@@ -1,4 +1,11 @@
 import { describe, expect, test } from "bun:test";
+import { CatalogSourceType, PatchLanguage, Platform, SourceType, Tag } from "@kitor/registry";
+import {
+  LanguageSchema,
+  PlatformSchema,
+  SourceTypeSchema,
+  TagSchema,
+} from "@kitor/registry/schema";
 import banners from "../../assets/game-banners/manifest.json";
 import uploads from "../../assets/game-banners/nelly-cootalot-upload-verification.json";
 import covers from "../../assets/game-boxes/covers/manifest.json";
@@ -7,13 +14,6 @@ import downloads from "../../kitor/patches/download-packages.json";
 import registry from "../../kitor/patches/registry.json";
 import desktopBanners from "../../kitor/src/data/game-banners.json";
 import desktopCovers from "../../kitor/src/data/game-box-covers.json";
-import { CatalogSourceType, PatchLanguage, Platform, SourceType, Tag } from "@kitor/registry";
-import {
-  LanguageSchema,
-  PlatformSchema,
-  SourceTypeSchema,
-  TagSchema,
-} from "@kitor/registry/schema";
 import { patchOptionLabel, selectedPatchOption } from "../../kitor/src/lib/patchOptions";
 import {
   categoryLabel,
@@ -30,7 +30,9 @@ describe("shared registry consumers", () => {
     expect(game.platforms).toEqual({ windows: true, osx: false, linux: false });
     const patch = game.patches.find((entry) => entry.language === "he")!;
     expect(patch.download_url).toEndWith(`/patch-${id}-he-v${patch.version}/${patch.filename}`);
-    expect(downloads[id].windows.default).toBe(`patches-workspace/${id}/he/patch.windows.candidate.json`);
+    expect(downloads[id].windows.default).toBe(
+      `patches-workspace/${id}/he/patch.windows.candidate.json`
+    );
     expect(catalogs.find((entry) => entry.game === id)).toMatchObject({
       id,
       path: `patches-workspace/${id}/he/translation-catalog.csv`,
@@ -43,12 +45,16 @@ describe("shared registry consumers", () => {
     const id = "nelly-cootalot";
     const art = covers.games.find((entry) => entry.game_id === id)!.covers;
     const banner = banners.games.find((entry) => entry.game_id === id)!;
-    expect(registry.games.find((entry) => entry.scummvm_id === id)?.cover_url).toBe(art.en.original_url);
+    expect(registry.games.find((entry) => entry.scummvm_id === id)?.cover_url).toBe(
+      art.en.original_url
+    );
     for (const language of ["en", "he"] as const) {
       const cover = art[language];
       expect(desktopCovers[id][language].src).toBe(cover.variant_urls["480"]);
       expect(uploads).toContainEqual({
-        url: cover.original_url, bytes: cover.bytes, sha256: cover.sha256,
+        url: cover.original_url,
+        bytes: cover.bytes,
+        sha256: cover.sha256,
       });
       const url = language === "en" ? banner.english_url : banner.url;
       expect(desktopBanners[id][language]).toBe(url);
@@ -88,7 +94,9 @@ describe("shared registry consumers", () => {
       PatchLanguage.HebrewNiqqud
     );
     expect(patchOptionLabel(PatchLanguage.HebrewNiqqud)).toBe("Hebrew with nikud");
-    expect(patchOptionLabel(PatchLanguage.Hebrew, "undertale")).toBe("Hebrew without nikud");
+    expect(patchOptionLabel(PatchLanguage.Hebrew, Object.values(PatchLanguage))).toBe(
+      "Hebrew without nikud"
+    );
     expect(patchOptionLabel("")).toBe("");
   });
 });
