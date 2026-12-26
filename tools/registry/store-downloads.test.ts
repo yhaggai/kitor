@@ -33,7 +33,11 @@ test("signer publishes both stores and keeps the existing envelope format", () =
     expect(snapshot.revision).toBe(42);
     const signed = validateRegistry(snapshot.registry);
     const publishedIds = new Set(signed.games.map((game) => game.scummvm_id));
-    expect(publishedIds.has("curse-of-monkey-island")).toBe(false);
+    const curse = signed.games.find((game) => game.scummvm_id === "curse-of-monkey-island");
+    expect(curse?.tags).toContain("hot-kitor");
+    expect(curse?.patches.map((patch) => patch.version)).toEqual(["1.1-kitor1", "2.5.5-kitor2"]);
+    expect(curse?.artwork?.banner?.he).toContain("/banners/curse-of-monkey-island/he/");
+    expect(curse?.artwork?.screenshots).toHaveLength(4);
     expect(signed.steam_products).toEqual(
       products.filter((product) => product.games.some((game) => publishedIds.has(game.id)))
     );
