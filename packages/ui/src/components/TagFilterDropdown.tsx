@@ -2,6 +2,7 @@ import * as Dropdown from "@radix-ui/react-dropdown-menu";
 import { Check, X } from "lucide-react";
 import { categoryEmoji, categoryLabel, type GameCategory } from "../categories";
 import { useTranslation } from "../i18n";
+import styles from "./TagFilterDropdown.module.css";
 
 type TagFilterDropdownProps = {
   availableTags: readonly GameCategory[];
@@ -22,14 +23,14 @@ export function TagFilterDropdown({
   const tagNames = tags.map((tag) => t(categoryLabel(tag))).join(", ");
 
   return (
-    <div className="kt-tag-filter">
+    <div className={styles.tagFilter}>
       <Dropdown.Root dir={direction} modal={false}>
         <Dropdown.Trigger>
           <span>{t("Tags")}</span>
           {!!tags.length && (
             <>
               <span>{t("contains any")}</span>
-              <span className="kt-tag-summary">
+              <span>
                 <span aria-hidden="true">
                   {tags
                     .slice(0, 3)
@@ -37,7 +38,7 @@ export function TagFilterDropdown({
                     .join("")}
                 </span>{" "}
                 {tags.length === 1 ? tagNames : t("{0} tags", [String(tags.length)])}
-                <span className="kt-tag-preview">{tagNames}</span>
+                <span className={styles.preview}>{tagNames}</span>
               </span>
             </>
           )}
@@ -51,7 +52,7 @@ export function TagFilterDropdown({
               onSelect={(event) => event.preventDefault()}
               onCheckedChange={() => onToggle(tag)}
             >
-              <span className="kt-tag-checkbox">
+              <span className={styles.checkbox}>
                 <Dropdown.ItemIndicator>
                   <Check size={14} aria-hidden="true" />
                 </Dropdown.ItemIndicator>

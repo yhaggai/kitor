@@ -6,6 +6,7 @@ import { Button } from "../components/Button";
 import { type GameSortOrder, sortGamesByRelease } from "../components/GameSort";
 import { GameTile } from "../components/GameTile";
 import { TagFilterDropdown } from "../components/TagFilterDropdown";
+import filterStyles from "../components/TagFilterDropdown.module.css";
 import { useTranslation } from "../i18n";
 import type { Collection, GameSummary, Studio } from "../types";
 import { useCollectionFilters } from "../useCollectionFilters";
@@ -271,7 +272,7 @@ export function CollectionView({
             </select>
           )}
         </div>
-        <div className="kt-filter-bar">
+        <div className={filterStyles.filterBar}>
           <TagFilterDropdown
             availableTags={availableTags}
             tags={tags}
