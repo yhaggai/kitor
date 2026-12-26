@@ -1,4 +1,30 @@
 {
+  "curse-of-monkey-island": [
+    {
+      "src": "https://assets.kitor.click/screenshots/curse-of-monkey-island/a91a163f7cce1241.jpg",
+      "alt": "Choose the difficulty in the Hebrew HD edition",
+      "altHe": "בחירת רמת הקושי בגרסת ה־HD בעברית",
+      "sourceUrl": "https://github.com/yhaggai/kitor/pull/212"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/curse-of-monkey-island/1660a3b919469d44.jpg",
+      "alt": "The Hebrew title in the HD opening sequence",
+      "altHe": "שם המשחק בעברית בסרטון הפתיחה בגרסת ה־HD",
+      "sourceUrl": "https://github.com/yhaggai/kitor/pull/212"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/curse-of-monkey-island/f6901fa238ef9ac2.jpg",
+      "alt": "Guybrush and Wally in the ship’s hold with Hebrew dialogue choices",
+      "altHe": "גאיבראש ווואלי בבטן הספינה עם אפשרויות שיחה בעברית",
+      "sourceUrl": "https://github.com/yhaggai/kitor/pull/212"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/curse-of-monkey-island/cbf40eea00c72a24.jpg",
+      "alt": "Chapter I in Hebrew, The Demise of the Zombie Pirate LeChuck",
+      "altHe": "חלק ראשון בעברית, סופו של שודד הים הזומבי לה צ׳אק",
+      "sourceUrl": "https://github.com/yhaggai/kitor/pull/212"
+    }
+  ],
   "little-misfortune": [
     {
       "src": "/screenshots/little-misfortune/bedroom.jpg",
