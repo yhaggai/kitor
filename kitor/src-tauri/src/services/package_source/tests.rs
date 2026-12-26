@@ -16,10 +16,16 @@ fn silver_pines_requires_both_steam_install_markers() {
 }
 
 #[test]
-fn all_catalog_patches_are_downloadable() {
+fn published_catalog_patches_are_downloadable() {
     let registry = crate::services::registry_service::load_registry().unwrap();
     for game in registry.games {
         for patch in &game.patches {
+            if patch.source_type == crate::services::registry_service::SourceType::LocalPreview {
+                assert_eq!(patch.publish, Some(false));
+                assert!(patch.download_url.starts_with("local-preview://"));
+                assert!(patch.checksum.as_ref().is_some_and(|s| s.len() == 64));
+                continue;
+            }
             PackageSource::resolve(patch, &game.behavior).unwrap();
             if patch.version.rsplit_once("-download").is_some_and(|(_, suffix)| suffix.parse::<u64>().is_ok()) {
                 assert!(patch.checksum.as_ref().is_some_and(|s| s.len() == 64), "{}", game.scummvm_id);

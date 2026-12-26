@@ -5560,6 +5560,130 @@
         }
       },
       "patches": []
+    },
+    {
+      "scummvm_id": "curse-of-monkey-island",
+      "title": "The Curse of Monkey Island",
+      "title_he": "הקללה של אי הקופים",
+      "added_on": "2026-12-26",
+      "steam_app_id": 730820,
+      "cover_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/730820/library_600x900.jpg",
+      "translation_beta": true,
+      "platforms": {
+        "windows": true,
+        "osx": true
+      },
+      "detection_patterns": {
+        "unique_files": ["COMI.LA0"],
+        "file_patterns": []
+      },
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/MI3Game",
+                "Contents/MacOS/scummvm",
+                "Contents/Resources/release.json",
+                "Contents/Resources/Game/game/COMI.LA0",
+                "Contents/Resources/Game/lang/he/LANGUAGE.TAB",
+                "Contents/Resources/Game/lang/he/dialogue-font/4x/FONT0.png"
+              ],
+              "edition": "remastered"
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "The Curse of Monkey Island HD.exe",
+                "scummvm.exe",
+                "release.json",
+                "Game/game/COMI.LA0",
+                "Game/lang/he/LANGUAGE.TAB",
+                "Game/lang/he/dialogue-font/4x/FONT0.png"
+              ],
+              "edition": "remastered"
+            },
+            {
+              "root": "ScummVM/monkey3",
+              "required_files": ["COMI.LA0", "COMI.LA1", "COMI.LA2", "RESOURCE/LANGUAGE.TAB"],
+              "edition": "classic"
+            },
+            {
+              "root": ".",
+              "required_files": ["COMI.LA0", "COMI.LA1", "COMI.LA2", "RESOURCE/LANGUAGE.TAB"],
+              "edition": "classic"
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "args": ["--fullscreen", "scumm:comi"]
+          },
+          "patched": {
+            "args": ["--language=he", "--fullscreen", "scumm:comi"]
+          },
+          "remastered_original": {
+            "commands": {
+              "osx": {
+                "program": "Contents/MacOS/MI3Game"
+              },
+              "windows": {
+                "program": "The Curse of Monkey Island HD.exe"
+              }
+            }
+          },
+          "remastered_patched": {
+            "commands": {
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "The Curse of Monkey Island Remastered.app",
+                "program": "Contents/MacOS/scummvm",
+                "working_directory": "bundle_resources",
+                "preparation": "comi_hd_hebrew"
+              },
+              "windows": {
+                "program": "scummvm.exe",
+                "preparation": "comi_hd_hebrew"
+              }
+            }
+          }
+        },
+        "health_files": []
+      },
+      "patches": [
+        {
+          "language": "he",
+          "version": "1.1-kitor1",
+          "author": "AdventureBrew",
+          "description": "התרגום של הרפתקה עברית לגרסה האנגלית המקורית של המשחק. תרגום: שני רוז, עומר כהן ואורגד שנה. תרגום קרבות העלבונות: יוני שדה. גרפיקה: ניב באר ואורגד שנה. פיתוח וגופנים: ניב באר. הגהה: ניב באר, מור שמש ואורגד שנה.",
+          "source_type": "local-preview",
+          "download_url": "local-preview://curse-of-monkey-island",
+          "publish": false,
+          "filename": "COMI-Hebrew-1.1-kitor1.zip",
+          "install_manifest": "patch.json",
+          "checksum": "7c92edd80303e0cd8c7e6a0e320ffa851852108d84a4d7e4e23b57ef436265d3",
+          "match_files": {
+            "COMI.LA0": "22cf910b853db0615b6e86b4fb320144bd807c99b5e93619bfaefa8a9d06d3b9"
+          }
+        },
+        {
+          "language": "he",
+          "version": "2.5.5-kitor2",
+          "author": "AdventureBrew",
+          "description": "הפעלת חבילת העברית של גרסת HD עם דיבוב באנגלית. נדרשת התקנה של הגרסה המחודשת הכוללת את חבילת העברית.",
+          "source_type": "local-preview",
+          "download_url": "local-preview://curse-of-monkey-island-hd",
+          "publish": false,
+          "filename": "COMI-HD-Hebrew-2.5.5-kitor2.zip",
+          "install_manifest": "patch.json",
+          "checksum": "56ec5b527800a12682cb8fa891d7192f3c3fe627802262077982599259bff9cf",
+          "match_files": {
+            "Game/lang/he/LANGUAGE.TAB": "ef07d068b78df4086f022aa9c9515f3d734859e522d183a7a3d3a1464f973a9c"
+          }
+        }
+      ]
     }
   ],
   "metadata": {

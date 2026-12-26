@@ -21,8 +21,12 @@ const published = registry.games.flatMap((game) => {
     : [{ ...game, patches }];
 });
 // Keep the field inside registry so older clients continue to read the same signed envelope.
-const steam_products = JSON.parse(
+const products = JSON.parse(
   readFileSync(new URL("../src-tauri/data/steam_products.json", import.meta.url), "utf8")
+);
+const included = new Set(published.map((game) => game.scummvm_id));
+const steam_products = products.filter((product: { games: { id: string }[] }) =>
+  product.games.some((game) => included.has(game.id))
 );
 const readArtwork = (name: string) =>
   JSON.parse(readFileSync(new URL(`../src/data/${name}.json`, import.meta.url), "utf8"));

@@ -20,6 +20,26 @@ impl PackageSource {
         // Allow an unpublished dual-platform build to exercise the normal
         // installer locally. Keep the registry checksum mandatory.
         #[cfg(debug_assertions)]
+        if patch.language == "he"
+            && patch.source_type == super::registry_service::SourceType::LocalPreview
+        {
+            let archive = match (id, patch.download_url.as_str()) {
+                ("curse-of-monkey-island", "local-preview://curse-of-monkey-island") =>
+                    Some("curse-of-monkey-island/he/dist/COMI-Hebrew-1.1-kitor1.zip"),
+                ("curse-of-monkey-island", "local-preview://curse-of-monkey-island-hd") =>
+                    Some("curse-of-monkey-island/he/hd/dist/COMI-HD-Hebrew-2.5.5-kitor2.zip"),
+                _ => None,
+            };
+            if let Some(archive) = archive {
+                let path = Path::new(env!("CARGO_MANIFEST_DIR"))
+                    .join("../../patches-workspace").join(archive);
+                if patch.checksum.as_deref() != Some(super::patch_lifecycle::hash(&path)?.as_str()) {
+                    return Err("Local Curse of Monkey Island package checksum mismatch".into());
+                }
+                return Ok(Self::LocalPreview(path));
+            }
+        }
+        #[cfg(debug_assertions)]
         if id == "moomin-midsummer-madness"
             && patch.language == "he"
             && patch.source_type == super::registry_service::SourceType::GitHub

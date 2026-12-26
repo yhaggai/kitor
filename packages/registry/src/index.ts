@@ -51,6 +51,7 @@ export const GameId = {
   Toonstruck: "toonstruck",
   TorinsPassage: "torin",
   Truberbrook: "truberbrook",
+  CurseOfMonkeyIsland: "curse-of-monkey-island",
   Unavowed: "unavowed",
   Undertale: "undertale",
 } as const;
@@ -135,7 +136,10 @@ export const LaunchWorkingDirectory = {
 } as const;
 export type LaunchWorkingDirectory =
   (typeof LaunchWorkingDirectory)[keyof typeof LaunchWorkingDirectory];
-export const NativePreparation = { GrimHebrewPreferences: "grim_hebrew_preferences" } as const;
+export const NativePreparation = {
+  GrimHebrewPreferences: "grim_hebrew_preferences",
+  ComiHdHebrew: "comi_hd_hebrew",
+} as const;
 export type NativePreparation = (typeof NativePreparation)[keyof typeof NativePreparation];
 
 export const BundledAdapter = {

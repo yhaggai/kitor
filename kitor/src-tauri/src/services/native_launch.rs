@@ -118,12 +118,6 @@ fn command_for_platform(
     for path in executable_files {
         ensure_owner_execute(&path)?;
     }
-    match config.preparation {
-        Some(NativePreparation::GrimHebrewPreferences) => {
-            super::games::grim_remastered::prepare_launch(&root)?
-        }
-        None => {}
-    }
     let mut command = match config.method {
         LaunchMethod::Executable => Command::new(program),
         LaunchMethod::AppBundle => {
@@ -143,6 +137,11 @@ fn command_for_platform(
         .current_dir(working_directory)
         .args(&config.args)
         .envs(&config.env);
+    match config.preparation {
+        Some(NativePreparation::ComiHdHebrew) => super::games::comi_hd::prepare(&root, &mut command)?,
+        Some(NativePreparation::GrimHebrewPreferences) => super::games::grim_remastered::prepare_launch(&root)?,
+        None => {}
+    }
     Ok(command)
 }
 

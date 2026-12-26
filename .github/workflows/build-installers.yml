@@ -70,6 +70,7 @@ jobs:
         shell: pwsh
         run: ./kitor/src-tauri/vendor/innoextract/innoextract-x86_64-pc-windows-msvc.exe --version
       - name: Build installer
+        shell: bash
         working-directory: kitor
         env:
           INSTALLER_BUNDLE: ${{ matrix.bundle }}

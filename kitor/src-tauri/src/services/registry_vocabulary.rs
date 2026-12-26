@@ -145,6 +145,8 @@ pub enum LaunchWorkingDirectory {
 pub enum NativePreparation {
     #[serde(rename = "grim_hebrew_preferences")]
     GrimHebrewPreferences,
+    #[serde(rename = "comi_hd_hebrew")]
+    ComiHdHebrew,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize)]

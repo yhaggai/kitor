@@ -29,6 +29,10 @@ pub struct LaunchProfiles {
     pub original: LaunchProfile,
     #[serde(default)]
     pub original_macos: Option<LaunchProfile>,
+    #[serde(default)]
+    pub remastered_original: Option<LaunchProfile>,
+    #[serde(default)]
+    pub remastered_patched: Option<LaunchProfile>,
     pub patched: LaunchProfile,
 }
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
@@ -211,6 +215,8 @@ impl GameBehavior {
             for profile in [&profiles.original, &profiles.patched]
                 .into_iter()
                 .chain(profiles.original_macos.iter())
+                .chain(profiles.remastered_original.iter())
+                .chain(profiles.remastered_patched.iter())
             {
                 let mut languages = std::collections::HashSet::new();
                 for variant in &profile.translation_variants {
@@ -267,6 +273,31 @@ impl GameBehavior {
             super::games::drifter_patch::validate_macos_build(root)?;
         }
         self.install_target(root)
+    }
+    pub fn remastered_resources(&self, root: &Path) -> Option<PathBuf> {
+        if cfg!(target_os = "macos") && self.launch.as_ref()?.remastered_patched.is_some()
+            && self.detection.layouts.iter().any(|layout| {
+                layout.edition == Some(super::registry_service::DetectionEdition::Remastered)
+                    && super::game_detection::layout_root(layout, root).is_some()
+            })
+        {
+            return super::patch_lifecycle::safe_path(root, "Contents/Resources").ok();
+        }
+        None
+    }
+    pub fn launch_profile_for_root(&self, root: &Path, patched: bool) -> LaunchProfile {
+        if let Some(profiles) = &self.launch {
+            let profile = if patched { &profiles.remastered_patched } else { &profiles.remastered_original };
+            if let Some(profile) = profile {
+                if self.detection.layouts.iter().any(|layout| {
+                    layout.edition == Some(super::registry_service::DetectionEdition::Remastered)
+                        && super::game_detection::layout_root(layout, root).is_some()
+                }) {
+                    return profile.clone();
+                }
+            }
+        }
+        self.launch_profile(patched)
     }
     pub fn launch_profile(&self, patched: bool) -> LaunchProfile {
         self.launch

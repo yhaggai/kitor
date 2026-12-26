@@ -230,7 +230,7 @@ fn resolve(root: &Path, relative: &str) -> Option<PathBuf> {
     }
     safe_path(root, relative).ok()
 }
-fn layout_root(layout: &Layout, input: &Path) -> Option<PathBuf> {
+pub(super) fn layout_root(layout: &Layout, input: &Path) -> Option<PathBuf> {
     if let Some(name) = &layout.selected_name {
         if !input.file_name()?.eq_ignore_ascii_case(name) {
             return None;
