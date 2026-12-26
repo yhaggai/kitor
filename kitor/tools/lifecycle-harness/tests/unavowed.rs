@@ -65,42 +65,41 @@ fn unavowed_layouts() {
         if let Some(owned) = std::env::var_os(env) {
             let owned = Path::new(&owned);
             assert_eq!(game_detection::detect(game, owned).as_deref(), Some(owned));
-            for language in ["he-x-nikud", "he"] {
-                let package = Path::new(env!("CARGO_MANIFEST_DIR"))
-                    .join("../../../patches-workspace/unavowed")
-                    .join(language);
-                for name in [archive, "acsetup.cfg"] {
-                    fs::copy(owned.join(name), data.join(name)).unwrap();
-                }
-                let backup = tempfile::tempdir().unwrap();
-                let journal = patch_lifecycle::install(
-                    &package,
-                    "patch.json",
-                    &data,
-                    backup.path(),
-                    "unavowed",
-                    language,
-                    "0.1.0",
-                    platform,
-                )
-                .unwrap();
-                assert!(data.join("Hebrew.tra").is_file());
-                assert_eq!(
-                    game_detection::detect(game, &root),
-                    Some(data.canonicalize().unwrap())
-                );
-                fs::write(data.join("save"), "keep").unwrap();
-                patch_lifecycle::uninstall(&journal, &data).unwrap();
-                for name in [archive, "acsetup.cfg"] {
-                    assert_eq!(
-                        patch_lifecycle::hash(&owned.join(name)).unwrap(),
-                        patch_lifecycle::hash(&data.join(name)).unwrap()
-                    );
-                }
-                assert!(!data.join("Hebrew.tra").exists());
-                assert!(!data.join("NotoSansHebrew-OFL.txt").exists());
-                assert_eq!(fs::read(data.join("save")).unwrap(), b"keep");
+            let package = Path::new(env!("CARGO_MANIFEST_DIR"))
+                .join("../../../patches-workspace/unavowed/he");
+            for name in [archive, "acsetup.cfg"] {
+                fs::copy(owned.join(name), data.join(name)).unwrap();
             }
+            let backup = tempfile::tempdir().unwrap();
+            let journal = patch_lifecycle::install(
+                &package,
+                "patch.json",
+                &data,
+                backup.path(),
+                "unavowed",
+                "he",
+                "0.2.0",
+                platform,
+            )
+            .unwrap();
+            assert!(data.join("Hebrew.tra").is_file());
+            assert!(data.join("HebrewPlain.tra").is_file());
+            assert_eq!(
+                game_detection::detect(game, &root),
+                Some(data.canonicalize().unwrap())
+            );
+            fs::write(data.join("save"), "keep").unwrap();
+            patch_lifecycle::uninstall(&journal, &data).unwrap();
+            for name in [archive, "acsetup.cfg"] {
+                assert_eq!(
+                    patch_lifecycle::hash(&owned.join(name)).unwrap(),
+                    patch_lifecycle::hash(&data.join(name)).unwrap()
+                );
+            }
+            assert!(!data.join("Hebrew.tra").exists());
+            assert!(!data.join("HebrewPlain.tra").exists());
+            assert!(!data.join("NotoSansHebrew-OFL.txt").exists());
+            assert_eq!(fs::read(data.join("save")).unwrap(), b"keep");
         }
         fs::remove_file(data.join(archive)).unwrap();
         assert!(game_detection::detect(game, &root).is_none());

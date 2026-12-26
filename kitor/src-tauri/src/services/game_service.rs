@@ -44,6 +44,7 @@ pub struct GameWithPatches {
     pub last_played: Option<String>,
     pub requires_scummvm: bool,
     pub platforms: Option<registry_service::Platforms>,
+    pub translation_variants: Vec<String>,
     pub supports_current_platform: bool,
     pub is_patched: bool,
     pub health: Option<super::game_refresh_service::GameHealth>,
@@ -353,7 +354,10 @@ pub async fn get_games_with_patches(
         let has_available_patch = !available_patches.is_empty();
         
         let cover_url = game_def.and_then(|d| d.cover_url.clone()).or(game.cover_url);
-        let requires_scummvm = !behavior.launch_profile(patched).is_native();
+        let profile = behavior.launch_profile(patched);
+        let requires_scummvm = !profile.is_native();
+        let translation_variants = profile.available_variants(Path::new(&game.install_path))
+            .map(|variant| variant.language.clone()).collect();
         let detected_version = game_def
             .and_then(|def| def.steam_app_id)
             .and_then(|app_id| {
@@ -381,6 +385,7 @@ pub async fn get_games_with_patches(
             requires_scummvm,
             platforms: game_def.and_then(|def| def.platforms.clone()),
             supports_current_platform: game_def.is_none_or(|def| def.supports_current_platform()),
+            translation_variants,
             is_patched: patched,
             health: state.manual_health,
             has_available_patch,

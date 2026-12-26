@@ -850,6 +850,37 @@
                           "validate_on_import": {
                             "type": "boolean"
                           },
+                          "translation_variants": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "language": {
+                                  "type": "string",
+                                  "enum": [
+                                    "he",
+                                    "he-x-nikud"
+                                  ]
+                                },
+                                "args": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string"
+                                  }
+                                },
+                                "required_file": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
+                                }
+                              },
+                              "required": [
+                                "language",
+                                "args"
+                              ],
+                              "additionalProperties": false
+                            }
+                          },
                           "commands": {
                             "type": "object",
                             "propertyNames": {
@@ -1044,6 +1075,37 @@
                             "properties": {
                               "validate_on_import": {
                                 "type": "boolean"
+                              },
+                              "translation_variants": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "language": {
+                                      "type": "string",
+                                      "enum": [
+                                        "he",
+                                        "he-x-nikud"
+                                      ]
+                                    },
+                                    "args": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "string"
+                                      }
+                                    },
+                                    "required_file": {
+                                      "type": "string",
+                                      "minLength": 1,
+                                      "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
+                                    }
+                                  },
+                                  "required": [
+                                    "language",
+                                    "args"
+                                  ],
+                                  "additionalProperties": false
+                                }
                               },
                               "commands": {
                                 "type": "object",
@@ -1242,6 +1304,37 @@
                         "properties": {
                           "validate_on_import": {
                             "type": "boolean"
+                          },
+                          "translation_variants": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "language": {
+                                  "type": "string",
+                                  "enum": [
+                                    "he",
+                                    "he-x-nikud"
+                                  ]
+                                },
+                                "args": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string"
+                                  }
+                                },
+                                "required_file": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "pattern": "^(?!.*(?:^|\\/)\\.{1,2}(?:\\/|$))[^/\\\\:]+(?:\\/[^/\\\\:]+)*$"
+                                }
+                              },
+                              "required": [
+                                "language",
+                                "args"
+                              ],
+                              "additionalProperties": false
+                            }
                           },
                           "commands": {
                             "type": "object",

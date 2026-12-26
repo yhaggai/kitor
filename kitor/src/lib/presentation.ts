@@ -75,7 +75,12 @@ export function gameSummary(game: Game): GameSummary {
           : "original",
     description: gameDescription(game.scummvm_id).description,
     author: gameDescription(game.scummvm_id).communityTranslation ? undefined : patch?.author,
-    language: patch ? patchOptionLabel(patch.language, game.scummvm_id) : undefined,
+    language: patch
+      ? patchOptionLabel(
+          patch.language,
+          game.available_patches?.map((p) => p.language)
+        )
+      : undefined,
     version: installed?.version ?? patch?.version,
   };
 }
@@ -97,7 +102,7 @@ export function patchSummary(patch: PatchWithStatus): GameSummary {
     description: gameDescription(patch.scummvm_id).description,
     author: gameDescription(patch.scummvm_id).communityTranslation ? undefined : patch.author,
     version: patch.version,
-    language: patchOptionLabel(patch.language, patch.scummvm_id),
+    language: patchOptionLabel(patch.language),
   };
 }
 

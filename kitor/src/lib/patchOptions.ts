@@ -1,9 +1,12 @@
 import { PatchLanguage } from "@kitor/registry";
 import type { AvailablePatchInfo, InstalledPatchInfo } from "@/store/store";
 
-export function patchOptionLabel(language: PatchLanguage | "", gameId?: string): string {
+export function patchOptionLabel(
+  language: PatchLanguage | "",
+  languages: readonly PatchLanguage[] = []
+): string {
   if (language === PatchLanguage.Hebrew)
-    return gameId === "undertale" || gameId === "unavowed" ? "Hebrew without nikud" : "Hebrew";
+    return languages.includes(PatchLanguage.HebrewNiqqud) ? "Hebrew without nikud" : "Hebrew";
   if (language === PatchLanguage.HebrewNiqqud) return "Hebrew with nikud";
   return language;
 }

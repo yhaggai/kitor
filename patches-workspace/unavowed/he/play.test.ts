@@ -5,7 +5,7 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 
-test("both launchers select matching app and dictionary with a shared isolated profile", {
+test("both launchers select dictionaries in the same app with a shared isolated profile", {
   skip: process.platform !== "darwin",
 }, () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "Unavowed launch "));
@@ -15,16 +15,18 @@ test("both launchers select matching app and dictionary with a shared isolated p
       ["play.command", "Hebrew"],
       ["play-plain.command", "HebrewPlain"],
     ]) {
-      fs.copyFileSync(script, dir + "/" + script);
-      const app = play + "/current/" + edition + ".app/Contents";
+      fs.copyFileSync(new URL(script, import.meta.url), dir + "/" + script);
+      const app = play + "/current/Unavowed.app/Contents";
       fs.mkdirSync(app + "/Resources", { recursive: true });
-      fs.mkdirSync(app + "/MacOS");
+      fs.mkdirSync(app + "/MacOS", { recursive: true });
+      fs.symlinkSync("Unavowed.app", play + "/current/" + edition + ".app");
       fs.writeFileSync(app + "/MacOS/AGS", '#!/bin/zsh\nprint -l -- "$PWD" "$@"\n', {
         mode: 0o700,
       });
       const lines = execFileSync(dir + "/" + script, [], { encoding: "utf8", cwd: "/" })
         .trim()
         .split("\n");
+      lines[0] = fs.realpathSync(lines[0]);
       assert.deepEqual(lines, [
         fs.realpathSync(app + "/Resources"),
         "--windowed",

@@ -17,36 +17,27 @@ run("inventory.ts");
 const play = fs.realpathSync(".") + "/local-play";
 fs.mkdirSync(play, { recursive: true, mode: 0o700 });
 assert.equal(fs.realpathSync(play), play);
-const pair = fs.mkdtempSync(play + "/pair-");
-const records = [];
-for (const [edition, args] of [
-  ["HebrewPlain", ["--plain"]],
-  ["Hebrew", []],
-] as const) {
-  const temp = fs.mkdtempSync("/private/tmp/unavowed-hebrew.");
-  const app = temp + "/Unavowed.app";
-  execFileSync("/bin/cp", ["-cR", source, app]);
-  run("build.ts", temp, ...args);
-  run("audit.ts");
-  const dest = app + resources;
-  const config = fs.readFileSync(dest + "acsetup.cfg", "latin1");
-  assert(config.split(/\r?\n/).includes("translation=" + edition));
-  for (const file of ["Hebrew.tra", "HebrewPlain.tra"]) assert.equal(hash(dest + file), hash(file));
-  for (const file of ["audio.vox", "speech.vox"])
-    assert.equal(hash(dest + file), hash(source + resources + file));
-  records.push({
-    edition,
-    archive: hash(dest + "ac2game.dat"),
-    dictionary: hash(dest + edition + ".tra"),
-  });
-  fs.renameSync(app, pair + "/" + edition + ".app");
-  fs.rmdirSync(temp);
+const staged = fs.mkdtempSync(play + "/build-");
+const temp = fs.mkdtempSync("/private/tmp/unavowed-hebrew.");
+const app = temp + "/Unavowed.app";
+execFileSync("/bin/cp", ["-cR", source, app]);
+run("build.ts", temp);
+run("audit.ts");
+const dest = app + resources;
+const config = fs.readFileSync(dest + "acsetup.cfg", "latin1");
+assert(config.split(/\r?\n/).includes("translation=Hebrew"));
+for (const file of ["Hebrew.tra", "HebrewPlain.tra", "audio.vox", "speech.vox"]) {
+  const expected = file.endsWith(".tra") ? file : source + resources + file;
+  assert.equal(hash(dest + file), hash(expected));
 }
-assert.notEqual(records[0].archive, records[1].archive);
 assert.equal(hash(source + resources + "ac2game.dat"), original);
-fs.writeFileSync(pair + "/build.json", JSON.stringify({ original, records }, null, 2) + "\n");
+fs.renameSync(app, staged + "/Unavowed.app");
+for (const edition of ["Hebrew", "HebrewPlain"]) {
+  fs.symlinkSync("Unavowed.app", staged + "/" + edition + ".app");
+}
+fs.rmdirSync(temp);
 const link = play + "/current";
 if (fs.existsSync(link)) assert(fs.lstatSync(link).isSymbolicLink());
-fs.symlinkSync(pair.slice(play.length + 1), pair + ".link");
-fs.renameSync(pair + ".link", link);
-console.log("Prepared both editions in", pair);
+fs.symlinkSync(staged.slice(play.length + 1), staged + ".link");
+fs.renameSync(staged + ".link", link);
+console.log("Prepared both translations in", staged);

@@ -24,7 +24,8 @@ const installed: InstalledPatchInfo[] = [
 
 test("new installs default to unpointed Hebrew and offer both labels", () => {
   expect(selectedPatchOption(available, [], "")?.language).toBe("he");
-  expect(available.map((p) => patchOptionLabel(p.language, "undertale"))).toEqual([
+  const languages = available.map((option) => option.language);
+  expect(languages.map((language) => patchOptionLabel(language, languages))).toEqual([
     "Hebrew without nikud",
     "Hebrew with nikud",
   ]);
@@ -41,13 +42,9 @@ test("missing options and an empty catalog are handled", () => {
   expect(selectedPatchOption([], installed, "")).toBeUndefined();
 });
 
-test("Unavowed defaults to nikud and preserves an installed plain edition", () => {
-  const editions = registry.games.find((game) => game.scummvm_id === "unavowed")?.patches ?? [];
-  expect(editions.map((p) => patchOptionLabel(p.language, "unavowed"))).toEqual([
-    "Hebrew with nikud",
-    "Hebrew without nikud",
-  ]);
-  expect(selectedPatchOption(editions, [], "")?.language).toBe("he-x-nikud");
-  const plain = { ...installed[0], scummvm_id: "unavowed", language: available[0].language };
-  expect(selectedPatchOption(editions, [plain], "")?.language).toBe("he");
+test("Unavowed offers a single Hebrew patch, including for legacy installations", () => {
+  const patches = registry.games.find((game) => game.scummvm_id === "unavowed")?.patches ?? [];
+  expect(patches.map((patch) => patchOptionLabel(patch.language))).toEqual(["Hebrew"]);
+  expect(selectedPatchOption(patches, [], "")?.version).toBe("0.2.0");
+  expect(selectedPatchOption(patches, installed, "")?.language).toBe("he");
 });

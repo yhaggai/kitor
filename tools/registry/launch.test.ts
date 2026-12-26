@@ -107,3 +107,22 @@ test("platform-specific capabilities and import requirements are checked at auth
   };
   expect(() => validateRegistry(candidate)).toThrow("require macOS");
 });
+
+test("translation choices are optional, unique and scoped to the game directory", () => {
+  const variant = { language: "he", args: ["plain"], required_file: "data/plain" };
+  expect(LaunchProfileSchema.parse({})).toEqual({});
+  for (const translation_variants of [
+    [variant, variant],
+    [{ ...variant, required_file: "../outside" }],
+    [{ ...variant, language: "unknown" }],
+  ]) {
+    expect(LaunchProfileSchema.safeParse({ translation_variants }).success).toBe(false);
+  }
+  const game = validateRegistry(registry).games.find((entry) => entry.scummvm_id === "unavowed");
+  expect(game?.patches).toHaveLength(1);
+  expect(game?.behavior?.launch?.original.translation_variants).toBeUndefined();
+  expect(game?.behavior?.launch?.patched.translation_variants?.map((v) => v.language)).toEqual([
+    "he-x-nikud",
+    "he",
+  ]);
+});

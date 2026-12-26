@@ -99,3 +99,85 @@ fn monkey_original_macos_uses_classic_scummvm_data() {
         }
     }
 }
+
+#[test]
+fn unified_translation_checks_installed_files_and_resolves_only_catalog_arguments() {
+    let behavior = for_game("unavowed").unwrap();
+    let temp = tempfile::tempdir().unwrap();
+    let root = temp.path();
+    let profile = behavior.launch_profile(true);
+    assert_eq!(profile.available_variants(root).count(), 1);
+    assert!(profile
+        .clone()
+        .select_translation(root, Some("he"))
+        .is_err());
+    std::fs::write(root.join("HebrewPlain.tra"), []).unwrap();
+    assert_eq!(profile.available_variants(root).count(), 2);
+    assert!(behavior
+        .launch_profile(false)
+        .select_translation(root, Some("he"))
+        .is_err());
+    assert!(profile
+        .clone()
+        .select_translation(root, Some("--arbitrary"))
+        .is_err());
+    for (language, dictionary) in [
+        (None, "Hebrew"),
+        (Some("he-x-nikud"), "Hebrew"),
+        (Some("he"), "HebrewPlain"),
+    ] {
+        let selected = profile.clone().select_translation(root, language).unwrap();
+        for platform in [Platform::MacOS, Platform::Windows] {
+            assert_eq!(
+                selected.commands[&platform].args,
+                ["--translation", dictionary]
+            );
+        }
+    }
+    std::fs::remove_file(root.join("HebrewPlain.tra")).unwrap();
+    assert!(profile.select_translation(root, Some("he")).is_err());
+}
+
+#[test]
+fn translation_variants_preserve_legacy_args_and_validate_configuration() {
+    let root = Path::new(".");
+    let legacy: LaunchProfile = serde_json::from_str(r#"{"args":["base"]}"#).unwrap();
+    assert_eq!(
+        legacy.select_translation(root, None).unwrap().args,
+        ["base"]
+    );
+    let mut behavior: GameBehavior = serde_json::from_str(
+        r#"{
+        "launch":{"original":{},"patched":{"args":["base"],"translation_variants":[
+            {"language":"he","args":["extra"]}
+        ]}}
+    }"#,
+    )
+    .unwrap();
+    behavior.validate().unwrap();
+    assert_eq!(
+        behavior
+            .launch_profile(true)
+            .select_translation(root, Some("he"))
+            .unwrap()
+            .args,
+        ["base", "extra"]
+    );
+    let variants = &mut behavior
+        .launch
+        .as_mut()
+        .unwrap()
+        .patched
+        .translation_variants;
+    variants.push(variants[0].clone());
+    assert!(behavior.validate().is_err());
+    let variants = &mut behavior
+        .launch
+        .as_mut()
+        .unwrap()
+        .patched
+        .translation_variants;
+    variants.pop();
+    variants[0].required_file = Some("../outside".into());
+    assert!(behavior.validate().is_err());
+}

@@ -25,6 +25,7 @@ export type GameHealth = {
 };
 
 type Game = {
+  translation_variants?: PatchLanguage[];
   health?: GameHealth | null;
   platforms?: Platforms | null;
   supports_current_platform?: boolean;

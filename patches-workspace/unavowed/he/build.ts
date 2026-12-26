@@ -5,6 +5,7 @@ import { homedir } from "node:os";
 import * as kit from "fontkit";
 import ot from "opentype.js";
 import sharp from "sharp";
+import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
 import { catalog } from "./catalog.ts";
 import { choiceLayout } from "./choices.ts";
 import { creditNames } from "./credits.ts";
@@ -15,7 +16,6 @@ import { lookupKey, separateLabels } from "./labels.ts";
 import { drawButton, drawSettings, menu } from "./menu.ts";
 import { clusters, visualClusters } from "./rtl.ts";
 import { measureSpeech, wrapSpeech } from "./subtitles.ts";
-import { hydrateSourceInputs } from "../../../kitor/tools/hydrate_patch_inputs.ts";
 
 hydrateSourceInputs(new URL("../../sq6/he/patch.json", import.meta.url));
 
@@ -29,7 +29,7 @@ assert(/^\/private\/tmp\/unavowed-hebrew\.[a-zA-Z0-9]+$/.test(root));
 assert.equal(fs.realpathSync(dest), dest.slice(0, -1));
 const config = dest + "acsetup.cfg";
 const settings = fs.readFileSync(config, "latin1");
-const choice = process.argv.includes("--plain") ? "translation=HebrewPlain" : "translation=Hebrew";
+const choice = "translation=Hebrew";
 assert.equal(settings.match(/^\[misc\]$/gm)?.length, 1);
 assert((settings.match(/^translation=/gm)?.length ?? 0) <= 1);
 const updated = /^translation=/m.test(settings)
@@ -353,24 +353,15 @@ for (let i = 0; i < data.readUInt32LE(28); i++) {
   data.writeBigUInt64LE(BigInt(bytes.length), e + 10);
 }
 assert.equal(slots.length, 18);
-const plain = process.argv.includes("--plain");
 const artwork = JSON.parse(fs.readFileSync("button-artwork.json", "utf8"));
 const buttons = new Map<number, number>();
-buttons.set(...(await drawSettings(data, plain, built, glyphMap)));
+buttons.set(...(await drawSettings(data, built, glyphMap)));
 for (const [sprite, label] of menu) {
   const row = artwork.find((r: { sprite: number }) => r.sprite === sprite);
   const at = 86361361 + row.offset;
   buttons.set(
     at + 12,
-    await drawButton(
-      data,
-      at,
-      sprite,
-      row.uses[0].state,
-      plain ? label.replace(/\p{M}/gu, "") : label,
-      built,
-      glyphMap
-    )
+    await drawButton(data, at, sprite, row.uses[0].state, label, built, glyphMap)
   );
 }
 const file = dest + "ac2game.dat";

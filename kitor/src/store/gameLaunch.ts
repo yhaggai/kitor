@@ -1,3 +1,4 @@
+import type { PatchLanguage } from "@kitor/registry";
 import { Channel, invoke } from "@tauri-apps/api/core";
 import { create } from "zustand";
 
@@ -9,7 +10,10 @@ export function useGameLaunchActive(gameId: number | null) {
   return useGameLaunch((state) => gameId !== null && state.active.has(gameId));
 }
 
-export async function launchGame(gameId: number): Promise<boolean> {
+export async function launchGame(
+  gameId: number,
+  translationLanguage?: PatchLanguage
+): Promise<boolean> {
   const { active } = useGameLaunch.getState();
   if (active.has(gameId)) return false;
   useGameLaunch.setState({ active: new Set(active).add(gameId) });
@@ -26,7 +30,7 @@ export async function launchGame(gameId: number): Promise<boolean> {
   const onExit = new Channel<null>();
   onExit.onmessage = clear;
   try {
-    await invoke("launch_game", { gameId, onExit });
+    await invoke("launch_game", { gameId, onExit, translationLanguage });
     return true;
   } catch (error) {
     clear();

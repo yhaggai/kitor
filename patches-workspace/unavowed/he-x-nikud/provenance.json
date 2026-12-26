@@ -1,8 +1,0 @@
-{
-  "catalog_index": 178,
-  "title": "Unavowed",
-  "owned_stores": ["Steam"],
-  "language": "he-x-nikud",
-  "source": "patches-workspace/unavowed/he/unavowed-contributions.csv",
-  "release_ready": true
-}
