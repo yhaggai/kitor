@@ -206,8 +206,9 @@ impl GameDefinition {
         let originals: Vec<_> = journals.into_iter().filter_map(|dir| {
             patch_lifecycle::original_fingerprints(dir.as_ref(), target, &self.scummvm_id).ok()
         }).collect();
+        let resources = self.behavior.remastered_resources(target);
         self.compatible_patches(|path| {
-            let file = patch_lifecycle::safe_path(target, path).ok()?;
+            let file = patch_lifecycle::safe_path(resources.as_deref().unwrap_or(target), path).ok()?;
             if !file.is_file() {
                 return None;
             }
@@ -420,6 +421,8 @@ fn prepare_behaviors(registry: &mut Registry, bundled: &Registry) -> Result<(), 
                     original,
                     patched,
                     original_macos: None,
+                    remastered_original: None,
+                    remastered_patched: None,
                 });
             }
         }

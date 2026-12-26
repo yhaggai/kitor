@@ -356,7 +356,7 @@ pub async fn get_games_with_patches(
         let has_available_patch = !available_patches.is_empty();
         
         let cover_url = game_def.and_then(|d| d.cover_url.clone()).or(game.cover_url);
-        let profile = behavior.launch_profile(patched);
+        let profile = behavior.launch_profile_for_root(Path::new(&game.install_path), patched);
         let requires_scummvm = !profile.is_native();
         let translation_variants = profile.available_variants(Path::new(&game.install_path))
             .map(|variant| variant.language.clone()).collect();

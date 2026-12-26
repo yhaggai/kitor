@@ -1,5 +1,63 @@
 use super::*;
 use serde_json::json;
+
+#[test]
+fn curse_of_monkey_island_hd_requires_the_hebrew_pack_and_native_engine() {
+    let registry: super::super::registry_service::Registry =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry.games.iter()
+        .find(|game| game.scummvm_id == "curse-of-monkey-island")
+        .unwrap();
+    game.behavior.validate().unwrap();
+    let temp = tempfile::tempdir().unwrap();
+    for layout in game.behavior.detection.layouts.iter().filter(|l| l.edition == Some(DetectionEdition::Remastered)) {
+        let root = tempfile::tempdir_in(temp.path()).unwrap();
+        for file in &layout.required_files {
+            put(root.path(), file, b"fixture");
+        }
+        assert_eq!(detect(game, root.path()), root.path().canonicalize().ok());
+        assert!(game.behavior.launch_profile_for_root(root.path(), true).is_native());
+        let table = layout.required_files.iter().find(|file| file.ends_with("LANGUAGE.TAB")).unwrap();
+        fs::remove_file(root.path().join(table)).unwrap();
+        assert!(detect(game, root.path()).is_none());
+    }
+    assert!(!game.behavior.launch_profile(true).is_native());
+    assert_eq!(game.patches.len(), 2);
+    for patch in &game.patches {
+        let selected = game.compatible_patches(|path| patch.fingerprints().get(path).cloned());
+        assert_eq!(selected.len(), 1);
+        assert_eq!(selected[0].version, patch.version);
+    }
+    assert_eq!(game.behavior.install_target(temp.path()).unwrap(), temp.path());
+}
+
+#[test]
+fn curse_of_monkey_island_detects_steam_and_direct_data_folders() {
+    let registry: super::super::registry_service::Registry =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry.games.iter()
+        .find(|game| game.scummvm_id == "curse-of-monkey-island")
+        .unwrap();
+    use super::super::registry_service::steam_recipes;
+    let products: Vec<steam_recipes::SteamProduct> =
+        serde_json::from_str(include_str!("../../../data/steam_products.json")).unwrap();
+    let product = products.iter().find(|product| product.app_id == 730820).unwrap();
+    steam_recipes::validate_products(std::slice::from_ref(product), &registry.games).unwrap();
+    assert_eq!(product.depot_id, 730824);
+    let temp = tempfile::tempdir().unwrap();
+    let data = temp.path().join("ScummVM/monkey3");
+    for file in ["COMI.LA0", "COMI.LA1", "COMI.LA2"] {
+        put(&data, file, b"archive");
+    }
+    assert!(detect(game, temp.path()).is_none());
+    put(&data, "RESOURCE/LANGUAGE.TAB", b"dialogue");
+    for root in [temp.path(), data.as_path()] {
+        assert_eq!(detect(game, root), data.canonicalize().ok());
+    }
+    assert_eq!(game.behavior.launch_profile(true).args,
+        ["--language=he", "--fullscreen", "scumm:comi"]);
+}
+
 fn definition(layouts: serde_json::Value) -> GameDefinition {
     serde_json::from_value(json!({"scummvm_id":"new-game","title":"New Game",
         "detection_patterns":{"unique_files":["common.exe"],"file_patterns":[]},"patches":[],

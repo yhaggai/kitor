@@ -285,6 +285,8 @@ fn capability_platform_mismatches_are_rejected_before_filesystem_access() {
                 ..Default::default()
             },
             original_macos: None,
+            remastered_original: None,
+            remastered_patched: None,
             patched: LaunchProfile::default(),
         }),
         ..Default::default()

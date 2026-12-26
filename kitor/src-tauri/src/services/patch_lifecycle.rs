@@ -1326,7 +1326,11 @@ mod tests {
             &fs::read("../patches/registry.json").unwrap(),
         ).unwrap();
         for game in registry.games {
-            if game.patches.is_empty() {
+            // Local previews are built from owned game data and validated by their
+            // own fixture tests. Published packages must always have source plans.
+            if game.patches.is_empty() || game.patches.iter().all(|patch| {
+                patch.publish == Some(false) && patch.source_type == crate::services::registry_service::SourceType::LocalPreview
+            }) {
                 continue;
             }
             let root = Path::new("../../patches-workspace")

@@ -149,6 +149,8 @@ export const BehaviorSchema = z.strictObject({
     .strictObject({
       original: LaunchProfileSchema,
       original_macos: LaunchProfileSchema.nullish(),
+      remastered_original: LaunchProfileSchema.nullish(),
+      remastered_patched: LaunchProfileSchema.nullish(),
       patched: LaunchProfileSchema,
     })
     .nullish(),

@@ -74,6 +74,8 @@ fn invalid_profiles_fail_before_launch() {
         launch: Some(LaunchProfiles {
             original: profile.clone(),
             original_macos: None,
+            remastered_original: None,
+            remastered_patched: None,
             patched: profile,
         }),
         ..Default::default()

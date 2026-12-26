@@ -1,0 +1,17 @@
+{
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "26.15.1"
+  },
+  "scripts": {
+    "build": "bun build.ts",
+    "typecheck": "tsc --noEmit --strict --skipLibCheck --target es2024 --module esnext --moduleResolution bundler --types node *.ts"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.80",
+    "@types/node": "26.6.6",
+    "tsx": "4.23.16",
+    "typescript": "5.8.3"
+  }
+}

@@ -2298,5 +2298,28 @@
     ],
     "copy_paths": ["Summer_mac.app"],
     "executable_paths": ["Summer_mac.app/Contents/MacOS/Moomin"]
+  },
+  {
+    "app_id": 730820,
+    "depot_id": 730824,
+    "platform": "desktop",
+    "title": "The Curse of Monkey Island",
+    "importer": "layout",
+    "cache_key": "730820-730824",
+    "games": [
+      {
+        "id": "curse-of-monkey-island",
+        "title": "The Curse of Monkey Island",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "ScummVM/monkey3/COMI.LA0",
+      "ScummVM/monkey3/COMI.LA1",
+      "ScummVM/monkey3/COMI.LA2",
+      "ScummVM/monkey3/RESOURCE/LANGUAGE.TAB"
+    ],
+    "copy_paths": ["ScummVM/monkey3"]
   }
 ]
