@@ -27,7 +27,7 @@ impl PackageSource {
                 ("curse-of-monkey-island", "local-preview://curse-of-monkey-island") =>
                     Some("curse-of-monkey-island/he/dist/COMI-Hebrew-1.1-kitor1.zip"),
                 ("curse-of-monkey-island", "local-preview://curse-of-monkey-island-hd") =>
-                    Some("curse-of-monkey-island-hd/he/dist/COMI-HD-Hebrew-2.5.5-kitor2.zip"),
+                    Some("curse-of-monkey-island/he/hd/dist/COMI-HD-Hebrew-2.5.5-kitor2.zip"),
                 _ => None,
             };
             if let Some(archive) = archive {
