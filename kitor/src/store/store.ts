@@ -1,5 +1,5 @@
 import type { CatalogSourceType, PatchLanguage, Platforms, Tag } from "@kitor/registry";
-import type { RegistryPatch } from "@kitor/registry/schema";
+import type { RegistryArtwork, RegistryPatch } from "@kitor/registry/schema";
 import { create } from "zustand";
 
 type InstalledPatchInfo = {
@@ -37,6 +37,7 @@ type Game = {
   title_he?: string | null;
   install_path: string;
   cover_url?: string;
+  artwork?: RegistryArtwork;
   detected_version?: string;
   added_date: string;
   last_played?: string;
@@ -61,6 +62,7 @@ type Patch = Pick<
   filename?: string;
   purchase_guide?: string;
   cover_url?: string;
+  artwork?: RegistryArtwork;
   steam_app_id?: number | null;
   gog_id?: number | null;
   gog_installer_path?: string | null;
@@ -92,6 +94,7 @@ type GogGame = {
   id: number;
   title: string;
   cover_url?: string;
+  artwork?: RegistryArtwork;
 };
 
 type AppStore = {
