@@ -1,4 +1,12 @@
 {
+  "a-short-hike": {
+    "en": { "src": "/covers/a-short-hike/en.webp" },
+    "he": { "src": "/covers/a-short-hike/he.webp" }
+  },
+  "curse-of-monkey-island": {
+    "en": { "src": "/covers/curse-of-monkey-island/en.webp" },
+    "he": { "src": "" }
+  },
   "little-misfortune": {
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/little-misfortune/en/90e78404b594.jpg"

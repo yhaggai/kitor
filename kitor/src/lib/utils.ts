@@ -13,6 +13,9 @@ export function getCoverSrc(coverUrl: string | null | undefined): string | null 
 
   if (
     coverUrl === "/cover-sq6-he.jpg" ||
+    coverUrl === "/covers/a-short-hike/he.webp" ||
+    coverUrl === "/covers/a-short-hike/en.webp" ||
+    coverUrl === "/covers/curse-of-monkey-island/en.webp" ||
     coverUrl === "/covers/open-roads/he.webp" ||
     coverUrl === "/covers/open-roads/en.webp"
   ) {
