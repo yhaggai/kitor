@@ -1,7 +1,7 @@
 import * as Dropdown from "@radix-ui/react-dropdown-menu";
 import { Check, ListFilter, Search, SlidersHorizontal, X } from "lucide-react";
 import { type ReactNode, useEffect, useState } from "react";
-import { categoryLabel, orderedCategories } from "../categories";
+import { categoryEmoji, categoryLabel, type GameCategory, orderedCategories } from "../categories";
 import { Button } from "../components/Button";
 import { type GameSortOrder, sortGamesByRelease } from "../components/GameSort";
 import { GameTile } from "../components/GameTile";
@@ -66,12 +66,22 @@ export function CollectionView({
   const direction = language === "he" ? "rtl" : "ltr";
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState("all");
+  const [tags, setTags] = useState<GameCategory[]>([]);
+  const availableTags = orderedCategories(games);
+  const tagNames = tags.map((tag) => t(categoryLabel(tag))).join(", ");
+
+  function clearFilters() {
+    setQuery("");
+    setFilter("all");
+    setTags([]);
+  }
+
   const [homeSort, setHomeSort] = useState<GameSortOrder>("default");
   const [categorySorts, setCategorySorts] = useState<Record<string, GameSortOrder>>({});
   const isHome = collection === "discovery";
   const [homeView, setHomeView] = useState(readHomeView);
   const searchTerm = query.trim().toLowerCase();
-  const isBrowsingHome = isHome && !searchTerm;
+  const isBrowsingHome = isHome && !searchTerm && !tags.length;
   const showCategories = isBrowsingHome && homeView === "categories";
   const showStudios = isBrowsingHome && homeView === "studios";
   const showYears = isBrowsingHome && homeView === "years";
@@ -101,8 +111,8 @@ export function CollectionView({
     `${game.title} ${game.author ?? ""} ${game.language ?? ""} ${game.searchTerms ?? ""} ${(game.originalDevelopers ?? []).map((studio) => studio.name).join(" ")} ${(game.tags ?? []).map((tag) => `${tag} ${t(categoryLabel(tag))}`).join(" ")}`.toLowerCase();
   const matches = games.filter(
     (game) =>
-      (!isBrowsingHome || game.supportsCurrentPlatform !== false) &&
       inStatus(game, filter) &&
+      (!tags.length || tags.some((tag) => game.tags?.includes(tag))) &&
       haystack(game).includes(searchTerm)
   );
   const categories = showCategories ? orderedCategories(matches) : [];
@@ -278,6 +288,70 @@ export function CollectionView({
             </select>
           )}
         </div>
+        <div className="kt-filter-bar">
+          {!!availableTags.length && (
+            <div className="kt-tag-filter">
+              <Dropdown.Root dir={direction} modal={false}>
+                <Dropdown.Trigger>
+                  <span>{t("Tags")}</span>
+                  {!!tags.length && (
+                    <>
+                      <span>{t("contains any")}</span>
+                      <span className="kt-tag-summary">
+                        <span aria-hidden="true">
+                          {tags
+                            .slice(0, 3)
+                            .map((tag) => categoryEmoji[tag])
+                            .join("")}
+                        </span>{" "}
+                        {tags.length === 1 ? tagNames : t("{0} tags", [String(tags.length)])}
+                        <span className="kt-tag-preview">{tagNames}</span>
+                      </span>
+                    </>
+                  )}
+                </Dropdown.Trigger>
+                <Dropdown.Content className="kt-collection-menu" align="start" sideOffset={4}>
+                  {availableTags.map((tag) => (
+                    <Dropdown.CheckboxItem
+                      key={tag}
+                      className="kt-collection-option"
+                      checked={tags.includes(tag)}
+                      onSelect={(event) => event.preventDefault()}
+                      onCheckedChange={(checked) =>
+                        setTags((current) =>
+                          checked ? [...current, tag] : current.filter((item) => item !== tag)
+                        )
+                      }
+                    >
+                      <span className="kt-tag-checkbox">
+                        <Dropdown.ItemIndicator>
+                          <Check size={14} aria-hidden="true" />
+                        </Dropdown.ItemIndicator>
+                      </span>
+                      <span>
+                        <span aria-hidden="true">{categoryEmoji[tag]}</span> {t(categoryLabel(tag))}
+                      </span>
+                    </Dropdown.CheckboxItem>
+                  ))}
+                </Dropdown.Content>
+              </Dropdown.Root>
+              {!!tags.length && (
+                <button
+                  type="button"
+                  aria-label={t("Remove filter: {0}", [t("Tags")])}
+                  onClick={() => setTags([])}
+                >
+                  <X size={16} aria-hidden="true" />
+                </button>
+              )}
+            </div>
+          )}
+          {(query || activeFilter || tags.length > 0) && (
+            <button type="button" onClick={clearFilters}>
+              {t("Clear filters")}
+            </button>
+          )}
+        </div>
         {isHome && activeFilter && (
           <button
             className="kt-collection-filter-chip"
@@ -312,7 +386,7 @@ export function CollectionView({
                 <CategoryRow
                   key={id}
                   category={id}
-                  title={t(categoryLabel(id))}
+                  title={`${categoryEmoji[id]} ${t(categoryLabel(id))}`}
                   games={matches.filter((game) => game.tags?.includes(id))}
                   onOpen={onOpen}
                   {...categorySortProps(id)}
@@ -383,17 +457,6 @@ export function CollectionView({
               ? t("Try a different title or filter.")
               : t("Add a game to start your next adventure.")}
           </p>
-          {games.length > 0 && (
-            <Button
-              variant="secondary"
-              onClick={() => {
-                setQuery("");
-                setFilter("all");
-              }}
-            >
-              {t("Clear filters")}{" "}
-            </Button>
-          )}
         </div>
       )}
     </section>

@@ -15,6 +15,22 @@ export const categoryLabels: Record<Tag, string> = {
   [Tag.Story]: "Story",
   [Tag.Horror]: "Horror",
 };
+
+export const categoryEmoji: Record<Tag, string> = {
+  [Tag.HotKitor]: "🔥",
+  [Tag.Classic]: "🕹️",
+  [Tag.Detective]: "🔎",
+  [Tag.Thriller]: "⏳",
+  [Tag.Indie]: "🎨",
+  [Tag.Comedy]: "😂",
+  [Tag.SciFi]: "🚀",
+  [Tag.Fantasy]: "🐉",
+  [Tag.Kids]: "🧸",
+  [Tag.Puzzle]: "🧩",
+  [Tag.Story]: "📖",
+  [Tag.Horror]: "👻",
+};
+
 export type GameCategory = Tag;
 export type CategoryFilter = Tag | "all";
 

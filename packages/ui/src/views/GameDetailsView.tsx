@@ -1,5 +1,6 @@
 import { ArrowLeft, Expand } from "lucide-react";
 import { type ReactNode, useEffect, useId, useState } from "react";
+import { categoryEmoji, categoryLabel } from "../categories";
 import { Button } from "../components/Button";
 import { FlowDialog } from "../components/FlowDialog";
 import { GameBanner } from "../components/GameBanner";
@@ -86,6 +87,16 @@ export function GameDetailsView({
             {manageControl}
             {manage && <ManageMenu>{manage}</ManageMenu>}
           </div>
+          {!!game.tags?.length && (
+            <div className="kt-detail-tags">
+              {game.tags.map((tag) => (
+                <bdi key={tag}>
+                  <span aria-hidden="true">{categoryEmoji[tag]}</span> {t(categoryLabel(tag))}
+                </bdi>
+              ))}
+            </div>
+          )}
+          {game.windowsOnly && <p className="kt-platform-notice">{t("Windows only")}</p>}
           {!!game.originalDevelopers?.length && (
             <p>
               {t("Original developers")} ·{" "}
