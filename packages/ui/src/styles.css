@@ -758,6 +758,20 @@
 .kt-detail-copy h1:focus {
   outline: none;
 }
+.kt-detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.kt-detail-tags bdi {
+  padding: 4px 10px;
+  border: 1px solid var(--kt-border);
+  border-radius: 6px;
+  background: var(--kt-surface);
+  color: var(--kt-text);
+  font-size: 14px;
+}
 .kt-detail-copy > .kt-status {
   font-size: 14px;
 }
