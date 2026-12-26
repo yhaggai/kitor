@@ -24,7 +24,43 @@ registry.games = registry.games.flatMap((game) => {
 const steam_products = JSON.parse(
   readFileSync(new URL("../src-tauri/data/steam_products.json", import.meta.url), "utf8")
 );
-const signedRegistry = validateRegistry({ ...registry, steam_products });
+const readArtwork = (name: string) =>
+  JSON.parse(readFileSync(new URL(`../src/data/${name}.json`, import.meta.url), "utf8"));
+const covers = readArtwork("game-box-covers");
+const banners = readArtwork("game-banners");
+const galleries = { ...readArtwork("game-galleries"), ...readArtwork("game-captures") };
+const remote = (src: unknown) =>
+  typeof src === "string" && src.startsWith("https://assets.kitor.click/");
+const artwork = Object.fromEntries(
+  registry.games.map(({ scummvm_id: id }) => {
+    const cover = covers[id];
+    const banner = banners[id];
+    const screenshots = galleries[id];
+    return [
+      id,
+      {
+        covers:
+          cover &&
+          [cover.en, cover.he].every(
+            (side) =>
+              (side.src === "" || remote(side.src)) &&
+              (!side.fallbackSrc || remote(side.fallbackSrc))
+          )
+            ? cover
+            : undefined,
+        banner:
+          banner && ["en", "he", "logo"].every((key) => !banner[key] || remote(banner[key]))
+            ? banner
+            : undefined,
+        screenshots:
+          screenshots?.length && screenshots.every((shot: { src: string }) => remote(shot.src))
+            ? screenshots
+            : undefined,
+      },
+    ];
+  })
+);
+const signedRegistry = validateRegistry({ ...registry, steam_products, artwork });
 const payload = JSON.stringify({ schema_version: 1, revision, registry: signedRegistry });
 const envelope = JSON.stringify({
   payload,

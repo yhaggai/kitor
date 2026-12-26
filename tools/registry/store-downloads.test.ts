@@ -33,6 +33,11 @@ test("signer publishes both stores and keeps the existing envelope format", () =
     expect(snapshot.revision).toBe(42);
     const signed = validateRegistry(snapshot.registry);
     expect(signed.steam_products).toEqual(products);
+    const unavowed = signed.artwork?.unavowed;
+    expect(unavowed?.covers?.en.src).toContain("/covers/unavowed/en/");
+    expect(unavowed?.covers?.he.src).toContain("/covers/unavowed/he/");
+    expect(unavowed?.banner?.he).toContain("/banners/unavowed/he/");
+    expect(unavowed?.screenshots?.length).toBe(4);
     expect(signed.games.filter((game) => game.gog).map((game) => game.gog)).toEqual(
       registry.games.filter((game) => game.gog).map((game) => game.gog)
     );
@@ -73,4 +78,13 @@ test("A Short Hike uses the matching Steam depot and launch layout on each platf
       required_files: [command?.program, ...(command?.required_files ?? [])],
     })
   );
+});
+
+test("remote artwork rejects non-Kitor image URLs", () => {
+  expect(() =>
+    validateRegistry({
+      ...registry,
+      artwork: { unavowed: { screenshots: [{ src: "https://example.com/image.jpg" }] } },
+    })
+  ).toThrow();
 });

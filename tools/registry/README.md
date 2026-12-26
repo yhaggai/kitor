@@ -114,16 +114,20 @@ configured, a failed rule cannot fall back to a weak filename match.
 ```json
 {
   "mode": "layouts",
-  "layouts": [{
-    "root": ".",
-    "required_files": ["Game.exe", "Game_Data/app.info"],
-    "file_checks": [{
-      "kind": "text",
-      "path": "Game_Data/app.info",
-      "equals": "Studio\nGame",
-      "normalization": "trim_crlf"
-    }]
-  }]
+  "layouts": [
+    {
+      "root": ".",
+      "required_files": ["Game.exe", "Game_Data/app.info"],
+      "file_checks": [
+        {
+          "kind": "text",
+          "path": "Game_Data/app.info",
+          "equals": "Studio\nGame",
+          "normalization": "trim_crlf"
+        }
+      ]
+    }
+  ]
 }
 ```
 
@@ -169,6 +173,13 @@ The signed registry also contains `steam_products` from
 specify application/depot IDs, platform, required files and import layout.
 GOG uses authenticated English Windows offline installers; enable only the
 verified client platforms. An empty platform list disables GOG direct install.
+The signed snapshot also carries artwork keyed by game ID from the desktop
+cover, banner, gallery and capture mappings. Only images on assets.kitor.click
+are included. Kitor loads these mappings from the verified registry at startup
+and after refreshing it. Missing categories fall back to bundled artwork.
+To onboard new remote artwork, upload the images, update the mappings and sign
+a new snapshot using the same publication process.
+
 Older snapshots without the Steam field use the bundled recipes; older GOG
 entries without the platform list use the previous capability rules.
 
