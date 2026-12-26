@@ -78,6 +78,8 @@ pub struct GameDefinition {
     #[serde(skip_serializing_if = "Option::is_none")]
     pub cover_url: Option<String>,
     #[serde(skip_serializing_if = "Option::is_none")]
+    pub artwork: Option<serde_json::Value>,
+    #[serde(skip_serializing_if = "Option::is_none")]
     pub platforms: Option<Platforms>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub gog: Option<GogInfo>,
