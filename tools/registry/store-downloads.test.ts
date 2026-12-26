@@ -32,7 +32,11 @@ test("signer publishes both stores and keeps the existing envelope format", () =
     expect(snapshot.schema_version).toBe(1);
     expect(snapshot.revision).toBe(42);
     const signed = validateRegistry(snapshot.registry);
-    expect(signed.steam_products).toEqual(products);
+    const publishedIds = new Set(signed.games.map((game) => game.scummvm_id));
+    expect(publishedIds.has("curse-of-monkey-island")).toBe(false);
+    expect(signed.steam_products).toEqual(
+      products.filter((product) => product.games.some((game) => publishedIds.has(game.id)))
+    );
     const unavowed = signed.games.find((game) => game.scummvm_id === "unavowed")?.artwork;
     expect(unavowed?.covers?.en.src).toContain("/covers/unavowed/en/");
     expect(unavowed?.covers?.he.src).toContain("/covers/unavowed/he/");

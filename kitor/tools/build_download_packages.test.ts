@@ -33,7 +33,13 @@ describe("download packages", () => {
       expect(game.behavior).not.toHaveProperty("bundled");
       for (const patch of game.patches) {
         expect(patch.source_type).not.toBe("bundled");
-        expect(patch.download_url).toStartWith("https://");
+        if (patch.source_type === "local-preview") {
+          expect(patch.publish).toBe(false);
+          expect(patch.download_url).toMatch(/^local-preview:\/\/[a-z0-9-]+$/);
+          expect(patch.checksum).toMatch(/^[a-f0-9]{64}$/);
+        } else {
+          expect(patch.download_url).toStartWith("https://");
+        }
       }
     }
   });
