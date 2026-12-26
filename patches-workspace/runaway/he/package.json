@@ -1,0 +1,18 @@
+{
+  "name": "runaway-he-draft",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test archive.test.ts",
+    "typecheck": "tsc --noEmit --strict --target es2024 --module nodenext --types node *.ts"
+  },
+  "devDependencies": {
+    "@types/node": "26.0.0",
+    "typescript": "6.0.3"
+  },
+  "dependencies": {
+    "csv-parse": "7.0.2",
+    "csv-stringify": "6.6.0",
+    "iconv-lite": "0.7.0"
+  }
+}

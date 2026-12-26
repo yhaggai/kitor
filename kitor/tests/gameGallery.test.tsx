@@ -21,6 +21,10 @@ test("all gallery images use Cloudflare and retain their source attribution", ()
       );
       if (id === "mutazione") {
         expect(image.sourceUrl).toBe("https://store.steampowered.com/app/1080750/");
+      } else if (id === "runaway") {
+        expect(image.sourceUrl).toBe("https://github.com/yhaggai/kitor/pull/203");
+        expect(image.src).toContain("/screenshots/runaway/");
+        expect(image).toHaveProperty("altHe");
       } else if (id === "truberbrook") {
         expect(image.sourceUrl).toBe(
           "https://github.com/yhaggai/kitor/tree/v1/patches-workspace/truberbrook/he#scene-verification"
@@ -54,4 +58,15 @@ test("both installed games and discovery patches receive their gallery", () => {
   } as Parameters<typeof patchSummary>[0]);
   expect(game.screenshots).toEqual(galleries.sq1sci);
   expect(patch.screenshots).toEqual(galleries.sq1sci);
+});
+
+test("Runaway keeps its Hebrew gallery through installation and removal", () => {
+  const item = { id: 7210, scummvm_id: "runaway", title: "Runaway" };
+  for (const is_patched of [false, true, false]) {
+    const game = gameSummary({ ...item, is_patched } as Parameters<typeof gameSummary>[0]);
+    expect(game.coverLanguage).toBe(is_patched ? "he" : "en");
+    expect(game.screenshots).toEqual(galleries.runaway);
+    expect(game.screenshots?.length).toBeGreaterThanOrEqual(6);
+    expect(game.banner?.he).toContain("/banners/runaway/he/");
+  }
 });

@@ -1,5 +1,32 @@
 [
   {
+    "app_id": 7210,
+    "depot_id": 7213,
+    "platform": "desktop",
+    "title": "Runaway: A Road Adventure",
+    "importer": "layout",
+    "cache_key": "7210-7213-4586120946186974236",
+    "games": [
+      {
+        "id": "runaway",
+        "title": "Runaway: A Road Adventure",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Runaway.exe",
+      "binkw32.dll",
+      "Resource/RESOURCE.003",
+      "Resource/RESOURCE.B02",
+      "Resource/RESOURCE.A00",
+      "Dataa/DATAACA0.000",
+      "Datav/DATAVA01.001"
+    ],
+    "copy_depot": true,
+    "executable_paths": ["Runaway.exe"]
+  },
+  {
     "app_id": 1497360,
     "depot_id": 1497361,
     "platform": "windows",

@@ -1,0 +1,497 @@
+--- a/engines/hollywood/scene_text_store.cpp
++++ b/engines/hollywood/scene_text_store.cpp
+@@ -126,6 +126,7 @@
+ 
+ bool SceneTextStore::readStage(Common::SeekableReadStream &stream,
+ 		const char *archiveName, uint stageIndex) {
++	_loadedStage = stageIndex;
+ 	const uint32 stageOffsetEntry = kSceneTextDecodeKeySize + stageIndex * 4;
+ 	if (stageOffsetEntry + 4 > kSceneTextDecodeKeySize + kSceneTextStageOffsetTableSize ||
+ 			stageOffsetEntry + 4 > (uint32)stream.size()) {
+--- a/engines/hollywood/scene_text_store.h
++++ b/engines/hollywood/scene_text_store.h
+@@ -79,6 +79,7 @@
+ 		byte &continuationCount, uint16 &voiceSampleId) const;
+ 	bool getStaticSpeechCue(uint16 rowIndex, byte frameIndex, uint16 &textRecordId,
+ 		byte &continuationCount, uint16 &voiceSampleId) const;
++	uint loadedStage() const { return _loadedStage; }
+ 	Common::String largeTextRecord(uint16 recordId) const;
+ 
+ 	Common::Array<byte> _decodeKey;
+@@ -105,6 +106,7 @@
+ 		uint inventoryRowsOffsetIndex, byte smallRowCount, uint16 largeRowCount);
+ 	uint16 findStageVoiceSampleBase(uint largeRowCount) const;
+ 
++	uint _loadedStage = 0;
+ 	uint16 _stageVoiceSampleBase;
+ 	bool _validateSequentialVoiceMap;
+ 	const TextTranslation *_translation;
+--- a/engines/hollywood/runaway/ui.cpp
++++ b/engines/hollywood/runaway/ui.cpp
+@@ -19,6 +19,10 @@
+  *
+  */
+ 
++#if defined(MACOSX) || defined(_WIN32)
++#include "hollywood/runaway/runaway1/hebrew_render.h"
++#endif
++
+ #include "common/util.h"
+ #include "graphics/cursorman.h"
+ #include "hollywood/runaway/runaway1/font.h"
+@@ -46,7 +50,12 @@
+ 	for (uint i = texts.size(); i > 0; --i) {
+ 		Choice &choice = _choices[i - 1];
+ 		choice.lines.clear();
+-		font.wordWrapText(texts[i - 1], textWidth, choice.lines);
++		#if defined(MACOSX) || defined(_WIN32)
++		if (hasHebrew(texts[i - 1]))
++			wrapHebrew(texts[i - 1], textWidth, choice.lines);
++		else
++#endif
++			font.wordWrapText(texts[i - 1], textWidth, choice.lines);
+ 		const int choiceHeight = MAX<uint>(1, choice.lines.size()) * lineHeight + kChoicePadding;
+ 		choice.rect = Common::Rect(kTextMargin, bottom - choiceHeight, width - kTextMargin, bottom);
+ 		bottom -= choiceHeight;
+@@ -68,10 +77,22 @@
+ 	const int markerWidth = font.getCharWidth('~');
+ 	for (const Choice &choice : _choices) {
+ 		const uint16 color = RunawayFont::getColor(pointerEnabled && choice.rect.contains(mouse) ? 16 : 15);
+-		font.drawChar(screen.surfacePtr(), '~', kChoiceLeft, choice.rect.top, color);
++#if defined(MACOSX) || defined(_WIN32)
++		if (!choice.lines.empty() && hasHebrew(choice.lines.front())) {
++			const int x = screen.w - kChoiceLeft - 1;
++			for (int dy = -4; dy <= 4; ++dy)
++				screen.hLine(x - 5 + ABS(dy), choice.rect.top + _lineHeight / 2 + dy, x, color);
++		} else
++#endif
++			font.drawChar(screen.surfacePtr(), '~', kChoiceLeft, choice.rect.top, color);
+ 		int y = choice.rect.top;
+ 		for (const Common::U32String &line : choice.lines) {
+-			font.drawString(screen.surfacePtr(), line, kChoiceLeft + markerWidth, y, screen.w - 2 * kChoiceLeft - markerWidth, color);
++			#if defined(MACOSX) || defined(_WIN32)
++			if (hasHebrew(line))
++				drawHebrewLine(screen.surfacePtr(), line, kChoiceLeft, y, screen.w - 2 * kChoiceLeft - markerWidth, color, Graphics::kTextAlignRight);
++			else
++#endif
++				font.drawString(screen.surfacePtr(), line, kChoiceLeft + markerWidth, y, screen.w - 2 * kChoiceLeft - markerWidth, color);
+ 			y += _lineHeight;
+ 		}
+ 	}
+@@ -79,6 +100,13 @@
+ 
+ void drawRunawayCaption(Graphics::ManagedSurface &screen, const RunawayFont &font, const Common::U32String &text,
+ 		uint16 color, int offset) {
++#if defined(MACOSX) || defined(_WIN32)
++    if (hasHebrew(text)) {
++        drawHebrewLine(screen.surfacePtr(), text, kTextMargin, kTextTop + offset, screen.w - 2 * kTextMargin, color, Graphics::kTextAlignCenter);
++        return;
++    }
++#endif
++
+ 	font.drawString(screen.surfacePtr(), text, kTextMargin, kTextTop + offset,
+ 		screen.w - 2 * kTextMargin, color, Graphics::kTextAlignCenter);
+ }
+@@ -86,7 +114,12 @@
+ void drawRunawaySubtitle(Graphics::ManagedSurface &screen, const RunawayFont &font, const Common::U32String &text,
+ 		uint16 color, int lineHeight) {
+ 	Common::Array<Common::U32String> lines;
+-	font.wordWrapText(text, screen.w - 2 * kTextMargin, lines);
++	#if defined(MACOSX) || defined(_WIN32)
++	if (hasHebrew(text)) {
++		wrapHebrew(text, screen.w - 2 * kTextMargin, lines);
++	} else
++#endif
++		font.wordWrapText(text, screen.w - 2 * kTextMargin, lines);
+ 	const uint maxLines = (kRunawayScreenHeight - kTextTop) / lineHeight;
+ 	for (uint i = 0; i < MIN(maxLines, lines.size()); ++i)
+ 		drawRunawayCaption(screen, font, lines[i], color, i * lineHeight);
+--- a/engines/hollywood/runaway/runaway1/font.cpp
++++ b/engines/hollywood/runaway/runaway1/font.cpp
+@@ -18,6 +18,10 @@
+  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  *
+  */
++
++#if defined(MACOSX) || defined(_WIN32)
++#include "hollywood/runaway/runaway1/hebrew_render.h"
++#endif
+ 
+ #include "common/endian.h"
+ #include "common/str-enc.h"
+@@ -272,6 +276,14 @@
+ 	return _missingGlyph;
+ }
+ 
++int RunawayFont::getStringWidth(const Common::U32String &text) const {
++#if defined(MACOSX) || defined(_WIN32)
++	if (hasHebrew(text))
++		return hebrewWidth(text);
++#endif
++	return Graphics::Font::getStringWidth(text);
++}
++
+ int RunawayFont::getCharWidth(uint32 chr) const {
+ 	const uint glyph = glyphIndex(chr);
+ 	return glyph == 254 ? 8 : glyph < _glyphs.size() ? _glyphs[glyph].width : 0;
+@@ -308,6 +320,13 @@
+ 
+ void RunawayFont::drawMenuString(Graphics::Surface *dst, const Common::U32String &text, int x, int y, int width,
+ 		uint16 color, Graphics::TextAlign align) const {
++#if defined(MACOSX) || defined(_WIN32)
++    if (hasHebrew(text)) {
++        drawHebrewLine(dst, text, x, y, width, color, align);
++        return;
++    }
++#endif
++
+ 	if (text.empty() || width <= 0 || dst->format.bytesPerPixel != 2)
+ 		return;
+ 	const int textWidth = getStringWidth(text);
+--- a/engines/hollywood/runaway/runaway1/font.h
++++ b/engines/hollywood/runaway/runaway1/font.h
+@@ -38,6 +38,8 @@
+ 	static uint16 getColor(byte index);
+ 	int getFontHeight() const override { return 28; }
+ 	int getMaxCharWidth() const override { return _maxCharWidth; }
++	using Graphics::Font::getStringWidth;
++	int getStringWidth(const Common::U32String &text) const;
+ 	int getCharWidth(uint32 chr) const override;
+ 	int getKerningOffset(uint32 left, uint32 right) const override;
+ 	void drawChar(Graphics::Surface *dst, uint32 chr, int x, int y, uint32 color) const override;
+--- a/engines/hollywood/runaway/runaway1/menu.cpp
++++ b/engines/hollywood/runaway/runaway1/menu.cpp
+@@ -44,6 +44,10 @@
+ 		int x, int y, uint32 key) {
+ 	if (!key)
+ 		return;
++	for (uint i = 0; i < text.size(); ++i) {
++		if (text[i] >= 0x0590 && text[i] <= 0x05ff)
++			return;
++	}
+ 	uint32 previous = 0;
+ 	for (uint i = 0; i < text.size(); ++i) {
+ 		x += font.getKerningOffset(previous, text[i]);
+--- a/engines/hollywood/runaway/runaway1/strings.h
++++ b/engines/hollywood/runaway/runaway1/strings.h
+@@ -35,6 +35,7 @@
+ 
+ // Original executable labels and teaser captions are compiled from PO catalogs
+ // into hollywood.dat. Dialogue remains in RESOURCE.003.
++class SceneTextStore;
+ class RunawayStrings {
+ public:
+ 	enum TextId {
+@@ -65,6 +66,8 @@
+ 	Common::CodePage codePage() const { return codePage(_language); }
+ 	static Common::CodePage codePage(Common::Language language);
+ 	bool load();
++	static Common::U32String chapterTitle(byte chapter);
++	static Common::U32String dialogue(const SceneTextStore &store, uint16 id, Common::CodePage page);
+ 	bool loadTurtleDemo();
+ 	Common::U32String translate(const char *original) const;
+ 	Common::U32String text(TextId id) const;
+--- a/engines/hollywood/runaway/runaway1/strings.cpp
++++ b/engines/hollywood/runaway/runaway1/strings.cpp
+@@ -19,6 +19,7 @@
+  *
+  */
+ 
++#include "hollywood/scene_text_store.h"
+ #include "common/archive.h"
+ #include "common/compression/unzip.h"
+ #include "common/ptr.h"
+@@ -81,8 +82,27 @@
+ 	}
+ }
+ 
++static Common::HashMap<Common::String, Common::U32String> hebrewDialogue;
++
++Common::U32String RunawayStrings::chapterTitle(byte chapter) {
++	const auto entry = hebrewDialogue.find(Common::String::format("chapter.%u", chapter));
++	return entry == hebrewDialogue.end() ? Common::U32String() : entry->_value;
++}
++
++Common::U32String RunawayStrings::dialogue(const SceneTextStore &store, uint16 id, Common::CodePage page) {
++	if (!hebrewDialogue.empty()) {
++		const Common::String key = id < 500 ? Common::String::format("static0-large.%u", id) :
++			Common::String::format("stage%u-large.%u", store.loadedStage(), id);
++		const auto entry = hebrewDialogue.find(key);
++		if (entry != hebrewDialogue.end())
++			return entry->_value;
++	}
++	return Common::U32String(store.largeTextRecord(id), page);
++}
++
+ bool RunawayStrings::load() {
+ 	_text.clear();
++	hebrewDialogue.clear();
+ 	Common::ScopedPtr<Common::Archive> archive(Common::makeZipArchive("hollywood.dat"));
+ 	if (!archive || !loadCatalog(*archive, "runaway", "en")) {
+ 		return false;
+@@ -116,6 +136,14 @@
+ 	if (language && !loadCatalog(*archive, "runaway", language)) {
+ 		return false;
+ 	}
++	if (_language == Common::EN_ANY && archive->hasFile(Common::Path("runaway/he.dat"))) {
++		if (!loadCatalog(*archive, "runaway", "he"))
++			return false;
++		for (const auto &entry : _text) {
++			if (entry._key.hasPrefix("chapter.") || entry._key.hasPrefix("stage") || entry._key.hasPrefix("static0-"))
++				hebrewDialogue[entry._key] = entry._value;
++		}
++	}
+ 	for (uint i = 0; i < ARRAYSIZE(kTextKeys); ++i) {
+ 		if (!_text.contains(kTextKeys[i])) {
+ 			return false;
+@@ -126,6 +154,7 @@
+ 
+ bool RunawayStrings::loadTurtleDemo() {
+ 	_text.clear();
++	hebrewDialogue.clear();
+ 	if (_language == Common::EN_ANY)
+ 		return true;
+ 	Common::ScopedPtr<Common::Archive> archive(Common::makeZipArchive("hollywood.dat"));
+--- a/engines/hollywood/runaway/runaway1/sequence.cpp
++++ b/engines/hollywood/runaway/runaway1/sequence.cpp
+@@ -19,6 +19,7 @@
+  *
+  */
+ 
++#include "hollywood/runaway/runaway1/strings.h"
+ #include "common/scummsys.h"
+ #include "common/str-enc.h"
+ #include "common/textconsole.h"
+@@ -79,7 +80,7 @@
+ 			continue;
+ 		for (uint i = 0; i < MAX<uint>(1, speech.continuationCount); ++i) {
+ 			Line line;
+-			line.text = Common::U32String(_text->largeTextRecord(speech.textRecordId + i), _codePage);
++			line.text = RunawayStrings::dialogue(*_text, speech.textRecordId + i, _codePage);
+ 			line.sample = speech.voiceSampleId ? speech.voiceSampleId + i : 0;
+ 			line.global = global;
+ 			line.color = color;
+--- a/engines/hollywood/runaway/runaway1/presentation.cpp
++++ b/engines/hollywood/runaway/runaway1/presentation.cpp
+@@ -19,6 +19,7 @@
+  *
+  */
+ 
++#include "hollywood/runaway/runaway1/strings.h"
+ #include "common/events.h"
+ #include "common/file.h"
+ #include "common/str-enc.h"
+@@ -253,7 +254,7 @@
+ 
+ void RunawayInterrogation::showSpeechRow() {
+ 	static const byte colors[] = {27, 22, 14}; // Gustav, Feodor, Gina.
+-	_speech.start(Common::U32String(_text.largeTextRecord(_row), _codePage), _sample, false, _now, colors[_speakers[_phrase]]);
++	_speech.start(RunawayStrings::dialogue(_text, _row, _codePage), _sample, false, _now, colors[_speakers[_phrase]]);
+ 	const uint actor = kInterrogationSpeakerActor[_speakers[_phrase]];
+ 	_frames[actor] = kInterrogationMouthBase[actor] + _speech.frame(_now);
+ 	_idle[actor] = true;
+--- a/engines/hollywood/runaway/runaway1/scenes/scene.cpp
++++ b/engines/hollywood/runaway/runaway1/scenes/scene.cpp
+@@ -19,6 +19,7 @@
+  *
+  */
+ 
++#include "hollywood/runaway/runaway1/strings.h"
+ #include "common/debug.h"
+ #include "common/endian.h"
+ #include "common/str-enc.h"
+@@ -686,7 +687,7 @@
+ 		return;
+ 	for (uint i = 0; i < MAX<uint>(1, speech.continuationCount); ++i) {
+ 		SpeechLine line;
+-		line.text = Common::U32String(text.largeTextRecord(speech.textRecordId + i), _strings.codePage());
++		line.text = RunawayStrings::dialogue(text, speech.textRecordId + i, _strings.codePage());
+ 		line.sample = _game != kRunawayMuseumDemo && speech.voiceSampleId ? speech.voiceSampleId + i : 0;
+ 		line.global = global;
+ 		line.speaker = speaker;
+--- a/engines/hollywood/runaway/runaway1/scenes/scene5030.cpp
++++ b/engines/hollywood/runaway/runaway1/scenes/scene5030.cpp
+@@ -19,6 +19,7 @@
+  *
+  */
+ 
++#include "hollywood/runaway/runaway1/strings.h"
+ #include "common/debug.h"
+ #include "common/endian.h"
+ #include "common/str-enc.h"
+@@ -338,7 +339,7 @@
+ 
+ void Scene5030::showSpeechRow() {
+ 	const uint16 sample = _globalSpeech ? _speechSample : _voiceSamples[_speechRow - 500];
+-	_speech.start(Common::U32String(_text.largeTextRecord(_speechRow), _strings.codePage()), sample, _globalSpeech, _now);
++	_speech.start(RunawayStrings::dialogue(_text, _speechRow, _strings.codePage()), sample, _globalSpeech, _now);
+ 	_idleHead.reset(_now);
+ 	_idleBody.reset(_now);
+ 	debugC(1, kDebugScene, "Runaway demo: dialogue row %u, voice %u, ends at row %u",
+--- a/engines/hollywood/runaway/runaway1/scenes/scene5100.cpp
++++ b/engines/hollywood/runaway/runaway1/scenes/scene5100.cpp
+@@ -19,6 +19,7 @@
+  *
+  */
+ 
++#include "hollywood/runaway/runaway1/strings.h"
+ #include "common/scummsys.h"
+ #include "common/str-enc.h"
+ #include "common/textconsole.h"
+@@ -815,7 +816,7 @@
+ }
+ 
+ void Scene5100::showHangarSpeechLine(byte color) {
+-	const Common::U32String text(_text.largeTextRecord(_hangarCue.textRecordId + _hangarLine), _strings.codePage());
++	const Common::U32String text = RunawayStrings::dialogue(_text, _hangarCue.textRecordId + _hangarLine, _strings.codePage());
+ 	const uint16 sample = _hangarCue.voiceSampleId + _hangarLine;
+ 	if (_desert.guard == 1) {
+ 		// Lula and Stud call from offscreen while Brian can still be speaking.
+--- a/engines/hollywood/runaway/runaway1/scenes/scene4050.cpp
++++ b/engines/hollywood/runaway/runaway1/scenes/scene4050.cpp
+@@ -19,6 +19,7 @@
+  *
+  */
+ 
++#include "hollywood/runaway/runaway1/strings.h"
+ #include "common/util.h"
+ #include "engines/achievements.h"
+ #include "hollywood/runaway/runaway1/scenes/scene4050.h"
+@@ -319,7 +320,7 @@
+ 			if (idle) {
+ 				const SceneSpeechCue cue = _text.stageCue(33, _random.getRandomNumber(3));
+ 				if (cue.valid()) {
+-					_susanSpeech.start(Common::U32String(_text.largeTextRecord(cue.textRecordId), _strings.codePage()), cue.voiceSampleId, false, _now, _speechColors[1]);
++					_susanSpeech.start(RunawayStrings::dialogue(_text, cue.textRecordId, _strings.codePage()), cue.voiceSampleId, false, _now, _speechColors[1]);
+ 					_susanFrame = 52;
+ 					_susanTalking = true;
+ 				}
+--- a/engines/hollywood/runaway/runaway1/scenes/scene9030.cpp
++++ b/engines/hollywood/runaway/runaway1/scenes/scene9030.cpp
+@@ -19,6 +19,7 @@
+  *
+  */
+ 
++#include "hollywood/runaway/runaway1/strings.h"
+ #include "common/scummsys.h"
+ #include "common/debug.h"
+ #include "common/file.h"
+@@ -144,7 +145,7 @@
+ 	if (!_cue.valid() || _line >= MAX<uint>(1, _cue.continuationCount)) {
+ 		return;
+ 	}
+-	const Common::U32String text(_text.largeTextRecord(_cue.textRecordId + _line), _codePage);
++	const Common::U32String text = RunawayStrings::dialogue(_text, _cue.textRecordId + _line, _codePage);
+ 	const uint16 sample = _cue.voiceSampleId ? _cue.voiceSampleId + _line : 0;
+ 	++_line;
+ 	_speech.start(text, sample, true, _now, _step == kGinaRequest ? 14 : 11, 0);
+--- a/engines/hollywood/runaway/runaway1/scenes/scene2010.cpp
++++ b/engines/hollywood/runaway/runaway1/scenes/scene2010.cpp
+@@ -19,6 +19,10 @@
+  *
+  */
+ 
++#if defined(MACOSX) || defined(_WIN32)
++#include "hollywood/runaway/runaway1/hebrew_render.h"
++#endif
++#include "hollywood/runaway/runaway1/strings.h"
+ #include "common/textconsole.h"
+ #include "common/str-enc.h"
+ #include "common/util.h"
+@@ -361,7 +365,7 @@
+ 
+ void RunawayOpening::showLine() {
+ 	// The framing narration belongs to DATAACA0, independently of chapter.
+-	_speech.start(Common::U32String(_text.largeTextRecord(_row), _codePage), _sample, _narrating, _now, _speechColor);
++	_speech.start(RunawayStrings::dialogue(_text, _row, _codePage), _sample, _narrating, _now, _speechColor);
+ }
+ 
+ void RunawayOpening::nextLine() {
+@@ -558,6 +562,10 @@
+ 	if (_step == kMontage)
+ 		_video.draw(screen, Common::Rect(256, 232, 656, 466));
+ 	if (!_chapterTitle.empty() && (_step == kChapter || _step == kChapterGesture || _step == kChapterExpression)) {
++#if defined(MACOSX) || defined(_WIN32)
++		if (drawHebrewChapter(screen.surfacePtr(), RunawayStrings::chapterTitle(_chapter), kRunawayViewportTop))
++			return;
++#endif
+ 		applyRunawayPatch(_chapterTitle, screen, kRunawayViewportTop);
+ 	}
+ }
+--- a/engines/hollywood/runaway/runaway1/scenes/dialogue.cpp
++++ b/engines/hollywood/runaway/runaway1/scenes/dialogue.cpp
+@@ -19,6 +19,7 @@
+  *
+  */
+ 
++#include "hollywood/runaway/runaway1/strings.h"
+ #include "common/scummsys.h"
+ #include "common/str-enc.h"
+ #include "common/util.h"
+@@ -49,7 +50,7 @@
+ 			continue;
+ 		}
+ 		const SceneSpeechCue cue = _text.stageCue(dialogueCue(i, false), _dialogue[page][i].player);
+-		const Common::U32String text(_text.largeTextRecord(cue.textRecordId), _strings.codePage());
++		const Common::U32String text = RunawayStrings::dialogue(_text, cue.textRecordId, _strings.codePage());
+ 		if (!text.empty()) {
+ 			_choices.push_back(text);
+ 			_choiceIndices.push_back(i);
+--- a/engines/hollywood/runaway/runaway1/scenes/scene8200.cpp
++++ b/engines/hollywood/runaway/runaway1/scenes/scene8200.cpp
+@@ -19,6 +19,7 @@
+  *
+  */
+ 
++#include "hollywood/runaway/runaway1/strings.h"
+ #include "common/util.h"
+ #include "hollywood/runaway/runaway1/scenes/scene8200.h"
+ #include "hollywood/runaway/runaway1/strings.h"
+@@ -333,7 +334,7 @@
+ }
+ 
+ void Scene8200::showTauntLine() {
+-	const Common::U32String text(_text.largeTextRecord(_tauntCue.textRecordId + _tauntLine), _strings.codePage());
++	const Common::U32String text = RunawayStrings::dialogue(_text, _tauntCue.textRecordId + _tauntLine, _strings.codePage());
+ 	const uint16 sample = _tauntCue.voiceSampleId ? _tauntCue.voiceSampleId + _tauntLine : 0;
+ 	_tauntSpeech.start(text, sample, false, _now, _speechColors[_tauntSpeaker]);
+ }
+--- a/engines/hollywood/runaway/runaway1/audio.cpp
++++ b/engines/hollywood/runaway/runaway1/audio.cpp
+@@ -27,6 +27,7 @@
+ #include "common/substream.h"
+ 
+ #include "hollywood/debug.h"
++#include "hollywood/runaway/runaway1/strings.h"
+ #include "hollywood/runaway/runaway1/audio.h"
+ #include "hollywood/runaway/runaway1/engine.h"
+ #include "hollywood/runaway/runaway1/graphics.h"
+@@ -76,6 +77,22 @@
+ 	if (pairedTables) {
+ 		file->seek((tableCount + cue) * 4);
+ 		size = file->readUint32LE();
++		// The Steam English dub combines the liniment label and explanation.
++		// Split in the pause at 2.75 s for the Hebrew subtitles only.
++		if ((cue == 286 || cue == 287) && !strcmp(archive, "DATAACA0.000") &&
++				!RunawayStrings::chapterTitle(1).empty()) {
++			file->seek((tableCount + 286) * 4);
++			const uint32 combined = 158293;
++			const uint32 split = 44000;
++			if (file->readUint32LE() == combined && file->readUint32LE() == 9331) {
++				file->seek(286 * 4);
++				const uint32 base = file->readUint32LE();
++				if (base >= headerSize && base <= file->size() && combined <= file->size() - base) {
++					start = base + (cue == 286 ? 0 : split);
++					size = cue == 286 ? split : combined - split;
++				}
++			}
++		}
+ 		const uint16 readyCue = 248;
+ 		if ((cue == readyCue || cue == readyCue + 1) && !strcmp(archive, "DATAACA0.000")) {
+ 			// The English dub puts "Ready..." and "No need to put any more gunpowder on it."
+--- a/engines/hollywood/module.mk
++++ b/engines/hollywood/module.mk
+@@ -151,1 +151,2 @@
+-	runaway/runaway1/font.o \
++	runaway/runaway1/font.o \
++	runaway/runaway1/hebrew_win32.o \

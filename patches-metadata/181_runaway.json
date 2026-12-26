@@ -1,0 +1,17 @@
+{
+  "idx": 181,
+  "name_he": "Runaway — הרפתקה בדרכים",
+  "name_en": "Runaway: A Road Adventure",
+  "original_release_date": null,
+  "original_release_date_source": null,
+  "facebook_post": null,
+  "post_date": null,
+  "description": "בריאן פוגש את ג׳ינה בניו יורק, והשניים יוצאים למסע ברחבי ארצות הברית בעקבות סודו של צלב מסתורי.",
+  "vm": "ScummVM",
+  "vm_notes": "The Hebrew beta uses a custom Hollywood engine build and keeps English speech.",
+  "vm_source": "https://github.com/scummvm/scummvm/tree/3afde3e269f/engines/hollywood/runaway",
+  "patch_link": null,
+  "patch_links": [],
+  "other_links": ["https://store.steampowered.com/app/7210/"],
+  "extraction_status": "Kitor Hebrew beta for the Windows Steam edition, app 7210 and depot 7213."
+}

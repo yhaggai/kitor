@@ -202,5 +202,10 @@
     "en": "https://assets.kitor.click/banners/the-first-tree/en/211ec7c5dc8f.jpg",
     "he": "https://assets.kitor.click/banners/the-first-tree/he/c3d907f685b5.png",
     "aspectRatio": 3.089615931721195
+  },
+  "runaway": {
+    "en": "https://assets.kitor.click/banners/runaway/en/ca3fa319619d.jpg",
+    "he": "https://assets.kitor.click/banners/runaway/he/88b8a623339b.png",
+    "aspectRatio": 3.0997191011235956
   }
 }

@@ -1,0 +1,554 @@
+{
+  "Brian": {
+    "hebrew": "בְּרַיֶאן",
+    "evidence": "English voice review, stage.row 405.599 and 100.617"
+  },
+  "Gina": {
+    "hebrew": "גִּ׳ינָה",
+    "evidence": "English voice review, stage.row 410.575 and 609.526"
+  },
+  "Professor Silva": {
+    "hebrew": "פְּרוֹפֶסוֹר סִילְבָה",
+    "evidence": "English voice review, stage.row 100.510"
+  },
+  "Clive": {
+    "hebrew": "קְלַיְב",
+    "evidence": "English voice review, stage.row 100.544 and 100.548"
+  },
+  "Berkeley": {
+    "hebrew": "בֶּרְקְלִי",
+    "evidence": "English voice review, stage.row 100.510"
+  },
+  "California": {
+    "hebrew": "קָלִיפוֹרְנְיָה",
+    "evidence": "English voice review, stage.row 100.512, conventional Hebrew form retained"
+  },
+  "Manhattan": {
+    "hebrew": "מַנְהָטָן",
+    "evidence": "English voice review, stage.row 100.521, conventional Hebrew form retained"
+  },
+  "New York": {
+    "hebrew": "נְיוּ יוֹרְק",
+    "evidence": "English voice review, stage.row 100.507, conventional Hebrew form retained"
+  },
+  "Columbia": {
+    "hebrew": "קוֹלוּמְבְּיָה",
+    "evidence": "English voice review, stage.row 100.508, conventional Hebrew form retained"
+  },
+  "Chicago": {
+    "hebrew": "שִׁיקָגוֹ",
+    "evidence": "English voice review, stage.row 401.540, conventional Hebrew form retained"
+  },
+  "Carla": {
+    "hebrew": "קַרְלָה",
+    "evidence": "English voice review, stage.row 506.594"
+  },
+  "Arizona": {
+    "hebrew": "אַרִיזוֹנָה",
+    "evidence": "English voice review, stage.row 100.563"
+  },
+  "Hopi": {
+    "hebrew": "הוֹפִּי",
+    "evidence": "English voice review, stage.row 100.563"
+  },
+  "Mama Dorita": {
+    "hebrew": "מָאמָא דּוֹרִיטָה",
+    "evidence": "English voice review, stage.row 100.579 and 100.583"
+  },
+  "Sushi": {
+    "hebrew": "סוּשִׁי",
+    "evidence": "English voice review, stage.row 100.581"
+  },
+  "Mojave": {
+    "hebrew": "מוֹהָאבִי",
+    "evidence": "English voice review, stage.row 100.583"
+  },
+  "Las Vegas": {
+    "hebrew": "לָאס וֵגָאס",
+    "evidence": "English voice review, stage.row 100.588"
+  },
+  "Gustav": {
+    "hebrew": "גּוּסְטָב",
+    "evidence": "English voice review, stage.row 100.596 and 202.707, standard Hebrew form retained despite final devoicing"
+  },
+  "Feodor": {
+    "hebrew": "פִיאַדוֹר",
+    "evidence": "English voice review, stage.row 100.596, 202.706 and 802.511, three syllables in the English dub"
+  },
+  "Sandretti": {
+    "hebrew": "סַנְדְרֶטִי",
+    "evidence": "English voice review, stage.row 802.519"
+  },
+  "Cayman": {
+    "hebrew": "קֵיימָן",
+    "evidence": "English voice review, stage.row 100.602"
+  },
+  "Willy": {
+    "hebrew": "וִילִי",
+    "evidence": "English voice review, stage.row 406.529"
+  },
+  "Gina Timmins": {
+    "hebrew": "גִּ׳ינָה טִימִינְז",
+    "evidence": "English DATAACA0 static0-large.68"
+  },
+  "Enrique R. Atienzar": {
+    "hebrew": "אֶנְרִיקֶה ר׳ אַטְיֶנְזַר",
+    "evidence": "English DATAACA0 static0-large.69"
+  },
+  "Snoozitol": {
+    "hebrew": "סְנוּזִיטָל",
+    "evidence": "English DATAACA0 static0-large.72 and 98"
+  },
+  "The Pink Iguana": {
+    "hebrew": "הָאִיגוּאַנָה הַוְּרֻדָּה",
+    "evidence": "English DATAACA0 static0-large.75"
+  },
+  "Toni Crabb": {
+    "hebrew": "טוֹנִי קְרַאבּ",
+    "evidence": "English DATAACA0 static0-large.87"
+  },
+  "William M. Corgan": {
+    "hebrew": "וִילְיָאם מ׳ קוֹרְגַן",
+    "evidence": "English DATAACA0 static0-large.88"
+  },
+  "Presto": {
+    "hebrew": "פְּרֶסְטוֹ",
+    "evidence": "English DATAACA0 static0-large.93"
+  },
+  "Don Roberto": {
+    "hebrew": "דּוֹן רוֹבֶּרְטוֹ",
+    "evidence": "English voice review, stage.row 802.502"
+  },
+  "Carlo": {
+    "hebrew": "קַרְלוֹ",
+    "evidence": "English voice review, stage.row 802.519"
+  },
+  "Susan Olivaw": {
+    "hebrew": "סוּזָן אוֹלִיבָה",
+    "evidence": "English voice review, stage.row 405.597 and 410.591, final syllable sounds like vah"
+  },
+  "William P. Dustin": {
+    "hebrew": "וִילְיָאם פּ׳ דַּסְטִין",
+    "evidence": "English DATAACA0 static0-large.133"
+  },
+  "Ricky": {
+    "hebrew": "רִיקִי",
+    "evidence": "English voice review, stage.row 401.539"
+  },
+  "Munchkin Bob": {
+    "hebrew": "בּוֹב הַקָּטָן",
+    "evidence": "English voice review, stage.row 401.540 and 405.636–637, localized nickname"
+  },
+  "Maya": {
+    "hebrew": "מָאיָה",
+    "evidence": "English voice review, stage.row 401.521, Mayan art"
+  },
+  "Brian Basco": {
+    "hebrew": "בְּרַיֶאן בַּסְקוֹ",
+    "evidence": "English voice review, stage.row 405.599"
+  },
+  "Dr. Candel": {
+    "hebrew": "ד״ר קֶנְדֶל",
+    "evidence": "English voice review, stage.row 405.524"
+  },
+  "Dr. Sydow": {
+    "hebrew": "ד״ר סַיְדָאוּ",
+    "evidence": "English voice review, stage.row 405.532, pronounced SY-dow"
+  },
+  "Son of Uxitza": {
+    "hebrew": "בֶּן אוּקְסִיצָה",
+    "evidence": "English voice review, stage.row 405.600 and 405.607, pronounced ook-SEET-sa"
+  },
+  "Piedras Negras": {
+    "hebrew": "פְיֶדְרָס נֶגְרָס",
+    "evidence": "English voice review, stage.row 405.609"
+  },
+  "Honduras": {
+    "hebrew": "הוֹנְדּוּרָס",
+    "evidence": "English voice review, stage.row 405.609"
+  },
+  "Hare Krishna": {
+    "hebrew": "הָרֵא קְרִישְׁנָה",
+    "evidence": "English voice review, stage.row 405.525, conventional Hebrew name"
+  },
+  "Cro-Magnon": {
+    "hebrew": "קְרוֹ־מַנְיוֹן",
+    "evidence": "English voice review, stage.row 405.552, conventional Hebrew form"
+  },
+  "Tyrannosaurus Rex": {
+    "hebrew": "טִירָנוֹזָאוּרוּס רֶקְס",
+    "evidence": "English voice review, stage.row 406.539, Hebrew scientific name"
+  },
+  "Clive Kastropoulos": {
+    "hebrew": "קְלַיְב קַסְטְרוֹפּוּלוֹס",
+    "evidence": "English voice review, stage.row 410.581, conventional Greek surname spelling retained"
+  },
+  "Ron": {
+    "hebrew": "רוֹן",
+    "evidence": "English voice review, stage.row 410.532, conventional Hebrew form retained"
+  },
+  "Mr. Potter": {
+    "hebrew": "מַר פּוֹטֶר",
+    "evidence": "English voice review, stage.row 406.690 and 406.703"
+  },
+  "Frank Steiger": {
+    "hebrew": "פְרַנְק סְטַיְגֶר",
+    "evidence": "English voice review, stage.row 406.703 and 406.716–718, both voices start with s"
+  },
+  "Lab-o-matic": {
+    "hebrew": "לַבּוֹמָטִיק",
+    "evidence": "English voice review, stage.row 406.645"
+  },
+  "Son of You-Cheezy": {
+    "hebrew": "בֶּן אוּ־פִיצָה",
+    "evidence": "English voice review, stage.row 406.685, Hebrew pizza pun echoes the mask name"
+  },
+  "Shar-Pei": {
+    "hebrew": "שַׁאר־פֵּיי",
+    "evidence": "English voice review, stage.row 406.538"
+  },
+  "Triceratops": {
+    "hebrew": "טְרִיצֵרָטוֹפְּס",
+    "evidence": "English voice review, stage.row 406.543, Hebrew scientific name"
+  },
+  "Alberta": {
+    "hebrew": "אַלְבֶּרְטָה",
+    "evidence": "English voice review, stage.row 406.541 and 406.545"
+  },
+  "Colorado": {
+    "hebrew": "קוֹלוֹרָדוֹ",
+    "evidence": "English voice review, stage.row 406.545"
+  },
+  "Montana": {
+    "hebrew": "מוֹנְטָנָה",
+    "evidence": "English voice review, stage.row 406.541 and 406.545"
+  },
+  "South Dakota": {
+    "hebrew": "דָּקוֹטָה הַדְּרוֹמִית",
+    "evidence": "English voice review, stage.row 406.545"
+  },
+  "Saskatchewan": {
+    "hebrew": "סַסְקָצֶ׳וָאן",
+    "evidence": "English voice review, stage.row 406.541 and 406.545"
+  },
+  "Texas": {
+    "hebrew": "טֶקְסָס",
+    "evidence": "English voice review, stage.row 406.541"
+  },
+  "Wyoming": {
+    "hebrew": "וַיּוֹמִינְג",
+    "evidence": "English voice review, stage.row 406.541 and 406.545"
+  },
+  "Mariola": {
+    "hebrew": "מָרִיוֹלָה",
+    "evidence": "English voice review, stage.row 502.516 and 506.594"
+  },
+  "Lula": {
+    "hebrew": "לוּלָה",
+    "evidence": "English voice review, stage.row 506.553 and 516.573"
+  },
+  "MacGyver": {
+    "hebrew": "מֶקְגַיְוֶר",
+    "evidence": "English DATAACA0 static0-large.202"
+  },
+  "Fresh Bubbles": {
+    "hebrew": "פְרֶשׁ בָּאבֶּלְס",
+    "evidence": "English voice review, stage.row 503.535"
+  },
+  "Johnny": {
+    "hebrew": "גּ׳וֹנִי",
+    "evidence": "English voice review, stage.row 504.500"
+  },
+  "Picasso": {
+    "hebrew": "פִּיקָאסוֹ",
+    "evidence": "English voice review, stage.row 504.504"
+  },
+  "Hewitt": {
+    "hebrew": "הְיוּאִיט",
+    "evidence": "English voice review, stage.row 502.527 and 506.516"
+  },
+  "Lou Lamerre": {
+    "hebrew": "לוּ לָמֶר",
+    "evidence": "English voice review, stage.row 506.530"
+  },
+  "Bravo": {
+    "hebrew": "בְּרָאבוֹ",
+    "evidence": "English voice review, stage.row 506.517"
+  },
+  "Windward": {
+    "hebrew": "וִינְדְוֶרְד",
+    "evidence": "English voice review, stage.row 506.518"
+  },
+  "Charlie": {
+    "hebrew": "צָ׳רְלִי",
+    "evidence": "English voice review, stage.row 506.518"
+  },
+  "NBA": {
+    "hebrew": "אֶן־בִּי־אֵי",
+    "evidence": "English voice review, stage.row 506.583"
+  },
+  "entre nous": {
+    "hebrew": "אַנְטְר נוּ",
+    "evidence": "English voice review, stage.row 506.594, comic French retained"
+  },
+  "Michael Jordan": {
+    "hebrew": "מַיְקֶל ג׳וֹרְדָּן",
+    "evidence": "English voice review, stage.row 510.602"
+  },
+  "Schlürpenbräu": {
+    "hebrew": "שְׁלוּרְפֶּנְבְּרָאוּ",
+    "evidence": "English voice review, stage.row 510.530, approximate German vowel in Hebrew"
+  },
+  "Rocco Wallace": {
+    "hebrew": "רוֹקוֹ ווֹלֶס",
+    "evidence": "English voice review, stage.row 510.646"
+  },
+  "Jules": {
+    "hebrew": "ג׳וּלְז",
+    "evidence": "English voice review, stage.row 514.504–505 and 514.514"
+  },
+  "Norman Bates": {
+    "hebrew": "נוֹרְמַן בֵּיְטְס",
+    "evidence": "English voice review, stage.row 516.550"
+  },
+  "Hernandez and Fernandez": {
+    "hebrew": "הֶרְנַנְדֶס וּפֶרְנַנְדֶס",
+    "evidence": "English voice review, stage.row 516.572"
+  },
+  "The Divas": {
+    "hebrew": "הַדִּיווֹת",
+    "evidence": "English voice review, stage.row 516.573"
+  },
+  "Brandy Alexandra": {
+    "hebrew": "בְּרֶנְדִי אָלֶכְּסַנְדְּרָה",
+    "evidence": "English voice review, stage.row 516.605"
+  },
+  "Joshua": {
+    "hebrew": "ג׳וֹשׁוּעַ",
+    "evidence": "English DATAACA0 static0-large.295"
+  },
+  "Saturn": {
+    "hebrew": "סַטוּרְן",
+    "evidence": "English DATAACA0 static0-large.294"
+  },
+  "Oscar": {
+    "hebrew": "אוֹסְקָר",
+    "evidence": "English DATAACA0 static0-large.317"
+  },
+  "Rutger": {
+    "hebrew": "רַטְגֶר",
+    "evidence": "English DATAACA0 static0-large.318 and 436 plus stage624-large.503 and .567"
+  },
+  "Douglasville": {
+    "hebrew": "דָּאגְלַסְוִיל",
+    "evidence": "English DATAACA0 static0-large.329"
+  },
+  "Marseau": {
+    "hebrew": "מַרְסוֹ",
+    "evidence": "English DATAACA0 static0-large.287"
+  },
+  "Sí": {
+    "hebrew": "סִי",
+    "evidence": "English voice review, stage.row 610.503"
+  },
+  "por favor": {
+    "hebrew": "פּוֹר פָבוֹר",
+    "evidence": "English voice review, stage.row 610.505"
+  },
+  "muy bien": {
+    "hebrew": "מוּי בְּיֵן",
+    "evidence": "English voice review, stage.row 610.507"
+  },
+  "De nada": {
+    "hebrew": "דֶּה נָאדָה",
+    "evidence": "English voice review, stage.row 610.580"
+  },
+  "Vaya con Dios": {
+    "hebrew": "בַּיָּה קוֹן דְּיוֹס",
+    "evidence": "English voice review, stage.row 610.611"
+  },
+  "Nacozari": {
+    "hebrew": "נָקוֹזָארִי",
+    "evidence": "English voice review, stage.row 610.621 and 610.623"
+  },
+  "San Luciano": {
+    "hebrew": "סַן לוּסְיָאנוֹ",
+    "evidence": "English voice review, stage.row 610.667"
+  },
+  "Santa Brigida": {
+    "hebrew": "סַנְטָה בְּרִיגִידָה",
+    "evidence": "English voice review, stage.row 610.668 and 610.675, both speakers use hard g"
+  },
+  "muchacho": {
+    "hebrew": "מוּצָ׳אצ׳וֹ",
+    "evidence": "English voice review, stage.row 610.664"
+  },
+  "vámonos": {
+    "hebrew": "בָּמוֹנוֹס",
+    "evidence": "English voice review, stage.row 610.688"
+  },
+  "Clint Eastwood": {
+    "hebrew": "קְלִינְט אִיסְטְווּד",
+    "evidence": "English DATAACA4 stage.row 618.500 reviewed"
+  },
+  "J.T. Douglas": {
+    "hebrew": "גֵּ׳יי טִי דָּאגְלַס",
+    "evidence": "English DATAACA4 stage.row 619.528 reviewed"
+  },
+  "Kevin": {
+    "hebrew": "קֶוִין",
+    "evidence": "English DATAACA4 stage.row 622.560 reviewed"
+  },
+  "Sushi Douglas": {
+    "hebrew": "סוּשִׁי דָּאגְלַס",
+    "evidence": "English DATAACA4 stage.row 622.554 reviewed"
+  },
+  "John Ford": {
+    "hebrew": "גּ׳וֹן פוֹרְד",
+    "evidence": "English DATAACA6 stage.row 638.700 reviewed"
+  },
+  "Adios, amigo": {
+    "hebrew": "אַדְיוֹס, אָמִיגוֹ",
+    "evidence": "English DATAACA4 stage.row 622.557 reviewed"
+  },
+  "yawaskel": {
+    "hebrew": "יָאוַסְקֶל",
+    "evidence": "English voice review, stage.row 624.570 and 624.575"
+  },
+  "Kitchi Manitu": {
+    "hebrew": "קִיצִ׳י מָנִיטוּ",
+    "evidence": "English DATAACA6 stage.row 624.669 reviewed"
+  },
+  "Gary Cooper": {
+    "hebrew": "גֵּרִי קוּפֶּר",
+    "evidence": "English DATAACA4 stage.row 626.506 reviewed"
+  },
+  "Trantor": {
+    "hebrew": "טְרַנְטוֹר",
+    "evidence": "English DATAACA4 stage.row 629.637 reviewed"
+  },
+  "BB": {
+    "hebrew": "בִּי־בִּי",
+    "evidence": "English DATAACA4 stage.row 630.506 reviewed"
+  },
+  "Leonardo da Vinci": {
+    "hebrew": "לֵאוֹנַרְדּוֹ דָּה וִינְצִ׳י",
+    "evidence": "English DATAACA4 stage.row 630.735 reviewed"
+  },
+  "raison d’être": {
+    "hebrew": "רֵזוֹן דֶּטְר",
+    "evidence": "English DATAACA4 stage.row 630.736 reviewed"
+  },
+  "mon ami": {
+    "hebrew": "מוֹן אָמִי",
+    "evidence": "English DATAACA4 stage.row 630.737 reviewed"
+  },
+  "au contraire": {
+    "hebrew": "אוֹ קוֹנְטְרֵר",
+    "evidence": "English DATAACA4 stage.row 630.742 reviewed"
+  },
+  "au revoir": {
+    "hebrew": "אוֹ רְווּאָר",
+    "evidence": "English DATAACA4 stage.row 630.746 reviewed"
+  },
+  "adieu": {
+    "hebrew": "אַדְיֶה",
+    "evidence": "English DATAACA4 stage.row 630.747 reviewed"
+  },
+  "Dosiqua": {
+    "hebrew": "דֶּסִיקְוָה",
+    "evidence": "English DATAACA6 stage.row 630.811 reviewed"
+  },
+  "Florence": {
+    "hebrew": "פִירֶנְצֶה",
+    "evidence": "English DATAACA6 stage.row 630.839 reviewed, retained Hebrew name for the city"
+  },
+  "Painted Canyon Gulch": {
+    "hebrew": "עָרוּץ פֵּינְטֶד קַנְיוֹן",
+    "evidence": "English DATAACA6 stage.row 630.845 reviewed"
+  },
+  "Ciao": {
+    "hebrew": "צָ׳אוֹ",
+    "evidence": "English DATAACA6 stage.row 630.850 reviewed"
+  },
+  "Wupuchim": {
+    "hebrew": "ווּפּוּצִ׳ים",
+    "evidence": "English voice review, stage.row 635.542 and 642.513"
+  },
+  "Istrurak": {
+    "hebrew": "אִיסְטְרוּרַק",
+    "evidence": "English voice review, stage.row 635.564"
+  },
+  "James Theodore Douglas": {
+    "hebrew": "גֵּ׳ימְז תֵּאוֹדוֹר דָּאגְלַס",
+    "evidence": "English DATAACA4 stage.row 637.581 reviewed"
+  },
+  "Winchester": {
+    "hebrew": "וִינְצֶ׳סְטֶר",
+    "evidence": "English DATAACA4 stage.row 637.666 reviewed"
+  },
+  "John Tawangyawma": {
+    "hebrew": "גּ׳וֹן טַוַנְגְיָמָה",
+    "evidence": "English voice review, stage.row 638.589"
+  },
+  "Mary Tawangyawma": {
+    "hebrew": "מֶרִי טַוַנְגְיָמָה",
+    "evidence": "English voice review, stage.row 638.597"
+  },
+  "Juana Buenadicha": {
+    "hebrew": "חוּאַנָה בּוּאֶנָדִיצָ׳ה",
+    "evidence": "English voice review, stage.row 638.592"
+  },
+  "Santa Clara": {
+    "hebrew": "סַנְטָה קְלָרָה",
+    "evidence": "English voice review, stage.row 638.592"
+  },
+  "Green Gila River": {
+    "hebrew": "נְהַר הִילָה הַיָּרֹק",
+    "evidence": "English voice review, stage.row 638.592, Gila pronounced Hee-la"
+  },
+  "Janie Guitar": {
+    "hebrew": "גֵּ׳ינִי גִּיטָר",
+    "evidence": "English DATAACA6 stage.row 638.668 reviewed"
+  },
+  "The A Team": {
+    "hebrew": "צֶוֶת אֵיי",
+    "evidence": "English DATAACA6 stage.row 638.678 reviewed"
+  },
+  "Alba": {
+    "hebrew": "אַלְבָּה",
+    "evidence": "English DATAACA6 stage.row 638.681 reviewed"
+  },
+  "Aran": {
+    "hebrew": "אֶרֶן",
+    "evidence": "English DATAACA6 stage.row 638.681 reviewed"
+  },
+  "Boston": {
+    "hebrew": "בּוֹסְטוֹן",
+    "evidence": "English DATAACA6 stage.row 638.689 reviewed"
+  },
+  "Alfred Hitchcock": {
+    "hebrew": "אַלְפְרֵד הִיצְ׳קוֹק",
+    "evidence": "English DATAACA6 stage.row 638.694 reviewed"
+  },
+  "Steven Spielberg": {
+    "hebrew": "סְטִיבֶן סְפִּילְבֶּרְג",
+    "evidence": "English DATAACA6 stage.row 638.697 reviewed"
+  },
+  "Billy Wilder": {
+    "hebrew": "בִּילִי וַיְלְדֶר",
+    "evidence": "English DATAACA6 stage.row 638.703 reviewed"
+  },
+  "Woody Allen": {
+    "hebrew": "ווּדִי אַלֶן",
+    "evidence": "English DATAACA6 stage.row 638.706 reviewed"
+  },
+  "Marion Bridge, Utah": {
+    "hebrew": "מֶרִיוֹן בְּרִידְג׳, יוּטָה",
+    "evidence": "English DATAACA6 stage.row 638.788 reviewed"
+  },
+  "Okiwak": {
+    "hebrew": "אוֹקִיווֹק",
+    "evidence": "English DATAACA5 cue 5514 at stage704-large.585, heard as OH-kee-wok"
+  }
+}

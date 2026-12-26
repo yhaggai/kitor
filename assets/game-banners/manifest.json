@@ -991,6 +991,45 @@
       ],
       "method": "OpenAI imagegen",
       "prompt": "Edit this exact 3.1:1 wide Steam hero, retain wide 3:1 aspect ratio. Add the title in the dark area left of fox, vertically centered, inset 14% from left, two lines. Exact Hebrew title “העץ הראשון” first line העץ second line הראשון. Thin clean white sans serif typography. No other letters. Preserve fox, pose, glowing tree, rock, trees, colors, lighting, original composition exactly, full bleed."
+    },
+    {
+      "game_id": "runaway",
+      "title": "Runaway: A Road Adventure",
+      "canonical_artwork_id": "runaway",
+      "hebrew_title": "Runaway — הרפתקה בדרכים",
+      "english": {
+        "width": 1920,
+        "height": 620,
+        "sha256": "ca3fa319619dff430dbd7e662397766ac0b0365bfc939bf31759c9f3f4665ee0",
+        "bytes": 263471,
+        "object_key": "banners/runaway/en/ca3fa319619d.jpg",
+        "local_file": "publish/banners/runaway/en/ca3fa319619d.jpg",
+        "url": "https://assets.kitor.click/banners/runaway/en/ca3fa319619d.jpg"
+      },
+      "width": 2207,
+      "height": 712,
+      "sha256": "88b8a623339bc1df06bd6aa1a7a097190cec2db89a8a5c2f4d9639dfb979d0fa",
+      "bytes": 2040451,
+      "object_key": "banners/runaway/he/88b8a623339b.png",
+      "local_file": "publish/banners/runaway/he/88b8a623339b.png",
+      "url": "https://assets.kitor.click/banners/runaway/he/88b8a623339b.png",
+      "sources": [
+        {
+          "source": "Steam",
+          "source_page": "https://store.steampowered.com/app/7210/",
+          "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/7210/library_hero.jpg",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "source": "Steam",
+          "source_page": "https://store.steampowered.com/app/7210/",
+          "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/7210/logo.png",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "method": "OpenAI imagegen",
+      "prompt": "Ultrawide 3.1:1, retain the Steam waterfront at dusk. Center the logo in the middle 40%. Two lines, \"Runaway\" in silver lettering with pink glow and \"הרפתקה בדרכים\" in white Hebrew with dark outline. No printed dash or extra text."
     }
-  ]
+  ],
+  "updated_on": "2026-12-23"
 }

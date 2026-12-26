@@ -14,6 +14,7 @@
       "!!**/target",
       "!!kitor/patches/registry.schema.json",
       "!!packages/ui/public/mockServiceWorker.js",
+      "!!kitor/tools/patch-build-inputs.json",
       "!!**/*.lock",
       "!!patches-workspace/**/payload",
       "!!patches-workspace/**/recipes",

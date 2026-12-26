@@ -1,0 +1,75 @@
+{
+  "bucket": "kitor-assets",
+  "environment": "production",
+  "checked": "2026-12-23T08:37:07.879Z",
+  "report": [
+    {
+      "url": "https://assets.kitor.click/covers/manifest.json",
+      "sha256": "f3afe0b2b7b3624e05ec2d288167ecb1f9a9a11cc27ee2a83a045b49ac70b8d9"
+    },
+    {
+      "url": "https://assets.kitor.click/banners/manifest.json",
+      "sha256": "6290bbdcc1c3a0b3098f9f75d063e283369dd01762a8c48877db2ff6e38d6f91"
+    },
+    {
+      "key": "covers/runaway/en/505b03a7b7d8.jpg",
+      "url": "https://assets.kitor.click/covers/runaway/en/505b03a7b7d8.jpg",
+      "bytes": 48392,
+      "sha256": "505b03a7b7d81b501625d763f6e3db2b6e53e6a7db79eddb70d438fc54cc0509",
+      "checks": [
+        {
+          "url": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/runaway/en/505b03a7b7d8.jpg",
+          "width": 240,
+          "height": 360
+        },
+        {
+          "url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/runaway/en/505b03a7b7d8.jpg",
+          "width": 300,
+          "height": 450
+        },
+        {
+          "url": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/runaway/en/505b03a7b7d8.jpg",
+          "width": 300,
+          "height": 450
+        }
+      ]
+    },
+    {
+      "key": "covers/runaway/he/2120da470d12.png",
+      "url": "https://assets.kitor.click/covers/runaway/he/2120da470d12.png",
+      "bytes": 1698081,
+      "sha256": "2120da470d12a6d180799d14f6a7867b6a291c2ee36f581ec86f8ec375f86638",
+      "checks": [
+        {
+          "url": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/runaway/he/2120da470d12.png",
+          "width": 240,
+          "height": 360
+        },
+        {
+          "url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/runaway/he/2120da470d12.png",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "url": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/runaway/he/2120da470d12.png",
+          "width": 960,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "key": "banners/runaway/en/ca3fa319619d.jpg",
+      "url": "https://assets.kitor.click/banners/runaway/en/ca3fa319619d.jpg",
+      "bytes": 263471,
+      "sha256": "ca3fa319619dff430dbd7e662397766ac0b0365bfc939bf31759c9f3f4665ee0",
+      "checks": []
+    },
+    {
+      "key": "banners/runaway/he/88b8a623339b.png",
+      "url": "https://assets.kitor.click/banners/runaway/he/88b8a623339b.png",
+      "bytes": 2040451,
+      "sha256": "88b8a623339bc1df06bd6aa1a7a097190cec2db89a8a5c2f4d9639dfb979d0fa",
+      "checks": []
+    }
+  ]
+}

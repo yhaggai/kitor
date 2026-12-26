@@ -826,6 +826,9 @@ mod manual_import;
 #[cfg(test)]
 mod capability_tests;
 
+#[cfg(test)]
+mod runaway_tests;
+
 // Completed downloads must survive an unsupported edition or patch catalog mismatch.
 fn retain_download(staging: &mut Option<(tempfile::TempDir, PathBuf)>, error: String) -> String {
     if let Some((directory, source)) = staging.take() {

@@ -1,0 +1,24 @@
+{
+  "status": "packaged_unverified",
+  "release_ready": false,
+  "game_id": "runaway",
+  "source": "https://store.steampowered.com/app/7210/",
+  "translation": "Kitor Hebrew resource-only localization generated from dialogue.csv. The candidate contains unpointed dialogue and inventory text; menu labels and static chapter artwork remain English.",
+  "supported_builds": [
+    {
+      "store": "steam",
+      "platform": "windows",
+      "depot_id": "7213",
+      "manifest_id": "4586120946186974236",
+      "evidence": "patches-workspace/runaway/he/resource-probe/windows-test/WINDOWS-RESULTS.md"
+    }
+  ],
+  "runtime": "Original Windows Runaway.exe or official ScummVM with the Hollywood engine; the resource-only package uses identical Steam data on Windows and macOS.",
+  "decoder": "Identical Windows xdelta3 decoder currently used by Kitor's Pajama Sam package. macOS uses xdelta3.",
+  "glyphs": "27 visual-order unpointed Hebrew glyphs from the existing Arial Bold resource probe. Redistribution review pending.",
+  "checks": "Rebuilt all 5,592 records with zero skips on Windows, producing byte-identical resource hashes. Both deltas and installed resource fingerprints verified. 481 records include line breaks. Native Windows lifecycle and patched detection regressions passed. Official Windows 32-bit ScummVM recognizes and initializes the patched game. The original Windows executable fails on unmodified and patched resources. In-game visual checks and macOS lifecycle validation remain pending.",
+  "version": "0.1.0-resource-beta.1",
+  "filename": "runaway-he-0.1.0-resource-beta.1.zip",
+  "checksum": "ad8f8f73fcea68a2211a995d25b0566247a109644f6ee1e5d55e91d665f49542",
+  "file_size": 806124
+}
