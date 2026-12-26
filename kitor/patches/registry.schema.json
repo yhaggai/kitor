@@ -148,9 +148,6 @@
                       "src"
                     ],
                     "additionalProperties": false
-                  },
-                  "showEnglishCoverUntilPatched": {
-                    "type": "boolean"
                   }
                 },
                 "required": [

@@ -1,6 +1,5 @@
 {
   "little-misfortune": {
-    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/little-misfortune/en/90e78404b594.jpg"
     },
@@ -323,7 +322,6 @@
     }
   },
   "shivah": {
-    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-shivah/en/136f2c23180e.jpg"
     },
@@ -332,7 +330,6 @@
     }
   },
   "gemini-rue": {
-    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/gemini-rue/en/92c7d3eaec51.jpg"
     },
@@ -341,7 +338,6 @@
     }
   },
   "truberbrook": {
-    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/truberbrook/en/64475af8a2f5.jpg"
     },
@@ -358,7 +354,6 @@
     }
   },
   "unavowed": {
-    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/unavowed/en/2d13aeca30cc.jpg"
     },
@@ -367,7 +362,6 @@
     }
   },
   "broken-sword-reforged": {
-    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/en/7ccf2deeacee.jpg",
       "fallbackSrc": "https://assets.kitor.click/covers/broken-sword-reforged/en/7ccf2deeacee.jpg"
@@ -378,7 +372,6 @@
     }
   },
   "oxenfree": {
-    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/oxenfree/en/c89d03d2cba1.jpg"
     },
@@ -391,7 +384,6 @@
     "he": { "src": "/covers/open-roads/he.webp" }
   },
   "the-first-tree": {
-    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/en/747a0cf04f00.jpg"
     },
@@ -400,7 +392,6 @@
     }
   },
   "runaway": {
-    "showEnglishCoverUntilPatched": true,
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/runaway/en/505b03a7b7d8.jpg"
     },
