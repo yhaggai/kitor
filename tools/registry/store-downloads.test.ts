@@ -55,3 +55,22 @@ test("rejects invalid remote store recipes", () => {
     })
   ).toThrow();
 });
+
+test("A Short Hike uses the matching Steam depot and launch layout on each platform", () => {
+  const catalog = validateRegistry({ ...registry, steam_products: products });
+  const game = catalog.games.find((entry) => entry.scummvm_id === "a-short-hike");
+  const recipes = catalog.steam_products?.filter((entry) => entry.app_id === game?.steam_app_id);
+  expect(recipes).toHaveLength(2);
+  const windows = recipes?.find((entry) => entry.platform === "windows");
+  expect(windows?.depot_id).toBe(1055541);
+  expect(recipes?.find((entry) => !entry.platform)?.depot_id).toBe(1055542);
+  expect(game?.platforms).toMatchObject({ windows: true, osx: true });
+  const command = game?.behavior?.launch?.original?.commands?.windows;
+  expect(command?.program).toBe("AShortHike.exe");
+  expect(windows?.required_files).toContain(command?.program);
+  expect(game?.behavior?.detection?.layouts).toContainEqual(
+    expect.objectContaining({
+      required_files: [command?.program, ...(command?.required_files ?? [])],
+    })
+  );
+});

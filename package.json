@@ -23,7 +23,7 @@
     "ui:check": "bun run --cwd packages/ui typecheck",
     "registry:validate": "bun tools/registry/validate.ts",
     "registry:schema": "bun tools/registry/validate.ts --write-schema",
-    "registry:test": "bun test tools/registry/schema.test.ts tools/registry/consumers.test.ts tools/registry/launch.test.ts tools/registry/detection.test.ts",
+    "registry:test": "bun test tools/registry/schema.test.ts tools/registry/consumers.test.ts tools/registry/launch.test.ts tools/registry/detection.test.ts tools/registry/store-downloads.test.ts",
     "registry:typecheck": "tsc --noEmit --strict --skipLibCheck --moduleResolution bundler --module esnext --target es2022 --jsx react-jsx packages/registry/src/types.test.ts"
   },
   "devDependencies": {

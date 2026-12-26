@@ -8,10 +8,11 @@
       "steam_app_id": 1055540,
       "discover_without_patch": true,
       "platforms": {
+        "windows": true,
         "osx": true
       },
       "detection_patterns": {
-        "unique_files": ["AShortHike.app/Contents/MacOS/A Short Hike"],
+        "unique_files": ["AShortHike.exe", "AShortHike.app/Contents/MacOS/A Short Hike"],
         "file_patterns": []
       },
       "behavior": {
@@ -39,6 +40,23 @@
               "root": ".",
               "data": ".",
               "required_files": [
+                "AShortHike.exe",
+                "AShortHike_Data/app.info",
+                "AShortHike_Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "AShortHike_Data/app.info",
+                  "equals": "adamgryu\nA Short Hike",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
                 "Contents/MacOS/A Short Hike",
                 "Contents/Resources/Data/app.info",
                 "Contents/Resources/Data/Managed/Assembly-CSharp.dll"
@@ -57,6 +75,17 @@
         "launch": {
           "original": {
             "commands": {
+              "windows": {
+                "program": "AShortHike.exe",
+                "required_files": [
+                  "AShortHike_Data/app.info",
+                  "AShortHike_Data/Managed/Assembly-CSharp.dll"
+                ],
+                "env": {
+                  "SteamAppId": "1055540",
+                  "SteamGameId": "1055540"
+                }
+              },
               "osx": {
                 "program": "Contents/MacOS/A Short Hike",
                 "required_files": [
@@ -72,6 +101,17 @@
           },
           "patched": {
             "commands": {
+              "windows": {
+                "program": "AShortHike.exe",
+                "required_files": [
+                  "AShortHike_Data/app.info",
+                  "AShortHike_Data/Managed/Assembly-CSharp.dll"
+                ],
+                "env": {
+                  "SteamAppId": "1055540",
+                  "SteamGameId": "1055540"
+                }
+              },
               "osx": {
                 "program": "Contents/MacOS/A Short Hike",
                 "required_files": [
