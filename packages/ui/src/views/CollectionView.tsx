@@ -1,12 +1,15 @@
 import * as Dropdown from "@radix-ui/react-dropdown-menu";
 import { Check, ListFilter, Search, SlidersHorizontal, X } from "lucide-react";
-import { type ReactNode, useEffect, useState } from "react";
-import { categoryLabel, orderedCategories } from "../categories";
+import { type ReactNode, useState } from "react";
+import { categoryEmoji, categoryLabel, orderedCategories } from "../categories";
 import { Button } from "../components/Button";
 import { type GameSortOrder, sortGamesByRelease } from "../components/GameSort";
 import { GameTile } from "../components/GameTile";
+import { TagFilterDropdown } from "../components/TagFilterDropdown";
+import filterStyles from "../components/TagFilterDropdown.module.css";
 import { useTranslation } from "../i18n";
 import type { Collection, GameSummary, Studio } from "../types";
+import { useCollectionFilters } from "../useCollectionFilters";
 import { CategoryRow } from "./CategoryRow";
 
 const HOME_VIEW_STORAGE_KEY = "kitor-home-view";
@@ -64,14 +67,25 @@ export function CollectionView({
 }) {
   const { t, language } = useTranslation();
   const direction = language === "he" ? "rtl" : "ltr";
-  const [query, setQuery] = useState("");
-  const [filter, setFilter] = useState("all");
+  const {
+    query,
+    setQuery,
+    filter,
+    setFilter,
+    filters,
+    activeFilter,
+    tags,
+    availableTags,
+    toggleTag,
+    clearTags,
+    clearFilters,
+    matches,
+    isBrowsingHome,
+  } = useCollectionFilters(games, collection, navigationResetKey);
   const [homeSort, setHomeSort] = useState<GameSortOrder>("default");
   const [categorySorts, setCategorySorts] = useState<Record<string, GameSortOrder>>({});
   const isHome = collection === "discovery";
   const [homeView, setHomeView] = useState(readHomeView);
-  const searchTerm = query.trim().toLowerCase();
-  const isBrowsingHome = isHome && !searchTerm;
   const showCategories = isBrowsingHome && homeView === "categories";
   const showStudios = isBrowsingHome && homeView === "studios";
   const showYears = isBrowsingHome && homeView === "years";
@@ -85,26 +99,6 @@ export function CollectionView({
     }
   }
 
-  // biome-ignore lint/correctness/useExhaustiveDependencies: Navigation explicitly resets the search.
-  useEffect(() => {
-    setQuery("");
-  }, [navigationResetKey]);
-  const filters = [
-    { id: "all", label: t("All games") },
-    { id: "ready", label: t("Translation installed") },
-    { id: "available", label: t("Translation available") },
-  ];
-  const activeFilter = filters.find(({ id }) => id !== "all" && id === filter);
-  const inStatus = (game: GameSummary, status: string) =>
-    status === "all" || game.status === status;
-  const haystack = (game: GameSummary) =>
-    `${game.title} ${game.author ?? ""} ${game.language ?? ""} ${game.searchTerms ?? ""} ${(game.originalDevelopers ?? []).map((studio) => studio.name).join(" ")} ${(game.tags ?? []).map((tag) => `${tag} ${t(categoryLabel(tag))}`).join(" ")}`.toLowerCase();
-  const matches = games.filter(
-    (game) =>
-      (!isBrowsingHome || game.supportsCurrentPlatform !== false) &&
-      inStatus(game, filter) &&
-      haystack(game).includes(searchTerm)
-  );
   const categories = showCategories ? orderedCategories(matches) : [];
   const studios = new Map<string, { studio: Studio; games: GameSummary[] }>();
   if (showStudios) {
@@ -202,9 +196,9 @@ export function CollectionView({
                     <Dropdown.Label className="kt-collection-menu-label">
                       {t("Translation status")}
                     </Dropdown.Label>
-                    {filters.map(({ id, label }) => (
+                    {filters.map(({ id, label, count }) => (
                       <MenuOption key={id} value={id}>
-                        {label} ({games.filter((game) => inStatus(game, id)).length})
+                        {label} ({count})
                       </MenuOption>
                     ))}
                   </Dropdown.RadioGroup>
@@ -270,12 +264,25 @@ export function CollectionView({
               value={filter}
               onChange={(event) => setFilter(event.target.value)}
             >
-              {filters.map(({ id, label }) => (
+              {filters.map(({ id, label, count }) => (
                 <option key={id} value={id}>
-                  {label} ({games.filter((game) => inStatus(game, id)).length})
+                  {label} ({count})
                 </option>
               ))}
             </select>
+          )}
+        </div>
+        <div className={filterStyles.filterBar}>
+          <TagFilterDropdown
+            availableTags={availableTags}
+            tags={tags}
+            onToggle={toggleTag}
+            onClear={clearTags}
+          />
+          {(query || activeFilter || tags.length > 0) && (
+            <button type="button" onClick={clearFilters}>
+              {t("Clear filters")}
+            </button>
           )}
         </div>
         {isHome && activeFilter && (
@@ -312,7 +319,7 @@ export function CollectionView({
                 <CategoryRow
                   key={id}
                   category={id}
-                  title={t(categoryLabel(id))}
+                  title={`${categoryEmoji[id]} ${t(categoryLabel(id))}`}
                   games={matches.filter((game) => game.tags?.includes(id))}
                   onOpen={onOpen}
                   {...categorySortProps(id)}
@@ -383,17 +390,6 @@ export function CollectionView({
               ? t("Try a different title or filter.")
               : t("Add a game to start your next adventure.")}
           </p>
-          {games.length > 0 && (
-            <Button
-              variant="secondary"
-              onClick={() => {
-                setQuery("");
-                setFilter("all");
-              }}
-            >
-              {t("Clear filters")}{" "}
-            </Button>
-          )}
         </div>
       )}
     </section>
