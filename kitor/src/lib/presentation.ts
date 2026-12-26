@@ -6,7 +6,6 @@ import galleries from "@/data/game-galleries.json";
 import { gameCredits } from "@/lib/gameCredits";
 import { gameDescription, gameReleaseDate } from "@/lib/gameDescriptions";
 import { patchOptionLabel } from "@/lib/patchOptions";
-import { registryArtwork } from "@/lib/registryArtwork";
 import { getCatalogCovers, getCoverSrc } from "@/lib/utils";
 import type { Game, PatchWithStatus } from "@/store/store";
 
@@ -35,8 +34,8 @@ function artwork(
 ): Pick<GameSummary, "cover" | "covers" | "coverLanguage" | "banner" | "screenshots"> {
   const covers = getCatalogCovers(id);
   return {
-    screenshots: registryArtwork(id)?.screenshots ?? screenshotsByGame[id],
-    banner: registryArtwork(id)?.banner ?? (banners as Record<string, GameSummary["banner"]>)[id],
+    screenshots: screenshotsByGame[id],
+    banner: (banners as Record<string, GameSummary["banner"]>)[id],
     cover: getCoverSrc(cover) ?? undefined,
     covers,
     coverLanguage: covers?.showEnglishCoverUntilPatched && !patched ? "en" : "he",

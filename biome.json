@@ -12,7 +12,6 @@
       "!!**/node_modules",
       "!!**/dist",
       "!!**/target",
-      "!!kitor/patches/registry.schema.json",
       "!!kitor/tools/patch-build-inputs.json",
       "!!packages/ui/public/mockServiceWorker.js",
       "!!**/*.lock",

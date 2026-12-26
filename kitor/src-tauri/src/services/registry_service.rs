@@ -14,8 +14,6 @@ pub(crate) mod steam_recipes;
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Registry {
     pub games: Vec<GameDefinition>,
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub artwork: Option<BTreeMap<String, serde_json::Value>>,
     pub metadata: RegistryMetadata,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub(crate) steam_products: Option<Vec<steam_recipes::SteamProduct>>,
@@ -324,7 +322,6 @@ pub fn load_registry() -> Result<Registry, String> {
     prepare_behaviors(&mut registry, &bundled)?;
     if let Some(online) = signed_registry::cached(&bundled) {
         if cfg!(debug_assertions) && Path::new("../patches/registry.json").is_file() {
-            registry.artwork = online.artwork.clone();
             let local_ids: std::collections::HashSet<_> =
                 registry.games.iter().map(|game| game.scummvm_id.clone()).collect();
             registry.games.extend(online.games.into_iter().filter(|game| {
