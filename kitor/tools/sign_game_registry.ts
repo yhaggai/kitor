@@ -1,6 +1,6 @@
 import { createPrivateKey, createPublicKey, sign } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
-import { validateRegistry } from "../../packages/registry/src/schema";
+import { ArtworkSchema, validateRegistry } from "../../packages/registry/src/schema";
 
 const [, , revisionText, output, registryPath = "kitor/patches/registry.json"] = process.argv;
 const revision = Number(revisionText);
@@ -14,7 +14,7 @@ if (!keyPath) throw new Error("Set KITOR_REGISTRY_PRIVATE_KEY_FILE to an Ed25519
 const key = createPrivateKey(readFileSync(keyPath));
 if (key.asymmetricKeyType !== "ed25519") throw new Error("Expected an Ed25519 private key");
 const registry = validateRegistry(JSON.parse(readFileSync(registryPath, "utf8")));
-registry.games = registry.games.flatMap((game) => {
+const published = registry.games.flatMap((game) => {
   const patches = game.patches.filter((patch) => patch.publish !== false);
   return game.patches.length && !patches.length && !game.discover_without_patch
     ? []
@@ -24,7 +24,21 @@ registry.games = registry.games.flatMap((game) => {
 const steam_products = JSON.parse(
   readFileSync(new URL("../src-tauri/data/steam_products.json", import.meta.url), "utf8")
 );
-const signedRegistry = validateRegistry({ ...registry, steam_products });
+const readArtwork = (name: string) =>
+  JSON.parse(readFileSync(new URL(`../src/data/${name}.json`, import.meta.url), "utf8"));
+const covers = readArtwork("game-box-covers");
+const banners = readArtwork("game-banners");
+const galleries = { ...readArtwork("game-galleries"), ...readArtwork("game-captures") };
+const games = published.map((game) => {
+  const id = game.scummvm_id;
+  const artwork = {
+    covers: ArtworkSchema.shape.covers.safeParse(covers[id]).data,
+    banner: ArtworkSchema.shape.banner.safeParse(banners[id]).data,
+    screenshots: ArtworkSchema.shape.screenshots.safeParse(galleries[id]).data,
+  };
+  return Object.values(artwork).some(Boolean) ? { ...game, artwork } : game;
+});
+const signedRegistry = validateRegistry({ ...registry, steam_products, games });
 const payload = JSON.stringify({ schema_version: 1, revision, registry: signedRegistry });
 const envelope = JSON.stringify({
   payload,
