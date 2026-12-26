@@ -181,6 +181,41 @@ export const PatchSchema = z.strictObject({
   filename: nullableText,
   post_install_script: z.partialRecord(PlatformSchema, nullableText).nullish(),
 });
+const artworkUrl = z.url().refine((value) => value.startsWith("https://assets.kitor.click/"));
+const coverSide = z.strictObject({
+  src: artworkUrl.or(z.literal("")),
+  fallbackSrc: artworkUrl.optional(),
+  title: z.string().optional(),
+});
+export const ArtworkSchema = z.strictObject({
+  covers: z
+    .strictObject({
+      en: coverSide,
+      he: coverSide,
+      showEnglishCoverUntilPatched: z.boolean().optional(),
+    })
+    .optional(),
+  banner: z
+    .strictObject({
+      en: artworkUrl.optional(),
+      he: artworkUrl.optional(),
+      logo: artworkUrl.optional(),
+      controlsRight: z.boolean().optional(),
+      aspectRatio: z.number().positive().optional(),
+    })
+    .optional(),
+  screenshots: z
+    .array(
+      z.strictObject({
+        src: artworkUrl,
+        alt: z.string().optional(),
+        altHe: z.string().optional(),
+        sourceUrl: z.string().url().optional(),
+      })
+    )
+    .optional(),
+});
+export type RegistryArtwork = z.infer<typeof ArtworkSchema>;
 export const GameSchema = z.strictObject({
   scummvm_id: text,
   added_on: date.nullish(),
@@ -190,6 +225,7 @@ export const GameSchema = z.strictObject({
   tags: z.array(TagSchema).optional(),
   translation_beta: z.boolean().nullish(),
   cover_url: z.url().nullish(),
+  artwork: ArtworkSchema.optional(),
   platforms: z.partialRecord(PlatformSchema, z.boolean()).nullish(),
   gog: z
     .strictObject({
