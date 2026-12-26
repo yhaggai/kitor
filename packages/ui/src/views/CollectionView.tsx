@@ -48,6 +48,7 @@ export function CollectionView({
   collection,
   navigationResetKey,
   games,
+  recentGames = [],
   loading = false,
   error,
   onRetry,
@@ -58,6 +59,7 @@ export function CollectionView({
   collection: Collection;
   navigationResetKey?: number;
   games: GameSummary[];
+  recentGames?: GameSummary[];
   loading?: boolean;
   error?: string;
   onRetry?: () => void;
@@ -315,6 +317,14 @@ export function CollectionView({
           </output>
           {showCategories || showStudios || showYears ? (
             <div className="kt-category-rows" key={navigationResetKey}>
+              {showCategories && recentGames.length > 0 && (
+                <CategoryRow
+                  title={t("Recently Played")}
+                  games={recentGames}
+                  onOpen={onOpen}
+                  {...categorySortProps("recently-played")}
+                />
+              )}
               {categories.map((id) => (
                 <CategoryRow
                   key={id}

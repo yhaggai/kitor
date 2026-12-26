@@ -5563,12 +5563,11 @@
     },
     {
       "scummvm_id": "curse-of-monkey-island",
-      "title": "The Curse of Monkey Island",
-      "title_he": "הקללה של אי הקופים",
+      "title": "The Curse of Monkey Island Remastered",
+      "title_he": "הקללה של אי הקופים – הגרסה המחודשת",
       "added_on": "2026-12-26",
       "steam_app_id": 730820,
       "cover_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/730820/library_600x900.jpg",
-      "translation_beta": true,
       "platforms": {
         "windows": true,
         "osx": true

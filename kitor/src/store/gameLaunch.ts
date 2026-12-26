@@ -1,6 +1,7 @@
 import type { PatchLanguage } from "@kitor/registry";
 import { Channel, invoke } from "@tauri-apps/api/core";
 import { create } from "zustand";
+import { useAppStore } from "./store";
 
 const useGameLaunch = create<{ active: ReadonlySet<number> }>(() => ({
   active: new Set(),
@@ -30,7 +31,16 @@ export async function launchGame(
   const onExit = new Channel<null>();
   onExit.onmessage = clear;
   try {
-    await invoke("launch_game", { gameId, onExit, translationLanguage });
+    const played = await invoke<string | null>("launch_game", {
+      gameId,
+      onExit,
+      translationLanguage,
+    });
+    if (played) {
+      useAppStore.setState(({ games }) => ({
+        games: games.map((game) => (game.id === gameId ? { ...game, last_played: played } : game)),
+      }));
+    }
     return true;
   } catch (error) {
     clear();
