@@ -1,12 +1,13 @@
 import * as Dropdown from "@radix-ui/react-dropdown-menu";
 import { Check, ListFilter, Search, SlidersHorizontal, X } from "lucide-react";
-import { type ReactNode, useEffect, useState } from "react";
-import { categoryEmoji, categoryLabel, type GameCategory, orderedCategories } from "../categories";
+import { type ReactNode, useState } from "react";
+import { categoryEmoji, categoryLabel, orderedCategories } from "../categories";
 import { Button } from "../components/Button";
 import { type GameSortOrder, sortGamesByRelease } from "../components/GameSort";
 import { GameTile } from "../components/GameTile";
 import { useTranslation } from "../i18n";
 import type { Collection, GameSummary, Studio } from "../types";
+import { useCollectionFilters } from "../useCollectionFilters";
 import { CategoryRow } from "./CategoryRow";
 
 const HOME_VIEW_STORAGE_KEY = "kitor-home-view";
@@ -64,24 +65,26 @@ export function CollectionView({
 }) {
   const { t, language } = useTranslation();
   const direction = language === "he" ? "rtl" : "ltr";
-  const [query, setQuery] = useState("");
-  const [filter, setFilter] = useState("all");
-  const [tags, setTags] = useState<GameCategory[]>([]);
-  const availableTags = orderedCategories(games);
-  const tagNames = tags.map((tag) => t(categoryLabel(tag))).join(", ");
-
-  function clearFilters() {
-    setQuery("");
-    setFilter("all");
-    setTags([]);
-  }
-
+  const {
+    query,
+    setQuery,
+    filter,
+    setFilter,
+    filters,
+    activeFilter,
+    tags,
+    availableTags,
+    tagNames,
+    toggleTag,
+    clearTags,
+    clearFilters,
+    matches,
+    isBrowsingHome,
+  } = useCollectionFilters(games, collection, navigationResetKey);
   const [homeSort, setHomeSort] = useState<GameSortOrder>("default");
   const [categorySorts, setCategorySorts] = useState<Record<string, GameSortOrder>>({});
   const isHome = collection === "discovery";
   const [homeView, setHomeView] = useState(readHomeView);
-  const searchTerm = query.trim().toLowerCase();
-  const isBrowsingHome = isHome && !searchTerm && !tags.length;
   const showCategories = isBrowsingHome && homeView === "categories";
   const showStudios = isBrowsingHome && homeView === "studios";
   const showYears = isBrowsingHome && homeView === "years";
@@ -95,26 +98,6 @@ export function CollectionView({
     }
   }
 
-  // biome-ignore lint/correctness/useExhaustiveDependencies: Navigation explicitly resets the search.
-  useEffect(() => {
-    setQuery("");
-  }, [navigationResetKey]);
-  const filters = [
-    { id: "all", label: t("All games") },
-    { id: "ready", label: t("Translation installed") },
-    { id: "available", label: t("Translation available") },
-  ];
-  const activeFilter = filters.find(({ id }) => id !== "all" && id === filter);
-  const inStatus = (game: GameSummary, status: string) =>
-    status === "all" || game.status === status;
-  const haystack = (game: GameSummary) =>
-    `${game.title} ${game.author ?? ""} ${game.language ?? ""} ${game.searchTerms ?? ""} ${(game.originalDevelopers ?? []).map((studio) => studio.name).join(" ")} ${(game.tags ?? []).map((tag) => `${tag} ${t(categoryLabel(tag))}`).join(" ")}`.toLowerCase();
-  const matches = games.filter(
-    (game) =>
-      inStatus(game, filter) &&
-      (!tags.length || tags.some((tag) => game.tags?.includes(tag))) &&
-      haystack(game).includes(searchTerm)
-  );
   const categories = showCategories ? orderedCategories(matches) : [];
   const studios = new Map<string, { studio: Studio; games: GameSummary[] }>();
   if (showStudios) {
@@ -212,9 +195,9 @@ export function CollectionView({
                     <Dropdown.Label className="kt-collection-menu-label">
                       {t("Translation status")}
                     </Dropdown.Label>
-                    {filters.map(({ id, label }) => (
+                    {filters.map(({ id, label, count }) => (
                       <MenuOption key={id} value={id}>
-                        {label} ({games.filter((game) => inStatus(game, id)).length})
+                        {label} ({count})
                       </MenuOption>
                     ))}
                   </Dropdown.RadioGroup>
@@ -280,9 +263,9 @@ export function CollectionView({
               value={filter}
               onChange={(event) => setFilter(event.target.value)}
             >
-              {filters.map(({ id, label }) => (
+              {filters.map(({ id, label, count }) => (
                 <option key={id} value={id}>
-                  {label} ({games.filter((game) => inStatus(game, id)).length})
+                  {label} ({count})
                 </option>
               ))}
             </select>
@@ -317,11 +300,7 @@ export function CollectionView({
                       className="kt-collection-option"
                       checked={tags.includes(tag)}
                       onSelect={(event) => event.preventDefault()}
-                      onCheckedChange={(checked) =>
-                        setTags((current) =>
-                          checked ? [...current, tag] : current.filter((item) => item !== tag)
-                        )
-                      }
+                      onCheckedChange={() => toggleTag(tag)}
                     >
                       <span className="kt-tag-checkbox">
                         <Dropdown.ItemIndicator>
@@ -339,7 +318,7 @@ export function CollectionView({
                 <button
                   type="button"
                   aria-label={t("Remove filter: {0}", [t("Tags")])}
-                  onClick={() => setTags([])}
+                  onClick={clearTags}
                 >
                   <X size={16} aria-hidden="true" />
                 </button>
