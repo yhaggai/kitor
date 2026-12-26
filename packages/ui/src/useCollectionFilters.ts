@@ -13,7 +13,6 @@ export function useCollectionFilters(
   const [filter, setFilter] = useState("all");
   const [tags, setTags] = useState<GameCategory[]>([]);
   const availableTags = orderedCategories(games);
-  const tagNames = tags.map((tag) => t(categoryLabel(tag))).join(", ");
 
   function clearFilters() {
     setQuery("");
@@ -74,7 +73,6 @@ export function useCollectionFilters(
     activeFilter,
     tags,
     availableTags,
-    tagNames,
     toggleTag,
     clearTags: () => setTags([]),
     clearFilters,
