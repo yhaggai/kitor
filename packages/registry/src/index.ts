@@ -29,6 +29,7 @@ export const GameId = {
   PajamaSam: "pajama",
   Portal2: "portal2",
   PoliceQuest1: "pq1",
+  Runaway: "runaway",
   SheSeesRed: "she-sees-red",
   Shivah: "shivah",
   SilverPines: "silver-pines",

@@ -398,5 +398,14 @@
     "he": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/he/d40912457b08.png"
     }
+  },
+  "runaway": {
+    "showEnglishCoverUntilPatched": true,
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/runaway/en/505b03a7b7d8.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/runaway/he/2120da470d12.png"
+    }
   }
 }

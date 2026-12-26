@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "scummvm_id": "runaway",
+  "language": "he",
+  "version": "0.1.0-resource-beta.1",
+  "filename": "runaway-he-0.1.0-resource-beta.1.zip",
+  "platforms": {
+    "windows": {},
+    "osx": {}
+  },
+  "files": [
+    {
+      "path": "Resource/Resource.000",
+      "operation": "modify",
+      "original_sha256": "75faf209b26388dde04090ec5063b60836789f410d2436f881192f4799fd4e75",
+      "installed_sha256": "0cfa426a2e623b7d649ea0fac06e4957276a990a49b1d2805260e5cf366c7234",
+      "source": {
+        "kind": "xdelta",
+        "path": "resource-probe/windows-test/Resource.000.xdelta",
+        "sha256": "aafeec647cd2f28d05d0c2564a224249250bc0ab1d053519c7a7338d36cc8be9",
+        "input": "Resource/Resource.000",
+        "windows_tool": "payload/xdelta3.exe",
+        "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+      }
+    },
+    {
+      "path": "Resource/RESOURCE.003",
+      "operation": "modify",
+      "original_sha256": "5738084d1d6626bcb575ad0bcff5e8ead9d981490497944dde86891a907b3b1b",
+      "installed_sha256": "62f544f74eabbaabaab95c072a4d6cf24f3bc85d81041094ebeb566161e88bf8",
+      "source": {
+        "kind": "xdelta",
+        "path": "resource-probe/windows-test/RESOURCE.003.xdelta",
+        "sha256": "2083167a10dd58ff432785d64844af4886650c7c6e16b1212a1d5c2d65bdaa70",
+        "input": "Resource/RESOURCE.003",
+        "windows_tool": "payload/xdelta3.exe",
+        "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+      }
+    }
+  ]
+}

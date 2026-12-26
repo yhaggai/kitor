@@ -5529,6 +5529,63 @@
       },
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/the-first-tree/en/747a0cf04f00.jpg",
       "tags": ["indie", "story"]
+    },
+    {
+      "scummvm_id": "runaway",
+      "title": "Runaway: A Road Adventure",
+      "title_he": "Runaway — הרפתקה בדרכים",
+      "added_on": "2026-12-23",
+      "steam_app_id": 7210,
+      "tags": ["classic", "story"],
+      "translation_beta": true,
+      "discover_without_patch": true,
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "cover_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/7210/library_600x900.jpg",
+      "detection_patterns": {
+        "unique_files": [],
+        "file_patterns": []
+      },
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "required_files": [
+                "Runaway.exe",
+                "Resource/RESOURCE.003",
+                "Resource/RESOURCE.B02",
+                "Dataa/DATAACA0.000"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Resource/RESOURCE.003",
+                  "algorithm": "sha256",
+                  "values": [
+                    "5738084d1d6626bcb575ad0bcff5e8ead9d981490497944dde86891a907b3b1b",
+                    "62f544f74eabbaabaab95c072a4d6cf24f3bc85d81041094ebeb566161e88bf8"
+                  ]
+                }
+              ],
+              "path_style": "preserve"
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "args": ["--subtitles", "hollywood:runaway"]
+          },
+          "patched": {
+            "args": ["--subtitles", "hollywood:runaway"]
+          }
+        }
+      },
+      "patches": []
     }
   ],
   "metadata": {
