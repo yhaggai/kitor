@@ -1932,6 +1932,29 @@
     "copy_paths": ["AShortHike.app"]
   },
   {
+    "app_id": 1055540,
+    "depot_id": 1055541,
+    "title": "A Short Hike",
+    "importer": "layout",
+    "cache_key": "1055540-1055541-20289045",
+    "games": [
+      {
+        "id": "a-short-hike",
+        "title": "A Short Hike",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "AShortHike.exe",
+      "UnityPlayer.dll",
+      "AShortHike_Data/app.info",
+      "AShortHike_Data/Managed/Assembly-CSharp.dll"
+    ],
+    "platform": "windows",
+    "copy_depot": true
+  },
+  {
     "app_id": 1080750,
     "depot_id": 1080752,
     "title": "Mutazione",
