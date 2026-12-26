@@ -205,7 +205,6 @@ export const ArtworkSchema = z.strictObject({
     .strictObject({
       en: coverSide,
       he: coverSide,
-      showEnglishCoverUntilPatched: z.boolean().optional(),
     })
     .optional(),
   banner: z
