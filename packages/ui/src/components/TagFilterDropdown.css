@@ -1,0 +1,84 @@
+.kt-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-block-start: 10px;
+  font-size: 0.875rem;
+}
+.kt-filter-bar:empty {
+  display: none;
+}
+.kt-tag-filter {
+  display: flex;
+  max-inline-size: 100%;
+  border: 1px solid var(--kt-border);
+  border-radius: 10px;
+  background: var(--kt-surface);
+}
+.kt-filter-bar button {
+  display: flex;
+  align-items: stretch;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--kt-muted);
+  cursor: pointer;
+}
+.kt-tag-filter button {
+  min-inline-size: 0;
+  color: var(--kt-text);
+}
+.kt-tag-filter button > span,
+.kt-tag-filter button + button {
+  padding: 8px 10px;
+  align-items: center;
+  align-self: stretch;
+  overflow-wrap: anywhere;
+}
+.kt-tag-filter button > span + span,
+.kt-tag-filter button + button {
+  border-inline-start: 1px solid var(--kt-border);
+}
+.kt-tag-filter button > span:nth-child(2) {
+  color: var(--kt-muted);
+}
+.kt-filter-bar button:hover,
+.kt-tag-filter button[aria-expanded="true"] {
+  color: var(--kt-accent);
+}
+.kt-tag-filter button[aria-haspopup] {
+  position: relative;
+}
+.kt-tag-preview {
+  display: none;
+  position: absolute;
+  inset-block-start: calc(100% + 8px);
+  inset-inline-start: 0;
+  width: max-content;
+  max-width: min(360px, 80vw);
+  padding: 6px 10px;
+  border: 1px solid var(--kt-border);
+  border-radius: 9px;
+  background: var(--kt-surface);
+  color: var(--kt-text);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 25%);
+  text-align: start;
+  pointer-events: none;
+}
+.kt-tag-filter button[aria-expanded="false"]:is(:hover, :focus-visible) .kt-tag-preview {
+  display: block;
+}
+.kt-tag-checkbox {
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border: 1px solid var(--kt-muted);
+  border-radius: 4px;
+}
+[data-state="checked"] > .kt-tag-checkbox {
+  background: var(--kt-accent);
+  border-color: var(--kt-accent);
+  color: var(--kt-accent-ink);
+}
