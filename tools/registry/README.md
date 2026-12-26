@@ -173,7 +173,7 @@ The signed registry also contains `steam_products` from
 specify application/depot IDs, platform, required files and import layout.
 GOG uses authenticated English Windows offline installers; enable only the
 verified client platforms. An empty platform list disables GOG direct install.
-The signed snapshot also carries artwork keyed by game ID from the desktop
+Each game in the signed snapshot can carry artwork from the desktop
 cover, banner, gallery and capture mappings. Only images on assets.kitor.click
 are included. Kitor loads these mappings from the verified registry at startup
 and after refreshing it. Missing categories fall back to bundled artwork.

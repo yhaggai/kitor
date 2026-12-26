@@ -1,4 +1,5 @@
 import type { Platforms } from "@kitor/registry";
+import type { RegistryArtwork } from "@kitor/registry/schema";
 import type { GameSummary } from "@kitor/ui";
 import banners from "@/data/game-banners.json";
 import captures from "@/data/game-captures.json";
@@ -6,7 +7,6 @@ import galleries from "@/data/game-galleries.json";
 import { gameCredits } from "@/lib/gameCredits";
 import { gameDescription, gameReleaseDate } from "@/lib/gameDescriptions";
 import { patchOptionLabel } from "@/lib/patchOptions";
-import { registryArtwork } from "@/lib/registryArtwork";
 import { getCatalogCovers, getCoverSrc } from "@/lib/utils";
 import type { Game, PatchWithStatus } from "@/store/store";
 
@@ -29,15 +29,14 @@ const classicTitles: Record<string, string> = {
 const screenshotsByGame: Record<string, GameSummary["screenshots"]> = { ...galleries, ...captures };
 
 function artwork(
-  id: string,
-  cover?: string,
+  { scummvm_id: id, artwork: remote, cover_url }: Game | PatchWithStatus | CatalogGame,
   patched = false
 ): Pick<GameSummary, "cover" | "covers" | "coverLanguage" | "banner" | "screenshots"> {
-  const covers = getCatalogCovers(id);
+  const covers = getCatalogCovers(id, remote?.covers);
   return {
-    screenshots: registryArtwork(id)?.screenshots ?? screenshotsByGame[id],
-    banner: registryArtwork(id)?.banner ?? (banners as Record<string, GameSummary["banner"]>)[id],
-    cover: getCoverSrc(cover) ?? undefined,
+    screenshots: remote?.screenshots ?? screenshotsByGame[id],
+    banner: remote?.banner ?? (banners as Record<string, GameSummary["banner"]>)[id],
+    cover: getCoverSrc(cover_url) ?? undefined,
     covers,
     coverLanguage: covers?.showEnglishCoverUntilPatched && !patched ? "en" : "he",
   };
@@ -66,7 +65,7 @@ export function gameSummary(game: Game): GameSummary {
     searchTerms: `${game.scummvm_id} ${game.title} ${game.title_he ?? ""}`,
     title: classicTitles[game.scummvm_id] ?? game.title,
     titleHe: game.title_he ?? undefined,
-    ...artwork(game.scummvm_id, game.cover_url, patched),
+    ...artwork(game, patched),
     status: unhealthy
       ? "attention"
       : patched
@@ -93,7 +92,7 @@ export function patchSummary(patch: PatchWithStatus): GameSummary {
     translationBeta: patch.translation_beta,
     title: classicTitles[patch.scummvm_id] ?? patch.game_title,
     titleHe: patch.title_he ?? undefined,
-    ...artwork(patch.scummvm_id, patch.cover_url, !!patch.patch_installed),
+    ...artwork(patch, !!patch.patch_installed),
     status: patch.patch_installed ? "ready" : patch.game_installed ? "available" : "unowned",
     description: gameDescription(patch.scummvm_id).description,
     author: gameDescription(patch.scummvm_id).communityTranslation ? undefined : patch.author,
@@ -110,6 +109,7 @@ export type CatalogGame = {
   title: string;
   title_he: string | null;
   cover_url: string | null;
+  artwork?: RegistryArtwork;
   steam_app_id: number;
   platforms?: Platforms | null;
   supports_current_platform?: boolean;
@@ -127,7 +127,7 @@ export function catalogGameSummary(game: CatalogGame): GameSummary {
     searchTerms: `${game.scummvm_id} ${game.title} ${game.title_he ?? ""}`,
     title: game.title,
     titleHe: game.title_he ?? undefined,
-    ...artwork(game.scummvm_id, game.cover_url ?? undefined),
+    ...artwork(game),
     status: "original",
     description: gameDescription(game.scummvm_id).description,
   };

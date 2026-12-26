@@ -5,11 +5,6 @@ use crate::AppState;
 use std::path::Path;
 
 #[tauri::command]
-pub fn get_registry_artwork() -> Result<std::collections::BTreeMap<String, serde_json::Value>, String> {
-    Ok(registry_service::load_registry()?.artwork.unwrap_or_default())
-}
-
-#[tauri::command]
 pub async fn refresh_patch_registry() -> Result<(), String> {
     crate::services::registry_update_service::refresh().await
 }
@@ -35,6 +30,8 @@ pub struct CatalogGame {
     title: String,
     title_he: Option<String>,
     cover_url: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    artwork: Option<serde_json::Value>,
     steam_app_id: u32,
     platforms: Option<registry_service::Platforms>,
     supports_current_platform: bool,
@@ -59,6 +56,7 @@ pub fn get_catalog_games_without_patches() -> Result<Vec<CatalogGame>, String> {
                 title: game.title,
                 title_he: game.title_he,
                 cover_url: game.cover_url,
+                artwork: game.artwork,
                 added_on: game.added_on,
             })
         })

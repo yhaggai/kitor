@@ -3,7 +3,6 @@ import { convertFileSrc } from "@tauri-apps/api/core";
 import { type ClassValue, clsx } from "clsx";
 import { twMerge } from "tailwind-merge";
 import covers from "@/data/game-box-covers.json";
-import { registryArtwork } from "@/lib/registryArtwork";
 
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
@@ -42,9 +41,8 @@ type CatalogCovers = NonNullable<GameSummary["covers"]> & {
   showEnglishCoverUntilPatched?: boolean;
 };
 
-export function getCatalogCovers(id: string): CatalogCovers | undefined {
-  const cover =
-    registryArtwork(id)?.covers ?? (covers as Record<string, CatalogCovers | undefined>)[id];
+export function getCatalogCovers(id: string, remote?: CatalogCovers): CatalogCovers | undefined {
+  const cover = remote ?? (covers as Record<string, CatalogCovers | undefined>)[id];
   if (!cover) return undefined;
 
   const desktopCover = (side: typeof cover.en) => ({

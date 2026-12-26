@@ -2,138 +2,6 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
   "properties": {
-    "artwork": {
-      "type": "object",
-      "propertyNames": {
-        "type": "string"
-      },
-      "additionalProperties": {
-        "type": "object",
-        "properties": {
-          "covers": {
-            "type": "object",
-            "properties": {
-              "en": {
-                "type": "object",
-                "properties": {
-                  "src": {
-                    "anyOf": [
-                      {
-                        "type": "string",
-                        "format": "uri"
-                      },
-                      {
-                        "type": "string",
-                        "const": ""
-                      }
-                    ]
-                  },
-                  "fallbackSrc": {
-                    "type": "string",
-                    "format": "uri"
-                  },
-                  "title": {
-                    "type": "string"
-                  }
-                },
-                "required": [
-                  "src"
-                ],
-                "additionalProperties": false
-              },
-              "he": {
-                "type": "object",
-                "properties": {
-                  "src": {
-                    "anyOf": [
-                      {
-                        "type": "string",
-                        "format": "uri"
-                      },
-                      {
-                        "type": "string",
-                        "const": ""
-                      }
-                    ]
-                  },
-                  "fallbackSrc": {
-                    "type": "string",
-                    "format": "uri"
-                  },
-                  "title": {
-                    "type": "string"
-                  }
-                },
-                "required": [
-                  "src"
-                ],
-                "additionalProperties": false
-              },
-              "showEnglishCoverUntilPatched": {
-                "type": "boolean"
-              }
-            },
-            "required": [
-              "en",
-              "he"
-            ],
-            "additionalProperties": false
-          },
-          "banner": {
-            "type": "object",
-            "properties": {
-              "en": {
-                "type": "string",
-                "format": "uri"
-              },
-              "he": {
-                "type": "string",
-                "format": "uri"
-              },
-              "logo": {
-                "type": "string",
-                "format": "uri"
-              },
-              "controlsRight": {
-                "type": "boolean"
-              },
-              "aspectRatio": {
-                "type": "number",
-                "exclusiveMinimum": 0
-              }
-            },
-            "additionalProperties": false
-          },
-          "screenshots": {
-            "type": "array",
-            "items": {
-              "type": "object",
-              "properties": {
-                "src": {
-                  "type": "string",
-                  "format": "uri"
-                },
-                "alt": {
-                  "type": "string"
-                },
-                "altHe": {
-                  "type": "string"
-                },
-                "sourceUrl": {
-                  "type": "string",
-                  "format": "uri"
-                }
-              },
-              "required": [
-                "src"
-              ],
-              "additionalProperties": false
-            }
-          }
-        },
-        "additionalProperties": false
-      }
-    },
     "games": {
       "type": "array",
       "items": {
@@ -218,6 +86,132 @@
                 "type": "null"
               }
             ]
+          },
+          "artwork": {
+            "type": "object",
+            "properties": {
+              "covers": {
+                "type": "object",
+                "properties": {
+                  "en": {
+                    "type": "object",
+                    "properties": {
+                      "src": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "format": "uri"
+                          },
+                          {
+                            "type": "string",
+                            "const": ""
+                          }
+                        ]
+                      },
+                      "fallbackSrc": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "title": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "src"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "he": {
+                    "type": "object",
+                    "properties": {
+                      "src": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "format": "uri"
+                          },
+                          {
+                            "type": "string",
+                            "const": ""
+                          }
+                        ]
+                      },
+                      "fallbackSrc": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "title": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "src"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "showEnglishCoverUntilPatched": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "en",
+                  "he"
+                ],
+                "additionalProperties": false
+              },
+              "banner": {
+                "type": "object",
+                "properties": {
+                  "en": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "he": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "logo": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "controlsRight": {
+                    "type": "boolean"
+                  },
+                  "aspectRatio": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  }
+                },
+                "additionalProperties": false
+              },
+              "screenshots": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "src": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "alt": {
+                      "type": "string"
+                    },
+                    "altHe": {
+                      "type": "string"
+                    },
+                    "sourceUrl": {
+                      "type": "string",
+                      "format": "uri"
+                    }
+                  },
+                  "required": [
+                    "src"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "additionalProperties": false
           },
           "platforms": {
             "anyOf": [

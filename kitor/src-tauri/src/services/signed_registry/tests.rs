@@ -11,11 +11,13 @@ fn signed_registry_adds_little_misfortune_and_its_detection_rules() {
     bundled
         .games
         .retain(|game| game.scummvm_id != "little-misfortune");
-    let game = source
+    let mut game = source
         .games
         .into_iter()
         .find(|game| game.scummvm_id == "little-misfortune")
         .unwrap();
+    let artwork = json!({"banner": {"he": "https://assets.kitor.click/banners/little-misfortune/he/test.png"}});
+    game.artwork = Some(artwork.clone());
     let payload = json!({"schema_version": 1, "revision": 2, "registry": {
         "metadata": source.metadata, "games": [game]
     }})
@@ -31,6 +33,7 @@ fn signed_registry_adds_little_misfortune_and_its_detection_rules() {
     let loaded = load_from(&cache, &public, &bundled).unwrap();
     let game = &loaded.games[0];
     assert_eq!(game.scummvm_id, "little-misfortune");
+    assert_eq!(game.artwork.as_ref(), Some(&artwork));
 
     for layout in game
         .behavior

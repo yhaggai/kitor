@@ -1,6 +1,6 @@
 import { createPrivateKey, createPublicKey, sign } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
-import { validateRegistry } from "../../packages/registry/src/schema";
+import { ArtworkSchema, validateRegistry } from "../../packages/registry/src/schema";
 
 const [, , revisionText, output, registryPath = "kitor/patches/registry.json"] = process.argv;
 const revision = Number(revisionText);
@@ -14,7 +14,7 @@ if (!keyPath) throw new Error("Set KITOR_REGISTRY_PRIVATE_KEY_FILE to an Ed25519
 const key = createPrivateKey(readFileSync(keyPath));
 if (key.asymmetricKeyType !== "ed25519") throw new Error("Expected an Ed25519 private key");
 const registry = validateRegistry(JSON.parse(readFileSync(registryPath, "utf8")));
-registry.games = registry.games.flatMap((game) => {
+const published = registry.games.flatMap((game) => {
   const patches = game.patches.filter((patch) => patch.publish !== false);
   return game.patches.length && !patches.length && !game.discover_without_patch
     ? []
@@ -29,38 +29,16 @@ const readArtwork = (name: string) =>
 const covers = readArtwork("game-box-covers");
 const banners = readArtwork("game-banners");
 const galleries = { ...readArtwork("game-galleries"), ...readArtwork("game-captures") };
-const remote = (src: unknown) =>
-  typeof src === "string" && src.startsWith("https://assets.kitor.click/");
-const artwork = Object.fromEntries(
-  registry.games.map(({ scummvm_id: id }) => {
-    const cover = covers[id];
-    const banner = banners[id];
-    const screenshots = galleries[id];
-    return [
-      id,
-      {
-        covers:
-          cover &&
-          [cover.en, cover.he].every(
-            (side) =>
-              (side.src === "" || remote(side.src)) &&
-              (!side.fallbackSrc || remote(side.fallbackSrc))
-          )
-            ? cover
-            : undefined,
-        banner:
-          banner && ["en", "he", "logo"].every((key) => !banner[key] || remote(banner[key]))
-            ? banner
-            : undefined,
-        screenshots:
-          screenshots?.length && screenshots.every((shot: { src: string }) => remote(shot.src))
-            ? screenshots
-            : undefined,
-      },
-    ];
-  })
-);
-const signedRegistry = validateRegistry({ ...registry, steam_products, artwork });
+const games = published.map((game) => {
+  const id = game.scummvm_id;
+  const artwork = {
+    covers: ArtworkSchema.shape.covers.safeParse(covers[id]).data,
+    banner: ArtworkSchema.shape.banner.safeParse(banners[id]).data,
+    screenshots: ArtworkSchema.shape.screenshots.safeParse(galleries[id]).data,
+  };
+  return Object.values(artwork).some(Boolean) ? { ...game, artwork } : game;
+});
+const signedRegistry = validateRegistry({ ...registry, steam_products, games });
 const payload = JSON.stringify({ schema_version: 1, revision, registry: signedRegistry });
 const envelope = JSON.stringify({
   payload,

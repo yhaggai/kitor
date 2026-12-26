@@ -25,6 +25,8 @@ pub struct PatchInfo {
     pub filename: Option<String>,
     pub post_install_script: Option<registry_service::PostInstallScript>,
     pub cover_url: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub artwork: Option<serde_json::Value>,
     pub gog_id: Option<i64>,
     pub steam_app_id: Option<u32>,
     pub gog_installer_path: Option<String>,
@@ -94,6 +96,7 @@ pub async fn get_patches_for_game(
             filename: p.filename,
             post_install_script: p.post_install_script,
             cover_url: game_def.cover_url.clone(),
+            artwork: game_def.artwork.clone(),
             steam_app_id: game_def.steam_app_id,
             gog_id: game_def.gog.as_ref().map(|g| g.id),
             gog_installer_path: game_def
@@ -129,6 +132,7 @@ fn store_catalog_entry(game: &registry_service::GameDefinition) -> PatchInfo {
         filename: None,
         post_install_script: None,
         cover_url: game.cover_url.clone(),
+        artwork: game.artwork.clone(),
         gog_id: game.gog.as_ref().map(|gog| gog.id),
         steam_app_id: game.steam_app_id,
         gog_installer_path: game
@@ -186,6 +190,7 @@ pub async fn get_all_patches(db: &DatabaseConnection) -> Result<Vec<PatchInfo>, 
                 filename: patch.filename,
                 post_install_script: patch.post_install_script,
                 cover_url: game_def.cover_url.clone(),
+                artwork: game_def.artwork.clone(),
                 steam_app_id: game_def.steam_app_id,
                 gog_id: game_def.gog.as_ref().map(|g| g.id),
                 gog_installer_path: game_def
