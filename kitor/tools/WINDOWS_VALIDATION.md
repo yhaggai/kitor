@@ -1,8 +1,7 @@
 # Windows validation using your owned games
 
 Run on Windows with Rust/Cargo (MSVC toolchain), Visual Studio C++ Build Tools
-with the Windows SDK, and Python 3 installed. Python's `py -3` launcher
-is required for BSDIFF patches. The supplied Windows Xdelta executable is
+with the Windows SDK, and Bun installed. BSDIFF uses the built-in Rust decoder. The supplied Windows Xdelta executable is
 SHA256-checked before use. No game is launched.
 
 Extract the handoff outside all game folders. Build outputs go to a dedicated
@@ -34,7 +33,7 @@ Existing reports are never overwritten. Exit 0 means at least one roundtrip
 passed and none failed. Failures or an empty/all-skipped configuration exit
 nonzero. Blank paths and disabled candidates are recorded as skipped.
 
-Each selected manifest first passes the Python package validator, including
+Each selected manifest first passes the TypeScript package validator, including
 payload/tool SHA256 hashes and path safety. The Rust validator **reads the owned
 game directory only**. It copies only existing declared affected files and delta
 inputs into a temporary subset, never the entire game directory. Existing
@@ -54,4 +53,4 @@ still needed before enabling or publishing a patch. Keep the report for review.
 For developers, the CLI accepts `--allow-non-windows` only for disposable
 fixtures and reports `nativeWindows: false` there. macOS fixture passes are not
 Windows execution evidence. Synthetic tests are in
-`test_validate_owned_games.py` and require a built validator binary.
+`validate_owned_games.test.ts` and require a built validator binary.

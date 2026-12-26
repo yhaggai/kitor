@@ -39,9 +39,6 @@ jobs:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
         with:
           persist-credentials: false
-      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
-        with:
-          python-version: "3.12"
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
         with:
           bun-version: "1.3.2"
@@ -67,17 +64,31 @@ jobs:
       - name: Compile native Mac remastered candidate
         if: runner.os == 'macOS' && env.KITOR_PACKAGE_GAMES == '*'
         run: cargo build --release --locked --manifest-path kitor/tools/lifecycle-harness/Cargo.toml --bin tentacle_remastered_patch
-      - name: Test remaining Python tools and game builders
-        if: env.KITOR_PACKAGE_GAMES == '*'
-        run: python -m unittest discover -s kitor/tools -p "test_*.py"
       - name: Install TypeScript tool dependencies
         run: bun install --frozen-lockfile --ignore-scripts
       - name: Test TypeScript build tools
         if: env.KITOR_PACKAGE_GAMES == '*'
-        run: bun test kitor/tools/register_patch_inputs.test.ts kitor/tools/hydrate_patch_inputs.test.ts kitor/tools/build_patch_packages.test.ts kitor/tools/build_download_packages.test.ts kitor/tools/publish_patch_releases.test.ts kitor/tools/check_translation_pr.test.ts kitor/tools/check_pr_scope.test.ts kitor/tools/validate_game_packages.test.ts kitor/tools/moomin_package.test.ts kitor/tools/update_owned_patch_catalog.test.ts kitor/tools/build_windows_validation_bundle.test.ts
+        run: >-
+          bun test
+          ./kitor/tools/register_patch_inputs.test.ts
+          ./kitor/tools/hydrate_patch_inputs.test.ts
+          ./kitor/tools/build_patch_packages.test.ts
+          ./kitor/tools/build_download_packages.test.ts
+          ./kitor/tools/publish_patch_releases.test.ts
+          ./kitor/tools/check_translation_pr.test.ts
+          ./kitor/tools/check_pr_scope.test.ts
+          ./kitor/tools/validate_game_packages.test.ts
+          ./kitor/tools/moomin_package.test.ts
+          ./kitor/tools/update_owned_patch_catalog.test.ts
+          ./kitor/tools/build_windows_validation_bundle.test.ts
+          ./kitor/tools/moomin_catalog.test.ts
+          ./kitor/tools/undertale_options.test.ts
+          ./kitor/tools/jenny_catalog.test.ts
+          ./kitor/tools/validate_owned_games.test.ts
+          ./kitor/tools/validation_preflight.test.ts
       - name: Test legacy delta conversion
         if: env.KITOR_PACKAGE_GAMES == '*'
-        run: bun test kitor/tools/convert_legacy_delta.test.ts
+        run: bun test ./kitor/tools/convert_legacy_delta.test.ts
       - name: Test native selective installation and restoration fixtures
         if: env.KITOR_PACKAGE_GAMES == '*'
         run: bun kitor/tools/run_lifecycle_tests.ts
