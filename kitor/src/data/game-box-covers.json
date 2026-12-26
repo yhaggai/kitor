@@ -1,11 +1,19 @@
 {
   "a-short-hike": {
-    "en": { "src": "/covers/a-short-hike/en.webp" },
-    "he": { "src": "/covers/a-short-hike/he.webp" }
+    "en": {
+      "src": "https://assets.kitor.click/covers/a-short-hike/en/4abeb79ea9d1.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/covers/a-short-hike/he/6a0edce7ece0.png"
+    }
   },
   "curse-of-monkey-island": {
-    "en": { "src": "/covers/curse-of-monkey-island/en.webp" },
-    "he": { "src": "" }
+    "en": {
+      "src": "https://assets.kitor.click/covers/the-curse-of-monkey-island/en/514798db10c3.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/covers/the-curse-of-monkey-island/he/4bb023d91419.png"
+    }
   },
   "little-misfortune": {
     "en": {
