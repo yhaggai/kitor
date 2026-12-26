@@ -39,6 +39,8 @@ pub struct GameWithPatches {
     pub title_he: Option<String>,
     pub install_path: String,
     pub cover_url: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub artwork: Option<serde_json::Value>,
     pub detected_version: Option<String>,
     pub added_date: String,
     pub last_played: Option<String>,
@@ -375,6 +377,7 @@ pub async fn get_games_with_patches(
             title_he: game_def.and_then(|def| def.title_he.clone()),
             install_path: game.install_path,
             cover_url,
+            artwork: game_def.and_then(|def| def.artwork.clone()),
             detected_version,
             added_date: game.added_date.format(time::macros::format_description!("[year]-[month]-[day] [hour]:[minute]:[second]")).expect("valid timestamp"),
             last_played: game.last_played.map(|d| d.format(time::macros::format_description!("[year]-[month]-[day] [hour]:[minute]:[second]")).expect("valid timestamp")),

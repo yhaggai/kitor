@@ -41,8 +41,8 @@ type CatalogCovers = NonNullable<GameSummary["covers"]> & {
   showEnglishCoverUntilPatched?: boolean;
 };
 
-export function getCatalogCovers(id: string): CatalogCovers | undefined {
-  const cover = (covers as Record<string, CatalogCovers | undefined>)[id];
+export function getCatalogCovers(id: string, remote?: CatalogCovers): CatalogCovers | undefined {
+  const cover = remote ?? (covers as Record<string, CatalogCovers | undefined>)[id];
   if (!cover) return undefined;
 
   const desktopCover = (side: typeof cover.en) => ({
