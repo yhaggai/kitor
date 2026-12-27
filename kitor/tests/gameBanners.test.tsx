@@ -1,5 +1,4 @@
 import { expect, test } from "bun:test";
-import { createHash } from "node:crypto";
 import { renderToStaticMarkup } from "react-dom/server";
 import manifest from "../../assets/game-banners/layers.json";
 import { GameBanner } from "../../packages/ui/src/components/GameBanner";
@@ -14,14 +13,9 @@ test("every patch entry has its own Hebrew banner", () => {
     const banner = banners[game.scummvm_id as keyof typeof banners];
     expect(banner).toBeDefined();
     const prefix = `/banners/${game.scummvm_id}/`;
-    if (banner.he.startsWith("/")) {
-      expect(banner.he === "/open-roads-banner.webp" || banner.he.startsWith(prefix)).toBe(true);
-    } else {
-      expect(banner.he).toStartWith(`https://assets.kitor.click${prefix}he/`);
-    }
+    expect(banner.he).toStartWith(`https://assets.kitor.click${prefix}he/`);
     if ("en" in banner) {
-      if (banner.en.startsWith("/")) expect(banner.en).toStartWith(prefix);
-      else expect(banner.en).toStartWith(`https://assets.kitor.click${prefix}en/`);
+      expect(banner.en).toStartWith(`https://assets.kitor.click${prefix}en/`);
     }
     expect(banner.aspectRatio).toBeGreaterThan(1);
     urls.add(banner.he);
@@ -29,11 +23,10 @@ test("every patch entry has its own Hebrew banner", () => {
   expect(urls.size).toBe(registry.games.filter((game) => game.patches.length).length);
 });
 
-test("every catalog banner has a background and both title layers", async () => {
+test("catalog artwork uses Cloudflare and only clean landscapes receive a moving title", () => {
   const original = readLanguage();
   try {
     for (const [id, banner] of Object.entries(banners)) {
-      // Games supplied with separate logos already use the shared renderer.
       if ("logoHe" in banner) continue;
       const record = manifest.games.find((entry) => entry.id === id);
       if (!record) throw new Error(`Missing banner sources for ${id}`);
@@ -45,37 +38,37 @@ test("every catalog banner has a background and both title layers", async () => 
         cover_url: null,
       });
       const layers = game.banner?.layers;
-      if (!layers) throw new Error(`Missing banner layers for ${id}`);
-      expect(record.source.map((source) => source.role)).toEqual(["background", "he", "en"]);
       for (const { role, url, sha256 } of record.source) {
-        const expected =
-          role === "background" ? layers.background : layers[role as "he" | "en"].src;
-        expect(url).toBe(expected);
-        if (url.startsWith("/")) {
-          const bytes = await Bun.file(new URL(`../public${url}`, import.meta.url)).arrayBuffer();
-          expect(createHash("sha256").update(new Uint8Array(bytes)).digest("hex")).toBe(sha256);
-        } else {
-          expect(url).toStartWith("https://assets.kitor.click/");
-          expect(url).toContain(sha256.slice(0, 12));
-        }
+        expect(url).toStartWith("https://assets.kitor.click/");
+        expect(url).toContain(sha256.slice(0, 12));
+        if (role === "background") expect(layers?.background).toBe(url);
+        if (role === "en") expect(layers?.logo).toBe(url);
+        if (role === "flat") expect(banner.he).toBe(url);
       }
+      if (!layers) {
+        expect(record.source.map((entry) => entry.role)).toEqual(["flat"]);
+        expect(renderToStaticMarkup(<GameBanner game={game} />)).not.toContain("data-layered");
+        continue;
+      }
+      const { left, top, width, height } = layers.placement;
+      expect(left).toBeGreaterThanOrEqual(0);
+      expect(top).toBeGreaterThanOrEqual(0);
+      expect(width).toBeGreaterThan(0);
+      expect(height).toBeGreaterThan(0);
+      expect(left + width).toBeLessThanOrEqual(100);
+      expect(top + height).toBeLessThan(99);
       for (const language of ["he", "en"] as const) {
         setAppLanguage(language);
-        const { placement, crop, src } = layers[language];
-        for (const box of [placement, crop]) {
-          if (!box) continue;
-          expect(box.top).toBeGreaterThanOrEqual(0);
-          expect(box.left).toBeGreaterThanOrEqual(0);
-          expect(box.width).toBeGreaterThan(0);
-          expect(box.height).toBeGreaterThan(0);
-          expect(box.left + box.width).toBeLessThanOrEqual(100.01);
-          expect(box.top + box.height).toBeLessThanOrEqual(100.01);
-        }
         const html = renderToStaticMarkup(<GameBanner game={game} />);
-        expect(html).toContain('data-layered="true"');
-        expect(html).toContain(layers.background);
-        expect(html).toContain(`class="kt-game-banner-logo" src="${src}"`);
-        expect(html).not.toContain("button");
+        const logo = language === "en" ? layers.logo : layers.logoHe;
+        if (logo) {
+          expect(html).toContain('data-layered="true"');
+          expect(html).toContain(layers.background);
+          expect(html).toContain(logo);
+        } else {
+          expect(html).toContain(banner.he);
+          expect(html).not.toContain("data-layered");
+        }
       }
     }
   } finally {
@@ -108,7 +101,7 @@ test("Hebrew-only banners render without an English selector or logo", () => {
   expect(html).toMatch(/Hebrew banner|באנר ב.עברית/);
   expect(html).not.toContain("English");
   expect(html).not.toContain("fieldset");
-  expect(html).not.toContain("kt-game-banner-logo");
+  expect(html).not.toContain("data-banner-logo");
 });
 
 test("bilingual banners show the Hebrew artwork without language controls", () => {

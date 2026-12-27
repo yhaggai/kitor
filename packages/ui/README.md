@@ -168,8 +168,8 @@ the localization prompt are in `public/banners/sources.json`.
 ## Desktop banner integration
 
 The app reads `kitor/src/data/game-banners.json`, keyed by the registry game ID.
-Use separate `logo` and `logoHe` graphics for new games. Existing flat artwork
-can use the measured layout in `kitor/src/data/game-banner-layers.json`.
-Desktop assets live in `kitor/public/banners/` and use `/banners/...` URLs.
+Use separate `logo` and `logoHe` graphics for new games. For existing games,
+`kitor/src/data/game-banner-layers.json` maps clean landscapes to title positions.
+Desktop banners use content-addressed URLs on `https://assets.kitor.click`.
 See [the artwork guide](../../assets/game-banners/README.md) for layer geometry,
 source records and review steps.

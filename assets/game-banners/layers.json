@@ -7,21 +7,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/curse-of-monkey-island/3ae02d985974.jpg",
+          "url": "https://assets.kitor.click/banners/curse-of-monkey-island/en/3ae02d985974.jpg",
           "sha256": "3ae02d9859742a84bdb6f2956e13c25fee802529e2a4db58e4e18809bf24b893",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730820/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/curse-of-monkey-island/en/8b1848e28000.png",
+          "sha256": "8b1848e28000a7e506814bb67331c269ae5230bedb53e48f909011d5eb345219",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730820/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/curse-of-monkey-island/he/f69355fd833c.png",
           "sha256": "f69355fd833c8315e6a7bb33514080215957ca87ff1165e8aa526b3e4dbd8c29",
           "source": "https://assets.kitor.click/banners/curse-of-monkey-island/he/f69355fd833c.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/curse-of-monkey-island/8b1848e28000.png",
-          "sha256": "8b1848e28000a7e506814bb67331c269ae5230bedb53e48f909011d5eb345219",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730820/logo.png"
         }
       ],
       "hebrew": "הקללה של אי הקופים – הגרסה המחודשת"
@@ -32,21 +32,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/a-short-hike/d69fcf57200f.jpg",
+          "url": "https://assets.kitor.click/banners/a-short-hike/en/d69fcf57200f.jpg",
           "sha256": "d69fcf57200f400a11c6648a5892ca18bafd768f62c857ae3d341069964f42b7",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1055540/library_hero.jpg"
         },
         {
-          "role": "he",
-          "url": "/banners/a-short-hike/he.webp",
-          "sha256": "3e42f23a536248649b344f9b17e5f2f9d6c27e124563cc5ff23e27e5eef1a663",
-          "source": "kitor/public/banners/a-short-hike/he.webp"
-        },
-        {
           "role": "en",
-          "url": "/banners/a-short-hike/ca628cede5b4.png",
+          "url": "https://assets.kitor.click/banners/a-short-hike/en/ca628cede5b4.png",
           "sha256": "ca628cede5b46558af87ade0ee98d03b6497983da54dfe216363699336d114ea",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1055540/logo.png"
+        },
+        {
+          "role": "flat",
+          "url": "https://assets.kitor.click/banners/a-short-hike/he/3e42f23a5362.webp",
+          "sha256": "3e42f23a536248649b344f9b17e5f2f9d6c27e124563cc5ff23e27e5eef1a663",
+          "source": "kitor/public/banners/a-short-hike/he.webp"
         }
       ],
       "hebrew": "טִיּוּל קָצָר"
@@ -62,16 +62,16 @@
           "source": "https://assets.kitor.click/banners/little-misfortune/en/eedd6235de6d.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/little-misfortune/en/1e9caaa27d60.png",
+          "sha256": "1e9caaa27d604d7235a313dfd71a58782eb58698158ae65b7ae5a02c948ac470",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/714120/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/little-misfortune/he/9e82d05872fe.png",
           "sha256": "9e82d05872fe6266ecafd61d8cf2a2bfaa15f92aff3b9192975c6fca3de78f1d",
           "source": "https://assets.kitor.click/banners/little-misfortune/he/9e82d05872fe.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/little-misfortune/1e9caaa27d60.png",
-          "sha256": "1e9caaa27d604d7235a313dfd71a58782eb58698158ae65b7ae5a02c948ac470",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/714120/logo.png"
         }
       ],
       "hebrew": "ליטל מיספורצ׳ן"
@@ -87,16 +87,16 @@
           "source": "https://assets.kitor.click/banners/mutazione/en/ceab8d76af2f.jpg"
         },
         {
-          "role": "he",
-          "url": "https://assets.kitor.click/covers/mutazione/he/edad8d634551.webp",
-          "sha256": "edad8d634551bd7778f5ae0e5e996547aea92254283bdb85ab5f4bb523d0d130",
-          "source": "https://assets.kitor.click/covers/mutazione/he/edad8d634551.webp"
-        },
-        {
           "role": "en",
-          "url": "/banners/mutazione/e8e2430e0834.png",
+          "url": "https://assets.kitor.click/banners/mutazione/en/e8e2430e0834.png",
           "sha256": "e8e2430e0834d844019d045fbbda146129cee792613334128e8c83878aa7811d",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1080750/logo.png"
+        },
+        {
+          "role": "flat",
+          "url": "https://assets.kitor.click/banners/mutazione/he/bc789d20565f.jpg",
+          "sha256": "bc789d20565f172cacead67ac416fc1da0d47701b3066cc73123404d98aa8e91",
+          "source": "https://assets.kitor.click/banners/mutazione/he/bc789d20565f.jpg"
         }
       ],
       "hebrew": "מוטציונה"
@@ -107,21 +107,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/undertale/3d62dad842a4.jpg",
+          "url": "https://assets.kitor.click/banners/undertale/en/3d62dad842a4.jpg",
           "sha256": "3d62dad842a47b69422df6f71081c9fd5e7cf227625e86ed72b474452f94278f",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/undertale/en/404168c7d2c2.png",
+          "sha256": "404168c7d2c2127056f2585c77c43d8aef07130a93e842105251e8fa3f4587ea",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/undertale/he/d7fa2e388153.png",
           "sha256": "d7fa2e3881538030c2654521b66257d38d139f44459a8e9043da5a56f8bb53fd",
           "source": "https://assets.kitor.click/banners/undertale/he/d7fa2e388153.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/undertale/404168c7d2c2.png",
-          "sha256": "404168c7d2c2127056f2585c77c43d8aef07130a93e842105251e8fa3f4587ea",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/logo.png"
         }
       ],
       "hebrew": "אנדרטייל"
@@ -131,22 +131,10 @@
       "edition": "The Secret of Monkey Island — Classic",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/monkey-se/he/05d24f5b5f28.png",
           "sha256": "05d24f5b5f2806d3cc6add7eee4502458420b8379cee25526789e58445f0f028",
           "source": "https://assets.kitor.click/banners/monkey-se/he/05d24f5b5f28.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/monkey-se/he/05d24f5b5f28.png",
-          "sha256": "05d24f5b5f2806d3cc6add7eee4502458420b8379cee25526789e58445f0f028",
-          "source": "https://assets.kitor.click/banners/monkey-se/he/05d24f5b5f28.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/monkey-se/aef58f6d1484.png",
-          "sha256": "aef58f6d1484260232d24eacab04765a38e291230ab22e0cd25631be35e7870d",
-          "source": "packages/ui/public/banners/monkey-classic-en.png"
         }
       ],
       "hebrew": "הסוד של אי הקופים"
@@ -156,22 +144,10 @@
       "edition": "Monkey Island 2: LeChuck's Revenge — Classic",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/monkey2-se/he/ae3a73c4dbaf.png",
           "sha256": "ae3a73c4dbaf8b579c305ce9e86934b2b7c458e0657a6e220b93b825de5ce9f4",
           "source": "https://assets.kitor.click/banners/monkey2-se/he/ae3a73c4dbaf.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/monkey2-se/he/ae3a73c4dbaf.png",
-          "sha256": "ae3a73c4dbaf8b579c305ce9e86934b2b7c458e0657a6e220b93b825de5ce9f4",
-          "source": "https://assets.kitor.click/banners/monkey2-se/he/ae3a73c4dbaf.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/monkey2-se/2f8b75a0d0dc.png",
-          "sha256": "2f8b75a0d0dc1ba3c0375f6e5570794a03303e54aa172a8d3694dd65538d3b86",
-          "source": "packages/ui/public/banners/monkey2-classic-en.png"
         }
       ],
       "hebrew": "אי הקופים 2 נקמתו של לצ׳אק"
@@ -181,22 +157,10 @@
       "edition": "Space Quest I: Roger Wilco in the Sarien Encounter (VGA Remake)",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/sq1sci/he/90140c038a1d.png",
           "sha256": "90140c038a1dbebbac42b4f8f5b1932bafd544c04e4ed4dd02179ae1e9500794",
           "source": "https://assets.kitor.click/banners/sq1sci/he/90140c038a1d.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/sq1sci/he/90140c038a1d.png",
-          "sha256": "90140c038a1dbebbac42b4f8f5b1932bafd544c04e4ed4dd02179ae1e9500794",
-          "source": "https://assets.kitor.click/banners/sq1sci/he/90140c038a1d.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/sq1sci/47ff2f31fadc.jpg",
-          "sha256": "47ff2f31fadc5b53a21b5e3ce1537b59f77c9a6895d69fd3881d342d14991f7f",
-          "source": "https://cdn.mobygames.com/covers/10020-space-quest-i-roger-wilco-in-the-sarien-encounter-dos-front-cove.jpg"
         }
       ],
       "hebrew": "מסע בחלל 1 VGA"
@@ -206,22 +170,10 @@
       "edition": "The Legend of Kyrandia",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/kyra1-cd/he/cf48b870e9fe.png",
           "sha256": "cf48b870e9fe57a0ca988719bef1c2f5ae1ce8b54c077544916cf29705e24ea4",
           "source": "https://assets.kitor.click/banners/kyra1-cd/he/cf48b870e9fe.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/kyra1-cd/he/cf48b870e9fe.png",
-          "sha256": "cf48b870e9fe57a0ca988719bef1c2f5ae1ce8b54c077544916cf29705e24ea4",
-          "source": "https://assets.kitor.click/banners/kyra1-cd/he/cf48b870e9fe.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/kyra1-cd/a8eae8d8c36e.jpg",
-          "sha256": "a8eae8d8c36e62846923941ccc188eeac971cf003b9d2cbc9d39aa54d620b77d",
-          "source": "https://images-1.gog-statics.com/1076d1256ebd600a6926ea1124a4c1976aad9f41c0ca9436abce147dcf141be6_glx_logo_2x.jpg"
         }
       ],
       "hebrew": "אגדת קירנדיה"
@@ -231,22 +183,10 @@
       "edition": "Police Quest: In Pursuit of the Death Angel (EGA)",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/pq1/he/190585dcd5fe.png",
           "sha256": "190585dcd5fef6067c630994ad988f31eb1b751b8af061b4842bd4d02e0d3c50",
           "source": "https://assets.kitor.click/banners/pq1/he/190585dcd5fe.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/pq1/he/190585dcd5fe.png",
-          "sha256": "190585dcd5fef6067c630994ad988f31eb1b751b8af061b4842bd4d02e0d3c50",
-          "source": "https://assets.kitor.click/banners/pq1/he/190585dcd5fe.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/pq1/bb3cbf8ffefc.jpg",
-          "sha256": "bb3cbf8ffefcfdb823e0f3633ef37d06d68ecd61ec2c9f1d2b52891279bbde36",
-          "source": "https://retrofreakreviews.com/wp-content/uploads/2017/01/223-police-quest-in-pursuit-of-the-death-angel-dos-front-cover.jpg"
         }
       ],
       "hebrew": "משימה משטרתית"
@@ -256,22 +196,10 @@
       "edition": "Space Quest I: The Sarien Encounter (EGA)",
       "source": [
         {
-          "role": "background",
-          "url": "/banners/sq1/6acef6cbbcd1.jpg",
-          "sha256": "6acef6cbbcd1d118fd8e7732a7cf1d0166620cd90a45aaf216e22eb30a49c585",
-          "source": "https://spacequest.net/misc/boxscans/sq1ver1front.jpg"
-        },
-        {
-          "role": "he",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/sq1/he/ad0e5e775751.png",
           "sha256": "ad0e5e775751a7cfe404d4e6dba9a375ccbea1ede66dd0b7929cee9d5150964c",
           "source": "https://assets.kitor.click/banners/sq1/he/ad0e5e775751.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/sq1/08cf78a61b31.jpg",
-          "sha256": "08cf78a61b31f699360f0122b6417d76ba2df7cb4a302b3c07df9061171ce04e",
-          "source": "https://spacequest.net/misc/boxscans/sq1ver1front.jpg"
         }
       ],
       "hebrew": "מסע בחלל 1 EGA"
@@ -281,22 +209,10 @@
       "edition": "Space Quest II: Vohaul’s Revenge",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/sq2/he/a07ffcd7dbed.png",
           "sha256": "a07ffcd7dbed47d1a9202ee6461974d840fc57961354fe789df3e4853e08c68e",
           "source": "https://assets.kitor.click/banners/sq2/he/a07ffcd7dbed.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/sq2/he/a07ffcd7dbed.png",
-          "sha256": "a07ffcd7dbed47d1a9202ee6461974d840fc57961354fe789df3e4853e08c68e",
-          "source": "https://assets.kitor.click/banners/sq2/he/a07ffcd7dbed.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/sq2/2f9730d67c73.jpg",
-          "sha256": "2f9730d67c73a4f7114d8681d358b8cc2c35b3ccfb15eebae3c0b740b28c3339",
-          "source": "https://spacequest.net/misc/boxscans/sq2front.jpg"
         }
       ],
       "hebrew": "מסע בחלל 2"
@@ -306,22 +222,10 @@
       "edition": "Space Quest III: The Pirates of Pestulon",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/sq3/he/636987c302a7.png",
           "sha256": "636987c302a72d92ac85b4e7c6a8bff7420dd3ac65b577238ddda30a99396c25",
           "source": "https://assets.kitor.click/banners/sq3/he/636987c302a7.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/sq3/he/636987c302a7.png",
-          "sha256": "636987c302a72d92ac85b4e7c6a8bff7420dd3ac65b577238ddda30a99396c25",
-          "source": "https://assets.kitor.click/banners/sq3/he/636987c302a7.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/sq3/a67b602ab498.jpg",
-          "sha256": "a67b602ab498d8c3de4a39961b9c6d449a101b2957d6efabc077e44dbf165d73",
-          "source": "https://spacequest.net/misc/boxscans/sq3front.jpg"
         }
       ],
       "hebrew": "מסע בחלל 3"
@@ -331,22 +235,10 @@
       "edition": "Space Quest IV: Roger Wilco and the Time Rippers",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/sq4/he/cf5d5bfe6be1.png",
           "sha256": "cf5d5bfe6be11d6dbae89e9e7815b3ad315bf3728bb50283d7cfad6d06e48938",
           "source": "https://assets.kitor.click/banners/sq4/he/cf5d5bfe6be1.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/sq4/he/cf5d5bfe6be1.png",
-          "sha256": "cf5d5bfe6be11d6dbae89e9e7815b3ad315bf3728bb50283d7cfad6d06e48938",
-          "source": "https://assets.kitor.click/banners/sq4/he/cf5d5bfe6be1.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/sq4/7bf2aea312f3.webp",
-          "sha256": "7bf2aea312f3c85d3fb0898e1bc76b469b2fa9f151eddb27ccd071f50ac485b0",
-          "source": "https://spacequest.net/misc/boxscans/sq4front.jpg"
         }
       ],
       "hebrew": "מסע בחלל IV: רוג׳ר וילקו וקורעי הזמן"
@@ -356,22 +248,10 @@
       "edition": "Space Quest V: The Next Mutation",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/sq5/he/9171667bebc2.png",
           "sha256": "9171667bebc26e6dc1b66a06c054d171779df6b87b2b8158354e57c4c0dcb28b",
           "source": "https://assets.kitor.click/banners/sq5/he/9171667bebc2.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/sq5/he/9171667bebc2.png",
-          "sha256": "9171667bebc26e6dc1b66a06c054d171779df6b87b2b8158354e57c4c0dcb28b",
-          "source": "https://assets.kitor.click/banners/sq5/he/9171667bebc2.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/sq5/2d1c335322db.jpg",
-          "sha256": "2d1c335322dbb2f04f486df7761856bafd60e639096e51017271c942a0fbf0b4",
-          "source": "https://spacequest.net/misc/boxscans/sq5front.jpg"
         }
       ],
       "hebrew": "מסע בחלל 5"
@@ -381,22 +261,10 @@
       "edition": "Torin’s Passage",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/torin/he/27647ea2a41e.png",
           "sha256": "27647ea2a41e26229c7de4e86a596946df06902b9115b576713bfd85cc517404",
           "source": "https://assets.kitor.click/banners/torin/he/27647ea2a41e.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/torin/he/27647ea2a41e.png",
-          "sha256": "27647ea2a41e26229c7de4e86a596946df06902b9115b576713bfd85cc517404",
-          "source": "https://assets.kitor.click/banners/torin/he/27647ea2a41e.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/torin/55d5c0c0fdec.jpg",
-          "sha256": "55d5c0c0fdec26da4b1cc61421c340009157e26729262904f6950f494cd73cdb",
-          "source": "https://images-4.gog-statics.com/63da946df7e7e0b4d2017967e05a61c6ebcb62f2be95bbcef0abc0c9722928dd_glx_logo_2x.jpg"
         }
       ],
       "hebrew": "המסע של טורין"
@@ -407,21 +275,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/spyfox/090b86820b00.jpg",
+          "url": "https://assets.kitor.click/banners/spyfox/en/090b86820b00.jpg",
           "sha256": "090b86820b0088e533f8844a7bfa7862bad56a7480a803f59b18f75ffc135165",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/283980/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/spyfox/en/f5c676ed8862.png",
+          "sha256": "f5c676ed8862363e2c07ea989bb029b1eceb88348731e5eca533ca7fba9c0f6a",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/283980/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/spyfox/he/92421a73465d.png",
           "sha256": "92421a73465dbf635cb5ae671b5e869013fdc4306a4b53421acb5909acd2af9c",
           "source": "https://assets.kitor.click/banners/spyfox/he/92421a73465d.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/spyfox/f5c676ed8862.png",
-          "sha256": "f5c676ed8862363e2c07ea989bb029b1eceb88348731e5eca533ca7fba9c0f6a",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/283980/logo.png"
         }
       ],
       "hebrew": "ספיי פוקס"
@@ -432,21 +300,21 @@
       "source": [
         {
           "role": "background",
-          "url": "https://assets.kitor.click/banners/pajama/he/e1ba2aaa7688.png",
-          "sha256": "e1ba2aaa7688e7c8039473289fc7b21c57b8372ba6ddf9e8a0650a89f8a1d2ee",
-          "source": "https://assets.kitor.click/banners/pajama/he/e1ba2aaa7688.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/pajama/he/e1ba2aaa7688.png",
-          "sha256": "e1ba2aaa7688e7c8039473289fc7b21c57b8372ba6ddf9e8a0650a89f8a1d2ee",
-          "source": "https://assets.kitor.click/banners/pajama/he/e1ba2aaa7688.png"
+          "url": "https://assets.kitor.click/banners/pajama/en/7979e5ff2866.jpg",
+          "sha256": "7979e5ff2866108eb27ac05d5c66e80b11639847f6fc765188487209d44a2ecd",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/283960/library_hero.jpg"
         },
         {
           "role": "en",
-          "url": "/banners/pajama/71c8ace9ea55.png",
+          "url": "https://assets.kitor.click/banners/pajama/en/71c8ace9ea55.png",
           "sha256": "71c8ace9ea55e86bb53118f13af68bdfa1bbc1f6bd5222e8074f24c9cb1e840f",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/283960/logo.png"
+        },
+        {
+          "role": "flat",
+          "url": "https://assets.kitor.click/banners/pajama/he/e1ba2aaa7688.png",
+          "sha256": "e1ba2aaa7688e7c8039473289fc7b21c57b8372ba6ddf9e8a0650a89f8a1d2ee",
+          "source": "https://assets.kitor.click/banners/pajama/he/e1ba2aaa7688.png"
         }
       ],
       "hebrew": "פיג׳מה סם"
@@ -457,21 +325,21 @@
       "source": [
         {
           "role": "background",
-          "url": "https://assets.kitor.click/banners/toonstruck/he/3a896699b933.png",
-          "sha256": "3a896699b9331e0ccc40d74cd622dfbcf1f7e701f4676788abb53c3e58497597",
-          "source": "https://assets.kitor.click/banners/toonstruck/he/3a896699b933.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/toonstruck/he/3a896699b933.png",
-          "sha256": "3a896699b9331e0ccc40d74cd622dfbcf1f7e701f4676788abb53c3e58497597",
-          "source": "https://assets.kitor.click/banners/toonstruck/he/3a896699b933.png"
+          "url": "https://assets.kitor.click/banners/toonstruck/en/b1cf8760671b.jpg",
+          "sha256": "b1cf8760671bf97cf1e2e5ff22075a88ba4e913c2f490e1b71e450c0d4aa672e",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/369830/library_hero.jpg"
         },
         {
           "role": "en",
-          "url": "/banners/toonstruck/e6be23b05f20.png",
+          "url": "https://assets.kitor.click/banners/toonstruck/en/e6be23b05f20.png",
           "sha256": "e6be23b05f20b4df6b218c3a3db6e8cd3459f3bd6419ce08fa9ca12436826b8a",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/369830/logo.png"
+        },
+        {
+          "role": "flat",
+          "url": "https://assets.kitor.click/banners/toonstruck/he/3a896699b933.png",
+          "sha256": "3a896699b9331e0ccc40d74cd622dfbcf1f7e701f4676788abb53c3e58497597",
+          "source": "https://assets.kitor.click/banners/toonstruck/he/3a896699b933.png"
         }
       ],
       "hebrew": "טונסטרק"
@@ -481,22 +349,10 @@
       "edition": "Gobliins 2: The Prince Buffoon",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/gob2/he/864d7f4c2ad8.png",
           "sha256": "864d7f4c2ad845458fc54cc66b532612b28af5ce40b074acfa615886d10710c8",
           "source": "https://assets.kitor.click/banners/gob2/he/864d7f4c2ad8.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/gob2/he/864d7f4c2ad8.png",
-          "sha256": "864d7f4c2ad845458fc54cc66b532612b28af5ce40b074acfa615886d10710c8",
-          "source": "https://assets.kitor.click/banners/gob2/he/864d7f4c2ad8.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/gob2/b9fb72b0be34.jpg",
-          "sha256": "b9fb72b0be3449aec5ae11661e88f181b12ed92e7d69f850cb9faef5cdb1252e",
-          "source": "https://images-2.gog-statics.com/f1b8a11104007a071b3b6e4b3ca3a38cfff5de945a8d08bb5d87ed6000223b09_glx_logo_2x.jpg"
         }
       ],
       "hebrew": "גובלינים 2"
@@ -507,21 +363,21 @@
       "source": [
         {
           "role": "background",
-          "url": "https://assets.kitor.click/banners/tlj/he/92f9bfc8b368.png",
-          "sha256": "92f9bfc8b368a4b227bc16888fc44dd39b22b221da23cd26b8da29bbf32a687a",
-          "source": "https://assets.kitor.click/banners/tlj/he/92f9bfc8b368.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/tlj/he/92f9bfc8b368.png",
-          "sha256": "92f9bfc8b368a4b227bc16888fc44dd39b22b221da23cd26b8da29bbf32a687a",
-          "source": "https://assets.kitor.click/banners/tlj/he/92f9bfc8b368.png"
+          "url": "https://assets.kitor.click/banners/tlj/en/4f3f042ddf41.jpg",
+          "sha256": "4f3f042ddf4103c0d1582aaeb688b3ec1ca38ab41e7cb50877c9b74ec24f8a34",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6310/library_hero.jpg"
         },
         {
           "role": "en",
-          "url": "/banners/tlj/cd202265534d.png",
+          "url": "https://assets.kitor.click/banners/tlj/en/cd202265534d.png",
           "sha256": "cd202265534de180d640c6608fcb725c37e50726321616b81783bae691b65dcb",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6310/logo.png"
+        },
+        {
+          "role": "flat",
+          "url": "https://assets.kitor.click/banners/tlj/he/92f9bfc8b368.png",
+          "sha256": "92f9bfc8b368a4b227bc16888fc44dd39b22b221da23cd26b8da29bbf32a687a",
+          "source": "https://assets.kitor.click/banners/tlj/he/92f9bfc8b368.png"
         }
       ],
       "hebrew": "המסע הארוך ביותר"
@@ -532,21 +388,21 @@
       "source": [
         {
           "role": "background",
-          "url": "https://assets.kitor.click/banners/sky/he/77654eee1d8e.png",
-          "sha256": "77654eee1d8e21f385d35158e93c77d5ce796e72e54e79a8ec5d6d7bba3f9847",
-          "source": "https://assets.kitor.click/banners/sky/he/77654eee1d8e.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/sky/he/77654eee1d8e.png",
-          "sha256": "77654eee1d8e21f385d35158e93c77d5ce796e72e54e79a8ec5d6d7bba3f9847",
-          "source": "https://assets.kitor.click/banners/sky/he/77654eee1d8e.png"
+          "url": "https://assets.kitor.click/banners/sky/en/83240f9f75dc.jpg",
+          "sha256": "83240f9f75dc45a41765a8a907f375007d94ff3e235625dd77fa5e7369522203",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1368340/library_hero.jpg"
         },
         {
           "role": "en",
-          "url": "/banners/sky/031a17963ca0.png",
+          "url": "https://assets.kitor.click/banners/sky/en/031a17963ca0.png",
           "sha256": "031a17963ca08b29b28e7a4c89215a149da31c245067669d699a50b3d6c440ca",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1368340/logo.png"
+        },
+        {
+          "role": "flat",
+          "url": "https://assets.kitor.click/banners/sky/he/77654eee1d8e.png",
+          "sha256": "77654eee1d8e21f385d35158e93c77d5ce796e72e54e79a8ec5d6d7bba3f9847",
+          "source": "https://assets.kitor.click/banners/sky/he/77654eee1d8e.png"
         }
       ],
       "hebrew": "מתחת לשמי הפלדה"
@@ -557,21 +413,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/stanley-parable/7e89b0c1dd27.jpg",
+          "url": "https://assets.kitor.click/banners/stanley-parable/en/7e89b0c1dd27.jpg",
           "sha256": "7e89b0c1dd27f8485ee34b8c96b65ab1d93119c2fd3ad3e098dda62b79e34ff1",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221910/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/stanley-parable/en/45cd6a2824d8.png",
+          "sha256": "45cd6a2824d84a8b38838d06e63f72eab458a4d1729958d38e5915a66ad5ea50",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221910/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/stanley-parable/he/72ebee5ad1a9.png",
           "sha256": "72ebee5ad1a981fb01112aeb66869e8f2ed42a829f93c6541c4d352b78e8f40f",
           "source": "https://assets.kitor.click/banners/stanley-parable/he/72ebee5ad1a9.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/stanley-parable/45cd6a2824d8.png",
-          "sha256": "45cd6a2824d84a8b38838d06e63f72eab458a4d1729958d38e5915a66ad5ea50",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221910/logo.png"
         }
       ],
       "hebrew": "המשל של סטנלי"
@@ -582,21 +438,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/tesla-effect/6e814254eceb.jpg",
+          "url": "https://assets.kitor.click/banners/tesla-effect/en/6e814254eceb.jpg",
           "sha256": "6e814254eceb6050fb1e40560aab67cf693b0713b8228631f3be1436ac77b475",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/261510/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/tesla-effect/en/f0e25fc464f4.png",
+          "sha256": "f0e25fc464f4ad96ff98ee00c3935e0f8aceb3856ee097c168e83665ca3c43cf",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/261510/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/tesla-effect/he/e3da19cc8027.png",
           "sha256": "e3da19cc802739d82fc2682cc5c909629c82764b0945a16ff1b8fd7c6984abbc",
           "source": "https://assets.kitor.click/banners/tesla-effect/he/e3da19cc8027.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/tesla-effect/f0e25fc464f4.png",
-          "sha256": "f0e25fc464f4ad96ff98ee00c3935e0f8aceb3856ee097c168e83665ca3c43cf",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/261510/logo.png"
         }
       ],
       "hebrew": "אפקט טסלה"
@@ -607,21 +463,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/ethan-carter/5ba596bc83b7.jpg",
+          "url": "https://assets.kitor.click/banners/ethan-carter/en/5ba596bc83b7.jpg",
           "sha256": "5ba596bc83b7efa3a252ddeb2e393aa2ca4990952aa5ac58aa80996c89f6379b",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/258520/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/ethan-carter/en/99ca626b1be2.png",
+          "sha256": "99ca626b1be2642a7d50bf37a4d8d891dacf05711c164ac1587c32c39ff1607e",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/258520/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/ethan-carter/he/55f9f27d05e3.png",
           "sha256": "55f9f27d05e32f04891b2972cde3709082eb3a8441582c190dd4f1f58cfebcc4",
           "source": "https://assets.kitor.click/banners/ethan-carter/he/55f9f27d05e3.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/ethan-carter/99ca626b1be2.png",
-          "sha256": "99ca626b1be2642a7d50bf37a4d8d891dacf05711c164ac1587c32c39ff1607e",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/258520/logo.png"
         }
       ],
       "hebrew": "ההיעלמות של איתן קרטר"
@@ -632,21 +488,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/life-is-strange/bbb3cef83fed.jpg",
+          "url": "https://assets.kitor.click/banners/life-is-strange/en/bbb3cef83fed.jpg",
           "sha256": "bbb3cef83feda2c069bbee3eddaf8eab63257b7aaec9fbb07a97717fb4150100",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319630/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/life-is-strange/en/5be88f2d887a.png",
+          "sha256": "5be88f2d887a39e3c7d5c012e47cf4cbed4f26c7e7127daf9c420b3cf9ef199e",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319630/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/life-is-strange/he/1d021c8858c1.png",
           "sha256": "1d021c8858c1dcb4e40a10cc1c749e89696934bb28a498b4b6e2155efb9a8b9a",
           "source": "https://assets.kitor.click/banners/life-is-strange/he/1d021c8858c1.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/life-is-strange/5be88f2d887a.png",
-          "sha256": "5be88f2d887a39e3c7d5c012e47cf4cbed4f26c7e7127daf9c420b3cf9ef199e",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319630/logo.png"
         }
       ],
       "hebrew": "החיים מוזרים"
@@ -657,21 +513,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/portal2/553cfc3ae693.jpg",
+          "url": "https://assets.kitor.click/banners/portal2/en/553cfc3ae693.jpg",
           "sha256": "553cfc3ae693fb971c4e355890347697c535274bb232e1d72126a97a202aa9b4",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/portal2/en/f8bf75478c9c.png",
+          "sha256": "f8bf75478c9c2731c8ede1dce2408b7ea57922f0ad49161ef02f517708d53dd7",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/portal2/he/0715bc413735.png",
           "sha256": "0715bc41373590ef462a668d9e676de4353ad26dabaf3ed60c16bcfd7736c84e",
           "source": "https://assets.kitor.click/banners/portal2/he/0715bc413735.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/portal2/f8bf75478c9c.png",
-          "sha256": "f8bf75478c9c2731c8ede1dce2408b7ea57922f0ad49161ef02f517708d53dd7",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/logo.png"
         }
       ],
       "hebrew": "פורטל 2"
@@ -682,21 +538,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/journey-down1/941874eed252.jpg",
+          "url": "https://assets.kitor.click/banners/journey-down1/en/941874eed252.jpg",
           "sha256": "941874eed252145bad83d933a5c39c4bad3cee062d664198061b2abf442f83ed",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220090/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/journey-down1/en/3f4978994c7c.png",
+          "sha256": "3f4978994c7ccdf433251804fc93ccf9f8101946a4f275714e01d3686a472667",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220090/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/journey-down1/he/0a369fdfc82d.png",
           "sha256": "0a369fdfc82df3ccddb7a5cdb7d284f23aaa95b1c1044076bd473ea8cb5e4149",
           "source": "https://assets.kitor.click/banners/journey-down1/he/0a369fdfc82d.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/journey-down1/3f4978994c7c.png",
-          "sha256": "3f4978994c7ccdf433251804fc93ccf9f8101946a4f275714e01d3686a472667",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220090/logo.png"
         }
       ],
       "hebrew": "המסע למטה"
@@ -707,21 +563,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/kathy-rain-dc/c98e8bd14a41.jpg",
+          "url": "https://assets.kitor.click/banners/kathy-rain-dc/en/c98e8bd14a41.jpg",
           "sha256": "c98e8bd14a41ee9c4b47dcd3ea1478f4382f3936bdf55d39c8ac5a3bc2047e5f",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1395030/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/kathy-rain-dc/en/013b99eb1fd4.png",
+          "sha256": "013b99eb1fd40c788d6f753432d7a16a957e04b63865ba56c68a2111b9f72b0c",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1395030/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/kathy-rain-dc/he/02be6af12fe1.png",
           "sha256": "02be6af12fe1b7ed04b8bb9f448b53decc70245de79c1fd06ba2de3b771cfadd",
           "source": "https://assets.kitor.click/banners/kathy-rain-dc/he/02be6af12fe1.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/kathy-rain-dc/013b99eb1fd4.png",
-          "sha256": "013b99eb1fd40c788d6f753432d7a16a957e04b63865ba56c68a2111b9f72b0c",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1395030/logo.png"
         }
       ],
       "hebrew": "קתי ריין"
@@ -732,21 +588,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/drifter/9eff77634506.jpg",
+          "url": "https://assets.kitor.click/banners/drifter/en/9eff77634506.jpg",
           "sha256": "9eff7763450643d170ec91c5ca9fdeffb210b628377d3f79b3f84a5af75d41f0",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1170570/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/drifter/en/b3e5c79a24d4.png",
+          "sha256": "b3e5c79a24d4b14f68751fbda82090c9bde1616333b5aaaba7fbb68a76cc9964",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1170570/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/drifter/he/0e5112782cfb.png",
           "sha256": "0e5112782cfbc76e1cc7ce753d526b25e2e9d2b662ebf2911930742af52838da",
           "source": "https://assets.kitor.click/banners/drifter/he/0e5112782cfb.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/drifter/b3e5c79a24d4.png",
-          "sha256": "b3e5c79a24d4b14f68751fbda82090c9bde1616333b5aaaba7fbb68a76cc9964",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1170570/logo.png"
         }
       ],
       "hebrew": "הנווד"
@@ -757,21 +613,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/nelly-cootalot/1eee5fd24544.jpg",
+          "url": "https://assets.kitor.click/banners/nelly-cootalot/en/1eee5fd24544.jpg",
           "sha256": "1eee5fd24544a56db72065472eb925d91186d12b8ac259b6c5e554e0f6b03142",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/317320/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/nelly-cootalot/en/c17cd0f5a006.png",
+          "sha256": "c17cd0f5a006ae61a6732999ad0015d5613c382379b5f8d47e611e26e1a673e1",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/317320/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/nelly-cootalot/he/e6613a4e2a18.png",
           "sha256": "e6613a4e2a18f0752cf30729058c9a47f0ca96316c31854b271a56f0b8bc6ed8",
           "source": "https://assets.kitor.click/banners/nelly-cootalot/he/e6613a4e2a18.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/nelly-cootalot/c17cd0f5a006.png",
-          "sha256": "c17cd0f5a006ae61a6732999ad0015d5613c382379b5f8d47e611e26e1a673e1",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/317320/logo.png"
         }
       ],
       "hebrew": "נלי קוטלוט: צי העופות"
@@ -782,21 +638,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/owlboy/897b0ba0dca0.jpg",
+          "url": "https://assets.kitor.click/banners/owlboy/en/897b0ba0dca0.jpg",
           "sha256": "897b0ba0dca0e29da23b658cd5b308cb59544781cc3e15984cd9382e14488b41",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/115800/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/owlboy/en/a0b6cf5ec7f5.png",
+          "sha256": "a0b6cf5ec7f56b1e835c42ae781f6c1b1ba8620a3172882162d229e5c776791a",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/115800/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/owlboy/he/845cfdee5dd8.png",
           "sha256": "845cfdee5dd859633a774e8b2901cff5150ab2980fd7e50a9e8763cd2e841ccc",
           "source": "https://assets.kitor.click/banners/owlboy/he/845cfdee5dd8.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/owlboy/a0b6cf5ec7f5.png",
-          "sha256": "a0b6cf5ec7f56b1e835c42ae781f6c1b1ba8620a3172882162d229e5c776791a",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/115800/logo.png"
         }
       ],
       "hebrew": "ילד הינשוף"
@@ -806,22 +662,10 @@
       "edition": "Day of the Tentacle (Classic)",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/tentacle/he/1296b65d4f53.png",
           "sha256": "1296b65d4f5331e95bb39f770cb83a6d127f888c722f973bd823277a540270b2",
           "source": "https://assets.kitor.click/banners/tentacle/he/1296b65d4f53.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/tentacle/he/1296b65d4f53.png",
-          "sha256": "1296b65d4f5331e95bb39f770cb83a6d127f888c722f973bd823277a540270b2",
-          "source": "https://assets.kitor.click/banners/tentacle/he/1296b65d4f53.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/tentacle/6abd9ff32387.jpg",
-          "sha256": "6abd9ff32387068cdd25b28bfcc5522751fd927b7895fd9ed518d5838b62f7f5",
-          "source": "https://upload.wikimedia.org/wikipedia/en/7/79/Day_of_the_Tentacle_artwork.jpg"
         }
       ],
       "hebrew": "יומו של הטנטקל"
@@ -832,21 +676,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/day-of-the-tentacle-remastered/3d1a7ace383c.jpg",
+          "url": "https://assets.kitor.click/banners/day-of-the-tentacle-remastered/en/3d1a7ace383c.jpg",
           "sha256": "3d1a7ace383cae6b91fbfccc0640e9c8586b14f142252174f3e4bc552b9e2998",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388210/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/day-of-the-tentacle-remastered/en/401d1918e4eb.png",
+          "sha256": "401d1918e4eb6a22aaf313cb05bcfb757341f03cf41619925b488dedfafad4e1",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388210/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/day-of-the-tentacle-remastered/he/39500ef8d9b8.png",
           "sha256": "39500ef8d9b8dd99911af1a4856c6693decb58ade84e797fac7e02eb3e6cfac2",
           "source": "https://assets.kitor.click/banners/day-of-the-tentacle-remastered/he/39500ef8d9b8.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/day-of-the-tentacle-remastered/401d1918e4eb.png",
-          "sha256": "401d1918e4eb6a22aaf313cb05bcfb757341f03cf41619925b488dedfafad4e1",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388210/logo.png"
         }
       ],
       "hebrew": "יומו של הטנטקל"
@@ -857,21 +701,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/grim-fandango-remastered/a905e80c9f77.jpg",
+          "url": "https://assets.kitor.click/banners/grim-fandango-remastered/en/a905e80c9f77.jpg",
           "sha256": "a905e80c9f771036d8ba0c2947a6155f6056107d1a373beb281df962b2b56038",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/316790/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/grim-fandango-remastered/en/00c39048dd7d.png",
+          "sha256": "00c39048dd7daae371a33c35f8291466571e0f9b0dd667bf4c24fc10e3a7838d",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/316790/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/grim-fandango-remastered/he/c1f95d8b730e.png",
           "sha256": "c1f95d8b730e2175f979aaec5cfa223d8e5ce13cb713b78f85dd5e6b1f3dabf8",
           "source": "https://assets.kitor.click/banners/grim-fandango-remastered/he/c1f95d8b730e.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/grim-fandango-remastered/00c39048dd7d.png",
-          "sha256": "00c39048dd7daae371a33c35f8291466571e0f9b0dd667bf4c24fc10e3a7838d",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/316790/logo.png"
         }
       ],
       "hebrew": "גרים פנדנגו"
@@ -881,22 +725,10 @@
       "edition": "The Secret of Monkey Island: Special Edition (Native Remastered)",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/monkey-se-native/he/ede1afee8048.png",
           "sha256": "ede1afee804833460467a8b88b0be0f64c7b2785ab2c527db2f2258d440eb07a",
           "source": "https://assets.kitor.click/banners/monkey-se-native/he/ede1afee8048.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/monkey-se-native/he/ede1afee8048.png",
-          "sha256": "ede1afee804833460467a8b88b0be0f64c7b2785ab2c527db2f2258d440eb07a",
-          "source": "https://assets.kitor.click/banners/monkey-se-native/he/ede1afee8048.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/monkey-se-native/94bee3abcf8b.jpg",
-          "sha256": "94bee3abcf8b2e32f07f6c55bb6f2249f3b31cd25a0dba37e98faec49a7d6e32",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/32360/header.jpg"
         }
       ],
       "hebrew": "הסוד של אי הקופים"
@@ -906,22 +738,10 @@
       "edition": "Monkey Island 2: LeChuck's Revenge Special Edition (Native Remastered)",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/monkey2-se-native/he/0ab91ddea2cf.png",
           "sha256": "0ab91ddea2cf8bd8daeae891fb63207b0a3ee1abce75f5b49bdf2b9964eef0e3",
           "source": "https://assets.kitor.click/banners/monkey2-se-native/he/0ab91ddea2cf.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/monkey2-se-native/he/0ab91ddea2cf.png",
-          "sha256": "0ab91ddea2cf8bd8daeae891fb63207b0a3ee1abce75f5b49bdf2b9964eef0e3",
-          "source": "https://assets.kitor.click/banners/monkey2-se-native/he/0ab91ddea2cf.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/monkey2-se-native/8c16635e76b7.jpg",
-          "sha256": "8c16635e76b7003fe76083bfde48c7544e75ed6a133d6d17d90364c71a8a0514",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/32460/header.jpg"
         }
       ],
       "hebrew": "אי הקופים 2 נקמתו של לצ׳אק"
@@ -932,21 +752,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/silver-pines/bd7ffe07dbea.jpg",
+          "url": "https://assets.kitor.click/banners/silver-pines/en/bd7ffe07dbea.jpg",
           "sha256": "bd7ffe07dbeabff64be915e9b40757f219e75d20b10723c7b138d8f55d92434b",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2333000/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/silver-pines/en/4085a86a298e.png",
+          "sha256": "4085a86a298ecd865383f0fa22e7511961d8d091692f897b97f0a49b61509858",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2333000/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/silver-pines/he/9f5bdaa02def.png",
           "sha256": "9f5bdaa02defb1bcd18aeade888f05c55a568b8b04f685aad2917b0d53eb0dd6",
           "source": "https://assets.kitor.click/banners/silver-pines/he/9f5bdaa02def.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/silver-pines/4085a86a298e.png",
-          "sha256": "4085a86a298ecd865383f0fa22e7511961d8d091692f897b97f0a49b61509858",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2333000/logo.png"
         }
       ],
       "hebrew": "סילבר פיינס"
@@ -957,21 +777,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/jenny-leclue/71492f6a692f.jpg",
+          "url": "https://assets.kitor.click/banners/jenny-leclue/en/71492f6a692f.jpg",
           "sha256": "71492f6a692ff355f291415a9ade92b102de6fe7ebf2f15770d24dd53ae21cde",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319870/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/jenny-leclue/en/3e7a1c71b2de.png",
+          "sha256": "3e7a1c71b2de27720eb7e4ab4fe6ca59fa8b96a24a60800109e9a7d568614d19",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319870/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/jenny-leclue/he/64bf594d7ff5.png",
           "sha256": "64bf594d7ff5218e2dd9f8da0695a14f1e2bde0819c67aa3d4899113dec7e86a",
           "source": "https://assets.kitor.click/banners/jenny-leclue/he/64bf594d7ff5.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/jenny-leclue/3e7a1c71b2de.png",
-          "sha256": "3e7a1c71b2de27720eb7e4ab4fe6ca59fa8b96a24a60800109e9a7d568614d19",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319870/logo.png"
         }
       ],
       "hebrew": "ג׳ני לקלו – הבלשית"
@@ -982,21 +802,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/disco-elysium/0b09f7a45275.jpg",
+          "url": "https://assets.kitor.click/banners/disco-elysium/en/0b09f7a45275.jpg",
           "sha256": "0b09f7a452755efb4f3d4852c8bfa494e82a337947ad665fe3aec4ee89621578",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/disco-elysium/en/9ce5b73b77aa.png",
+          "sha256": "9ce5b73b77aa569e6b6d90c6d7faaed2e6fae129dde198cb1820e569b35c98e0",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/disco-elysium/he/483eff4982ff.png",
           "sha256": "483eff4982ff281379d812032e53488dbb1b1330efe1523d6aa23972b35f9f6c",
           "source": "https://assets.kitor.click/banners/disco-elysium/he/483eff4982ff.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/disco-elysium/9ce5b73b77aa.png",
-          "sha256": "9ce5b73b77aa569e6b6d90c6d7faaed2e6fae129dde198cb1820e569b35c98e0",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/logo.png"
         }
       ],
       "hebrew": "דיסקו אליסיום"
@@ -1006,22 +826,10 @@
       "edition": "Moomin: Midsummer Madness",
       "source": [
         {
-          "role": "background",
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/moomin-midsummer-madness/he/bcf0554b4e91.png",
           "sha256": "bcf0554b4e91fda77ced01bcd0779b00e0864951c13d18f0aa1f82450662f1b5",
           "source": "https://assets.kitor.click/banners/moomin-midsummer-madness/he/bcf0554b4e91.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/moomin-midsummer-madness/he/bcf0554b4e91.png",
-          "sha256": "bcf0554b4e91fda77ced01bcd0779b00e0864951c13d18f0aa1f82450662f1b5",
-          "source": "https://assets.kitor.click/banners/moomin-midsummer-madness/he/bcf0554b4e91.png"
-        },
-        {
-          "role": "en",
-          "url": "https://assets.kitor.click/banners/moomin-midsummer-madness/en/dbed97c72867.jpg",
-          "sha256": "dbed97c7286778366bae955487cbc4a3fa8d685aeb16f0dffb577cdd77112446",
-          "source": "https://assets.kitor.click/banners/moomin-midsummer-madness/en/dbed97c72867.jpg"
         }
       ],
       "hebrew": "מומינים: ההצגה הגדולה"
@@ -1032,21 +840,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/shivah/339eadbcc3ef.png",
-          "sha256": "339eadbcc3efa99a0da3999bf96d47f7a1237fc56da2523edb02716d9c59a03e",
-          "source": "https://assets.kitor.click/banners/shivah/he/339eadbcc3ef.png"
-        },
-        {
-          "role": "he",
-          "url": "/banners/shivah/339eadbcc3ef.png",
-          "sha256": "339eadbcc3efa99a0da3999bf96d47f7a1237fc56da2523edb02716d9c59a03e",
-          "source": "https://assets.kitor.click/banners/shivah/he/339eadbcc3ef.png"
+          "url": "https://assets.kitor.click/banners/shivah/en/d4e9fd67cb23.jpg",
+          "sha256": "d4e9fd67cb23736109fb2918bb07949c0107525687161981c72b9d761d799e51",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252370/library_hero.jpg"
         },
         {
           "role": "en",
-          "url": "/banners/shivah/a508b84c7b1a.png",
+          "url": "https://assets.kitor.click/banners/shivah/en/a508b84c7b1a.png",
           "sha256": "a508b84c7b1a15808e49281612b6c08fd68651aa170583da3529b1679135b678",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252370/logo.png"
+        },
+        {
+          "role": "flat",
+          "url": "https://assets.kitor.click/banners/shivah/he/339eadbcc3ef.png?v=339eadbcc3ef",
+          "sha256": "339eadbcc3efa99a0da3999bf96d47f7a1237fc56da2523edb02716d9c59a03e",
+          "source": "https://assets.kitor.click/banners/shivah/he/339eadbcc3ef.png?v=339eadbcc3ef"
         }
       ],
       "hebrew": "השבעה"
@@ -1057,21 +865,21 @@
       "source": [
         {
           "role": "background",
-          "url": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png",
-          "sha256": "64dbd5c52e2bddfc15f706c33e7397fb8006eca6c04580d2f12cc20eeb31a3ed",
-          "source": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png"
-        },
-        {
-          "role": "he",
-          "url": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png",
-          "sha256": "64dbd5c52e2bddfc15f706c33e7397fb8006eca6c04580d2f12cc20eeb31a3ed",
-          "source": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png"
+          "url": "https://assets.kitor.click/banners/gemini-rue/en/75df3d6f9112.jpg",
+          "sha256": "75df3d6f91126df42c85ce74976295ec41e1e78ab5e54babcf2a18decb69f361",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/80310/library_hero.jpg"
         },
         {
           "role": "en",
-          "url": "/banners/gemini-rue/7e1aa4a9ad25.png",
+          "url": "https://assets.kitor.click/banners/gemini-rue/en/7e1aa4a9ad25.png",
           "sha256": "7e1aa4a9ad25ee423cd3223313cbc710ef797177796ac3364c719f0dd7f3ade6",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/80310/logo.png"
+        },
+        {
+          "role": "flat",
+          "url": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png",
+          "sha256": "64dbd5c52e2bddfc15f706c33e7397fb8006eca6c04580d2f12cc20eeb31a3ed",
+          "source": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png"
         }
       ],
       "hebrew": "קללת תאומים"
@@ -1087,16 +895,16 @@
           "source": "https://assets.kitor.click/banners/truberbrook/en/dbffdca61597.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/truberbrook/en/c309c74e1a91.png",
+          "sha256": "c309c74e1a91d89caa08ac82f54b4dbe0dcc3bf2e3a85bde85e8c9c266ad37b8",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/757300/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/truberbrook/he/458438218335.png",
           "sha256": "4584382183351075a2961ca92f54124360767291b1a072881b378d433e7597a7",
           "source": "https://assets.kitor.click/banners/truberbrook/he/458438218335.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/truberbrook/c309c74e1a91.png",
-          "sha256": "c309c74e1a91d89caa08ac82f54b4dbe0dcc3bf2e3a85bde85e8c9c266ad37b8",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/757300/logo.png"
         }
       ],
       "hebrew": "טרוברברוק"
@@ -1107,21 +915,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/full-throttle-remastered/ab3d0cd261dd.jpg",
+          "url": "https://assets.kitor.click/banners/full-throttle-remastered/en/ab3d0cd261dd.jpg",
           "sha256": "ab3d0cd261dd669fc7828a236941c30ad96e902d7c877183337c6532649eeadd",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228360/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/full-throttle-remastered/en/0d422c0d9cc6.png",
+          "sha256": "0d422c0d9cc62c847f7f5271433d8a0fca941228530af892618d495926ccd87c",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228360/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/full-throttle-remastered/he/5efc54efddb9.webp",
           "sha256": "5efc54efddb94a1275ee77964aa6f5979f5d542ef6f742a6e4cb66bb521af6d5",
           "source": "https://assets.kitor.click/banners/full-throttle-remastered/he/5efc54efddb9.webp"
-        },
-        {
-          "role": "en",
-          "url": "/banners/full-throttle-remastered/0d422c0d9cc6.png",
-          "sha256": "0d422c0d9cc62c847f7f5271433d8a0fca941228530af892618d495926ccd87c",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228360/logo.png"
         }
       ],
       "hebrew": "הילוך שיא"
@@ -1132,21 +940,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/unavowed/fa5868a4c1ee.jpg",
+          "url": "https://assets.kitor.click/banners/unavowed/en/fa5868a4c1ee.jpg",
           "sha256": "fa5868a4c1ee421440e2fd9644d8a71a830ab59334126984892ec3c688909ee3",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/336140/library_hero.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/unavowed/en/84e9a22832aa.png",
+          "sha256": "84e9a22832aae893cd06330477c9c82f3317491684ca7f35d388bf5a252e3c1b",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/336140/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/unavowed/he/2fe2ea8151e7.png",
           "sha256": "2fe2ea8151e7769acaa8eb01b080a5b1e733378f8ca84fdcd2505a207cebb72f",
           "source": "https://assets.kitor.click/banners/unavowed/he/2fe2ea8151e7.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/unavowed/84e9a22832aa.png",
-          "sha256": "84e9a22832aae893cd06330477c9c82f3317491684ca7f35d388bf5a252e3c1b",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/336140/logo.png"
         }
       ],
       "hebrew": "הנסתרים"
@@ -1157,21 +965,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/banners/broken-sword-reforged/5dfbd5b24cd9.jpg",
+          "url": "https://assets.kitor.click/banners/broken-sword-reforged/he/5dfbd5b24cd9.jpg",
           "sha256": "5dfbd5b24cd9792459ed1443731dc8f0de6bb2a86fccc8933f250c89342320b9",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2544110/f52b49bc93e30927c9c83a8f3414208cb5144dcb/library_hero.jpg"
         },
         {
-          "role": "he",
-          "url": "https://assets.kitor.click/covers/broken-sword-reforged/he/65337e87e0ba.png",
-          "sha256": "65337e87e0ba415016975cd481acbbb61bfef586064373562343d8b5305e34fa",
-          "source": "https://assets.kitor.click/covers/broken-sword-reforged/he/65337e87e0ba.png"
-        },
-        {
           "role": "en",
-          "url": "/banners/broken-sword-reforged/cf2a306d4fce.png",
+          "url": "https://assets.kitor.click/banners/broken-sword-reforged/en/cf2a306d4fce.png",
           "sha256": "cf2a306d4fce85a94586d8d022cc50a973fe66d42e81a07e4587200b129df93b",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2544110/logo.png"
+        },
+        {
+          "role": "flat",
+          "url": "https://assets.kitor.click/banners/broken-sword-reforged/he/5dfbd5b24cd9.jpg",
+          "sha256": "5dfbd5b24cd9792459ed1443731dc8f0de6bb2a86fccc8933f250c89342320b9",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2544110/f52b49bc93e30927c9c83a8f3414208cb5144dcb/library_hero.jpg"
         }
       ],
       "hebrew": "חרב שבורה: צל אבירי המקדש — Reforged"
@@ -1187,16 +995,16 @@
           "source": "https://assets.kitor.click/banners/oxenfree/en/d091472fd716.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/oxenfree/en/4bd961b3a6ae.png",
+          "sha256": "4bd961b3a6aee89b67f45aab04c9098425d9d64685b61369755a9ff5f3a8f1cc",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388880/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/oxenfree/he/0ee6c4a07188.png",
           "sha256": "0ee6c4a071885f211009e9d6a41761f154fcd167d9a33460aa5599837cf60f95",
           "source": "https://assets.kitor.click/banners/oxenfree/he/0ee6c4a07188.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/oxenfree/4bd961b3a6ae.png",
-          "sha256": "4bd961b3a6aee89b67f45aab04c9098425d9d64685b61369755a9ff5f3a8f1cc",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388880/logo.png"
         }
       ],
       "hebrew": "אוקסנפרי"
@@ -1207,21 +1015,21 @@
       "source": [
         {
           "role": "background",
-          "url": "/open-roads-banner.webp",
-          "sha256": "444b908451cec8aca67c45039276af8aada2968d9a1bcd579754e3752bed57db",
-          "source": "kitor/public/open-roads-banner.webp"
-        },
-        {
-          "role": "he",
-          "url": "/open-roads-banner.webp",
-          "sha256": "444b908451cec8aca67c45039276af8aada2968d9a1bcd579754e3752bed57db",
-          "source": "kitor/public/open-roads-banner.webp"
+          "url": "https://assets.kitor.click/banners/open-roads/en/5a9b59033ea8.jpg",
+          "sha256": "5a9b59033ea88d05e0efd774d111b4f00c51d88a8507ccf06d98e4d5a748b615",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1497360/library_hero.jpg"
         },
         {
           "role": "en",
-          "url": "/banners/open-roads/7b8130d4e172.png",
+          "url": "https://assets.kitor.click/banners/open-roads/en/7b8130d4e172.png",
           "sha256": "7b8130d4e1723e5ba4e413161cc9edb5519518e0ff6709021e1bd7da1b6f0b6f",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1497360/logo.png"
+        },
+        {
+          "role": "flat",
+          "url": "https://assets.kitor.click/banners/open-roads/he/444b908451ce.webp",
+          "sha256": "444b908451cec8aca67c45039276af8aada2968d9a1bcd579754e3752bed57db",
+          "source": "kitor/public/open-roads-banner.webp"
         }
       ]
     },
@@ -1236,16 +1044,16 @@
           "source": "https://assets.kitor.click/banners/the-first-tree/en/211ec7c5dc8f.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/the-first-tree/en/2f89e6fd153f.png",
+          "sha256": "2f89e6fd153fedec766fc533921eb2446563191eca23646a18c71681fcd9d023",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/555150/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/the-first-tree/he/c3d907f685b5.png",
           "sha256": "c3d907f685b502cf12db519257469ed49a2de402c6dee8c9b3977da21f408938",
           "source": "https://assets.kitor.click/banners/the-first-tree/he/c3d907f685b5.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/the-first-tree/2f89e6fd153f.png",
-          "sha256": "2f89e6fd153fedec766fc533921eb2446563191eca23646a18c71681fcd9d023",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/555150/logo.png"
         }
       ],
       "hebrew": "העץ הראשון"
@@ -1261,16 +1069,16 @@
           "source": "https://assets.kitor.click/banners/runaway/en/ca3fa319619d.jpg"
         },
         {
-          "role": "he",
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/runaway/en/65928f854d03.png",
+          "sha256": "65928f854d038a7a2df25392124d40e3a2faa67c26c43bdba2ca223d230fe259",
+          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7210/logo.png"
+        },
+        {
+          "role": "flat",
           "url": "https://assets.kitor.click/banners/runaway/he/88b8a623339b.png",
           "sha256": "88b8a623339bc1df06bd6aa1a7a097190cec2db89a8a5c2f4d9639dfb979d0fa",
           "source": "https://assets.kitor.click/banners/runaway/he/88b8a623339b.png"
-        },
-        {
-          "role": "en",
-          "url": "/banners/runaway/65928f854d03.png",
-          "sha256": "65928f854d038a7a2df25392124d40e3a2faa67c26c43bdba2ca223d230fe259",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7210/logo.png"
         }
       ]
     }

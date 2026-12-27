@@ -4,19 +4,17 @@
 
 The desktop catalog keeps the flat images in `kitor/src/data/game-banners.json` for
 older clients and fallback rendering. The corresponding `game-banner-layers.json`
-records the landscape, both titles and their positions. A signed catalog revision
+records the clean landscape, logo and title position. A signed catalog revision
 with a different Hebrew source uses its own artwork until the layout is reviewed.
 Games with separate `logo` and `logoHe` images can use those directly.
 
-`layers.json` records the edition, source, local or hosted URL and SHA-256 for
-each layer. The new source files are bundled in `kitor/public/banners`. The
-original images are intact. A legacy title can use a crop and a CSS polygon to
-show just its lettering. Where the only usable scene already contains the title,
-the image fades to a solid color over that part of the scene.
+`layers.json` records the edition, source, public URL and SHA-256 for
+each layer. Cloudflare R2 serves the artwork through `assets.kitor.click`.
+Use a transparent logo when available. Keep the original stylized banner in
+each language until a clean landscape and a separate logo are available.
 
-Measure `placement` from the left and top edges of the banner and `crop` from
-the left and top edges of the source image. Both use percentages. A clip polygon
-is relative to the cropped rectangle. Review both languages at the top of the
+Measure `placement` from the left and top edges of the banner in percentages.
+Review both languages at the top of the
 page, while scrolling, at the lower limit and on return. Check the narrow view,
 reduced motion and the sticky navigation before changing the source.
 

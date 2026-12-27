@@ -166,7 +166,7 @@
   },
   "shivah": {
     "aspectRatio": 2.1411901983663943,
-    "he": "/banners/shivah/339eadbcc3ef.png",
+    "he": "https://assets.kitor.click/banners/shivah/he/339eadbcc3ef.png?v=339eadbcc3ef",
     "en": "https://assets.kitor.click/banners/shivah/en/cd28104fa371.jpg"
   },
   "gemini-rue": {
@@ -188,7 +188,7 @@
     "aspectRatio": 3
   },
   "broken-sword-reforged": {
-    "he": "/banners/broken-sword-reforged/5dfbd5b24cd9.jpg",
+    "he": "https://assets.kitor.click/banners/broken-sword-reforged/he/5dfbd5b24cd9.jpg",
     "aspectRatio": 3.096774193548387
   },
   "oxenfree": {
@@ -197,7 +197,7 @@
     "aspectRatio": 3.093969144460028
   },
   "open-roads": {
-    "he": "/open-roads-banner.webp",
+    "he": "https://assets.kitor.click/banners/open-roads/he/444b908451ce.webp",
     "aspectRatio": 3
   },
   "the-first-tree": {
@@ -211,8 +211,8 @@
     "aspectRatio": 3.0997191011235956
   },
   "a-short-hike": {
-    "en": "/banners/a-short-hike/en.webp",
-    "he": "/banners/a-short-hike/he.webp",
+    "en": "https://assets.kitor.click/banners/a-short-hike/en/222138ca028f.webp",
+    "he": "https://assets.kitor.click/banners/a-short-hike/he/3e42f23a5362.webp",
     "aspectRatio": 3.096774193548387
   }
 }

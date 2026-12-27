@@ -4,19 +4,11 @@ import type { Tag } from "@kitor/registry";
 export type GameStatus = "ready" | "available" | "unowned" | "attention" | "original";
 /** Percentages of the banner, measured from its physical left and top edges. */
 export type BannerBox = { left: number; top: number; width: number; height: number };
-export type BannerTitle = {
-  src: string;
-  placement: BannerBox;
-  /** Bounds of the lettering in a legacy flattened image. */
-  crop?: BannerBox;
-  clip?: string;
-};
 export type BannerLayers = {
   background: string;
-  he: BannerTitle;
-  en: BannerTitle;
-  /** Keep the title-free part of a legacy landscape, fading into this color. */
-  fade?: { edge: "left" | "top"; from: number; to: number; color: string };
+  logo: string;
+  logoHe?: string;
+  placement: BannerBox;
 };
 export type Collection = "library" | "discovery";
 export type Studio = { id: string; name: string; logo?: string; logoOnDark?: boolean };
