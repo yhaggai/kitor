@@ -726,8 +726,12 @@
   color: var(--kt-muted);
   margin-block: 12px 24px;
 }
+.kt-details {
+  --kt-detail-navigation-height: calc(1.4em + 24px);
+}
 .kt-detail-navigation {
   top: var(--kt-account-height, 0px);
+  min-height: var(--kt-detail-navigation-height);
   z-index: 21;
   margin-bottom: 32px;
 }
@@ -1258,6 +1262,78 @@ fieldset.kt-manage-dropdown {
   height: 82%;
   width: 35%;
   object-fit: contain;
+}
+.kt-game-banner[data-layered] {
+  container-type: inline-size;
+}
+.kt-game-banner[data-layered] .kt-game-banner-art {
+  object-fit: cover;
+  filter: brightness(0.9);
+}
+.kt-game-banner-title {
+  position: absolute;
+  left: var(--banner-left);
+  top: var(--banner-top);
+  width: var(--banner-width);
+  height: var(--banner-height);
+  pointer-events: none;
+}
+.kt-game-banner[data-cropped] .kt-game-banner-title {
+  filter: drop-shadow(0 1px 2px #0009);
+}
+.kt-game-banner-frame {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.kt-game-banner-title .kt-game-banner-logo {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.kt-game-banner-title .kt-banner-fallback-title {
+  inset: 0;
+  color: white;
+  text-shadow:
+    0 1px 4px #000,
+    0 0 10px #000;
+  line-height: 1.05;
+  font-size: 4cqw;
+  text-wrap: balance;
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) and (animation-range: exit 0% exit 100%) {
+    .kt-game-banner[data-layered] {
+      view-timeline-name: --banner-exit;
+    }
+    .kt-detail-navigation + .kt-game-banner[data-layered] {
+      view-timeline-inset: calc(var(--kt-account-height, 0px) + var(--kt-detail-navigation-height))
+        0px;
+    }
+    .kt-game-banner-title {
+      animation: kt-banner-title linear both;
+      animation-timeline: --banner-exit;
+      animation-range: exit 0% exit var(--banner-travel);
+    }
+    .kt-game-banner[data-layered] .kt-game-banner-art {
+      animation: kt-banner-depth linear both;
+      animation-timeline: --banner-exit;
+      animation-range: exit 0% exit 100%;
+    }
+    @keyframes kt-banner-title {
+      to {
+        top: calc(var(--banner-top) + var(--banner-travel));
+      }
+    }
+    @keyframes kt-banner-depth {
+      to {
+        transform: translateY(75%);
+        filter: brightness(0.45);
+      }
+    }
+  }
 }
 .kt-game-banner--fallback {
   background:

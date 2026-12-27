@@ -1,6 +1,7 @@
 import type { Platforms } from "@kitor/registry";
 import type { RegistryArtwork } from "@kitor/registry/schema";
-import type { GameSummary } from "@kitor/ui";
+import type { BannerLayers, GameSummary } from "@kitor/ui";
+import bannerLayers from "@/data/game-banner-layers.json";
 import banners from "@/data/game-banners.json";
 import captures from "@/data/game-captures.json";
 import galleries from "@/data/game-galleries.json";
@@ -28,6 +29,23 @@ const classicTitles: Record<string, string> = {
 
 const screenshotsByGame: Record<string, GameSummary["screenshots"]> = { ...galleries, ...captures };
 
+// Only apply crops to the exact artwork they were measured against. A newer signed
+// banner can replace a bundled image without inheriting its old title or layout.
+function gameBanner(id: string, remote?: RegistryArtwork["banner"]): GameSummary["banner"] {
+  const banner = remote ?? (banners as Record<string, GameSummary["banner"]>)[id];
+  const layout = (
+    bannerLayers as Record<
+      string,
+      BannerLayers & {
+        source: string;
+        aspectRatio?: number;
+      }
+    >
+  )[id];
+  if (!layout || banner?.he !== layout.source) return banner;
+  return { ...banner, layers: layout, aspectRatio: layout.aspectRatio ?? banner.aspectRatio };
+}
+
 function artwork({
   scummvm_id: id,
   artwork: remote,
@@ -39,7 +57,7 @@ function artwork({
   const covers = getCatalogCovers(id, remote?.covers);
   return {
     screenshots: remote?.screenshots ?? screenshotsByGame[id],
-    banner: remote?.banner ?? (banners as Record<string, GameSummary["banner"]>)[id],
+    banner: gameBanner(id, remote?.banner),
     cover: getCoverSrc(cover_url) ?? undefined,
     covers,
     coverLanguage: "he",

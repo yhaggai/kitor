@@ -166,7 +166,7 @@
   },
   "shivah": {
     "aspectRatio": 2.1411901983663943,
-    "he": "https://assets.kitor.click/banners/shivah/he/339eadbcc3ef.png",
+    "he": "/banners/shivah/339eadbcc3ef.png",
     "en": "https://assets.kitor.click/banners/shivah/en/cd28104fa371.jpg"
   },
   "gemini-rue": {
@@ -188,7 +188,7 @@
     "aspectRatio": 3
   },
   "broken-sword-reforged": {
-    "he": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2544110/f52b49bc93e30927c9c83a8f3414208cb5144dcb/library_hero.jpg",
+    "he": "/banners/broken-sword-reforged/5dfbd5b24cd9.jpg",
     "aspectRatio": 3.096774193548387
   },
   "oxenfree": {
@@ -209,5 +209,10 @@
     "en": "https://assets.kitor.click/banners/runaway/en/ca3fa319619d.jpg",
     "he": "https://assets.kitor.click/banners/runaway/he/88b8a623339b.png",
     "aspectRatio": 3.0997191011235956
+  },
+  "a-short-hike": {
+    "en": "/banners/a-short-hike/en.webp",
+    "he": "/banners/a-short-hike/he.webp",
+    "aspectRatio": 3.096774193548387
   }
 }
