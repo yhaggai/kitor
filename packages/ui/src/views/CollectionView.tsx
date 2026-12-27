@@ -14,7 +14,7 @@ import { CategoryRow } from "./CategoryRow";
 
 const HOME_VIEW_STORAGE_KEY = "kitor-home-view";
 
-type HomeView = "categories" | "grid" | "studios" | "years";
+type HomeView = "categories" | "grid" | "publishers" | "studios" | "years";
 
 function MenuOption({
   value,
@@ -38,7 +38,9 @@ function MenuOption({
 function readHomeView(): HomeView {
   try {
     const view = globalThis.localStorage?.getItem(HOME_VIEW_STORAGE_KEY);
-    return view === "grid" || view === "studios" || view === "years" ? view : "categories";
+    return view === "publishers" || view === "grid" || view === "studios" || view === "years"
+      ? view
+      : "categories";
   } catch {
     return "categories";
   }
@@ -87,7 +89,10 @@ export function CollectionView({
   const isHome = collection === "discovery";
   const [homeView, setHomeView] = useState(readHomeView);
   const showCategories = isBrowsingHome && homeView === "categories";
-  const showStudios = isBrowsingHome && homeView === "studios";
+  const byPublisher = homeView === "publishers";
+  const showStudios = isBrowsingHome && (byPublisher || homeView === "studios");
+  const creditKey = byPublisher ? "publishers" : "originalDevelopers";
+  const sortPrefix = byPublisher ? "publisher" : "studio";
   const showYears = isBrowsingHome && homeView === "years";
 
   function changeHomeView(view: HomeView) {
@@ -103,8 +108,8 @@ export function CollectionView({
   const studios = new Map<string, { studio: Studio; games: GameSummary[] }>();
   if (showStudios) {
     for (const game of matches) {
-      const developers = new Map(game.originalDevelopers?.map((studio) => [studio.id, studio]));
-      for (const studio of developers.values()) {
+      const credits = new Map(game[creditKey]?.map((studio) => [studio.id, studio]));
+      for (const studio of credits.values()) {
         const row = studios.get(studio.id);
         if (row) row.games.push(game);
         else studios.set(studio.id, { studio, games: [game] });
@@ -132,7 +137,7 @@ export function CollectionView({
     homeSort === "release-oldest" ? a.localeCompare(b) : b.localeCompare(a)
   );
   const ungrouped = matches.filter((game) =>
-    showStudios ? !game.originalDevelopers?.length : !game.tags?.length
+    showStudios ? !game[creditKey]?.length : !game.tags?.length
   );
 
   function categorySortProps(id: string) {
@@ -226,6 +231,9 @@ export function CollectionView({
                     </MenuOption>
                     <MenuOption value="studios" disabled={!isBrowsingHome}>
                       {t("Studios")}
+                    </MenuOption>
+                    <MenuOption value="publishers" disabled={!isBrowsingHome}>
+                      {t("Group by publisher")}
                     </MenuOption>
                     <MenuOption value="years" disabled={!isBrowsingHome}>
                       {t("Release year")}
@@ -329,11 +337,10 @@ export function CollectionView({
                 <CategoryRow
                   key={studio.id}
                   title={studio.name}
-                  logo={studio.logo}
-                  logoOnDark={studio.logoOnDark}
+                  studio={studio}
                   games={studioGames}
                   onOpen={onOpen}
-                  {...categorySortProps(`studio:${studio.id}`)}
+                  {...categorySortProps(`${sortPrefix}:${studio.id}`)}
                 />
               ))}
               {yearRows.map(([year, yearGames]) => (
@@ -357,14 +364,16 @@ export function CollectionView({
                 <CategoryRow
                   title={t(
                     showStudios
-                      ? "Uncredited developers"
+                      ? byPublisher
+                        ? "Uncredited publishers"
+                        : "Uncredited developers"
                       : categories.length
                         ? "Other games"
                         : "All games"
                   )}
                   games={ungrouped}
                   onOpen={onOpen}
-                  {...categorySortProps(showStudios ? "studio:uncredited" : "uncategorized")}
+                  {...categorySortProps(showStudios ? `${sortPrefix}:uncredited` : "uncategorized")}
                 />
               )}
             </div>

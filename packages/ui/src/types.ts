@@ -3,13 +3,19 @@ import type { Tag } from "@kitor/registry";
 /** Presentation data only. Native game and patch models stay in the desktop app. */
 export type GameStatus = "ready" | "available" | "unowned" | "attention" | "original";
 export type Collection = "library" | "discovery";
-export type Studio = { id: string; name: string; logo?: string; logoOnDark?: boolean };
+export type Studio = {
+  id: string;
+  name: string;
+  logo?: string;
+  logoTone?: string;
+  emblem?: boolean;
+};
 export type GameSummary = {
   id: string;
   title: string;
   titleHe?: string;
   originalDevelopers?: Studio[];
-  publishers?: string[];
+  publishers?: Studio[];
   cover?: string;
   coverLanguage?: "en" | "he";
   banner?: {

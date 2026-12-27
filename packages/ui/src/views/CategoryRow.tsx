@@ -29,7 +29,7 @@ import {
   TrophyIcon,
   WandSparklesIcon,
 } from "../icons";
-import type { GameSummary } from "../types";
+import type { GameSummary, Studio } from "../types";
 
 type CategoryIcon = ComponentType<{
   ref?: Ref<AnimatedIconHandle>;
@@ -54,8 +54,7 @@ const categoryIcons: Record<GameCategory, CategoryIcon> = {
 export function CategoryRow({
   category,
   title,
-  logo,
-  logoOnDark,
+  studio,
   games,
   onOpen,
   sortOrder,
@@ -63,14 +62,15 @@ export function CategoryRow({
 }: {
   category?: GameCategory;
   title: string;
-  logo?: string;
-  logoOnDark?: boolean;
+  studio?: Studio;
   games: GameSummary[];
   onOpen: (game: GameSummary, element: HTMLButtonElement) => void;
   sortOrder: GameSortOrder;
   onSortChange: (order: GameSortOrder) => void;
 }) {
   const { t } = useTranslation();
+  const [failedLogo, setFailedLogo] = useState<string>();
+  const logo = studio?.logo !== failedLogo ? studio?.logo : undefined;
   const isHotKitor = category === Tag.HotKitor;
   const orderedGames =
     sortOrder === "default" && isHotKitor
@@ -120,26 +120,35 @@ export function CategoryRow({
         {/* Hover only plays decorative icon motion; the heading itself is not a control. */}
         {/* biome-ignore lint/a11y/noStaticElementInteractions: Decorative icon animation on title hover. */}
         <div
-          className="kt-category-title"
+          className={studio ? "kt-category-title kt-studio-title" : "kt-category-title"}
           onMouseEnter={() => iconRef.current?.startAnimation()}
           onMouseLeave={() => iconRef.current?.stopAnimation()}
         >
-          {logo ? (
-            <img
-              className={logoOnDark ? "kt-studio-logo kt-studio-logo--dark" : "kt-studio-logo"}
-              src={logo}
-              alt=""
-              width={72}
-              height={30}
-            />
+          {studio ? (
+            <h2 id={headingId} className="kt-studio-heading">
+              {logo ? (
+                <img
+                  className="kt-studio-logo"
+                  data-tone={studio.logoTone}
+                  src={logo}
+                  alt={studio.emblem ? "" : title}
+                  onError={() => setFailedLogo(logo)}
+                />
+              ) : (
+                <Gamepad2Icon size={28} />
+              )}
+              {(!logo || studio.emblem) && <bdi>{title}</bdi>}
+            </h2>
           ) : isHotKitor ? (
             <img className="kt-category-emoji" src={hotKitorEmoji} alt="" width={30} height={30} />
           ) : (
             <Icon ref={iconRef} size={22} />
           )}
-          <h2 id={headingId} dir="auto">
-            {title}
-          </h2>
+          {!studio && (
+            <h2 id={headingId} dir="auto">
+              {title}
+            </h2>
+          )}
         </div>
         <GameSort
           scope={title}
