@@ -3,8 +3,11 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { parse } from "csv-parse/sync";
 import { encode, fields, objects, rebuild } from "../../truberbrook/he/unity.ts";
 import { extendFonts } from "./atlas.ts";
+import { documents } from "./documents.ts";
 import { displayText, wrapHebrew } from "./glyph.ts";
 
+const docs = documents(process.argv[2]);
+const readable = new Set(docs.map((d) => d.body).filter(Boolean));
 const source = readFileSync(process.argv[2] + "/resources.assets");
 const changes = new Map<number, Buffer>();
 const catalog = readFileSync(new URL("catalog.csv", import.meta.url));
@@ -67,7 +70,9 @@ for (const [locations, scene, english, hebrew] of rows) {
       ? wrapHebrew(display, 2200) + "\n\n" + body
       : prologue && display
         ? wrapHebrew(display)
-        : display || english
+        : scene === "localization" && readable.has(english) && display && !display.includes("<")
+          ? wrapHebrew(display, 2200)
+          : display || english
   );
   scenes.set(scene, values);
   for (const location of locations.split(" ")) {
@@ -164,6 +169,18 @@ for (const { id, type, data } of list) {
     chunks.push(encode(key), encode(rendered));
   }
   changes.set(id, Buffer.concat(chunks));
+}
+const main = scenes.get("localization")!;
+for (const { file, id, title, subtitle, body } of docs) {
+  for (const [field, text] of Object.entries({ title, subtitle, body })) {
+    if (!text) continue;
+    const location = file + ":" + id + ":" + field;
+    assert(main.get(text)?.trim(), location + " untranslated");
+    if (ids.has(location)) {
+      assert.equal(ids.get(location), JSON.stringify(["localization", text]));
+      ids.delete(location);
+    }
+  }
 }
 assert.equal(ids.size, 0);
 assert.equal(pending.size, 0);

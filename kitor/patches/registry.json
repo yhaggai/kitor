@@ -533,8 +533,8 @@
           "source_type": "github",
           "filename": "firewatch-he-0.1.0-beta.1-download1.zip",
           "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-firewatch-he-v0.1.0-beta.1-download1/firewatch-he-0.1.0-beta.1-download1.zip",
-          "checksum": "4db1685ee02461edbe5970429f85fc8326d984f16cc92440d1d08015ad7c2440",
-          "file_size": 5702284,
+          "checksum": "eb2c715783123cf4107b0a8a42468c5ad782890633d890b3ac811fc35fbc53c4",
+          "file_size": 15226706,
           "install_manifest": "patch.json",
           "release_revision": 2
         }

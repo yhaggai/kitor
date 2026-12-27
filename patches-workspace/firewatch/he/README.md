@@ -12,7 +12,7 @@ The build checks the source against 735 tables. It derives the game spelling wit
 
 ## Rebuild from the repository root
 
-Use Node 26.15.1 or later, Bun, xdelta3, the workspace Noto Sans Hebrew font and license, and Kitor’s pinned decoder from the pajama patch inputs. Work from an unmodified Steam installation.
+Use Node 26.15.1 or later, .NET SDK 9, Bun, xdelta3, the workspace Noto Sans Hebrew font and license, and Kitor’s pinned decoder from the pajama patch inputs. Work from an unmodified Steam installation.
 
 ```sh
 game="$HOME/Library/Application Support/Steam/steamapps/common/Firewatch"
@@ -45,3 +45,14 @@ The extractor joins scene and exact caption to the Wwise event and voice path. T
 The universal source ZIP uses version 0.1.0-beta.1. Kitor's download builder combines the two platform plans into the separate 0.1.0-beta.1-download1 release archive. Verify it with `KITOR_PACKAGE_GAMES=firewatch bun kitor/tools/build_download_packages.ts --output /tmp/firewatch-download` from the repository root. Register revised payloads and refresh the release checksum after any catalog change.
 
 Mac runtime testing used a temporary Steam app copy. With Hebrew selected, all six main menu entries loaded in Hebrew on restart. Earlier builds failed when changing the language name without updating the sorted resource index. The latest agreement revisions still need an in-game pass. The Steam Windows files have been checked on macOS, with native Windows gameplay pending. Outstanding items include the full opening and save/load pass, remaining agreement questions, and inspection of baked texture text. Do not infer playthrough coverage from the table counts.
+
+### Physical lettering proofs
+
+Run `node lettering.ts /tmp/fw-art-proof` from this directory after npm ci.
+The full-size transparent PNGs cover only the printed regions. The smaller
+previews are for review. Brian’s ranger letter and the teens’ note use
+catalog entries 353:531 and 353:625. The cave and research fence signs use
+pointed source lines in lettering.ts. Check the address and statute in LTR.
+The packager embeds these four overlays in FirewatchHebrew.dll. The Unity language loader activates them for slot 4. Changing to another language restores the original material references. The reading UI uses its own table entries.
+
+For an isolated Mac test, run build.ts on clean data first, then run artwork.ts with the same data and staging arguments plus --test. Copy both staged assemblies into the temporary patched app. Set FIREWATCH_ART_TEST to a scratch directory containing the four upright PNGs exported by art-review.ts. Start the temporary app with Hebrew selected and isolated saves. Check for four PASS restored messages and inspect the four resulting *-unity.png files. This exercises the player on test materials. Actual scene bindings still need gameplay verification. Never distribute the test assembly.

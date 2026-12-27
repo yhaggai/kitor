@@ -1,6 +1,8 @@
 import { strict as assert } from "node:assert";
 import { readFileSync, writeFileSync } from "node:fs";
+import { dirname } from "node:path";
 import { encode, fields, objects } from "../../truberbrook/he/unity.ts";
+import { supplementalKeys } from "./documents.ts";
 
 const tables = objects(readFileSync(process.argv[2])).filter(
   (object) => object.type === 114 && object.data.readInt32LE(20) === 877
@@ -25,6 +27,14 @@ for (const { id, data } of tables) {
     rows.set(key, ids);
   }
   assert.equal(offset, data.length);
+}
+const known = new Set<string>();
+for (const key of rows.keys()) {
+  const [scene, text] = JSON.parse(key);
+  if (scene === "localization") known.add(text);
+}
+for (const [text, ids] of supplementalKeys(dirname(process.argv[2]), known)) {
+  rows.set(JSON.stringify(["localization", text]), ids);
 }
 const csv = ["ids,scene,english,hebrew"];
 for (const [key, ids] of rows) {

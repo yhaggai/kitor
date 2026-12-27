@@ -42,6 +42,18 @@ function build(platform: "windows" | "osx", game: string) {
   execFileSync(process.execPath, [join(root, "build.ts"), join(game, data), stage], {
     stdio: "inherit",
   });
+  execFileSync(process.execPath, [join(root, "artwork.ts"), join(game, data), stage], {
+    stdio: "inherit",
+  });
+  const plugin = "payload/" + platform + "-FirewatchHebrew.dll";
+  copyFileSync(join(stage, "Managed/FirewatchHebrew.dll"), join(root, plugin));
+  const pluginHash = hash(join(root, plugin));
+  const artwork = {
+    path: data + "Managed/FirewatchHebrew.dll",
+    operation: "create",
+    installed_sha256: pluginHash,
+    source: { kind: "copy", path: plugin, sha256: pluginHash },
+  };
   const files = [
     "globalgamemanagers",
     "resources.assets",
@@ -83,7 +95,7 @@ function build(platform: "windows" | "osx", game: string) {
     installed_sha256: sha256,
     source: { kind: "copy", path: license, sha256 },
   };
-  return { files: [...files, notice] };
+  return { files: [...files, notice, artwork] };
 }
 
 assert(process.argv[2] && process.argv[3], "Supply Mac and Windows Steam roots");
@@ -99,15 +111,16 @@ const manifest = {
   platforms: { osx, windows },
 };
 writeFileSync(join(root, "patch.json"), JSON.stringify(manifest, null, 2) + "\n");
-execFileSync(
-  "bun",
-  [
-    join(root, "../../../kitor/tools/build_patch_packages.ts"),
-    "--universal",
-    "--output",
-    join(root, "dist"),
-    join(root, "patch.json"),
-  ],
-  { stdio: "inherit" }
-);
+if (!process.argv.includes("--stage-only"))
+  execFileSync(
+    "bun",
+    [
+      join(root, "../../../kitor/tools/build_patch_packages.ts"),
+      "--universal",
+      "--output",
+      join(root, "dist"),
+      join(root, "patch.json"),
+    ],
+    { stdio: "inherit" }
+  );
 console.log("Verified all ten decoded files.");
