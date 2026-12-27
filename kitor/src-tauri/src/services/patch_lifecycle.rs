@@ -474,6 +474,27 @@ fn lock(dir: &Path) -> Result<fs::File> {
         .map_err(|_| "Another patch operation is running for this installation".to_string())?;
     Ok(file)
 }
+pub(crate) fn active_remaster_patch(
+    storage: &Path,
+    target: &Path,
+    game: &str,
+) -> Result<Option<PathBuf>> {
+    if !storage.exists() || !target.exists() { return Ok(None); }
+    let target = target.canonicalize().map_err(err)?;
+    let parent = installation_dir(&storage.canonicalize().map_err(err)?, &target);
+    if !parent.exists() { return Ok(None); }
+    let _lock = lock(&parent)?;
+    for entry in fs::read_dir(parent).map_err(err)? {
+        let dir = entry.map_err(err)?.path();
+        if !dir.join("manifest.json").is_file() { continue; }
+        let journal = load(&dir)?;
+        if journal.target == target && journal.game == game && journal.status == "active" {
+            return Ok(Some(dir));
+        }
+    }
+    Ok(None)
+}
+
 fn installation_dir(storage: &Path, target: &Path) -> PathBuf {
     storage.join(format!(
         "{:x}",

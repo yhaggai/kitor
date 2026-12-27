@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { type ReactNode, useEffect, useState } from "react";
 import BugReportDialog from "@/components/BugReportDialog";
+import { ComiRemaster } from "@/components/ComiRemaster";
 import { DeleteGameDialog } from "@/components/dialogs/DeleteGameDialog";
 import { InstallPatchDialog } from "@/components/dialogs/InstallPatchDialog";
 import { RestoreGameDialog } from "@/components/dialogs/RestoreGameDialog";
@@ -459,174 +460,182 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
         onBack={onBack}
         actions={
           <div className="kt-game-actions">
-            <TranslationContributionButton gameId={game.scummvm_id} />
-            {refreshing && (
-              <p aria-live="polite" className="kt-game-action-status">
-                {t("Checking game and patch files…")}
-              </p>
-            )}
-            {game.health &&
-              (!gameReady || ["damaged", "unverified"].includes(game.health.patch_status)) && (
-                <div aria-live="polite" className="kt-game-action-status">
-                  <p className={gameReady ? undefined : "text-destructive"}>
-                    {game.health.game_status === "present"
-                      ? t("Game files found")
-                      : game.health.game_status === "missing"
-                        ? t("Game files missing")
-                        : t("Game could not be identified")}
-                    {" · "}
-                    {
+            <ComiRemaster gameId={game.scummvm_id}>
+              <TranslationContributionButton gameId={game.scummvm_id} />
+              {refreshing && (
+                <p aria-live="polite" className="kt-game-action-status">
+                  {t("Checking game and patch files…")}
+                </p>
+              )}
+              {game.health &&
+                (!gameReady || ["damaged", "unverified"].includes(game.health.patch_status)) && (
+                  <div aria-live="polite" className="kt-game-action-status">
+                    <p className={gameReady ? undefined : "text-destructive"}>
+                      {game.health.game_status === "present"
+                        ? t("Game files found")
+                        : game.health.game_status === "missing"
+                          ? t("Game files missing")
+                          : t("Game could not be identified")}
+                      {" · "}
                       {
-                        installed: "Patch verified",
-                        not_installed: "No recorded patch",
-                        damaged: "Patch files missing or changed",
-                        unverified: "Patch could not be verified",
-                      }[game.health.patch_status]
+                        {
+                          installed: "Patch verified",
+                          not_installed: "No recorded patch",
+                          damaged: "Patch files missing or changed",
+                          unverified: "Patch could not be verified",
+                        }[game.health.patch_status]
+                      }
+                    </p>
+                    {[...new Set(game.health.details)].map((detail) => (
+                      <p key={detail}>{detail}</p>
+                    ))}
+                    <p>
+                      {t("Checked")} {new Date(game.health.checked_at).toLocaleTimeString()}
+                    </p>
+                  </div>
+                )}
+              {!busy && !hasPatch && !canInstall && patchBlockReasons.length > 0 && (
+                <BugReportDialog game={displayTitle} details={blockedPatchDetails} />
+              )}
+              {variants.length > 1 && (
+                <div className="w-full space-y-2">
+                  <label className="block text-sm" htmlFor={`game-language-${game.id}`}>
+                    {t("Language")}
+                  </label>
+                  <select
+                    id={`game-language-${game.id}`}
+                    className="w-full rounded-md border bg-background px-3 py-2 text-sm"
+                    value={launchLanguage ?? variants[0]}
+                    disabled={busy || launchActive}
+                    onChange={(event) =>
+                      setLaunchChoice(variants.find((language) => language === event.target.value))
                     }
-                  </p>
-                  {[...new Set(game.health.details)].map((detail) => (
-                    <p key={detail}>{detail}</p>
-                  ))}
-                  <p>
-                    {t("Checked")} {new Date(game.health.checked_at).toLocaleTimeString()}
-                  </p>
+                  >
+                    {variants.map((language) => (
+                      <option key={language} value={language}>
+                        {t(patchOptionLabel(language, variants))}
+                      </option>
+                    ))}
+                  </select>
                 </div>
               )}
-            {!busy && !hasPatch && !canInstall && patchBlockReasons.length > 0 && (
-              <BugReportDialog game={displayTitle} details={blockedPatchDetails} />
-            )}
-            {variants.length > 1 && (
-              <div className="w-full space-y-2">
-                <label className="block text-sm" htmlFor={`game-language-${game.id}`}>
-                  {t("Language")}
-                </label>
-                <select
-                  id={`game-language-${game.id}`}
-                  className="w-full rounded-md border bg-background px-3 py-2 text-sm"
-                  value={launchLanguage ?? variants[0]}
-                  disabled={busy || launchActive}
-                  onChange={(event) =>
-                    setLaunchChoice(variants.find((language) => language === event.target.value))
-                  }
-                >
-                  {variants.map((language) => (
-                    <option key={language} value={language}>
-                      {t(patchOptionLabel(language, variants))}
-                    </option>
-                  ))}
-                </select>
-              </div>
-            )}
-            {(game.available_patches?.length ?? 0) > 1 && (
-              <div className="w-full space-y-2">
-                <label className="block text-sm" htmlFor={`translation-${game.id}`}>
-                  {t("Translation")}{" "}
-                </label>
-                <select
-                  id={`translation-${game.id}`}
-                  className="w-full rounded-md border bg-background px-3 py-2 text-sm"
-                  value={selectedPatch?.language ?? ""}
-                  onChange={(event) => {
-                    const patch = game.available_patches?.find(
-                      (patch) => patch.language === event.target.value
-                    );
-                    if (patch) setTranslationChoice(patch.language);
-                  }}
+              {(game.available_patches?.length ?? 0) > 1 && (
+                <div className="w-full space-y-2">
+                  <label className="block text-sm" htmlFor={`translation-${game.id}`}>
+                    {t("Translation")}{" "}
+                  </label>
+                  <select
+                    id={`translation-${game.id}`}
+                    className="w-full rounded-md border bg-background px-3 py-2 text-sm"
+                    value={selectedPatch?.language ?? ""}
+                    onChange={(event) => {
+                      const patch = game.available_patches?.find(
+                        (patch) => patch.language === event.target.value
+                      );
+                      if (patch) setTranslationChoice(patch.language);
+                    }}
+                    disabled={busy}
+                  >
+                    {game.available_patches?.map((patch) => (
+                      <option key={patch.language} value={patch.language}>
+                        {t(patchOptionLabel(patch.language, patchLanguages))}
+                      </option>
+                    ))}
+                  </select>
+                  {activePatch?.language && (
+                    <p className="text-xs text-muted-foreground">
+                      {t("Installed:")} {t(patchOptionLabel(activePatch.language, patchLanguages))}
+                    </p>
+                  )}
+
+                  {changingTranslation && canRestore && (
+                    <>
+                      <p className="text-xs text-muted-foreground">
+                        {t(
+                          "Restore the current translation first, then install your selected option."
+                        )}{" "}
+                      </p>
+                      <Button
+                        className="w-full"
+                        size="sm"
+                        variant="outline"
+                        disabled={busy}
+                        onClick={() => actions.showRestoreDialog()}
+                      >
+                        <Undo className="mr-2 h-3 w-3" />
+                        {t("Restore to change translation")}{" "}
+                      </Button>
+                    </>
+                  )}
+                </div>
+              )}
+              {showInstallPatch && (
+                <PatchVersionTooltip
+                  label={t("Available patch version: {0}", [
+                    selectedPatch?.version ?? t("Unknown"),
+                  ])}
                   disabled={busy}
                 >
-                  {game.available_patches?.map((patch) => (
-                    <option key={patch.language} value={patch.language}>
-                      {t(patchOptionLabel(patch.language, patchLanguages))}
-                    </option>
-                  ))}
-                </select>
-                {activePatch?.language && (
-                  <p className="text-xs text-muted-foreground">
-                    {t("Installed:")} {t(patchOptionLabel(activePatch.language, patchLanguages))}
-                  </p>
-                )}
-
-                {changingTranslation && canRestore && (
-                  <>
-                    <p className="text-xs text-muted-foreground">
-                      {t(
-                        "Restore the current translation first, then install your selected option."
-                      )}{" "}
-                    </p>
-                    <Button
-                      className="w-full"
-                      size="sm"
-                      variant="outline"
-                      disabled={busy}
-                      onClick={() => actions.showRestoreDialog()}
-                    >
-                      <Undo className="mr-2 h-3 w-3" />
-                      {t("Restore to change translation")}{" "}
-                    </Button>
-                  </>
-                )}
-              </div>
-            )}
-            {showInstallPatch && (
-              <PatchVersionTooltip
-                label={t("Available patch version: {0}", [selectedPatch?.version ?? t("Unknown")])}
-                disabled={busy}
-              >
+                  <button
+                    type="button"
+                    className="kt-game-action kt-game-action--solid"
+                    onClick={() => void handleInstallPatch()}
+                    disabled={busy}
+                  >
+                    {state.isInstalling
+                      ? t("Installing...")
+                      : game.scummvm_id === "curse-of-monkey-island"
+                        ? t("Install Hebrew patch for Original")
+                        : t("Install Hebrew translation")}
+                  </button>
+                </PatchVersionTooltip>
+              )}
+              {showPlay && (
                 <button
                   type="button"
-                  className="kt-game-action kt-game-action--solid"
-                  onClick={() => void handleInstallPatch()}
+                  className="kt-game-action kt-game-action--play"
+                  onClick={handleLaunch}
+                  disabled={busy || launchActive}
+                >
+                  {state.isRestoring ? (
+                    <span>
+                      {t("Restoring")}{" "}
+                      <span className="restore-dots" aria-hidden="true">
+                        ...
+                      </span>
+                    </span>
+                  ) : (
+                    t("Play!")
+                  )}
+                </button>
+              )}
+              {showPlay && hasPatch && (
+                <p className="kt-game-action-note">
+                  <CheckCircle size={15} aria-hidden="true" />
+                  {t("With Hebrew translation")}
+                </p>
+              )}
+              {showPlayWithout && (
+                <button
+                  type="button"
+                  className={`kt-game-action ${showInstallPatch ? "kt-game-action--link" : "kt-game-action--play"}`}
+                  onClick={handleLaunch}
+                  disabled={busy || launchActive}
+                >
+                  {t("Play without translation")}
+                </button>
+              )}
+              {canUpdate && (
+                <button
+                  type="button"
+                  className="kt-game-action kt-game-action--link"
+                  onClick={() => setUpdateConfirmationOpen(true)}
                   disabled={busy}
                 >
-                  {state.isInstalling ? t("Installing...") : t("Install Hebrew translation")}
+                  {t("Install Patch Update")}
                 </button>
-              </PatchVersionTooltip>
-            )}
-            {showPlay && (
-              <button
-                type="button"
-                className="kt-game-action kt-game-action--play"
-                onClick={handleLaunch}
-                disabled={busy || launchActive}
-              >
-                {state.isRestoring ? (
-                  <span>
-                    {t("Restoring")}{" "}
-                    <span className="restore-dots" aria-hidden="true">
-                      ...
-                    </span>
-                  </span>
-                ) : (
-                  t("Play!")
-                )}
-              </button>
-            )}
-            {showPlay && hasPatch && (
-              <p className="kt-game-action-note">
-                <CheckCircle size={15} aria-hidden="true" />
-                {t("With Hebrew translation")}
-              </p>
-            )}
-            {showPlayWithout && (
-              <button
-                type="button"
-                className={`kt-game-action ${showInstallPatch ? "kt-game-action--link" : "kt-game-action--play"}`}
-                onClick={handleLaunch}
-                disabled={busy || launchActive}
-              >
-                {t("Play without translation")}
-              </button>
-            )}
-            {canUpdate && (
-              <button
-                type="button"
-                className="kt-game-action kt-game-action--link"
-                onClick={() => setUpdateConfirmationOpen(true)}
-                disabled={busy}
-              >
-                {t("Install Patch Update")}
-              </button>
-            )}
+              )}
+            </ComiRemaster>
           </div>
         }
         manageControl={
@@ -686,7 +695,11 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
                     disabled={busy}
                   >
                     <DownloadIcon className="mr-2 h-4 w-4" />
-                    {state.isInstalling ? t("Installing...") : t("Install Hebrew translation")}
+                    {state.isInstalling
+                      ? t("Installing...")
+                      : game.scummvm_id === "curse-of-monkey-island"
+                        ? t("Install Hebrew patch for Original")
+                        : t("Install Hebrew translation")}
                   </DropdownMenu.Item>
                 )}
                 {canRestore && (

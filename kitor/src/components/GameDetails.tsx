@@ -2,6 +2,7 @@ import { type Collection, GameDetailsView, useTranslation } from "@kitor/ui";
 import { invoke } from "@tauri-apps/api/core";
 import { useEffect } from "react";
 import { CatalogGameActions } from "@/components/CatalogGameActions";
+import { ComiRemaster } from "@/components/ComiRemaster";
 import GameCard from "@/components/GameCard";
 import { TranslationContributionButton } from "@/components/TranslationContributionButton";
 import { TranslationCredit } from "@/components/TranslationCredit";
@@ -76,17 +77,22 @@ export default function GameDetails({
         translationCredit={<TranslationCredit gameId={catalogGame.scummvm_id} />}
         actions={
           <div className="space-y-2">
-            {catalogGame.supports_current_platform !== false && (
-              <CatalogGameActions
-                scummvmId={catalogGame.scummvm_id}
-                scanInstallations={scanInstallations}
-                steamAppId={catalogGame.steam_app_id}
-              />
-            )}
-            <p className="text-sm text-muted-foreground">
-              {t("No compatible patch is available in the current catalog.")}
-            </p>
-            <TranslationContributionButton gameId={catalogGame.scummvm_id} />
+            <ComiRemaster gameId={catalogGame.scummvm_id}>
+              {catalogGame.supports_current_platform !== false && (
+                <CatalogGameActions
+                  scummvmId={catalogGame.scummvm_id}
+                  scanInstallations={scanInstallations}
+                  steamAppId={catalogGame.steam_app_id}
+                />
+              )}
+              {catalogGame.scummvm_id !== "curse-of-monkey-island" && (
+                <p className="text-sm text-muted-foreground">
+                  {t("No compatible patch is available in the current catalog.")}
+                </p>
+              )}
+
+              <TranslationContributionButton gameId={catalogGame.scummvm_id} />
+            </ComiRemaster>
           </div>
         }
       />
@@ -102,17 +108,20 @@ export default function GameDetails({
       translationCredit={<TranslationCredit gameId={patch.scummvm_id} />}
       actions={
         <div className="space-y-2">
-          {patch.supports_current_platform !== false && (
-            <CatalogGameActions
-              scummvmId={patch.scummvm_id}
-              scanInstallations={scanInstallations}
-              steamAppId={patch.steam_app_id}
-              gogId={patch.gog_id}
-              gogInstallerPath={patch.gog_installer_path}
-              addToCartUrl={patch.add_to_cart_url}
-            />
-          )}
-          <TranslationContributionButton gameId={patch.scummvm_id} />
+          <ComiRemaster gameId={patch.scummvm_id}>
+            {patch.supports_current_platform !== false && (
+              <CatalogGameActions
+                scummvmId={patch.scummvm_id}
+                scanInstallations={scanInstallations}
+                steamAppId={patch.steam_app_id}
+                gogId={patch.gog_id}
+                gogInstallerPath={patch.gog_installer_path}
+                addToCartUrl={patch.add_to_cart_url}
+              />
+            )}
+
+            <TranslationContributionButton gameId={patch.scummvm_id} />
+          </ComiRemaster>
         </div>
       }
     />

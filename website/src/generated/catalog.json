@@ -1488,5 +1488,49 @@
       }
     ],
     "steamAppId": 7210
+  },
+  {
+    "id": "curse-of-monkey-island",
+    "added_on": "2026-12-26",
+    "title": "The Curse of Monkey Island",
+    "title_he": "הקללה של אי הקופים",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/covers/the-curse-of-monkey-island/en/514798db10c3.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/covers/the-curse-of-monkey-island/he/4bb023d91419.png"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true
+    },
+    "hebrew": true,
+    "screenshot": "https://assets.kitor.click/screenshots/curse-of-monkey-island/a91a163f7cce1241.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/curse-of-monkey-island/a91a163f7cce1241.jpg",
+        "alt": "Choose the difficulty in the Hebrew HD edition",
+        "altHe": "בחירת רמת הקושי בגרסת ה־HD בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/curse-of-monkey-island/1660a3b919469d44.jpg",
+        "alt": "The Hebrew title in the HD opening sequence",
+        "altHe": "שם המשחק בעברית בסרטון הפתיחה בגרסת ה־HD"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/curse-of-monkey-island/f6901fa238ef9ac2.jpg",
+        "alt": "Guybrush and Wally in the ship’s hold with Hebrew dialogue choices",
+        "altHe": "גאיבראש ווואלי בבטן הספינה עם אפשרויות שיחה בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/curse-of-monkey-island/cbf40eea00c72a24.jpg",
+        "alt": "Chapter I in Hebrew, The Demise of the Zombie Pirate LeChuck",
+        "altHe": "חלק ראשון בעברית, סופו של שודד הים הזומבי לה צ׳אק"
+      }
+    ],
+    "translationCredit": "AdventureBrew",
+    "steamAppId": 730820
   }
 ]
