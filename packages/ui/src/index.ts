@@ -20,7 +20,7 @@ export {
   BugIcon,
   LanguagesIcon,
 } from "./icons";
-export type { Collection, GameStatus, GameSummary, Studio } from "./types";
+export type { BannerLayers, Collection, GameStatus, GameSummary, Studio } from "./types";
 export { useGameNavigation } from "./useGameNavigation";
 export { CollectionView } from "./views/CollectionView";
 export { GameDetailsView } from "./views/GameDetailsView";
