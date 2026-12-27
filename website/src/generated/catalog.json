@@ -1,7 +1,47 @@
 [
   {
+    "id": "a-short-hike",
+    "added_on": "2026-12-17",
+    "title": "A Short Hike",
+    "title_he": "טִיּוּל קָצָר",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/covers/a-short-hike/en/4abeb79ea9d1.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/covers/a-short-hike/he/6a0edce7ece0.png"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true
+    },
+    "hebrew": false,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/a-short-hike/en/222138ca028f.webp",
+      "he": "https://assets.kitor.click/banners/a-short-hike/he/3e42f23a5362.webp",
+      "aspectRatio": 3.096774193548387,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/a-short-hike/en/d69fcf57200f.jpg",
+        "logo": "https://assets.kitor.click/banners/a-short-hike/en/ca628cede5b4.png",
+        "logoHe": "https://assets.kitor.click/banners/a-short-hike/he/6eeddfd9694a.webp",
+        "placement": {
+          "left": 32,
+          "top": 42,
+          "width": 36,
+          "height": 34
+        }
+      }
+    },
+    "steamAppId": 1055540
+  },
+  {
     "id": "little-misfortune",
-    "tags": ["hot-kitor", "indie", "story"],
+    "tags": [
+      "hot-kitor",
+      "indie",
+      "story"
+    ],
     "added_on": "2026-12-16",
     "title": "Little Misfortune",
     "title_he": "ליטל מיספורצ׳ן",
@@ -19,6 +59,22 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/little-misfortune/en/eedd6235de6d.jpg",
+      "he": "https://assets.kitor.click/banners/little-misfortune/he/9e82d05872fe.png",
+      "aspectRatio": 3.097,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/little-misfortune/en/eedd6235de6d.jpg",
+        "logo": "https://assets.kitor.click/banners/little-misfortune/en/1e9caaa27d60.png",
+        "logoHe": "https://assets.kitor.click/banners/little-misfortune/he/65c2bda76a90.webp",
+        "placement": {
+          "left": 41,
+          "top": 14,
+          "width": 17,
+          "height": 37
+        }
+      }
+    },
     "descriptionHe": "הרפתקה סיפורית מאת Killmonday Games. ילדה בת שמונה בשם מיספורצ׳ן יוצאת ליער בחברת מר קול בחיפוש אחר אושר נצחי לאמה. הבחירות שלה משפיעות על הסיפור.",
     "sourceUrl": "https://store.steampowered.com/app/714120/",
     "screenshot": "/screenshots/little-misfortune/bedroom.jpg",
@@ -38,8 +94,53 @@
     "steamAppId": 714120
   },
   {
+    "id": "firewatch",
+    "tags": [
+      "hot-kitor",
+      "indie",
+      "story"
+    ],
+    "added_on": "2026-12-27",
+    "title": "Firewatch",
+    "title_he": "פיירווטש",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/covers/firewatch/en/7a70a09eccdf.webp",
+        "title": "Firewatch"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/covers/firewatch/he/bce0872885b1.webp",
+        "title": "פיירווטש"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/firewatch/en/1973e2b2a732.jpg",
+      "he": "https://assets.kitor.click/banners/firewatch/he/1973e2b2a732.jpg",
+      "logo": "https://assets.kitor.click/banners/firewatch/en/d8665886e6db.png",
+      "logoHe": "https://assets.kitor.click/banners/firewatch/he/f4fada6fbab4.png",
+      "aspectRatio": 3.096774193548387
+    },
+    "descriptionHe": "בקיץ 1989 הנרי מתחיל לעבוד כתצפיתן שריפות ביערות ויומינג. דליילה, הממונה עליו, נמצאת במגדל מרוחק וקולה מגיע אליו במכשיר הקשר. כשאירועים מוזרים מוציאים אותו מהמגדל, השניים מנסים להבין מי עוד נמצא ביער.",
+    "descriptionEn": "In the summer of 1989, Henry takes a job watching for fires in the Wyoming wilderness. His supervisor, Delilah, is a voice on the radio in a distant tower. When strange events draw Henry out of his lookout, the two try to figure out who else is in the woods.",
+    "sourceUrl": "https://store.steampowered.com/app/383870/Firewatch/",
+    "translationCredit": "Kitor",
+    "steamAppId": 383870
+  },
+  {
     "id": "truberbrook",
-    "tags": ["hot-kitor", "indie", "puzzle", "sci-fi", "story"],
+    "tags": [
+      "hot-kitor",
+      "indie",
+      "puzzle",
+      "sci-fi",
+      "story"
+    ],
     "added_on": "2026-12-16",
     "title": "Trüberbrook",
     "title_he": "טרוברברוק",
@@ -57,6 +158,22 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/truberbrook/en/dbffdca61597.jpg",
+      "he": "https://assets.kitor.click/banners/truberbrook/he/458438218335.png",
+      "aspectRatio": 3.096774193548387,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/truberbrook/en/dbffdca61597.jpg",
+        "logo": "https://assets.kitor.click/banners/truberbrook/en/c309c74e1a91.png",
+        "logoHe": "https://assets.kitor.click/banners/truberbrook/he/5be16d6e8647.webp",
+        "placement": {
+          "left": 16,
+          "top": 20,
+          "width": 45,
+          "height": 39
+        }
+      }
+    },
     "descriptionHe": "בשנת 1967 זוכה הפיזיקאי האמריקאי הנס טנהאוזר בחופשה בכפר הגרמני טרוברברוק, בהגרלה שלא זכור לו שהשתתף בה. כשמישהו גונב את רשימות המחקר שלו מחדרו בפונדק, הנס יוצא בעקבות הגנב בעזרת האנתרופולוגית גרטשן.",
     "descriptionEn": "In 1967, American physicist Hans Tannhauser wins a holiday in the German village of Trüberbrook in a lottery he can’t remember entering. When someone steals his research notes from his room at the inn, Hans and an anthropologist named Gretchen set out to find the thief.",
     "sourceUrl": "https://store.steampowered.com/app/757300/",
@@ -108,7 +225,11 @@
   },
   {
     "id": "nelly-cootalot",
-    "tags": ["hot-kitor", "indie", "story"],
+    "tags": [
+      "hot-kitor",
+      "indie",
+      "story"
+    ],
     "added_on": "2026-12-16",
     "title": "Nelly Cootalot: The Fowl Fleet",
     "title_he": "נלי קוטלוט: צי העופות",
@@ -126,6 +247,22 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/nelly-cootalot/en/2014ae393926.jpg",
+      "he": "https://assets.kitor.click/banners/nelly-cootalot/he/e6613a4e2a18.png",
+      "aspectRatio": 2.13753,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/nelly-cootalot/en/8068a0b4c87f.webp",
+        "logo": "https://assets.kitor.click/banners/nelly-cootalot/en/c17cd0f5a006.png",
+        "logoHe": "https://assets.kitor.click/banners/nelly-cootalot/he/710da6279204.webp",
+        "placement": {
+          "left": 31,
+          "top": 12,
+          "width": 38,
+          "height": 64
+        }
+      }
+    },
     "descriptionHe": "נלי קוטלוט, שודדת ים עם חולשה לציפורים, יוצאת בעקבות הברון רחב־זקן וצי העופות שחטף. בדרך לאוצר הים השביעי תפתרו חידות, תתחרו במרוצי אצילים ותמריאו בספינת אוויר לצד סבסטיאן, עוף המים השנון.",
     "sourceUrl": "https://store.steampowered.com/app/317320/",
     "translationCredit": "Kitor",
@@ -133,7 +270,10 @@
   },
   {
     "id": "mutazione",
-    "tags": ["hot-kitor", "indie"],
+    "tags": [
+      "hot-kitor",
+      "indie"
+    ],
     "added_on": "2026-12-16",
     "title": "Mutazione",
     "title_he": "מוטציונה",
@@ -151,6 +291,22 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/mutazione/he/bc789d20565f.jpg",
+      "en": "https://assets.kitor.click/banners/mutazione/en/ceab8d76af2f.jpg",
+      "aspectRatio": 3.096774193548387,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/mutazione/en/ceab8d76af2f.jpg",
+        "logo": "https://assets.kitor.click/banners/mutazione/en/e8e2430e0834.png",
+        "logoHe": "https://assets.kitor.click/banners/mutazione/he/13a3bc384fb7.webp",
+        "placement": {
+          "left": 3,
+          "top": 8,
+          "width": 35,
+          "height": 30
+        }
+      }
+    },
     "descriptionHe": "קאי מפליגה למוטציונה כדי לטפל בסבה החולה. בין שיחות עם השכנים לטיפוח גנים מוזיקליים היא מגלה את סודות הקהילה. צילומי המסך מציגים גרסת ניסיון של התרגום לעברית עם ניקוד.",
     "descriptionEn": "Kai sails to Mutazione to care for her ailing grandfather. Between tending musical gardens and chatting with neighbors, she uncovers the community’s secrets. These screenshots preview the Hebrew translation with vowel marks.",
     "sourceUrl": "https://store.steampowered.com/app/1080750/",
@@ -187,7 +343,11 @@
   },
   {
     "id": "undertale",
-    "tags": ["hot-kitor", "indie", "story"],
+    "tags": [
+      "hot-kitor",
+      "indie",
+      "story"
+    ],
     "added_on": "2026-10-25",
     "title": "UNDERTALE",
     "title_he": "אנדרטייל",
@@ -205,6 +365,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/undertale/he/d7fa2e388153.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/undertale/en/3d62dad842a4.jpg",
+        "logo": "https://assets.kitor.click/banners/undertale/en/404168c7d2c2.png",
+        "logoHe": "https://assets.kitor.click/banners/undertale/he/795ae5687a73.webp",
+        "placement": {
+          "left": 16,
+          "top": 41,
+          "width": 68,
+          "height": 42
+        }
+      }
+    },
     "descriptionHe": "ילדה נופלת אל עולם תת־קרקעי המאוכלס במפלצות ומחפשת דרך לשוב הביתה. בדרך היא פוגשת דמויות מצחיקות ומרגשות, והבחירות שלה משפיעות על הקשרים שהיא יוצרת ועל המשך המסע.\n\nמשחק תפקידים שמשלב חקירה, הומור ועימותים שאפשר לפתור גם בלי להילחם.\n\nאנדרטייל, משחק האינדי של טובי פוקס, השפיע עמוקות על עולם משחקי התפקידים והראה כמה רחוק אפשר ללכת עם סיפור שבו גם לחמלה יש מקום. יותר מעשור אחרי יציאתו, שחקנים עדיין אוהבים ומעריכים אותו, וקהילת מעריצים מסורה ממשיכה לחגוג אותו בקונצרטים, במפגשי קוספליי ובמשחקי מעריצים.",
     "descriptionEn": "A child falls into an underground world inhabited by monsters and searches for a way home. Along the way, the people they meet and the choices they make shape a role-playing adventure where even fights can be resolved without violence.\n\nToby Fox’s Undertale left a lasting mark on indie role-playing games with a story that made compassion a meaningful choice. More than a decade after its release, players still admire it, and a devoted fan community keeps celebrating it through concerts, cosplay meetups, and fan games.",
     "sourceUrl": "https://store.steampowered.com/app/391540/Undertale/",
@@ -213,7 +388,10 @@
   },
   {
     "id": "monkey-se",
-    "tags": ["classic", "comedy"],
+    "tags": [
+      "classic",
+      "comedy"
+    ],
     "added_on": "2025-12-28",
     "title": "The Secret of Monkey Island — Classic",
     "title_he": "הסוד של אי הקופים",
@@ -231,6 +409,10 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/monkey-se/he/05d24f5b5f28.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "גייבראש ת׳ריפווד חולם להפוך לפיראט אימתני, אבל הדרך אל התואר רצופה מבחנים מגוחכים, דו־קרבות עלבונות ודמויות בלתי נשכחות. כשהפיראט לה־צ׳אק מאיים על המושלת איליין, החלום הופך למסע הצלה באיים הקריביים.\n\nהרפתקת הצבע־והקלק קומית של חידות, אוצרות וסודות, שבה לשון חדה מועילה לא פחות מחרב.",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/418070868797015/",
     "screenshot": "https://assets.kitor.click/screenshots/monkey-se/e1e05efcb2815923.jpg",
@@ -241,7 +423,10 @@
   },
   {
     "id": "monkey2-se",
-    "tags": ["classic", "comedy"],
+    "tags": [
+      "classic",
+      "comedy"
+    ],
     "added_on": "2026-01-10",
     "title": "Monkey Island 2: LeChuck's Revenge — Classic",
     "title_he": "אי הקופים 2 נקמתו של לצ׳אק",
@@ -259,6 +444,10 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/monkey2-se/he/ae3a73c4dbaf.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "גייבראש ת׳ריפווד יוצא לחפש אוצר אגדי, אך לה־צ׳אק חוזר לחייו ומאיים להפוך את ההרפתקה לסיוט. בין איים משונים, חידות ערמומיות ופיראטים בעלי חוש הומור מפוקפק, עליו להקדים את יריבו ולגלות מה מסתתר מאחורי האוצר.\n\nהפרק השני בסדרת אי הקופים משלב הומור פרוע, דמויות צבעוניות וסיפור מלא תפניות.",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/1105072610096834/",
     "screenshot": "https://assets.kitor.click/screenshots/monkey2-se/01671e6d3b0127dd.jpg",
@@ -269,7 +458,11 @@
   },
   {
     "id": "sq1sci",
-    "tags": ["classic", "comedy", "sci-fi"],
+    "tags": [
+      "classic",
+      "comedy",
+      "sci-fi"
+    ],
     "added_on": "2026-01-10",
     "title": "Space Quest I: Roger Wilco in the Sarien Encounter (VGA Remake)",
     "title_he": "מסע בחלל 1 VGA",
@@ -287,6 +480,10 @@
       "linux": true
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/sq1sci/he/90140c038a1d.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "אנו לוקחים אתכם שוב למסע בזמן אל אותו יום גורלי שדומה במפתיע לקודמיו. רוג'ר, שרת ספינת החלל, שוב נרדם בארון השירות, נותן לאבק הקוסמי להיסחף באקראיות בריק החלל. אולם הפעם משהו בכל זאת שונה, רחשים מבוהלים נשמעים מעבר לדלת, וצפירות אזעקה מחרישות את חלל האוויר. רוג'ר מתעורר בבהלה ויוצא מהארון כשהוא משפשף את עיניו לבדוק את המתרחש. את מה שהוא מגלה שם הוא לא ישכח לעולם ועד, וגם אנחנו לא.",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/1017911895479573",
     "screenshot": "https://assets.kitor.click/screenshots/sq1sci/6c041c3b9983892c.jpg",
@@ -295,7 +492,10 @@
   },
   {
     "id": "kyra1-cd",
-    "tags": ["classic", "fantasy"],
+    "tags": [
+      "classic",
+      "fantasy"
+    ],
     "added_on": "2026-01-11",
     "title": "The Legend of Kyrandia",
     "title_he": "אגדת קירנדיה",
@@ -313,6 +513,10 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/kyra1-cd/he/cf48b870e9fe.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "קרני שמש ראשונות מלטפות את יערות העד המוריקים, פלגי מים זכים מפכים בין חגווי הסלע, אדמת היער העשירה מתכסה באדרת פריחה שופעת, ציפורי השיר מצייצות בחן, ובעלי חיים זריזים וחמקמקים מקפצים בין השיחים, בוקר חדש וססגוני עלה על ממלכת קירנדיה.\n\nברנדון הצעיר משכים קום לעבודת יומו ואץ רץ הוא לבקר את סבא חיליק במרומי בית העץ. אך אבוי שוד ושבר! סבא הפך לפסל אבן על ידי מלקולם ליצן החצר שסרח והפך למכשף אכזר ונטול מעצורים. ברנדון נשבע כי לא ינוח ולא ישקוט עד אשר יציל את יושבי היער והממלכה מידי הליצן המרושע.",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/840226783248086/",
     "screenshot": "https://assets.kitor.click/screenshots/kyra1-cd/ecb0f67239d31c6b.jpg",
@@ -322,7 +526,10 @@
   },
   {
     "id": "pq1",
-    "tags": ["classic", "detective"],
+    "tags": [
+      "classic",
+      "detective"
+    ],
     "added_on": "2026-10-25",
     "title": "Police Quest: In Pursuit of the Death Angel (EGA)",
     "title_he": "משימה משטרתית",
@@ -340,6 +547,10 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/pq1/he/190585dcd5fe.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "בני בונדס הוא שוטר תנועה חביב שבסך הכול רוצה למלא את מכסת הדוחות היומית ולבלות את הערב במועדון השוטרים המקומי. אבל רצה הגורל ואיכשהו הצטלבו דרכיו עם ארגון פשע רב זרועות שבראשו עומד מלאך המוות בכבודו ובעצמו! האם בני יצליח להכריע ולהפליל את ראש הנחש? הכל כרגיל תלוי בכם.",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/834363283834436/",
     "screenshot": "https://assets.kitor.click/screenshots/pq1/54972047fbfc056d.jpg",
@@ -348,7 +559,11 @@
   },
   {
     "id": "sq1",
-    "tags": ["classic", "comedy", "sci-fi"],
+    "tags": [
+      "classic",
+      "comedy",
+      "sci-fi"
+    ],
     "added_on": "2026-10-25",
     "title": "Space Quest I: The Sarien Encounter (EGA)",
     "title_he": "מסע בחלל 1 EGA",
@@ -366,6 +581,10 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/sq1/he/ad0e5e775751.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "תצטרפו להרפתקה הראשונה של רוג׳ר וילקו בגרסה המקורית עם גרפיקה של EGA. כמובן, מדובר במסע בחלל פרק ראשון (Space Quest 1). תיהנו מכל ההומור, מכל הדרכים למות, ומכל הניקיון של השרת האס!",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1893489874588433/",
     "translationCredit": "sam-mfb",
@@ -374,7 +593,11 @@
   },
   {
     "id": "sq2",
-    "tags": ["classic", "comedy", "sci-fi"],
+    "tags": [
+      "classic",
+      "comedy",
+      "sci-fi"
+    ],
     "added_on": "2026-10-25",
     "title": "Space Quest II: Vohaul’s Revenge",
     "title_he": "מסע בחלל 2",
@@ -392,6 +615,10 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/sq2/he/a07ffcd7dbed.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "רוג׳ר וילקו, השרת שהפך לגיבור בעל כורחו, נקלע שוב לצרות כשווהאל מבקש לנקום בו. מסע ההיחלצות מוביל אותו דרך ג׳ונגל מסוכן ומתקנים מאיימים, עם חידות, מלכודות והומור חללי בכל פינה.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1864116760859078/",
     "translationCredit": "sam-mfb",
@@ -400,7 +627,11 @@
   },
   {
     "id": "sq3",
-    "tags": ["classic", "comedy", "sci-fi"],
+    "tags": [
+      "classic",
+      "comedy",
+      "sci-fi"
+    ],
     "added_on": "2026-10-25",
     "title": "Space Quest III: The Pirates of Pestulon",
     "title_he": "מסע בחלל 3",
@@ -418,6 +649,10 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/sq3/he/636987c302a7.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "רוג'ר ווילקו מצוייד בכישורי שרת מקצועי משייט לו בספינת חלל ששטה לה במסלול לא מוגדר, כשלפתע צצה מולם מיכלית עצומה לאיסוף אשפה שמיימית ששואבת את הספינה אל קירבה. מכאן העניינים רק מתחילים להתדרדר.",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/715358449068254/",
     "screenshot": "https://assets.kitor.click/screenshots/sq3/b62764b09d8faabe.jpg",
@@ -427,7 +662,11 @@
   },
   {
     "id": "sq4",
-    "tags": ["classic", "comedy", "sci-fi"],
+    "tags": [
+      "classic",
+      "comedy",
+      "sci-fi"
+    ],
     "added_on": "2026-11-01",
     "title": "Space Quest IV: Roger Wilco and the Time Rippers",
     "title_he": "מסע בחלל IV: רוג׳ר וילקו וקורעי הזמן",
@@ -445,6 +684,10 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/sq4/he/cf5d5bfe6be1.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "רוג׳ר וילקו מסתבך בהרפתקה שמדלגת בין תקופות שונות של מסע בחלל. סכנות מהעבר ומהעתיד רודפות אחריו, והשרת המפורסם צריך להסתמך על תושייה ומזל כדי לשרוד.\n\nקומדיית מדע בדיוני עם חידות, מסע בזמן ובדיחות על משחקי מחשב ועל הגיבור עצמו.",
     "sourceUrl": "https://www.gog.com/en/game/space_quest_4_5_6",
     "translationCredit": "Kitor",
@@ -452,7 +695,11 @@
   },
   {
     "id": "sq5",
-    "tags": ["classic", "comedy", "sci-fi"],
+    "tags": [
+      "classic",
+      "comedy",
+      "sci-fi"
+    ],
     "added_on": "2026-10-25",
     "title": "Space Quest V: The Next Mutation",
     "title_he": "מסע בחלל 5",
@@ -470,6 +717,10 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/sq5/he/9171667bebc2.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "הפעם רוג'ר ווילקו, גיבורנו שבימים כתיקונם נושא מטאטא ודלי, מצליח להתקבל למשרת פיקוד על ספינת חלל - טוב, מכולת אשפה - ונקלע למאבק מול מוטנטים שמנסים לרייר את היקום הידוע, בזמן שהוא צריך להתמודד עם הטרמינייטורית מרשות הדואר, הגרסא היותר-חמודה של הנוסע השמיני, תאונות משגר, והכל מבלי לשכוח את המשימה המרכזית שלו - לאסוף זבל מהחלל.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/permalink/1360601411210618/",
     "screenshot": "https://assets.kitor.click/screenshots/sq5/da4611d35005409a.jpg",
@@ -478,16 +729,20 @@
   },
   {
     "id": "broken-sword-reforged",
-    "tags": ["hot-kitor"],
+    "tags": [
+      "hot-kitor"
+    ],
     "added_on": "2026-12-16",
     "title": "Broken Sword - Shadow of the Templars: Reforged",
     "title_he": "חרב שבורה: צל אבירי המקדש — Reforged",
     "covers": {
       "en": {
-        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/en/7ccf2deeacee.jpg"
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/en/7ccf2deeacee.jpg",
+        "fallbackSrc": "https://assets.kitor.click/covers/broken-sword-reforged/en/7ccf2deeacee.jpg"
       },
       "he": {
-        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/he/65337e87e0ba.png"
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/he/65337e87e0ba.png",
+        "fallbackSrc": "https://assets.kitor.click/covers/broken-sword-reforged/he/65337e87e0ba.png"
       }
     },
     "platforms": {
@@ -496,13 +751,30 @@
       "linux": false
     },
     "hebrew": false,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/broken-sword-reforged/he/5dfbd5b24cd9.jpg",
+      "aspectRatio": 3.096774193548387,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/broken-sword-reforged/he/5dfbd5b24cd9.jpg",
+        "logo": "https://assets.kitor.click/banners/broken-sword-reforged/en/cf2a306d4fce.png",
+        "logoHe": "https://assets.kitor.click/banners/broken-sword-reforged/he/825ce4c99716.webp",
+        "placement": {
+          "left": 52,
+          "top": 5,
+          "width": 44,
+          "height": 52
+        }
+      }
+    },
     "descriptionHe": "פיצוץ בבית קפה בפריז מוביל את התייר האמריקאי ג׳ורג׳ סטובארט ואת צלמת העיתונות ניקו בעקבות סודם של אבירי המקדש. הגרסה המחודשת מבוססת על התרגום של הרפתקה בעברית למשחק המקורי.",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/893408704596560/",
     "steamAppId": 2544110
   },
   {
     "id": "sq6",
-    "tags": ["classic"],
+    "tags": [
+      "classic"
+    ],
     "added_on": "2026-11-01",
     "title": "Space Quest 6: Roger Wilco in the Spinal Frontier",
     "title_he": "מסע בחלל 6",
@@ -527,7 +799,10 @@
   },
   {
     "id": "torin",
-    "tags": ["classic", "fantasy"],
+    "tags": [
+      "classic",
+      "fantasy"
+    ],
     "added_on": "2026-10-25",
     "title": "Torin’s Passage",
     "title_he": "המסע של טורין",
@@ -545,6 +820,10 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/torin/he/27647ea2a41e.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "טורין יוצא לחפש את הוריו שנחטפו, ויורד אל עולמות קסומים החבויים במעמקי האדמה. לצדו בוגל, חברו הנאמן, שמסייע לו להתמודד עם המכשולים בדרך.\n\nהרפתקה מצוירת מבית סיירה, המשלבת פנטזיה, חידות והומור בסיפור על משפחה, אומץ וגילוי עצמי.",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/591304524806981/",
     "screenshot": "https://assets.kitor.click/screenshots/torin/5f9bafc24c5303fa.jpg",
@@ -553,7 +832,11 @@
   },
   {
     "id": "spyfox",
-    "tags": ["classic", "kids", "comedy"],
+    "tags": [
+      "classic",
+      "kids",
+      "comedy"
+    ],
     "added_on": "2026-10-25",
     "title": "Spy Fox in Dry Cereal",
     "title_he": "ספיי פוקס",
@@ -571,6 +854,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/spyfox/he/92421a73465d.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/spyfox/en/090b86820b00.jpg",
+        "logo": "https://assets.kitor.click/banners/spyfox/en/f5c676ed8862.png",
+        "logoHe": "https://assets.kitor.click/banners/spyfox/he/b80805e7d763.webp",
+        "placement": {
+          "left": 41,
+          "top": 19,
+          "width": 54,
+          "height": 60
+        }
+      }
+    },
     "descriptionHe": "באי הבדיוני אצידופילוס השוכן בארכיפלג יוון, וויליאם הנער מנכ\"ל תאגיד צוף עיזים, זומם לחסל לחלוטין את מוצרי חלב הפרה ולהשליט את תנובת העיזים הפגומה שלו על תעשיית החלב העולמית. שועל חשאי שבמקרה שוהה בטיסה מעל האי, מקבל שיחה מקופה פרוטה המודיעה לו על המצב החמור ומטילה עליו את משימת חייו, מניעת ייבוש קערות הקורנפלקס של ילדי העולם המורעבים.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1352741975329895/",
     "screenshot": "https://assets.kitor.click/screenshots/spyfox/a203dd3acef73bd6.jpg",
@@ -579,7 +877,10 @@
   },
   {
     "id": "pajama",
-    "tags": ["classic", "kids"],
+    "tags": [
+      "classic",
+      "kids"
+    ],
     "added_on": "2026-10-25",
     "title": "Pajama Sam: No Need to Hide When It’s Dark Outside",
     "title_he": "פיג׳מה סם",
@@ -597,6 +898,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/pajama/he/e1ba2aaa7688.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/pajama/en/e6810661350f.webp",
+        "logo": "https://assets.kitor.click/banners/pajama/en/71c8ace9ea55.png",
+        "logoHe": "https://assets.kitor.click/banners/pajama/he/48127758d050.webp",
+        "placement": {
+          "left": 2,
+          "top": 13,
+          "width": 47,
+          "height": 55
+        }
+      }
+    },
     "descriptionHe": "סאם הקטן מאד מפחד לישון בחושך. אבל כשאמא אומרת שהלילה הוא ילד גדול ומכבה לו את האור, סאם מחליט להתחפש לגיבור על. הוא חוגר את כלי הנשק שלו (קופסת אוכל, מסיכה ופנס) ויוצא להילחם בחושך בכבודו ובעצמו!",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1353949765209116",
     "screenshot": "https://assets.kitor.click/screenshots/pajama/e81b658b487e721d.jpg",
@@ -605,7 +921,11 @@
   },
   {
     "id": "toonstruck",
-    "tags": ["classic", "comedy", "fantasy"],
+    "tags": [
+      "classic",
+      "comedy",
+      "fantasy"
+    ],
     "added_on": "2026-10-25",
     "title": "Toonstruck",
     "title_he": "טונסטרק",
@@ -623,6 +943,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/toonstruck/he/3a896699b933.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/toonstruck/en/46b9bd73f57e.webp",
+        "logo": "https://assets.kitor.click/banners/toonstruck/en/e6be23b05f20.png",
+        "logoHe": "https://assets.kitor.click/banners/toonstruck/he/06b68338391e.webp",
+        "placement": {
+          "left": 4,
+          "top": 21,
+          "width": 44,
+          "height": 49
+        }
+      }
+    },
     "descriptionHe": "דרו בלנק הוא אנימטור סרטים ממורמר שמאייר סדרת ארנבונים מצליחה. אך יום אחד מנהלו הקשוח דורש ממנו לעדכן את העיצוב למשהו יותר חדשני. כשהוא אפוף בהתקף היסטריה וייאוש הוא נשאב לתוך העולם המצויר שם הוא פוגש את יצירי כפיו הצבעוניים ובראשם את הארנב המוטרף פלקס ווילדלי. ביחד הם יוצאים למסע הצלת הממלכה המאושרת והעליזה מידי הרוזן נפריוס המרושע המאיים להפוך אותה למקום קודר ואפל.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1396014141002678",
     "screenshot": "https://assets.kitor.click/screenshots/toonstruck/d439cb75c5e8c0ad.jpg",
@@ -631,7 +966,11 @@
   },
   {
     "id": "gob2",
-    "tags": ["classic", "puzzle", "fantasy"],
+    "tags": [
+      "classic",
+      "puzzle",
+      "fantasy"
+    ],
     "added_on": "2026-10-25",
     "title": "Gobliins 2: The Prince Buffoon",
     "title_he": "גובלינים 2",
@@ -649,6 +988,10 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/gob2/he/864d7f4c2ad8.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "בפרק זה אנו שולטים בשני גובלינים - פינגוּס החכם והביישן, ווינקל הטיפש והאמיץ, שמטרתם היא לחלץ את הנסיך הצעיר שנחטף על ידי שד שהפכו לשוטה החצר ולהחזירו בריא ושלם לאביו המלך. כל חידה וחידה במשחק ניתנת לפתרון על ידי אחד מהגובלינים בהתאם לתכונותיו הייחודיות ולעיתים בשילוב של שניהם ביחד.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/926432064627557",
     "screenshot": "https://assets.kitor.click/screenshots/gob2/93cf6d3d8e2801d6.jpg",
@@ -657,7 +1000,11 @@
   },
   {
     "id": "tlj",
-    "tags": ["classic", "fantasy", "story"],
+    "tags": [
+      "classic",
+      "fantasy",
+      "story"
+    ],
     "added_on": "2026-10-25",
     "title": "The Longest Journey",
     "title_he": "המסע הארוך ביותר",
@@ -675,6 +1022,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/tlj/he/92f9bfc8b368.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/tlj/en/43adb7da0e9d.webp",
+        "logo": "https://assets.kitor.click/banners/tlj/en/cd202265534d.png",
+        "logoHe": "https://assets.kitor.click/banners/tlj/he/2cb0c559c6a0.webp",
+        "placement": {
+          "left": 2,
+          "top": 26,
+          "width": 45,
+          "height": 30
+        }
+      }
+    },
     "descriptionHe": "אפריל ריאן נשאבת למסע בין סטארק וארקדיה, שני עולמות שהאיזון ביניהם מתערער. מפגשים עם דמויות יוצאות דופן, חלומות וחידות חושפים בהדרגה את תפקידה בסיפור גדול ממנה.\n\nהמסע הארוך ביותר הוא הרפתקת הצבע־והקלק עשירה בדיאלוגים, הומור וקסם, שמחברת בין עולמות ובין שאלות על זהות וגורל.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/permalink/1680515765885846/",
     "screenshot": "https://assets.kitor.click/screenshots/tlj/cd4a47ae8ff8f7bc.jpg",
@@ -684,7 +1046,10 @@
   },
   {
     "id": "sky",
-    "tags": ["classic", "sci-fi"],
+    "tags": [
+      "classic",
+      "sci-fi"
+    ],
     "added_on": "2026-10-25",
     "title": "Beneath a Steel Sky",
     "title_he": "מתחת לשמי הפלדה",
@@ -702,6 +1067,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/sky/he/77654eee1d8e.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/sky/en/11a45e0d6267.webp",
+        "logo": "https://assets.kitor.click/banners/sky/en/031a17963ca0.png",
+        "logoHe": "https://assets.kitor.click/banners/sky/he/22e5c21c3956.webp",
+        "placement": {
+          "left": 3,
+          "top": 18,
+          "width": 43,
+          "height": 54
+        }
+      }
+    },
     "descriptionHe": "החיים לא האירו פנים לרוברט פוסטר. כילד קטן וחינני מסוקו התרסק מעל מדבריות השממה והוא היחיד ששרד את ההתרסקות מכל משפחתו. שבט מקומי מאמץ את רוברט ומגדלו כאחד מבניו. רוברט גדל לנער חסון ומוכשר ושוכח את חייו הישנים בעיר הגדולה.\n\nכעבור שנים רבות נוחת שוב מסוק ועליו חיילי איגוד הערים במחנה השבט, חוטף את רוברט ומשמיד את הכפר כולו על תושביו. הדבר היחיד שרוברט מצליח להציל מבין ההריסות בטרם נגרר באכזריות, זה את לוח האם של חברו הטוב ביותר, ג'ואי הרובוט. לוח אם זה משמש כמוחו ואישיותו של ג'ואי ועתיד להיכנס לכל מיני מכשירי חשמל וללוות אותו בכל עת צרה ומצוקה.\n\nהמסוק ועליו רוברט השבוי מתקרב לשמי העיר הגדולה, לוח הפיקוד מתחיל להשתבש והוא מתרסק לתוך הקומה ה-100 של אחד מגורדי השחקים הרבים הענקיים הפזורים בעיר. כמו תמיד גם הפעם רוברט הוא היחיד ששורד (תזכרו בפעם הבאה כשאתם עולים על מסוק, לא לקחת אותו איתכם).\n\nמכאן ואילך רוברט נאלץ לשרוד לבדו בעיר הענקית כשהוא נרדף על ידי צבא מרושע, מערכת מחשבי על בשם חניבעל ששולטת על כל פרט ופרט מחיי היומיום, ושאר תלאות ומכאובים. ביחד עם חברו הרובוט שמתפקד עכשיו כשואב אבק ביתי, הם יוצאים למסע בעיר העגומה בניסיון להציל את עצמם ואת יתר התושבים מידי שלטון העריצות.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1709390876331668",
     "screenshot": "https://assets.kitor.click/screenshots/sky/6e20c304d27583d8.jpg",
@@ -710,7 +1090,11 @@
   },
   {
     "id": "stanley-parable",
-    "tags": ["indie", "comedy", "story"],
+    "tags": [
+      "indie",
+      "comedy",
+      "story"
+    ],
     "added_on": "2026-10-25",
     "title": "The Stanley Parable (2013)",
     "title_he": "המשל של סטנלי",
@@ -728,6 +1112,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/stanley-parable/he/72ebee5ad1a9.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/stanley-parable/en/7e89b0c1dd27.jpg",
+        "logo": "https://assets.kitor.click/banners/stanley-parable/en/45cd6a2824d8.png",
+        "logoHe": "https://assets.kitor.click/banners/stanley-parable/he/9fbfaf8ac255.webp",
+        "placement": {
+          "left": 32,
+          "top": 4,
+          "width": 36,
+          "height": 26
+        }
+      }
+    },
     "descriptionHe": "אחת התגובות המעניינות שעלו לגבי התרגום של \"סטנלי כמשל\" היא שלא מדובר במשחק. ובכן, בעיני הוא לא סתם משחק - הוא משחק הרפתקאות, שמושפע באופן מאוד ברור מהקודמים לו בז'אנר, וספציפית משחקי טקסט. נכון, מה שהשחקן עושה במשחק זה בעיקר ללכת, וההנאה מתקבלת מגילוי עלילתי ולא מפתרון חידות, ועדיין - הוא בו בעת פארודיה ואמירה על האם השליטה בנראטיב היא של השחקן או היוצר, בזמן שהוא בכל זאת משחק עם נראטיב מתפצל, ומאוד מהנה בתור שכזה.",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/1107855336485228/",
     "screenshot": "https://assets.kitor.click/screenshots/stanley-parable/545da591ec8e906a.jpg",
@@ -736,7 +1135,11 @@
   },
   {
     "id": "tesla-effect",
-    "tags": ["detective", "sci-fi", "comedy"],
+    "tags": [
+      "detective",
+      "sci-fi",
+      "comedy"
+    ],
     "added_on": "2026-10-25",
     "title": "Tesla Effect: A Tex Murphy Adventure",
     "title_he": "אפקט טסלה",
@@ -754,6 +1157,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/tesla-effect/he/e3da19cc8027.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/tesla-effect/en/6e814254eceb.jpg",
+        "logo": "https://assets.kitor.click/banners/tesla-effect/en/f0e25fc464f4.png",
+        "logoHe": "https://assets.kitor.click/banners/tesla-effect/he/9dd85709f8d6.webp",
+        "placement": {
+          "left": 23,
+          "top": 29,
+          "width": 54,
+          "height": 40
+        }
+      }
+    },
     "descriptionHe": "טקס מרפי חוזר להרפתקה בלשית המשלבת חקירה, חידות וסיפור קולנועי. המשחק ממשיך את סדרת הקווסטים הוותיקה ומזמין אתכם לפגוש מחדש את הבלש בעולם עתידני אפל ומלא הומור.",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/356128024991300/",
     "screenshot": "https://assets.kitor.click/screenshots/tesla-effect/e8ca617b7708ec30.jpg",
@@ -762,7 +1180,11 @@
   },
   {
     "id": "ethan-carter",
-    "tags": ["indie", "detective", "story"],
+    "tags": [
+      "indie",
+      "detective",
+      "story"
+    ],
     "added_on": "2026-10-25",
     "title": "The Vanishing of Ethan Carter (original)",
     "title_he": "ההיעלמות של איתן קרטר",
@@ -780,6 +1202,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/ethan-carter/he/55f9f27d05e3.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/ethan-carter/en/5ba596bc83b7.jpg",
+        "logo": "https://assets.kitor.click/banners/ethan-carter/en/99ca626b1be2.png",
+        "logoHe": "https://assets.kitor.click/banners/ethan-carter/he/7f1699466243.webp",
+        "placement": {
+          "left": 6,
+          "top": 9,
+          "width": 31,
+          "height": 35
+        }
+      }
+    },
     "descriptionHe": "פול פרוספרו, בלש המתפרנס מחקירת תופעות על טבעיות, רגיל לקבל מכתבי מעריצים רבים מדי יום ביומו. אולם באחד הימים מבצבץ מתיבת הדואר שלו מכתב מאת ילד בשם איתן קרטר וכבר ממילות הפתיחה מבין פול שאין זה מקרה ככל המקרים. איתן משדר אותות מצוקה ומספר לו על האימה האורבת בעמק מסתורי החבוי בינות להרים שם מתגורר הוא ביחד עם בני משפחתו.\n\nפול שם פעמיו לדרך ומגיע לחבל ארץ רחב ידיים פורה ורענן, מעיינות מים ונהרות בוקעים בבקעה ובהר, יערות עד ושדות מוריקים מנוקדים בכפרים ובתים, אולם נפש חיה אין - המקום שומם מאדם. פול אוזר מותניו ומגייס את כוחותיו המיוחדים כדי לחקור את פלאי ומסתורי המקום ולפתור את תעלומת התושבים הנעדרים. אין שום דרך לתאר את ההרפתקאות המסעירות המחכות לכם שם, רק דבר אחד מובטח, בסופו של דבר אף עין לא תישאר יבשה.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/permalink/1388383521765740/?mibextid=rS40aB7S9Ucbxw6v",
     "screenshot": "https://assets.kitor.click/screenshots/ethan-carter/7e645616e133929e.jpg",
@@ -788,7 +1225,9 @@
   },
   {
     "id": "life-is-strange",
-    "tags": ["story"],
+    "tags": [
+      "story"
+    ],
     "added_on": "2026-10-25",
     "title": "Life Is Strange — Episodes 1–3",
     "title_he": "החיים מוזרים",
@@ -806,6 +1245,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/life-is-strange/he/1d021c8858c1.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/life-is-strange/en/bbb3cef83fed.jpg",
+        "logo": "https://assets.kitor.click/banners/life-is-strange/en/5be88f2d887a.png",
+        "logoHe": "https://assets.kitor.click/banners/life-is-strange/he/e30f81edc277.webp",
+        "placement": {
+          "left": 76,
+          "top": 28,
+          "width": 23,
+          "height": 38
+        }
+      }
+    },
     "descriptionHe": "מקס היא נערה ביישנית וחביבה ששבה לעיירת הולדתה בלקוול שבמפרץ ארקדיה לאחר שעקרה משם עם הוריה בהיותה ילדה, כדי ללמוד בבית הספר לצילום אצל מורה מפורסם שנחשב לאחד הטובים במדינה. מקס עושה צעדים ראשונים להתחבב על מוריה וחבריה אך בשלב מסוים היא מבינה שיש לה כוח מיוחד שעתיד לשנות את חייה, היא מסוגלת להשיב את הזמן לאחור ולהשפיע ולעצב אירועים שונים כפי ראות עיניה. מכאן מתחילה עלילה סוערת ומפותלת שמשתרעת על פני חמישה פרקים גדושים באירועים מרתקים ובלתי נשכחים.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1399725470631545",
     "screenshot": "https://assets.kitor.click/screenshots/life-is-strange/54047ceb01d62bfb.jpg",
@@ -814,7 +1268,11 @@
   },
   {
     "id": "portal2",
-    "tags": ["puzzle", "comedy", "sci-fi"],
+    "tags": [
+      "puzzle",
+      "comedy",
+      "sci-fi"
+    ],
     "added_on": "2026-10-25",
     "title": "Portal 2",
     "title_he": "פורטל 2",
@@ -832,6 +1290,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/portal2/he/0715bc413735.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/portal2/en/553cfc3ae693.jpg",
+        "logo": "https://assets.kitor.click/banners/portal2/en/f8bf75478c9c.png",
+        "logoHe": "https://assets.kitor.click/banners/portal2/he/2be812f66c7e.webp",
+        "placement": {
+          "left": 67,
+          "top": 34,
+          "width": 31,
+          "height": 29
+        }
+      }
+    },
     "descriptionHe": "אף אחד לא ציפה שפורטל הראשון יהיה הצלחה גדולה כפי שהיה. אבל משחקיות מבריקה, שמלמדת את השחקן בהדרגתיות איך לנצח את המשחק, המונולוגים המשעשעים של גלאדוס, ועוגה אחת (או פחות) שהפכה למם ויראלי, הפכו את פורטל לאחד המשחקים המוערכים והמצליחים אי פעם. המשחק השני עשה דרך ארוכה ומפותלת יותר אלינו, וכמעט נגנז, אבל התוצר הסופי שקיבלנו הוא כל מה שיכולנו לבקש בעקבות הראשון, ויותר מזה:\n\nהחידות נותנות לנו אתגרים וחפצים חדשים לשחק איתם, העלילה מתרחבת לעולם משחק עם היסטוריה, ו(טוב, מספר בודד של) דמויות, שמדובבות באופן נפלא ונראות נושמות וחיות על המסך כמו היו משהו מסרט של פיקסאר. נוסף על כך, חברת Valve העניקה לנו מצב משחק לשני משתתפים, כלי לייצור פשוט של שלבים, ועוד המון דברים שיכולתי למנות כאן אבל אתם כנראה כאן בשביל לשמוע על הגרסא העברית.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1523199624950795",
     "screenshot": "https://assets.kitor.click/screenshots/portal2/e81fd6a442c4cfae.jpg",
@@ -840,7 +1313,11 @@
   },
   {
     "id": "journey-down1",
-    "tags": ["indie", "comedy", "story"],
+    "tags": [
+      "indie",
+      "comedy",
+      "story"
+    ],
     "added_on": "2026-10-25",
     "title": "The Journey Down: Chapter One",
     "title_he": "המסע למטה",
@@ -858,6 +1335,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/journey-down1/he/0a369fdfc82d.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/journey-down1/en/941874eed252.jpg",
+        "logo": "https://assets.kitor.click/banners/journey-down1/en/3f4978994c7c.png",
+        "logoHe": "https://assets.kitor.click/banners/journey-down1/he/5123f0627550.webp",
+        "placement": {
+          "left": 10,
+          "top": 15,
+          "width": 29,
+          "height": 60
+        }
+      }
+    },
     "descriptionHe": "בפינה שכוחה במפרץ קינגספורט בואכה הכרך הסואן סנט ארמנדו, שוכנת לה תחנת דלק מוזנחת אותה מנהלים האחים בוואנה וקיטו, שני נערים שגדלו ברחובות ואומצו על ידי אבא קואננדודו הרחום והחנון. לא מזמן הוא נעלם מעל פני האדמה והוריש להם את התחנה הדולפת.\n\nלקוחות אין וכסף מנלן, חברת החשמל מאבדת סבלנות ומאיימת בניתוק, והאחים לא יודעים את נפשם מרוב תסכול. ואז כשערב אחד נכנסת לקוחה ומציעה להם הצעה שאין לסרב לה, הם כמובן נעתרים בשמחה, רק שהם לא יודעים לאיזו הרפתקה מסמרת שיער הם נכנסים...\n\n\"המסע לארץ תחתיות\" הוא קווסט הצבע והקלק קלאסי באווירה אפרו-קריבית, מלא בדמויות משעשעות ומרתקות בהשראת משחקי אי הקופים ודומיו, והרבה אתגרים שיתנו לדמיונכם הפרוע לעבוד שעות נוספות.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1627312777872812/",
     "screenshot": "https://assets.kitor.click/screenshots/journey-down1/61a7274691b0b160.jpg",
@@ -866,7 +1358,11 @@
   },
   {
     "id": "kathy-rain-dc",
-    "tags": ["indie", "detective", "thriller"],
+    "tags": [
+      "indie",
+      "detective",
+      "thriller"
+    ],
     "added_on": "2026-10-25",
     "title": "Kathy Rain: Director's Cut",
     "title_he": "קתי ריין",
@@ -884,6 +1380,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/kathy-rain-dc/he/02be6af12fe1.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/kathy-rain-dc/en/c98e8bd14a41.jpg",
+        "logo": "https://assets.kitor.click/banners/kathy-rain-dc/en/013b99eb1fd4.png",
+        "logoHe": "https://assets.kitor.click/banners/kathy-rain-dc/he/c6bc22d5c02b.webp",
+        "placement": {
+          "left": 6,
+          "top": 26,
+          "width": 42,
+          "height": 46
+        }
+      }
+    },
     "descriptionHe": "סיפורנו מתרחש בשנות התשעים. קת'י ריין, סטונדטית לתקשורת נחושה וציניקנית, המתמודדת עם עבר לא פשוט והורות מנוכרת, מתבשרת על מותו הפתאומי של סבה האהוב יוסף ריין. כשהיא חמושה באופנוע הארלי (המכונה בשפתה קייטנוע) חפיסת סיגריות תמידית ופנקס, יוצאת קת'י אל עיירת הולדתה על מנת להיפרד מסבה ולחקור את תעלומת מותו והמורשת המסתורית שהותיר אחריו.\n\nתוך כדי שהיא עוקבת אחר שובל הרמזים, צצות ועולות שאלות כבדות משקל: מה חיפש יוסף באמת באותו לילה לפני שנים רבות? מה הפך אותו לצל אדם, מרותק לכיסא גלגלים? איזה סוד לקחה איתה אל הקבר אמנית צעירה שהתאבדה, ומדוע כל כך הרבה אנשים בעינות קונוול נעדרים, מתים, או מאבדים את שפיותם?\n\nקת'י ריין הוא משחק הצבע והקלק עם המון נוסטלגיה ואהבה לימי הזוהר של הקווסטים, גרפיקה נוטפת צבעוניות ופיקסלים, פסקול ואפקטים שיכניסו אתכם ישירות לאווירה הגשומה והכפרית אפופת המסתורין, ושליטה פשוטה אינטואיטיבית וקולחת נטולת סיבוכים מיותרים. זהו משחק שמשלב בין נוסטלגיה לאיכות מודרנית - כזה שירגישו בו בבית גם לוחמי הרפתקאות למודי קרבות, וגם שחקנים חדשים שעושים זה עתה את צעדיהם הראשונים בז'אנר.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1797129740891114",
     "screenshot": "https://assets.kitor.click/screenshots/kathy-rain-dc/5401ca953090cb1c.jpg",
@@ -892,7 +1403,10 @@
   },
   {
     "id": "drifter",
-    "tags": ["indie", "thriller"],
+    "tags": [
+      "indie",
+      "thriller"
+    ],
     "added_on": "2026-10-25",
     "title": "The Drifter",
     "title_he": "הנווד",
@@ -910,6 +1424,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/drifter/he/0e5112782cfb.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/drifter/en/9eff77634506.jpg",
+        "logo": "https://assets.kitor.click/banners/drifter/en/b3e5c79a24d4.png",
+        "logoHe": "https://assets.kitor.click/banners/drifter/he/590663215be6.webp",
+        "placement": {
+          "left": 4,
+          "top": 25,
+          "width": 25,
+          "height": 32
+        }
+      }
+    },
     "descriptionHe": "מיק קרטר, אדם בודד שנדד במשך שנים ממקום למקום, מנסה לברוח מעברו ולהשאיר מאחור את חייו העגומים. לאחר שנים בדרכים, הוא נאלץ לחזור לעיר הולדתו בעקבות פטירתה של אמו, אך מהר מאוד מגלה שהחזרה הביתה תהפוך לסיוט הגדול ביותר שלו.\n\nכבר בתחילת המסע שלו, מיק נקלע במקרה (או שלא?) לרצח אלים ומסתורי. רגעים לאחר מכן הוא עצמו מוצא את מותו… אבל המוות הוא רק ההתחלה. באופן בלתי מוסבר, מיק חוזר אחורה בזמן ומתעורר זמן קצר לפני הרגע שבו נהרג. כעת עליו להבין מה באמת קורה סביבו, מי רודף אחריו, ומה הקשר בין האירועים המוזרים שהוא חווה לבין העבר שממנו ניסה לברוח.",
     "sourceUrl": "https://www.facebook.com/share/p/1LEcjZ4Kyj/",
     "screenshot": "https://assets.kitor.click/screenshots/drifter/e83dc806f9231ff5.jpg",
@@ -918,7 +1447,10 @@
   },
   {
     "id": "owlboy",
-    "tags": ["hot-kitor", "indie"],
+    "tags": [
+      "hot-kitor",
+      "indie"
+    ],
     "added_on": "2026-10-26",
     "title": "ילד הינשוף — Owlboy",
     "title_he": "ילד הינשוף",
@@ -936,6 +1468,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/owlboy/he/845cfdee5dd8.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/owlboy/en/897b0ba0dca0.jpg",
+        "logo": "https://assets.kitor.click/banners/owlboy/en/a0b6cf5ec7f5.png",
+        "logoHe": "https://assets.kitor.click/banners/owlboy/he/0ec0f9fbe6a4.png",
+        "placement": {
+          "left": 2,
+          "top": 17,
+          "width": 47,
+          "height": 55
+        }
+      }
+    },
     "descriptionHe": "הרפתקת פלטפורמות עלילתית בעולם השוכן בין העננים. עופו בשמים, חקרו מקומות חדשים וקחו את חבריכם למסע כדי להיעזר בכישוריהם.\n\nעולם מפורט באמנות פיקסלים מחבר בין גילוי, פעולה וקשרים עם הדמויות שפוגשים בדרך.",
     "sourceUrl": "https://store.steampowered.com/app/115800/Owlboy/",
     "translationCredit": "yhaggai (AI-assisted translation)",
@@ -943,7 +1490,10 @@
   },
   {
     "id": "tentacle",
-    "tags": ["classic", "comedy"],
+    "tags": [
+      "classic",
+      "comedy"
+    ],
     "added_on": "2026-10-26",
     "title": "Day of the Tentacle (Classic)",
     "title_he": "יומו של הטנטקל",
@@ -961,6 +1511,10 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/tentacle/he/1296b65d4f53.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "ברנרד, הוגי ולוורן יוצאים לעצור טנטקל סגול שזומם להשתלט על העולם. תקלה במכונת הזמן מפזרת אותם בתקופות שונות, והדרך להצלת העתיד עוברת בשיתוף פעולה בין העבר, ההווה והעתיד.\n\nהרפתקה מצוירת ומשעשעת של לוקאסארטס, שבה שינוי קטן בעבר יכול להפוך לפתרון מפתיע מאות שנים אחר כך.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/342895866314516/",
     "screenshot": "https://assets.kitor.click/screenshots/tentacle/d2ccea3d6da92d5a.jpg",
@@ -969,7 +1523,11 @@
   },
   {
     "id": "day-of-the-tentacle-remastered",
-    "tags": ["hot-kitor", "classic", "comedy"],
+    "tags": [
+      "hot-kitor",
+      "classic",
+      "comedy"
+    ],
     "added_on": "2026-10-26",
     "title": "Day of the Tentacle Remastered",
     "title_he": "יומו של הטנטקל",
@@ -987,6 +1545,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/day-of-the-tentacle-remastered/he/39500ef8d9b8.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/day-of-the-tentacle-remastered/en/3d1a7ace383c.jpg",
+        "logo": "https://assets.kitor.click/banners/day-of-the-tentacle-remastered/en/401d1918e4eb.png",
+        "logoHe": "https://assets.kitor.click/banners/day-of-the-tentacle-remastered/he/c64bdcdafae7.webp",
+        "placement": {
+          "left": 8,
+          "top": 2,
+          "width": 25,
+          "height": 39
+        }
+      }
+    },
     "descriptionHe": "ברנרד, הוגי ולוורן יוצאים לעצור טנטקל סגול שזומם להשתלט על העולם. תקלה במכונת הזמן מפזרת אותם בתקופות שונות, והדרך להצלת העתיד עוברת בשיתוף פעולה בין העבר, ההווה והעתיד.\n\nהרפתקה מצוירת ומשעשעת של לוקאסארטס, שבה שינוי קטן בעבר יכול להפוך לפתרון מפתיע מאות שנים אחר כך.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/342895866314516/",
     "translationCredit": "AdventureBrew classic translators; local remastered adaptation",
@@ -994,7 +1567,11 @@
   },
   {
     "id": "grim-fandango-remastered",
-    "tags": ["classic", "comedy", "detective"],
+    "tags": [
+      "classic",
+      "comedy",
+      "detective"
+    ],
     "added_on": "2026-10-28",
     "title": "Grim Fandango Remastered",
     "title_he": "גרים פנדנגו",
@@ -1012,6 +1589,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/grim-fandango-remastered/he/c1f95d8b730e.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/grim-fandango-remastered/en/a905e80c9f77.jpg",
+        "logo": "https://assets.kitor.click/banners/grim-fandango-remastered/en/00c39048dd7d.png",
+        "logoHe": "https://assets.kitor.click/banners/grim-fandango-remastered/he/dc4a7d130071.webp",
+        "placement": {
+          "left": 2,
+          "top": 19,
+          "width": 25,
+          "height": 60
+        }
+      }
+    },
     "descriptionHe": "מני קלאוורה עובד כסוכן נסיעות בארץ המתים, אבל מפגש עם לקוחה חדשה מסבך אותו בפרשה גדולה בהרבה מהעבודה היומיומית. במסע מלא מזימות, חברות וגעגוע הוא מנסה לחשוף את האמת ולתקן עוול.\n\nגרים פנדנגו משלב הומור שחור, אווירת סרטי בלשים ועולם חזותי בהשראת יום המתים המקסיקני.",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/356883714915731/",
     "translationCredit": "Niv Bar and Shani Roz; Kitor native adaptation",
@@ -1020,7 +1612,11 @@
   },
   {
     "id": "monkey-se-native",
-    "tags": ["hot-kitor", "classic", "comedy"],
+    "tags": [
+      "hot-kitor",
+      "classic",
+      "comedy"
+    ],
     "added_on": "2026-10-28",
     "title": "The Secret of Monkey Island: Special Edition (Native Remastered)",
     "title_he": "הסוד של אי הקופים",
@@ -1038,6 +1634,10 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/monkey-se-native/he/ede1afee8048.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "גייבראש ת׳ריפווד חולם להפוך לפיראט אימתני, אבל הדרך אל התואר רצופה מבחנים מגוחכים, דו־קרבות עלבונות ודמויות בלתי נשכחות. כשהפיראט לה־צ׳אק מאיים על המושלת איליין, החלום הופך למסע הצלה באיים הקריביים.\n\nהרפתקת הצבע־והקלק קומית של חידות, אוצרות וסודות, שבה לשון חדה מועילה לא פחות מחרב.",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/418070868797015/",
     "translationCredit": "AdventureBrew; native adaptation and menu translation: Kitor",
@@ -1047,7 +1647,11 @@
   },
   {
     "id": "monkey2-se-native",
-    "tags": ["hot-kitor", "classic", "comedy"],
+    "tags": [
+      "hot-kitor",
+      "classic",
+      "comedy"
+    ],
     "added_on": "2026-10-28",
     "title": "Monkey Island 2: LeChuck's Revenge Special Edition (Native Remastered)",
     "title_he": "אי הקופים 2 נקמתו של לצ׳אק",
@@ -1065,6 +1669,10 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/monkey2-se-native/he/0ab91ddea2cf.png",
+      "aspectRatio": 3
+    },
     "descriptionHe": "גייבראש ת׳ריפווד יוצא לחפש אוצר אגדי, אך לה־צ׳אק חוזר לחייו ומאיים להפוך את ההרפתקה לסיוט. בין איים משונים, חידות ערמומיות ופיראטים בעלי חוש הומור מפוקפק, עליו להקדים את יריבו ולגלות מה מסתתר מאחורי האוצר.\n\nהפרק השני בסדרת אי הקופים משלב הומור פרוע, דמויות צבעוניות וסיפור מלא תפניות.",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/1105072610096834/",
     "translationCredit": "AdventureBrew; native adaptation and menu translation: Kitor",
@@ -1074,7 +1682,11 @@
   },
   {
     "id": "silver-pines",
-    "tags": ["indie", "horror", "thriller"],
+    "tags": [
+      "indie",
+      "horror",
+      "thriller"
+    ],
     "added_on": "2026-10-31",
     "title": "Silver Pines",
     "title_he": "סילבר פיינס",
@@ -1092,6 +1704,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/silver-pines/he/9f5bdaa02def.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/silver-pines/en/bd7ffe07dbea.jpg",
+        "logo": "https://assets.kitor.click/banners/silver-pines/en/4085a86a298e.png",
+        "logoHe": "https://assets.kitor.click/banners/silver-pines/he/0ceb60d0fb47.webp",
+        "placement": {
+          "left": 3,
+          "top": 25,
+          "width": 33,
+          "height": 42
+        }
+      }
+    },
     "descriptionHe": "בעיירה אמריקאית קטנה מסתתרות תעלומות וסכנות מסויטות. חקרו את סביבותיה, פתרו חידות והתמודדו עם האיומים שבדרך תוך ניהול זהיר של המשאבים המעטים שברשותכם.\n\nהרפתקת אימה והישרדות המשלבת חקירה וגילוי של אזורים מחוברים.",
     "sourceUrl": "https://store.steampowered.com/app/2333000/Silver_Pines/",
     "translationCredit": "Kitor",
@@ -1099,7 +1726,10 @@
   },
   {
     "id": "jenny-leclue",
-    "tags": ["indie", "detective"],
+    "tags": [
+      "indie",
+      "detective"
+    ],
     "added_on": "2026-11-06",
     "title": "Jenny LeClue - Detectivu",
     "title_he": "ג׳ני לקלו – הבלשית",
@@ -1117,6 +1747,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/jenny-leclue/he/64bf594d7ff5.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/jenny-leclue/en/71492f6a692f.jpg",
+        "logo": "https://assets.kitor.click/banners/jenny-leclue/en/3e7a1c71b2de.png",
+        "logoHe": "https://assets.kitor.click/banners/jenny-leclue/he/6eeb0fc30125.webp",
+        "placement": {
+          "left": 63,
+          "top": 27,
+          "width": 35,
+          "height": 35
+        }
+      }
+    },
     "descriptionHe": "ג׳ני לקלו היא בלשית צעירה וסקרנית בעולם מלא תעלומות. הצטרפו אליה לחקירה שמשלבת מפגשים עם דמויות צבעוניות, חיפוש רמזים ופתרון חידות.\n\nהרפתקה מצוירת ששמה במרכז את הסיפור, הדמויות והחדווה שבגילוי האמת.",
     "sourceUrl": "https://store.steampowered.com/app/319870/Jenny_LeClue__Detectivu/",
     "translationCredit": "Kitor",
@@ -1124,7 +1769,10 @@
   },
   {
     "id": "disco-elysium",
-    "tags": ["hot-kitor", "detective"],
+    "tags": [
+      "hot-kitor",
+      "detective"
+    ],
     "added_on": "2026-11-13",
     "title": "Disco Elysium – The Final Cut",
     "title_he": "דיסקו אליסיום",
@@ -1142,6 +1790,22 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/disco-elysium/en/fee6aa0d9d43.jpg",
+      "he": "https://assets.kitor.click/banners/disco-elysium/he/483eff4982ff.png",
+      "aspectRatio": 2.1375291375291376,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/disco-elysium/en/0b09f7a45275.jpg",
+        "logo": "https://assets.kitor.click/banners/disco-elysium/en/9ce5b73b77aa.png",
+        "logoHe": "https://assets.kitor.click/banners/disco-elysium/he/8860c5766edf.webp",
+        "placement": {
+          "left": 20,
+          "top": 23,
+          "width": 60,
+          "height": 55
+        }
+      }
+    },
     "descriptionHe": "משחק תפקידים בלשי מאת ZA/UM. אתם מגלמים בלש שאיבד את זיכרונו ונשלח לחקור רצח ברוואשול. אפשר להתקין תרגום חלקי לעברית דרך קיטור.",
     "sourceUrl": "https://store.steampowered.com/app/632470/",
     "translationCredit": "Kitor",
@@ -1149,7 +1813,9 @@
   },
   {
     "id": "moomin-midsummer-madness",
-    "tags": ["hot-kitor"],
+    "tags": [
+      "hot-kitor"
+    ],
     "added_on": "2026-11-14",
     "title": "Moomin: Midsummer Madness",
     "title_he": "מומינים: ההצגה הגדולה",
@@ -1164,10 +1830,15 @@
     },
     "platforms": {
       "windows": true,
-      "osx": false,
+      "osx": true,
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/moomin-midsummer-madness/en/dbed97c72867.jpg",
+      "he": "https://assets.kitor.click/banners/moomin-midsummer-madness/he/bcf0554b4e91.png",
+      "aspectRatio": 2.1363636363636362
+    },
     "descriptionHe": "שיטפון פתאומי מציף את עמק המומינים וסוחף את משפחת מומין אל תיאטרון ישן שצף על המים. הצטרפו למומינטרול ולמאי הקטנה כשהם חוקרים את התיאטרון, פוגשים חברים ותיקים ופותרים חידות בדרך הביתה. ההרפתקה המאוירת מבוססת על ספרה של טובה ינסון, ״מוּמינים: ההצגה הגדולה״.",
     "sourceUrl": "https://store.steampowered.com/app/4463520/",
     "translationCredit": "Kitor",
@@ -1175,7 +1846,12 @@
   },
   {
     "id": "shivah",
-    "tags": ["hot-kitor", "indie", "detective", "thriller"],
+    "tags": [
+      "hot-kitor",
+      "indie",
+      "detective",
+      "thriller"
+    ],
     "added_on": "2026-12-15",
     "title": "The Shivah",
     "title_he": "השבעה",
@@ -1193,6 +1869,22 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "aspectRatio": 2.1411901983663943,
+      "he": "https://assets.kitor.click/banners/shivah/he/339eadbcc3ef.png?v=339eadbcc3ef",
+      "en": "https://assets.kitor.click/banners/shivah/en/cd28104fa371.jpg",
+      "layers": {
+        "background": "https://assets.kitor.click/banners/shivah/en/d4e9fd67cb23.jpg",
+        "logo": "https://assets.kitor.click/banners/shivah/en/a508b84c7b1a.png",
+        "logoHe": "https://assets.kitor.click/banners/shivah/he/e0587c269171.webp",
+        "placement": {
+          "left": 12,
+          "top": 20,
+          "width": 35,
+          "height": 42
+        }
+      }
+    },
     "descriptionHe": "גופתו של ג'ק לאודר בן הקהילה היהודית במנהטן נמצאה מוטלת ברחובות העיר. החשד נופל על רבו לשעבר הרב ראסל סטון. המניע: סכום כסף לא מבוטל שהוריש לו ג'ק בצוואתו. הרב ראסל שגם ככה בית הכנסת שלו אינו סובל מעודף מתפללים, יוצא למסע לטיהור שמו ומציאת הרוצח האמיתי.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1600278030576287/",
     "translationCredit": "הרפתקאה בעברית (AdventureBrew)",
@@ -1200,7 +1892,11 @@
   },
   {
     "id": "gemini-rue",
-    "tags": ["hot-kitor", "indie", "thriller"],
+    "tags": [
+      "hot-kitor",
+      "indie",
+      "thriller"
+    ],
     "added_on": "2026-12-15",
     "title": "Gemini Rue",
     "title_he": "קללת תאומים",
@@ -1218,6 +1914,22 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png",
+      "aspectRatio": 3,
+      "en": "https://assets.kitor.click/banners/gemini-rue/en/50d8a1363d84.jpg",
+      "layers": {
+        "background": "https://assets.kitor.click/banners/gemini-rue/en/3730c74e59cf.webp",
+        "logo": "https://assets.kitor.click/banners/gemini-rue/en/7e1aa4a9ad25.png",
+        "logoHe": "https://assets.kitor.click/banners/gemini-rue/he/3bb8702747ff.webp",
+        "placement": {
+          "left": 3,
+          "top": 27,
+          "width": 39,
+          "height": 27
+        }
+      }
+    },
     "descriptionHe": "עזריאל אודין, מתנקש לשעבר, נקלע לכוכב הלכת שטוף הגשם ברקוס בחיפוש אחר אדם מסתורי. במקביל, בקצה אחר של הגלקסיה, אדם בשם דלתא-שש מתעורר במוסד סגור ללא כל זיכרון, ונאלץ להימלט בטרם יאבד סופית את זהותו ואת חייו. איכשהו דרכיהם של השניים מצטלבות וביחד הם משנסים מותניים ומנסים לשנות את גורלה של הגלקסיה כולה.",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/2038544370082982",
     "screenshot": "https://assets.kitor.click/screenshots/gemini-rue/b377b7c0741c4800.jpg",
@@ -1253,7 +1965,11 @@
   },
   {
     "id": "open-roads",
-    "tags": ["hot-kitor", "indie", "story"],
+    "tags": [
+      "hot-kitor",
+      "indie",
+      "story"
+    ],
     "added_on": "2026-12-16",
     "title": "Open Roads",
     "covers": {
@@ -1270,6 +1986,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/open-roads/he/444b908451ce.webp",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/open-roads/en/538c09d27695.webp",
+        "logo": "https://assets.kitor.click/banners/open-roads/en/7b8130d4e172.png",
+        "logoHe": "https://assets.kitor.click/banners/open-roads/he/539b875b7fc0.webp",
+        "placement": {
+          "left": 8,
+          "top": 5,
+          "width": 46,
+          "height": 23
+        }
+      }
+    },
     "descriptionHe": "בזמן שהן אורזות את חפציה של סבתא, טס ואמה אופל מוצאות בעליית הגג צרור מכתבים ישנים. השתיים יוצאות בעקבות הרמזים למסע בין בתי נופש נטושים, ובדרך מגלות עד כמה שונה הסבתא שהכירה טס מהאמא שאופל זוכרת.",
     "sourceUrl": "https://store.steampowered.com/app/1497360/Open_Roads/",
     "screenshot": "https://assets.kitor.click/screenshots/open-roads/c8fd2cc70365a674.jpg",
@@ -1278,7 +2009,12 @@
   },
   {
     "id": "unavowed",
-    "tags": ["hot-kitor", "indie", "detective", "thriller"],
+    "tags": [
+      "hot-kitor",
+      "indie",
+      "detective",
+      "thriller"
+    ],
     "added_on": "2026-12-16",
     "title": "Unavowed",
     "title_he": "הנסתרים",
@@ -1296,6 +2032,21 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/unavowed/he/2fe2ea8151e7.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/unavowed/en/fa5868a4c1ee.jpg",
+        "logo": "https://assets.kitor.click/banners/unavowed/en/84e9a22832aa.png",
+        "logoHe": "https://assets.kitor.click/banners/unavowed/he/0f7534c8cb10.webp",
+        "placement": {
+          "left": 30,
+          "top": 48,
+          "width": 40,
+          "height": 34
+        }
+      }
+    },
     "descriptionHe": "שנה שלמה שלט שד בגופכם. עכשיו אתם שוב חופשיים, אבל אין לכם מושג מה עשיתם בזמן הזה. הצטרפו לנסתרים, בחרו מי ילווה אתכם בכל חקירה וגלו מה מתחבא מתחת לרחובות ניו יורק.",
     "descriptionEn": "A demon controlled your body for a year. Now you’re free, with no memory of what you did. Join the Unavowed and choose who comes with you to investigate the supernatural side of New York.",
     "sourceUrl": "https://store.steampowered.com/app/336140/",
@@ -1327,7 +2078,11 @@
   },
   {
     "id": "oxenfree",
-    "tags": ["hot-kitor", "indie", "story"],
+    "tags": [
+      "hot-kitor",
+      "indie",
+      "story"
+    ],
     "added_on": "2026-12-15",
     "title": "OXENFREE",
     "title_he": "אוקסנפרי",
@@ -1345,6 +2100,22 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/oxenfree/en/d091472fd716.jpg",
+      "he": "https://assets.kitor.click/banners/oxenfree/he/0ee6c4a07188.png",
+      "aspectRatio": 3.093969144460028,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/oxenfree/en/d091472fd716.jpg",
+        "logo": "https://assets.kitor.click/banners/oxenfree/en/4bd961b3a6ae.png",
+        "logoHe": "https://assets.kitor.click/banners/oxenfree/he/7a3030211767.webp",
+        "placement": {
+          "left": 3,
+          "top": 30,
+          "width": 31,
+          "height": 30
+        }
+      }
+    },
     "descriptionHe": "אלכס וחבריה מגיעים למסיבה באי אדוארדס ופותחים בטעות שער לעולם הרוחות.",
     "sourceUrl": "https://store.steampowered.com/app/388880/",
     "translationCredit": "Kitor",
@@ -1352,7 +2123,10 @@
   },
   {
     "id": "the-first-tree",
-    "tags": ["indie", "story"],
+    "tags": [
+      "indie",
+      "story"
+    ],
     "added_on": "2026-12-16",
     "title": "The First Tree",
     "title_he": "העץ הראשון",
@@ -1370,6 +2144,22 @@
       "linux": false
     },
     "hebrew": true,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/the-first-tree/en/211ec7c5dc8f.jpg",
+      "he": "https://assets.kitor.click/banners/the-first-tree/he/c3d907f685b5.png",
+      "aspectRatio": 3.089615931721195,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/the-first-tree/en/211ec7c5dc8f.jpg",
+        "logo": "https://assets.kitor.click/banners/the-first-tree/en/2f89e6fd153f.png",
+        "logoHe": "https://assets.kitor.click/banners/the-first-tree/he/4a317c70d489.webp",
+        "placement": {
+          "left": 8,
+          "top": 30,
+          "width": 25,
+          "height": 35
+        }
+      }
+    },
     "descriptionHe": "שועלה מחפשת את גוריה בנופי אלסקה. בדרך אל העץ הראשון היא מוצאת חפצים מילדותו של ג׳וזף, שמספר לרייצ׳ל על אביו ועל המרחק שנפער ביניהם.",
     "descriptionEn": "A fox searches for her cubs in Alaska. On the way to the First Tree, she uncovers objects from Joseph’s childhood as he tells Rachel about his father and how they grew apart.",
     "sourceUrl": "https://store.steampowered.com/app/555150/",
@@ -1378,50 +2168,11 @@
     "steamAppId": 555150
   },
   {
-    "id": "full-throttle-remastered",
-    "added_on": "2026-12-16",
-    "title": "Full Throttle Remastered",
-    "title_he": "הילוך שיא (המהדורה המחודשת)",
-    "covers": {
-      "en": {
-        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/en/88048ded6298.webp"
-      },
-      "he": {
-        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/he/7bcc55dd1542.webp"
-      }
-    },
-    "platforms": {
-      "windows": true,
-      "osx": false,
-      "linux": false
-    },
-    "hebrew": false,
-    "localPreview": true,
-    "banner": "https://assets.kitor.click/banners/full-throttle-remastered/he/5efc54efddb9.webp",
-    "screenshot": "https://assets.kitor.click/screenshots/full-throttle-remastered/8a1908d09c9640bc.jpg",
-    "screenshots": [
-      {
-        "src": "https://assets.kitor.click/screenshots/full-throttle-remastered/8a1908d09c9640bc.jpg",
-        "alt": "Full Throttle Remastered — Main menu in Hebrew",
-        "altHe": "תפריט ראשי בעברית בהילוך שיא"
-      },
-      {
-        "src": "https://assets.kitor.click/screenshots/full-throttle-remastered/23db817ba3968b54.jpg",
-        "alt": "Full Throttle Remastered — The canyon in the opening scene with Hebrew subtitles",
-        "altHe": "הקניון בסצנת הפתיחה עם שתי שורות של כתוביות בעברית"
-      },
-      {
-        "src": "https://assets.kitor.click/screenshots/full-throttle-remastered/35964dd5b2a802ca.jpg",
-        "alt": "Full Throttle Remastered — Ben's first line with Hebrew subtitles",
-        "altHe": "השורה הראשונה של בן בסצנת הפתיחה עם כתוביות בעברית"
-      }
-    ],
-    "translationCredit": "Hebrew Adventure; Kitor native adaptation",
-    "steamAppId": 228360
-  },
-  {
     "id": "runaway",
-    "tags": ["classic", "story"],
+    "tags": [
+      "classic",
+      "story"
+    ],
     "added_on": "2026-12-23",
     "title": "Runaway: A Road Adventure",
     "title_he": "Runaway — הרפתקה בדרכים",
@@ -1439,6 +2190,22 @@
       "linux": false
     },
     "hebrew": false,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/runaway/en/ca3fa319619d.jpg",
+      "he": "https://assets.kitor.click/banners/runaway/he/88b8a623339b.png",
+      "aspectRatio": 3.0997191011235956,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/runaway/en/ca3fa319619d.jpg",
+        "logo": "https://assets.kitor.click/banners/runaway/en/65928f854d03.png",
+        "logoHe": "https://assets.kitor.click/banners/runaway/he/9de32831b0cf.webp",
+        "placement": {
+          "left": 28,
+          "top": 21,
+          "width": 44,
+          "height": 46
+        }
+      }
+    },
     "screenshot": "https://assets.kitor.click/screenshots/runaway/c9621cd0c7e0d2d3.jpg",
     "screenshots": [
       {
@@ -1491,7 +2258,9 @@
   },
   {
     "id": "curse-of-monkey-island",
-    "tags": ["hot-kitor"],
+    "tags": [
+      "hot-kitor"
+    ],
     "added_on": "2026-12-26",
     "title": "The Curse of Monkey Island Remastered",
     "title_he": "הקללה של אי הקופים – הגרסה המחודשת",
@@ -1508,6 +2277,21 @@
       "osx": true
     },
     "hebrew": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/curse-of-monkey-island/he/f69355fd833c.png",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/curse-of-monkey-island/en/3ae02d985974.jpg",
+        "logo": "https://assets.kitor.click/banners/curse-of-monkey-island/en/8b1848e28000.png",
+        "logoHe": "https://assets.kitor.click/banners/curse-of-monkey-island/he/c0da96845139.png",
+        "placement": {
+          "left": 8,
+          "top": 12,
+          "width": 44,
+          "height": 60
+        }
+      }
+    },
     "descriptionHe": "טבעת אירוסים מקוללת הופכת את אילנה לפסל זהב. כפיסדבק יוצא למסע בין איים כדי להסיר את הקללה, ובדרך מתמודד עם פיראטים בקרבות עלבונות מחורזים. המשחק כולל גם גרסת HD מרהיבה שיצרה קהילת המעריצים.",
     "descriptionEn": "A cursed engagement ring turns Elaine into a gold statue. Guybrush sets sail to break the curse, trading rhyming insults with pirates along the way. The game also includes a stunning HD edition created by the fan community.",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/784897705447661/",
@@ -1538,31 +2322,59 @@
     "steamAppId": 730820
   },
   {
-    "id": "firewatch",
-    "tags": ["hot-kitor", "indie", "story"],
-    "added_on": "2026-12-27",
-    "title": "Firewatch",
-    "title_he": "פיירווטש",
+    "id": "full-throttle-remastered",
+    "added_on": "2026-12-16",
+    "title": "Full Throttle Remastered",
+    "title_he": "הילוך שיא (המהדורה המחודשת)",
     "covers": {
       "en": {
-        "src": "https://assets.kitor.click/covers/firewatch/en/7a70a09eccdf.webp",
-        "title": "Firewatch"
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/en/88048ded6298.webp"
       },
       "he": {
-        "src": "https://assets.kitor.click/covers/firewatch/he/bce0872885b1.webp",
-        "title": "פיירווטש"
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/full-throttle-remastered/he/7bcc55dd1542.webp"
       }
     },
     "platforms": {
       "windows": true,
-      "osx": true,
+      "osx": false,
       "linux": false
     },
-    "hebrew": true,
-    "descriptionHe": "בקיץ 1989 הנרי מתחיל לעבוד כתצפיתן שריפות ביערות ויומינג. דליילה, הממונה עליו, נמצאת במגדל מרוחק וקולה מגיע אליו במכשיר הקשר. כשאירועים מוזרים מוציאים אותו מהמגדל, השניים מנסים להבין מי עוד נמצא ביער.",
-    "descriptionEn": "In the summer of 1989, Henry takes a job watching for fires in the Wyoming wilderness. His supervisor, Delilah, is a voice on the radio in a distant tower. When strange events draw Henry out of his lookout, the two try to figure out who else is in the woods.",
-    "sourceUrl": "https://store.steampowered.com/app/383870/Firewatch/",
-    "translationCredit": "Kitor",
-    "steamAppId": 383870
+    "hebrew": false,
+    "localPreview": true,
+    "banner": {
+      "he": "https://assets.kitor.click/banners/full-throttle-remastered/he/5efc54efddb9.webp",
+      "aspectRatio": 3,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/full-throttle-remastered/en/ab3d0cd261dd.jpg",
+        "logo": "https://assets.kitor.click/banners/full-throttle-remastered/en/0d422c0d9cc6.png",
+        "logoHe": "https://assets.kitor.click/banners/full-throttle-remastered/he/a441461b7fcc.webp",
+        "placement": {
+          "left": 63,
+          "top": 28,
+          "width": 35,
+          "height": 36
+        }
+      }
+    },
+    "screenshot": "https://assets.kitor.click/screenshots/full-throttle-remastered/8a1908d09c9640bc.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/full-throttle-remastered/8a1908d09c9640bc.jpg",
+        "alt": "Full Throttle Remastered — Main menu in Hebrew",
+        "altHe": "תפריט ראשי בעברית בהילוך שיא"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/full-throttle-remastered/23db817ba3968b54.jpg",
+        "alt": "Full Throttle Remastered — The canyon in the opening scene with Hebrew subtitles",
+        "altHe": "הקניון בסצנת הפתיחה עם שתי שורות של כתוביות בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/full-throttle-remastered/35964dd5b2a802ca.jpg",
+        "alt": "Full Throttle Remastered — Ben's first line with Hebrew subtitles",
+        "altHe": "השורה הראשונה של בן בסצנת הפתיחה עם כתוביות בעברית"
+      }
+    ],
+    "translationCredit": "Hebrew Adventure; Kitor native adaptation",
+    "steamAppId": 228360
   }
 ]

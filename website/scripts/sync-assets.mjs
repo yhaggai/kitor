@@ -23,19 +23,36 @@ const galleries = {
   ...(await read("kitor/src/data/game-captures.json")),
 };
 const banners = await read("kitor/src/data/game-banners.json");
-const localPreviews = [{
-  scummvm_id: "full-throttle-remastered",
-  title: "Full Throttle Remastered",
-  title_he: "הילוך שיא (המהדורה המחודשת)",
-  added_on: "2026-12-16",
-  steam_app_id: 228360,
-  platforms: { windows: true, osx: false, linux: false },
-  patches: [],
-  localPreview: true,
-}];
+const layouts = await read("kitor/src/data/game-banner-layers.json");
+function gameBanner(id) {
+  const banner = banners[id];
+  const layout = layouts[id];
+  if (!layout || layout.source !== banner?.he) return banner;
+  const { background, logo, logoHe, placement, aspectRatio } = layout;
+  return {
+    ...banner,
+    aspectRatio: aspectRatio ?? banner.aspectRatio,
+    layers: { background, logo, logoHe, placement },
+  };
+}
+const localPreviews = [
+  {
+    scummvm_id: "full-throttle-remastered",
+    title: "Full Throttle Remastered",
+    title_he: "הילוך שיא (המהדורה המחודשת)",
+    added_on: "2026-12-16",
+    steam_app_id: 228360,
+    platforms: { windows: true, osx: false, linux: false },
+    patches: [],
+    localPreview: true,
+  },
+];
 const catalog = [];
 const registeredIds = new Set(registry.games.map((game) => game.scummvm_id));
-for (const game of [...registry.games, ...localPreviews.filter((game) => !registeredIds.has(game.scummvm_id))]) {
+for (const game of [
+  ...registry.games,
+  ...localPreviews.filter((game) => !registeredIds.has(game.scummvm_id)),
+]) {
   const covers = artwork[game.scummvm_id] ?? { he: { src: "" }, en: { src: "" } };
   for (const lang of ["he", "en"]) {
     const src = covers[lang].src;
@@ -91,8 +108,8 @@ for (const game of [...registry.games, ...localPreviews.filter((game) => !regist
     hebrew: Boolean(translation),
     ...(game.localPreview && {
       localPreview: true,
-      banner: banners[game.scummvm_id]?.he,
     }),
+    banner: gameBanner(game.scummvm_id),
     descriptionHe: description?.description,
     descriptionEn: description?.descriptionEn,
     sourceUrl: description?.sourceUrl,
@@ -100,18 +117,34 @@ for (const game of [...registry.games, ...localPreviews.filter((game) => !regist
     screenshots: gallery?.every((image) => image.altHe)
       ? gallery.map(({ src, alt, altHe }) => ({ src, alt, altHe }))
       : undefined,
-    translationCredit: translation?.author ?? (game.localPreview ? "Hebrew Adventure; Kitor native adaptation" : undefined),
+    translationCredit:
+      translation?.author ??
+      (game.localPreview ? "Hebrew Adventure; Kitor native adaptation" : undefined),
     steamAppId: game.steam_app_id,
     gogSlug: game.gog?.slug,
     gogProductId: game.gog?.id,
   });
 }
-await writeFile(path.join(generated, "catalog.json"), JSON.stringify(catalog, null, 2) + "\n");
+const snapshot = path.join(generated, "catalog.json");
+const existing = await readFile(snapshot, "utf8").catch((error) => {
+  if (error.code !== "ENOENT") throw error;
+  return "[]";
+});
+// Preserve the committed snapshot's formatting on repeated builds.
+if (JSON.stringify(JSON.parse(existing)) !== JSON.stringify(catalog)) {
+  await writeFile(snapshot, JSON.stringify(catalog, null, 2) + "\n");
+}
 await copyFile(
   path.join(repo, "kitor/src/lib/relatedGames.ts"),
   path.join(generated, "relatedGames.ts")
 );
 // The desktop remains the maintained source; the website supplies its own translator.
+for (const filename of ["BannerArtwork.tsx", "GameBanner.module.css"]) {
+  await copyFile(
+    path.join(repo, "packages/ui/src/components", filename),
+    path.join(generated, filename)
+  );
+}
 const components = path.join(repo, "kitor/src/components");
 const gameBox = await readFile(path.join(components, "GameBox.tsx"), "utf8");
 await writeFile(
@@ -130,4 +163,4 @@ await sharp(path.join(root, "public/art/night.png"))
   .resize({ width: 1920, withoutEnlargement: true })
   .webp({ quality: 85 })
   .toFile(path.join(root, "public/art/night.webp"));
-console.log(`Synced shared GameBox and ${catalog.length} supported games.`);
+console.log(`Synced shared banner, GameBox and ${catalog.length} supported games.`);

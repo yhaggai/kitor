@@ -54,12 +54,16 @@
         0px;
     }
     .title {
-      animation: kt-banner-title linear both;
+      animation-name: kt-banner-title;
+      animation-timing-function: linear;
+      animation-fill-mode: both;
       animation-timeline: --banner-exit;
       animation-range: exit 0% exit var(--banner-travel);
     }
     .banner[data-layered] .art {
-      animation: kt-banner-depth linear both;
+      animation-name: kt-banner-depth;
+      animation-timing-function: linear;
+      animation-fill-mode: both;
       animation-timeline: --banner-exit;
       /* Keep the image covering the frame until the sticky controls hide its top edge. */
       animation-range: exit var(--lead) exit calc(100% + var(--lead));
