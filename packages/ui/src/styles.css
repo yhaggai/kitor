@@ -514,17 +514,57 @@
   font-size: clamp(17px, 2.4cqi, 23px);
   line-height: 1.25;
 }
-.kt-studio-logo {
-  inline-size: 72px;
-  block-size: 30px;
-  flex-shrink: 0;
-  object-fit: contain;
-  border-radius: 4px;
-  background: #fff;
-  padding: 2px 4px;
+.kt-studio-title {
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: 20px;
+  min-height: clamp(56px, 8cqi, 80px);
 }
-.kt-studio-logo--dark {
-  background: #17171b;
+.kt-studio-title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgb(223 180 99 / 38%);
+}
+.kt-studio-heading {
+  margin: 0;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+.kt-studio-heading > .kt-animated-icon {
+  color: var(--kt-accent);
+  flex-shrink: 0;
+}
+.kt-studio-logo {
+  display: block;
+  width: auto;
+  height: clamp(56px, 8cqi, 80px);
+  max-width: min(55cqi, 280px);
+  object-fit: contain;
+}
+.kt-studio-logo:has(+ bdi) {
+  max-width: 64px;
+  max-height: 52px;
+}
+.kt-studio-logo[data-tone="light"] {
+  filter: brightness(0) invert(1);
+}
+/* Blend the backgrounds of legacy print marks into the dark shelf. */
+.kt-studio-logo[data-tone="paper"] {
+  filter: grayscale(1) invert(1) contrast(1.3);
+  mix-blend-mode: screen;
+}
+.kt-studio-logo[data-tone="screen"] {
+  filter: contrast(1.2) brightness(2);
+  mix-blend-mode: screen;
+}
+/* Campo Santo's transparent pixels form the lettering inside a dark rectangle. */
+.kt-studio-logo[data-tone="cutout"] {
+  background-color: var(--kt-accent);
+  filter: grayscale(1) contrast(1.4);
+  mix-blend-mode: screen;
 }
 .kt-category-emoji {
   flex-shrink: 0;
