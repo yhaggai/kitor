@@ -106,7 +106,7 @@ export function GameDetailsView({
           {!!game.publishers?.length && (
             <p>
               {t(game.publishers.length === 1 ? "Publisher" : "Publishers")} ·{" "}
-              <bdi>{game.publishers.join(", ")}</bdi>
+              <bdi>{game.publishers.map((studio) => studio.name).join(", ")}</bdi>
             </p>
           )}
           <div className="kt-detail-description">

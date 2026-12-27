@@ -11,13 +11,19 @@ export type BannerLayers = {
   placement: BannerBox;
 };
 export type Collection = "library" | "discovery";
-export type Studio = { id: string; name: string; logo?: string; logoOnDark?: boolean };
+export type Studio = {
+  id: string;
+  name: string;
+  logo?: string;
+  logoTone?: string;
+  emblem?: boolean;
+};
 export type GameSummary = {
   id: string;
   title: string;
   titleHe?: string;
   originalDevelopers?: Studio[];
-  publishers?: string[];
+  publishers?: Studio[];
   cover?: string;
   coverLanguage?: "en" | "he";
   banner?: {
