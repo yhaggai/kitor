@@ -443,3 +443,23 @@ async fn oxenfree_manual_selection_and_library_scan_agree() {
         }
     }
 }
+
+#[tokio::test]
+async fn remaster_play_updates_the_matching_library_entry() {
+    let fixture = Fixture::new();
+    let db = crate::db::init_db(&fixture.0.join("db")).await.unwrap();
+    for slug in ["sq6", "curse-of-monkey-island"] {
+        game::ActiveModel {
+            scummvm_id: Set(slug.into()),
+            title: Set(slug.into()),
+            install_path: Set(slug.into()),
+            added_date: Set(crate::date_time::now_naive()),
+            ..Default::default()
+        }.insert(&db).await.unwrap();
+    }
+    let slug = "curse-of-monkey-island";
+    let played = record_play(&db, game::Column::ScummvmId.eq(slug)).await.unwrap();
+    for row in Game::find().all(&db).await.unwrap() {
+        assert_eq!(row.last_played.map(format_last_played), (row.scummvm_id == slug).then(|| played.clone()));
+    }
+}

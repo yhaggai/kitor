@@ -11,6 +11,7 @@ import RelatedGames from "@/components/RelatedGames";
 import { Button } from "@/components/ui/button";
 import { usePatchBrowserState } from "@/hooks/usePatchBrowserState";
 import { type CatalogGame, catalogGameSummary, patchSummary } from "@/lib/presentation";
+import { recentlyPlayed } from "@/lib/recentlyPlayed";
 
 import { type Game, type Patch, useAppStore } from "@/store/store";
 
@@ -139,6 +140,7 @@ export default function PatchBrowser({ navigationResetKey }: { navigationResetKe
         <CollectionView
           navigationResetKey={navigationResetKey}
           collection="discovery"
+          recentGames={recentlyPlayed(games, patches)}
           games={[...patches.map(patchSummary), ...catalogGames.map(catalogGameSummary)]}
           loading={loading}
           error={loadError}
@@ -192,6 +194,7 @@ export default function PatchBrowser({ navigationResetKey }: { navigationResetKe
                   <BugReportDialog details={scanWarnings.join("\n")} />
                   <ul className="mt-2 list-disc pl-5">
                     {scanWarnings.map((warning, index) => (
+                      // biome-ignore lint/suspicious/noArrayIndexKey: Repeated warnings have no IDs and render as static text.
                       <li key={`${index}-${warning}`}>{warning}</li>
                     ))}
                   </ul>

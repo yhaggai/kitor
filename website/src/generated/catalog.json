@@ -1491,9 +1491,10 @@
   },
   {
     "id": "curse-of-monkey-island",
+    "tags": ["hot-kitor"],
     "added_on": "2026-12-26",
-    "title": "The Curse of Monkey Island",
-    "title_he": "הקללה של אי הקופים",
+    "title": "The Curse of Monkey Island Remastered",
+    "title_he": "הקללה של אי הקופים – הגרסה המחודשת",
     "covers": {
       "en": {
         "src": "https://assets.kitor.click/covers/the-curse-of-monkey-island/en/514798db10c3.jpg"
@@ -1507,6 +1508,9 @@
       "osx": true
     },
     "hebrew": true,
+    "descriptionHe": "טבעת אירוסים מקוללת הופכת את אילנה לפסל זהב. כפיסדבק יוצא למסע בין איים כדי להסיר את הקללה, ובדרך מתמודד עם פיראטים בקרבות עלבונות מחורזים. המשחק כולל גם גרסת HD מרהיבה שיצרה קהילת המעריצים.",
+    "descriptionEn": "A cursed engagement ring turns Elaine into a gold statue. Guybrush sets sail to break the curse, trading rhyming insults with pirates along the way. The game also includes a stunning HD edition created by the fan community.",
+    "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/784897705447661/",
     "screenshot": "https://assets.kitor.click/screenshots/curse-of-monkey-island/a91a163f7cce1241.jpg",
     "screenshots": [
       {

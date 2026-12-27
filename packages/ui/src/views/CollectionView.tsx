@@ -1,7 +1,7 @@
 import * as Dropdown from "@radix-ui/react-dropdown-menu";
 import { Check, ListFilter, Search, SlidersHorizontal, X } from "lucide-react";
 import { type ReactNode, useState } from "react";
-import { categoryEmoji, categoryLabel, orderedCategories } from "../categories";
+import { categoryLabel, orderedCategories } from "../categories";
 import { Button } from "../components/Button";
 import { type GameSortOrder, sortGamesByRelease } from "../components/GameSort";
 import { GameTile } from "../components/GameTile";
@@ -44,10 +44,16 @@ function readHomeView(): HomeView {
   }
 }
 
+export function matchingRecentGames(recent: GameSummary[], matches: GameSummary[]) {
+  const ids = new Set(matches.map((game) => game.id));
+  return recent.filter((game) => ids.has(game.id));
+}
+
 export function CollectionView({
   collection,
   navigationResetKey,
   games,
+  recentGames = [],
   loading = false,
   error,
   onRetry,
@@ -58,6 +64,7 @@ export function CollectionView({
   collection: Collection;
   navigationResetKey?: number;
   games: GameSummary[];
+  recentGames?: GameSummary[];
   loading?: boolean;
   error?: string;
   onRetry?: () => void;
@@ -83,7 +90,6 @@ export function CollectionView({
     isBrowsingHome,
   } = useCollectionFilters(games, collection, navigationResetKey);
   const [homeSort, setHomeSort] = useState<GameSortOrder>("default");
-  const [categorySorts, setCategorySorts] = useState<Record<string, GameSortOrder>>({});
   const isHome = collection === "discovery";
   const [homeView, setHomeView] = useState(readHomeView);
   const showCategories = isBrowsingHome && homeView === "categories";
@@ -99,6 +105,8 @@ export function CollectionView({
     }
   }
 
+  const visibleRecent =
+    showCategories && recentGames.length ? matchingRecentGames(recentGames, matches) : [];
   const categories = showCategories ? orderedCategories(matches) : [];
   const studios = new Map<string, { studio: Studio; games: GameSummary[] }>();
   if (showStudios) {
@@ -134,15 +142,6 @@ export function CollectionView({
   const ungrouped = matches.filter((game) =>
     showStudios ? !game.originalDevelopers?.length : !game.tags?.length
   );
-
-  function categorySortProps(id: string) {
-    const sortOrder = categorySorts[id] ?? homeSort;
-    return {
-      sortOrder,
-      onSortChange: (order: GameSortOrder) =>
-        setCategorySorts((previous) => ({ ...previous, [id]: order })),
-    };
-  }
 
   return (
     <section
@@ -240,7 +239,6 @@ export function CollectionView({
                     value={homeSort}
                     onValueChange={(value) => {
                       setHomeSort(value as GameSortOrder);
-                      if (isBrowsingHome) setCategorySorts({});
                     }}
                   >
                     <Dropdown.Label className="kt-collection-menu-label">
@@ -315,14 +313,22 @@ export function CollectionView({
           </output>
           {showCategories || showStudios || showYears ? (
             <div className="kt-category-rows" key={navigationResetKey}>
+              {visibleRecent.length > 0 && (
+                <CategoryRow
+                  title={t("Recently Played")}
+                  games={visibleRecent}
+                  onOpen={onOpen}
+                  {...categorySortProps("recently-played")}
+                />
+              )}
               {categories.map((id) => (
                 <CategoryRow
                   key={id}
                   category={id}
-                  title={`${categoryEmoji[id]} ${t(categoryLabel(id))}`}
+                  title={t(categoryLabel(id))}
                   games={matches.filter((game) => game.tags?.includes(id))}
                   onOpen={onOpen}
-                  {...categorySortProps(id)}
+                  sortOrder="default"
                 />
               ))}
               {studioRows.map(({ studio, games: studioGames }) => (
@@ -333,7 +339,7 @@ export function CollectionView({
                   logoOnDark={studio.logoOnDark}
                   games={studioGames}
                   onOpen={onOpen}
-                  {...categorySortProps(`studio:${studio.id}`)}
+                  sortOrder={homeSort}
                 />
               ))}
               {yearRows.map(([year, yearGames]) => (
@@ -342,7 +348,7 @@ export function CollectionView({
                   title={year}
                   games={yearGames}
                   onOpen={onOpen}
-                  {...categorySortProps(`year:${year}`)}
+                  sortOrder={homeSort}
                 />
               ))}
               {showYears && undated.length > 0 && (
@@ -350,7 +356,7 @@ export function CollectionView({
                   title={t("Unknown release year")}
                   games={undated}
                   onOpen={onOpen}
-                  {...categorySortProps("year:unknown")}
+                  sortOrder={homeSort}
                 />
               )}
               {!showYears && ungrouped.length > 0 && (
@@ -364,7 +370,7 @@ export function CollectionView({
                   )}
                   games={ungrouped}
                   onOpen={onOpen}
-                  {...categorySortProps(showStudios ? "studio:uncredited" : "uncategorized")}
+                  sortOrder={showStudios ? homeSort : "default"}
                 />
               )}
             </div>

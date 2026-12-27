@@ -132,6 +132,11 @@ pub async fn comi_remaster(
     let status = tokio::task::spawn_blocking(move || setup(&check, &request))
         .await
         .map_err(error)??;
+    if action == "play" && status == "ready" {
+        use sea_orm::ColumnTrait;
+        let filter = crate::models::game::Column::ScummvmId.eq(GAME);
+        crate::services::game_service::record_play(&state.db, filter).await;
+    }
     if status != "patch" || action != "apply" {
         return Ok(status);
     }
