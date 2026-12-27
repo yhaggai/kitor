@@ -50,26 +50,31 @@ export function AppShell({
 }) {
   const { t } = useTranslation();
   const hasAccount = Boolean(account);
+  const sidebarRef = useRef<HTMLElement>(null);
   const mainRef = useRef<HTMLElement>(null);
   const accountRef = useRef<HTMLDivElement>(null);
 
   useLayoutEffect(() => {
-    if (!hasAccount) return;
+    const sidebar = sidebarRef.current;
     const main = mainRef.current;
-    const accountBar = accountRef.current;
-    if (!main || !accountBar) return;
+    const accountBar = hasAccount ? accountRef.current : null;
+    if (!main || !sidebar) return;
 
-    const updateAccountHeight = () => {
+    const updateLayout = () => {
+      // The sidebar flows above main on narrow screens and can wrap.
+      main.style.setProperty("--kt-main-offset", `${main.offsetTop}px`);
       main.style.setProperty(
         "--kt-account-height",
-        `${accountBar.getBoundingClientRect().height}px`
+        `${accountBar?.getBoundingClientRect().height ?? 0}px`
       );
     };
-    updateAccountHeight();
-    const observer = new ResizeObserver(updateAccountHeight);
-    observer.observe(accountBar, { box: "border-box" });
+    updateLayout();
+    const observer = new ResizeObserver(updateLayout);
+    observer.observe(sidebar, { box: "border-box" });
+    if (accountBar) observer.observe(accountBar, { box: "border-box" });
     return () => {
       observer.disconnect();
+      main.style.removeProperty("--kt-main-offset");
       main.style.removeProperty("--kt-account-height");
     };
   }, [hasAccount]);
@@ -79,7 +84,7 @@ export function AppShell({
       <a className="kt-skip-link" href="#kitor-main">
         {t("Skip to content")}{" "}
       </a>
-      <aside className="kt-sidebar">
+      <aside ref={sidebarRef} className="kt-sidebar">
         <div className="kt-brand">
           <BrandLogo />
         </div>

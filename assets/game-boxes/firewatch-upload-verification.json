@@ -6,7 +6,6 @@
       "sha256": "7a70a09eccdfeea5add72632091a27bf41d99e4f3612516c4bd4aff50336f4f4",
       "bytes": 48548,
       "object_key": "covers/firewatch/en/7a70a09eccdf.webp",
-      "local_file": "kitor/public/covers/firewatch/en.webp",
       "url": "https://assets.kitor.click/covers/firewatch/en/7a70a09eccdf.webp"
     },
     {
@@ -15,7 +14,6 @@
       "sha256": "bce0872885b10d985384c2f15e5bde87e1e2b4dc2fac5418881b47749816615f",
       "bytes": 42994,
       "object_key": "covers/firewatch/he/bce0872885b1.webp",
-      "local_file": "kitor/public/covers/firewatch/he.webp",
       "url": "https://assets.kitor.click/covers/firewatch/he/bce0872885b1.webp"
     },
     {
@@ -24,7 +22,6 @@
       "sha256": "1973e2b2a732f7c00a9884a864d11421913d40c48b4ed1301d88f84f247ea66b",
       "bytes": 120398,
       "object_key": "banners/firewatch/en/1973e2b2a732.jpg",
-      "local_file": "kitor/public/banners/firewatch/landscape.jpg",
       "url": "https://assets.kitor.click/banners/firewatch/en/1973e2b2a732.jpg"
     },
     {
@@ -33,7 +30,6 @@
       "sha256": "1973e2b2a732f7c00a9884a864d11421913d40c48b4ed1301d88f84f247ea66b",
       "bytes": 120398,
       "object_key": "banners/firewatch/he/1973e2b2a732.jpg",
-      "local_file": "kitor/public/banners/firewatch/landscape.jpg",
       "url": "https://assets.kitor.click/banners/firewatch/he/1973e2b2a732.jpg"
     },
     {
@@ -42,7 +38,6 @@
       "sha256": "d8665886e6db88dd0970756aa5d0c73107d7a5af90f17e84bb71aad7c5b54b64",
       "bytes": 55937,
       "object_key": "banners/firewatch/en/d8665886e6db.png",
-      "local_file": "kitor/public/banners/firewatch/en.png",
       "url": "https://assets.kitor.click/banners/firewatch/en/d8665886e6db.png"
     },
     {
@@ -51,7 +46,6 @@
       "sha256": "f4fada6fbab4180f09e0043d7991dc1ba8631dbc4cf86d1244ba6dcec7a7eb1b",
       "bytes": 385461,
       "object_key": "banners/firewatch/he/f4fada6fbab4.png",
-      "local_file": "kitor/public/banners/firewatch/he.png",
       "url": "https://assets.kitor.click/banners/firewatch/he/f4fada6fbab4.png"
     }
   ],
