@@ -5,7 +5,7 @@ const studioCatalog: Record<string, Omit<Studio, "id">> = credits.studios;
 const studios = new Map<string, Studio>(
   Object.entries(studioCatalog).map(([id, { name, logo, logoTone, emblem }]) => [
     id,
-    { id, name, logo: logo ? `/studio-logos/${logo}` : undefined, logoTone, emblem },
+    { id, name, logo, logoTone, emblem },
   ])
 );
 const publishers = new Map([...studios.values()].map((studio) => [studio.name, studio]));

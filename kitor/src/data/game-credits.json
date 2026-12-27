@@ -2,7 +2,7 @@
   "studios": {
     "wadjet-eye": {
       "name": "Wadjet Eye Games",
-      "logo": "wadjet-eye.png",
+      "logo": "https://assets.kitor.click/studio-logos/wadjet-eye/07772b91bd4b.png",
       "logoSource": "https://wadjeteyegames.com/wp-content/themes/wadjet/images/logo.png"
     },
     "joshua-nuernberger": {
@@ -10,14 +10,14 @@
     },
     "astronauts": {
       "name": "The Astronauts",
-      "logo": "astronauts.png",
+      "logo": "https://assets.kitor.click/studio-logos/astronauts/b47c5f553edc.png",
       "logoSource": "https://www.theastronauts.com/",
       "logoTone": "paper",
       "emblem": true
     },
     "big-finish": {
       "name": "Big Finish Games",
-      "logo": "big-finish.png",
+      "logo": "https://assets.kitor.click/studio-logos/big-finish/9db48ff19f02.png",
       "logoSource": "https://bigfinishgames.com/"
     },
     "burst": {
@@ -25,23 +25,23 @@
     },
     "clifftop": {
       "name": "Clifftop Games",
-      "logo": "clifftop.png",
+      "logo": "https://assets.kitor.click/studio-logos/clifftop/15d548ace9d7.png",
       "logoSource": "https://www.clifftopgames.com/"
     },
     "coktel": {
       "name": "Coktel Vision",
-      "logo": "coktel.png",
+      "logo": "https://assets.kitor.click/studio-logos/coktel/e2b92f4b95bb.png",
       "logoSource": "https://fr.wikipedia.org/wiki/Fichier:Coktel_Vision.svg",
       "logoTone": "light"
     },
     "crossbridge": {
       "name": "Crossbridge Game Studios",
-      "logo": "crossbridge.png",
+      "logo": "https://assets.kitor.click/studio-logos/crossbridge/dbd1b0d9595c.png",
       "logoSource": "https://www.crossbridge.games/"
     },
     "d-pad": {
       "name": "D-Pad Studio",
-      "logo": "d-pad.png",
+      "logo": "https://assets.kitor.click/studio-logos/d-pad/d3704e0a8abd.png",
       "logoSource": "https://www.dpadstudio.com/"
     },
     "dave-lloyd": {
@@ -49,19 +49,19 @@
     },
     "dontnod": {
       "name": "Dontnod Entertainment",
-      "logo": "dontnod.png",
+      "logo": "https://assets.kitor.click/studio-logos/dontnod/020c05fae332.png",
       "logoSource": "https://commons.wikimedia.org/wiki/File:DontnodEntertainmentLogo.png",
       "logoTone": "paper"
     },
     "dynamix": {
       "name": "Dynamix",
-      "logo": "dynamix.jpg",
+      "logo": "https://assets.kitor.click/studio-logos/dynamix/bfbed58db5c7.jpg",
       "logoSource": "https://upload.wikimedia.org/wikipedia/en/4/4b/Dynamix-logo.jpg",
       "logoTone": "screen"
     },
     "funcom": {
       "name": "Funcom",
-      "logo": "funcom.svg",
+      "logo": "https://assets.kitor.click/studio-logos/funcom/e867ec0dcd2c.svg",
       "logoSource": "https://upload.wikimedia.org/wikipedia/en/5/52/Funcom_logo_2017.svg",
       "logoTone": "light"
     },
@@ -71,39 +71,39 @@
     "humongous": {
       "name": "Humongous Entertainment",
       "logoSource": "https://commons.wikimedia.org/wiki/File:Humongous_Entertainment_logo.svg",
-      "logo": "humongous.svg"
+      "logo": "https://assets.kitor.click/studio-logos/humongous/e21135ca2921.svg"
     },
     "lucasarts": {
       "name": "LucasArts",
       "logoSource": "https://upload.wikimedia.org/wikipedia/en/c/ce/Lucasarts_logo.svg",
-      "logo": "lucasarts.svg",
+      "logo": "https://assets.kitor.click/studio-logos/lucasarts/c0cfca0eab79.svg",
       "logoTone": "light"
     },
     "mografi": {
       "name": "Mografi",
-      "logo": "mografi.webp",
+      "logo": "https://assets.kitor.click/studio-logos/mografi/146306d3b8bb.webp",
       "logoSource": "https://www.jennyleclue.com/"
     },
     "powerhoof": {
       "name": "Powerhoof",
       "logoSource": "https://www.powerhoof.com/press/",
-      "logo": "powerhoof.png",
+      "logo": "https://assets.kitor.click/studio-logos/powerhoof/8147de7ca0c9.png",
       "logoTone": "light"
     },
     "revolution": {
       "name": "Revolution Software",
-      "logo": "revolution.png",
+      "logo": "https://assets.kitor.click/studio-logos/revolution/cad27b6c63af.png",
       "logoSource": "https://revolution.co.uk/press-kit/"
     },
     "sierra": {
       "name": "Sierra On-Line",
       "logoSource": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sierra_former_logo.svg",
-      "logo": "sierra.svg",
+      "logo": "https://assets.kitor.click/studio-logos/sierra/ac76d7831e21.svg",
       "logoTone": "light"
     },
     "skygoblin": {
       "name": "SkyGoblin",
-      "logo": "skygoblin.png",
+      "logo": "https://assets.kitor.click/studio-logos/skygoblin/a53907eb88be.png",
       "logoSource": "https://skygoblin.com/",
       "logoTone": "paper"
     },
@@ -113,27 +113,27 @@
     "valve": {
       "name": "Valve",
       "logoSource": "https://commons.wikimedia.org/wiki/File:Valve_logo.svg",
-      "logo": "valve.svg"
+      "logo": "https://assets.kitor.click/studio-logos/valve/3b641f941e85.svg"
     },
     "westwood": {
       "name": "Westwood Studios",
       "logoSource": "https://commons.wikimedia.org/wiki/File:Westwood_Studios_1994.svg",
-      "logo": "westwood.svg",
+      "logo": "https://assets.kitor.click/studio-logos/westwood/4b53f97b6638.svg",
       "logoTone": "paper"
     },
     "wych-elm": {
       "name": "Wych Elm",
-      "logo": "wych-elm.png",
+      "logo": "https://assets.kitor.click/studio-logos/wych-elm/69ffad05278f.png",
       "logoSource": "https://www.silverpinesgame.com/"
     },
     "za-um": {
       "name": "ZA/UM",
-      "logo": "za-um.svg",
+      "logo": "https://assets.kitor.click/studio-logos/za-um/66325e1537da.svg",
       "logoSource": "https://zaumstudio.com/"
     },
     "night-school": {
       "name": "Night School Studio",
-      "logo": "night-school.svg",
+      "logo": "https://assets.kitor.click/studio-logos/night-school/be7587ae3066.svg",
       "logoSource": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Night_School_Studio.svg",
       "logoTone": "light"
     },
@@ -142,40 +142,40 @@
     },
     "lucasfilm": {
       "name": "Lucasfilm Games",
-      "logo": "lucasfilm.svg",
+      "logo": "https://assets.kitor.click/studio-logos/lucasfilm/d304a680c52e.svg",
       "logoSource": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Lucasfilm_Games_logo.svg",
       "logoTone": "light"
     },
     "klei": {
       "name": "Klei Publishing",
-      "logo": "klei.svg",
+      "logo": "https://assets.kitor.click/studio-logos/klei/2b6397ea96fd.svg",
       "logoSource": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Klei_Entertainment.svg",
       "emblem": true
     },
     "square-enix": {
       "name": "Square Enix",
-      "logo": "square-enix.svg",
+      "logo": "https://assets.kitor.click/studio-logos/square-enix/1d20200135eb.svg",
       "logoSource": "https://upload.wikimedia.org/wikipedia/commons/a/af/Square_Enix_logo.svg",
       "logoTone": "light"
     },
     "raw-fury": {
       "name": "Raw Fury",
-      "logo": "raw-fury.svg",
+      "logo": "https://assets.kitor.click/studio-logos/raw-fury/e65fedbabeb6.svg",
       "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/68/Raw_Fury.svg"
     },
     "double-fine": {
       "name": "Double Fine Productions",
-      "logo": "double-fine.svg",
+      "logo": "https://assets.kitor.click/studio-logos/double-fine/17f7b67c29d7.svg",
       "logoSource": "https://upload.wikimedia.org/wikipedia/en/a/a0/Double_Fine_Logo.svg"
     },
     "team17": {
       "name": "Team17",
-      "logo": "team17.svg",
+      "logo": "https://assets.kitor.click/studio-logos/team17/c5da23a27a13.svg",
       "logoSource": "https://upload.wikimedia.org/wikipedia/en/6/6a/Team17_logo_%282018%29.svg"
     },
     "shochiku": {
       "name": "Shochiku",
-      "logo": "shochiku.svg",
+      "logo": "https://assets.kitor.click/studio-logos/shochiku/69409b4e01a1.svg",
       "logoSource": "https://upload.wikimedia.org/wikipedia/commons/0/03/Shochiku_logo_%28text%29.svg",
       "logoTone": "light",
       "emblem": true
@@ -191,20 +191,20 @@
     },
     "killmonday": {
       "name": "Killmonday Games AB",
-      "logo": "killmonday.webp",
+      "logo": "https://assets.kitor.click/studio-logos/killmonday/fa11f5b59b5d.webp",
       "logoSource": "https://killmondaygames.com/wp-content/uploads/yootheme/cache/1f/mobil-logo-1f550b54.webp",
       "logoTone": "screen",
       "emblem": true
     },
     "campo": {
       "name": "Campo Santo",
-      "logo": "campo.png",
+      "logo": "https://assets.kitor.click/studio-logos/campo/0ccc57640b18.png",
       "logoSource": "https://www.firewatchgame.com/images/logo_camposanto_transparent.png",
       "logoTone": "cutout"
     },
     "btf": {
       "name": "btf",
-      "logo": "btf.svg",
+      "logo": "https://assets.kitor.click/studio-logos/btf/45743e423697.svg",
       "logoSource": "https://btf.de/wp-content/themes/btf/favicon.svg",
       "logoTone": "light",
       "emblem": true
@@ -214,14 +214,14 @@
     },
     "ash": {
       "name": "Application Systems Heidelberg",
-      "logo": "ash.png",
+      "logo": "https://assets.kitor.click/studio-logos/ash/4061a1914836.png",
       "logoSource": "https://www.application-systems.de/rw/index_files/nav-bar-pro-logo-131-6FB.png",
       "logoTone": "screen",
       "emblem": true
     },
     "gute": {
       "name": "Die Gute Fabrik",
-      "logo": "gute.png",
+      "logo": "https://assets.kitor.click/studio-logos/gute/7c2c4900b069.png",
       "logoSource": "https://gutefabrik.com/content/images/2021/03/Gute_Fabrik_LOGO_c_01_black-redBadge.png",
       "logoTone": "paper"
     },
@@ -230,49 +230,49 @@
     },
     "pendulo": {
       "name": "Pendulo Studios",
-      "logo": "pendulo.png",
+      "logo": "https://assets.kitor.click/studio-logos/pendulo/a4badcf783d6.png",
       "logoSource": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Pendulo_Studios_Logo_2019.png",
       "logoTone": "screen"
     },
     "panic": {
       "name": "Panic",
-      "logo": "panic.svg",
+      "logo": "https://assets.kitor.click/studio-logos/panic/469b555904aa.svg",
       "logoSource": "https://panic.com/panic-pin-icon.svg",
       "logoTone": "light",
       "emblem": true
     },
     "headup": {
       "name": "Headup",
-      "logo": "headup.png",
+      "logo": "https://assets.kitor.click/studio-logos/headup/935d5b490167.png",
       "logoSource": "https://www.headupgames.com/src/img/Headup-Logo-Big.png",
       "logoTone": "paper"
     },
     "akupara": {
       "name": "Akupara Games",
-      "logo": "akupara.png",
+      "logo": "https://assets.kitor.click/studio-logos/akupara/f246b8b0ab88.png",
       "logoSource": "https://upload.wikimedia.org/wikipedia/en/8/84/Akupara_Games_Company_Logo%2C_Vertical%2C_2021.png",
       "logoTone": "light"
     },
     "annapurna": {
       "name": "Annapurna Interactive",
-      "logo": "annapurna.png",
+      "logo": "https://assets.kitor.click/studio-logos/annapurna/c1533816c23e.png",
       "logoSource": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Annapurna_Interactive_Logo.png",
       "logoTone": "light"
     },
     "focus": {
       "name": "Focus Entertainment",
-      "logo": "focus.svg",
+      "logo": "https://assets.kitor.click/studio-logos/focus/eaceddc5173e.svg",
       "logoSource": "https://cdn.focus-home.com/fhi-fastforward-admin/focus-horizontal.svg"
     },
     "lucasfilm-ltd": {
       "name": "Lucasfilm",
-      "logo": "lucasfilm-ltd.svg",
+      "logo": "https://assets.kitor.click/studio-logos/lucasfilm-ltd/50131138645d.svg",
       "logoSource": "https://upload.wikimedia.org/wikipedia/commons/8/88/Lucasfilm_2015.svg",
       "logoTone": "light"
     },
     "disney": {
       "name": "Disney",
-      "logo": "disney.svg",
+      "logo": "https://assets.kitor.click/studio-logos/disney/ad80c8d2d2a0.svg",
       "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/69/The_Walt_Disney_company_logo.svg",
       "logoTone": "light"
     }
