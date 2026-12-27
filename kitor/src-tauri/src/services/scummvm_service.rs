@@ -2,7 +2,7 @@ static RUNTIME_OPERATION: tokio::sync::Mutex<()> = tokio::sync::Mutex::const_new
 use sea_orm::*;
 use std::path::{Path, PathBuf};
 use std::process::Command;
-use crate::models::{game, app_config};
+use crate::models::app_config;
 use crate::services::game_service;
 use serde::{Serialize, Deserialize};
 use tauri::Emitter;
@@ -240,13 +240,6 @@ pub async fn launch_game(
             on_exit,
         )
         .await?;
-    }
-
-    // Update last_played
-    let mut active_game: game::ActiveModel = game.into();
-    active_game.last_played = Set(Some(crate::date_time::now_naive()));
-    if let Err(error) = active_game.update(db).await {
-        eprintln!("Failed to update last_played: {error}");
     }
 
     Ok(())

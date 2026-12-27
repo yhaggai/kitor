@@ -33,19 +33,19 @@ connects action slots to its existing native commands and dialogs.
 
 `src/styles.css` is the source of truth for `--kt-*` tokens. The desktop Tailwind theme maps to these tokens, including portaled dialogs.
 
-| Role | Token | Value |
-| --- | --- | --- |
-| Canvas | `--kt-bg` | `#1d1c19` |
-| Navigation | `--kt-sidebar` | `#feefce` (logo cream) |
-| Raised surface | `--kt-surface` | `#27251f` |
-| Text | `--kt-text` | `#feefce` (navy inside sidebar) |
-| Supporting text | `--kt-muted` | `#b8b1a3` |
-| Border | `--kt-border` | `#49443a` |
-| Primary action / focus | `--kt-accent` | `#ffac4e` |
-| Brand navy / active navigation | `--kt-brand-navy` | `#123b59` |
-| Brand orange / selection marker | `--kt-brand-orange` | `#f47918` |
-| Ready | `--kt-success` | `#afc990` |
-| Needs attention | `--kt-danger` | `#f2a49b` |
+| Role                            | Token               | Value                           |
+| ------------------------------- | ------------------- | ------------------------------- |
+| Canvas                          | `--kt-bg`           | `#1d1c19`                       |
+| Navigation                      | `--kt-sidebar`      | `#feefce` (logo cream)          |
+| Raised surface                  | `--kt-surface`      | `#27251f`                       |
+| Text                            | `--kt-text`         | `#feefce` (navy inside sidebar) |
+| Supporting text                 | `--kt-muted`        | `#b8b1a3`                       |
+| Border                          | `--kt-border`       | `#49443a`                       |
+| Primary action / focus          | `--kt-accent`       | `#ffac4e`                       |
+| Brand navy / active navigation  | `--kt-brand-navy`   | `#123b59`                       |
+| Brand orange / selection marker | `--kt-brand-orange` | `#f47918`                       |
+| Ready                           | `--kt-success`      | `#afc990`                       |
+| Needs attention                 | `--kt-danger`       | `#f2a49b`                       |
 
 Spacing follows 4, 8, 12, 16, 24, 32, 48px. Controls use 8px corners, surfaces
 10px. The font stack is Inter, Noto Sans Hebrew, Arial, sans-serif; no external
@@ -131,16 +131,16 @@ same connected controller. Game management is in the gear dropdown beside Play;
 Overview and Translation remain tabs. Reusable `ManageMenu`, `FlowDialog`,
 `OperationProgress`, `ActionCard` and `SettingsView` are exported by `@kitor/ui`.
 
-| Existing desktop surface | Review coverage |
-| --- | --- |
-| GameLibrary / AddGameDialog | Search, filters, automatic Steam/GOG scan, selected folder detection, no match, warnings, translation update check, remove all |
-| GameCard | Play original/translated, edition selection, install/update with release notes, progress, retry, restore backup, refresh health, missing files, open folder, remove without deleting files |
-| PatchBrowser / PurchaseGuide | Description and credits, Steam/GOG store actions, downloads, folder selection, ownership gate, unsupported edition, hidden progress, library handoff |
-| SteamAuthCard | Connect/cancel, disconnect, API key, refresh, private-library error, privacy settings |
-| GogAuthCard / GithubAuthCard | Sign-in/out, refresh library, configure/remove token |
-| Settings / ScummVMDialog | Required runtime, install/update/uninstall, open runtime/folder |
-| AppUpdateCard / AppUpdateDialog | Check, up-to-date, available/release notes, download/verify/install, restart |
-| BugReportDialog | Game/details, screenshot selection/paste/removal and limits, optional diagnostics preview, copy / email preparation |
+| Existing desktop surface        | Review coverage                                                                                                                                                                            |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| GameLibrary / AddGameDialog     | Search, filters, automatic Steam/GOG scan, selected folder detection, no match, warnings, translation update check, remove all                                                             |
+| GameCard                        | Play original/translated, edition selection, install/update with release notes, progress, retry, restore backup, refresh health, missing files, open folder, remove without deleting files |
+| PatchBrowser / PurchaseGuide    | Description and credits, Steam/GOG store actions, downloads, folder selection, ownership gate, unsupported edition, hidden progress, library handoff                                       |
+| SteamAuthCard                   | Connect/cancel, disconnect, API key, refresh, private-library error, privacy settings                                                                                                      |
+| GogAuthCard / GithubAuthCard    | Sign-in/out, refresh library, configure/remove token                                                                                                                                       |
+| Settings / ScummVMDialog        | Required runtime, install/update/uninstall, open runtime/folder                                                                                                                            |
+| AppUpdateCard / AppUpdateDialog | Check, up-to-date, available/release notes, download/verify/install, restart                                                                                                               |
+| BugReportDialog                 | Game/details, screenshot selection/paste/removal and limits, optional diagnostics preview, copy / email preparation                                                                        |
 
 `mocks/operations.ts` intercepts operation requests using MSW. Four server responses
 provide progress, then the story controller commits changes. Failure stories fail
@@ -159,14 +159,17 @@ failed-install retry, download hide/resume/library handoff, and keyboard navigat
 of the gear dropdown. Existing zoom/back, catalog retry and 3D-box stories remain.
 
 `GameBanner` adds a wide Steam-style hero above the command bar while retaining
-`GameBox` in the details body. It displays the Hebrew banner when available
-and otherwise uses the English artwork with its logo, if supplied. Asset provenance and
+`GameBox` in the details body. Layered banners follow the app language. The
+title follows the scroll until it reaches the banner's lower margin. The
+landscape moves at one quarter speed. The opening layout stays still with
+reduced motion. Flat banners display the Hebrew artwork when available. Asset provenance and
 the localization prompt are in `public/banners/sources.json`.
 
 ## Desktop banner integration
 
 The app reads `kitor/src/data/game-banners.json`, keyed by the registry game ID.
-Each entry contains `en`, optional `he`, and optional `logo` image URLs. Local
-assets live in `packages/ui/public/banners/` and use `/banners/...` URLs. Missing or
-failed banners display a title fallback. Add generated banners to this manifest
-without changing the game action code.
+Use separate `logo` and `logoHe` graphics for new games. For existing games,
+`kitor/src/data/game-banner-layers.json` maps clean landscapes to title positions.
+Desktop banners use content-addressed URLs on `https://assets.kitor.click`.
+See [the artwork guide](../../assets/game-banners/README.md) for layer geometry,
+source records and review steps.

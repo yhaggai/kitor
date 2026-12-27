@@ -2,6 +2,14 @@ import type { Tag } from "@kitor/registry";
 
 /** Presentation data only. Native game and patch models stay in the desktop app. */
 export type GameStatus = "ready" | "available" | "unowned" | "attention" | "original";
+/** Percentages of the banner, measured from its physical left and top edges. */
+export type BannerBox = { left: number; top: number; width: number; height: number };
+export type BannerLayers = {
+  background: string;
+  logo: string;
+  logoHe?: string;
+  placement: BannerBox;
+};
 export type Collection = "library" | "discovery";
 export type Studio = {
   id: string;
@@ -22,6 +30,8 @@ export type GameSummary = {
     en?: string;
     he?: string;
     logo?: string;
+    logoHe?: string;
+    layers?: BannerLayers;
     aspectRatio?: number;
   };
   covers?: Record<"en" | "he", { src: string; fallbackSrc?: string; title?: string }>;

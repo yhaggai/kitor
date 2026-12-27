@@ -4,6 +4,8 @@ use tauri::ipc::{Channel, JavaScriptChannelId};
 use tauri::State;
 use crate::services::scummvm_service;
 use crate::AppState;
+use crate::models::game;
+use sea_orm::ColumnTrait;
 
 static LAUNCHING_OR_RUNNING: LazyLock<Mutex<HashSet<i32>>> =
     LazyLock::new(|| Mutex::new(HashSet::new()));
@@ -30,7 +32,7 @@ pub async fn launch_game(
     webview: tauri::Webview,
     state: State<'_, AppState>,
     app_handle: tauri::AppHandle,
-) -> Result<(), String> {
+) -> Result<Option<String>, String> {
     use crate::services::diagnostics;
     if !LAUNCHING_OR_RUNNING.lock().unwrap().insert(game_id) {
         return Err("This game is already launching or running.".into());
@@ -51,7 +53,8 @@ pub async fn launch_game(
     )
     .await;
     diagnostics::record(&state.app_data_dir, "launch", &target, diagnostics::outcome(&result));
-    result
+    result?;
+    Ok(crate::services::game_service::record_play(&state.db, game::Column::Id.eq(game_id)).await)
 }
 
 #[tauri::command]

@@ -384,7 +384,7 @@ pub async fn get_games_with_patches(
             artwork: game_def.and_then(|def| def.artwork.clone()),
             detected_version,
             added_date: game.added_date.format(time::macros::format_description!("[year]-[month]-[day] [hour]:[minute]:[second]")).expect("valid timestamp"),
-            last_played: game.last_played.map(|d| d.format(time::macros::format_description!("[year]-[month]-[day] [hour]:[minute]:[second]")).expect("valid timestamp")),
+            last_played: game.last_played.map(format_last_played),
             requires_scummvm,
             platforms: game_def.and_then(|def| def.platforms.clone()),
             supports_current_platform: game_def.is_none_or(|def| def.supports_current_platform()),
@@ -407,3 +407,26 @@ pub async fn get_games_with_patches(
 
 #[cfg(test)]
 mod tests;
+
+pub fn format_last_played(value: time::PrimitiveDateTime) -> String {
+    value.format(time::macros::format_description!(
+        "[year]-[month]-[day] [hour]:[minute]:[second].[subsecond digits:9]"
+    )).expect("valid timestamp")
+}
+
+pub async fn record_play(db: &DatabaseConnection, filter: sea_orm::sea_query::SimpleExpr) -> Option<String> {
+    let played = crate::date_time::now_naive();
+    match Game::update_many()
+        .col_expr(game::Column::LastPlayed, sea_orm::sea_query::Expr::value(played))
+        .filter(filter)
+        .exec(db)
+        .await
+    {
+        Ok(result) if result.rows_affected > 0 => Some(format_last_played(played)),
+        Ok(_) => None,
+        Err(error) => {
+            eprintln!("Failed to update last_played: {error}");
+            None
+        }
+    }
+}

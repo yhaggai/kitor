@@ -1,6 +1,7 @@
 import { useTranslation } from "@kitor/ui";
 import { invoke } from "@tauri-apps/api/core";
 import { useCallback, useEffect, useState } from "react";
+import { type Game, useAppStore } from "@/store/store";
 
 type Status = "patch" | "missing" | "waiting" | "ready" | "unsupported";
 
@@ -32,11 +33,12 @@ function RemasterActions() {
     setBusy(true);
     setError("");
     try {
-      setStatus(
-        await invoke<Status>("comi_remaster", {
-          action,
-        })
-      );
+      const result = await invoke<Status>("comi_remaster", { action });
+      setStatus(result);
+      if (action === "play" && result === "ready") {
+        const games = await invoke<Game[]>("get_games_with_patches");
+        useAppStore.getState().setGames(games);
+      }
     } catch (cause) {
       setError(String(cause));
     } finally {
