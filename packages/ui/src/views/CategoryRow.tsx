@@ -11,7 +11,7 @@ import {
 } from "react";
 import hotKitorEmoji from "../assets/hot-kitor.webp";
 import type { GameCategory } from "../categories";
-import { GameSort, type GameSortOrder, sortGamesByRelease } from "../components/GameSort";
+import { type GameSortOrder, sortGamesByRelease } from "../components/GameSort";
 import { GameTile } from "../components/GameTile";
 import { useTranslation } from "../i18n";
 import {
@@ -59,7 +59,6 @@ export function CategoryRow({
   games,
   onOpen,
   sortOrder,
-  onSortChange,
 }: {
   category?: GameCategory;
   title: string;
@@ -68,7 +67,6 @@ export function CategoryRow({
   games: GameSummary[];
   onOpen: (game: GameSummary, element: HTMLButtonElement) => void;
   sortOrder: GameSortOrder;
-  onSortChange: (order: GameSortOrder) => void;
 }) {
   const { t } = useTranslation();
   const isHotKitor = category === Tag.HotKitor;
@@ -141,14 +139,6 @@ export function CategoryRow({
             {title}
           </h2>
         </div>
-        <GameSort
-          scope={title}
-          order={sortOrder}
-          onChange={(order) => {
-            onSortChange(order);
-            trackRef.current?.scrollTo({ left: 0, behavior: "instant" });
-          }}
-        />
       </div>
       <div className="kt-category-shelf">
         {!edges.start && (
