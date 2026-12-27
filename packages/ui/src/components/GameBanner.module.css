@@ -41,12 +41,15 @@
   @supports (animation-timeline: view()) and (animation-range: exit 0% exit 100%) {
     .banner[data-layered] {
       view-timeline-name: --banner-exit;
-      /* Start at the opening position, including the space above the sticky controls. */
+      --lead: calc(
+        var(--kt-main-offset, 0px) +
+        var(--kt-main-top, 0px) +
+        var(--kt-detail-navigation-gap, 0px)
+      );
       view-timeline-inset: calc(
-          var(--kt-main-top, 0px) +
+          var(--lead) +
           var(--kt-account-height, 0px) +
-          var(--kt-detail-navigation-height, 0px) +
-          var(--kt-detail-navigation-gap, 0px)
+          var(--kt-detail-navigation-height, 0px)
         )
         0px;
     }
@@ -58,7 +61,8 @@
     .banner[data-layered] .art {
       animation: kt-banner-depth linear both;
       animation-timeline: --banner-exit;
-      animation-range: exit 0% exit 100%;
+      /* Keep the image covering the frame until the sticky controls hide its top edge. */
+      animation-range: exit var(--lead) exit calc(100% + var(--lead));
     }
     @keyframes kt-banner-title {
       to {

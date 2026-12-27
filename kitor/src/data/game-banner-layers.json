@@ -8,7 +8,8 @@
       "top": 12,
       "width": 44,
       "height": 60
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/curse-of-monkey-island/he/c0da96845139.png"
   },
   "a-short-hike": {
     "source": "https://assets.kitor.click/banners/a-short-hike/he/3e42f23a5362.webp",
@@ -49,11 +50,12 @@
     "background": "https://assets.kitor.click/banners/undertale/en/3d62dad842a4.jpg",
     "logo": "https://assets.kitor.click/banners/undertale/en/404168c7d2c2.png",
     "placement": {
-      "left": 21,
-      "top": 46,
-      "width": 58,
-      "height": 31
-    }
+      "left": 16,
+      "top": 41,
+      "width": 68,
+      "height": 42
+    },
+    "logoHe": "https://assets.kitor.click/banners/undertale/he/149180e6ab01.png"
   },
   "spyfox": {
     "source": "https://assets.kitor.click/banners/spyfox/he/92421a73465d.png",
@@ -64,7 +66,8 @@
       "top": 19,
       "width": 54,
       "height": 60
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/spyfox/he/8febfbc084fa.png"
   },
   "pajama": {
     "source": "https://assets.kitor.click/banners/pajama/he/e1ba2aaa7688.png",
@@ -119,7 +122,8 @@
       "top": 4,
       "width": 46,
       "height": 29
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/stanley-parable/he/5d2aa66b56ad.png"
   },
   "tesla-effect": {
     "source": "https://assets.kitor.click/banners/tesla-effect/he/e3da19cc8027.png",
@@ -163,7 +167,8 @@
       "top": 34,
       "width": 31,
       "height": 29
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/portal2/he/25071aa5ecb4.png"
   },
   "journey-down1": {
     "source": "https://assets.kitor.click/banners/journey-down1/he/0a369fdfc82d.png",
@@ -185,7 +190,8 @@
       "top": 26,
       "width": 42,
       "height": 46
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/kathy-rain-dc/he/927c8f77380a.png"
   },
   "drifter": {
     "source": "https://assets.kitor.click/banners/drifter/he/0e5112782cfb.png",
@@ -196,7 +202,8 @@
       "top": 25,
       "width": 25,
       "height": 32
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/drifter/he/0442634b2db6.png"
   },
   "nelly-cootalot": {
     "source": "https://assets.kitor.click/banners/nelly-cootalot/he/e6613a4e2a18.png",
@@ -218,7 +225,8 @@
       "top": 17,
       "width": 47,
       "height": 55
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/owlboy/he/0ec0f9fbe6a4.png"
   },
   "day-of-the-tentacle-remastered": {
     "source": "https://assets.kitor.click/banners/day-of-the-tentacle-remastered/he/39500ef8d9b8.png",
@@ -262,7 +270,8 @@
       "top": 27,
       "width": 35,
       "height": 35
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/jenny-leclue/he/b2e1aee23c53.png"
   },
   "disco-elysium": {
     "source": "https://assets.kitor.click/banners/disco-elysium/he/483eff4982ff.png",

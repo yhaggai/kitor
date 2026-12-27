@@ -43,6 +43,7 @@ test("catalog artwork uses Cloudflare and only clean landscapes receive a moving
         expect(url).toContain(sha256.slice(0, 12));
         if (role === "background") expect(layers?.background).toBe(url);
         if (role === "en") expect(layers?.logo).toBe(url);
+        if (role === "he") expect(layers?.logoHe).toBe(url);
         if (role === "flat") expect(banner.he).toBe(url);
       }
       if (!layers) {
@@ -50,6 +51,7 @@ test("catalog artwork uses Cloudflare and only clean landscapes receive a moving
         expect(renderToStaticMarkup(<GameBanner game={game} />)).not.toContain("data-layered");
         continue;
       }
+      expect(layers.logoHe).toBe(record.source.find(({ role }) => role === "he")?.url);
       const { left, top, width, height } = layers.placement;
       expect(left).toBeGreaterThanOrEqual(0);
       expect(top).toBeGreaterThanOrEqual(0);
