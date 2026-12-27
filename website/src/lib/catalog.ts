@@ -1,3 +1,4 @@
+import type { BannerData } from "../generated/BannerArtwork";
 // Refreshed from the app registry and real assets by npm run sync.
 import catalog from "../generated/catalog.json";
 import type { GameBoxProps } from "../generated/GameBox";
@@ -8,10 +9,10 @@ export type CatalogGame = {
   title: string;
   title_he?: string;
   covers: GameBoxProps["covers"];
-  platforms: Record<string, boolean>;
+  platforms: Partial<Record<string, boolean>>;
   hebrew: boolean;
   localPreview?: boolean;
-  banner?: string;
+  banner?: BannerData;
   descriptionHe?: string;
   descriptionEn?: string;
   sourceUrl?: string;
@@ -28,8 +29,7 @@ export const featured = ["monkey-se", "sq1", "toonstruck", "undertale", "kathy-r
 );
 
 export function gameGuideTitle(game: CatalogGame, locale: "he" | "en") {
-  if (locale === "en")
-    return game.hebrew ? `${game.title} in Hebrew` : game.title;
+  if (locale === "en") return game.hebrew ? `${game.title} in Hebrew` : game.title;
   const name = game.title_he || game.title;
   const edition =
     game.id.endsWith("-native") || game.id === "day-of-the-tentacle-remastered"
