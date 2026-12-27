@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { readdirSync } from "node:fs";
 import { join, resolve } from "node:path";
+import { verifyMaterials } from "./materials.ts";
 
 const managed = resolve(process.argv[2], "Managed"),
   stage = resolve(process.argv[3], "Managed");
@@ -13,6 +14,7 @@ const root = import.meta.dirname;
 const dll = join(stage, "FirewatchHebrew.dll");
 const opts = { cwd: root, stdio: "inherit" } as const;
 execFileSync(process.execPath, ["lettering.ts", stage], opts);
+verifyMaterials(process.argv[2], stage);
 execFileSync(
   "dotnet",
   [

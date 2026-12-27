@@ -3,11 +3,11 @@ using System.IO;
 using UnityEngine;
 namespace FirewatchHebrew {
     public sealed class ArtworkTests : MonoBehaviour {
-        void Start() {
-            try {
-                string dir = Environment.GetEnvironmentVariable("FIREWATCH_ART_TEST");
-                var artwork = FindObjectOfType<Artwork>();
-                foreach (var name in typeof(Artwork).Assembly.GetManifestResourceNames()) {
+        System.Collections.IEnumerator Start() {
+            string dir = Environment.GetEnvironmentVariable("FIREWATCH_ART_TEST");
+            var artwork = FindObjectOfType<Artwork>();
+            foreach (var name in typeof(Artwork).Assembly.GetManifestResourceNames()) {
+                try {
                     var material = new Material(Shader.Find("UI/Default"));
                     var texture = new Texture2D(2,2);
                     if (!texture.LoadImage(File.ReadAllBytes(Path.Combine(dir,name+".png")),true)) throw new IOException(name);
@@ -35,8 +35,9 @@ namespace FirewatchHebrew {
                     Destroy(material);
                     Destroy(texture);
                     Destroy(copy);
-                }
-            } catch (Exception e) { Debug.LogException(e); }
+                } catch (Exception e) { Debug.LogException(e); }
+                yield return null;
+            }
             Application.Quit();
         }
     }

@@ -130,3 +130,158 @@ for (const [name, size, left, top, right, bottom, id] of [
   preview.getContext("2d").drawImage(canvas, 0, 0, 440, 440);
   writeFileSync(dir + "/" + name + "-preview.png", preview.toBuffer("image/png"));
 }
+
+// Use the lettering actually painted on each atlas. Several filename distances
+// disagree with the paint, so the original arrow and digits remain untouched.
+function entry(id: string) {
+  const row = rows.find((r) => r.ids.split(" ").includes(id));
+  assert(row, id);
+  return displayText(row.english, row.hebrew).trim();
+}
+function surface(name: string, size: number, logical: number) {
+  const canvas = createCanvas(size, size),
+    ctx = canvas.getContext("2d");
+  ctx.scale(size / logical, size / logical);
+  ctx.direction = "rtl";
+  function save() {
+    writeFileSync(dir + "/" + name + ".png", canvas.toBuffer("image/png"));
+  }
+  return { ctx, save };
+}
+const routes = [
+  ["BeartoothUp02 BeartoothUp04 BeartoothUp13", "353:374"],
+  [
+    "ThorofareLookoutUp54 ThorofareLookoutRight47 ThorofareLookoutRight48 ThorofareLookoutUp5 ThorofareLookoutUp62",
+    "353:367",
+  ],
+  ["TowerUp8mi TowerLeft21mi TowerUp16mi TowerLeft06 TowerRight02 TowerLeftNear", "353:354"],
+  [
+    "LakeRight07mi LakeRight20mi LakeRight15mi LakeUpUnknown LakeLeft05mi LakeUp03mi LakeLeft07mi LakeRight05mi",
+    "353:356",
+  ],
+  ["HawksRestLeft03", "353:442"],
+  ["RubyRiverUp02mi RubyRiverUp04mi RubyriverRight02", "353:371"],
+  ["PorkPond", "353:699"],
+  ["Large_SupplyDropLeft60ft Large_SupplyDropRight02mi Large_SupplyDrop14mi", "353:681"],
+  ["Large_Trailhead260mii", "353:999"],
+  ["Closed", ""],
+];
+for (const [variants, id] of routes)
+  for (const variant of variants.split(" ")) {
+    const name =
+      variant === "Closed"
+        ? "SignTrailClosed"
+        : (variant === "RubyriverRight02" ? "Trailsign_" : "TrailSign_") + variant;
+    const { ctx: c, save } = surface(name, 1024, 490);
+    function panel(
+      x: number,
+      y: number,
+      w: number,
+      h: number,
+      text: string,
+      size: number,
+      ink = "#ffb400",
+      base = "#402d27"
+    ) {
+      c.fillStyle = base;
+      c.fillRect(x, y, w, h);
+      for (let j = 0; j < h; j += 3) {
+        c.fillStyle = j % 2 ? "#edb65c08" : "#1709000b";
+        c.fillRect(x, y + j, w, 1.5);
+      }
+      c.textAlign = "center";
+      c.textBaseline = "middle";
+      c.fillStyle = ink;
+      c.font = "bold " + size + "px FirewatchHebrew";
+      c.fillText(text, x + w / 2, y + h / 2 - 2, w - 7);
+    }
+    const white = "#eee9e5",
+      title = id ? entry(id) : "";
+    if (!id) {
+      panel(121, 21, 218, 48, withoutNiqqud("סַכָּנָה!"), 43, "#e76b30");
+      panel(14, 78, 429, 77, withoutNiqqud("הַשְּׁבִיל סָגוּר"), 64, "#ead2a6");
+      panel(66, 168, 332, 35, withoutNiqqud("זְהִירוּת, אַבָנִים מִדַּרְדְּרוֹת"), 24, "#e76b30");
+    } else if (variant.startsWith("Large")) {
+      panel(103, 42, 317, 69, entry("668:169"), 35, "#392719", "#ffb400");
+      panel(99, 122, 328, 56, id === "353:999" ? withoutNiqqud("תְּחִלַּת הַשְּׁבִיל") : title, 42);
+      panel(22, 136, 62, 20, variant.endsWith("ft") ? "רגל" : "מייל", 15, white);
+    } else if (variant === "PorkPond") panel(45, 34, 365, 83, title, 63, "#e6ae15");
+    else if (variant === "HawksRestLeft03") {
+      panel(80, 28, 330, 53, title, 45, "#ffda72");
+      panel(142, 87, 65, 37, "מייל", 26, "#ffda72");
+    } else {
+      const tower = variant.startsWith("Tower"),
+        lookout = variant.startsWith("Thorofare");
+      if (tower || lookout) {
+        const parts = title.split(" ");
+        panel(101, 28, 329, 61, parts.slice(3).join(" "), 49, white);
+        panel(158, 92, 255, 30, parts.slice(0, 3).join(" "), 22);
+      } else panel(86, 47, 353, 62, title, 46);
+      const x = variant.startsWith("Beartooth") ? 16 : 24;
+      const unitY =
+        variant === "RubyriverRight02"
+          ? 112
+          : (variant.startsWith("Lake") && variant !== "LakeUp03mi") || variant === "TowerLeft21mi"
+            ? 109
+            : variant === "TowerLeftNear"
+              ? 106
+              : 102;
+      panel(x, unitY, 64, 20, variant.endsWith("Near") ? "רגל" : "מייל", 15, white);
+    }
+    save();
+  }
+
+for (const [name, id, size, style] of [
+  ["NoteRonDave", "353:535", 1024, "dave"],
+  ["NoteRonDave2", "353:639", 1024, "ron"],
+  ["NoteRonDave3", "353:498", 2048, "dave"],
+  ["NoteRonDave4", "353:545", 2048, "ron"],
+  ["NoteRonDave5", "353:559", 2048, "dave"],
+  ["NoteRonDave6", "353:603", 2048, "ron"],
+  ["Doc_FirefighterLetter", "353:598", 2048, "print"],
+] as const) {
+  const { ctx: c, save } = surface(name, size, 350);
+  const ron = style === "ron",
+    print = style === "print";
+  const left = print ? 30 : ron ? 48 : 66,
+    right = print ? 249 : 344,
+    top = print ? 52 : ron ? 20 : 6,
+    bottom = print ? 255 : 345;
+  c.fillStyle = print ? "#f2eee6" : ron ? "#dab78b" : "#fbe7c8";
+  c.fillRect(left, top, right - left, bottom - top);
+  const width = right - left - 12,
+    body = entry(id);
+  let lines: string[] = [],
+    font = print ? 9 : 19;
+  for (; font >= 5; font -= 0.25) {
+    c.font = font + "px " + (print ? "FirewatchHebrew" : "Hand, FirewatchHebrew");
+    lines = [];
+    for (const paragraph of body.split(/\s*\n\s*/)) {
+      let line = "";
+      for (const token of paragraph.split(/\s+/)) {
+        if (line && c.measureText(line + " " + token).width > width) {
+          lines.push(line);
+          line = "";
+        }
+        line += (line ? " " : "") + token;
+      }
+      lines.push(line);
+    }
+    if (lines.length * font * 1.32 < bottom - top - 8) break;
+  }
+  assert(font >= 5, name);
+  const spacing = Math.min(font * 1.52, (bottom - top - 8) / lines.length);
+  c.textAlign = "right";
+  for (const [i, line] of lines.entries()) {
+    const y = top + 3 + (i + 1) * spacing;
+    if (!print) {
+      c.fillStyle = "#626f7640";
+      c.fillRect(left, y + 1, right - left, 0.6);
+    }
+    c.direction = /^[0-9]/.test(line) ? "ltr" : "rtl";
+    c.fillStyle = print ? "#292525" : ron ? "#523950" : "#233762";
+    c.fillText(line, right - 6, y, width);
+  }
+  console.log(name, font, lines.length);
+  save();
+}

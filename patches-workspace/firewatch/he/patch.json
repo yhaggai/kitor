@@ -26,12 +26,12 @@
           "path": "Firewatch.app/Contents/Resources/Data/resources.assets",
           "operation": "modify",
           "original_sha256": "76e103eb01afba4f378c8ce6a659d131b0ef0bbea53ef9343af7795461baa844",
-          "installed_sha256": "c0e6d29e4e047af6ca94004250c23ca519f46bedeadcb40b145a298623b610d6",
+          "installed_sha256": "d9b08c4b410038b37e500e273a7ebcf0988ff10403fd9894c6b9a9d27e0772a7",
           "source": {
             "kind": "xdelta",
             "input": "Firewatch.app/Contents/Resources/Data/resources.assets",
             "path": "payload/osx-resources.assets.xdelta",
-            "sha256": "84cb197d8bff3d4b40202ff01bcf5bdadb99d4a4ea70df6ee5ae84ff45753bbc",
+            "sha256": "0d12b01946028b0150e35d339a5092bc4a02e3fd578ec9d58e33ad8165439195",
             "windows_tool": "payload/xdelta3.exe",
             "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
           }
@@ -91,11 +91,11 @@
         {
           "path": "Firewatch.app/Contents/Resources/Data/Managed/FirewatchHebrew.dll",
           "operation": "create",
-          "installed_sha256": "42b3a93d672fcc9ee078bbeebd6975e723c5675fc0b2925c8561856809b88e63",
+          "installed_sha256": "48f7f96e37f6eb6e38e101ecc569e6f3ed0c1e6f71d1944096c36a920960a337",
           "source": {
             "kind": "copy",
             "path": "payload/osx-FirewatchHebrew.dll",
-            "sha256": "42b3a93d672fcc9ee078bbeebd6975e723c5675fc0b2925c8561856809b88e63"
+            "sha256": "48f7f96e37f6eb6e38e101ecc569e6f3ed0c1e6f71d1944096c36a920960a337"
           }
         }
       ]
@@ -120,12 +120,12 @@
           "path": "Firewatch_Data/resources.assets",
           "operation": "modify",
           "original_sha256": "27b60647510829878ee0433ae895edd5c44e9a8d5ba5a3c3acf365161d93aae7",
-          "installed_sha256": "e61ce67eb114ad080de81da202f5e59361ad89ce38dfe5488359b5d72bad381f",
+          "installed_sha256": "f86eb2b9ecf5abe0304ae80c363ef457cf6e355b3719b1c830d739dcf5371b3e",
           "source": {
             "kind": "xdelta",
             "input": "Firewatch_Data/resources.assets",
             "path": "payload/windows-resources.assets.xdelta",
-            "sha256": "70d0038e1c27e12236d4d4a66346d8564d9ca9ad1cedbe78fd6887b95cb2280c",
+            "sha256": "f2a3daf7de54fa3e23777fc8d7de719fc773af9b4b455b2f42ec5e5b1b4cc416",
             "windows_tool": "payload/xdelta3.exe",
             "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
           }
@@ -185,11 +185,11 @@
         {
           "path": "Firewatch_Data/Managed/FirewatchHebrew.dll",
           "operation": "create",
-          "installed_sha256": "42b3a93d672fcc9ee078bbeebd6975e723c5675fc0b2925c8561856809b88e63",
+          "installed_sha256": "48f7f96e37f6eb6e38e101ecc569e6f3ed0c1e6f71d1944096c36a920960a337",
           "source": {
             "kind": "copy",
             "path": "payload/windows-FirewatchHebrew.dll",
-            "sha256": "42b3a93d672fcc9ee078bbeebd6975e723c5675fc0b2925c8561856809b88e63"
+            "sha256": "48f7f96e37f6eb6e38e101ecc569e6f3ed0c1e6f71d1944096c36a920960a337"
           }
         }
       ]
