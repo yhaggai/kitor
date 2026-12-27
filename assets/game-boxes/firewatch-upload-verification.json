@@ -1,0 +1,90 @@
+{
+  "checked": [
+    {
+      "width": 600,
+      "height": 900,
+      "sha256": "7a70a09eccdfeea5add72632091a27bf41d99e4f3612516c4bd4aff50336f4f4",
+      "bytes": 48548,
+      "object_key": "covers/firewatch/en/7a70a09eccdf.webp",
+      "url": "https://assets.kitor.click/covers/firewatch/en/7a70a09eccdf.webp"
+    },
+    {
+      "width": 600,
+      "height": 900,
+      "sha256": "bce0872885b10d985384c2f15e5bde87e1e2b4dc2fac5418881b47749816615f",
+      "bytes": 42994,
+      "object_key": "covers/firewatch/he/bce0872885b1.webp",
+      "url": "https://assets.kitor.click/covers/firewatch/he/bce0872885b1.webp"
+    },
+    {
+      "width": 1920,
+      "height": 620,
+      "sha256": "1973e2b2a732f7c00a9884a864d11421913d40c48b4ed1301d88f84f247ea66b",
+      "bytes": 120398,
+      "object_key": "banners/firewatch/en/1973e2b2a732.jpg",
+      "url": "https://assets.kitor.click/banners/firewatch/en/1973e2b2a732.jpg"
+    },
+    {
+      "width": 1920,
+      "height": 620,
+      "sha256": "1973e2b2a732f7c00a9884a864d11421913d40c48b4ed1301d88f84f247ea66b",
+      "bytes": 120398,
+      "object_key": "banners/firewatch/he/1973e2b2a732.jpg",
+      "url": "https://assets.kitor.click/banners/firewatch/he/1973e2b2a732.jpg"
+    },
+    {
+      "width": 640,
+      "height": 360,
+      "sha256": "d8665886e6db88dd0970756aa5d0c73107d7a5af90f17e84bb71aad7c5b54b64",
+      "bytes": 55937,
+      "object_key": "banners/firewatch/en/d8665886e6db.png",
+      "url": "https://assets.kitor.click/banners/firewatch/en/d8665886e6db.png"
+    },
+    {
+      "width": 1672,
+      "height": 941,
+      "sha256": "f4fada6fbab4180f09e0043d7991dc1ba8631dbc4cf86d1244ba6dcec7a7eb1b",
+      "bytes": 385461,
+      "object_key": "banners/firewatch/he/f4fada6fbab4.png",
+      "url": "https://assets.kitor.click/banners/firewatch/he/f4fada6fbab4.png"
+    }
+  ],
+  "variants": [
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/firewatch/en/7a70a09eccdf.webp",
+      "width": 240,
+      "height": 360,
+      "bytes": 10289
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/firewatch/en/7a70a09eccdf.webp",
+      "width": 480,
+      "height": 720,
+      "bytes": 27121
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/firewatch/en/7a70a09eccdf.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 37688
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/firewatch/he/bce0872885b1.webp",
+      "width": 240,
+      "height": 360,
+      "bytes": 10774
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/firewatch/he/bce0872885b1.webp",
+      "width": 480,
+      "height": 720,
+      "bytes": 26979
+    },
+    {
+      "url": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/firewatch/he/bce0872885b1.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 36863
+    }
+  ]
+}

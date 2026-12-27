@@ -292,7 +292,7 @@ pub fn apply(
             } else {
                 before
             };
-            if config.id == "unavowed"
+            if matches!(config.id.as_str(), "unavowed" | "firewatch")
                 && before.chars().any(unicode_normalization::char::is_combining_mark)
                 && !value.chars().any(unicode_normalization::char::is_combining_mark)
             {

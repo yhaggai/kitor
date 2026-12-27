@@ -1,4 +1,12 @@
 {
+  "firewatch": {
+    "windows": {
+      "default": "patches-workspace/firewatch/he/patch.json"
+    },
+    "osx": {
+      "default": "patches-workspace/firewatch/he/patch.json"
+    }
+  },
   "open-roads": {
     "windows": {
       "default": "patches-workspace/open-roads/he/patch.windows.candidate.json"

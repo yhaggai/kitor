@@ -511,7 +511,7 @@
         "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/sq6/en/c3a436d54e83.jpg"
       },
       "he": {
-        "src": "/cover-sq6-he.jpg",
+        "src": "https://assets.kitor.click/covers/sq6/he/d7240a82a54a.jpg",
         "fallbackSrc": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/sq6/en/c3a436d54e83.jpg"
       }
     },
@@ -898,7 +898,7 @@
     "title_he": "הנווד",
     "covers": {
       "en": {
-        "src": "/cover-drifter.jpg"
+        "src": "https://assets.kitor.click/covers/drifter/en/d8935a578e25.jpg"
       },
       "he": {
         "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/drifter/he/3fe049fcedf2.png"
@@ -1258,10 +1258,10 @@
     "title": "Open Roads",
     "covers": {
       "en": {
-        "src": "/covers/open-roads/en.webp"
+        "src": "https://assets.kitor.click/covers/open-roads/en/fe558f655080.webp"
       },
       "he": {
-        "src": "/covers/open-roads/he.webp"
+        "src": "https://assets.kitor.click/covers/open-roads/he/9155a2b5c350.webp"
       }
     },
     "platforms": {
@@ -1536,5 +1536,33 @@
     ],
     "translationCredit": "AdventureBrew",
     "steamAppId": 730820
+  },
+  {
+    "id": "firewatch",
+    "tags": ["hot-kitor", "indie", "story"],
+    "added_on": "2026-12-27",
+    "title": "Firewatch",
+    "title_he": "פיירווטש",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/covers/firewatch/en/7a70a09eccdf.webp",
+        "title": "Firewatch"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/covers/firewatch/he/bce0872885b1.webp",
+        "title": "פיירווטש"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "בקיץ 1989 הנרי מתחיל לעבוד כתצפיתן שריפות ביערות ויומינג. דליילה, הממונה עליו, נמצאת במגדל מרוחק וקולה מגיע אליו במכשיר הקשר. כשאירועים מוזרים מוציאים אותו מהמגדל, השניים מנסים להבין מי עוד נמצא ביער.",
+    "descriptionEn": "In the summer of 1989, Henry takes a job watching for fires in the Wyoming wilderness. His supervisor, Delilah, is a voice on the radio in a distant tower. When strange events draw Henry out of his lookout, the two try to figure out who else is in the woods.",
+    "sourceUrl": "https://store.steampowered.com/app/383870/Firewatch/",
+    "translationCredit": "Kitor",
+    "steamAppId": 383870
   }
 ]

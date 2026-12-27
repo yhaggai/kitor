@@ -214,6 +214,7 @@ export const ArtworkSchema = z.strictObject({
       en: artworkUrl.optional(),
       he: artworkUrl.optional(),
       logo: artworkUrl.optional(),
+      logoHe: artworkUrl.optional(),
       controlsRight: z.boolean().optional(),
       aspectRatio: z.number().positive().optional(),
     })
