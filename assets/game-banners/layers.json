@@ -56,6 +56,14 @@
           "url": "https://assets.kitor.click/banners/a-short-hike/he/3e42f23a5362.webp",
           "sha256": "3e42f23a536248649b344f9b17e5f2f9d6c27e124563cc5ff23e27e5eef1a663",
           "source": "kitor/public/banners/a-short-hike/he.webp"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/a-short-hike/he/6eeddfd9694a.webp",
+          "sha256": "6eeddfd9694af6b4ba8d8d9a12933f019b6cc37723bc914a2181555ec62d4113",
+          "source": "/banners/a-short-hike/he.webp",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "טִיּוּל קָצָר"
@@ -81,6 +89,14 @@
           "url": "https://assets.kitor.click/banners/little-misfortune/he/9e82d05872fe.png",
           "sha256": "9e82d05872fe6266ecafd61d8cf2a2bfaa15f92aff3b9192975c6fca3de78f1d",
           "source": "https://assets.kitor.click/banners/little-misfortune/he/9e82d05872fe.png"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/little-misfortune/he/65c2bda76a90.webp",
+          "sha256": "65c2bda76a90a1a3b3980740fbde3c02acc097bf8a2e655d981df85446160dc9",
+          "source": "https://assets.kitor.click/banners/little-misfortune/he/9e82d05872fe.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "ליטל מיספורצ׳ן"
@@ -106,6 +122,14 @@
           "url": "https://assets.kitor.click/banners/mutazione/he/bc789d20565f.jpg",
           "sha256": "bc789d20565f172cacead67ac416fc1da0d47701b3066cc73123404d98aa8e91",
           "source": "https://assets.kitor.click/banners/mutazione/he/bc789d20565f.jpg"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/mutazione/he/13a3bc384fb7.webp",
+          "sha256": "13a3bc384fb72157c12a7625dea169a7e0c01e555208a4fc4eff62a0605ec432",
+          "source": "https://assets.kitor.click/covers/mutazione/he/edad8d634551.webp",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "מוטציונה"
@@ -134,12 +158,11 @@
         },
         {
           "role": "he",
-          "url": "https://assets.kitor.click/banners/undertale/he/149180e6ab01.png",
-          "sha256": "149180e6ab018ea950286530a90164b42c262026aeda8e21cf61aaec12834a51",
+          "url": "https://assets.kitor.click/banners/undertale/he/795ae5687a73.webp",
+          "sha256": "795ae5687a73f75423b03d3fa229dbfb81b7b5d3df2a1a8d81794a57ef266493",
           "source": "https://assets.kitor.click/banners/undertale/he/d7fa2e388153.png",
-          "method": "Imagegen transparent title adaptation from the localized banner",
-          "prompt": "Isolate the Hebrew title with its original typography, line breaks and colors. Remove the scene and keep transparent margins.",
-          "review": "Reviewed on a contrasting background"
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "אנדרטייל"
@@ -311,12 +334,11 @@
         },
         {
           "role": "he",
-          "url": "https://assets.kitor.click/banners/spyfox/he/8febfbc084fa.png",
-          "sha256": "8febfbc084fa540f08ece6db8453e9bc89cf19c8605a3b200823fc3bd0a9899c",
+          "url": "https://assets.kitor.click/banners/spyfox/he/b80805e7d763.webp",
+          "sha256": "b80805e7d763ca4158dc144d0c0ce093b8523e05969db18ce891b7b8a9416226",
           "source": "https://assets.kitor.click/banners/spyfox/he/92421a73465d.png",
-          "method": "Imagegen transparent title adaptation from the localized banner",
-          "prompt": "Isolate the Hebrew title with its original typography, line breaks and colors. Remove the scene and keep transparent margins.",
-          "review": "Reviewed on a contrasting background"
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "ספיי פוקס"
@@ -325,12 +347,6 @@
       "id": "pajama",
       "edition": "Pajama Sam: No Need to Hide When It’s Dark Outside",
       "source": [
-        {
-          "role": "background",
-          "url": "https://assets.kitor.click/banners/pajama/en/7979e5ff2866.jpg",
-          "sha256": "7979e5ff2866108eb27ac05d5c66e80b11639847f6fc765188487209d44a2ecd",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/283960/library_hero.jpg"
-        },
         {
           "role": "en",
           "url": "https://assets.kitor.click/banners/pajama/en/71c8ace9ea55.png",
@@ -342,6 +358,23 @@
           "url": "https://assets.kitor.click/banners/pajama/he/e1ba2aaa7688.png",
           "sha256": "e1ba2aaa7688e7c8039473289fc7b21c57b8372ba6ddf9e8a0650a89f8a1d2ee",
           "source": "https://assets.kitor.click/banners/pajama/he/e1ba2aaa7688.png"
+        },
+        {
+          "role": "background",
+          "url": "https://assets.kitor.click/banners/pajama/en/e6810661350f.webp",
+          "sha256": "e6810661350f78ca0a9297d3b7c18134ee12ea6b4617e6619658e9e413c6155e",
+          "source": "https://assets.kitor.click/banners/pajama/he/e1ba2aaa7688.png",
+          "method": "Imagegen title removal",
+          "prompt": "Remove only the large Hebrew game title including subtitle, outlines and shadows from this supplied banner and seamlessly restore the empty background behind those letters. Keep ALL other pixels, original scene, palette, composition, framing and aspect ratio unchanged. No lettering anywhere.",
+          "review": "Reviewed on the paired landscape"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/pajama/he/48127758d050.webp",
+          "sha256": "48127758d050f3e37cb6cc40566ca7a266c114fdf796348ab4208c4ebf2608ca",
+          "source": "https://assets.kitor.click/banners/pajama/he/e1ba2aaa7688.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "פיג׳מה סם"
@@ -350,12 +383,6 @@
       "id": "toonstruck",
       "edition": "Toonstruck",
       "source": [
-        {
-          "role": "background",
-          "url": "https://assets.kitor.click/banners/toonstruck/en/b1cf8760671b.jpg",
-          "sha256": "b1cf8760671bf97cf1e2e5ff22075a88ba4e913c2f490e1b71e450c0d4aa672e",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/369830/library_hero.jpg"
-        },
         {
           "role": "en",
           "url": "https://assets.kitor.click/banners/toonstruck/en/e6be23b05f20.png",
@@ -367,6 +394,22 @@
           "url": "https://assets.kitor.click/banners/toonstruck/he/3a896699b933.png",
           "sha256": "3a896699b9331e0ccc40d74cd622dfbcf1f7e701f4676788abb53c3e58497597",
           "source": "https://assets.kitor.click/banners/toonstruck/he/3a896699b933.png"
+        },
+        {
+          "role": "background",
+          "url": "https://assets.kitor.click/banners/toonstruck/en/46b9bd73f57e.webp",
+          "sha256": "46b9bd73f57ea299e990ffe542838b273a47841166c6b4a9e17a27f69a3ae087",
+          "source": "https://images.gog.com/4ab1ef913e3aefedf25387862323ad1f91f481f29ef4ae7a3e18710c3612cb0e_glx_bg_top_padding_7.webp?namespace=gamesdb",
+          "method": "GOG Galaxy background",
+          "review": "Reviewed on the paired landscape"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/toonstruck/he/06b68338391e.webp",
+          "sha256": "06b68338391eeaf7a08b41736af54066624e5710a755191ed2b740859daa20e4",
+          "source": "https://assets.kitor.click/banners/toonstruck/he/3a896699b933.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "טונסטרק"
@@ -389,12 +432,6 @@
       "edition": "The Longest Journey",
       "source": [
         {
-          "role": "background",
-          "url": "https://assets.kitor.click/banners/tlj/en/4f3f042ddf41.jpg",
-          "sha256": "4f3f042ddf4103c0d1582aaeb688b3ec1ca38ab41e7cb50877c9b74ec24f8a34",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6310/library_hero.jpg"
-        },
-        {
           "role": "en",
           "url": "https://assets.kitor.click/banners/tlj/en/cd202265534d.png",
           "sha256": "cd202265534de180d640c6608fcb725c37e50726321616b81783bae691b65dcb",
@@ -405,6 +442,22 @@
           "url": "https://assets.kitor.click/banners/tlj/he/92f9bfc8b368.png",
           "sha256": "92f9bfc8b368a4b227bc16888fc44dd39b22b221da23cd26b8da29bbf32a687a",
           "source": "https://assets.kitor.click/banners/tlj/he/92f9bfc8b368.png"
+        },
+        {
+          "role": "background",
+          "url": "https://assets.kitor.click/banners/tlj/en/43adb7da0e9d.webp",
+          "sha256": "43adb7da0e9d9e2f580c4587207be07afc5f2e30c1444c9d96bbbb678ea10654",
+          "source": "https://images.gog.com/770c18205267ffa05ae98021fc20824dba8f07bc9efad12fb563916bbfa263a4_glx_bg_top_padding_7.webp?namespace=gamesdb",
+          "method": "GOG Galaxy background",
+          "review": "Reviewed on the paired landscape"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/tlj/he/2cb0c559c6a0.webp",
+          "sha256": "2cb0c559c6a0528b7aa838941286ccc32a80332831adc1b58b6d465ae52025f9",
+          "source": "https://assets.kitor.click/banners/tlj/he/92f9bfc8b368.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "המסע הארוך ביותר"
@@ -413,12 +466,6 @@
       "id": "sky",
       "edition": "Beneath a Steel Sky",
       "source": [
-        {
-          "role": "background",
-          "url": "https://assets.kitor.click/banners/sky/en/83240f9f75dc.jpg",
-          "sha256": "83240f9f75dc45a41765a8a907f375007d94ff3e235625dd77fa5e7369522203",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1368340/library_hero.jpg"
-        },
         {
           "role": "en",
           "url": "https://assets.kitor.click/banners/sky/en/031a17963ca0.png",
@@ -430,6 +477,22 @@
           "url": "https://assets.kitor.click/banners/sky/he/77654eee1d8e.png",
           "sha256": "77654eee1d8e21f385d35158e93c77d5ce796e72e54e79a8ec5d6d7bba3f9847",
           "source": "https://assets.kitor.click/banners/sky/he/77654eee1d8e.png"
+        },
+        {
+          "role": "background",
+          "url": "https://assets.kitor.click/banners/sky/en/11a45e0d6267.webp",
+          "sha256": "11a45e0d6267d63c7ed42c26b03c6b3255a6f5717a1787d3f0d3067a74c64aef",
+          "source": "https://images.gog.com/2ddb74da4bb18466ea716abfa56674d48858483f6a07e94f16792b4304e16b0c_glx_bg_top_padding_7.webp?namespace=gamesdb",
+          "method": "GOG Galaxy background",
+          "review": "Reviewed on the paired landscape"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/sky/he/22e5c21c3956.webp",
+          "sha256": "22e5c21c3956ee2a6a8a56326b85d29d5062ebb5aedc67859ee284c453c3dd9d",
+          "source": "https://assets.kitor.click/banners/sky/he/77654eee1d8e.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "מתחת לשמי הפלדה"
@@ -458,12 +521,11 @@
         },
         {
           "role": "he",
-          "url": "https://assets.kitor.click/banners/stanley-parable/he/5d2aa66b56ad.png",
-          "sha256": "5d2aa66b56ad8a9d8bc5a6b165f705e248887fb64d432d8bd8f43f4ca2c41327",
+          "url": "https://assets.kitor.click/banners/stanley-parable/he/9fbfaf8ac255.webp",
+          "sha256": "9fbfaf8ac2555e3241be2cbc35e8bf4a3857eb323f7bff7e986db23e1ee43803",
           "source": "https://assets.kitor.click/banners/stanley-parable/he/72ebee5ad1a9.png",
-          "method": "Imagegen transparent title adaptation from the localized banner",
-          "prompt": "Isolate the Hebrew title with its original typography, line breaks and colors. Remove the scene and keep transparent margins.",
-          "review": "Reviewed on a contrasting background"
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "המשל של סטנלי"
@@ -489,6 +551,15 @@
           "url": "https://assets.kitor.click/banners/tesla-effect/he/e3da19cc8027.png",
           "sha256": "e3da19cc802739d82fc2682cc5c909629c82764b0945a16ff1b8fd7c6984abbc",
           "source": "https://assets.kitor.click/banners/tesla-effect/he/e3da19cc8027.png"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/tesla-effect/he/9dd85709f8d6.webp",
+          "sha256": "9dd85709f8d6c0c6843347c58878fa3195f04678d0e9449b84e2e4d28f272e94",
+          "source": "https://assets.kitor.click/banners/tesla-effect/he/e3da19cc8027.png",
+          "method": "Imagegen transparent logo adaptation",
+          "prompt": "Remove the entire background and extract only the original stylized Hebrew logo אפקט טסלה in the attached artwork. Keep the lettering absolutely identical with all its details, color, ornament, spacing and line breaks. No other imagery, no border. Tightly cropped transparent PNG, 768px wide.",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "אפקט טסלה"
@@ -514,6 +585,14 @@
           "url": "https://assets.kitor.click/banners/ethan-carter/he/55f9f27d05e3.png",
           "sha256": "55f9f27d05e32f04891b2972cde3709082eb3a8441582c190dd4f1f58cfebcc4",
           "source": "https://assets.kitor.click/banners/ethan-carter/he/55f9f27d05e3.png"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/ethan-carter/he/7f1699466243.webp",
+          "sha256": "7f169946624313407401b4fd16992f45b2f327e31d7c5bcb3b5f0b549c6b40d8",
+          "source": "https://assets.kitor.click/banners/ethan-carter/he/55f9f27d05e3.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "ההיעלמות של איתן קרטר"
@@ -539,6 +618,14 @@
           "url": "https://assets.kitor.click/banners/life-is-strange/he/1d021c8858c1.png",
           "sha256": "1d021c8858c1dcb4e40a10cc1c749e89696934bb28a498b4b6e2155efb9a8b9a",
           "source": "https://assets.kitor.click/banners/life-is-strange/he/1d021c8858c1.png"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/life-is-strange/he/e30f81edc277.webp",
+          "sha256": "e30f81edc277970150cb6d018ea2ba839a50e41a9290d88a543000382af199b1",
+          "source": "https://assets.kitor.click/banners/life-is-strange/he/1d021c8858c1.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "החיים מוזרים"
@@ -567,12 +654,11 @@
         },
         {
           "role": "he",
-          "url": "https://assets.kitor.click/banners/portal2/he/25071aa5ecb4.png",
-          "sha256": "25071aa5ecb4b131304283a2df1d317cece3db9e1cf32ce7934e2f5739299ca2",
+          "url": "https://assets.kitor.click/banners/portal2/he/2be812f66c7e.webp",
+          "sha256": "2be812f66c7e3370136530a62c9368fdcf8d6649c1f933961c8180ffd9440faa",
           "source": "https://assets.kitor.click/banners/portal2/he/0715bc413735.png",
-          "method": "Imagegen transparent title adaptation from the localized banner",
-          "prompt": "Isolate the Hebrew title with its original typography, line breaks and colors. Remove the scene and keep transparent margins.",
-          "review": "Reviewed on a contrasting background"
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "פורטל 2"
@@ -598,6 +684,14 @@
           "url": "https://assets.kitor.click/banners/journey-down1/he/0a369fdfc82d.png",
           "sha256": "0a369fdfc82df3ccddb7a5cdb7d284f23aaa95b1c1044076bd473ea8cb5e4149",
           "source": "https://assets.kitor.click/banners/journey-down1/he/0a369fdfc82d.png"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/journey-down1/he/5123f0627550.webp",
+          "sha256": "5123f0627550c9e44d45b8f18ab3c99afe67b858ddde1e272ea896ab0d52a7ee",
+          "source": "https://assets.kitor.click/banners/journey-down1/he/0a369fdfc82d.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "המסע למטה"
@@ -626,12 +720,11 @@
         },
         {
           "role": "he",
-          "url": "https://assets.kitor.click/banners/kathy-rain-dc/he/927c8f77380a.png",
-          "sha256": "927c8f77380abaea7ef949af41bd1178e4c1bae240be72eae9d3b83c05c4487c",
+          "url": "https://assets.kitor.click/banners/kathy-rain-dc/he/c6bc22d5c02b.webp",
+          "sha256": "c6bc22d5c02b0a7e5a807292e12433ad5b7c01c4de2ab15a9aa4b009715a5b58",
           "source": "https://assets.kitor.click/banners/kathy-rain-dc/he/02be6af12fe1.png",
-          "method": "Imagegen transparent title adaptation from the localized banner",
-          "prompt": "Isolate the Hebrew title with its original typography, line breaks and colors. Remove the scene and keep transparent margins.",
-          "review": "Reviewed on a contrasting background"
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "קתי ריין"
@@ -660,12 +753,11 @@
         },
         {
           "role": "he",
-          "url": "https://assets.kitor.click/banners/drifter/he/0442634b2db6.png",
-          "sha256": "0442634b2db6d2bb0d658d861838cca2fca7e9b2a2cebb467c09ba3172eaec91",
+          "url": "https://assets.kitor.click/banners/drifter/he/590663215be6.webp",
+          "sha256": "590663215be6a07b80855496a9c6daf3e39d6e9c37d81f1d0ffc8a6481a17131",
           "source": "https://assets.kitor.click/banners/drifter/he/0e5112782cfb.png",
-          "method": "Imagegen transparent title adaptation from the localized banner",
-          "prompt": "Isolate the Hebrew title with its original typography, line breaks and colors. Remove the scene and keep transparent margins.",
-          "review": "Reviewed on a contrasting background"
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "הנווד"
@@ -674,12 +766,6 @@
       "id": "nelly-cootalot",
       "edition": "Nelly Cootalot: The Fowl Fleet",
       "source": [
-        {
-          "role": "background",
-          "url": "https://assets.kitor.click/banners/nelly-cootalot/en/1eee5fd24544.jpg",
-          "sha256": "1eee5fd24544a56db72065472eb925d91186d12b8ac259b6c5e554e0f6b03142",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/317320/library_hero.jpg"
-        },
         {
           "role": "en",
           "url": "https://assets.kitor.click/banners/nelly-cootalot/en/c17cd0f5a006.png",
@@ -691,6 +777,23 @@
           "url": "https://assets.kitor.click/banners/nelly-cootalot/he/e6613a4e2a18.png",
           "sha256": "e6613a4e2a18f0752cf30729058c9a47f0ca96316c31854b271a56f0b8bc6ed8",
           "source": "https://assets.kitor.click/banners/nelly-cootalot/he/e6613a4e2a18.png"
+        },
+        {
+          "role": "background",
+          "url": "https://assets.kitor.click/banners/nelly-cootalot/en/8068a0b4c87f.webp",
+          "sha256": "8068a0b4c87f7c54d70f1bc746a4325fffa02c9a1c705662cd6749fe65bf35ff",
+          "source": "https://assets.kitor.click/banners/nelly-cootalot/he/e6613a4e2a18.png",
+          "method": "Imagegen title removal",
+          "prompt": "Remove only the large Hebrew game title including subtitle, outlines and shadows from this supplied banner and seamlessly restore the empty background behind those letters. Keep ALL other pixels, original scene, palette, composition, framing and aspect ratio unchanged. No lettering anywhere.",
+          "review": "Reviewed on the paired landscape"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/nelly-cootalot/he/710da6279204.webp",
+          "sha256": "710da6279204263adade084db76d966c4c7315cfe4bef6b80db35ea4f5d101be",
+          "source": "https://assets.kitor.click/banners/nelly-cootalot/he/e6613a4e2a18.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "נלי קוטלוט: צי העופות"
@@ -763,6 +866,14 @@
           "url": "https://assets.kitor.click/banners/day-of-the-tentacle-remastered/he/39500ef8d9b8.png",
           "sha256": "39500ef8d9b8dd99911af1a4856c6693decb58ade84e797fac7e02eb3e6cfac2",
           "source": "https://assets.kitor.click/banners/day-of-the-tentacle-remastered/he/39500ef8d9b8.png"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/day-of-the-tentacle-remastered/he/c64bdcdafae7.webp",
+          "sha256": "c64bdcdafae7f2012e54a0c93144ea886f1da3f39c4610b9574cb286475592dd",
+          "source": "https://assets.kitor.click/banners/day-of-the-tentacle-remastered/he/39500ef8d9b8.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "יומו של הטנטקל"
@@ -788,6 +899,14 @@
           "url": "https://assets.kitor.click/banners/grim-fandango-remastered/he/c1f95d8b730e.png",
           "sha256": "c1f95d8b730e2175f979aaec5cfa223d8e5ce13cb713b78f85dd5e6b1f3dabf8",
           "source": "https://assets.kitor.click/banners/grim-fandango-remastered/he/c1f95d8b730e.png"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/grim-fandango-remastered/he/dc4a7d130071.webp",
+          "sha256": "dc4a7d130071c94b7309ec67098b4f771da7c788c0e845388852695a33c9e009",
+          "source": "https://assets.kitor.click/banners/grim-fandango-remastered/he/c1f95d8b730e.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "גרים פנדנגו"
@@ -839,6 +958,14 @@
           "url": "https://assets.kitor.click/banners/silver-pines/he/9f5bdaa02def.png",
           "sha256": "9f5bdaa02defb1bcd18aeade888f05c55a568b8b04f685aad2917b0d53eb0dd6",
           "source": "https://assets.kitor.click/banners/silver-pines/he/9f5bdaa02def.png"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/silver-pines/he/0ceb60d0fb47.webp",
+          "sha256": "0ceb60d0fb475eb3c92adf7dafb7ed782701820fd6620346e6039d0c81c9cae4",
+          "source": "https://assets.kitor.click/banners/silver-pines/he/9f5bdaa02def.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "סילבר פיינס"
@@ -867,12 +994,11 @@
         },
         {
           "role": "he",
-          "url": "https://assets.kitor.click/banners/jenny-leclue/he/b2e1aee23c53.png",
-          "sha256": "b2e1aee23c5311a9b76a63d722c91fa4f42b928a60bba0bdc3a301a3f29c9665",
+          "url": "https://assets.kitor.click/banners/jenny-leclue/he/6eeb0fc30125.webp",
+          "sha256": "6eeb0fc301252ee396e23b9cb962ae7f5780fe16012ed5431ada92199f865d53",
           "source": "https://assets.kitor.click/banners/jenny-leclue/he/64bf594d7ff5.png",
-          "method": "Imagegen transparent title adaptation from the localized banner",
-          "prompt": "Isolate the Hebrew title with its original typography, line breaks and colors. Remove the scene and keep transparent margins.",
-          "review": "Reviewed on a contrasting background"
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "ג׳ני לקלו – הבלשית"
@@ -898,6 +1024,14 @@
           "url": "https://assets.kitor.click/banners/disco-elysium/he/483eff4982ff.png",
           "sha256": "483eff4982ff281379d812032e53488dbb1b1330efe1523d6aa23972b35f9f6c",
           "source": "https://assets.kitor.click/banners/disco-elysium/he/483eff4982ff.png"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/disco-elysium/he/8860c5766edf.webp",
+          "sha256": "8860c5766edf822c76eba780102cb6db667e101b6a2e1a6ed087aed11b1d460b",
+          "source": "https://assets.kitor.click/banners/disco-elysium/he/483eff4982ff.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "דיסקו אליסיום"
@@ -936,6 +1070,14 @@
           "url": "https://assets.kitor.click/banners/shivah/he/339eadbcc3ef.png?v=339eadbcc3ef",
           "sha256": "339eadbcc3efa99a0da3999bf96d47f7a1237fc56da2523edb02716d9c59a03e",
           "source": "https://assets.kitor.click/banners/shivah/he/339eadbcc3ef.png?v=339eadbcc3ef"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/shivah/he/e0587c269171.webp",
+          "sha256": "e0587c269171e52339a0bb093168f87d0dc1740e7988bb636ea92c7e061db551",
+          "source": "https://assets.kitor.click/banners/shivah/he/339eadbcc3ef.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "השבעה"
@@ -944,12 +1086,6 @@
       "id": "gemini-rue",
       "edition": "Gemini Rue",
       "source": [
-        {
-          "role": "background",
-          "url": "https://assets.kitor.click/banners/gemini-rue/en/75df3d6f9112.jpg",
-          "sha256": "75df3d6f91126df42c85ce74976295ec41e1e78ab5e54babcf2a18decb69f361",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/80310/library_hero.jpg"
-        },
         {
           "role": "en",
           "url": "https://assets.kitor.click/banners/gemini-rue/en/7e1aa4a9ad25.png",
@@ -961,6 +1097,22 @@
           "url": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png",
           "sha256": "64dbd5c52e2bddfc15f706c33e7397fb8006eca6c04580d2f12cc20eeb31a3ed",
           "source": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png"
+        },
+        {
+          "role": "background",
+          "url": "https://assets.kitor.click/banners/gemini-rue/en/3730c74e59cf.webp",
+          "sha256": "3730c74e59cf84b6939476dda91214dc65f2a857b28aee26040fa5f36d8da182",
+          "source": "https://images.gog.com/8d9172a95c810d367bd4560e248acce25112121cf86586886beda7b4950bcdaf_glx_bg_top_padding_7.webp?namespace=gamesdb",
+          "method": "GOG Galaxy background",
+          "review": "Reviewed on the paired landscape"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/gemini-rue/he/3bb8702747ff.webp",
+          "sha256": "3bb8702747ff914d7668c09e3ad1bdcbc37629d5eb1aac9886286c14802fa641",
+          "source": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "קללת תאומים"
@@ -986,6 +1138,14 @@
           "url": "https://assets.kitor.click/banners/truberbrook/he/458438218335.png",
           "sha256": "4584382183351075a2961ca92f54124360767291b1a072881b378d433e7597a7",
           "source": "https://assets.kitor.click/banners/truberbrook/he/458438218335.png"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/truberbrook/he/5be16d6e8647.webp",
+          "sha256": "5be16d6e864791d7769c1983b176861f291d28738d3cf77c8e54376fca3836b8",
+          "source": "https://assets.kitor.click/banners/truberbrook/he/458438218335.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "טרוברברוק"
@@ -1011,6 +1171,14 @@
           "url": "https://assets.kitor.click/banners/full-throttle-remastered/he/5efc54efddb9.webp",
           "sha256": "5efc54efddb94a1275ee77964aa6f5979f5d542ef6f742a6e4cb66bb521af6d5",
           "source": "https://assets.kitor.click/banners/full-throttle-remastered/he/5efc54efddb9.webp"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/full-throttle-remastered/he/a441461b7fcc.webp",
+          "sha256": "a441461b7fccf1f8a1559166961afab2a2d11a78c9904687e07180502c1ef97e",
+          "source": "https://assets.kitor.click/banners/full-throttle-remastered/he/5efc54efddb9.webp",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "הילוך שיא"
@@ -1036,6 +1204,14 @@
           "url": "https://assets.kitor.click/banners/unavowed/he/2fe2ea8151e7.png",
           "sha256": "2fe2ea8151e7769acaa8eb01b080a5b1e733378f8ca84fdcd2505a207cebb72f",
           "source": "https://assets.kitor.click/banners/unavowed/he/2fe2ea8151e7.png"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/unavowed/he/0f7534c8cb10.webp",
+          "sha256": "0f7534c8cb10813a4646be670a70b4d14d924c128ebf17215dde8c5900dbc94a",
+          "source": "https://assets.kitor.click/banners/unavowed/he/2fe2ea8151e7.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "הנסתרים"
@@ -1061,6 +1237,15 @@
           "url": "https://assets.kitor.click/banners/broken-sword-reforged/he/5dfbd5b24cd9.jpg",
           "sha256": "5dfbd5b24cd9792459ed1443731dc8f0de6bb2a86fccc8933f250c89342320b9",
           "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2544110/f52b49bc93e30927c9c83a8f3414208cb5144dcb/library_hero.jpg"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/broken-sword-reforged/he/825ce4c99716.webp",
+          "sha256": "825ce4c9971605a858cc83f0550df3ab8a2719c0aea84db56f0bd8b40f186580",
+          "source": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/broken-sword-reforged/he/65337e87e0ba.png",
+          "method": "Imagegen transparent logo adaptation",
+          "prompt": "Remove the entire background and extract only the original stylized Hebrew logo חרב שבורה צל אבירי המקדש הוצאה מחדש including the wax seal in the attached artwork. Keep the lettering absolutely identical with all its details, color, ornament, spacing and line breaks. No other imagery, no border. Tightly cropped transparent PNG, 768px wide.",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "חרב שבורה: צל אבירי המקדש — Reforged"
@@ -1086,6 +1271,14 @@
           "url": "https://assets.kitor.click/banners/oxenfree/he/0ee6c4a07188.png",
           "sha256": "0ee6c4a071885f211009e9d6a41761f154fcd167d9a33460aa5599837cf60f95",
           "source": "https://assets.kitor.click/banners/oxenfree/he/0ee6c4a07188.png"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/oxenfree/he/7a3030211767.webp",
+          "sha256": "7a3030211767485ef6ea5b7ef3f1753dba180cd87c6041cbcedf57fb2c78d543",
+          "source": "https://assets.kitor.click/banners/oxenfree/he/0ee6c4a07188.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "אוקסנפרי"
@@ -1094,12 +1287,6 @@
       "id": "open-roads",
       "edition": "Open Roads",
       "source": [
-        {
-          "role": "background",
-          "url": "https://assets.kitor.click/banners/open-roads/en/5a9b59033ea8.jpg",
-          "sha256": "5a9b59033ea88d05e0efd774d111b4f00c51d88a8507ccf06d98e4d5a748b615",
-          "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1497360/library_hero.jpg"
-        },
         {
           "role": "en",
           "url": "https://assets.kitor.click/banners/open-roads/en/7b8130d4e172.png",
@@ -1111,6 +1298,23 @@
           "url": "https://assets.kitor.click/banners/open-roads/he/444b908451ce.webp",
           "sha256": "444b908451cec8aca67c45039276af8aada2968d9a1bcd579754e3752bed57db",
           "source": "kitor/public/open-roads-banner.webp"
+        },
+        {
+          "role": "background",
+          "url": "https://assets.kitor.click/banners/open-roads/en/538c09d27695.webp",
+          "sha256": "538c09d27695fee45c489fec737684b9943418d9261b1d09f5c799d8cf6f91fe",
+          "source": "/open-roads-banner.webp",
+          "method": "Imagegen title removal",
+          "prompt": "Remove only the large Hebrew game title including subtitle, outlines and shadows from this supplied banner and seamlessly restore the empty background behind those letters. Keep ALL other pixels, original scene, palette, composition, framing and aspect ratio unchanged. No lettering anywhere.",
+          "review": "Reviewed on the paired landscape"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/open-roads/he/539b875b7fc0.webp",
+          "sha256": "539b875b7fc0ff546fa63bfd4ca8d53c4525e3cb102f47487bb3fa4eadfc6e98",
+          "source": "/open-roads-banner.webp",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ]
     },
@@ -1135,6 +1339,14 @@
           "url": "https://assets.kitor.click/banners/the-first-tree/he/c3d907f685b5.png",
           "sha256": "c3d907f685b502cf12db519257469ed49a2de402c6dee8c9b3977da21f408938",
           "source": "https://assets.kitor.click/banners/the-first-tree/he/c3d907f685b5.png"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/the-first-tree/he/4a317c70d489.webp",
+          "sha256": "4a317c70d489aa78bdc3361a1b5da472ea4778b233fc6c6e4101d565f7a22974",
+          "source": "https://assets.kitor.click/banners/the-first-tree/he/c3d907f685b5.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ],
       "hebrew": "העץ הראשון"
@@ -1160,6 +1372,14 @@
           "url": "https://assets.kitor.click/banners/runaway/he/88b8a623339b.png",
           "sha256": "88b8a623339bc1df06bd6aa1a7a097190cec2db89a8a5c2f4d9639dfb979d0fa",
           "source": "https://assets.kitor.click/banners/runaway/he/88b8a623339b.png"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/runaway/he/9de32831b0cf.webp",
+          "sha256": "9de32831b0cf65c5415e421dc272f803a3a7915e3c92964bc3a5c14795bc1694",
+          "source": "https://assets.kitor.click/banners/runaway/he/88b8a623339b.png",
+          "method": "Original Hebrew lettering isolated with a color and alpha mask",
+          "review": "Reviewed on the paired landscape"
         }
       ]
     }

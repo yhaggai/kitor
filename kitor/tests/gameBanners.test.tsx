@@ -51,6 +51,8 @@ test("catalog artwork uses Cloudflare and only clean landscapes receive a moving
         expect(renderToStaticMarkup(<GameBanner game={game} />)).not.toContain("data-layered");
         continue;
       }
+      expect(layers.logoHe).toStartWith(`https://assets.kitor.click/banners/${id}/he/`);
+      expect(layers.logoHe).not.toBe(banner.he);
       expect(layers.logoHe).toBe(record.source.find(({ role }) => role === "he")?.url);
       const { left, top, width, height } = layers.placement;
       expect(left).toBeGreaterThanOrEqual(0);

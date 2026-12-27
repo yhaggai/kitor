@@ -16,22 +16,24 @@
     "background": "https://assets.kitor.click/banners/a-short-hike/en/d69fcf57200f.jpg",
     "logo": "https://assets.kitor.click/banners/a-short-hike/en/ca628cede5b4.png",
     "placement": {
-      "left": 33,
-      "top": 53,
-      "width": 34,
-      "height": 40
-    }
+      "left": 32,
+      "top": 42,
+      "width": 36,
+      "height": 34
+    },
+    "logoHe": "https://assets.kitor.click/banners/a-short-hike/he/6eeddfd9694a.webp"
   },
   "little-misfortune": {
     "source": "https://assets.kitor.click/banners/little-misfortune/he/9e82d05872fe.png",
     "background": "https://assets.kitor.click/banners/little-misfortune/en/eedd6235de6d.jpg",
     "logo": "https://assets.kitor.click/banners/little-misfortune/en/1e9caaa27d60.png",
     "placement": {
-      "left": 38,
-      "top": 18,
-      "width": 24,
-      "height": 34
-    }
+      "left": 41,
+      "top": 14,
+      "width": 17,
+      "height": 37
+    },
+    "logoHe": "https://assets.kitor.click/banners/little-misfortune/he/65c2bda76a90.webp"
   },
   "mutazione": {
     "source": "https://assets.kitor.click/banners/mutazione/he/bc789d20565f.jpg",
@@ -43,7 +45,8 @@
       "width": 35,
       "height": 30
     },
-    "aspectRatio": 3.096774193548387
+    "aspectRatio": 3.096774193548387,
+    "logoHe": "https://assets.kitor.click/banners/mutazione/he/13a3bc384fb7.webp"
   },
   "undertale": {
     "source": "https://assets.kitor.click/banners/undertale/he/d7fa2e388153.png",
@@ -55,7 +58,7 @@
       "width": 68,
       "height": 42
     },
-    "logoHe": "https://assets.kitor.click/banners/undertale/he/149180e6ab01.png"
+    "logoHe": "https://assets.kitor.click/banners/undertale/he/795ae5687a73.webp"
   },
   "spyfox": {
     "source": "https://assets.kitor.click/banners/spyfox/he/92421a73465d.png",
@@ -67,63 +70,67 @@
       "width": 54,
       "height": 60
     },
-    "logoHe": "https://assets.kitor.click/banners/spyfox/he/8febfbc084fa.png"
+    "logoHe": "https://assets.kitor.click/banners/spyfox/he/b80805e7d763.webp"
   },
   "pajama": {
     "source": "https://assets.kitor.click/banners/pajama/he/e1ba2aaa7688.png",
-    "background": "https://assets.kitor.click/banners/pajama/en/7979e5ff2866.jpg",
+    "background": "https://assets.kitor.click/banners/pajama/en/e6810661350f.webp",
     "logo": "https://assets.kitor.click/banners/pajama/en/71c8ace9ea55.png",
     "placement": {
-      "left": 44,
-      "top": 14,
-      "width": 48,
+      "left": 2,
+      "top": 13,
+      "width": 47,
       "height": 55
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/pajama/he/48127758d050.webp"
   },
   "toonstruck": {
     "source": "https://assets.kitor.click/banners/toonstruck/he/3a896699b933.png",
-    "background": "https://assets.kitor.click/banners/toonstruck/en/b1cf8760671b.jpg",
+    "background": "https://assets.kitor.click/banners/toonstruck/en/46b9bd73f57e.webp",
     "logo": "https://assets.kitor.click/banners/toonstruck/en/e6be23b05f20.png",
     "placement": {
-      "left": 3,
-      "top": 18,
-      "width": 28,
-      "height": 50
-    }
+      "left": 4,
+      "top": 21,
+      "width": 44,
+      "height": 49
+    },
+    "logoHe": "https://assets.kitor.click/banners/toonstruck/he/06b68338391e.webp"
   },
   "tlj": {
     "source": "https://assets.kitor.click/banners/tlj/he/92f9bfc8b368.png",
-    "background": "https://assets.kitor.click/banners/tlj/en/4f3f042ddf41.jpg",
+    "background": "https://assets.kitor.click/banners/tlj/en/43adb7da0e9d.webp",
     "logo": "https://assets.kitor.click/banners/tlj/en/cd202265534d.png",
     "placement": {
-      "left": 5,
-      "top": 20,
-      "width": 36,
-      "height": 50
-    }
+      "left": 2,
+      "top": 26,
+      "width": 45,
+      "height": 30
+    },
+    "logoHe": "https://assets.kitor.click/banners/tlj/he/2cb0c559c6a0.webp"
   },
   "sky": {
     "source": "https://assets.kitor.click/banners/sky/he/77654eee1d8e.png",
-    "background": "https://assets.kitor.click/banners/sky/en/83240f9f75dc.jpg",
+    "background": "https://assets.kitor.click/banners/sky/en/11a45e0d6267.webp",
     "logo": "https://assets.kitor.click/banners/sky/en/031a17963ca0.png",
     "placement": {
-      "left": 2,
-      "top": 16,
-      "width": 29,
-      "height": 55
-    }
+      "left": 3,
+      "top": 18,
+      "width": 43,
+      "height": 54
+    },
+    "logoHe": "https://assets.kitor.click/banners/sky/he/22e5c21c3956.webp"
   },
   "stanley-parable": {
     "source": "https://assets.kitor.click/banners/stanley-parable/he/72ebee5ad1a9.png",
     "background": "https://assets.kitor.click/banners/stanley-parable/en/7e89b0c1dd27.jpg",
     "logo": "https://assets.kitor.click/banners/stanley-parable/en/45cd6a2824d8.png",
     "placement": {
-      "left": 27,
+      "left": 32,
       "top": 4,
-      "width": 46,
-      "height": 29
+      "width": 36,
+      "height": 26
     },
-    "logoHe": "https://assets.kitor.click/banners/stanley-parable/he/5d2aa66b56ad.png"
+    "logoHe": "https://assets.kitor.click/banners/stanley-parable/he/9fbfaf8ac255.webp"
   },
   "tesla-effect": {
     "source": "https://assets.kitor.click/banners/tesla-effect/he/e3da19cc8027.png",
@@ -134,18 +141,20 @@
       "top": 29,
       "width": 54,
       "height": 40
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/tesla-effect/he/9dd85709f8d6.webp"
   },
   "ethan-carter": {
     "source": "https://assets.kitor.click/banners/ethan-carter/he/55f9f27d05e3.png",
     "background": "https://assets.kitor.click/banners/ethan-carter/en/5ba596bc83b7.jpg",
     "logo": "https://assets.kitor.click/banners/ethan-carter/en/99ca626b1be2.png",
     "placement": {
-      "left": 5,
-      "top": 11,
-      "width": 36,
-      "height": 36
-    }
+      "left": 6,
+      "top": 9,
+      "width": 31,
+      "height": 35
+    },
+    "logoHe": "https://assets.kitor.click/banners/ethan-carter/he/7f1699466243.webp"
   },
   "life-is-strange": {
     "source": "https://assets.kitor.click/banners/life-is-strange/he/1d021c8858c1.png",
@@ -156,7 +165,8 @@
       "top": 28,
       "width": 23,
       "height": 38
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/life-is-strange/he/e30f81edc277.webp"
   },
   "portal2": {
     "source": "https://assets.kitor.click/banners/portal2/he/0715bc413735.png",
@@ -168,7 +178,7 @@
       "width": 31,
       "height": 29
     },
-    "logoHe": "https://assets.kitor.click/banners/portal2/he/25071aa5ecb4.png"
+    "logoHe": "https://assets.kitor.click/banners/portal2/he/2be812f66c7e.webp"
   },
   "journey-down1": {
     "source": "https://assets.kitor.click/banners/journey-down1/he/0a369fdfc82d.png",
@@ -179,7 +189,8 @@
       "top": 15,
       "width": 29,
       "height": 60
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/journey-down1/he/5123f0627550.webp"
   },
   "kathy-rain-dc": {
     "source": "https://assets.kitor.click/banners/kathy-rain-dc/he/02be6af12fe1.png",
@@ -191,7 +202,7 @@
       "width": 42,
       "height": 46
     },
-    "logoHe": "https://assets.kitor.click/banners/kathy-rain-dc/he/927c8f77380a.png"
+    "logoHe": "https://assets.kitor.click/banners/kathy-rain-dc/he/c6bc22d5c02b.webp"
   },
   "drifter": {
     "source": "https://assets.kitor.click/banners/drifter/he/0e5112782cfb.png",
@@ -203,18 +214,19 @@
       "width": 25,
       "height": 32
     },
-    "logoHe": "https://assets.kitor.click/banners/drifter/he/0442634b2db6.png"
+    "logoHe": "https://assets.kitor.click/banners/drifter/he/590663215be6.webp"
   },
   "nelly-cootalot": {
     "source": "https://assets.kitor.click/banners/nelly-cootalot/he/e6613a4e2a18.png",
-    "background": "https://assets.kitor.click/banners/nelly-cootalot/en/1eee5fd24544.jpg",
+    "background": "https://assets.kitor.click/banners/nelly-cootalot/en/8068a0b4c87f.webp",
     "logo": "https://assets.kitor.click/banners/nelly-cootalot/en/c17cd0f5a006.png",
     "placement": {
-      "left": 5,
-      "top": 17,
-      "width": 34,
-      "height": 53
-    }
+      "left": 31,
+      "top": 12,
+      "width": 38,
+      "height": 64
+    },
+    "logoHe": "https://assets.kitor.click/banners/nelly-cootalot/he/710da6279204.webp"
   },
   "owlboy": {
     "source": "https://assets.kitor.click/banners/owlboy/he/845cfdee5dd8.png",
@@ -237,7 +249,8 @@
       "top": 2,
       "width": 25,
       "height": 39
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/day-of-the-tentacle-remastered/he/c64bdcdafae7.webp"
   },
   "grim-fandango-remastered": {
     "source": "https://assets.kitor.click/banners/grim-fandango-remastered/he/c1f95d8b730e.png",
@@ -248,18 +261,20 @@
       "top": 19,
       "width": 25,
       "height": 60
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/grim-fandango-remastered/he/dc4a7d130071.webp"
   },
   "silver-pines": {
     "source": "https://assets.kitor.click/banners/silver-pines/he/9f5bdaa02def.png",
     "background": "https://assets.kitor.click/banners/silver-pines/en/bd7ffe07dbea.jpg",
     "logo": "https://assets.kitor.click/banners/silver-pines/en/4085a86a298e.png",
     "placement": {
-      "left": 2,
-      "top": 33,
-      "width": 35,
-      "height": 39
-    }
+      "left": 3,
+      "top": 25,
+      "width": 33,
+      "height": 42
+    },
+    "logoHe": "https://assets.kitor.click/banners/silver-pines/he/0ceb60d0fb47.webp"
   },
   "jenny-leclue": {
     "source": "https://assets.kitor.click/banners/jenny-leclue/he/64bf594d7ff5.png",
@@ -271,18 +286,19 @@
       "width": 35,
       "height": 35
     },
-    "logoHe": "https://assets.kitor.click/banners/jenny-leclue/he/b2e1aee23c53.png"
+    "logoHe": "https://assets.kitor.click/banners/jenny-leclue/he/6eeb0fc30125.webp"
   },
   "disco-elysium": {
     "source": "https://assets.kitor.click/banners/disco-elysium/he/483eff4982ff.png",
     "background": "https://assets.kitor.click/banners/disco-elysium/en/0b09f7a45275.jpg",
     "logo": "https://assets.kitor.click/banners/disco-elysium/en/9ce5b73b77aa.png",
     "placement": {
-      "left": 23,
-      "top": 34,
-      "width": 54,
-      "height": 39
-    }
+      "left": 20,
+      "top": 23,
+      "width": 60,
+      "height": 55
+    },
+    "logoHe": "https://assets.kitor.click/banners/disco-elysium/he/8860c5766edf.webp"
   },
   "shivah": {
     "source": "https://assets.kitor.click/banners/shivah/he/339eadbcc3ef.png?v=339eadbcc3ef",
@@ -293,29 +309,32 @@
       "top": 20,
       "width": 35,
       "height": 42
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/shivah/he/e0587c269171.webp"
   },
   "gemini-rue": {
     "source": "https://assets.kitor.click/banners/gemini-rue/he/64dbd5c52e2b.png",
-    "background": "https://assets.kitor.click/banners/gemini-rue/en/75df3d6f9112.jpg",
+    "background": "https://assets.kitor.click/banners/gemini-rue/en/3730c74e59cf.webp",
     "logo": "https://assets.kitor.click/banners/gemini-rue/en/7e1aa4a9ad25.png",
     "placement": {
-      "left": 5,
-      "top": 26,
-      "width": 42,
-      "height": 33
-    }
+      "left": 3,
+      "top": 27,
+      "width": 39,
+      "height": 27
+    },
+    "logoHe": "https://assets.kitor.click/banners/gemini-rue/he/3bb8702747ff.webp"
   },
   "truberbrook": {
     "source": "https://assets.kitor.click/banners/truberbrook/he/458438218335.png",
     "background": "https://assets.kitor.click/banners/truberbrook/en/dbffdca61597.jpg",
     "logo": "https://assets.kitor.click/banners/truberbrook/en/c309c74e1a91.png",
     "placement": {
-      "left": 12,
-      "top": 18,
-      "width": 44,
-      "height": 41
-    }
+      "left": 16,
+      "top": 20,
+      "width": 45,
+      "height": 39
+    },
+    "logoHe": "https://assets.kitor.click/banners/truberbrook/he/5be16d6e8647.webp"
   },
   "full-throttle-remastered": {
     "source": "https://assets.kitor.click/banners/full-throttle-remastered/he/5efc54efddb9.webp",
@@ -326,7 +345,8 @@
       "top": 28,
       "width": 35,
       "height": 36
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/full-throttle-remastered/he/a441461b7fcc.webp"
   },
   "unavowed": {
     "source": "https://assets.kitor.click/banners/unavowed/he/2fe2ea8151e7.png",
@@ -334,21 +354,23 @@
     "logo": "https://assets.kitor.click/banners/unavowed/en/84e9a22832aa.png",
     "placement": {
       "left": 30,
-      "top": 54,
+      "top": 48,
       "width": 40,
       "height": 34
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/unavowed/he/0f7534c8cb10.webp"
   },
   "broken-sword-reforged": {
     "source": "https://assets.kitor.click/banners/broken-sword-reforged/he/5dfbd5b24cd9.jpg",
     "background": "https://assets.kitor.click/banners/broken-sword-reforged/he/5dfbd5b24cd9.jpg",
     "logo": "https://assets.kitor.click/banners/broken-sword-reforged/en/cf2a306d4fce.png",
     "placement": {
-      "left": 59,
-      "top": 6,
-      "width": 35,
-      "height": 32
-    }
+      "left": 52,
+      "top": 5,
+      "width": 44,
+      "height": 52
+    },
+    "logoHe": "https://assets.kitor.click/banners/broken-sword-reforged/he/825ce4c99716.webp"
   },
   "oxenfree": {
     "source": "https://assets.kitor.click/banners/oxenfree/he/0ee6c4a07188.png",
@@ -356,21 +378,23 @@
     "logo": "https://assets.kitor.click/banners/oxenfree/en/4bd961b3a6ae.png",
     "placement": {
       "left": 3,
-      "top": 35,
-      "width": 27,
-      "height": 26
-    }
+      "top": 30,
+      "width": 31,
+      "height": 30
+    },
+    "logoHe": "https://assets.kitor.click/banners/oxenfree/he/7a3030211767.webp"
   },
   "open-roads": {
     "source": "https://assets.kitor.click/banners/open-roads/he/444b908451ce.webp",
-    "background": "https://assets.kitor.click/banners/open-roads/en/5a9b59033ea8.jpg",
+    "background": "https://assets.kitor.click/banners/open-roads/en/538c09d27695.webp",
     "logo": "https://assets.kitor.click/banners/open-roads/en/7b8130d4e172.png",
     "placement": {
-      "left": 9,
-      "top": 7,
-      "width": 43,
-      "height": 33
-    }
+      "left": 8,
+      "top": 5,
+      "width": 46,
+      "height": 23
+    },
+    "logoHe": "https://assets.kitor.click/banners/open-roads/he/539b875b7fc0.webp"
   },
   "the-first-tree": {
     "source": "https://assets.kitor.click/banners/the-first-tree/he/c3d907f685b5.png",
@@ -381,17 +405,19 @@
       "top": 30,
       "width": 25,
       "height": 35
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/the-first-tree/he/4a317c70d489.webp"
   },
   "runaway": {
     "source": "https://assets.kitor.click/banners/runaway/he/88b8a623339b.png",
     "background": "https://assets.kitor.click/banners/runaway/en/ca3fa319619d.jpg",
     "logo": "https://assets.kitor.click/banners/runaway/en/65928f854d03.png",
     "placement": {
-      "left": 29,
-      "top": 24,
-      "width": 42,
+      "left": 28,
+      "top": 21,
+      "width": 44,
       "height": 46
-    }
+    },
+    "logoHe": "https://assets.kitor.click/banners/runaway/he/9de32831b0cf.webp"
   }
 }
