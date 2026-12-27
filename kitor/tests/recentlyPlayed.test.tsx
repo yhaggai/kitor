@@ -1,7 +1,7 @@
 import { expect, test } from "bun:test";
 import { renderToStaticMarkup } from "react-dom/server";
 import { setAppLanguage } from "../../packages/ui/src/i18n";
-import { CollectionView } from "../../packages/ui/src/views/CollectionView";
+import { CollectionView, matchingRecentGames } from "../../packages/ui/src/views/CollectionView";
 import { recentlyPlayed } from "../src/lib/recentlyPlayed";
 import type { Game, PatchWithStatus } from "../src/store/store";
 
@@ -41,4 +41,20 @@ test("a month-old play drops out even when it is the only recorded game", () => 
     { game_id: 207, scummvm_id: "sq6", game_title: "Space Quest 6" },
   ] as PatchWithStatus[];
   expect(recentlyPlayed(games, patches, Date.parse("2026-12-26T23:00:00Z"))).toEqual([]);
+});
+
+test("recent games follow installed and available matches without losing play order", () => {
+  const recent = [
+    { id: "new", status: "ready" },
+    { id: "middle", status: "available" },
+    { id: "old", status: "ready" },
+  ] as Parameters<typeof matchingRecentGames>[0];
+  const catalog = [...recent].reverse();
+  for (const status of ["ready", "available"]) {
+    const matches = catalog.filter((game) => game.status === status);
+    expect(matchingRecentGames(recent, matches)).toEqual(
+      recent.filter((game) => game.status === status)
+    );
+  }
+  expect(matchingRecentGames(recent, [])).toEqual([]);
 });

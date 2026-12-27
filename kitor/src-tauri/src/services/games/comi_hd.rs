@@ -5,7 +5,7 @@ use std::{
     process::Command,
 };
 
-fn profile(root: &Path) -> Result<PathBuf, String> {
+pub(crate) fn profile(root: &Path) -> Result<PathBuf, String> {
     let root = root.canonicalize().map_err(|e| e.to_string())?;
     let home = std::env::home_dir().ok_or("Cannot locate user profile")?;
     let key = Sha256::digest(root.as_os_str().as_encoded_bytes());

@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "scummvm_id": "curse-of-monkey-island",
+  "language": "he",
+  "version": "1.1-kitor1",
+  "filename": "COMI-Hebrew-1.1-kitor1.zip",
+  "platforms": {
+    "windows": {
+      "files": [
+        {
+          "path": "COMI.LA0",
+          "operation": "modify",
+          "original_sha256": "22cf910b853db0615b6e86b4fb320144bd807c99b5e93619bfaefa8a9d06d3b9",
+          "installed_sha256": "bd7e91d27774a1e7c73a92afae1810f387cdb58474076dcc170b91e9bc1d684d",
+          "source": {
+            "kind": "xdelta",
+            "input": "COMI.LA0",
+            "path": "payload/PATCHES/patch.la0",
+            "sha256": "caceae15bb4e8ae57b9d7ad10770778196a6757ffacacc6821c450bfc7a876fd",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "COMI.LA1",
+          "operation": "modify",
+          "original_sha256": "fd71129d567c788555fdd55b870f52eb609582f12520b4474e7fb7c3827ca9e1",
+          "installed_sha256": "826521858a49058259c61a2da5e0d4fb859f4c11ccd0fab8a1b2965ab9037985",
+          "source": {
+            "kind": "xdelta",
+            "input": "COMI.LA1",
+            "path": "payload/PATCHES/patch.la1",
+            "sha256": "4c17a5620e02c9f51418af0c62b7b6e77651ef43f713ab3b1514bb56d061528f",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "COMI.LA2",
+          "operation": "modify",
+          "original_sha256": "3ee1ed35fefe472eb3a5ec35086650fcff96ee2752e1bc9d7831167c6c2413ac",
+          "installed_sha256": "831483afda75ff2f41240e03569babd724d797da07073ca924c9c5a7b7bee49e",
+          "source": {
+            "kind": "xdelta",
+            "input": "COMI.LA2",
+            "path": "payload/PATCHES/patch.la2",
+            "sha256": "c066027c798cd16a6a2136ef63e804448514dde4537605b9d6bc61bed024322b",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "RESOURCE/FONT0.NUT",
+          "operation": "modify",
+          "original_sha256": "22145873f8beae7bfaa0e13f88e25b7f480d5e367fdb7d9c3bb119a9ab1ecc03",
+          "installed_sha256": "e02675eaf9bf2ea99453be793c8a467b77fb6ac06a916bf09491bd9f3d65375e",
+          "source": {
+            "kind": "copy",
+            "path": "payload/RESOURCE/FONT0.NUT",
+            "sha256": "e02675eaf9bf2ea99453be793c8a467b77fb6ac06a916bf09491bd9f3d65375e"
+          }
+        },
+        {
+          "path": "RESOURCE/FONT1.NUT",
+          "operation": "modify",
+          "original_sha256": "fa5dce384012cf9e5b832f1312e28122df8b2265ed439db8d4117bd6133d017d",
+          "installed_sha256": "fe0e3fac0a282fb7c58e0e6d79d3506d5482ff2ae6be00b6f9841e27e92c6e78",
+          "source": {
+            "kind": "copy",
+            "path": "payload/RESOURCE/FONT1.NUT",
+            "sha256": "fe0e3fac0a282fb7c58e0e6d79d3506d5482ff2ae6be00b6f9841e27e92c6e78"
+          }
+        },
+        {
+          "path": "RESOURCE/FONT2.NUT",
+          "operation": "modify",
+          "original_sha256": "fa5dce384012cf9e5b832f1312e28122df8b2265ed439db8d4117bd6133d017d",
+          "installed_sha256": "fe0e3fac0a282fb7c58e0e6d79d3506d5482ff2ae6be00b6f9841e27e92c6e78",
+          "source": {
+            "kind": "copy",
+            "path": "payload/RESOURCE/FONT2.NUT",
+            "sha256": "fe0e3fac0a282fb7c58e0e6d79d3506d5482ff2ae6be00b6f9841e27e92c6e78"
+          }
+        },
+        {
+          "path": "RESOURCE/FONT3.NUT",
+          "operation": "modify",
+          "original_sha256": "c1a99f65c6a18faa5b5071505c0a0509e8f6552e7d8202e174605f3175beee53",
+          "installed_sha256": "0a7f1b86ec795fa166de9f9409f7a1aa1ae74c9738eaa38a9f478df531de3728",
+          "source": {
+            "kind": "copy",
+            "path": "payload/RESOURCE/FONT3.NUT",
+            "sha256": "0a7f1b86ec795fa166de9f9409f7a1aa1ae74c9738eaa38a9f478df531de3728"
+          }
+        },
+        {
+          "path": "RESOURCE/FONT4.NUT",
+          "operation": "modify",
+          "original_sha256": "dcb41776b61851ec84a39d54b810ff32b2b2cc128ee7ac602b657b0232e3b844",
+          "installed_sha256": "b26acc6fd411583dbaa1126371b1fa7be56a9ad722f14a5c6ed24a719c42c419",
+          "source": {
+            "kind": "copy",
+            "path": "payload/RESOURCE/FONT4.NUT",
+            "sha256": "b26acc6fd411583dbaa1126371b1fa7be56a9ad722f14a5c6ed24a719c42c419"
+          }
+        },
+        {
+          "path": "RESOURCE/LANGUAGE.TAB",
+          "operation": "modify",
+          "original_sha256": "9b64d17419b1509c07332d81edd0552d8db3d79d349e9285e9c702f32129f38c",
+          "installed_sha256": "e5066cb99a359f21a4c37e179182bdc095e95a108660175f530f1331852b10fa",
+          "source": {
+            "kind": "copy",
+            "path": "payload/RESOURCE/LANGUAGE.TAB",
+            "sha256": "e5066cb99a359f21a4c37e179182bdc095e95a108660175f530f1331852b10fa"
+          }
+        },
+        {
+          "path": "RESOURCE/OPENING.SAN",
+          "operation": "modify",
+          "original_sha256": "bff4ecbea93ba708d89aafbd1b64594c17b322a5942669598910bd4a05cc2152",
+          "installed_sha256": "3454c6660ce16e18693b29632bc751f4f4a97fde705416edf4af0d3535a54b3f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/RESOURCE/OPENING.SAN",
+            "sha256": "3454c6660ce16e18693b29632bc751f4f4a97fde705416edf4af0d3535a54b3f"
+          }
+        }
+      ]
+    },
+    "osx": {
+      "files": [
+        {
+          "path": "COMI.LA0",
+          "operation": "modify",
+          "original_sha256": "22cf910b853db0615b6e86b4fb320144bd807c99b5e93619bfaefa8a9d06d3b9",
+          "installed_sha256": "bd7e91d27774a1e7c73a92afae1810f387cdb58474076dcc170b91e9bc1d684d",
+          "source": {
+            "kind": "xdelta",
+            "input": "COMI.LA0",
+            "path": "payload/PATCHES/patch.la0",
+            "sha256": "caceae15bb4e8ae57b9d7ad10770778196a6757ffacacc6821c450bfc7a876fd",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "COMI.LA1",
+          "operation": "modify",
+          "original_sha256": "fd71129d567c788555fdd55b870f52eb609582f12520b4474e7fb7c3827ca9e1",
+          "installed_sha256": "826521858a49058259c61a2da5e0d4fb859f4c11ccd0fab8a1b2965ab9037985",
+          "source": {
+            "kind": "xdelta",
+            "input": "COMI.LA1",
+            "path": "payload/PATCHES/patch.la1",
+            "sha256": "4c17a5620e02c9f51418af0c62b7b6e77651ef43f713ab3b1514bb56d061528f",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "COMI.LA2",
+          "operation": "modify",
+          "original_sha256": "3ee1ed35fefe472eb3a5ec35086650fcff96ee2752e1bc9d7831167c6c2413ac",
+          "installed_sha256": "831483afda75ff2f41240e03569babd724d797da07073ca924c9c5a7b7bee49e",
+          "source": {
+            "kind": "xdelta",
+            "input": "COMI.LA2",
+            "path": "payload/PATCHES/patch.la2",
+            "sha256": "c066027c798cd16a6a2136ef63e804448514dde4537605b9d6bc61bed024322b",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "RESOURCE/FONT0.NUT",
+          "operation": "modify",
+          "original_sha256": "22145873f8beae7bfaa0e13f88e25b7f480d5e367fdb7d9c3bb119a9ab1ecc03",
+          "installed_sha256": "e02675eaf9bf2ea99453be793c8a467b77fb6ac06a916bf09491bd9f3d65375e",
+          "source": {
+            "kind": "copy",
+            "path": "payload/RESOURCE/FONT0.NUT",
+            "sha256": "e02675eaf9bf2ea99453be793c8a467b77fb6ac06a916bf09491bd9f3d65375e"
+          }
+        },
+        {
+          "path": "RESOURCE/FONT1.NUT",
+          "operation": "modify",
+          "original_sha256": "fa5dce384012cf9e5b832f1312e28122df8b2265ed439db8d4117bd6133d017d",
+          "installed_sha256": "fe0e3fac0a282fb7c58e0e6d79d3506d5482ff2ae6be00b6f9841e27e92c6e78",
+          "source": {
+            "kind": "copy",
+            "path": "payload/RESOURCE/FONT1.NUT",
+            "sha256": "fe0e3fac0a282fb7c58e0e6d79d3506d5482ff2ae6be00b6f9841e27e92c6e78"
+          }
+        },
+        {
+          "path": "RESOURCE/FONT2.NUT",
+          "operation": "modify",
+          "original_sha256": "fa5dce384012cf9e5b832f1312e28122df8b2265ed439db8d4117bd6133d017d",
+          "installed_sha256": "fe0e3fac0a282fb7c58e0e6d79d3506d5482ff2ae6be00b6f9841e27e92c6e78",
+          "source": {
+            "kind": "copy",
+            "path": "payload/RESOURCE/FONT2.NUT",
+            "sha256": "fe0e3fac0a282fb7c58e0e6d79d3506d5482ff2ae6be00b6f9841e27e92c6e78"
+          }
+        },
+        {
+          "path": "RESOURCE/FONT3.NUT",
+          "operation": "modify",
+          "original_sha256": "c1a99f65c6a18faa5b5071505c0a0509e8f6552e7d8202e174605f3175beee53",
+          "installed_sha256": "0a7f1b86ec795fa166de9f9409f7a1aa1ae74c9738eaa38a9f478df531de3728",
+          "source": {
+            "kind": "copy",
+            "path": "payload/RESOURCE/FONT3.NUT",
+            "sha256": "0a7f1b86ec795fa166de9f9409f7a1aa1ae74c9738eaa38a9f478df531de3728"
+          }
+        },
+        {
+          "path": "RESOURCE/FONT4.NUT",
+          "operation": "modify",
+          "original_sha256": "dcb41776b61851ec84a39d54b810ff32b2b2cc128ee7ac602b657b0232e3b844",
+          "installed_sha256": "b26acc6fd411583dbaa1126371b1fa7be56a9ad722f14a5c6ed24a719c42c419",
+          "source": {
+            "kind": "copy",
+            "path": "payload/RESOURCE/FONT4.NUT",
+            "sha256": "b26acc6fd411583dbaa1126371b1fa7be56a9ad722f14a5c6ed24a719c42c419"
+          }
+        },
+        {
+          "path": "RESOURCE/LANGUAGE.TAB",
+          "operation": "modify",
+          "original_sha256": "9b64d17419b1509c07332d81edd0552d8db3d79d349e9285e9c702f32129f38c",
+          "installed_sha256": "e5066cb99a359f21a4c37e179182bdc095e95a108660175f530f1331852b10fa",
+          "source": {
+            "kind": "copy",
+            "path": "payload/RESOURCE/LANGUAGE.TAB",
+            "sha256": "e5066cb99a359f21a4c37e179182bdc095e95a108660175f530f1331852b10fa"
+          }
+        },
+        {
+          "path": "RESOURCE/OPENING.SAN",
+          "operation": "modify",
+          "original_sha256": "bff4ecbea93ba708d89aafbd1b64594c17b322a5942669598910bd4a05cc2152",
+          "installed_sha256": "3454c6660ce16e18693b29632bc751f4f4a97fde705416edf4af0d3535a54b3f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/RESOURCE/OPENING.SAN",
+            "sha256": "3454c6660ce16e18693b29632bc751f4f4a97fde705416edf4af0d3535a54b3f"
+          }
+        }
+      ]
+    }
+  }
+}

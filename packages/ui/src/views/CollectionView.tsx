@@ -44,6 +44,11 @@ function readHomeView(): HomeView {
   }
 }
 
+export function matchingRecentGames(recent: GameSummary[], matches: GameSummary[]) {
+  const ids = new Set(matches.map((game) => game.id));
+  return recent.filter((game) => ids.has(game.id));
+}
+
 export function CollectionView({
   collection,
   navigationResetKey,
@@ -101,6 +106,8 @@ export function CollectionView({
     }
   }
 
+  const visibleRecent =
+    showCategories && recentGames.length ? matchingRecentGames(recentGames, matches) : [];
   const categories = showCategories ? orderedCategories(matches) : [];
   const studios = new Map<string, { studio: Studio; games: GameSummary[] }>();
   if (showStudios) {
@@ -317,10 +324,10 @@ export function CollectionView({
           </output>
           {showCategories || showStudios || showYears ? (
             <div className="kt-category-rows" key={navigationResetKey}>
-              {showCategories && recentGames.length > 0 && (
+              {visibleRecent.length > 0 && (
                 <CategoryRow
                   title={t("Recently Played")}
-                  games={recentGames}
+                  games={visibleRecent}
                   onOpen={onOpen}
                   {...categorySortProps("recently-played")}
                 />

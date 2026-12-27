@@ -7,6 +7,7 @@ mod date_time;
 mod db;
 mod models;
 mod services;
+mod comi_installer;
 
 pub struct StartupFailure(&'static str);
 
@@ -97,6 +98,7 @@ pub fn run() {
             // Game commands
             commands::game_commands::get_all_games,
             commands::game_commands::refresh_game,
+            comi_installer::comi_remaster,
             commands::game_commands::open_game_folder,
             commands::game_commands::scan_games,
             commands::game_commands::scan_installed_games,
