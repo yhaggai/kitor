@@ -1,0 +1,4 @@
+[[IgnoredVulns]]
+id = "GHSA-rr9w-vmjp-9cg9"
+effectiveUntil = 2027-02-01
+reason = "Owlboy builds PNG font atlases and flags without ImageMath integer division or modulo. Pillow 13.0.0 is the latest release. Remove this exception when a fix ships."
