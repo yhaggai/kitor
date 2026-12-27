@@ -1,4 +1,12 @@
 {
+  "curse-of-monkey-island": {
+    "description": "טבעת אירוסים מקוללת הופכת את אילנה לפסל זהב. כפיסדבק יוצא למסע בין איים כדי להסיר את הקללה, ובדרך מתמודד עם פיראטים בקרבות עלבונות מחורזים. המשחק כולל גם גרסת HD מרהיבה שיצרה קהילת המעריצים.",
+    "descriptionEn": "A cursed engagement ring turns Elaine into a gold statue. Guybrush sets sail to break the curse, trading rhyming insults with pirates along the way. The game also includes a stunning HD edition created by the fan community.",
+    "metadataSource": "patches-metadata/006_the_curse_of_monkey_island.json",
+    "originalReleaseDate": "1997-11-11",
+    "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/784897705447661/",
+    "communityTranslation": true
+  },
   "little-misfortune": {
     "description": "הרפתקה סיפורית מאת Killmonday Games. ילדה בת שמונה בשם מיספורצ׳ן יוצאת ליער בחברת מר קול בחיפוש אחר אושר נצחי לאמה. הבחירות שלה משפיעות על הסיפור.",
     "metadataSource": "patches-metadata/180_little_misfortune.json",
