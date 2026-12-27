@@ -10252,7 +10252,70 @@
           }
         }
       }
+    },
+    {
+      "game_id": "firewatch",
+      "title": "Firewatch",
+      "title_he": "פיירווטש",
+      "covers": {
+        "en": {
+          "width": 600,
+          "height": 900,
+          "sha256": "7a70a09eccdfeea5add72632091a27bf41d99e4f3612516c4bd4aff50336f4f4",
+          "bytes": 48548,
+          "object_key": "covers/firewatch/en/7a70a09eccdf.webp",
+          "file": "covers/firewatch/en/7a70a09eccdf.webp",
+          "original_url": "https://assets.kitor.click/covers/firewatch/en/7a70a09eccdf.webp",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/firewatch/en/7a70a09eccdf.webp",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/firewatch/en/7a70a09eccdf.webp",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/firewatch/en/7a70a09eccdf.webp"
+          },
+          "source": {
+            "source_page": "https://store.steampowered.com/app/383870/Firewatch/",
+            "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/383870/library_600x900_2x.jpg",
+            "retrieved": "2026-12-27"
+          }
+        },
+        "he": {
+          "width": 600,
+          "height": 900,
+          "sha256": "bce0872885b10d985384c2f15e5bde87e1e2b4dc2fac5418881b47749816615f",
+          "bytes": 42994,
+          "object_key": "covers/firewatch/he/bce0872885b1.webp",
+          "file": "covers/firewatch/he/bce0872885b1.webp",
+          "original_url": "https://assets.kitor.click/covers/firewatch/he/bce0872885b1.webp",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/firewatch/he/bce0872885b1.webp",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/firewatch/he/bce0872885b1.webp",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/firewatch/he/bce0872885b1.webp"
+          },
+          "source": {
+            "game_id": "firewatch",
+            "edition": "Steam 383870",
+            "retrieved": "2026-12-27",
+            "source_page": "https://store.steampowered.com/app/383870/Firewatch/",
+            "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/383870/library_600x900_2x.jpg",
+            "reference": "https://assets.kitor.click/banners/firewatch/he/f4fada6fbab4.png",
+            "hebrew": "פַיְירְווֹטְשׁ",
+            "method": "OpenAI imagegen, unofficial localized adaptation",
+            "prompt": "Edit source image 1, the Firewatch portrait Steam capsule, keeping exactly its 2:3 portrait aspect ratio, flat golden sky, lookout silhouette on the left, tiny tower and wire on right, mountains, birds, sun, forest, colors, framing and everything below the title unchanged. Replace ONLY the burgundy English FIREWATCH title and shield with the supplied Hebrew shield logo from image 2, in dark burgundy at the same centered position in upper quarter and same width as original. Match the exact lettering of reference 2, one word פַיְירְווֹטְשׁ including both yods and both vavs and all points. No other text. Flat full bleed game box cover, no mockup or frame.",
+            "en": {
+              "url": "https://assets.kitor.click/covers/firewatch/en/7a70a09eccdf.webp",
+              "width": 600,
+              "height": 900,
+              "sha256": "7a70a09eccdfeea5add72632091a27bf41d99e4f3612516c4bd4aff50336f4f4"
+            },
+            "he": {
+              "url": "https://assets.kitor.click/covers/firewatch/he/bce0872885b1.webp",
+              "width": 600,
+              "height": 900,
+              "sha256": "bce0872885b10d985384c2f15e5bde87e1e2b4dc2fac5418881b47749816615f"
+            }
+          }
+        }
+      }
     }
   ],
-  "updated_on": "2026-12-23"
+  "updated_on": "2026-12-27"
 }

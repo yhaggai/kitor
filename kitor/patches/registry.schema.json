@@ -171,6 +171,10 @@
                     "type": "string",
                     "format": "uri"
                   },
+                  "logoHe": {
+                    "type": "string",
+                    "format": "uri"
+                  },
                   "controlsRight": {
                     "type": "boolean"
                   },

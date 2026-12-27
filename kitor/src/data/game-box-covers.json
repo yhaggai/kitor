@@ -1,4 +1,14 @@
 {
+  "firewatch": {
+    "en": {
+      "src": "https://assets.kitor.click/covers/firewatch/en/7a70a09eccdf.webp",
+      "title": "Firewatch"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/covers/firewatch/he/bce0872885b1.webp",
+      "title": "פיירווטש"
+    }
+  },
   "a-short-hike": {
     "en": {
       "src": "https://assets.kitor.click/covers/a-short-hike/en/4abeb79ea9d1.jpg"
@@ -225,7 +235,7 @@
   },
   "drifter": {
     "en": {
-      "src": "/cover-drifter.jpg"
+      "src": "https://assets.kitor.click/covers/drifter/en/d8935a578e25.jpg"
     },
     "he": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/drifter/he/3fe049fcedf2.png"
@@ -308,7 +318,7 @@
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/sq6/en/c3a436d54e83.jpg"
     },
     "he": {
-      "src": "/cover-sq6-he.jpg",
+      "src": "https://assets.kitor.click/covers/sq6/he/d7240a82a54a.jpg",
       "fallbackSrc": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/sq6/en/c3a436d54e83.jpg"
     }
   },
@@ -396,8 +406,8 @@
     }
   },
   "open-roads": {
-    "en": { "src": "/covers/open-roads/en.webp" },
-    "he": { "src": "/covers/open-roads/he.webp" }
+    "en": { "src": "https://assets.kitor.click/covers/open-roads/en/fe558f655080.webp" },
+    "he": { "src": "https://assets.kitor.click/covers/open-roads/he/9155a2b5c350.webp" }
   },
   "the-first-tree": {
     "en": {

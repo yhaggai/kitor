@@ -1,5 +1,58 @@
 [
   {
+    "app_id": 383870,
+    "depot_id": 383872,
+    "title": "Firewatch",
+    "importer": "layout",
+    "cache_key": "383870-383872-6083053279432066345",
+    "games": [
+      {
+        "id": "firewatch",
+        "title": "Firewatch",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Firewatch.app/Contents/Info.plist",
+      "Firewatch.app/Contents/MacOS/Firewatch",
+      "Firewatch.app/Contents/Resources/Data/resources.assets",
+      "Firewatch.app/Contents/Resources/Data/sharedassets1.assets",
+      "Firewatch.app/Contents/Resources/Data/sharedassets2.assets",
+      "Firewatch.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+      "Firewatch.app/Contents/Resources/Data/globalgamemanagers"
+    ],
+    "executable_paths": ["Firewatch.app/Contents/MacOS/Firewatch"],
+    "copy_depot": true
+  },
+  {
+    "app_id": 383870,
+    "depot_id": 383871,
+    "title": "Firewatch",
+    "importer": "layout",
+    "cache_key": "383870-383871-4327494393378246115",
+    "games": [
+      {
+        "id": "firewatch",
+        "title": "Firewatch",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Firewatch.exe",
+      "UnityPlayer.dll",
+      "Firewatch_Data/globalgamemanagers",
+      "Firewatch_Data/resources.assets",
+      "Firewatch_Data/sharedassets1.assets",
+      "Firewatch_Data/sharedassets2.assets",
+      "Firewatch_Data/Managed/Assembly-CSharp.dll"
+    ],
+    "executable_paths": ["Firewatch.exe"],
+    "copy_depot": true,
+    "platform": "windows"
+  },
+  {
     "app_id": 7210,
     "depot_id": 7213,
     "platform": "desktop",

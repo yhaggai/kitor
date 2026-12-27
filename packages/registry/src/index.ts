@@ -50,6 +50,7 @@ export const GameId = {
   TheLongestJourney: "tlj",
   Toonstruck: "toonstruck",
   TorinsPassage: "torin",
+  Firewatch: "firewatch",
   Truberbrook: "truberbrook",
   CurseOfMonkeyIsland: "curse-of-monkey-island",
   Unavowed: "unavowed",
