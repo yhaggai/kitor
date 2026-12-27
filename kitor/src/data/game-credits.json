@@ -1,44 +1,47 @@
 {
   "studios": {
     "wadjet-eye": {
-      "name": "Wadjet Eye Games"
+      "name": "Wadjet Eye Games",
+      "logo": "https://assets.kitor.click/studio-logos/wadjet-eye/07772b91bd4b.png",
+      "logoSource": "https://wadjeteyegames.com/wp-content/themes/wadjet/images/logo.png"
     },
     "joshua-nuernberger": {
       "name": "Joshua Nuernberger"
     },
     "astronauts": {
       "name": "The Astronauts",
-      "logo": "astronauts.png",
-      "logoSource": "https://www.theastronauts.com/"
+      "logo": "https://assets.kitor.click/studio-logos/astronauts/b47c5f553edc.png",
+      "logoSource": "https://www.theastronauts.com/",
+      "logoTone": "paper",
+      "emblem": true
     },
     "big-finish": {
       "name": "Big Finish Games",
-      "logo": "big-finish.png",
+      "logo": "https://assets.kitor.click/studio-logos/big-finish/9db48ff19f02.png",
       "logoSource": "https://bigfinishgames.com/"
     },
     "burst": {
-      "name": "Burst Studios",
-      "logo": "burst.png",
-      "logoSource": "https://gamesdb.launchbox-app.com/games/images/1217-toonstruck"
+      "name": "Burst Studios"
     },
     "clifftop": {
       "name": "Clifftop Games",
-      "logo": "clifftop.png",
+      "logo": "https://assets.kitor.click/studio-logos/clifftop/15d548ace9d7.png",
       "logoSource": "https://www.clifftopgames.com/"
     },
     "coktel": {
       "name": "Coktel Vision",
-      "logo": "coktel.png",
-      "logoSource": "https://fr.wikipedia.org/wiki/Fichier:Coktel_Vision.svg"
+      "logo": "https://assets.kitor.click/studio-logos/coktel/e2b92f4b95bb.png",
+      "logoSource": "https://fr.wikipedia.org/wiki/Fichier:Coktel_Vision.svg",
+      "logoTone": "light"
     },
     "crossbridge": {
       "name": "Crossbridge Game Studios",
-      "logo": "crossbridge.png",
+      "logo": "https://assets.kitor.click/studio-logos/crossbridge/dbd1b0d9595c.png",
       "logoSource": "https://www.crossbridge.games/"
     },
     "d-pad": {
       "name": "D-Pad Studio",
-      "logo": "d-pad.png",
+      "logo": "https://assets.kitor.click/studio-logos/d-pad/d3704e0a8abd.png",
       "logoSource": "https://www.dpadstudio.com/"
     },
     "dave-lloyd": {
@@ -46,56 +49,63 @@
     },
     "dontnod": {
       "name": "Dontnod Entertainment",
-      "logo": "dontnod.png",
-      "logoSource": "https://commons.wikimedia.org/wiki/File:DontnodEntertainmentLogo.png"
+      "logo": "https://assets.kitor.click/studio-logos/dontnod/020c05fae332.png",
+      "logoSource": "https://commons.wikimedia.org/wiki/File:DontnodEntertainmentLogo.png",
+      "logoTone": "paper"
     },
     "dynamix": {
       "name": "Dynamix",
-      "logo": "dynamix.jpg",
-      "logoSource": "https://www.sierragamers.com/sierra-logos/"
+      "logo": "https://assets.kitor.click/studio-logos/dynamix/bfbed58db5c7.jpg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/en/4/4b/Dynamix-logo.jpg",
+      "logoTone": "screen"
     },
     "funcom": {
       "name": "Funcom",
-      "logo": "funcom.png",
-      "logoSource": "https://www.funcom.com/about-us/"
+      "logo": "https://assets.kitor.click/studio-logos/funcom/e867ec0dcd2c.svg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/en/5/52/Funcom_logo_2017.svg",
+      "logoTone": "light"
     },
     "galactic-cafe": {
-      "name": "Galactic Cafe",
-      "logo": "galactic-cafe.jpg",
-      "logoSource": "https://developer.valvesoftware.com/wiki/Category:Galactic_Cafe_games"
+      "name": "Galactic Cafe"
     },
     "humongous": {
       "name": "Humongous Entertainment",
       "logoSource": "https://commons.wikimedia.org/wiki/File:Humongous_Entertainment_logo.svg",
-      "logo": "humongous.svg"
+      "logo": "https://assets.kitor.click/studio-logos/humongous/e21135ca2921.svg"
     },
     "lucasarts": {
       "name": "LucasArts",
-      "logoSource": "https://commons.wikimedia.org/wiki/File:Lucas_arts_wordmark.jpg",
-      "logo": "lucasarts.jpg"
+      "logoSource": "https://upload.wikimedia.org/wikipedia/en/c/ce/Lucasarts_logo.svg",
+      "logo": "https://assets.kitor.click/studio-logos/lucasarts/c0cfca0eab79.svg",
+      "logoTone": "light"
     },
     "mografi": {
-      "name": "Mografi"
+      "name": "Mografi",
+      "logo": "https://assets.kitor.click/studio-logos/mografi/146306d3b8bb.webp",
+      "logoSource": "https://www.jennyleclue.com/"
     },
     "powerhoof": {
       "name": "Powerhoof",
       "logoSource": "https://www.powerhoof.com/press/",
-      "logo": "powerhoof.png"
+      "logo": "https://assets.kitor.click/studio-logos/powerhoof/8147de7ca0c9.png",
+      "logoTone": "light"
     },
     "revolution": {
       "name": "Revolution Software",
-      "logo": "revolution.png",
+      "logo": "https://assets.kitor.click/studio-logos/revolution/cad27b6c63af.png",
       "logoSource": "https://revolution.co.uk/press-kit/"
     },
     "sierra": {
       "name": "Sierra On-Line",
-      "logoSource": "https://www.sierragamers.com/sierra-logos/",
-      "logo": "sierra.jpg"
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sierra_former_logo.svg",
+      "logo": "https://assets.kitor.click/studio-logos/sierra/ac76d7831e21.svg",
+      "logoTone": "light"
     },
     "skygoblin": {
       "name": "SkyGoblin",
-      "logo": "skygoblin.png",
-      "logoSource": "https://skygoblin.com/"
+      "logo": "https://assets.kitor.click/studio-logos/skygoblin/a53907eb88be.png",
+      "logoSource": "https://skygoblin.com/",
+      "logoTone": "paper"
     },
     "tobyfox": {
       "name": "tobyfox"
@@ -103,421 +113,430 @@
     "valve": {
       "name": "Valve",
       "logoSource": "https://commons.wikimedia.org/wiki/File:Valve_logo.svg",
-      "logo": "valve.svg"
+      "logo": "https://assets.kitor.click/studio-logos/valve/3b641f941e85.svg"
     },
     "westwood": {
       "name": "Westwood Studios",
       "logoSource": "https://commons.wikimedia.org/wiki/File:Westwood_Studios_1994.svg",
-      "logo": "westwood.svg"
+      "logo": "https://assets.kitor.click/studio-logos/westwood/4b53f97b6638.svg",
+      "logoTone": "paper"
     },
     "wych-elm": {
       "name": "Wych Elm",
-      "logo": "wych-elm.png",
-      "logoSource": "https://www.silverpinesgame.com/",
-      "logoOnDark": true
+      "logo": "https://assets.kitor.click/studio-logos/wych-elm/69ffad05278f.png",
+      "logoSource": "https://www.silverpinesgame.com/"
     },
     "za-um": {
       "name": "ZA/UM",
-      "logo": "za-um.svg",
-      "logoSource": "https://zaumstudio.com/",
-      "logoOnDark": true
+      "logo": "https://assets.kitor.click/studio-logos/za-um/66325e1537da.svg",
+      "logoSource": "https://zaumstudio.com/"
     },
     "night-school": {
-      "name": "Night School Studio"
+      "name": "Night School Studio",
+      "logo": "https://assets.kitor.click/studio-logos/night-school/be7587ae3066.svg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Night_School_Studio.svg",
+      "logoTone": "light"
     },
     "david-wehle": {
       "name": "David Wehle"
+    },
+    "lucasfilm": {
+      "name": "Lucasfilm Games",
+      "logo": "https://assets.kitor.click/studio-logos/lucasfilm/d304a680c52e.svg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Lucasfilm_Games_logo.svg",
+      "logoTone": "light"
+    },
+    "klei": {
+      "name": "Klei Publishing",
+      "logo": "https://assets.kitor.click/studio-logos/klei/2b6397ea96fd.svg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Klei_Entertainment.svg",
+      "emblem": true
+    },
+    "square-enix": {
+      "name": "Square Enix",
+      "logo": "https://assets.kitor.click/studio-logos/square-enix/1d20200135eb.svg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/a/af/Square_Enix_logo.svg",
+      "logoTone": "light"
+    },
+    "raw-fury": {
+      "name": "Raw Fury",
+      "logo": "https://assets.kitor.click/studio-logos/raw-fury/e65fedbabeb6.svg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/68/Raw_Fury.svg"
+    },
+    "double-fine": {
+      "name": "Double Fine Productions",
+      "logo": "https://assets.kitor.click/studio-logos/double-fine/17f7b67c29d7.svg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/en/a/a0/Double_Fine_Logo.svg"
+    },
+    "team17": {
+      "name": "Team17",
+      "logo": "https://assets.kitor.click/studio-logos/team17/c5da23a27a13.svg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/en/6/6a/Team17_logo_%282018%29.svg"
+    },
+    "shochiku": {
+      "name": "Shochiku",
+      "logo": "https://assets.kitor.click/studio-logos/shochiku/69409b4e01a1.svg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/0/03/Shochiku_logo_%28text%29.svg",
+      "logoTone": "light",
+      "emblem": true
+    },
+    "virgin-games": {
+      "name": "Virgin Games"
+    },
+    "virgin-interactive": {
+      "name": "Virgin Interactive Entertainment"
+    },
+    "adamgryu": {
+      "name": "adamgryu"
+    },
+    "killmonday": {
+      "name": "Killmonday Games AB",
+      "logo": "https://assets.kitor.click/studio-logos/killmonday/fa11f5b59b5d.webp",
+      "logoSource": "https://killmondaygames.com/wp-content/uploads/yootheme/cache/1f/mobil-logo-1f550b54.webp",
+      "logoTone": "screen",
+      "emblem": true
+    },
+    "campo": {
+      "name": "Campo Santo",
+      "logo": "https://assets.kitor.click/studio-logos/campo/0ccc57640b18.png",
+      "logoSource": "https://www.firewatchgame.com/images/logo_camposanto_transparent.png",
+      "logoTone": "cutout"
+    },
+    "btf": {
+      "name": "btf",
+      "logo": "https://assets.kitor.click/studio-logos/btf/45743e423697.svg",
+      "logoSource": "https://btf.de/wp-content/themes/btf/favicon.svg",
+      "logoTone": "light",
+      "emblem": true
+    },
+    "alasdair": {
+      "name": "Alasdair Beckett-King"
+    },
+    "ash": {
+      "name": "Application Systems Heidelberg",
+      "logo": "https://assets.kitor.click/studio-logos/ash/4061a1914836.png",
+      "logoSource": "https://www.application-systems.de/rw/index_files/nav-bar-pro-logo-131-6FB.png",
+      "logoTone": "screen",
+      "emblem": true
+    },
+    "gute": {
+      "name": "Die Gute Fabrik",
+      "logo": "https://assets.kitor.click/studio-logos/gute/7c2c4900b069.png",
+      "logoSource": "https://gutefabrik.com/content/images/2021/03/Gute_Fabrik_LOGO_c_01_black-redBadge.png",
+      "logoTone": "paper"
+    },
+    "open-roads-team": {
+      "name": "Open Roads Team"
+    },
+    "pendulo": {
+      "name": "Pendulo Studios",
+      "logo": "https://assets.kitor.click/studio-logos/pendulo/a4badcf783d6.png",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Pendulo_Studios_Logo_2019.png",
+      "logoTone": "screen"
+    },
+    "panic": {
+      "name": "Panic",
+      "logo": "https://assets.kitor.click/studio-logos/panic/469b555904aa.svg",
+      "logoSource": "https://panic.com/panic-pin-icon.svg",
+      "logoTone": "light",
+      "emblem": true
+    },
+    "headup": {
+      "name": "Headup",
+      "logo": "https://assets.kitor.click/studio-logos/headup/935d5b490167.png",
+      "logoSource": "https://www.headupgames.com/src/img/Headup-Logo-Big.png",
+      "logoTone": "paper"
+    },
+    "akupara": {
+      "name": "Akupara Games",
+      "logo": "https://assets.kitor.click/studio-logos/akupara/f246b8b0ab88.png",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/en/8/84/Akupara_Games_Company_Logo%2C_Vertical%2C_2021.png",
+      "logoTone": "light"
+    },
+    "annapurna": {
+      "name": "Annapurna Interactive",
+      "logo": "https://assets.kitor.click/studio-logos/annapurna/c1533816c23e.png",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Annapurna_Interactive_Logo.png",
+      "logoTone": "light"
+    },
+    "focus": {
+      "name": "Focus Entertainment",
+      "logo": "https://assets.kitor.click/studio-logos/focus/eaceddc5173e.svg",
+      "logoSource": "https://cdn.focus-home.com/fhi-fastforward-admin/focus-horizontal.svg"
+    },
+    "lucasfilm-ltd": {
+      "name": "Lucasfilm",
+      "logo": "https://assets.kitor.click/studio-logos/lucasfilm-ltd/50131138645d.svg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/8/88/Lucasfilm_2015.svg",
+      "logoTone": "light"
+    },
+    "disney": {
+      "name": "Disney",
+      "logo": "https://assets.kitor.click/studio-logos/disney/ad80c8d2d2a0.svg",
+      "logoSource": "https://upload.wikimedia.org/wikipedia/commons/6/69/The_Walt_Disney_company_logo.svg",
+      "logoTone": "light"
     }
   },
   "games": {
     "unavowed": {
-      "originalDevelopers": [
-        "wadjet-eye"
-      ],
-      "publishers": [
-        "Wadjet Eye Games"
-      ],
+      "originalDevelopers": ["wadjet-eye"],
+      "publishers": ["Wadjet Eye Games"],
       "source": "https://store.steampowered.com/app/336140/"
     },
     "shivah": {
-      "originalDevelopers": [
-        "wadjet-eye"
-      ],
-      "publishers": [
-        "Wadjet Eye Games"
-      ],
+      "originalDevelopers": ["wadjet-eye"],
+      "publishers": ["Wadjet Eye Games"],
       "source": "https://store.steampowered.com/app/252370/"
     },
     "gemini-rue": {
-      "originalDevelopers": [
-        "joshua-nuernberger"
-      ],
-      "publishers": [
-        "Wadjet Eye Games"
-      ],
+      "originalDevelopers": ["joshua-nuernberger"],
+      "publishers": ["Wadjet Eye Games"],
       "source": "https://store.steampowered.com/app/80310/"
     },
     "monkey-se": {
-      "originalDevelopers": [
-        "lucasarts"
-      ],
-      "publishers": [
-        "Lucasfilm Games"
-      ],
+      "originalDevelopers": ["lucasarts"],
+      "publishers": ["Lucasfilm Games"],
       "source": "https://www.mocagh.org/lucasfilm/mi12wl-manual.pdf"
     },
     "monkey2-se": {
-      "originalDevelopers": [
-        "lucasarts"
-      ],
-      "publishers": [
-        "LucasArts"
-      ],
+      "originalDevelopers": ["lucasarts"],
+      "publishers": ["LucasArts"],
       "source": "https://www.mocagh.org/lucasfilm/mi12wl-manual.pdf"
     },
     "sq1sci": {
-      "originalDevelopers": [
-        "sierra"
-      ],
-      "publishers": [
-        "Sierra On-Line"
-      ],
+      "originalDevelopers": ["sierra"],
+      "publishers": ["Sierra On-Line"],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "pq1": {
-      "originalDevelopers": [
-        "sierra"
-      ],
-      "publishers": [
-        "Sierra On-Line"
-      ],
+      "originalDevelopers": ["sierra"],
+      "publishers": ["Sierra On-Line"],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "sq1": {
-      "originalDevelopers": [
-        "sierra"
-      ],
-      "publishers": [
-        "Sierra On-Line"
-      ],
+      "originalDevelopers": ["sierra"],
+      "publishers": ["Sierra On-Line"],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "sq2": {
-      "originalDevelopers": [
-        "sierra"
-      ],
-      "publishers": [
-        "Sierra On-Line"
-      ],
+      "originalDevelopers": ["sierra"],
+      "publishers": ["Sierra On-Line"],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "sq3": {
-      "originalDevelopers": [
-        "sierra"
-      ],
-      "publishers": [
-        "Sierra On-Line"
-      ],
+      "originalDevelopers": ["sierra"],
+      "publishers": ["Sierra On-Line"],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "sq4": {
-      "originalDevelopers": [
-        "sierra"
-      ],
-      "publishers": [
-        "Sierra On-Line"
-      ],
+      "originalDevelopers": ["sierra"],
+      "publishers": ["Sierra On-Line"],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "sq6": {
-      "originalDevelopers": [
-        "sierra"
-      ],
-      "publishers": [
-        "Sierra On-Line"
-      ],
+      "originalDevelopers": ["sierra"],
+      "publishers": ["Sierra On-Line"],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "torin": {
-      "originalDevelopers": [
-        "sierra"
-      ],
-      "publishers": [
-        "Sierra On-Line"
-      ],
+      "originalDevelopers": ["sierra"],
+      "publishers": ["Sierra On-Line"],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "sq5": {
-      "originalDevelopers": [
-        "dynamix"
-      ],
-      "publishers": [
-        "Sierra On-Line"
-      ],
+      "originalDevelopers": ["dynamix"],
+      "publishers": ["Sierra On-Line"],
       "source": "https://en.wikipedia.org/wiki/Space_Quest_V"
     },
     "kyra1-cd": {
-      "originalDevelopers": [
-        "westwood"
-      ],
-      "publishers": [
-        "Virgin Games"
-      ],
+      "originalDevelopers": ["westwood"],
+      "publishers": ["Virgin Games"],
       "source": "https://en.wikipedia.org/wiki/The_Legend_of_Kyrandia"
     },
     "spyfox": {
-      "originalDevelopers": [
-        "humongous"
-      ],
-      "publishers": [
-        "Humongous Entertainment"
-      ],
+      "originalDevelopers": ["humongous"],
+      "publishers": ["Humongous Entertainment"],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "pajama": {
-      "originalDevelopers": [
-        "humongous"
-      ],
-      "publishers": [
-        "Humongous Entertainment"
-      ],
+      "originalDevelopers": ["humongous"],
+      "publishers": ["Humongous Entertainment"],
       "source": "https://www.pcgamingwiki.com/wiki/Engine:ScummVM"
     },
     "toonstruck": {
-      "originalDevelopers": [
-        "burst"
-      ],
-      "publishers": [
-        "Virgin Interactive Entertainment"
-      ],
+      "originalDevelopers": ["burst"],
+      "publishers": ["Virgin Interactive Entertainment"],
       "source": "https://cdn.akamai.steamstatic.com/steam/apps/369830/manuals/Toonstruck_-_Manual.pdf"
     },
     "gob2": {
-      "originalDevelopers": [
-        "coktel"
-      ],
-      "publishers": [
-        "Sierra On-Line"
-      ],
+      "originalDevelopers": ["coktel"],
+      "publishers": ["Sierra On-Line"],
       "source": "https://www.sierragamers.com/wp-content/uploads/2019/12/Goblins_2_Multimedia_Manual.pdf"
     },
     "tlj": {
-      "originalDevelopers": [
-        "funcom"
-      ],
-      "publishers": [
-        "Funcom"
-      ],
+      "originalDevelopers": ["funcom"],
+      "publishers": ["Funcom"],
       "source": "https://www.funcom.com/about-us/"
     },
     "sky": {
-      "originalDevelopers": [
-        "revolution"
-      ],
-      "publishers": [
-        "Virgin Interactive Entertainment"
-      ],
+      "originalDevelopers": ["revolution"],
+      "publishers": ["Virgin Interactive Entertainment"],
       "source": "https://en.wikipedia.org/wiki/Beneath_a_Steel_Sky"
     },
     "undertale": {
-      "originalDevelopers": [
-        "tobyfox"
-      ],
-      "publishers": [
-        "tobyfox"
-      ],
+      "originalDevelopers": ["tobyfox"],
+      "publishers": ["tobyfox"],
       "source": "https://store.steampowered.com/app/391540/"
     },
     "stanley-parable": {
-      "originalDevelopers": [
-        "galactic-cafe"
-      ],
-      "publishers": [
-        "Galactic Cafe",
-        "Klei Publishing"
-      ],
+      "originalDevelopers": ["galactic-cafe"],
+      "publishers": ["Galactic Cafe", "Klei Publishing"],
       "source": "https://store.steampowered.com/app/221910/"
     },
     "tesla-effect": {
-      "originalDevelopers": [
-        "big-finish"
-      ],
-      "publishers": [
-        "Big Finish Games"
-      ],
+      "originalDevelopers": ["big-finish"],
+      "publishers": ["Big Finish Games"],
       "source": "https://store.steampowered.com/app/261510/"
     },
     "ethan-carter": {
-      "originalDevelopers": [
-        "astronauts"
-      ],
-      "publishers": [
-        "The Astronauts"
-      ],
+      "originalDevelopers": ["astronauts"],
+      "publishers": ["The Astronauts"],
       "source": "https://store.steampowered.com/app/258520/"
     },
     "life-is-strange": {
-      "originalDevelopers": [
-        "dontnod"
-      ],
-      "publishers": [
-        "Square Enix"
-      ],
+      "originalDevelopers": ["dontnod"],
+      "publishers": ["Square Enix"],
       "source": "https://store.steampowered.com/app/319630/"
     },
     "portal2": {
-      "originalDevelopers": [
-        "valve"
-      ],
-      "publishers": [
-        "Valve"
-      ],
+      "originalDevelopers": ["valve"],
+      "publishers": ["Valve"],
       "source": "https://store.steampowered.com/app/620/"
     },
     "journey-down1": {
-      "originalDevelopers": [
-        "skygoblin"
-      ],
-      "publishers": [
-        "SkyGoblin"
-      ],
+      "originalDevelopers": ["skygoblin"],
+      "publishers": ["SkyGoblin"],
       "source": "https://store.steampowered.com/app/220090/"
     },
     "kathy-rain-dc": {
-      "originalDevelopers": [
-        "clifftop"
-      ],
-      "publishers": [
-        "Raw Fury"
-      ],
+      "originalDevelopers": ["clifftop"],
+      "publishers": ["Raw Fury"],
       "source": "https://store.steampowered.com/app/1395030/"
     },
     "drifter": {
-      "originalDevelopers": [
-        "powerhoof",
-        "dave-lloyd"
-      ],
-      "publishers": [
-        "Powerhoof"
-      ],
+      "originalDevelopers": ["powerhoof", "dave-lloyd"],
+      "publishers": ["Powerhoof"],
       "source": "https://store.steampowered.com/app/1170570/"
     },
     "owlboy": {
-      "originalDevelopers": [
-        "d-pad"
-      ],
-      "publishers": [
-        "D-Pad Studio"
-      ],
+      "originalDevelopers": ["d-pad"],
+      "publishers": ["D-Pad Studio"],
       "source": "https://store.steampowered.com/app/115800/"
     },
     "tentacle": {
-      "originalDevelopers": [
-        "lucasarts"
-      ],
-      "publishers": [
-        "LucasArts"
-      ],
+      "originalDevelopers": ["lucasarts"],
+      "publishers": ["LucasArts"],
       "source": "https://www.doublefine.com/games/day-of-the-tentacle-remastered"
     },
     "day-of-the-tentacle-remastered": {
-      "originalDevelopers": [
-        "lucasarts"
-      ],
-      "publishers": [
-        "Double Fine Productions"
-      ],
+      "originalDevelopers": ["lucasarts"],
+      "publishers": ["Double Fine Productions"],
       "source": "https://www.doublefine.com/games/day-of-the-tentacle-remastered"
     },
     "grim-fandango-remastered": {
-      "originalDevelopers": [
-        "lucasarts"
-      ],
-      "publishers": [
-        "Double Fine Productions"
-      ],
+      "originalDevelopers": ["lucasarts"],
+      "publishers": ["Double Fine Productions"],
       "source": "https://www.doublefine.com/about"
     },
     "monkey-se-native": {
-      "originalDevelopers": [
-        "lucasarts"
-      ],
-      "publishers": [
-        "LucasArts"
-      ],
+      "originalDevelopers": ["lucasarts"],
+      "publishers": ["LucasArts"],
       "source": "https://store.steampowered.com/app/32360/"
     },
     "monkey2-se-native": {
-      "originalDevelopers": [
-        "lucasarts"
-      ],
-      "publishers": [
-        "LucasArts"
-      ],
+      "originalDevelopers": ["lucasarts"],
+      "publishers": ["LucasArts"],
       "source": "https://store.steampowered.com/app/32460/"
     },
     "silver-pines": {
-      "originalDevelopers": [
-        "wych-elm"
-      ],
-      "publishers": [
-        "Team17"
-      ],
+      "originalDevelopers": ["wych-elm"],
+      "publishers": ["Team17"],
       "source": "https://store.steampowered.com/app/2333000/"
     },
     "jenny-leclue": {
-      "originalDevelopers": [
-        "mografi"
-      ],
-      "publishers": [
-        "Mografi"
-      ],
+      "originalDevelopers": ["mografi"],
+      "publishers": ["Mografi"],
       "source": "https://store.steampowered.com/app/319870/"
     },
     "disco-elysium": {
-      "originalDevelopers": [
-        "za-um"
-      ],
-      "publishers": [
-        "ZA/UM"
-      ],
+      "originalDevelopers": ["za-um"],
+      "publishers": ["ZA/UM"],
       "source": "https://store.steampowered.com/app/632470/"
     },
     "moomin-midsummer-madness": {
-      "originalDevelopers": [
-        "crossbridge"
-      ],
-      "publishers": [
-        "Shochiku"
-      ],
+      "originalDevelopers": ["crossbridge"],
+      "publishers": ["Shochiku"],
       "source": "https://store.steampowered.com/app/4463520/"
     },
     "broken-sword-reforged": {
-      "originalDevelopers": [
-        "revolution"
-      ],
-      "publishers": [
-        "Revolution Software Ltd"
-      ],
+      "originalDevelopers": ["revolution"],
+      "publishers": ["Revolution Software Ltd"],
       "source": "https://store.steampowered.com/app/2544110/"
     },
     "oxenfree": {
-      "originalDevelopers": [
-        "night-school"
-      ],
-      "publishers": [
-        "Night School Studio"
-      ],
+      "originalDevelopers": ["night-school"],
+      "publishers": ["Night School Studio"],
       "source": "https://store.steampowered.com/app/388880/"
     },
     "the-first-tree": {
-      "originalDevelopers": [
-        "david-wehle"
-      ],
-      "publishers": [
-        "David Wehle"
-      ],
+      "originalDevelopers": ["david-wehle"],
+      "publishers": ["David Wehle"],
       "source": "https://store.steampowered.com/app/555150/"
+    },
+    "a-short-hike": {
+      "originalDevelopers": ["adamgryu"],
+      "publishers": ["adamgryu"],
+      "source": "https://store.steampowered.com/app/1055540/"
+    },
+    "little-misfortune": {
+      "originalDevelopers": ["killmonday"],
+      "publishers": ["Killmonday Games AB"],
+      "source": "https://store.steampowered.com/app/714120/"
+    },
+    "firewatch": {
+      "originalDevelopers": ["campo"],
+      "publishers": ["Panic", "Campo Santo"],
+      "source": "https://store.steampowered.com/app/383870/"
+    },
+    "truberbrook": {
+      "originalDevelopers": ["btf"],
+      "publishers": ["Headup"],
+      "source": "https://store.steampowered.com/app/757300/"
+    },
+    "nelly-cootalot": {
+      "originalDevelopers": ["alasdair", "ash"],
+      "publishers": ["Application Systems Heidelberg"],
+      "source": "https://store.steampowered.com/app/317320/"
+    },
+    "mutazione": {
+      "originalDevelopers": ["gute"],
+      "publishers": ["Akupara Games"],
+      "source": "https://store.steampowered.com/app/1080750/"
+    },
+    "open-roads": {
+      "originalDevelopers": ["open-roads-team"],
+      "publishers": ["Annapurna Interactive"],
+      "source": "https://store.steampowered.com/app/1497360/"
+    },
+    "runaway": {
+      "originalDevelopers": ["pendulo"],
+      "publishers": ["Focus Entertainment"],
+      "source": "https://store.steampowered.com/app/7210/"
+    },
+    "curse-of-monkey-island": {
+      "originalDevelopers": ["lucasarts"],
+      "publishers": ["LucasArts", "Lucasfilm", "Disney"],
+      "source": "https://store.steampowered.com/app/730820/"
     }
   }
 }
