@@ -4,7 +4,7 @@ using System.IO;
 using UnityEngine;
 
 namespace FirewatchHebrew {
-    public sealed class Artwork : MonoBehaviour {
+    public sealed partial class Artwork : MonoBehaviour {
         static Artwork instance;
         readonly Dictionary<Material, Texture> originals = new Dictionary<Material, Texture>();
         readonly Dictionary<Texture, Texture2D> localized = new Dictionary<Texture, Texture2D>();
@@ -16,6 +16,9 @@ namespace FirewatchHebrew {
                 if (language == 4 && !instance) {
                     instance = new GameObject("Firewatch Hebrew artwork").AddComponent<Artwork>();
                     DontDestroyOnLoad(instance.gameObject);
+#if FIREWATCH_CAPTION_TEST
+                    instance.gameObject.AddComponent<SubtitleTests>();
+#endif
 #if FIREWATCH_ART_TEST
                     instance.gameObject.AddComponent<ArtworkTests>();
 #endif
@@ -30,6 +33,7 @@ namespace FirewatchHebrew {
         }
 
         void Restore() {
+            RestoreSprites();
             foreach (var pair in originals) {
                 Texture2D replacement;
                 if (pair.Key && localized.TryGetValue(pair.Value, out replacement) &&
@@ -44,16 +48,12 @@ namespace FirewatchHebrew {
             if (Time.realtimeSinceStartup < nextScan) return;
             nextScan = Time.realtimeSinceStartup + 2;
             try {
+                UpdateSprites();
                 foreach (var material in Resources.FindObjectsOfTypeAll<Material>()) {
                     if (!material || !material.HasProperty("_MainTex")) continue;
                     var source = material.mainTexture as Texture2D;
                     if (!source || !names.Contains(source.name)) continue;
-                    Texture2D result;
-                    if (!localized.TryGetValue(source, out result)) {
-                        result = Paint(source);
-                        localized.Add(source, result);
-                        Debug.Log("Firewatch Hebrew painted " + source.name);
-                    }
+                    var result = Localize(source);
                     originals[material] = source;
                     material.mainTexture = result;
                 }
@@ -78,7 +78,10 @@ namespace FirewatchHebrew {
                         throw new IOException(original.name);
                 }
                 GL.sRGBWrite = QualitySettings.activeColorSpace == ColorSpace.Linear;
-                Graphics.Blit(original, surface);
+                if (original.name.StartsWith("doc_delilahdrawing_", StringComparison.OrdinalIgnoreCase)) {
+                    RenderTexture.active = surface;
+                    GL.Clear(true, true, Color.clear);
+                } else Graphics.Blit(original, surface);
                 RenderTexture.active = surface;
                 var rect = new Rect(0, 0, original.width, original.height);
                 GL.PushMatrix();

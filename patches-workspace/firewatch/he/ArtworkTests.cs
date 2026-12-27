@@ -13,9 +13,14 @@ namespace FirewatchHebrew {
                     if (!texture.LoadImage(File.ReadAllBytes(Path.Combine(dir,name+".png")),true)) throw new IOException(name);
                     texture.name = name;
                     material.mainTexture = texture;
+                    var testObject = new GameObject("Sprite test");
+                    var renderer = testObject.AddComponent<SpriteRenderer>();
+                    var sprite = Sprite.Create(texture,new Rect(0,0,texture.width,texture.height),new Vector2(.5f,.5f));
+                    sprite.name = name; renderer.sprite = sprite;
                     Artwork.SetLanguage(4);
                     artwork.SendMessage("Update");
                     var painted = material.mainTexture;
+                    if (renderer.sprite.texture != painted || renderer.sprite == sprite) throw new Exception("sprite "+name);
                     if (painted == texture || painted.name != name+".he") throw new Exception("missing "+name);
                     var target = RenderTexture.GetTemporary(440,440,0,RenderTextureFormat.ARGB32,RenderTextureReadWrite.sRGB);
                     var previous = RenderTexture.active;
@@ -31,6 +36,8 @@ namespace FirewatchHebrew {
                     RenderTexture.ReleaseTemporary(target);
                     Artwork.SetLanguage(0);
                     if (material.mainTexture != texture) throw new Exception("restore "+name);
+                    if (renderer.sprite != sprite) throw new Exception("restore sprite "+name);
+                    Destroy(testObject); Destroy(sprite);
                     Debug.Log("PASS restored "+name);
                     Destroy(material);
                     Destroy(texture);

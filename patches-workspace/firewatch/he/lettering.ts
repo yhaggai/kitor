@@ -285,3 +285,221 @@ for (const [name, id, size, style] of [
   console.log(name, font, lines.length);
   save();
 }
+
+// The upright atlas rotates the trailhead header 90 degrees clockwise.
+// Leave the original pictograms, phone numbers and board hardware in place.
+for (const name of ["signtrailhead", "signtrailheadAudioTour"]) {
+  const { ctx: c, save } = surface(name, 2048, 2048);
+  function block(
+    x: number,
+    y: number,
+    w: number,
+    h: number,
+    paper: string,
+    ink: string,
+    font: number,
+    ...lines: string[]
+  ) {
+    c.fillStyle = paper;
+    c.fillRect(x, y, w, h);
+    c.textAlign = "center";
+    c.textBaseline = "middle";
+    c.fillStyle = ink;
+    c.font = "bold " + font + "px FirewatchHebrew";
+    for (const [i, line] of lines.entries()) {
+      const t = withoutNiqqud(line).replaceAll("תורופר", "תּוֹרוֹפֵר");
+      c.fillText(t, x + w / 2, y + ((i + 0.5) * h) / lines.length - font * 0.06, w - 6);
+    }
+  }
+  if (name === "signtrailhead") {
+    c.save();
+    c.translate(925, 0);
+    block(95, 257, 193, 157, "#ecd0a6", "#995b2c", 40, "אַל תִּשְׁכְּחוּ", "לְהֵירָשֵׁם", "בַּכְּנִיסָה");
+    block(413, 329, 179, 45, "#b9180b", "#fff8ed", 23, "אָסוּר לְהַפְעִיל זִיקוּקִים");
+    block(91, 510, 209, 95, "#e6c982", "#994929", 30, "אַתֶּם בַּשֶּׁטַח", "שֶׁלָּהֶם");
+    block(87, 793, 226, 64, "#84271a", "#ebd486", 28, "לִמְדוּ לִחְיוֹת", "לְצַד דּוּבִּים");
+    c.translate(366, 485);
+    c.rotate(-0.125);
+    block(7, 1, 295, 52, "#141311", "#efeae0", 39, "אַזְהָרָה");
+    block(
+      17,
+      62,
+      269,
+      130,
+      "#e6e0d5",
+      "#1e1d1a",
+      22,
+      "שְׁבִיל תּוֹרוֹפֵר",
+      "אֵינוֹ מוּמְלָץ לִמְטַיְּלִים",
+      "חַסְרֵי נִסָּיוֹן"
+    );
+    block(
+      42,
+      204,
+      221,
+      129,
+      "#e6e0d5",
+      "#292724",
+      12,
+      "שְׁבִיל תּוֹרוֹפֵר עוֹבֵר בְּאֵזוֹר פְּרָאִי.",
+      "לְיַד נְחָלִים הַשְּׁבִיל עָלוּל לְהִטַּשְׁטֵשׁ",
+      "וְלִפְעָמִים לְהֵעָלֵם כָּלִיל.",
+      "שְׁבִילִים צְדָדִיִּים עֲלוּלִים לְבַלְבֵּל.",
+      "מְצִיאַת הַדֶּרֶךְ קָשָׁה מֵהַצָּפוּי.",
+      "מְטַיְּלִים לְלֹא נִסָּיוֹן עֲלוּלִים לְהִתָּקַע",
+      "בַּלַּיְלָה בְּלִי מַיִם.",
+      "תַּכְנְנוּ מֵרֹאשׁ וְהַגִּיעוּ מוּכָנִים."
+    );
+    block(71, 392, 174, 18, "#ece7dc", "#302e29", 11, "יְחִידַת הַחִלּוּץ שֶׁל מְחוֹז פָּארְק");
+    c.restore();
+    c.translate(2048, 0);
+    c.rotate(Math.PI / 2);
+    block(88, 52, 1345, 127, "#ce8a1a", "#1e1205", 105, "תְּחִלַּת שְׁבִיל תּוֹרוֹפֵר");
+  } else {
+    block(87, 372, 1516, 211, "#215c9e", "#fafafa", 188, "פַיְירְווֹטְשׁ");
+    block(327, 663, 1007, 94, "#f9f8ed", "#245c90", 74, "סִיּוּר קוֹלִי");
+    c.translate(2048, 0);
+    c.rotate(Math.PI / 2);
+    block(178, 54, 1150, 128, "#e1d8cf", "#225a98", 81, "בְּרוּכִים הַבָּאִים לְ־");
+  }
+  save();
+}
+
+// Coordinates in the 1024-unit map proof. Keep cache dots and arrows exposed.
+for (const [name, size] of [
+  ["TrailheadMap", 2048],
+  ["map_overview", 4096],
+] as const) {
+  const { ctx: c, save } = surface(name, size, 1024);
+  function label(
+    x: number,
+    y: number,
+    w: number,
+    h: number,
+    text: string,
+    size: number,
+    color = "#853716",
+    paper = "#eed7a6"
+  ) {
+    const fade = Math.min(5, h / 5);
+    c.fillStyle = paper;
+    for (let i = 0; i < 8; i++) {
+      const d = (fade * i) / 8;
+      c.globalAlpha = i === 0 ? 1 : 0.22;
+      c.beginPath();
+      c.roundRect(x - d, y - d, w + 2 * d, h + 2 * d, Math.min(6, h / 4) + d);
+      c.fill();
+    }
+    c.globalAlpha = 1;
+    c.fillStyle = color;
+    c.textAlign = "center";
+    c.textBaseline = "middle";
+    c.font = "bold " + size + "px FirewatchHebrew";
+    c.fillText(text, x + w / 2, y + h / 2 - size * 0.07, w - 3);
+  }
+  const green = "#45562b",
+    dark = "#372d1d",
+    paper = "#ead4af";
+  label(407, 14, 210, 53, entry("353:252"), 21, dark, paper);
+  label(32, 28, 124, 34, withoutNiqqud("הַסֶּקֶר הַגֵּאוֹלוֹגִי שֶׁל אַרְה״ב"), 8, undefined, paper);
+  label(864, 27, 133, 35, withoutNiqqud("הַיַּעַר הַלְּאֻמִּי שׁוֹשׁוֹנִי"), 9, undefined, paper);
+  for (const [id, x, y, w, h] of [
+    ["353:681", 428, 115, 68, 26],
+    ["668:169", 285, 169, 89, 28],
+    ["353:374", 601, 168, 89, 30],
+    ["668:177", 231, 321, 79, 28],
+    ["668:184", 333, 418, 83, 16],
+    ["668:174", 358, 573, 119, 16],
+    ["353:356", 98, 622, 91, 17],
+    ["353:380", 591, 711, 85, 30],
+    ["353:371", 627, 854, 80, 16],
+    ["271:0", 451, 915, 105, 30],
+  ] as const)
+    label(x, y, w, h, entry(id), 12);
+  label(184, 895, 106, 16, "נַחַל פַיְב מַיְל".replace("נַחַל", "נחל"), 12);
+  label(596, 98, 73, 20, entry("668:175"), 8, green);
+  label(714, 764, 77, 21, entry("668:172"), 8, green);
+  label(588, 570, 36, 11, withoutNiqqud("מְעָרָה 452"), 7, dark);
+  for (const [id, x, y] of [
+    ["171", 476, 289],
+    ["180", 642, 247],
+    ["188", 173, 581],
+    ["183", 561, 581],
+    ["182", 512, 668],
+    ["186", 294, 874],
+    ["181", 458, 870],
+    ["189", 574, 863],
+  ] as const)
+    label(x - 21, y - 4, 42, 9, entry("668:" + id), 6.5, green, "#d9d49e");
+  for (const [x, y, w, t] of [
+    [873, 684, 55, "אָחוּ"],
+    [873, 696, 55, "יַעַר"],
+    [873, 710, 55, "מַצּוּק"],
+    [949, 684, 55, "אֲגַם אוֹ נָהָר"],
+    [949, 696, 55, "מַפָּלִים"],
+    [949, 710, 55, "בִּצָּה"],
+    [874, 730, 52, "שְׁבִיל"],
+    [874, 743, 52, "מִנְהָרָה אוֹ מְעָרָה"],
+    [949, 730, 55, "חֶנְיוֹן לַיְלָה"],
+    [949, 743, 55, "קַו טֵלֵפוֹן"],
+  ] as const)
+    label(x, y - 5, w, 10, withoutNiqqud(t), 6.5, dark, paper);
+  label(867, 950, 134, 37, withoutNiqqud("רְכוּשׁ שֵׁרוּת הַיְּעָרוֹת שֶׁל אַרְה״ב"), 7, undefined, paper);
+  label(869, 988, 142, 26, "נא להחזיר למגדל טו פוֹרְקְס", 8, dark, paper);
+  const notes = [
+    "הַסֶּקֶר הַגֵּאוֹלוֹגִי שֶׁל אַרְה״ב",
+    "בַּקָּרָה: USGS ו־NOS–NOAA",
+    "הַמַּפָּה הוּכְנָה מִתַּצְלוּמֵי אֲוִיר מִשְּׁנַת 1976",
+    "וְנִבְדְּקָה בַּשֶּׁטַח בְּאוֹתָהּ שָׁנָה. עֲרִיכָה: 1979.",
+    "הֶטֵּל מֶרְקָטוֹר רוֹחֵב אוּנִיבֶרְסָלִי",
+    "רֶשֶׁת קוֹאוֹרְדִּינָטוֹת בְּמִרְוָחִים שֶׁל 1,000 מֶטֶר",
+    "לְהַתְאָמָה לְדָאטוּם שֶׁל צְפוֹן אָמֶרִיקָה מִשְּׁנַת 1983",
+    "יֵשׁ לְהָזִיז אֶת קַוֵּי הַהֶטֵּל 7 מֶטְרִים צָפוֹנָה",
+    "וּ־32 מֶטְרִים מַעֲרָבָה לְפִי הַסִּימָנִים בַּפִּנּוֹת.",
+    "יִתָּכְנוּ שְׁטָחִים פְּרָטִיִּים בִּתְחוּם הַמַּפָּה.",
+    "דָּאטוּם גְּאוֹדֵטִי אֲנָכִי לְאֻמִּי מִשְּׁנַת 1929",
+    "גָּבְהֵי נְקֻדּוֹת הַבַּקָּרָה מְעֻגָּלִים לַעֲשִׂירִית הַמֶּטֶר.",
+    "שְׁאָר הַגְּבָהִים מְעֻגָּלִים לַמֶּטֶר הַקָּרוֹב.",
+    "הַמַּפָּה עוֹמֶדֶת בְּתִקְנֵי הַדִּיּוּק הַלְּאֻמִּיִּים.",
+  ];
+  for (const [i, t] of notes.entries())
+    label(857, 260 + i * 9.6, 146, 10, withoutNiqqud(t), 5.5, dark, paper);
+  for (const [i, t] of [
+    "תַּרְשִׁים הַנְּטִיָּה",
+    "צְפוֹן הָרֶשֶׁת וְהַצָּפוֹן הַמַּגְנֵטִי",
+    "בְּמֶרְכַּז הַמַּפָּה, 1979",
+    "תַּרְשִׁים מְשֹׁעָר",
+  ].entries())
+    label(861, 414 + i * 7.3, 85, 7.5, withoutNiqqud(t), 5.6, dark, paper);
+  for (const [i, t] of [
+    "אֲזוֹרִים סְמוּכִים",
+    "רֶד טוֹפְּס",
+    "מִגְדַּל תּוֹרוֹפֵר",
+    "מִגְדַּל סְפְּרוּס",
+    "הַר קְרֶסֶנְט",
+    "פִּסְגַּת מוֹס",
+    "פִּסְגַּת רַמְסְהוֹרְן",
+    "מִגְדַּל צִ׳ימְנִי רוֹק",
+    "אַיְרִישׁ רוֹק",
+  ].entries())
+    label(925, 470 + i * 8.7, 67, 9, (i ? i + ". " : "") + withoutNiqqud(t), 6.5, dark, paper);
+  label(871, 563, 119, 10, withoutNiqqud("לִמְכִירָה בַּסֶּקֶר הַגֵּאוֹלוֹגִי שֶׁל אַרְה״ב"), 6, dark, paper);
+  label(871, 573, 119, 9, "רֶסְטוֹן, וִירְגִ׳ינְיָה 22092", 6, dark, paper);
+  for (const [x, y, angle, w, t] of [
+    [633, 476, -0.58, 55, "שְׁבִיל תּוֹרוֹפֵר"],
+    [424, 705, -0.29, 37, "שְׁבִיל הָאֲגַם"],
+    [756, 725, -0.1, 56, "שְׁבִיל תּוֹרוֹפֵר"],
+    [794, 540, 0.45, 30, "טֵלֵפוֹן"],
+  ] as const) {
+    c.save();
+    c.translate(x, y);
+    c.rotate(angle);
+    label(-w / 2, -4, w, 8, withoutNiqqud(t), 6, green);
+    c.restore();
+  }
+  save();
+}
+
+import { printDocuments } from "./print-documents.ts";
+
+printDocuments(dir, entry);

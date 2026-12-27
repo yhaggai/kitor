@@ -18,7 +18,7 @@ for (const file of readdirSync(source)
     const height = data.readUInt32LE(offset + 4);
     const format = data.readUInt32LE(offset + 12);
     const candidate =
-      /doc_|note|letter|docum|paper|postcard|flyer|poster|sign|map|journal|intro|prologue|title|report|book|manual|checklist|form_|newspaper|clipboard|permit|brochure|logbook|memo|folder|drawing|file_|typewriter|transcript|advert|warning|notice|logo|envelope/i.test(
+      /doc_|note|letter|docum|paper|postcard|flyer|poster|sign|map|journal|intro|prologue|title|report|book|manual|checklist|form_|newspaper|clipboard|permit|brochure|logbook|memo|folder|drawing|file_|typewriter|transcript|advert|warning|notice|logo|envelope|index_|calendar|bulletinboard|cacheboxstencil|cardboardbox|commentaryboard|cassettes|teenshirt|sprucebcard|vistacard|food|beercan|fireextinguisher|toolbox|audiotourkioskcard|elevatorlightpanel|scoutfence|magazine|bottle|caseofbeer|walkietalkie|badge|cigarettebox|supplybox|brianfolder|keychain|switch|tome_|truckdashboard|binoculars/i.test(
         name
       );
     const entry = { file, id, name, width, height, format, candidate };

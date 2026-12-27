@@ -31,6 +31,10 @@ execFileSync(
       "System.Core",
       "UnityEngine",
       "UnityEngine.CoreModule",
+      "UnityEngine.UI",
+      "UnityEngine.UIModule",
+      "UnityEngine.TextRenderingModule",
+      "Assembly-CSharp",
       "UnityEngine.ImageConversionModule",
     ].map((s) => "-r:" + join(managed, s + ".dll")),
     ...readdirSync(stage)
@@ -38,6 +42,11 @@ execFileSync(
       .sort()
       .map((s) => "-resource:" + join(stage, s) + "," + s.slice(0, -4)),
     "Artwork.cs",
+    "SpriteArt.cs",
+    "Subtitles.cs",
+    ...(process.argv[4] === "--subtitle-test"
+      ? ["-define:FIREWATCH_CAPTION_TEST", "SubtitleTests.cs"]
+      : []),
     ...(process.argv[4] === "--test" ? ["-define:FIREWATCH_ART_TEST", "ArtworkTests.cs"] : []),
   ],
   opts

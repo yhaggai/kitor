@@ -6,7 +6,7 @@
     "node": ">=26.15.1"
   },
   "scripts": {
-    "typecheck": "tsc --strict --noEmit --module nodenext --allowImportingTsExtensions --types node extract.ts build.ts art-inventory.ts art-review.ts lettering.ts artwork.ts voices.ts package.ts"
+    "typecheck": "tsc --strict --noEmit --module nodenext --allowImportingTsExtensions --types node extract.ts build.ts art-inventory.ts art-review.ts lettering.ts artwork.ts subtitle-fixture.test.ts voices.ts package.ts"
   },
   "dependencies": {
     "@fontsource/gveret-levin": "6.0.0",

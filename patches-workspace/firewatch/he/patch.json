@@ -68,12 +68,12 @@
           "path": "Firewatch.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
           "operation": "modify",
           "original_sha256": "41b0cb6139bbeb923c98252ab4434bf863e53e9378f13cb69dbcaf4a2a03bc12",
-          "installed_sha256": "a34ec3e50c0ed407b91834701b0ee83a2f8ed3f5147c8b73c26240fb7861bad7",
+          "installed_sha256": "175ce4ac46dc688be27c3221f4793434c638000d8a987ceb9c1473a18ac606ff",
           "source": {
             "kind": "xdelta",
             "input": "Firewatch.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
             "path": "payload/osx-Managed-Assembly-CSharp.dll.xdelta",
-            "sha256": "9737cbf1b2b7405ca279b9b03adc16f5d1bb5030cc6ca094b22e241f3e221ee7",
+            "sha256": "3ba88037e0bd914fdd5c64a75a012620e204bb6b4d1a63d89881cc75e3525d10",
             "windows_tool": "payload/xdelta3.exe",
             "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
           }
@@ -91,11 +91,11 @@
         {
           "path": "Firewatch.app/Contents/Resources/Data/Managed/FirewatchHebrew.dll",
           "operation": "create",
-          "installed_sha256": "48f7f96e37f6eb6e38e101ecc569e6f3ed0c1e6f71d1944096c36a920960a337",
+          "installed_sha256": "5f4524150da5a2c67b41ad3fe0df96397e98d07524b0ff72e8a795a01e0f4708",
           "source": {
             "kind": "copy",
             "path": "payload/osx-FirewatchHebrew.dll",
-            "sha256": "48f7f96e37f6eb6e38e101ecc569e6f3ed0c1e6f71d1944096c36a920960a337"
+            "sha256": "5f4524150da5a2c67b41ad3fe0df96397e98d07524b0ff72e8a795a01e0f4708"
           }
         }
       ]
@@ -162,12 +162,12 @@
           "path": "Firewatch_Data/Managed/Assembly-CSharp.dll",
           "operation": "modify",
           "original_sha256": "145b56aebe921c0fdc660a4e64008272e09a283332146958ce2f356c7490522a",
-          "installed_sha256": "2368c239b7f51648e829c7567e8f9cbddb6cc47107d6b55214ebbc42adc7c249",
+          "installed_sha256": "ca9ac0bf2a5cc643e881693b7555e6f4624c0d37960045afd0ab55af04796686",
           "source": {
             "kind": "xdelta",
             "input": "Firewatch_Data/Managed/Assembly-CSharp.dll",
             "path": "payload/windows-Managed-Assembly-CSharp.dll.xdelta",
-            "sha256": "abf77296dbcb535417f907df391974515e7595c47c7a294ed56bd5608f3893a3",
+            "sha256": "a7d90e777e579d912acaff20392cba69ce939ca95a091be1041c8b9a65977fe0",
             "windows_tool": "payload/xdelta3.exe",
             "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
           }
@@ -185,11 +185,11 @@
         {
           "path": "Firewatch_Data/Managed/FirewatchHebrew.dll",
           "operation": "create",
-          "installed_sha256": "48f7f96e37f6eb6e38e101ecc569e6f3ed0c1e6f71d1944096c36a920960a337",
+          "installed_sha256": "5f4524150da5a2c67b41ad3fe0df96397e98d07524b0ff72e8a795a01e0f4708",
           "source": {
             "kind": "copy",
             "path": "payload/windows-FirewatchHebrew.dll",
-            "sha256": "48f7f96e37f6eb6e38e101ecc569e6f3ed0c1e6f71d1944096c36a920960a337"
+            "sha256": "5f4524150da5a2c67b41ad3fe0df96397e98d07524b0ff72e8a795a01e0f4708"
           }
         }
       ]
