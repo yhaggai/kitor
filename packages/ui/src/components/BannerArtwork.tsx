@@ -1,3 +1,4 @@
+/// <reference types="vite/client" />
 import { type CSSProperties, useState } from "react";
 import styles from "./GameBanner.module.css";
 
