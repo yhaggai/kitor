@@ -1,0 +1,23 @@
+{
+  "game_id": "firewatch",
+  "edition": "Steam 383870",
+  "retrieved": "2026-12-27",
+  "source_page": "https://store.steampowered.com/app/383870/Firewatch/",
+  "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/383870/library_600x900_2x.jpg",
+  "reference": "kitor/public/banners/firewatch/he.png",
+  "hebrew": "פַיְירְווֹטְשׁ",
+  "method": "OpenAI imagegen, unofficial localized adaptation",
+  "prompt": "Edit source image 1, the Firewatch portrait Steam capsule, keeping exactly its 2:3 portrait aspect ratio, flat golden sky, lookout silhouette on the left, tiny tower and wire on right, mountains, birds, sun, forest, colors, framing and everything below the title unchanged. Replace ONLY the burgundy English FIREWATCH title and shield with the supplied Hebrew shield logo from image 2, in dark burgundy at the same centered position in upper quarter and same width as original. Match the exact lettering of reference 2, one word פַיְירְווֹטְשׁ including both yods and both vavs and all points. No other text. Flat full bleed game box cover, no mockup or frame.",
+  "en": {
+    "file": "kitor/public/covers/firewatch/en.webp",
+    "width": 600,
+    "height": 900,
+    "sha256": "7a70a09eccdfeea5add72632091a27bf41d99e4f3612516c4bd4aff50336f4f4"
+  },
+  "he": {
+    "file": "kitor/public/covers/firewatch/he.webp",
+    "width": 600,
+    "height": 900,
+    "sha256": "bce0872885b10d985384c2f15e5bde87e1e2b4dc2fac5418881b47749816615f"
+  }
+}

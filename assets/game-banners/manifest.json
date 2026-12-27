@@ -1029,7 +1029,58 @@
       ],
       "method": "OpenAI imagegen",
       "prompt": "Ultrawide 3.1:1, retain the Steam waterfront at dusk. Center the logo in the middle 40%. Two lines, \"Runaway\" in silver lettering with pink glow and \"הרפתקה בדרכים\" in white Hebrew with dark outline. No printed dash or extra text."
+    },
+    {
+      "game_id": "firewatch",
+      "title": "Firewatch",
+      "canonical_artwork_id": "firewatch",
+      "hebrew_title": "פַיְירְווֹטְשׁ",
+      "english": {
+        "width": 1920,
+        "height": 620,
+        "sha256": "1973e2b2a732f7c00a9884a864d11421913d40c48b4ed1301d88f84f247ea66b",
+        "bytes": 120398,
+        "object_key": "banners/firewatch/en/1973e2b2a732.jpg",
+        "local_file": "kitor/public/banners/firewatch/landscape.jpg",
+        "url": "https://assets.kitor.click/banners/firewatch/en/1973e2b2a732.jpg"
+      },
+      "width": 1920,
+      "height": 620,
+      "sha256": "1973e2b2a732f7c00a9884a864d11421913d40c48b4ed1301d88f84f247ea66b",
+      "bytes": 120398,
+      "object_key": "banners/firewatch/he/1973e2b2a732.jpg",
+      "local_file": "kitor/public/banners/firewatch/landscape.jpg",
+      "url": "https://assets.kitor.click/banners/firewatch/he/1973e2b2a732.jpg",
+      "logo": {
+        "width": 640,
+        "height": 360,
+        "sha256": "d8665886e6db88dd0970756aa5d0c73107d7a5af90f17e84bb71aad7c5b54b64",
+        "bytes": 55937,
+        "object_key": "banners/firewatch/en/d8665886e6db.png",
+        "local_file": "kitor/public/banners/firewatch/en.png",
+        "url": "https://assets.kitor.click/banners/firewatch/en/d8665886e6db.png"
+      },
+      "logoHe": {
+        "width": 1672,
+        "height": 941,
+        "sha256": "f4fada6fbab4180f09e0043d7991dc1ba8631dbc4cf86d1244ba6dcec7a7eb1b",
+        "bytes": 385461,
+        "object_key": "banners/firewatch/he/f4fada6fbab4.png",
+        "local_file": "kitor/public/banners/firewatch/he.png",
+        "url": "https://assets.kitor.click/banners/firewatch/he/f4fada6fbab4.png"
+      },
+      "source": {
+        "edition": "Firewatch Steam 383870",
+        "retrieved": "2026-12-27",
+        "sourceUrl": "https://store.steampowered.com/app/383870/Firewatch/",
+        "landscape": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/383870/library_hero.jpg",
+        "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/383870/logo.png",
+        "method": "OpenAI imagegen, unofficial Hebrew adaptation of the Steam logo",
+        "prompt": "Localize this transparent Firewatch title logo into Hebrew for a game library. Preserve the dark burgundy geometric shield top and bottom, bold angular heavy condensed lettering and transparent background. Replace only the English lettering with this exact single Hebrew word right to left: פַיְירְווֹטְשׁ . Keep both yods and both vavs. No other words, no punctuation, no Latin text. Keep a clear gap between the shield and the vowel points. Clean crisp vector-like silhouette, wide horizontal composition.",
+        "title": "פַיְירְווֹטְשׁ",
+        "review": "Hebrew lettering inspected at full resolution. Background and logos remain separate."
+      }
     }
   ],
-  "updated_on": "2026-12-23"
+  "updated_on": "2026-12-27"
 }

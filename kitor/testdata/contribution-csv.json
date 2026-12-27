@@ -167,5 +167,16 @@
     "rejected": {
       "3:level0/1618": "גִּרְסָה"
     }
+  },
+  {
+    "catalog": "firewatch",
+    "source": "ids,scene,english,hebrew\n249:0 354:0,Opening,Hello,שָׁלוֹם\n",
+    "expected": "ids,scene,english,hebrew\n249:0 354:0,Opening,Hello,הֵיי\n",
+    "edits": {
+      "3:249:0 354:0": "הֵיי"
+    },
+    "rejected": {
+      "3:249:0 354:0": "היי"
+    }
   }
 ]

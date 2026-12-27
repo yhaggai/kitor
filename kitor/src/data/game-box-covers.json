@@ -1,4 +1,14 @@
 {
+  "firewatch": {
+    "en": {
+      "src": "https://assets.kitor.click/covers/firewatch/en/7a70a09eccdf.webp",
+      "title": "Firewatch"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/covers/firewatch/he/bce0872885b1.webp",
+      "title": "פיירווטש"
+    }
+  },
   "a-short-hike": {
     "en": {
       "src": "https://assets.kitor.click/covers/a-short-hike/en/4abeb79ea9d1.jpg"

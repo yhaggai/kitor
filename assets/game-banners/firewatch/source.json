@@ -1,0 +1,11 @@
+{
+  "edition": "Firewatch Steam 383870",
+  "retrieved": "2026-12-27",
+  "sourceUrl": "https://store.steampowered.com/app/383870/Firewatch/",
+  "landscape": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/383870/library_hero.jpg",
+  "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/383870/logo.png",
+  "method": "OpenAI imagegen, unofficial Hebrew adaptation of the Steam logo",
+  "prompt": "Localize this transparent Firewatch title logo into Hebrew for a game library. Preserve the dark burgundy geometric shield top and bottom, bold angular heavy condensed lettering and transparent background. Replace only the English lettering with this exact single Hebrew word right to left: פַיְירְווֹטְשׁ . Keep both yods and both vavs. No other words, no punctuation, no Latin text. Keep a clear gap between the shield and the vowel points. Clean crisp vector-like silhouette, wide horizontal composition.",
+  "title": "פַיְירְווֹטְשׁ",
+  "review": "Hebrew lettering inspected at full resolution. Background and logos remain separate."
+}

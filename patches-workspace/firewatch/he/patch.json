@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "release_revision": 1,
+  "scummvm_id": "firewatch",
+  "language": "he",
+  "version": "0.1.0-beta.1",
+  "filename": "firewatch-he-0.1.0-beta.1.zip",
+  "platforms": {
+    "osx": {
+      "files": [
+        {
+          "path": "Firewatch.app/Contents/Resources/Data/globalgamemanagers",
+          "operation": "modify",
+          "original_sha256": "96092f9fa454366f5e920503f80904f0e76d16359f03a8f01a11ec348ab7b016",
+          "installed_sha256": "0f970c6ceb9a13f5d8d7e29b5f48976e694c4af86baeeaba42ed1ab1b627aa52",
+          "source": {
+            "kind": "xdelta",
+            "input": "Firewatch.app/Contents/Resources/Data/globalgamemanagers",
+            "path": "payload/osx-globalgamemanagers.xdelta",
+            "sha256": "412aa5c9e3b2efb8730d356a9e40c3dded0a6a6def7d1b07fd26b5385d604494",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "Firewatch.app/Contents/Resources/Data/resources.assets",
+          "operation": "modify",
+          "original_sha256": "76e103eb01afba4f378c8ce6a659d131b0ef0bbea53ef9343af7795461baa844",
+          "installed_sha256": "e827f6382fbdbafba6bcdc581cb8004168ae5653a25205739b6853853bcdfdc5",
+          "source": {
+            "kind": "xdelta",
+            "input": "Firewatch.app/Contents/Resources/Data/resources.assets",
+            "path": "payload/osx-resources.assets.xdelta",
+            "sha256": "89c7c61a366464e29af00efd94c792788a95564071195246627a07ed691e00c9",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "Firewatch.app/Contents/Resources/Data/sharedassets1.assets",
+          "operation": "modify",
+          "original_sha256": "447cc6f569e399444a79fc14505f31087d43d0cc1888d57a883fd307c7bc15b0",
+          "installed_sha256": "0abf47fcb6e430d9fe5ece15796ff98fb628e413a4f16abe329100d43b4497cf",
+          "source": {
+            "kind": "xdelta",
+            "input": "Firewatch.app/Contents/Resources/Data/sharedassets1.assets",
+            "path": "payload/osx-sharedassets1.assets.xdelta",
+            "sha256": "bac51cfde0996297ceba744918311e256d0f838e5761c15d0f511ec25144eb97",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "Firewatch.app/Contents/Resources/Data/sharedassets2.assets",
+          "operation": "modify",
+          "original_sha256": "2b732c4855d8c982aaf2269abc3f013b17999a9b86b3fff377e3e1fa2daf83c6",
+          "installed_sha256": "0ffade25043d33df7fa327819199346ab629f7bed782babdd0c036a6849c478a",
+          "source": {
+            "kind": "xdelta",
+            "input": "Firewatch.app/Contents/Resources/Data/sharedassets2.assets",
+            "path": "payload/osx-sharedassets2.assets.xdelta",
+            "sha256": "9b920379d060e5d4c83abb9d80bf8071ab8ec848bc443d96cecdeee08f16c248",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "Firewatch.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+          "operation": "modify",
+          "original_sha256": "41b0cb6139bbeb923c98252ab4434bf863e53e9378f13cb69dbcaf4a2a03bc12",
+          "installed_sha256": "d102af9765b40ff4877ae74a40550fd6e97a205ada046930ee36e8fc48733592",
+          "source": {
+            "kind": "xdelta",
+            "input": "Firewatch.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+            "path": "payload/osx-Managed-Assembly-CSharp.dll.xdelta",
+            "sha256": "daa5a913598072c2c94f8c955cd6bf76b48e55bb56a7cd47407da489b5d526d9",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "Firewatch.app/Contents/Resources/Data/FirewatchHE-OFL.txt",
+          "operation": "create",
+          "installed_sha256": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47",
+          "source": {
+            "kind": "copy",
+            "path": "payload/OFL.txt",
+            "sha256": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47"
+          }
+        }
+      ]
+    },
+    "windows": {
+      "files": [
+        {
+          "path": "Firewatch_Data/globalgamemanagers",
+          "operation": "modify",
+          "original_sha256": "089754842ba082af00ca9a2c893b37bb44c2a1aa81653d9231e9d5f88f1a98ee",
+          "installed_sha256": "0c15ff54233391cb9608d60a968ebcef01c392113db3683bc2fec5189f38f6a4",
+          "source": {
+            "kind": "xdelta",
+            "input": "Firewatch_Data/globalgamemanagers",
+            "path": "payload/windows-globalgamemanagers.xdelta",
+            "sha256": "ea909d398cfc61e536619c9b3c181d2b0bdf56ad3aac81201bb2b5ab6130772e",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "Firewatch_Data/resources.assets",
+          "operation": "modify",
+          "original_sha256": "27b60647510829878ee0433ae895edd5c44e9a8d5ba5a3c3acf365161d93aae7",
+          "installed_sha256": "60796a6395b97a45cc68575de9d2b2e08aa0298637a6ef6b67501a444ba37323",
+          "source": {
+            "kind": "xdelta",
+            "input": "Firewatch_Data/resources.assets",
+            "path": "payload/windows-resources.assets.xdelta",
+            "sha256": "d402e9a19c8620ce8f36feb52be036600245a03c784dfa72d247c07cb4940260",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "Firewatch_Data/sharedassets1.assets",
+          "operation": "modify",
+          "original_sha256": "c58cc88f4d2780566f2b5119f9d8edfb4bf0d817894c994e34cdff7ba8133b77",
+          "installed_sha256": "9ee11fd9dee86aa39971ca82f82bd936b77d161d63aa9cbe4d5c398fac396506",
+          "source": {
+            "kind": "xdelta",
+            "input": "Firewatch_Data/sharedassets1.assets",
+            "path": "payload/windows-sharedassets1.assets.xdelta",
+            "sha256": "af8ddee828c5b7c9b0197ffdcd7b314cf4c794f0a2072893378ebdc60b37aa02",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "Firewatch_Data/sharedassets2.assets",
+          "operation": "modify",
+          "original_sha256": "19f958451796eafe9a0d52a928f01ea695d787697d643b4e6e3117d8845bd9ec",
+          "installed_sha256": "d75e19c786e37196fd6c25f73321061260fa32fcbb6503a81d6b737267228717",
+          "source": {
+            "kind": "xdelta",
+            "input": "Firewatch_Data/sharedassets2.assets",
+            "path": "payload/windows-sharedassets2.assets.xdelta",
+            "sha256": "410039851fdf5679e31bb0fbad096dbbc91bad1270d674c5d7e04ae0454621c2",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "Firewatch_Data/Managed/Assembly-CSharp.dll",
+          "operation": "modify",
+          "original_sha256": "145b56aebe921c0fdc660a4e64008272e09a283332146958ce2f356c7490522a",
+          "installed_sha256": "7717f9b56f8021e275ebb21c3d90cee71383833fd8b6fe5cca403561df7fee06",
+          "source": {
+            "kind": "xdelta",
+            "input": "Firewatch_Data/Managed/Assembly-CSharp.dll",
+            "path": "payload/windows-Managed-Assembly-CSharp.dll.xdelta",
+            "sha256": "dfea5a3b4738a565ec067fde2dd7aa3cfee124916b0852e56957cf882ae9f752",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          }
+        },
+        {
+          "path": "Firewatch_Data/FirewatchHE-OFL.txt",
+          "operation": "create",
+          "installed_sha256": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47",
+          "source": {
+            "kind": "copy",
+            "path": "payload/OFL.txt",
+            "sha256": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47"
+          }
+        }
+      ]
+    }
+  }
+}

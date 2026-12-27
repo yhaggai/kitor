@@ -1532,5 +1532,33 @@
     ],
     "translationCredit": "AdventureBrew",
     "steamAppId": 730820
+  },
+  {
+    "id": "firewatch",
+    "tags": ["hot-kitor", "indie", "story"],
+    "added_on": "2026-12-27",
+    "title": "Firewatch",
+    "title_he": "פיירווטש",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/covers/firewatch/en/7a70a09eccdf.webp",
+        "title": "Firewatch"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/covers/firewatch/he/bce0872885b1.webp",
+        "title": "פיירווטש"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "descriptionHe": "בקיץ 1989 הנרי מתחיל לעבוד כתצפיתן שריפות ביערות ויומינג. דליילה, הממונה עליו, נמצאת במגדל מרוחק וקולה מגיע אליו במכשיר הקשר. כשאירועים מוזרים מוציאים אותו מהמגדל, השניים מנסים להבין מי עוד נמצא ביער.",
+    "descriptionEn": "In the summer of 1989, Henry takes a job watching for fires in the Wyoming wilderness. His supervisor, Delilah, is a voice on the radio in a distant tower. When strange events draw Henry out of his lookout, the two try to figure out who else is in the woods.",
+    "sourceUrl": "https://store.steampowered.com/app/383870/Firewatch/",
+    "translationCredit": "Kitor",
+    "steamAppId": 383870
   }
 ]

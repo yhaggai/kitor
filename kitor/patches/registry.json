@@ -306,6 +306,242 @@
       ]
     },
     {
+      "scummvm_id": "firewatch",
+      "tags": ["hot-kitor", "indie", "story"],
+      "added_on": "2026-12-27",
+      "steam_app_id": 383870,
+      "title": "Firewatch",
+      "title_he": "פיירווטש",
+      "translation_beta": true,
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": ["Firewatch.app/Contents/MacOS/Firewatch", "Firewatch.exe"],
+        "file_patterns": []
+      },
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Firewatch.app/Contents/Info.plist",
+                "Firewatch.app/Contents/MacOS/Firewatch",
+                "Firewatch.app/Contents/Resources/Data/resources.assets",
+                "Firewatch.app/Contents/Resources/Data/sharedassets1.assets",
+                "Firewatch.app/Contents/Resources/Data/sharedassets2.assets",
+                "Firewatch.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                "Firewatch.app/Contents/Resources/Data/globalgamemanagers"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Firewatch.app/Contents/MacOS/Firewatch",
+                  "algorithm": "sha256",
+                  "values": ["3fccd29657098af651b473668b732fe98f0a249d6ef33fc5f738700cb12341f9"]
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Firewatch.app/Contents/Info.plist",
+                "Firewatch.app/Contents/MacOS/Firewatch",
+                "Firewatch.app/Contents/Resources/Data/resources.assets",
+                "Firewatch.app/Contents/Resources/Data/sharedassets1.assets",
+                "Firewatch.app/Contents/Resources/Data/sharedassets2.assets",
+                "Firewatch.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                "Firewatch.app/Contents/Resources/Data/globalgamemanagers"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Firewatch.app/Contents/MacOS/Firewatch",
+                  "algorithm": "sha256",
+                  "values": ["3fccd29657098af651b473668b732fe98f0a249d6ef33fc5f738700cb12341f9"]
+                }
+              ],
+              "ancestor": 1,
+              "selected_name": "Firewatch.app"
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Firewatch.exe",
+                "UnityPlayer.dll",
+                "Firewatch_Data/globalgamemanagers",
+                "Firewatch_Data/resources.assets",
+                "Firewatch_Data/sharedassets1.assets",
+                "Firewatch_Data/sharedassets2.assets",
+                "Firewatch_Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Firewatch.exe",
+                  "algorithm": "sha256",
+                  "values": ["170aa58530cefbd07f24b1a10c95bb8cc1dde8cb36642627d1e4d976fa92d7c0"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Firewatch_Data/globalgamemanagers",
+                  "algorithm": "sha256",
+                  "values": [
+                    "089754842ba082af00ca9a2c893b37bb44c2a1aa81653d9231e9d5f88f1a98ee",
+                    "0c15ff54233391cb9608d60a968ebcef01c392113db3683bc2fec5189f38f6a4"
+                  ]
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Firewatch.exe",
+                "UnityPlayer.dll",
+                "Firewatch_Data/globalgamemanagers",
+                "Firewatch_Data/resources.assets",
+                "Firewatch_Data/sharedassets1.assets",
+                "Firewatch_Data/sharedassets2.assets",
+                "Firewatch_Data/Managed/Assembly-CSharp.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Firewatch.exe",
+                  "algorithm": "sha256",
+                  "values": ["170aa58530cefbd07f24b1a10c95bb8cc1dde8cb36642627d1e4d976fa92d7c0"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Firewatch_Data/globalgamemanagers",
+                  "algorithm": "sha256",
+                  "values": [
+                    "089754842ba082af00ca9a2c893b37bb44c2a1aa81653d9231e9d5f88f1a98ee",
+                    "0c15ff54233391cb9608d60a968ebcef01c392113db3683bc2fec5189f38f6a4"
+                  ]
+                }
+              ],
+              "ancestor": 1,
+              "selected_name": "Firewatch_Data"
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "osx": {
+                "program": "Firewatch.app/Contents/MacOS/Firewatch",
+                "required_files": [
+                  "Firewatch.app/Contents/Info.plist",
+                  "Firewatch.app/Contents/Resources/Data/resources.assets",
+                  "Firewatch.app/Contents/Resources/Data/sharedassets1.assets",
+                  "Firewatch.app/Contents/Resources/Data/sharedassets2.assets",
+                  "Firewatch.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                  "Firewatch.app/Contents/Resources/Data/globalgamemanagers"
+                ],
+                "env": {
+                  "SteamAppId": "383870",
+                  "SteamGameId": "383870"
+                }
+              },
+              "windows": {
+                "program": "Firewatch.exe",
+                "required_files": [
+                  "UnityPlayer.dll",
+                  "Firewatch_Data/globalgamemanagers",
+                  "Firewatch_Data/resources.assets",
+                  "Firewatch_Data/sharedassets1.assets",
+                  "Firewatch_Data/sharedassets2.assets",
+                  "Firewatch_Data/Managed/Assembly-CSharp.dll"
+                ],
+                "env": {
+                  "SteamAppId": "383870",
+                  "SteamGameId": "383870"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "osx": {
+                "program": "Firewatch.app/Contents/MacOS/Firewatch",
+                "required_files": [
+                  "Firewatch.app/Contents/Info.plist",
+                  "Firewatch.app/Contents/Resources/Data/resources.assets",
+                  "Firewatch.app/Contents/Resources/Data/sharedassets1.assets",
+                  "Firewatch.app/Contents/Resources/Data/sharedassets2.assets",
+                  "Firewatch.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+                  "Firewatch.app/Contents/Resources/Data/globalgamemanagers"
+                ],
+                "env": {
+                  "SteamAppId": "383870",
+                  "SteamGameId": "383870"
+                }
+              },
+              "windows": {
+                "program": "Firewatch.exe",
+                "required_files": [
+                  "UnityPlayer.dll",
+                  "Firewatch_Data/globalgamemanagers",
+                  "Firewatch_Data/resources.assets",
+                  "Firewatch_Data/sharedassets1.assets",
+                  "Firewatch_Data/sharedassets2.assets",
+                  "Firewatch_Data/Managed/Assembly-CSharp.dll"
+                ],
+                "env": {
+                  "SteamAppId": "383870",
+                  "SteamGameId": "383870"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0-beta.1-download1",
+          "author": "Kitor",
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "7926499",
+              "depot_id": "383872",
+              "manifest_id": "6083053279432066345",
+              "evidence": "patches-workspace/firewatch/he/README.md"
+            },
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": "7926499",
+              "depot_id": "383871",
+              "manifest_id": "4327494393378246115",
+              "evidence": "patches-workspace/firewatch/he/README.md"
+            }
+          ],
+          "post_install_script": null,
+          "description": "תרגום עברי לגרסת Steam במק ובחלונות. בתפריט השפות בחרו בעברית.",
+          "source_type": "github",
+          "filename": "firewatch-he-0.1.0-beta.1-download1.zip",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-firewatch-he-v0.1.0-beta.1-download1/firewatch-he-0.1.0-beta.1-download1.zip",
+          "checksum": "4db1685ee02461edbe5970429f85fc8326d984f16cc92440d1d08015ad7c2440",
+          "file_size": 5702284,
+          "install_manifest": "patch.json",
+          "release_revision": 2
+        }
+      ],
+      "cover_url": "https://assets.kitor.click/covers/firewatch/en/7a70a09eccdf.webp"
+    },
+    {
       "scummvm_id": "truberbrook",
       "tags": ["hot-kitor", "indie", "puzzle", "sci-fi", "story"],
       "added_on": "2026-12-16",

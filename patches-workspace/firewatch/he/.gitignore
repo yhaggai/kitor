@@ -1,0 +1,4 @@
+/payload/*
+!/payload/OFL.txt
+/patch.osx.json
+/dist/

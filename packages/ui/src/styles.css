@@ -1259,6 +1259,56 @@ fieldset.kt-manage-dropdown {
   width: 35%;
   object-fit: contain;
 }
+.kt-game-banner[data-layered] .kt-game-banner-art {
+  object-fit: cover;
+  filter: brightness(0.9);
+}
+.kt-game-banner[data-layered] :is(.kt-game-banner-logo, .kt-banner-fallback-title) {
+  top: 1%;
+  height: 51%;
+}
+.kt-game-banner[data-layered] .kt-game-banner-logo {
+  left: 34%;
+  width: 32%;
+  pointer-events: none;
+}
+.kt-game-banner[data-layered] .kt-banner-fallback-title {
+  inset-inline: 20%;
+  color: #350909;
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) and (animation-range: exit 0% exit 100%) {
+    .kt-game-banner[data-layered] {
+      view-timeline-name: --banner-exit;
+    }
+    .kt-detail-navigation + .kt-game-banner[data-layered] {
+      view-timeline-inset: calc(var(--kt-account-height, 0px) + var(--kt-detail-navigation-height))
+        0px;
+    }
+    .kt-game-banner[data-layered] :is(.kt-game-banner-logo, .kt-banner-fallback-title) {
+      /* Match the scroll distance until the title reaches the bottom margin. */
+      animation: kt-banner-title linear both;
+      animation-timeline: --banner-exit;
+      animation-range: exit 0% exit 47%;
+    }
+    .kt-game-banner[data-layered] .kt-game-banner-art {
+      animation: kt-banner-depth linear both;
+      animation-timeline: --banner-exit;
+      animation-range: exit 0% exit 100%;
+    }
+    @keyframes kt-banner-title {
+      to {
+        top: 48%;
+      }
+    }
+    @keyframes kt-banner-depth {
+      to {
+        transform: translateY(75%);
+        filter: brightness(0.45);
+      }
+    }
+  }
+}
 .kt-game-banner--fallback {
   background:
     radial-gradient(ellipse at 70% 10%, #59645a, transparent 70%),
