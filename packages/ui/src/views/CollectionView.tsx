@@ -318,7 +318,7 @@ export function CollectionView({
                   title={t("Recently Played")}
                   games={visibleRecent}
                   onOpen={onOpen}
-                  {...categorySortProps("recently-played")}
+                  sortOrder="default"
                 />
               )}
               {categories.map((id) => (
