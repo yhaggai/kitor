@@ -1,4 +1,9 @@
 {
+  "four-last-things": {
+    "windows": {
+      "default": "patches-workspace/four-last-things/he/patch.windows.candidate.json"
+    }
+  },
   "firewatch": {
     "windows": {
       "default": "patches-workspace/firewatch/he/patch.json"

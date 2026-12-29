@@ -1,0 +1,72 @@
+{
+  "game_id": "four-last-things",
+  "steam_app_id": 503400,
+  "depot": 503401,
+  "manifest": "7854637055193134343",
+  "build": 26276780,
+  "version": "0.1.0",
+  "release_ready": false,
+  "platform": "Windows",
+  "source": "https://store.steampowered.com/app/503400/",
+  "translation": "Kitor, AI-assisted pointed Hebrew. Local Steam game table with original scene and speaker IDs.",
+  "license": "David Libre under SIL OFL. Original game artwork remains subject to publisher rights.",
+  "cloudflare": {
+    "en": {
+      "object_key": "covers/four-last-things/en/f6532331a20e.jpg",
+      "url": "https://assets.kitor.click/covers/four-last-things/en/f6532331a20e.jpg",
+      "sha256": "f6532331a20eb3d721fc0cfe9b04d8cdc7473eb06cc963216b56dc9a4ece0a54",
+      "bytes": 75188,
+      "width": 300,
+      "height": 450
+    },
+    "he": {
+      "object_key": "covers/four-last-things/he/f4c781702e90.png",
+      "url": "https://assets.kitor.click/covers/four-last-things/he/f4c781702e90.png",
+      "sha256": "f4c781702e90f11dd796f17790f1ccb44b5be5b697003b43f39023fd86201336",
+      "bytes": 3937434,
+      "width": 1024,
+      "height": 1536
+    },
+    "background": {
+      "object_key": "banners/four-last-things/en/85bc32a971fa.jpg",
+      "url": "https://assets.kitor.click/banners/four-last-things/en/85bc32a971fa.jpg",
+      "sha256": "85bc32a971fadd6ec16b9caa3a90f3e087822093dce4b775602b6085aafd9a06",
+      "bytes": 459473,
+      "width": 1920,
+      "height": 620
+    },
+    "logo": {
+      "object_key": "banners/four-last-things/en/74dd57507467.png",
+      "url": "https://assets.kitor.click/banners/four-last-things/en/74dd57507467.png",
+      "sha256": "74dd57507467a273a58e8f4496903a3d80cd4c44fcfc717df4f4e20893fa8072",
+      "bytes": 29588,
+      "width": 640,
+      "height": 124
+    },
+    "logoHe": {
+      "object_key": "banners/four-last-things/he/f4108c0bbc7b.png",
+      "url": "https://assets.kitor.click/banners/four-last-things/he/f4108c0bbc7b.png",
+      "sha256": "f4108c0bbc7bd1da6a5e2290f73bfb0af4bc3e3d31102a944a74f612ef469aa7",
+      "bytes": 707434,
+      "width": 1613,
+      "height": 483
+    },
+    "package": {
+      "object_key": "patches/four-last-things/he/40926f74bce2/four-last-things-he-0.1.0-windows.zip",
+      "url": "https://assets.kitor.click/patches/four-last-things/he/40926f74bce2/four-last-things-he-0.1.0-windows.zip",
+      "sha256": "40926f74bce25208d4f4200e1fa1fb8cd6b4edaabe799914bc20b304984b156a",
+      "bytes": 13983711
+    },
+    "inputs": {
+      "object_key": "patch-build-inputs/v2/b84474a31a211c9e487be4246a6ad2416c966267fa6712d35d1a410eeb54a93d.bin",
+      "url": "https://assets.kitor.click/patch-build-inputs/v2/b84474a31a211c9e487be4246a6ad2416c966267fa6712d35d1a410eeb54a93d.bin",
+      "sha256": "b84474a31a211c9e487be4246a6ad2416c966267fa6712d35d1a410eeb54a93d",
+      "bytes": 13968734
+    },
+    "download": {
+      "object_key": "patches/four-last-things/he/eb4a71511772/four-last-things-he-0.1.0-download1.zip",
+      "sha256": "eb4a715117722c11ae0397032717076012d1c84bf9aec62a18bc363ffedc1161",
+      "url": "https://assets.kitor.click/patches/four-last-things/he/eb4a71511772/four-last-things-he-0.1.0-download1.zip"
+    }
+  }
+}
