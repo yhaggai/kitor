@@ -160,11 +160,10 @@ export function makeFonts(
       const alphabet = new Set<string>(" ()");
       for (const str of strings)
         if (/^\w+: /.test(str)) {
-          for (const ch of str
-            .replace(/^\w+: /, "")
-            .replace(/<[^>]*>/g, "")
-            .replace(/[א-ת]\p{M}+/gu, (v) => String.fromCharCode(codes.get(v)!)))
-            alphabet.add(ch);
+          for (const [piece] of str.replace(/^\w+: /, "").matchAll(/<[^>]*>|[א-ת]\p{M}+|./gu)) {
+            if (piece.startsWith("<") && piece.endsWith(">")) continue;
+            alphabet.add(codes.has(piece) ? String.fromCharCode(codes.get(piece)!) : piece);
+          }
         }
       dialogueGlyphs(ft, alphabet);
       for (const str of strings)
