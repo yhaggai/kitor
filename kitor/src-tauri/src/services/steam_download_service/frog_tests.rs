@@ -323,3 +323,77 @@ fn frog_candidate_refresh_is_limited_to_the_signed_macos_recipe() {
     registry["steam_products"] = json!([]);
     assert!(!supported(refresh(&snapshot(3, &registry)).unwrap()));
 }
+
+#[tokio::test]
+#[ignore = "Requires an original macOS Steam copy and the locally built preview archive"]
+async fn frog_desktop_patch_service_tracks_install_and_restore() {
+    use crate::services::patch_service;
+    let original = PathBuf::from(std::env::var_os("FROG_STEAM_ROOT").unwrap());
+    let temp = tempfile::tempdir().unwrap();
+    let data = temp.path().canonicalize().unwrap();
+    let root = data.join("game");
+    std::fs::create_dir(&root).unwrap();
+    let recipe = product();
+    for name in &recipe.required_files {
+        let file = root.join(name);
+        std::fs::create_dir_all(file.parent().unwrap()).unwrap();
+        std::fs::copy(original.join(name), file).unwrap();
+    }
+    let db = crate::db::init_db(&data).await.unwrap();
+    let game = game_service::add_game_manually(
+        &db,
+        ID.into(),
+        recipe.title,
+        root.to_string_lossy().into_owned(),
+        data.clone(),
+    )
+    .await
+    .unwrap();
+    let patches = patch_service::get_patches_for_game(&db, game.id)
+        .await
+        .unwrap();
+    assert_eq!(patches.len(), 1);
+    let patch = &patches[0];
+    assert!(patch.translation_beta);
+    assert_eq!(patch.language, "he");
+    assert_eq!(patch.version, "0.1.6");
+    let app = tauri::test::mock_app();
+    for _ in 0..2 {
+        patch_service::download_and_install_patch(
+            &db,
+            ID.into(),
+            patch.language.clone(),
+            patch.version.clone(),
+            app.handle().clone(),
+            data.clone(),
+            false,
+        )
+        .await
+        .unwrap();
+        let installed = patch_service::get_installed_patches(&db, game.id)
+            .await
+            .unwrap();
+        assert_eq!(installed.len(), 1);
+        assert_eq!(installed[0].version, patch.version);
+        let games = game_service::get_games_with_patches(&db, data.clone())
+            .await
+            .unwrap();
+        assert!(games.iter().any(|entry| entry.scummvm_id == ID
+            && entry.is_patched
+            && entry.translation_beta
+            && entry.installed_patches.iter().any(|p| p.language.as_deref() == Some("he"))));
+        patch_service::restore_backup(&db, installed[0].id)
+            .await
+            .unwrap();
+        assert!(patch_service::get_installed_patches(&db, game.id)
+            .await
+            .unwrap()
+            .is_empty());
+        for name in &recipe.required_files {
+            assert_eq!(
+                patch_lifecycle::hash(&root.join(name)).unwrap(),
+                patch_lifecycle::hash(&original.join(name)).unwrap()
+            );
+        }
+    }
+}

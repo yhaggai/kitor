@@ -211,12 +211,12 @@ pub async fn get_all_patches(db: &DatabaseConnection) -> Result<Vec<PatchInfo>, 
     Ok(all_patches)
 }
 
-pub async fn download_and_install_patch(
+pub async fn download_and_install_patch<R: tauri::Runtime>(
     db: &DatabaseConnection,
     scummvm_id: String,
     language: String,
     version: String,
-    app_handle: tauri::AppHandle,
+    app_handle: tauri::AppHandle<R>,
     app_data_dir: PathBuf,
     use_installed_steam_build: bool,
 ) -> Result<(), String> {

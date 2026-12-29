@@ -48,3 +48,7 @@ cargo test --manifest-path kitor/src-tauri/Cargo.toml --lib frog_managed_local_i
 ```
 
 The live download tests use the same candidate recipe and a fresh managed library. Run frog_managed_download for the native Steam connection or frog_client_download for the installed Steam client. The native test waited on macOS Keychain. The Steam client recognized the 1,395-file macOS depot and failed before transferring any bytes. The Windows manifest request also failed. The public catalog remained at revision 6 during verification. Both direct-install routes require fresh download and runtime evidence before enabling publication.
+
+The desktop patch service test uses a mock Tauri event runtime and a disposable copy of the Steam files. It installs and removes the preview twice, checking the beta label, library state, recorded version, Hebrew language and restoration of every required file. To run it with the same FROG_STEAM_ROOT, use `cargo test --manifest-path kitor/src-tauri/Cargo.toml --lib frog_desktop_patch_service -- --ignored`.
+
+The signed refresh test uses a temporary key and local cache to exercise macOS capability selection, rollback rejection, mismatched app ID rejection and withdrawal. Run `cargo test --manifest-path kitor/src-tauri/Cargo.toml --lib frog_candidate_refresh`. This local test does not change the public signed catalog.
