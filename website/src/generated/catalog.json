@@ -1,5 +1,42 @@
 [
   {
+    "id": "four-last-things",
+    "tags": [
+      "indie",
+      "comedy",
+      "puzzle"
+    ],
+    "added_on": "2026-12-29",
+    "title": "Four Last Things",
+    "title_he": "אַרְבַּעַת הַדְּבָרִים הָאַחֲרוֹנִים",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/four-last-things/en/f6532331a20e.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/four-last-things/he/f4c781702e90.png"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": false,
+      "linux": false
+    },
+    "hebrew": true,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/four-last-things/en/85bc32a971fa.jpg",
+      "he": "https://assets.kitor.click/banners/four-last-things/en/85bc32a971fa.jpg",
+      "logo": "https://assets.kitor.click/banners/four-last-things/en/74dd57507467.png",
+      "logoHe": "https://assets.kitor.click/banners/four-last-things/he/f4108c0bbc7b.png",
+      "aspectRatio": 3.096774193548387
+    },
+    "descriptionHe": "עולה רגל מגיע לכנסייה הלא נכונה. כדי לזכות במחילה עליו לחטוא שוב בכל שבעת החטאים, בעולם של ציורי רנסנס ומוזיקה קלאסית.",
+    "descriptionEn": "A pilgrim turns up at the wrong church. To earn absolution he must commit all seven deadly sins again in a world built from Renaissance paintings and classical music.",
+    "sourceUrl": "https://store.steampowered.com/app/503400/",
+    "translationCredit": "Kitor",
+    "steamAppId": 503400
+  },
+  {
     "id": "a-short-hike",
     "added_on": "2026-12-17",
     "title": "A Short Hike",
