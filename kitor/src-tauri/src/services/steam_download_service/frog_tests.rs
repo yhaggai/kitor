@@ -79,55 +79,68 @@ fn verify_install(root: &Path, storage: &Path) {
     )
     .unwrap();
     check("installed_sha256");
+    let mut launch_ok = true;
     if std::env::var_os("FROG_VERIFY_LAUNCH").is_some() {
-        let log = storage.join("unity.log");
-        let mut child = native_launch::native_command(&profile, root)
-            .unwrap()
-            .unwrap()
-            .args([
-                "-screen-fullscreen",
-                "0",
-                "-screen-width",
-                "1600",
-                "-screen-height",
-                "900",
-                "-logFile",
-            ])
-            .arg(&log)
-            .args(["-LOC_I2 Language", "עברית"])
-            .spawn()
-            .unwrap();
-        for _ in 0..60 {
-            if child.try_wait().unwrap().is_some()
-                || std::fs::read_to_string(&log)
-                    .unwrap_or_default()
-                    .contains("saved language: עברית")
-            {
-                break;
+        for select in [true, false] {
+            let log = storage.join(if select {
+                "unity-first.log"
+            } else {
+                "unity-restart.log"
+            });
+            let mut command = native_launch::native_command(&profile, root)
+                .unwrap()
+                .unwrap();
+            command
+                .args([
+                    "-screen-fullscreen",
+                    "0",
+                    "-screen-width",
+                    "1600",
+                    "-screen-height",
+                    "900",
+                    "-logFile",
+                ])
+                .arg(&log);
+            if select {
+                command.args(["-LOC_I2 Language", "עברית"]);
             }
-            std::thread::sleep(Duration::from_secs(1));
-        }
-        let running = child.try_wait().unwrap().is_none();
-        if running {
-            child.kill().unwrap();
-            child.wait().unwrap();
-        }
-        let output = std::fs::read_to_string(&log).unwrap();
-        println!(
-            "Launch path {}. Hebrew selected {}",
-            root.join(PROGRAM).display(),
-            output.contains("saved language: עברית")
-        );
-        if !running || !output.contains("saved language: עברית") {
+            let mut child = command.spawn().unwrap();
+            for _ in 0..60 {
+                if child.try_wait().unwrap().is_some()
+                    || std::fs::read_to_string(&log)
+                        .unwrap_or_default()
+                        .contains("saved language: עברית")
+                {
+                    break;
+                }
+                std::thread::sleep(Duration::from_secs(1));
+            }
+            let running = child.try_wait().unwrap().is_none();
+            if running {
+                child.kill().unwrap();
+                child.wait().unwrap();
+            }
+            let output = std::fs::read_to_string(&log).unwrap();
             println!(
-                "Unity log tail {}",
-                output.lines().rev().take(12).collect::<Vec<_>>().join("\n")
+                "Launch path {}. Override {select}. Hebrew selected {}",
+                root.join(PROGRAM).display(),
+                output.contains("saved language: עברית")
             );
+            if !running || !output.contains("saved language: עברית") {
+                println!(
+                    "Unity log tail {}",
+                    output.lines().rev().take(12).collect::<Vec<_>>().join("\n")
+                );
+            }
+            launch_ok &= running && output.contains("saved language: עברית");
         }
-        assert!(running && output.contains("saved language: עברית"));
     }
     patch_lifecycle::uninstall(&backup, root).unwrap();
     check("original_sha256");
+    assert!(
+        launch_ok,
+        "The managed game did not retain Hebrew on restart"
+    );
 }
 
 #[tokio::test]
@@ -209,4 +222,51 @@ async fn frog_managed_local_import() {
     let root = Path::new(&game.install_path);
     assert_eq!(root, data.join("games/frog-detective-1-steam"));
     verify_install(root, &data);
+}
+
+#[test]
+fn frog_recipe_matches_only_the_expected_edition_and_platform() {
+    let candidate = product();
+    let registry = registry_service::load_registry().unwrap();
+    let game = registry
+        .games
+        .iter()
+        .find(|game| game.scummvm_id == ID)
+        .unwrap();
+    assert_eq!(game.steam_app_id, Some(candidate.app_id));
+    assert!(capabilities_from(vec![candidate.clone()], 963000, ID).supported);
+    assert!(!capabilities_from(vec![candidate.clone()], 963001, ID).supported);
+    assert!(!capabilities_from(vec![candidate.clone()], 963000, "other-game").supported);
+    let mut windows = candidate.clone();
+    windows.platform = Some("windows".into());
+    assert!(!capabilities_from(vec![windows], 963000, ID).supported);
+    let root = tempfile::tempdir().unwrap();
+    for name in &candidate.required_files {
+        let file = root.path().join(name);
+        std::fs::create_dir_all(file.parent().unwrap()).unwrap();
+        std::fs::write(&file, []).unwrap();
+    }
+    let info = root
+        .path()
+        .join("The_Haunted_Island.app/Contents/Resources/Data/app.info");
+    std::fs::write(&info, "Worm Club\nThe Haunted Island\n").unwrap();
+    let detect = || {
+        game_service::detect_game_for_id(root.path(), ID)
+            .unwrap()
+            .is_some()
+    };
+    assert!(detect());
+    std::fs::write(&info, "Worm Club\nA different edition\n").unwrap();
+    assert!(!detect());
+    std::fs::write(&info, "Worm Club\nThe Haunted Island\n").unwrap();
+    for name in candidate
+        .required_files
+        .iter()
+        .filter(|name| name.contains("StandaloneOSX/") && name.ends_with(".bundle"))
+    {
+        let file = root.path().join(name);
+        std::fs::remove_file(&file).unwrap();
+        assert!(!detect(), "Missing {name} must invalidate detection");
+        std::fs::write(file, []).unwrap();
+    }
 }
