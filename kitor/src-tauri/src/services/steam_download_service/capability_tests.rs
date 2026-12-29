@@ -37,7 +37,7 @@ fn recipe_platforms(product: &SteamProduct) -> &'static [&'static str] {
 }
 
 #[test]
-fn recent_steam_games_have_a_recipe_for_each_advertised_platform() {
+fn recent_steam_games_match_download_capabilities_on_each_advertised_platform() {
     let registry: serde_json::Value = serde_json::from_str(include_str!(
         "../../../../patches/registry.json"
     )).unwrap();
@@ -57,6 +57,16 @@ fn recent_steam_games_have_a_recipe_for_each_advertised_platform() {
                 product.app_id == app_id && recipe_platforms(product).contains(&os)
                     && product.games.iter().any(|recipe| recipe.id == id)
             }).collect::<Vec<_>>();
+            // Discovery-only entries support installed copies without advertising downloads.
+            if game["discover_without_patch"] == true
+                && game["patches"].as_array().is_some_and(Vec::is_empty)
+                && matching.is_empty()
+            {
+                if os == std::env::consts::OS {
+                    assert!(!capabilities(app_id, id).supported, "{id}");
+                }
+                continue;
+            }
             assert_eq!(matching.len(), 1, "{id} needs exactly one Steam recipe on {os}");
             let product = matching[0];
             assert!(!product.required_files.is_empty(), "{id}");
