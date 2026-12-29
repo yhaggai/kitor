@@ -1,7 +1,11 @@
 {
   "fran-bow": {
-    "en": { "src": "/covers/fran-bow/en.webp" },
-    "he": { "src": "/covers/fran-bow/he.webp" }
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/fran-bow/en/6c146102878c.webp"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/fran-bow/he/b9624a020350.webp"
+    }
   },
   "firewatch": {
     "en": {

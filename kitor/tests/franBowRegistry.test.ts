@@ -1,8 +1,12 @@
 import { expect, test } from "bun:test";
-import { existsSync } from "node:fs";
-import { join } from "node:path";
 import { validateRegistry } from "@kitor/registry/schema";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import bannerManifest from "../../assets/game-banners/manifest.json";
+import coverManifest from "../../assets/game-boxes/covers/manifest.json";
+import { BannerArtwork } from "../../packages/ui/src/components/BannerArtwork";
 import registry from "../patches/registry.json";
+import banners from "../src/data/game-banners.json";
 import covers from "../src/data/game-box-covers.json";
 
 test("Fran Bow detection requires the Windows Unity edition", () => {
@@ -36,10 +40,23 @@ test("Fran Bow detection requires the Windows Unity edition", () => {
     },
   });
 });
-test("Fran Bow bundles both localized box covers", () => {
+test("Fran Bow uses the Cloudflare covers and independent parallax titles in both languages", () => {
+  const artwork = coverManifest.games.find((entry) => entry.game_id === "fran-bow");
+  const banner = banners["fran-bow"];
+  const assets = bannerManifest.games.find((entry) => entry.game_id === "fran-bow");
+  if (!artwork || !assets) throw new Error("Missing Fran Bow artwork manifest");
   for (const lang of ["en", "he"] as const) {
     const src = covers["fran-bow"][lang].src;
-    expect(src).toBe("/covers/fran-bow/" + lang + ".webp");
-    expect(existsSync(join(import.meta.dir, "../public", src))).toBe(true);
+    expect(src).toBe(artwork.covers[lang].variant_urls["480"]);
+    expect(src).toContain(`/covers/fran-bow/${lang}/`);
+    const logo = lang === "en" ? banner.logo : banner.logoHe;
+    expect(logo).toBe((lang === "en" ? assets.logo : assets.logoHe)?.url);
+    expect(banner[lang]).toBe(lang === "en" ? assets.english?.url : assets.url);
+    const html = renderToStaticMarkup(
+      createElement(BannerArtwork, { banner, language: lang, title: "Fran Bow" })
+    );
+    expect(html).toContain('data-layered="true"');
+    expect(html).toContain(banner[lang]);
+    expect(html).toContain(logo);
   }
 });
