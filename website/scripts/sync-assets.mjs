@@ -87,7 +87,9 @@ for (const game of [
     if (url.protocol !== "https:" || url.hostname !== "assets.kitor.click")
       throw new Error(`Expected Cloudflare artwork for ${game.scummvm_id} (${lang})`);
   }
-  const translation = game.patches.find((patch) => patch.language === "he");
+  const translation = game.patches.find(
+    (patch) => patch.language === "he" && patch.publish !== false
+  );
   const description = descriptions[game.scummvm_id];
   const gallery = galleries[game.scummvm_id];
   for (const { src } of gallery ?? []) {

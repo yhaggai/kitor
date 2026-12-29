@@ -2,41 +2,8 @@
   "games": [
     {
       "scummvm_id": "primordia",
-      "age_rating": {
-        "age": "6+",
-        "source": "Steam DE",
-        "url": "https://store.steampowered.com/app/227000/",
-        "content": {
-          "en": "Alcohol or tobacco",
-          "he": "אלכוהול או טבק"
-        }
-      },
-      "steam_tags": [
-        "Point & Click",
-        "Adventure",
-        "Post-apocalyptic",
-        "Sci-fi",
-        "Robots",
-        "Indie",
-        "Pixel Graphics",
-        "Atmospheric",
-        "Story Rich",
-        "Multiple Endings",
-        "Cyberpunk",
-        "Noir",
-        "Dystopian",
-        "2D",
-        "Singleplayer",
-        "Puzzle",
-        "Steampunk",
-        "Dark",
-        "Choices Matter",
-        "Retro"
-      ],
       "added_on": "2026-12-28",
-      "tags": [
-        "indie"
-      ],
+      "tags": ["indie"],
       "steam_app_id": 227000,
       "title": "Primordia",
       "title_he": "פרימורדיה",
@@ -50,7 +17,50 @@
         "unique_files": [],
         "file_patterns": []
       },
-      "patches": [],
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.2.3",
+          "author": "Kitor",
+          "description": "גרסת בדיקה עם כתוביות מנוקדות וממשק בעברית. הדיבוב באנגלית. עברית מחליפה את האפשרות להונגרית.",
+          "publish": false,
+          "source_type": "local-preview",
+          "download_url": "local-preview://primordia",
+          "filename": "primordia-he-0.2.3.zip",
+          "release_revision": 1,
+          "install_manifest": "patch.json",
+          "checksum": "4a2501aa405f388d4ed09fb52696bb87cc0408707d06ce99d3a57b3874f4bf79",
+          "file_size": 4596924,
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": "27697428",
+              "depot_id": "227001",
+              "manifest_id": "8248046859383091666",
+              "evidence": "patches-workspace/primordia/he/provenance.json",
+              "match_files": {
+                "ENGV.tmp": "bd7d33f6d6ff02a1876fd00a2b37531fd91aa37da2d6fb3ad45392b4a464f0d3",
+                "Primordia.ags": "fa3eef90277fa9c918ea6f53e8edc47810361d16544eb1d3f80cef1b2d2346be",
+                "acsetup.cfg": "971e9ee5b180140824e75f7029f0cd7f544497bad586dffab2ba2fc6e4e1c966"
+              }
+            },
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "27697428",
+              "depot_id": "227002",
+              "manifest_id": "1567441693720033761",
+              "evidence": "patches-workspace/primordia/he/provenance.json",
+              "match_files": {
+                "ENGV.tmp": "bd7d33f6d6ff02a1876fd00a2b37531fd91aa37da2d6fb3ad45392b4a464f0d3",
+                "ac2game.dat": "fa3eef90277fa9c918ea6f53e8edc47810361d16544eb1d3f80cef1b2d2346be",
+                "acsetup.cfg": "971e9ee5b180140824e75f7029f0cd7f544497bad586dffab2ba2fc6e4e1c966"
+              }
+            }
+          ]
+        }
+      ],
       "behavior": {
         "launch": {
           "original": {
@@ -64,12 +74,8 @@
                 "method": "executable",
                 "program": "Contents/MacOS/AGS",
                 "working_directory": "bundle_resources",
-                "required_files": [
-                  "Contents/Resources/ac2game.dat"
-                ],
-                "executable_files": [
-                  "Contents/MacOS/AGS"
-                ],
+                "required_files": ["Contents/Resources/ac2game.dat"],
+                "executable_files": ["Contents/MacOS/AGS"],
                 "env": {
                   "SteamAppId": "227000",
                   "SteamGameId": "227000"
@@ -88,12 +94,8 @@
                 "method": "executable",
                 "program": "Contents/MacOS/AGS",
                 "working_directory": "bundle_resources",
-                "required_files": [
-                  "Contents/Resources/ac2game.dat"
-                ],
-                "executable_files": [
-                  "Contents/MacOS/AGS"
-                ],
+                "required_files": ["Contents/Resources/ac2game.dat"],
+                "executable_files": ["Contents/MacOS/AGS"],
                 "env": {
                   "SteamAppId": "227000",
                   "SteamGameId": "227000"

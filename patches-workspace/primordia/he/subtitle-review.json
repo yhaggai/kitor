@@ -21,7 +21,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Infinitive, match 1336f5d5befb1381-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "b45e403666425598-1",
@@ -50,10 +50,7 @@
           "&1166 Under the \"Refuge Rule,\" you're fine, given the minimal damage you caused.",
           "&66 Well, for once I can't complain about the b'sodding pea-shooters they gave me."
         ],
-        "next": [
-          "&2081 No need to show him this again.",
-          "show_decryp_module_187"
-        ]
+        "next": ["&2081 No need to show him this again.", "show_decryp_module_187"]
       },
       {
         "scene": "game28.dta",
@@ -63,15 +60,12 @@
           "&835 All you did was ding the metal.",
           "&66 Well, for once I can't complain about the b'sodding pea-shooters they gave me."
         ],
-        "next": [
-          "&836 I met Primer.",
-          "&68 He still crazy?"
-        ]
+        "next": ["&836 I met Primer.", "&68 He still crazy?"]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Infinitive, match 1336f5d5befb1381-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "3aae404b7a4065a6-1",
@@ -87,15 +81,12 @@
           "&1033 Clarity, you saved our lives.",
           "&1034 Compared to that, running an errand is nothing."
         ],
-        "next": [
-          "&81 I would have done the same for MetroMind.",
-          "&82 But . . . ."
-        ]
+        "next": ["&81 I would have done the same for MetroMind.", "&82 But . . . ."]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "clar79–84 and ego1033–34. Horatio refers to both lives. Clarity twice names Horatio and contrasts him specifically with MetroMind.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "28c53b9129fad082-1",
@@ -107,19 +98,13 @@
         "scene": "game28.dta",
         "word": 55206,
         "speakerHint": "cClarity",
-        "previous": [
-          "&81 I would have done the same for MetroMind.",
-          "&82 But . . . ."
-        ],
-        "next": [
-          "&84 I wish you justice.",
-          "&1035 Why aren't you with Arbiter?"
-        ]
+        "previous": ["&81 I would have done the same for MetroMind.", "&82 But . . . ."],
+        "next": ["&84 I wish you justice.", "&1035 Why aren't you with Arbiter?"]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "clar79–84, singular referent of the contrast and subsequent blessing.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "36cc7c83018103b1-1",
@@ -131,10 +116,7 @@
         "scene": "game28.dta",
         "word": 65016,
         "speakerHint": "cOswald",
-        "previous": [
-          "oswalddrinkscold",
-          "&125 Whatever for?  I'm celebrating!"
-        ],
+        "previous": ["oswalddrinkscold", "&125 Whatever for?  I'm celebrating!"],
         "next": [
           "&127 Oh, stop being such a scold.",
           "&1066 What exactly happened with the gold chain?"
@@ -143,7 +125,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "First person of להפסיק. See 93df274fc5cee855-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "314cf3997c8c9b84-1",
@@ -159,15 +141,12 @@
           "&204 One of them must be of use to us.",
           "&662 Boss, at this point can I suggest we just deactivate ourselves and quit?"
         ],
-        "next": [
-          "&1070 We are not giving up.  Period.",
-          "&1067 The same thing happened to me."
-        ]
+        "next": ["&1070 We are not giving up.  Period.", "&1067 The same thing happened to me."]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Standard pointing for the adverb.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "7740accb22377192-1",
@@ -191,7 +170,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Construct with לבו, matches 4544a7956e1cfb3b-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "d28b5286117df46b-1",
@@ -203,10 +182,7 @@
         "scene": "game28.dta",
         "word": 109919,
         "speakerHint": "cCornelius",
-        "previous": [
-          "&901 Megacycles?",
-          "&17 Yes, megacycles, you ninny."
-        ],
+        "previous": ["&901 Megacycles?", "&17 Yes, megacycles, you ninny."],
         "next": [
           "&19 Her own low-rate processor was made for running trains, not a city.",
           "&902 Could someone else judge your case?"
@@ -215,7 +191,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "3d8660dcaaf8ccd9-1",
@@ -291,7 +267,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "e866daaab732c870-1",
@@ -367,7 +343,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "ba3e6980bb2a7cb3-1",
@@ -443,7 +419,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "635faa994adab563-1",
@@ -453,7 +429,7 @@
     "context": [],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "8cc5c690414bd000-1",
@@ -463,7 +439,7 @@
     "context": [],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "72d8d74ca110a9b0-1",
@@ -473,7 +449,7 @@
     "context": [],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "bb4299eab85a20bb-1",
@@ -485,19 +461,13 @@
         "scene": "game28.dta",
         "word": 116193,
         "speakerHint": "cEgo",
-        "previous": [
-          "&928 Good-bye.",
-          "&58 Cheerio."
-        ],
-        "next": [
-          "&46 Failure, failure!",
-          "&47 Clearly you are unfit to judge our case."
-        ]
+        "previous": ["&928 Good-bye.", "&58 Cheerio."],
+        "next": ["&46 Failure, failure!", "&47 Clearly you are unfit to judge our case."]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "f475ec3624649b62-1",
@@ -513,15 +483,12 @@
           "&47 Clearly you are unfit to judge our case.",
           "&48 Now go bother someone else."
         ],
-        "next": [
-          "&46 Failure, failure!",
-          "&47 Clearly you are unfit to judge our case."
-        ]
+        "next": ["&46 Failure, failure!", "&47 Clearly you are unfit to judge our case."]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "a85db761183604d2-1",
@@ -537,15 +504,12 @@
           "&47 Clearly you are unfit to judge our case.",
           "&48 Now go bother someone else."
         ],
-        "next": [
-          "&46 Failure, failure!",
-          "&47 Clearly you are unfit to judge our case."
-        ]
+        "next": ["&46 Failure, failure!", "&47 Clearly you are unfit to judge our case."]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "4086ad88d9979e4a-1",
@@ -555,7 +519,7 @@
     "context": [],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "946d0749de467f8d-1",
@@ -565,7 +529,7 @@
     "context": [],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "3af0014126afbd23-1",
@@ -575,7 +539,7 @@
     "context": [],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "40758b4af3e632ec-1",
@@ -587,14 +551,8 @@
         "scene": "game28.dta",
         "word": 118439,
         "speakerHint": "cCornelius",
-        "previous": [
-          "&50 The preceding facts are unchanged.",
-          "&51 Now answer this."
-        ],
-        "next": [
-          "&935 One of the seven robots has a quad-core processor.",
-          "&46 Failure, failure!"
-        ]
+        "previous": ["&50 The preceding facts are unchanged.", "&51 Now answer this."],
+        "next": ["&935 One of the seven robots has a quad-core processor.", "&46 Failure, failure!"]
       },
       {
         "scene": "game28.dta",
@@ -604,15 +562,12 @@
           "&39 Finally, Sturnweiler never built a robot with a quad-core.",
           "&51 Now answer this."
         ],
-        "next": [
-          "&53 Correct.",
-          "&54 Here is the third question."
-        ]
+        "next": ["&53 Correct.", "&54 Here is the third question."]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "1851430dbe28cb12-1",
@@ -628,15 +583,12 @@
           "&51 Now answer this.",
           "&52 If exactly two Factorbuilt robots have the same type of processor architecture, then which of the following must be true?"
         ],
-        "next": [
-          "&46 Failure, failure!",
-          "&47 Clearly you are unfit to judge our case."
-        ]
+        "next": ["&46 Failure, failure!", "&47 Clearly you are unfit to judge our case."]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "84c82089d05f98b0-1",
@@ -652,15 +604,12 @@
           "&47 Clearly you are unfit to judge our case.",
           "&48 Now go bother someone else."
         ],
-        "next": [
-          "&46 Failure, failure!",
-          "&47 Clearly you are unfit to judge our case."
-        ]
+        "next": ["&46 Failure, failure!", "&47 Clearly you are unfit to judge our case."]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "f01c113c118bf3f5-1",
@@ -676,15 +625,12 @@
           "&48 Now go bother someone else.",
           "&937 Three of the seven robots were built by Sturnweiler."
         ],
-        "next": [
-          "&46 Failure, failure!",
-          "&47 Clearly you are unfit to judge our case."
-        ]
+        "next": ["&46 Failure, failure!", "&47 Clearly you are unfit to judge our case."]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "5122af48e49fa1e0-1",
@@ -708,7 +654,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Question, same form as the other instances of really.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "132b4e1bbb69a32f-1",
@@ -724,10 +670,7 @@
           "Miranda Gauvin as Charity Arbiterbuilt",
           "Miranda Gauvin as Memento Moribuilt"
         ],
-        "next": [
-          "Daryl Lathon as Leopold Steeplebuilt",
-          "Abe Goldfarb as Crispin Horatiobuilt"
-        ]
+        "next": ["Daryl Lathon as Leopold Steeplebuilt", "Abe Goldfarb as Crispin Horatiobuilt"]
       }
     ],
     "question": "Is the name supported by recorded speech?",
@@ -748,10 +691,7 @@
           "Sarah Elmaleh as Clarity Arbiterbuilt",
           "Daryl Lathon as Leopold Steeplebuilt"
         ],
-        "next": [
-          "Logan Cunningham as Horatio Nullbuilt",
-          "Michael Gambino as Goliath Manbuilt"
-        ]
+        "next": ["Logan Cunningham as Horatio Nullbuilt", "Michael Gambino as Goliath Manbuilt"]
       }
     ],
     "question": "Is the name supported by recorded speech?",
@@ -768,19 +708,13 @@
         "scene": "game28.dta",
         "word": 5702,
         "speakerHint": "GetT",
-        "previous": [
-          "Commentary[[Victor Pflug",
-          "Commentary[[James Spanos: Programmer"
-        ],
-        "next": [
-          "%s[[\"%s\"",
-          "&%d  "
-        ]
+        "previous": ["Commentary[[Victor Pflug", "Commentary[[James Spanos: Programmer"],
+        "next": ["%s[[\"%s\"", "&%d  "]
       }
     ],
     "question": "Is the name supported by recorded speech?",
-    "evidence": "room21.crm points to comm88.ogg, composer speaks about bath sound effects without saying his name. Reading inferred from the spelling in his commentary credit.",
-    "status": "pending audio"
+    "evidence": "speech.vox comm140.ogg at 00:12. Mark Yohalem names Nathaniel after Victor and James. Keep the English first-name reading in room21.crm, comm88 bath caption.",
+    "status": "reviewed, keep the confirmed reading or original full Latin credit"
   },
   {
     "id": "ee34b1a11238a671-1",
@@ -804,7 +738,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Article before stressed he.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "3096477fe5089301-1",
@@ -816,10 +750,7 @@
         "scene": "game28.dta",
         "word": 32319,
         "speakerHint": "GetT",
-        "previous": [
-          "-cable",
-          "&401 The cable carries the pulse to the computer."
-        ],
+        "previous": ["-cable", "&401 The cable carries the pulse to the computer."],
         "next": [
           "&402 The computer decodes the information and displays it on the monitor.",
           "SENSOR PLANS"
@@ -829,19 +760,13 @@
         "scene": "game28.dta",
         "word": 119441,
         "speakerHint": "GetT",
-        "previous": [
-          "-connector",
-          "-cable"
-        ],
-        "next": [
-          "SYSTEM USER",
-          "SYSTEM USER"
-        ]
+        "previous": ["-connector", "-cable"],
+        "next": ["SYSTEM USER", "SYSTEM USER"]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "2e134aad4a7da248-1",
@@ -857,10 +782,7 @@
           "&2062 I can't see anything to do with it.",
           "&2063 There's nothing worth bothering with."
         ],
-        "next": [
-          "&35 There's no time for that.",
-          "&439 It's completely fried."
-        ]
+        "next": ["&35 There's no time for that.", "&439 It's completely fried."]
       },
       {
         "scene": "game28.dta",
@@ -870,10 +792,7 @@
           "&2062 I can't see anything to do with it.",
           "&2063 There's nothing worth bothering with."
         ],
-        "next": [
-          "&35 There's no time for that.",
-          "&439 It's completely fried."
-        ]
+        "next": ["&35 There's no time for that.", "&439 It's completely fried."]
       },
       {
         "scene": "game28.dta",
@@ -883,15 +802,12 @@
           "&2062 I can't see anything to do with it.",
           "&2063 There's nothing worth bothering with."
         ],
-        "next": [
-          "&1107 Hey, you.",
-          "&439 It's completely fried."
-        ]
+        "next": ["&1107 Hey, you.", "&439 It's completely fried."]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Infinitive in the sense of leaving something alone.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "b093d03f2eb8be38-1",
@@ -903,23 +819,14 @@
         "scene": "game28.dta",
         "word": 127724,
         "speakerHint": "cBee",
-        "previous": [
-          "character_bee_interact",
-          "&10 Can't you see I'm trying to spin down?"
-        ],
-        "next": [
-          "",
-          "SYSTEM RESET"
-        ]
+        "previous": ["character_bee_interact", "&10 Can't you see I'm trying to spin down?"],
+        "next": ["", "SYSTEM RESET"]
       },
       {
         "scene": "room20.crm",
         "word": 23369,
         "speakerHint": "Character::SayT",
-        "previous": [
-          "&9 And there are worse things to lose than a power core.",
-          "&2183 Wait!"
-        ],
+        "previous": ["&9 And there are worse things to lose than a power core.", "&2183 Wait!"],
         "next": [
           "&10 *distortion*",
           "&188 Dunno what you've been up to, tyro, but yer poking at the wrong socket."
@@ -928,7 +835,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "bee10–11 to Horatio, triggered again after ego2183. The preceding direct masculine address fixes the target.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "24292169cced696c-1",
@@ -944,10 +851,7 @@
           "&596 He'll just gun me down.",
           "&708 No.  It's time to go to the tower and finish this."
         ],
-        "next": [
-          "&1397 There's nothing more for us down there.",
-          "&1115 (I'd be seen.)"
-        ]
+        "next": ["&1397 There's nothing more for us down there.", "&1115 (I'd be seen.)"]
       },
       {
         "scene": "game28.dta",
@@ -957,10 +861,7 @@
           "&596 He'll just gun me down.",
           "&708 No.  It's time to go to the tower and finish this."
         ],
-        "next": [
-          "&1115 (I'd be seen.)",
-          "&596 He'll just gun me down."
-        ]
+        "next": ["&1115 (I'd be seen.)", "&596 He'll just gun me down."]
       },
       {
         "scene": "game28.dta",
@@ -970,10 +871,7 @@
           "&596 He'll just gun me down.",
           "&708 No.  It's time to go to the tower and finish this."
         ],
-        "next": [
-          "&1397 There's nothing more for us down there.",
-          "&1115 (I'd be seen.)"
-        ]
+        "next": ["&1397 There's nothing more for us down there.", "&1115 (I'd be seen.)"]
       },
       {
         "scene": "game28.dta",
@@ -983,10 +881,7 @@
           "&708 No.  It's time to go to the tower and finish this.",
           "&1397 There's nothing more for us down there."
         ],
-        "next": [
-          "&1115 (I'd be seen.)",
-          "&596 He'll just gun me down."
-        ]
+        "next": ["&1115 (I'd be seen.)", "&596 He'll just gun me down."]
       },
       {
         "scene": "game28.dta",
@@ -996,28 +891,19 @@
           "&596 He'll just gun me down.",
           "&708 No.  It's time to go to the tower and finish this."
         ],
-        "next": [
-          "&1115 (I'd be seen.)",
-          "&596 He'll just gun me down."
-        ]
+        "next": ["&1115 (I'd be seen.)", "&596 He'll just gun me down."]
       },
       {
         "scene": "room32.crm",
         "word": 2298,
         "speakerHint": "cEgo",
-        "previous": [
-          "firstloadroom32",
-          "&891 Well, boss, somewhere in there is our power core."
-        ],
-        "next": [
-          "&2203 It's already open.",
-          "xxxx"
-        ]
+        "previous": ["firstloadroom32", "&891 Well, boss, somewhere in there is our power core."],
+        "next": ["&2203 It's already open.", "xxxx"]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Infinitive, match 1336f5d5befb1381-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "0f0e22e7e4225096-1",
@@ -1029,10 +915,7 @@
         "scene": "game28.dta",
         "word": 322242,
         "speakerHint": "cEgo",
-        "previous": [
-          "&1129 Let's cut a little cable off.",
-          "&1130 No need to cut it again."
-        ],
+        "previous": ["&1129 Let's cut a little cable off.", "&1130 No need to cut it again."],
         "next": [
           "&1466 The energy sensor requires a sodium iodide crystal connected to a cable, which in turn needs to be connected to a CPU and a monitor.",
           "&965 Maybe some day the transmitter will give us a power source in return, huh, boss?"
@@ -1054,7 +937,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "805cc24c513b74c6-1",
@@ -1064,7 +947,7 @@
     "context": [],
     "question": "Is the name supported by recorded speech?",
     "evidence": "comm45. Match the full Latin credit of 132b4e1bbb69a32f-1. Avoid giving a conflicting surname.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "fefb4ef90bb1632c-1",
@@ -1076,10 +959,7 @@
         "scene": "room2.crm",
         "word": 2558,
         "speakerHint": "cEgo",
-        "previous": [
-          "&1525 We need to get to engineering.",
-          "&264 So? What's the plan, boss?"
-        ],
+        "previous": ["&1525 We need to get to engineering.", "&264 So? What's the plan, boss?"],
         "next": [
           "&40 Or we could just take the train to Metropol and live in luxury!",
           "&30 First of all, there is no train to Metropol, and, second, even with full charges, we can't just walk there."
@@ -1088,7 +968,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Infinitive, match 1336f5d5befb1381-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "59bfcf5d5394924e-1",
@@ -1100,10 +980,7 @@
         "scene": "room28.crm",
         "word": 5217,
         "speakerHint": "cEgo",
-        "previous": [
-          "&1671 A broken robot I dragged out of the junkpile.",
-          "robohotexchange"
-        ],
+        "previous": ["&1671 A broken robot I dragged out of the junkpile.", "robohotexchange"],
         "next": [
           "&165 Yeah -- it works great.",
           "&1670 It's actually made of hard plastic, not glass."
@@ -1112,7 +989,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "f094e6b48370e278-1",
@@ -1136,7 +1013,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Infinitive, match 1336f5d5befb1381-1.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "74c4adc192aae978-1",
@@ -1148,123 +1025,69 @@
         "scene": "room41.crm",
         "word": 1508,
         "speakerHint": "cHench",
-        "previous": [
-          "&17 I've heard enough.",
-          "&18 This meeting is adjourned."
-        ],
-        "next": [
-          "&5 Charity, only you can save your builder.",
-          "&4 What do you mean?"
-        ]
+        "previous": ["&17 I've heard enough.", "&18 This meeting is adjourned."],
+        "next": ["&5 Charity, only you can save your builder.", "&4 What do you mean?"]
       },
       {
         "scene": "room41.crm",
         "word": 6511,
         "speakerHint": "cHench",
-        "previous": [
-          "&53 But I did, Crispin.",
-          "&54 You see, I have guns of my own."
-        ],
-        "next": [
-          "&914 You've *got* to be kidding me.",
-          "&915 Didn't we kill this thing, boss?"
-        ]
+        "previous": ["&53 But I did, Crispin.", "&54 You see, I have guns of my own."],
+        "next": ["&914 You've *got* to be kidding me.", "&915 Didn't we kill this thing, boss?"]
       },
       {
         "scene": "room41.crm",
         "word": 20615,
         "speakerHint": "cHench",
-        "previous": [
-          "&1908 It would have no effect.",
-          "&1897 They're shut tight."
-        ],
-        "next": [
-          "&10 HALT.",
-          "&1909 It's a dead monitor."
-        ]
+        "previous": ["&1908 It would have no effect.", "&1897 They're shut tight."],
+        "next": ["&10 HALT.", "&1909 It's a dead monitor."]
       },
       {
         "scene": "room41.crm",
         "word": 21124,
         "speakerHint": "cHench",
-        "previous": [
-          "&1897 They're shut tight.",
-          "&10 HALT."
-        ],
-        "next": [
-          "&1909 It's a dead monitor.",
-          "generator_look_generatorroom41"
-        ]
+        "previous": ["&1897 They're shut tight.", "&10 HALT."],
+        "next": ["&1909 It's a dead monitor.", "generator_look_generatorroom41"]
       },
       {
         "scene": "room43.crm",
         "word": 2547,
         "speakerHint": "cHench",
-        "previous": [
-          "&143 It is the \"Voice of Metropol.\"",
-          "&1917 A radio receiver."
-        ],
-        "next": [
-          "&1918 I can't use the transmitter to send a message.",
-          "&1919 This ends now."
-        ]
+        "previous": ["&143 It is the \"Voice of Metropol.\"", "&1917 A radio receiver."],
+        "next": ["&1918 I can't use the transmitter to send a message.", "&1919 This ends now."]
       },
       {
         "scene": "room45.crm",
         "word": 6781,
         "speakerHint": "cHench",
-        "previous": [
-          "&1813 (Crispin, get ready.  I'm going to try something.)",
-          "Text only"
-        ],
-        "next": [
-          "Text only",
-          "&10 HALT."
-        ]
+        "previous": ["&1813 (Crispin, get ready.  I'm going to try something.)", "Text only"],
+        "next": ["Text only", "&10 HALT."]
       },
       {
         "scene": "room45.crm",
         "word": 6896,
         "speakerHint": "cHench",
-        "previous": [
-          "&10 HALT.",
-          "Text only"
-        ],
-        "next": [
-          "Text only",
-          "&10 HALT."
-        ]
+        "previous": ["&10 HALT.", "Text only"],
+        "next": ["Text only", "&10 HALT."]
       },
       {
         "scene": "room45.crm",
         "word": 7178,
         "speakerHint": "cHench",
-        "previous": [
-          "&10 HALT.",
-          "Text only"
-        ],
-        "next": [
-          "&1814 (Now!)",
-          "&924 Well, that was fun."
-        ]
+        "previous": ["&10 HALT.", "Text only"],
+        "next": ["&1814 (Now!)", "&924 Well, that was fun."]
       },
       {
         "scene": "room50.crm",
         "word": 11515,
         "speakerHint": "cHench",
-        "previous": [
-          "Primordia and failure.",
-          "We tricked him."
-        ],
-        "next": [
-          "&14 DO NOT ATTEMPT TO FLEE.",
-          "&15 TERMINATION AUTHORIZED."
-        ]
+        "previous": ["Primordia and failure.", "We tricked him."],
+        "next": ["&14 DO NOT ATTEMPT TO FLEE.", "&15 TERMINATION AUTHORIZED."]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "henc10 repeated in rooms 41, 43, 45 and 50 across different addressees. Infinitive command avoids assuming a female listener.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "9644f8c1241c4f6c-1",
@@ -1276,10 +1099,7 @@
         "scene": "room41.crm",
         "word": 2004,
         "speakerHint": "cMTV",
-        "previous": [
-          "&5 I . . . I do not see how that would be my fault.",
-          "&14 Oh, come now."
-        ],
+        "previous": ["&5 I . . . I do not see how that would be my fault.", "&14 Oh, come now."],
         "next": [
           "&16 You have tried, but you have failed.",
           "&17 That is because Arbiter built you to fail."
@@ -1288,7 +1108,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "mtv14–18. MetroMind addresses Charity, then refers to her sister. Feminine singular, final tav.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "54d289c13a8f9b8d-1",
@@ -1300,10 +1120,7 @@
         "scene": "room41.crm",
         "word": 2034,
         "speakerHint": "cMTV",
-        "previous": [
-          "&14 Oh, come now.",
-          "&15 You have tried to persuade Arbiter to make peace."
-        ],
+        "previous": ["&14 Oh, come now.", "&15 You have tried to persuade Arbiter to make peace."],
         "next": [
           "&17 That is because Arbiter built you to fail.",
           "&18 In the end, neither you nor your sister can change his mind."
@@ -1312,7 +1129,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "mtv14–18. MetroMind addresses Charity, then refers to her sister. Feminine singular, final tav.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "7dcfc0845509a618-1",
@@ -1336,7 +1153,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Crispin addresses MetroMind explicitly as feminine singular.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "ee499feb689a4c62-1",
@@ -1348,19 +1165,13 @@
         "scene": "room41.crm",
         "word": 14710,
         "speakerHint": "cHench",
-        "previous": [
-          "&192 Go ahead.",
-          "&1897 They're shut tight."
-        ],
-        "next": [
-          "room41_hench",
-          "&1898 She's dead."
-        ]
+        "previous": ["&192 Go ahead.", "&1897 They're shut tight."],
+        "next": ["room41_hench", "&1898 She's dead."]
       }
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "Same henc10 recording with exclamation point.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "bd67bce579baa2ec-1",
@@ -1384,7 +1195,7 @@
     ],
     "question": "Check the current wording and pointing against the surrounding scene.",
     "evidence": "ego1910, mtv137–138. MetroMind rejects the claim that one generator powers the city.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "dec34358099576e3-1",
@@ -1396,19 +1207,13 @@
         "scene": "room69.crm",
         "word": 16738,
         "speakerHint": "Credits",
-        "previous": [
-          "The AGS Community",
-          " "
-        ],
-        "next": [
-          "Andrea Lynn Kaplan-Chambers",
-          "Barbara Hunt"
-        ]
+        "previous": ["The AGS Community", " "],
+        "next": ["Andrea Lynn Kaplan-Chambers", "Barbara Hunt"]
       }
     ],
     "question": "Is the name supported by recorded speech?",
-    "evidence": "room21.crm points to comm88.ogg, composer speaks about bath sound effects without saying his name. Reading inferred from the spelling in his commentary credit.",
-    "status": "pending audio"
+    "evidence": "speech.vox comm140.ogg at 00:12. Mark Yohalem names Nathaniel after Victor and James. Keep the English first-name reading in room21.crm, comm88 bath caption.",
+    "status": "reviewed, keep the confirmed reading or original full Latin credit"
   },
   {
     "id": "3e531241db18f474-1",
@@ -1420,14 +1225,8 @@
         "scene": "room16.crm",
         "word": 6453,
         "speakerHint": "i_abe",
-        "previous": [
-          "&1467 Very funny.",
-          "&1458 Are you telling me to go jump in a lake, boss?"
-        ],
-        "next": [
-          "Philosophy behind Primordia.",
-          "The title."
-        ]
+        "previous": ["&1467 Very funny.", "&1458 Are you telling me to go jump in a lake, boss?"],
+        "next": ["Philosophy behind Primordia.", "The title."]
       }
     ],
     "question": "Is the name supported by recorded speech?",
@@ -1444,19 +1243,13 @@
         "scene": "room21.crm",
         "word": 15350,
         "speakerHint": "i_nathan",
-        "previous": [
-          "Mushmouth.",
-          "Car doors and talking robots."
-        ],
-        "next": [
-          "Drums and the underworks.",
-          "first_enter_shellfactor_22"
-        ]
+        "previous": ["Mushmouth.", "Car doors and talking robots."],
+        "next": ["Drums and the underworks.", "first_enter_shellfactor_22"]
       }
     ],
     "question": "Is the name supported by recorded speech?",
-    "evidence": "room21.crm points to comm88.ogg, composer speaks about bath sound effects without saying his name. Reading inferred from the spelling in his commentary credit.",
-    "status": "pending audio"
+    "evidence": "speech.vox comm140.ogg at 00:12. Mark Yohalem names Nathaniel after Victor and James. Keep the English first-name reading in room21.crm, comm88 bath caption.",
+    "status": "reviewed, keep the confirmed reading or original full Latin credit"
   },
   {
     "id": "4741ab7bf443d29c-1",
@@ -1468,19 +1261,13 @@
         "scene": "room23.crm",
         "word": 5946,
         "speakerHint": "i_abe",
-        "previous": [
-          "&2197 I was going to say \"helpful.\"",
-          "&241 Not gonna happen."
-        ],
-        "next": [
-          "clarity_first_cutscenelong",
-          "&1641 MetroMind."
-        ]
+        "previous": ["&2197 I was going to say \"helpful.\"", "&241 Not gonna happen."],
+        "next": ["clarity_first_cutscenelong", "&1641 MetroMind."]
       }
     ],
     "question": "Is the name supported by recorded speech?",
     "evidence": "comm46 and bloo23. The name of the game series is pronounced Blackwell.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "58507800597c6d7f-1",
@@ -1496,10 +1283,7 @@
           "&1198 Now that I have it, I'd rather keep it.",
           "&1644 It's been completely stripped of any useful parts."
         ],
-        "next": [
-          "Sarah has a funny laugh.",
-          "Sturpert?"
-        ]
+        "next": ["Sarah has a funny laugh.", "Sturpert?"]
       },
       {
         "scene": "room56.crm",
@@ -1509,10 +1293,7 @@
           "&1198 Now that I have it, I'd rather keep it.",
           "&1644 It's been completely stripped of any useful parts."
         ],
-        "next": [
-          "Sarah has a funny laugh.",
-          "Sturpert?"
-        ]
+        "next": ["Sarah has a funny laugh.", "Sturpert?"]
       }
     ],
     "question": "Is the name supported by recorded speech?",
@@ -1533,10 +1314,7 @@
           "&1644 It's been completely stripped of any useful parts.",
           "Abe sings about Clarity."
         ],
-        "next": [
-          "Sturpert?",
-          "Tells it like it is."
-        ]
+        "next": ["Sturpert?", "Tells it like it is."]
       },
       {
         "scene": "room56.crm",
@@ -1546,15 +1324,12 @@
           "&1644 It's been completely stripped of any useful parts.",
           "Abe sings about Clarity."
         ],
-        "next": [
-          "Sturpert?",
-          "Tells it like it is."
-        ]
+        "next": ["Sturpert?", "Tells it like it is."]
       }
     ],
     "question": "Is the name supported by recorded speech?",
     "evidence": "comm45. Dave Gilbert pronounces the actress’s first name with the vowel in Sarah, not a Hebrew biblical name.",
-    "status": "integrated, pending scene review"
+    "status": "integrated into editable catalog, scene verification outstanding"
   },
   {
     "id": "8b6820fe4c8c33ef-1",
@@ -1570,10 +1345,7 @@
           "&1474 No way -- you *know* how hard it is to get sand out of my chassis, boss!",
           "&2202 It would be easier to just dig it up."
         ],
-        "next": [
-          "Local versus remote voice acting.",
-          "Coming up with a style."
-        ]
+        "next": ["Local versus remote voice acting.", "Coming up with a style."]
       }
     ],
     "question": "Is the name supported by recorded speech?",
@@ -1587,7 +1359,386 @@
     "hebrew": "דִּבְרֵי הַיּוֹצְרִים[[מוּזִיקָה: Nathaniel Chambers",
     "context": [],
     "question": "Is the name supported by recorded speech?",
-    "evidence": "room21.crm points to comm88.ogg, composer speaks about bath sound effects without saying his name. Reading inferred from the spelling in his commentary credit.",
-    "status": "pending audio"
+    "evidence": "speech.vox comm140.ogg at 00:12. Mark Yohalem names Nathaniel after Victor and James. Keep the English first-name reading in room21.crm, comm88 bath caption.",
+    "status": "reviewed, keep the confirmed reading or original full Latin credit"
+  },
+  {
+    "id": "ae6fa57028378634-1",
+    "scene": "room20.crm",
+    "source": "&2183 Wait!",
+    "hebrew": "&2183 חַכִּי!",
+    "context": [
+      {
+        "scene": "room20.crm",
+        "word": 23255,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&8 But that welcome can be taken away.",
+          "&9 And there are worse things to lose than a power core."
+        ],
+        "next": ["&11 Slag off.", "&10 *distortion*"]
+      }
+    ],
+    "question": "Who is Horatio asking to wait?",
+    "evidence": "bee7–9, ego2183, bee11 and leop188. Female MetroMind warns Horatio through a male robot, then its original voice returns. Keep feminine wait and masculine dismissal.",
+    "status": "reviewed, current wording supported"
+  },
+  {
+    "id": "635e8d5e0a696993-1",
+    "scene": "room16.crm",
+    "source": "&308 Yeah, I could slap some duct-tape on it and wear it over my head.",
+    "hebrew": "&308 כֵּן, אֲנִי יָכוֹל לְהַדְבִּיק עָלֶיהָ קְצָת סֶרֶט דָּבִיק וְלַחְבֹּשׁ אוֹתָהּ עַל הָרֹאשׁ.",
+    "context": [
+      {
+        "scene": "room16.crm",
+        "word": 4557,
+        "speakerHint": "cEgo",
+        "previous": ["&307 Nothing worth salvaging.", "&260 What about that big glass bowl?"],
+        "next": ["&309 I don't think so.", "Zak reference."]
+      }
+    ],
+    "question": "What would Horatio wear?",
+    "evidence": "ego307, cris260, ego308–309. Crispin explicitly proposes a glass bowl. The feminine suffix refers to קערה.",
+    "status": "reviewed, current wording supported"
+  },
+  {
+    "id": "53ca60c03facee39-1",
+    "scene": "room33.crm",
+    "source": "&574 What did you just do to him?!",
+    "hebrew": "&574 מָה עוֹלַלְתָּ לוֹ עַכְשָׁו?!",
+    "context": [
+      {
+        "scene": "room33.crm",
+        "word": 2396,
+        "speakerHint": "cCrispin",
+        "previous": [
+          "&6 Records indicate an outstanding assessment of five megacycles.",
+          "&7 One megacycle will now be redeemed."
+        ],
+        "next": [
+          "&8 This one is not programmed to respond to queries.",
+          "&9 Unauthorized literature detected."
+        ]
+      }
+    ],
+    "question": "Who did something to whom?",
+    "evidence": "gree6–7, cris574 and gree8–9. Keep masculine address for the Greeter per the subsequent description. The male object is Horatio.",
+    "status": "reviewed audio, confirm visually in game"
+  },
+  {
+    "id": "0142284965c765a9-1",
+    "scene": "room60.crm",
+    "source": "&2347 I have my old comrade, now in arms.",
+    "hebrew": "&2347 אִתִּי חֲבֵרִי הַוָּתִיק, עַכְשָׁו גַּם בַּעַל זְרוֹעוֹת.",
+    "context": [
+      {
+        "scene": "room60.crm",
+        "word": 6408,
+        "speakerHint": "cEgo",
+        "previous": ["&2345 But now", "&2346 I am not alone."],
+        "next": [
+          "&2348 My new friend, freed from the crushing weight of Metropol.",
+          "&2349 And all those who have come looking for a new start."
+        ]
+      },
+      {
+        "scene": "room67.crm",
+        "word": 4255,
+        "speakerHint": "cLamplighter",
+        "previous": [
+          "&2319 For her, it might have been a happier ending:",
+          "&2320 to die in service of her builder and her code."
+        ],
+        "next": [
+          "&2348 My new friend, freed from the crushing weight of Metropol.",
+          "&2349 And all those who have come looking for a new start."
+        ]
+      }
+    ],
+    "question": "What is the arms pun and who is the new friend?",
+    "evidence": "ego2344–49. The first reference is to the number of hands. Crispin answers as the old friend. Keep his literal arms and Clarity as the new companion, subject to confirmation of both branches in rooms 60 and 67.",
+    "status": "reviewed audio, confirm visually in game"
+  },
+  {
+    "id": "a68d4d7266f3d183-1",
+    "scene": "room60.crm",
+    "source": "&2348 My new friend, freed from the crushing weight of Metropol.",
+    "hebrew": "&2348 חֲבֶרְתִּי הַחֲדָשָׁה, שֶׁהִשְׁתַּחְרְרָה מֵהָעֹל הַמּוֹחֵץ שֶׁל מֶטְרוֹפּוֹל.",
+    "context": [
+      {
+        "scene": "room60.crm",
+        "word": 6454,
+        "speakerHint": "cEgo",
+        "previous": ["&2346 I am not alone.", "&2347 I have my old comrade, now in arms."],
+        "next": [
+          "&2349 And all those who have come looking for a new start.",
+          "&1499 You know, boss, I never thought I'd say it, but . . ."
+        ]
+      },
+      {
+        "scene": "room67.crm",
+        "word": 4555,
+        "speakerHint": "cLamplighter",
+        "previous": [
+          "&2320 to die in service of her builder and her code.",
+          "&2347 I have my old comrade, now in arms."
+        ],
+        "next": [
+          "&2349 And all those who have come looking for a new start.",
+          "&1499 You know, boss, I never thought I'd say it, but. . ."
+        ]
+      }
+    ],
+    "question": "What is the arms pun and who is the new friend?",
+    "evidence": "ego2344–49. The first reference is to the number of hands. Crispin answers as the old friend. Keep his literal arms and Clarity as the new companion, subject to confirmation of both branches in rooms 60 and 67.",
+    "status": "reviewed audio, confirm visually in game"
+  },
+  {
+    "id": "20b32d50c8f834ba-1",
+    "scene": "game28.dta",
+    "source": "&141 Would you rather he had put it on a spike?",
+    "hebrew": "&141 הָיִיתָ מַעֲדִיף שֶׁיְּשַׁפֵּד אֶת רֹאשָׁהּ עַל יָתֵד?",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 317484,
+        "speakerHint": "cMTV",
+        "previous": ["mmroofmtvdeflep_once", "&140 She left Scraper no choice."],
+        "next": ["&2099 Why?", "&1299 Futile."]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 318211,
+        "speakerHint": "cMMRoof",
+        "previous": ["mmroofmtvdeflep_once", "&140 She left Scraper no choice."],
+        "next": ["&2099 Why?", "&1299 Futile."]
+      }
+    ],
+    "question": "Which object would Scraper put on a spike?",
+    "evidence": "mtv140 and mtv141 follow the discussion of the victim. The recording says only it. Verify the pictured object before treating the head as established.",
+    "status": "reviewed audio, confirm visually in game"
+  },
+  {
+    "id": "560ab805ed16516a-1",
+    "scene": "game28.dta",
+    "source": "&1 Terminate unwanted discourage immediately.",
+    "hebrew": "&1 הַפְסֵק מִיָּד שִׂיחַ בִּלְתִּי רָצוּי.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 334567,
+        "speakerHint": "cGurvey",
+        "previous": ["cgurvey_Interact()", "&2128 Excuse me --"],
+        "next": [
+          "&1311 I don't think he wants to talk, boss.",
+          "&1311 I don't think he wants to talk, boss."
+        ]
+      }
+    ],
+    "question": "Did the caption mishear discourse?",
+    "evidence": "ego2128, gurv1, cris1311. The recorded line actually says discourage. Crispin confirms refusal to speak. Hebrew conveys the intended meaning, losing the malformed word.",
+    "status": "reviewed, current wording supported"
+  },
+  {
+    "id": "afaeca0f06c11a4d-1",
+    "scene": "game28.dta",
+    "source": "&81 MetroMind's ICE daemons have already detected this unit's unauthorized possession of contraband data and unauthorized use of system resources.",
+    "hebrew": "&81 שֵׁדֵי הַקֶּרַח שֶׁל מֶטְרוֹמַיְנְד כְּבָר זִהוּ שֶׁיְּחִידָה זוֹ מַחֲזִיקָה בִּנְתוּנִים אֲסוּרִים לְלֹא הַרְשָׁאָה וּמִשְׁתַּמֶּשֶׁת בְּמַשְׁאַבֵּי הַמַּעֲרֶכֶת לְלֹא הַרְשָׁאָה.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 89321,
+        "speakerHint": "cMemento",
+        "previous": [
+          "&79 <SystemUser> is mistaken.",
+          "&80 <SystemUser> can neither cause, nor prevent, this unit's destruction."
+        ],
+        "next": ["&82 Destruction is inevitable.", "&818 I see."]
+      }
+    ],
+    "question": "Does the recording pronounce ICE as an acronym or a word?",
+    "evidence": "meme81 says ice. Keep the double meaning of שדי הקרח.",
+    "status": "reviewed, current wording supported"
+  },
+  {
+    "id": "019309b9f0f1ddac-1",
+    "scene": "game28.dta",
+    "source": "&73 RUINED!",
+    "hebrew": "&73 הָרוּס!",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 95101,
+        "speakerHint": "cAlpha",
+        "previous": ["&1133 It's only a blinking light.", "Voice only"],
+        "next": [" RUINED!", "&66   RUINED!"]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 12322,
+        "speakerHint": "cAlpha",
+        "previous": ["&72 Ruined.", "&126 But. . . ."],
+        "next": [
+          "&127 Well, so much for \"no hard feelings.\"",
+          "&128 I don't think we'll be getting any power from those two, boss."
+        ]
+      }
+    ],
+    "question": "What is ruined in each branch?",
+    "evidence": "alph73 and beta66 shout a single word. The preceding script changes with the branch. Verify the physical referent on screen.",
+    "status": "reviewed audio, confirm visually in game"
+  },
+  {
+    "id": "c33472e5a969edde-1",
+    "scene": "dictionary",
+    "source": "&66 RUINED!",
+    "hebrew": "&66 הָרוּס!",
+    "context": [],
+    "question": "What is ruined in each branch?",
+    "evidence": "alph73 and beta66 shout a single word. The preceding script changes with the branch. Verify the physical referent on screen.",
+    "status": "reviewed audio, confirm visually in game"
+  },
+  {
+    "id": "a8f7955f3010f367-1",
+    "scene": "game28.dta",
+    "source": " RUINED!",
+    "hebrew": " הָרוּס!",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 95129,
+        "speakerHint": "cAlpha",
+        "previous": ["Voice only", "&73 RUINED!"],
+        "next": ["&66   RUINED!", "&483 We don't have anything to talk about right now."]
+      }
+    ],
+    "question": "What is ruined in each branch?",
+    "evidence": "alph73 and beta66 shout a single word. The preceding script changes with the branch. Verify the physical referent on screen.",
+    "status": "reviewed audio, confirm visually in game"
+  },
+  {
+    "id": "5bcccea46871f0ed-1",
+    "scene": "game28.dta",
+    "source": "&66   RUINED!",
+    "hebrew": "&66   הָרוּס!",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 95159,
+        "speakerHint": "cBeta",
+        "previous": ["&73 RUINED!", " RUINED!"],
+        "next": ["&483 We don't have anything to talk about right now.", "Text only"]
+      }
+    ],
+    "question": "What is ruined in each branch?",
+    "evidence": "alph73 and beta66 shout a single word. The preceding script changes with the branch. Verify the physical referent on screen.",
+    "status": "reviewed audio, confirm visually in game"
+  },
+  {
+    "id": "6604ecc2779a266d-1",
+    "scene": "game28.dta",
+    "source": "&5 SURRENDER.",
+    "hebrew": "&5 הִכָּנַע.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 303565,
+        "speakerHint": "cHench",
+        "previous": ["&2093 Scraper!", "&2094 Under the Refuge Rule, we are entitled to --"],
+        "next": ["&1432 He'll just gun me down.", "scraper_reporter_crispin"]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 81099,
+        "speakerHint": "cHench",
+        "previous": ["&833 Maybe she can --", "&4 UNAUTHORIZED ENTRY DETECTED."],
+        "next": ["&1484 (Hide!)", "&127 Have you learned anything more?"]
+      },
+      {
+        "scene": "room50.crm",
+        "word": 11752,
+        "speakerHint": "cHench",
+        "previous": ["&15 TERMINATION AUTHORIZED.", "&1873 What do you want?"],
+        "next": ["&16 DEACTIVATE.", "&17 INTEGRATE."]
+      }
+    ],
+    "question": "Is Scraper addressing the player or the party?",
+    "evidence": "henc5, henc10, henc14, henc15 are short command recordings. Horatio answers in room 50 but is accompanied. Check the party composition and staging.",
+    "status": "reviewed audio, confirm visually in game"
+  },
+  {
+    "id": "615dc8209999e7b3-1",
+    "scene": "room50.crm",
+    "source": "&14 DO NOT ATTEMPT TO FLEE.",
+    "hebrew": "&14 אַל תְּנַסֶּה לִבְרֹחַ.",
+    "context": [
+      {
+        "scene": "room50.crm",
+        "word": 11662,
+        "speakerHint": "cHench",
+        "previous": ["We tricked him.", "&10 HALT."],
+        "next": ["&15 TERMINATION AUTHORIZED.", "&1873 What do you want?"]
+      }
+    ],
+    "question": "Is Scraper addressing the player or the party?",
+    "evidence": "henc5, henc10, henc14, henc15 are short command recordings. Horatio answers in room 50 but is accompanied. Check the party composition and staging.",
+    "status": "reviewed audio, confirm visually in game"
+  },
+  {
+    "id": "e2d51c88fb25961e-1",
+    "scene": "game28.dta",
+    "source": "&111 Now ya wanna trade scrap, yer welcome to.",
+    "hebrew": "&111 עַכְשָׁו, אִם אַתֶּם רוֹצִים לְהַחְלִיף גְּרוּטָאוֹת, בְּבַקָּשָׁה.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 35992,
+        "speakerHint": "cLeopold",
+        "previous": [
+          "&109 I don't know the Council.",
+          "&110 An' sure as rust follows rain, I don't know any Council Code."
+        ],
+        "next": ["&112 But I'm through tradin' words.", ""]
+      }
+    ],
+    "question": "Does Leopold invite Clarity or the group to trade?",
+    "evidence": "leop108–112. Clarity has just challenged Leopold, who addresses the group on several occasions. Audio does not establish number.",
+    "status": "reviewed audio, confirm visually in game"
+  },
+  {
+    "id": "c91e93b6675d688f-1",
+    "scene": "game28.dta",
+    "source": "&175 Well, she's drained.",
+    "hebrew": "&175 טוֹב, הוּא מְרוֹקָן.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 245400,
+        "speakerHint": "cLeopold",
+        "previous": ["&174 She's a fine, fine micro fuel cell.", "&1258 What's the catch?"],
+        "next": ["&1003 I guess that makes it \"free of charge.\"", "&334 *sigh*"]
+      }
+    ],
+    "question": "Does the source she refer to a female character?",
+    "evidence": "leop174 explicitly identifies a micro fuel cell. Keep masculine Hebrew for תא דלק.",
+    "status": "reviewed, current wording supported"
+  },
+  {
+    "id": "578f4674152ac9e2-1",
+    "scene": "game28.dta",
+    "source": "taps",
+    "hebrew": "בְּרָזִים",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 183115,
+        "speakerHint": "barlabel",
+        "previous": ["", "mug"],
+        "next": ["arm", "note"]
+      }
+    ],
+    "question": "Are taps controls or fixtures?",
+    "evidence": "ego1383 explicitly describes oil dispensing. Keep ברזים.",
+    "status": "reviewed, current wording supported"
   }
 ]

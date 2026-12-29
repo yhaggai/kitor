@@ -4,7 +4,7 @@
 
 Steam build 27697428. The Windows x64 launcher embeds the verified patch, checks the game files and uses temporary settings and saves. The Steam installation is read-only. Use Play.cmd as described in launcher/README.txt. Windows gameplay awaits the owner's test. The release gate remains closed.
 
-GPT-6 reviewed subtitle evidence and corrected 43 keyed entries in editorial-edits.json. Reasoning effort was unavailable. See subtitle-review.json for the queue. Nathaniel's name remains inferred from a written credit. Fourteen additional sprites include all map labels. See ASSET-AUDIT.md for exclusions. Shared title, environmental and keypad sprites remain Hebrew while installed.
+GPT-6 reviewed subtitle evidence and corrected 43 keyed entries in editorial-edits.json. Reasoning effort was unavailable. See subtitle-review.json for the queue. All 61 names were checked against the audio, including Nathaniel in comm140.ogg. Fourteen additional sprites include all map labels. See ASSET-AUDIT.md for exclusions. Shared title, environmental and keypad sprites remain Hebrew while installed.
 
 From a fresh checkout, first run `bun kitor/tools/hydrate_patch_inputs.ts --manifest patches-workspace/primordia/he/patch.universal.candidate.json` at the repository root.
 
@@ -192,3 +192,12 @@ GPT-6 passes 83–85 cover three diagnostics, Cornelius and 9 of 77 kiosk pages.
 GPT-6 passes 86–95 completed all 77 kiosk pages. Source (l) is a digit substitute in the bitmap font and shown as (א) for part one. English input is deliberate. After building, run node kiosk-width.ts and node kiosk-clues.ts. These read back compact glyphs and compiled strings, estimate wrapping for the two Dunes entries and check puzzle clues in simulated RTL order. Test typing, auto-wrap, font selection and puzzle progression in both kiosk states in play. At 7170 drafts, 12 tests, typecheck, readback, token checks, 31 slots with 370 glyphs, achievements, captions, datapouch and kiosk checks passed.
 
 GPT-6 passes 96–98 completed the remaining action labels, non-voiced dialogue, names, diagnostics and a preservation review. Reasoning effort unavailable. Of 8079 rows, 7227 have targets including 154 exact source matches (credits, puzzle strings and other unchanged content). The remaining 431 GameOnce-only keys and 421 reviewed non-targets in preserved.csv are excluded. Run node catalog.ts. The build checks all stable IDs, duplicate consistency, omissions and protected keys. Run node uses.ts "$R/ac2game.dat" against the clean game to recheck 89 compiled scripts, event keys and 247 labels. Static checks at this milestone passed for dictionary, token order, 31 slots with 370 glyphs, kiosk, captions, datapouch, achievements, typecheck and 12 tests. In play check action concatenation, prime-number layout, kiosk search and character names set by scripts. Translation of a name in the dictionary does not guarantee the script requests translation.
+
+## Managed preview checks
+
+The debug registry pins the universal ZIP by checksum and sets publish to false. Build it from the repository root with
+`bun kitor/tools/build_patch_packages.ts --universal --output patches-workspace/primordia/he/dist patches-workspace/primordia/he/patch.universal.candidate.json`.
+
+With an entitled Steam session, the opt-in test downloads into a temporary library and checks detection, installation, the resolved native executable and rollback. Allow at least 5 GB. Run
+`cargo test --locked --manifest-path kitor/src-tauri/Cargo.toml --lib primordia_managed_steam_preview -- --ignored --nocapture`.
+The macOS test passed on 2026-12-29. The separate playable copy was checked for Hebrew title, selector, startup instructions and wrapped dialogue with Crispin. Managed GUI launch, native Windows play, the production editor submission and remaining scene checks in SUBTITLE-REVIEW.md are pending.
