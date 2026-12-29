@@ -20,17 +20,17 @@
       "patches": [
         {
           "language": "he",
-          "version": "0.2.3",
+          "version": "0.2.4",
           "author": "Kitor",
           "description": "גרסת בדיקה עם כתוביות מנוקדות וממשק בעברית. הדיבוב באנגלית. עברית מחליפה את האפשרות להונגרית.",
           "publish": false,
           "source_type": "local-preview",
           "download_url": "local-preview://primordia",
-          "filename": "primordia-he-0.2.3.zip",
+          "filename": "primordia-he-0.2.4.zip",
           "release_revision": 1,
           "install_manifest": "patch.json",
-          "checksum": "4a2501aa405f388d4ed09fb52696bb87cc0408707d06ce99d3a57b3874f4bf79",
-          "file_size": 4596924,
+          "checksum": "fea8c0dedf1b080e8a16a8866cf19533684f03965ed7bdca2da31e39b0e02897",
+          "file_size": 4788614,
           "supported_builds": [
             {
               "store": "steam",

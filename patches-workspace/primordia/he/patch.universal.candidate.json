@@ -3,8 +3,8 @@
   "release_revision": 1,
   "scummvm_id": "primordia",
   "language": "he",
-  "version": "0.2.3",
-  "filename": "primordia-he-0.2.3.zip",
+  "version": "0.2.4",
+  "filename": "primordia-he-0.2.4.zip",
   "platforms": {
     "windows": {
       "files": [
@@ -24,12 +24,12 @@
           "path": "Primordia.ags",
           "operation": "modify",
           "original_sha256": "fa3eef90277fa9c918ea6f53e8edc47810361d16544eb1d3f80cef1b2d2346be",
-          "installed_sha256": "e64ced1f1f6740b18e34c7ee1941d0e923ecd6b6447cce97ef7fe54a9406753c",
+          "installed_sha256": "aa6055faf46d51ed15bd4ec504a2588d275f0629f4ceac51556ba2cb563f7b2b",
           "source": {
             "kind": "reconstruct",
             "input": "Primordia.ags",
             "path": "payload/archive.json",
-            "sha256": "8a8ce7e0dc02ff47d1ed20222325dbaf1ddce3c921a0f20ec5c52615aa0b5e38"
+            "sha256": "eea2c57766ae04d466cdda159455958a98f92d1e3cba2affaf2ca7dcbdb82a9d"
           }
         },
         {
@@ -46,11 +46,11 @@
         {
           "path": "Hebrew.tra",
           "operation": "install",
-          "installed_sha256": "ad2690011c38fa83c7b8338d24ab2dcc44e4a22f95342dbfc7ece78bc54743ee",
+          "installed_sha256": "75dcafdf8d5cdc81a39c3a299162d46e8538dec3ba08f52e9b490651e8590ed0",
           "source": {
             "kind": "copy",
             "path": "payload/Hebrew.tra",
-            "sha256": "ad2690011c38fa83c7b8338d24ab2dcc44e4a22f95342dbfc7ece78bc54743ee"
+            "sha256": "75dcafdf8d5cdc81a39c3a299162d46e8538dec3ba08f52e9b490651e8590ed0"
           }
         }
       ]
@@ -73,12 +73,12 @@
           "path": "ac2game.dat",
           "operation": "modify",
           "original_sha256": "fa3eef90277fa9c918ea6f53e8edc47810361d16544eb1d3f80cef1b2d2346be",
-          "installed_sha256": "e64ced1f1f6740b18e34c7ee1941d0e923ecd6b6447cce97ef7fe54a9406753c",
+          "installed_sha256": "aa6055faf46d51ed15bd4ec504a2588d275f0629f4ceac51556ba2cb563f7b2b",
           "source": {
             "kind": "reconstruct",
             "input": "ac2game.dat",
             "path": "payload/archive.json",
-            "sha256": "8a8ce7e0dc02ff47d1ed20222325dbaf1ddce3c921a0f20ec5c52615aa0b5e38"
+            "sha256": "eea2c57766ae04d466cdda159455958a98f92d1e3cba2affaf2ca7dcbdb82a9d"
           }
         },
         {
@@ -95,11 +95,11 @@
         {
           "path": "Hebrew.tra",
           "operation": "install",
-          "installed_sha256": "ad2690011c38fa83c7b8338d24ab2dcc44e4a22f95342dbfc7ece78bc54743ee",
+          "installed_sha256": "75dcafdf8d5cdc81a39c3a299162d46e8538dec3ba08f52e9b490651e8590ed0",
           "source": {
             "kind": "copy",
             "path": "payload/Hebrew.tra",
-            "sha256": "ad2690011c38fa83c7b8338d24ab2dcc44e4a22f95342dbfc7ece78bc54743ee"
+            "sha256": "75dcafdf8d5cdc81a39c3a299162d46e8538dec3ba08f52e9b490651e8590ed0"
           }
         }
       ]

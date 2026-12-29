@@ -1,5 +1,9 @@
 # Primordia Hebrew beta
 
+## Candidate 0.2.4
+
+Corrected Hebrew alignment in setup and warning panels. The in-game guide uses the compact kiosk font to keep text above Continue.
+
 ## Candidate 0.2.3
 
 Steam build 27697428. The Windows x64 launcher embeds the verified patch, checks the game files and uses temporary settings and saves. The Steam installation is read-only. Use Play.cmd as described in launcher/README.txt. Windows gameplay awaits the owner's test. The release gate remains closed.

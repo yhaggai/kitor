@@ -16,3 +16,7 @@ kitor/patches/registry.json text eol=lf
 patches-workspace/the-first-tree/he/the-first-tree-contributions.csv whitespace=cr-at-eol,-blank-at-eol
 patches-workspace/the-first-tree/he/subtitles_en.xml whitespace=cr-at-eol,-blank-at-eol
 patches-workspace/firewatch/he/catalog.csv whitespace=cr-at-eol,-blank-at-eol
+
+# Registry validation compares the generated files byte for byte on both OSes.
+kitor/patches/registry.schema.json text eol=lf
+kitor/src-tauri/src/services/registry_vocabulary.rs text eol=lf
