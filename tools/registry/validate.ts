@@ -19,9 +19,13 @@ try {
   );
   const missing = registry.games
     .map((game) => game.scummvm_id)
-    .filter((id) => !isDescriptionText(descriptions[id]?.description));
+    .filter(
+      (id) =>
+        !isDescriptionText(descriptions[id]?.description) ||
+        !isDescriptionText(descriptions[id]?.descriptionEn)
+    );
   if (missing.length) {
-    throw new Error("Missing or invalid Hebrew game descriptions: " + missing.join(", "));
+    throw new Error("Missing or invalid Hebrew or English game descriptions: " + missing.join(", "));
   }
   if (process.argv.includes("--write-schema")) {
     writeFileSync(schemaPath, generated);
