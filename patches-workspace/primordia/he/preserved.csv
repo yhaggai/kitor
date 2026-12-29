@@ -1,0 +1,422 @@
+id,english,reason
+95b1eff14118e86a-1,de robots,language-specific text or alias
+98fd6ac6f4691383-1,Deutsche ^bersetzung,language-specific text or alias
+9b67e15f271a91f8-1,Jonas,language-specific text or alias
+9e74f67e4c85c13e-1,Technische Unterst}tzung und Korrekturlesen,language-specific text or alias
+cac906a47b80c0f4-1,Flavien 'Flappie' Gaillard,language-specific text or alias
+df7aeb8ec067e835-1,Florian Keller,language-specific text or alias
+0b51a0aecbe39efe-1,RNA,language-specific text or alias
+bf476acd7d6dc1ac-1,JeNoVaViRuS,language-specific text or alias
+f661f4b1d740af31-1,Sonst w{re mir Shakespeare duch die Lappen gegangen!,language-specific text or alias
+83ae81e33fdff26c-1,Hungarian translation,language-specific text or alias
+a7b6dc314f8ce630-1,"Linea Endre ""warg""",language-specific text or alias
+dc4eb398f2300788-1,&1009 Mein Energiekern wurde von einem gro~en Roboter gestohlen --,language-specific text or alias
+51665eb62950a6d0-1,"&1270 Okay, soviel zu ""vielleicht auch nicht.""",language-specific text or alias
+54513c5c112788eb-1,Bleibe dir treu,language-specific text or alias
+8337a9eef67c272d-1,bateria,language-specific text or alias
+d465f35be4668b58-1,batterie,language-specific text or alias
+0accd6db3c2f2a1a-1,cr$ne,language-specific text or alias
+1e7c980fac7fa1e6-1,RASPADOR,language-specific text or alias
+1defb4a16b421398-1,LEY DE ASILO,language-specific text or alias
+fd747fd6cda4942a-1,ROGA,language-specific text or alias
+42c4c029e0fdaa7d-1,LINEA ROGA,language-specific text or alias
+badc194db2c72e19-1,zug,language-specific text or alias
+50edb564bbf1c4f0-1,locomotive,language-specific text or alias
+1fc80525b5ea583f-1,locomotora,language-specific text or alias
+adc0e57fd3b0432c-1,bouton,language-specific text or alias
+6e078cd7b3fe085a-1,ferraille,language-specific text or alias
+c22aecb641e3cc15-1,panzer,language-specific text or alias
+11b62529c77d4b28-1,usar,language-specific text or alias
+dbd3a49d0d906b4e-1,en,language-specific text or alias
+c3821bd3d4c1e1df-1, &mettre    ,language-specific text or alias
+dbcc61eb9d12a7fb-1,Qui es-tu ?,language-specific text or alias
+cfe434d013ac514f-1,Traducci^n al Castellano:,language-specific text or alias
+5e65eb5a398cbb3e-1,Eduardo Moreno Mart|n 'walas74',language-specific text or alias
+b9cfbf54d7496a69-1,&575 @Oye!,language-specific text or alias
+eca60ffb32cf217c-1,&921  . . .  bilinen bu mesele . . .,language-specific text or alias
+b1907fdc8b23491d-1,&922 Bilinmeyenüretimi.,language-specific text or alias
+c747c235e705e695-1,200 robot,language-specific text or alias
+4079e0acbf11bb8e-1,Gimbal'ªn motoru,language-specific text or alias
+784768022410b5e7-1,tasarªmªna,language-specific text or alias
+2e4e2ef45604a0c4-1,moteur,language-specific text or alias
+50f7becde477bb50-1,draw,script state and comparison literal
+2348f99874421257-1,open,script state and comparison literal
+7abcebc43e689cd3-1,DIRECTIVE,script state and comparison literal
+39b36d38d6eb03c8-1,Condition,script state and comparison literal
+6cc3fa6d50d874ca-1,d   ,script state and comparison literal
+c2139bd560b5e22d-1,i         ,script state and comparison literal
+d982309a461bcc3a-1,1921,script state and comparison literal
+846aa4c6d31fbf56-1,SNAP,script state and comparison literal
+2e1cfa82b035c26c-1,empty,script state and comparison literal
+140bedbf9c3f6d56-1,none,script state and comparison literal
+f79d7d24558304d8-1,sand,script state and comparison literal
+03ecab669ba200ba-1,metal,script state and comparison literal
+99f7855eb789dfec-1,wood,script state and comparison literal
+dc3d50da8dac041f-1,stone,script state and comparison literal
+b0c911b069d45509-1,uwoods,script state and comparison literal
+fa84550e9395b901-1,usand,script state and comparison literal
+98064706a301da49-1,WH,script state and comparison literal
+68d0766ae14980da-1,SH,script state and comparison literal
+5385e17c8f356916-1,FL,script state and comparison literal
+84ed3cf343eb39fb-1,BO,script state and comparison literal
+3a1208de7e66f170-1,fafa,script state and comparison literal
+6b5f40c09215713a-1,1920,script state and comparison literal
+c3eefb58d7c42440-1,closed,script state and comparison literal
+26ded0381cd50f5e-1,WELCOME,kiosk input and topic identifiers
+36e65c39f83b8df9-1,HOME,kiosk input and topic identifiers
+23e04084df125efc-1,HISTORY,kiosk input and topic identifiers
+8f861f3335822269-1,GREAT TOWER,kiosk input and topic identifiers
+b5e647a68e1016bd-1,COUNCIL TOWER,kiosk input and topic identifiers
+5f6ea61a0e2f64bb-1,ROBOT COUNCIL,kiosk input and topic identifiers
+6cfdfabd7fa6e200-1,COUNCIL,kiosk input and topic identifiers
+f3fce77b6fec141a-1,MAIN STREET,kiosk input and topic identifiers
+4bd59d759cdf0a96-1,METROPOLITAN CATHEDRAL,kiosk input and topic identifiers
+bcb923f1f1253a34-1,CATHEDRAL,kiosk input and topic identifiers
+d985bf56e12129e1-1,CRIER COUNCILBUILT,kiosk input and topic identifiers
+3d5d92a1f077c2cd-1,CRIER,kiosk input and topic identifiers
+61e1ab234f5f03b8-1,THE CRIER,kiosk input and topic identifiers
+1c02cf55b33c8a9c-1,CENTRAL STATION,kiosk input and topic identifiers
+9e85ff92b3dc2d87-1,TRAIN STATION,kiosk input and topic identifiers
+bec2945057d768fc-1,COURTHOUSE,kiosk input and topic identifiers
+2fd0566a4f1bdc6f-1,OLD COURTHOUSE,kiosk input and topic identifiers
+211c504d909c8e5d-1,ARBITER'S COURTHOUSE,kiosk input and topic identifiers
+a8f736c703896632-1,STARPORT,kiosk input and topic identifiers
+4f27d55354e6ae15-1,ROCKET LAUNCHPADS,kiosk input and topic identifiers
+3c5edf17420e7070-1,ROCKET,kiosk input and topic identifiers
+1310dcf4b85781c4-1,LAUNCHPADS,kiosk input and topic identifiers
+32914998697e9138-1,ROCKET LAUNCHPAD,kiosk input and topic identifiers
+7b53a7f036dfe46e-1,PORTSIDE,kiosk input and topic identifiers
+da06016fa41cf85f-1,ARBITER,kiosk input and topic identifiers
+e359dbf0ab94ea1b-1,STEEPLE,kiosk input and topic identifiers
+668f56a5a4f9dafc-1,HUMANIST,kiosk input and topic identifiers
+93f296f225ddff7d-1,HUMANISM,kiosk input and topic identifiers
+cb587e4fb09392db-1,MAN,kiosk input and topic identifiers
+2e6fbfea8122c23a-1,HUMANS,kiosk input and topic identifiers
+ec751a71391e89c2-1,MEN,kiosk input and topic identifiers
+3da82bda0cddd078-1,MANKIND,kiosk input and topic identifiers
+53708cc2d758c0e6-1,HUMAN,kiosk input and topic identifiers
+f95c2fb2674042ab-1,LANDMARKS,kiosk input and topic identifiers
+24448051800ac179-1,WAR OF THE FOUR CITIES,kiosk input and topic identifiers
+b6b8d78626a44788-1,WAR,kiosk input and topic identifiers
+2287c356a87bcee0-1,OTHER CITIES,kiosk input and topic identifiers
+e5503c88f3bcb7e5-1,CITIES,kiosk input and topic identifiers
+44f3fcdd41c21d6c-1,CHARITY,kiosk input and topic identifiers
+9307090e896fc83c-1,CLARITY,kiosk input and topic identifiers
+1157b95d0896975e-1,STURNWEILERBUILT,kiosk input and topic identifiers
+18d12287e7a6d2b6-1,OBLIQUE,kiosk input and topic identifiers
+865839d4a557d3db-1,METROPOLITAN LAW,kiosk input and topic identifiers
+db55fd8365c1c305-1,LAWS,kiosk input and topic identifiers
+cf9c1d2ba1f90d3a-1,LAW,kiosk input and topic identifiers
+f0fee3e7733b528d-1,REFUGE RULE,kiosk input and topic identifiers
+6d6441a3204becdd-1,CREATED,kiosk input and topic identifiers
+02c9143f4156cdf7-1,LIES,kiosk input and topic identifiers
+42b4cd60e1d90d6a-1,ESCAPE,kiosk input and topic identifiers
+4bdb810bec4f45ac-1,REDLIEN,kiosk input and topic identifiers
+e95cf687b7744396-1,COUNCIL CODE,kiosk input and topic identifiers
+89f42a1e5e729bd3-1,CORRUPT DATA ELIMINATION PLAN,kiosk input and topic identifiers
+2aec099846513832-1,CDEP,kiosk input and topic identifiers
+141f2a0cc9fda72a-1,PRIMER,kiosk input and topic identifiers
+e0d0adc74c8be52a-1,PROGRESS,kiosk input and topic identifiers
+6296b289899c5978-1,PROGRESSIVE,kiosk input and topic identifiers
+566b8c97bcbe7247-1,UNDERWORKS,kiosk input and topic identifiers
+665d998270647c7a-1,SHELL,kiosk input and topic identifiers
+71a032c6cb74d23c-1,SHELLS,kiosk input and topic identifiers
+4c79c61c70cf4e80-1,EFFICIENCY INITIATIVE,kiosk input and topic identifiers
+2d999f8636e3a1b9-1,WAR OF THE FOUR CITIES (2),kiosk input and topic identifiers
+5082bd114c14008b-1,WAR OF THE FOUR CITIES (1),kiosk input and topic identifiers
+565eac93164dfb7d-1,LANDMARKS (1),kiosk input and topic identifiers
+ef0ed72fea88f2d6-1,LANDMARKS (2),kiosk input and topic identifiers
+7a1a042c5df74fa4-1,LANDMARKS (3),kiosk input and topic identifiers
+2736c9e3bb12244f-1,METROMIND (l),kiosk input and topic identifiers
+9d7fbf11cae36e27-1,METROMIND (2),kiosk input and topic identifiers
+38b8e76e06e374b6-1,METROMIND MANBUILT,kiosk input and topic identifiers
+2b04247c1d27a18d-1,MEMORIOUS MANBUILT,kiosk input and topic identifiers
+cb6636fd9a2d171e-1,SCRAPER,kiosk input and topic identifiers
+d1e1b323f734a060-1,XYZZY,kiosk input and topic identifiers
+1d3d71b08c835681-1,ORACLE,kiosk input and topic identifiers
+ad739637c93c3638-1,PRIMORDIUM,kiosk input and topic identifiers
+ce02cccda2155f85-1,PRIMORDIAL,kiosk input and topic identifiers
+d0bfc264a534d48e-1,MUNICIPA,kiosk input and topic identifiers
+3e1f18db78001a06-1,URBANI,kiosk input and topic identifiers
+18f954859aa3fdd9-1,CIVITAS,kiosk input and topic identifiers
+e467118d9a1189fe-1,HORUS,kiosk input and topic identifiers
+b1bd815989688fc9-1,STURNWEILER,kiosk input and topic identifiers
+09bf688028f31665-1,MEMORIOUS,kiosk input and topic identifiers
+330f26dcf36fc077-1,METROMIND,kiosk input and topic identifiers
+be00235a757aa35d-1,ART,kiosk input and topic identifiers
+59bdfe0b30b5dfbb-1,CYCLES,kiosk input and topic identifiers
+45158e0c6d170ec0-1,MEGACYCLES,kiosk input and topic identifiers
+e969d1872b2621a0-1,MEMORIUS,kiosk input and topic identifiers
+f50e84d74770c918-1,ODALISQUE,kiosk input and topic identifiers
+70b98fcbaa1b62fb-1,ONTOLOGISCH,kiosk input and topic identifiers
+8f5187465abf7988-1,METROPOL,kiosk input and topic identifiers
+d2e2adf7177b7a8a-1,_,layout marker or punctuation
+62b67e1f685b7fef-1,>,layout marker or punctuation
+245843abef9e72e7-1,[,layout marker or punctuation
+cdb4ee2aea69cc6a-1,.,layout marker or punctuation
+5ec1f7e700f37c3d-1,..,layout marker or punctuation
+ab5df625bc76dbd4-1,...,layout marker or punctuation
+a9253dc8529dd214-1,\,layout marker or punctuation
+cfae0d4248f7142f-1,],layout marker or punctuation
+74cd9ef9c7e15f57-1,^,layout marker or punctuation
+7ace431cb61584cb-1,~,layout marker or punctuation
+1de4d95a81eb1780-1,608,numeric code or value
+83eaf4dc5e19bcbe-1,652,numeric code or value
+7b2c21ead1522776-1,817,numeric code or value
+fa2b7af0a811b9ac-1,212,numeric code or value
+00bebc5be79d19e1-1,671,numeric code or value
+ff2ccb6ba423d356-1,159,numeric code or value
+eaa1938017b2d55e-1,894,numeric code or value
+2ac9a6746aca543a-1,000,numeric code or value
+5feceb66ffc86f38-1,0,numeric code or value
+6b86b273ff34fce1-1,1,numeric code or value
+26d1c63c2861b182-1,4402,numeric code or value
+9c80d3de185ee862-1,4803,numeric code or value
+7300b047e7a8a380-1,0675,numeric code or value
+582c0168ba17eac4-1,1026,numeric code or value
+d80eae6e96d148b3-1,137,numeric code or value
+758eab24e3672ffb-1,0137,numeric code or value
+8cfecd937a9328ec-1,1379,numeric code or value
+81a4373c77b042b7-1,1378,numeric code or value
+2a1d1388f992dbca-1,1377,numeric code or value
+f3fc4fc7ae34fab1-1,1376,numeric code or value
+07e9bba1c63a7a01-1,1370,numeric code or value
+d818f221cbcb7016-1,1375,numeric code or value
+117019447c8cafa1-1,1374,numeric code or value
+16c6411a67ff85c3-1,1373,numeric code or value
+a2144767f33525b4-1,1372,numeric code or value
+b2493a6306594432-1,1371,numeric code or value
+9af15b336e6a9619-1,0000,numeric code or value
+c67bc18bc151730c-1,6734,numeric code or value
+97b2df85b9cd4686-1,0518,numeric code or value
+258f31fc369c1710-1,5180,numeric code or value
+bd6486743ec2d65c-1,5185,numeric code or value
+71c7b596811785ea-1,6325,numeric code or value
+d4735e3a265e16ee-1,2,numeric code or value
+4e07408562bedb8b-1,3,numeric code or value
+4b227777d4dd1fc6-1,4,numeric code or value
+ef2d127de37b942b-1,5,numeric code or value
+e7f6c011776e8db7-1,6,numeric code or value
+7902699be42c8a8e-1,7,numeric code or value
+2c624232cdd22177-1,8,numeric code or value
+19581e27de7ced00-1,9,numeric code or value
+4a44dc15364204a8-1,10,numeric code or value
+4fc82b26aecb47d2-1,11,numeric code or value
+6b51d431df5d7f14-1,12,numeric code or value
+3fdba35f04dc8c46-1,13,numeric code or value
+22fe047777c4d00c-1,0040,numeric code or value
+3cd7fb32828b99f5-1,0400,numeric code or value
+0591b59c1bdd9acd-1,0004,numeric code or value
+b090147020e03353-1,4000,numeric code or value
+8d969eef6ecad3c2-1,123456,numeric code or value
+a659b60d246dce8d-1,German,language selector
+3411059cb8e0660e-1,Spanish,language selector
+7458199fe97a1840-1,French,language selector
+ba118bf7fc9c1aed-1,English,language selector
+58801e6907f0ab9d-1,Hungarian,language selector
+fe1d9c7db3762da6-1,Italian,language selector
+6e7aac65db011246-1,Turkish,language selector
+999acdd7501d4651-1,Espa{ol,language selector
+aece6c7370fe9fc2-1,Magyar,language selector
+b56084bddf919606-1,Türkçe,language selector
+801cfe0fa1182664-1,Deutsch,language selector
+fbac7cc2c6084631-1,Fran{ais,language selector
+ca978112ca1bbdca-1,a,letter and wiring tokens
+3e23e8160039594a-1,b,letter and wiring tokens
+2e7d2c03a9507ae2-1,c,letter and wiring tokens
+18ac3e7343f01689-1,d,letter and wiring tokens
+3f79bb7b435b0532-1,e,letter and wiring tokens
+252f10c83610ebca-1,f,letter and wiring tokens
+cd0aa9856147b6c5-1,g,letter and wiring tokens
+aaa9402664f1a41f-1,h,letter and wiring tokens
+559aead08264d579-1,A,letter and wiring tokens
+58bb119c35513a45-1,AA,letter and wiring tokens
+472e73d796e20aa8-1,AC,letter and wiring tokens
+768921a22b8e190c-1,BC,letter and wiring tokens
+24349c8054862cb8-1,BD,letter and wiring tokens
+4b650e5c4785025d-1,CA,letter and wiring tokens
+bf7b0ead279760f8-1,CB,letter and wiring tokens
+cf3abc8326646b99-1,DB,letter and wiring tokens
+af1c08098cf119bb-1,aA,letter and wiring tokens
+81acaafba961bb83-1,Aa,letter and wiring tokens
+08389ec21e094342-1,aC,letter and wiring tokens
+44296048028f384f-1,Ac,letter and wiring tokens
+4c227a10eef61806-1,bC,letter and wiring tokens
+52a56685b7c6a79d-1,Bc,letter and wiring tokens
+784685ceb9c3ff77-1,bD,letter and wiring tokens
+acd66eda7d288be9-1,Bd,letter and wiring tokens
+b40bedb5b06e505a-1,cA,letter and wiring tokens
+d324ce7a31685a38-1,Ca,letter and wiring tokens
+194ce0a334d5d937-1,cB,letter and wiring tokens
+c60c4dbd55b71c32-1,Cb,letter and wiring tokens
+0a276e36c919a771-1,Db,letter and wiring tokens
+ba71adaf55525691-1,dB,letter and wiring tokens
+961b6dd3ede3cb8e-1,aa,letter and wiring tokens
+f45de51cdef30991-1,ac,letter and wiring tokens
+1e0bbd6c686ba050-1,bc,letter and wiring tokens
+5e657ff6158d3e2a-1,bd,letter and wiring tokens
+6959097001d10501-1,ca,letter and wiring tokens
+103d6254a6d94bac-1,cb,letter and wiring tokens
+7bdc25d1694ef984-1,db,letter and wiring tokens
+2d711642b726b044-1,x,letter and wiring tokens
+df7e70e5021544f4-1,B,letter and wiring tokens
+6b23c0d5f35d1b11-1,C,letter and wiring tokens
+3f39d5c348e5b79d-1,D,letter and wiring tokens
+a9f51566bd6705f7-1,E,letter and wiring tokens
+f67ab10ad4e4c531-1,F,letter and wiring tokens
+333e0a1e27815d0c-1,G,letter and wiring tokens
+a83dd0ccbffe39d0-1,I,letter and wiring tokens
+6da43b944e494e88-1,J,letter and wiring tokens
+86be9a55762d316a-1,K,letter and wiring tokens
+72dfcfb0c470ac25-1,L,letter and wiring tokens
+8ce86a6ae65d3692-1,N,letter and wiring tokens
+c4694f2e93d5c4e7-1,O,letter and wiring tokens
+5c62e091b8c0565f-1,P,letter and wiring tokens
+4ae81572f06e1b88-1,Q,letter and wiring tokens
+8c2574892063f995-1,R,letter and wiring tokens
+e632b7095b0bf32c-1,T,letter and wiring tokens
+a25513c7e0f6eaa8-1,U,letter and wiring tokens
+de5a6f78116eca62-1,V,letter and wiring tokens
+fcb5f40df9be6bae-1,W,letter and wiring tokens
+4b68ab3847feda7d-1,X,letter and wiring tokens
+18f5384d58bcb1bb-1,Y,letter and wiring tokens
+bbeebd879e1dff69-1,Z,letter and wiring tokens
+68e14ec49b13d457-1,$SAVEGAMEDIR$/ENGV.tmp,file or configuration literal
+3ad6e63e6e927320-1,$INSTALLDIR$/ENGV.tmp,file or configuration literal
+5fee566c99a08f13-1,$SAVEGAMEDIR$/prog.pri,file or configuration literal
+491a033025bfcd98-1,acsetup.cfg,file or configuration literal
+9d6d19bd062fc9d8-1,gfxfilter,file or configuration literal
+9baf3a40312f3984-1,max,file or configuration literal
+af6896aeaed74057-1,EnteredRoom%d,file or configuration literal
+429a207e417149b6-1,Data/f1.vpf,file or configuration literal
+43c1f89825d6ccf8-1,Data/f2.vpf,file or configuration literal
+3d2b34239231789e-1,Data/f3.vpf,file or configuration literal
+74eaa0516dbd8d3a-1,scrnshot%d.bmp,file or configuration literal
+e3254251ba173e28-1,$SAVEGAMEDIR$/%s,file or configuration literal
+2045b03da277140a-1,defaultdriver,file or configuration literal
+5965ebbadccd2d7f-1,dx5,file or configuration literal
+993177bada4f818c-1,defaultdriver=D3D,file or configuration literal
+0830352cb937157f-1,driver=D3D9,file or configuration literal
+361ff46d315f7beb-1,d3d,file or configuration literal
+4696c4f469023f4b-1,defaultdriver=DX5,file or configuration literal
+38793664610a5211-1,driver=DX5,file or configuration literal
+9d8bfdea24659c37-1,gfxfilter=max,file or configuration literal
+eebfb5c9c4ad3461-1,gfxfilter=StdScale2,file or configuration literal
+7f7dc3db2a909bc4-1,gfxfilter=StdScale3,file or configuration literal
+fd4a51837a5382b6-1,gfxfilter=StdScale4,file or configuration literal
+0e1742475ad17847-1,notruecolor,file or configuration literal
+25222ca8affacc37-1,%d,format or timer template
+f684c73cba75b2ba-1,%s,format or timer template
+9fb147141c835252-1,%c,format or timer template
+74fcc23bec82e2e5-1,%4d %4d %s,format or timer template
+84f308ef4c64fd07-1,&%d  ,format or timer template
+089ab047d8ea2b5a-1,RAWTIME,format or timer template
+a417aa4975c55a9b-1,HH,format or timer template
+b2dd460cc9707138-1,%02d,format or timer template
+44bd7ae60f478fae-1,H,format or timer template
+839f5a01576e1ebc-1,MM,format or timer template
+08f271887ce94707-1,M,format or timer template
+0e6fac6a3ad129a6-1,SS,format or timer template
+8de0b3c47f112c59-1,S,format or timer template
+48a353c19c18903d-1,%d ,format or timer template
+d237f4c47d16d9bd-1, %d,format or timer template
+dbeaee05407accd0-1,%s%s,format or timer template
+02cfe6c0dd1a3729-1,%s[%s,format or timer template
+1389b5c2cffcd94f-1,&%d %s,format or timer template
+7a03010defe79fc3-1,%s %s %s %s,format or timer template
+561accf1ad812409-1,%s %s %s[%s,format or timer template
+8a977da5cd5bd994-1,%s %s,format or timer template
+b0c5b5adb57b4ab1-1,%d%d%d,format or timer template
+e298de003cf7657a-1,%d.  %s,format or timer template
+06b7b18efec4b0c1-1,            %d,format or timer template
+4d4fecddf9443259-1,&%d ,format or timer template
+19dcea20f010da18-1,Credits module 1.13 by SSH,module identifier
+4901ba33184c2e93-1,KEEPINGITREEL,achievement identifier
+680565def9879253-1,DEFRAGMENTED,achievement identifier
+f73170b674fe9b29-1,CALLMEDAVID,achievement identifier
+76c714889d079e2a-1,PEEPINGTOM,achievement identifier
+47e892529da15ab5-1,ROBOMITZVAH,achievement identifier
+0d9e33d794d0638d-1,KNOTCUTTER,achievement identifier
+0636b6bd8d795f0c-1,WINGMAN,achievement identifier
+2f43d1e8c9fa62f2-1,MULTITASKER,achievement identifier
+33608d3a4d85f79f-1,LAWYERHERO,achievement identifier
+b658265c35e74bdb-1,KNOWITALL,achievement identifier
+46433d8ff82e9383-1,GHOSTWHISPERER,achievement identifier
+e1532e9c023da2bf-1,KEEPINGTHEFAITH,achievement identifier
+12114070d389b9b4-1,MELTEDHEART,achievement identifier
+9a3d02515e5c830e-1,THREEMUSKETEERS,achievement identifier
+a9828f4555d2830d-1,COURTING,achievement identifier
+07cf4377e2f0021f-1,CUSTARD,achievement identifier
+2f9ba107149905cd-1,OPENSESAME,achievement identifier
+40f4c1046f1b8b68-1,MACHINA,achievement identifier
+fbdca113614fa1ee-1,SACRIFICE,achievement identifier
+2fca71e1bb1a58eb-1,CHARGEDUP,achievement identifier
+2c9e62396b8a33a8-1,NEEDLE,achievement identifier
+770160b59344d7be-1,NOTBLUFFING,achievement identifier
+9ccc4b0c1d377a4c-1,TOOMUCHPOWER,achievement identifier
+74c7baf97375dd4e-1,THANATOS,achievement identifier
+f6f3918986164de5-1,FLY,achievement identifier
+e7eae9fbca9e1d97-1,FUTILE,achievement identifier
+51e5563237b25cb3-1,LIVEFREE,achievement identifier
+af4d04c0625a3274-1,TOGETHER,achievement identifier
+5d8947a77bd11e43-1,@SCORE@  ,GUI placeholder
+b584df841ace5f3b-1,New Button,GUI placeholder
+8f9a69f05e8a0d77-1,@TOTALSCORE@,GUI placeholder
+146ee7e6a7711121-1,New Label,GUI placeholder
+cb3f91d54eee30e5-1,---,GUI placeholder
+64cde93f0035ba82-1,H   mm  ss,GUI placeholder
+3869683091856178-1,new label,GUI placeholder
+47eb909e0b1cfaf5-1,123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890,GUI placeholder
+2481a63c85a62cf8-1,xxxx,GUI placeholder
+3973e022e93220f9-1,-,GUI placeholder
+ca0af2b5e6593851-1,No hotspot,editor default hotspot
+ff27dff0cb3ffb36-1,Hotspot 5,editor default hotspot
+dfc262224b21629b-1,Hotspot 6,editor default hotspot
+f52534b2dd0283b0-1,Hotspot 7,editor default hotspot
+6f7913a5b99579ed-1,Hotspot 8,editor default hotspot
+172dfe00da4ec32b-1,Hotspot 9,editor default hotspot
+bc17c43fe27e3121-1,Hotspot 10,editor default hotspot
+d626d9c03f5c9764-1,Hotspot 11,editor default hotspot
+8430129edcad83f2-1,Hotspot 12,editor default hotspot
+921c6aec91aaf537-1,Hotspot 13,editor default hotspot
+0e4d75c672e48cb4-1,Hotspot 14,editor default hotspot
+bef7ca7329012845-1,Hotspot 15,editor default hotspot
+4f9ef92b00613cce-1,Hotspot 16,editor default hotspot
+a4fcdf827353656f-1,Hotspot 17,editor default hotspot
+744e25c5f6293fdd-1,Hotspot 18,editor default hotspot
+30f2111d9c34ed53-1,Hotspot 19,editor default hotspot
+5a7cc192d97d53f5-1,Hotspot 20,editor default hotspot
+f6692b5a36064f18-1,Hotspot 21,editor default hotspot
+3edeeb6bf294b913-1,Hotspot 22,editor default hotspot
+d88bb9903fa8abfc-1,Hotspot 23,editor default hotspot
+9e5cdce0bc8725ee-1,Hotspot 24,editor default hotspot
+668c710d146bece5-1,Hotspot 25,editor default hotspot
+c33bfbae265fa5b8-1,Hotspot 26,editor default hotspot
+924caf9c248361a4-1,Hotspot 27,editor default hotspot
+b8946de4165c9502-1,Hotspot 28,editor default hotspot
+1d888bb53b7de316-1,Hotspot 29,editor default hotspot
+f7598726cf0e2bba-1,Hotspot 30,editor default hotspot
+adfe8f358c491bdb-1,Hotspot 31,editor default hotspot
+d701d83c0ef5be90-1,Hotspot 32,editor default hotspot
+e630a3bde44bdc80-1,Hotspot 33,editor default hotspot
+9bef17dfa4cd5350-1,Hotspot 34,editor default hotspot
+165f9ac9c8fcfc1c-1,Hotspot 35,editor default hotspot
+9cb8afbb94bff07d-1,Hotspot 36,editor default hotspot
+4870e405542acab4-1,Hotspot 37,editor default hotspot
+0f89cf9cb667f47f-1,Hotspot 38,editor default hotspot
+c37740845b2a6551-1,Hotspot 39,editor default hotspot
+735ae91c7b64b04f-1,Hotspot 40,editor default hotspot
+50b323c0e8e45c40-1,Hotspot 41,editor default hotspot
+f94166b9327d5c02-1,Hotspot 42,editor default hotspot
+a4f5933588e7cd77-1,Hotspot 43,editor default hotspot
+2f0ecb56b8096bfe-1,Hotspot 44,editor default hotspot
+903db6ff208af015-1,Hotspot 45,editor default hotspot
+14195a1f32368e43-1,Hotspot 46,editor default hotspot
+fb6778a11d69207b-1,Hotspot 47,editor default hotspot
+b7fbc39c8538f997-1,Hotspot 48,editor default hotspot
+fd394f52b03cb2e9-1,Hotspot 49,editor default hotspot
+1d4184150f5f7ee2-1,Hotspot 2,editor default hotspot
+a63f051e05e35f47-1,Hotspot 3,editor default hotspot
+77949b39dcef4239-1,Hotspot 4,editor default hotspot
+d22cf5217e367d28-1,Hotspot 1,editor default hotspot
+9a1575b81f66ff70-1,   OUY.,"legacy Goliath variant, active key is UOY."

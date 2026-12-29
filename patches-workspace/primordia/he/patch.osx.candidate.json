@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "release_revision": 1,
+  "scummvm_id": "primordia",
+  "language": "he",
+  "version": "0.2.2",
+  "filename": "primordia-he-0.2.2.zip",
+  "platforms": {
+    "osx": {
+      "files": [
+        {
+          "path": "ENGV.tmp",
+          "operation": "modify",
+          "original_sha256": "bd7d33f6d6ff02a1876fd00a2b37531fd91aa37da2d6fb3ad45392b4a464f0d3",
+          "installed_sha256": "931c13b8dc9af4c9cfc1fa6b1e09acb6117d3dd436c302624dafc867b9519ef9",
+          "source": {
+            "kind": "reconstruct",
+            "input": "ENGV.tmp",
+            "path": "payload/layout.json",
+            "sha256": "bc45bfc17fc84270256eb2b5cf9a9f686c6c818088210c9ba7cca80eb49fe019"
+          }
+        },
+        {
+          "path": "ac2game.dat",
+          "operation": "modify",
+          "original_sha256": "fa3eef90277fa9c918ea6f53e8edc47810361d16544eb1d3f80cef1b2d2346be",
+          "installed_sha256": "401fa560aadc877c38ddfb5ad637ff6c3bc905127882ddbe8b67bd6675874f3f",
+          "source": {
+            "kind": "reconstruct",
+            "input": "ac2game.dat",
+            "path": "payload/archive.json",
+            "sha256": "2ae88e06edae4b90398ac25e14da61a794a77ed9d4dd4b2c595d6228fb5d836f"
+          }
+        },
+        {
+          "path": "acsetup.cfg",
+          "operation": "modify",
+          "original_sha256": "971e9ee5b180140824e75f7029f0cd7f544497bad586dffab2ba2fc6e4e1c966",
+          "installed_sha256": "d476e601d02977218c968f0a1ac6453c536b1ca225bf500588c91603df1a031f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/acsetup.cfg",
+            "sha256": "d476e601d02977218c968f0a1ac6453c536b1ca225bf500588c91603df1a031f"
+          }
+        },
+        {
+          "path": "Hebrew.tra",
+          "operation": "install",
+          "installed_sha256": "e587f30ee5b8bee670b0e37015355a51fffd4d75e640838dc005a4c801807759",
+          "source": {
+            "kind": "copy",
+            "path": "payload/Hebrew.tra",
+            "sha256": "e587f30ee5b8bee670b0e37015355a51fffd4d75e640838dc005a4c801807759"
+          }
+        }
+      ]
+    }
+  }
+}

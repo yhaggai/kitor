@@ -1,0 +1,47 @@
+name: Primordia Hebrew candidate
+on:
+  push:
+    branches: [primordia-hebrew-check]
+permissions:
+  contents: read
+jobs:
+  candidate:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    env:
+      P: patches-workspace/primordia/he
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+        with:
+          bun-version: "1.3.2"
+      - name: Build both platform plans from verified inputs
+        run: |
+          bun kitor/tools/hydrate_patch_inputs.ts --manifest "$P/patch.universal.candidate.json"
+          bun kitor/tools/build_patch_packages.ts --universal --output dist "$P/patch.universal.candidate.json"
+          bun kitor/tools/build_patch_packages.ts --output dist "$P/patch.universal.candidate.json"
+      - name: Fetch pinned Windows decoder for Kitor lifecycle
+        if: runner.os == 'Windows'
+        run: bun kitor/tools/hydrate_patch_inputs.ts --manifest patches-workspace/pajama/he/patch.json
+      - name: Compile and verify the embedded launcher
+        run: |
+          cargo build --release --locked --manifest-path "$P/launcher/Cargo.toml"
+          "$P/launcher/target/release/primordia-hebrew" --verify
+          if [[ "$RUNNER_OS" == "Windows" ]]; then
+            cp "$P/launcher/target/release/primordia-hebrew.exe" dist/
+            cp "$P/launcher/"{Play.cmd,README.txt} dist/
+          fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: Primordia-Hebrew-${{ runner.os }}
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
