@@ -34,3 +34,17 @@ The [capture notes](https://assets.kitor.click/screenshots/frog-detective-1/revi
 Set FROG_WINDOWS_ROOT to the verified Windows depot root containing the executable and its matching Unity data directory. Set FROG_WINDOWS_BUILD to the verified Steam build ID. The same four Node build steps resolve the five assets from that edition's Addressables catalog and write separate Windows deltas, evidence and patch.windows.candidate.json. Pass that manifest to the shared package builder with --platform windows. Confirm the edition, runtime and launch in Windows before enabling the route or registering its deltas for publishing.
 
 The Steam listing and the scoped Nintendo Switch collection rating are recorded in store-metadata.json. The metadata fields require the newer registry schema that supports Steam tags and age ratings.
+
+## Managed installation checks
+
+The macOS test imported the installed Steam copy into a fresh Kitor database and managed folder. It verified the launch executable under that folder, installed the beta, launched in Hebrew, then relaunched without a language argument. Unity reported Hebrew on both launches. Rollback restored all five original SHA-256 hashes. Separate checks rejected a wrong edition, each missing translation bundle and a Windows-only recipe on macOS.
+
+To repeat the managed local import on macOS, build the ZIP in dist/ as above and run these commands from the repository root. The launch test uses the game's shared language preference.
+
+```sh
+export FROG_STEAM_ROOT="$HOME/Library/Application Support/Steam/steamapps/common/Frog_Detective_1"
+export FROG_VERIFY_LAUNCH=1
+cargo test --manifest-path kitor/src-tauri/Cargo.toml --lib frog_managed_local_import -- --ignored --nocapture
+```
+
+The live download tests use the same candidate recipe and a fresh managed library. Run frog_managed_download for the native Steam connection or frog_client_download for the installed Steam client. The native test waited on macOS Keychain. The Steam client recognized the 1,395-file macOS depot and failed before transferring any bytes. The Windows manifest request also failed. The public catalog remained at revision 6 during verification. Both direct-install routes require fresh download and runtime evidence before enabling publication.
