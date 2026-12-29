@@ -1,4 +1,8 @@
 {
+  "fran-bow": {
+    "en": { "src": "/covers/fran-bow/en.webp" },
+    "he": { "src": "/covers/fran-bow/he.webp" }
+  },
   "firewatch": {
     "en": {
       "src": "https://assets.kitor.click/covers/firewatch/en/7a70a09eccdf.webp",

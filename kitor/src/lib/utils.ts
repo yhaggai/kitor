@@ -12,6 +12,8 @@ export function getCoverSrc(coverUrl: string | null | undefined): string | null 
   if (!coverUrl) return null;
 
   if (
+    coverUrl === "/covers/fran-bow/en.webp" ||
+    coverUrl === "/covers/fran-bow/he.webp" ||
     coverUrl === "/cover-sq6-he.jpg" ||
     coverUrl === "/covers/open-roads/he.webp" ||
     coverUrl === "/covers/open-roads/en.webp"

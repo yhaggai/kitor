@@ -1,0 +1,19 @@
+{
+  "title": "פראן בו",
+  "source_url": "https://store.steampowered.com/app/362680/Fran_Bow/",
+  "reference": "Steam library_600x900.jpg",
+  "method": "imagegen text-localization",
+  "prompt": "Edit this 2:3 Steam cover. Replace only the gold Fran Bow lettering at top with exactly פראן בו in Hebrew, right to left, two words, final long nun ן. Match gold twig calligraphy. Preserve all other artwork and framing exactly.",
+  "review": "Hebrew title reads correctly. The generated cover redraws some details of the characters and background.",
+  "hosting": "bundled",
+  "covers": {
+    "en": {
+      "src": "/covers/fran-bow/en.webp",
+      "sha256": "6c146102878c89954ee8306a9b81eed656122eaa3b538c2e36c384f9e0a1ea60"
+    },
+    "he": {
+      "src": "/covers/fran-bow/he.webp",
+      "sha256": "b9624a0203504accca902d915896db271ea6ea52124adceeb6b437089e67e69a"
+    }
+  }
+}

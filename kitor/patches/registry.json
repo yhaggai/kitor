@@ -1,6 +1,82 @@
 {
   "games": [
     {
+      "scummvm_id": "fran-bow",
+      "title": "Fran Bow",
+      "title_he": "פראן בו",
+      "added_on": "2026-12-29",
+      "steam_app_id": 362680,
+      "discover_without_patch": true,
+      "platforms": {
+        "windows": true,
+        "osx": false
+      },
+      "detection_patterns": {
+        "unique_files": ["Fran Bow.exe"],
+        "file_patterns": []
+      },
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Fran Bow.exe",
+                "Fran Bow_Data/app.info",
+                "Fran Bow_Data/Managed/Assembly-CSharp.dll",
+                "Fran Bow_Data/resources.assets"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Fran Bow_Data/app.info",
+                  "equals": "Killmonday Games AB\nFran Bow",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "windows": {
+                "program": "Fran Bow.exe",
+                "required_files": [
+                  "Fran Bow_Data/app.info",
+                  "Fran Bow_Data/Managed/Assembly-CSharp.dll",
+                  "Fran Bow_Data/resources.assets"
+                ],
+                "env": {
+                  "SteamAppId": "362680",
+                  "SteamGameId": "362680"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "Fran Bow.exe",
+                "required_files": [
+                  "Fran Bow_Data/app.info",
+                  "Fran Bow_Data/Managed/Assembly-CSharp.dll",
+                  "Fran Bow_Data/resources.assets"
+                ],
+                "env": {
+                  "SteamAppId": "362680",
+                  "SteamGameId": "362680"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patches": []
+    },
+    {
       "scummvm_id": "a-short-hike",
       "title": "A Short Hike",
       "title_he": "טִיּוּל קָצָר",
