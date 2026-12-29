@@ -25,6 +25,53 @@
       "english_url": "https://assets.kitor.click/banners/frog-detective-1/en/5d270b3ac7ae.webp"
     },
     {
+      "game_id": "fran-bow",
+      "title": "Fran Bow",
+      "canonical_artwork_id": "fran-bow",
+      "hebrew_title": "פראן בו",
+      "english": {
+        "width": 1920,
+        "height": 620,
+        "sha256": "b03301c5e72eb3120d96e907a881a95e1f09e648c950ff62c8c35a97c01ad634",
+        "bytes": 247980,
+        "object_key": "banners/fran-bow/en/b03301c5e72e.jpg",
+        "url": "https://assets.kitor.click/banners/fran-bow/en/b03301c5e72e.jpg"
+      },
+      "width": 1920,
+      "height": 620,
+      "sha256": "b03301c5e72eb3120d96e907a881a95e1f09e648c950ff62c8c35a97c01ad634",
+      "bytes": 247980,
+      "object_key": "banners/fran-bow/he/b03301c5e72e.jpg",
+      "url": "https://assets.kitor.click/banners/fran-bow/he/b03301c5e72e.jpg",
+      "logo": {
+        "width": 640,
+        "height": 360,
+        "sha256": "397781d5389d6743e2af53c5d2a14b4dd5ecc3fee1ab1df8466f00e6419b4295",
+        "bytes": 56775,
+        "object_key": "banners/fran-bow/en/397781d5389d.png",
+        "url": "https://assets.kitor.click/banners/fran-bow/en/397781d5389d.png"
+      },
+      "logoHe": {
+        "width": 2172,
+        "height": 724,
+        "sha256": "54d7653d373df906f613cda6c8240c201d3ca8ed1c1a84d6a7b2468bea5ddcf3",
+        "bytes": 1615657,
+        "object_key": "banners/fran-bow/he/54d7653d373d.png",
+        "url": "https://assets.kitor.click/banners/fran-bow/he/54d7653d373d.png"
+      },
+      "source": {
+        "edition": "Fran Bow Steam 362680",
+        "retrieved": "2026-12-29",
+        "sourceUrl": "https://store.steampowered.com/app/362680/Fran_Bow/",
+        "landscape": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/362680/library_hero.jpg",
+        "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/362680/logo.png",
+        "method": "OpenAI imagegen, unofficial Hebrew adaptation of the reviewed cover title",
+        "prompt": "Create a transparent high-resolution wide title cutout of the gold Hebrew lettering from image 1. Extract only the exact Hebrew words פראן בו, one line, right-to-left, use precisely the matching letter shapes and positions from image 1, including the long final nun and key-shaped drop. Preserve the thin twig details, gold-orange color, and unpointed text. Image 2 is the English logo only as a reference for the gold style, do not include any English. Remove all dark background, all characters, and shadows completely. No other text, decorative additions, glow or border. Fit the title across the full canvas with a small transparent margin. Output transparent alpha.",
+        "title": "פראן בו",
+        "review": "Hebrew lettering inspected at full resolution. The open space between the characters in the Steam hero accommodates both titles."
+      }
+    },
+    {
       "game_id": "four-last-things",
       "title": "Four Last Things",
       "hebrew_title": "אַרְבַּעַת הַדְּבָרִים הָאַחֲרוֹנִים",

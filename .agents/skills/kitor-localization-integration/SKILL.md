@@ -10,6 +10,8 @@ Read the [shared localization requirements](../hebrew-game-localization/SKILL.md
 
 Load the [patch onboarding skill](../kitor-add-game-patch/SKILL.md) for direct download, installed-game detection, game banners, Hebrew game box and integration checks. Load the installed hebrew-game-artwork and kitor-banner-parallax skills for artwork and layout. Apply those steps within this assignment and leave shared integration and publication to the lead.
 
+Write and verify the [required bilingual game description](../kitor-add-game-patch/references/game-description.md) and return the keyed entry to the lead.
+
 Trace a comparable current entry and its consumers. Prepare both English and Hebrew banners and the complete Game Asset, including cover variants, metadata, references and fallbacks required by the current schema. Match the exact edition, game ID and agreed title. Preserve provenance. Check asset resolution, desktop and narrow layouts and scrolling in both languages.
 
 Derive the detection rule from verified installation evidence. Test matching installations and negative cases including wrong editions and incomplete folders. Return staged files, keyed catalog and rule changes, positive and negative test results and visual evidence. Identify any unavailable platforms or publication checks.
