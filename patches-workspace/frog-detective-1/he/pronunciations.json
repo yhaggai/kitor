@@ -1,0 +1,127 @@
+{
+  "Detective": {
+    "hebrew": "הַבַּלָּשׁ",
+    "context": "_character/d",
+    "evidence": "Hebrew rendering of role, see glossary"
+  },
+  "Supervisor": {
+    "hebrew": "הַמְפַקֵּחַ",
+    "context": "_character/super",
+    "evidence": "Hebrew rendering of role, see glossary"
+  },
+  "Frog Detective": {
+    "hebrew": "צְפַרְדֵּעַ בַּלָּשׁ",
+    "context": "_character/d_fullname",
+    "evidence": "Hebrew rendering of role, see glossary"
+  },
+  "Lobster Cop": {
+    "hebrew": "הַשּׁוֹטֵר לוֹבְּסְטֶר",
+    "context": "_character/lc",
+    "evidence": "Written source, inferred reading pending audio evidence"
+  },
+  "Martin": {
+    "hebrew": "מַרְטִין",
+    "context": "_character/martin",
+    "evidence": "Written source, inferred reading pending audio evidence"
+  },
+  "Mystery Monkey": {
+    "hebrew": "קוֹף הַתַּעֲלוּמוֹת",
+    "context": "_character/mm",
+    "evidence": "Hebrew rendering of role, see glossary"
+  },
+  "Larry": {
+    "hebrew": "לָארִי",
+    "context": "_character/larry",
+    "evidence": "Written source, inferred reading pending audio evidence"
+  },
+  "Fresh X": {
+    "hebrew": "פְרֶשׁ אֶקְס",
+    "context": "_character/freshx",
+    "evidence": "Written source, inferred reading pending audio evidence"
+  },
+  "Finley": {
+    "hebrew": "פִינְלִי",
+    "context": "_character/finley",
+    "evidence": "Written source, inferred reading pending audio evidence"
+  },
+  "Grace Bruxner": {
+    "hebrew": "גְּרֵייס בְּרוּקְסְנֶר",
+    "context": "_character/grace",
+    "evidence": "Written source, inferred reading pending audio evidence"
+  },
+  "Mo": {
+    "hebrew": "מוֹ",
+    "context": "_character/mo",
+    "evidence": "Written source, inferred reading pending audio evidence"
+  },
+  "Koala": {
+    "hebrew": "קוֹאָלָה",
+    "context": "_character/koala",
+    "evidence": "Written source, inferred reading pending audio evidence"
+  },
+  "Orbit": {
+    "hebrew": "אוֹרְבִּיט",
+    "context": "_character/orbit",
+    "evidence": "Written source, inferred reading pending audio evidence"
+  },
+  "Bernie": {
+    "hebrew": "בֶּרְנִי",
+    "context": "_character/bernie",
+    "evidence": "Written source, inferred reading pending audio evidence"
+  },
+  "Noodle": {
+    "hebrew": "נוּדְל",
+    "context": "_character/noodle",
+    "evidence": "Written source, inferred reading pending audio evidence"
+  },
+  "Barney": {
+    "hebrew": "בַּרְנִי",
+    "context": "_character/barney",
+    "evidence": "Written source, inferred reading pending audio evidence"
+  },
+  "Everyone": {
+    "hebrew": "כֻּלָּם",
+    "context": "_character/everyone",
+    "evidence": "Hebrew rendering of role, see glossary"
+  },
+  "Wurundjeri": {
+    "hebrew": "ווּרוּנְגֶ׳רִי",
+    "context": "acknowledgment",
+    "evidence": "Written source and Hebrew adaptation, no spoken verification"
+  },
+  "Bunurong": {
+    "hebrew": "בּוּנוּרוֹנְג",
+    "context": "acknowledgment",
+    "evidence": "Written source and Hebrew adaptation, no spoken verification"
+  },
+  "Kulin": {
+    "hebrew": "קוּלִין",
+    "context": "acknowledgment",
+    "evidence": "Written source and Hebrew adaptation, no spoken verification"
+  },
+  "Indonesia": {
+    "hebrew": "אִינְדּוֹנֶזְיָה",
+    "context": "opening phone call",
+    "evidence": "Written source and Hebrew adaptation, no spoken verification"
+  },
+  "Witchtown": {
+    "hebrew": "עִיר הַמְּכַשֵּׁפוֹת",
+    "context": "place name",
+    "evidence": "Written source and Hebrew adaptation, no spoken verification"
+  },
+  "Doctor Tightsmile": {
+    "hebrew": "דּוֹקְטוֹר חִיּוּכִי",
+    "context": "Fresh X and toothpaste label",
+    "evidence": "Written source and Hebrew adaptation, no spoken verification"
+  },
+  "MysteryMonkey49": {
+    "hebrew": "קוֹף הַתַּעֲלוּמוֹת49",
+    "context": "online handle",
+    "evidence": "Written source and Hebrew adaptation, no spoken verification"
+  },
+  "MouseWash": {
+    "hebrew": "עַכְבָּרוּחַ",
+    "context": "mouthwash pun",
+    "evidence": "Written source and Hebrew adaptation, no spoken verification"
+  }
+}

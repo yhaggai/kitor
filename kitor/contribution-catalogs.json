@@ -1,5 +1,20 @@
 [
   {
+    "id": "frog-detective-1",
+    "game": "frog-detective-1",
+    "title": "Frog Detective 1: The Haunted Island",
+    "label": "Hebrew",
+    "path": "patches-workspace/frog-detective-1/he/translation-catalog.csv",
+    "header": ["key", "english", "hebrew"],
+    "key": 0,
+    "speaker": null,
+    "context": [],
+    "english": 1,
+    "editable": [2],
+    "skip": 1,
+    "tokens": "^(?:d|super|larry|finley|grace|martin|orbit|freshx|koala|mm|mo|noodle|bernie): |<[^>]*>|\\[i2s_[^\\]]+\\]|\\d+|\\n|™"
+  },
+  {
     "id": "firewatch",
     "game": "firewatch",
     "title": "Firewatch",

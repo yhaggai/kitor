@@ -50,15 +50,6 @@ __pycache__/
 /patches-workspace/a-short-hike/he/render-probe/font-audit/niqqud-02.jpg
 /patches-workspace/a-short-hike/he/render-probe/font-audit/niqqud-03.jpg
 /patches-workspace/broken-sword-reforged/he/title-he.png
-/patches-workspace/day-of-the-tentacle-remastered/he/prototype/fonts/NotoSansHebrew.ttf
-/patches-workspace/day-of-the-tentacle-remastered/he/recipes/signature-0.json
-/patches-workspace/day-of-the-tentacle-remastered/he/recipes/signature-1.json
-/patches-workspace/day-of-the-tentacle-remastered/he/recipes/signature-2.json
-/patches-workspace/day-of-the-tentacle-remastered/he/recipes/signature-3.json
-/patches-workspace/day-of-the-tentacle-remastered/he/recipes/tenta.cle.json
-/patches-workspace/day-of-the-tentacle-remastered/he/recipes/windows-tenta.cle.json
-/patches-workspace/disco-elysium/he/Assistant.ttf
-/patches-workspace/disco-elysium/he/NotoSans.ttf
 /patches-workspace/curse-of-monkey-island/he/payload/PATCHES/patch.la0
 /patches-workspace/curse-of-monkey-island/he/payload/PATCHES/patch.la1
 /patches-workspace/curse-of-monkey-island/he/payload/PATCHES/patch.la2
@@ -70,6 +61,15 @@ __pycache__/
 /patches-workspace/curse-of-monkey-island/he/payload/RESOURCE/LANGUAGE.TAB
 /patches-workspace/curse-of-monkey-island/he/payload/RESOURCE/OPENING.SAN
 /patches-workspace/curse-of-monkey-island/he/payload/xdelta3.exe
+/patches-workspace/day-of-the-tentacle-remastered/he/prototype/fonts/NotoSansHebrew.ttf
+/patches-workspace/day-of-the-tentacle-remastered/he/recipes/signature-0.json
+/patches-workspace/day-of-the-tentacle-remastered/he/recipes/signature-1.json
+/patches-workspace/day-of-the-tentacle-remastered/he/recipes/signature-2.json
+/patches-workspace/day-of-the-tentacle-remastered/he/recipes/signature-3.json
+/patches-workspace/day-of-the-tentacle-remastered/he/recipes/tenta.cle.json
+/patches-workspace/day-of-the-tentacle-remastered/he/recipes/windows-tenta.cle.json
+/patches-workspace/disco-elysium/he/Assistant.ttf
+/patches-workspace/disco-elysium/he/NotoSans.ttf
 /patches-workspace/disco-elysium/he/payload/osx/fonts.bsdiff
 /patches-workspace/disco-elysium/he/payload/osx/images.bsdiff
 /patches-workspace/disco-elysium/he/payload/osx/language-display-name.bsdiff
@@ -97,6 +97,16 @@ __pycache__/
 /patches-workspace/firewatch/he/payload/windows-sharedassets1.assets.xdelta
 /patches-workspace/firewatch/he/payload/windows-sharedassets2.assets.xdelta
 /patches-workspace/firewatch/he/payload/xdelta3.exe
+/patches-workspace/frog-detective-1/he/PlaypenSansHebrew.ttf
+/patches-workspace/frog-detective-1/he/delta/803561c1e8f0cf3127ea120c7d9c0d1a.bundle.bsdiff
+/patches-workspace/frog-detective-1/he/delta/9a88d53ce6c65f01a8dbd5e5967f8835.bundle.bsdiff
+/patches-workspace/frog-detective-1/he/delta/c183fa31a799786c0c2b10459fa9a3b6.bundle.bsdiff
+/patches-workspace/frog-detective-1/he/delta/d68fb42ec39d0ee26c03c65622d9f9a1.bundle.bsdiff
+/patches-workspace/frog-detective-1/he/delta/ec1ceffe7db845194b6a9039e614f211.bundle.bsdiff
+/patches-workspace/frog-detective-1/he/logo-mask.png
+/patches-workspace/frog-detective-1/he/title-he.png
+/patches-workspace/frog-detective-1/he/wrapper-base.png
+/patches-workspace/frog-detective-1/he/wrapper-he.png
 /patches-workspace/gemini-rue/he/payload/Gemini Rue.exe.json
 /patches-workspace/gemini-rue/he/payload/Hebrew.tra
 /patches-workspace/gemini-rue/he/payload/ac2game.dat.json
@@ -1903,3 +1913,4 @@ __pycache__/
 /patches-workspace/undertale/he-nikud/patches/windows/hebrew-steam.bsdiff
 /patches-workspace/undertale/he/patches/hebrew-steam.bsdiff
 /patches-workspace/undertale/he/patches/windows/hebrew-steam.bsdiff
+/patches-workspace/frog-detective-1/he/stage/

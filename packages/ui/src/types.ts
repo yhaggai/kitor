@@ -22,7 +22,7 @@ export type GameSummary = {
   coverLanguage?: "en" | "he";
   banner?: BannerData;
   covers?: Record<"en" | "he", { src: string; fallbackSrc?: string; title?: string }>;
-  screenshots?: { src: string; alt?: string; sourceUrl?: string }[];
+  screenshots?: { src: string; alt?: string; altHe?: string; sourceUrl?: string }[];
   description?: string;
   searchTerms?: string;
   windowsOnly?: boolean;

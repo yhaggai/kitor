@@ -29,6 +29,12 @@ The lead maintains the complete canonical glossary and pronunciation dictionary.
 
 Merge by stable ID against pristine inputs, reconcile terms across all surfaces and check for gaps, collisions and unintended changes. Merge the third agent’s staged install changes before its live test. Rebuild and reopen the combined artifact. Confirm playability and both completed translations before releasing the screenshot agent to capture. Have the screenshot worker verify every selection against it and recapture discrepancies. Review the final set and merge verified gallery entries within the authorized scope. Repeat the renderer, language switching, rollback and beta contribution checks below as applicable. Verify both banners, Game Asset and detection in Kitor against the same edition and run the applicable [patch integration checks](../kitor-add-game-patch/SKILL.md#build-integrate-and-test). Require the third agent’s [direct-install evidence](../kitor-localization-integration/SKILL.md#verify-direct-install) per OS and store route. Coordinate its fresh managed install test on the integrated build. Verify capability regression results and the full in-app download through Hebrew launch. Keep unverified routes gated and onboarding incomplete for missing required routes. After authorized merge and publication, confirm the higher signed catalog revision and recheck capability after refresh. Report pending publication separately. Report each worker’s results and combined verification separately. Keep blocked or unverified requirements explicit and never declare full completion with missing work.
 
+## Cloudflare asset publication
+
+For a full Kitor onboarding, the lead owns the upload and verification of every required asset. Collect the English and Hebrew covers, flat banners, layered backgrounds and logos, curated screenshots and their capture notes, and all generated patch build inputs. Follow the [patch onboarding guide](../kitor-add-game-patch/SKILL.md) and [gallery guide](../../../docs/game-gallery.md#in-game-captures). Use immutable content-addressed keys in Cloudflare R2 bucket `kitor-assets` and register generated patch inputs with `register_patch_inputs.ts`. Keep private game files, credentials and QA copies out of uploads.
+
+Fetch each original from `https://assets.kitor.click` and compare its byte length and SHA-256 with the staged file. Check the cover transformations, hosted manifests and screenshot attribution. Record the verified URLs and hashes, then update the catalogs and test the rendered assets in Kitor and on the website. Rebuild the patch from hydrated inputs in a clean checkout. If publication is unavailable, retain the staged assets and list the missing uploads or checks. Require verified hosting before declaring onboarding complete.
+
 ## Translation tools
 
 Do not use Python for localization work, including one-off commands. Use strict TypeScript on Node.js for scripts that extract, edit, validate or package translations. Port any required steps from legacy Python or JavaScript scripts to TypeScript before running them. Pin dependencies with a lockfile, document the Node version, run npm ci and npm run typecheck in the patch workspace, then regenerate and compare coverage, rendered output and package hashes.
@@ -58,6 +64,8 @@ Use a manual workaround only for a demonstrated gap in the native support, and r
 For Jenny LeClue, read [the native RTL implementation notes](../../../patches-workspace/jenny-leclue/he/NATIVE-RTL.md) before changing dialogue direction. Its dialogue, choices, menus, and classroom typewriter reuse native Arabic RTL processing with a nikud adapter. Other static screens and manuscript layouts retain separate handling; do not globally enable RTL on still-reversed text.
 
 ## Establish the voices
+
+When translating recurring names or terms, consult the [dubbing QA glossary](../hebrew-game-dubbing/references/pronunciation.md#qa-glossary) for prior identities and meanings. Match the same game and sense against the project's canonical glossary. Carry the display spelling into the translation and reserve pronunciation variants for dubbing.
 
 Maintain a glossary with the English label, canonical Hebrew name, aliases, grammatical gender, pronouns, forms of address and the source that establishes them. Distinguish speaker, addressee and third-person subject. If a name or role leaves gender unresolved, use natural unmarked wording such as ״אפשר לעזור?״. Preserve what the player knows at that scene.
 
@@ -99,7 +107,9 @@ Before approving a Hebrew font change, render a complete glyph contact sheet fro
 
 ## Test in the renderer
 
-The separate curated gallery assignment uses planned capture sessions after the integrated build is ready and does not require per-batch screenshots.
+Use the first iterations to verify representative menus and subtitles in-game. Once those render correctly, use lightweight checks for stable IDs, coverage, markup and protected tokens during routine translation. Do not launch the game, render each line, rerender the full catalog or capture screenshots after every edit or batch.
+
+Repeat targeted visual checks when a font, renderer or layout changes, when a new text format appears, or when a specific problem needs investigation. At chapter milestones and final review, sample representative scenes and edge cases. For routine QA, save screenshots only when they document a required comparison, a defect or a verification result that needs visual evidence. The separate curated gallery assignment uses planned capture sessions and does not require per-batch screenshots.
 
 Prototype a visible menu label and a punctuated subtitle before scaling up. If text is blank, inspect the game's font warnings, active atlas and fallback chain. Test final Hebrew letter forms and styled text. Check reading order on wrapped lines containing names, numbers, controller icons and Latin text. Apply visual-order conversion only at build time when the renderer needs it. Reversing an entire paragraph breaks line flow and mixed-direction text.
 

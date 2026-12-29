@@ -1,5 +1,17 @@
 {
   "studios": {
+    "grace-bruxner": {
+      "name": "Grace Bruxner"
+    },
+    "thomas-bowker": {
+      "name": "Thomas Bowker"
+    },
+    "worm-club": {
+      "name": "worm club"
+    },
+    "superhot-presents": {
+      "name": "SUPERHOT PRESENTS"
+    },
     "wadjet-eye": {
       "name": "Wadjet Eye Games",
       "logo": "https://assets.kitor.click/studio-logos/wadjet-eye/07772b91bd4b.png",
@@ -278,6 +290,11 @@
     }
   },
   "games": {
+    "frog-detective-1": {
+      "originalDevelopers": ["grace-bruxner", "thomas-bowker"],
+      "publishers": ["worm-club", "superhot-presents"],
+      "source": "https://store.steampowered.com/app/963000/"
+    },
     "unavowed": {
       "originalDevelopers": ["wadjet-eye"],
       "publishers": ["Wadjet Eye Games"],

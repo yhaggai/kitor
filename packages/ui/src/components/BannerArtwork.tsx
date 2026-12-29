@@ -41,7 +41,8 @@ export function BannerArtwork({ banner, language, title, labels }: BannerProps) 
   const logo =
     language === "he" ? (layers?.logoHe ?? banner?.logoHe) : (layers?.logo ?? banner?.logo);
   const layered = !!logo && (!!layers || !!banner?.logoHe) && !failures.has(logo);
-  const activeLanguage = layered ? language : banner?.he ? "he" : "en";
+  const failedLogo = logo && failures.has(logo);
+  const activeLanguage = layered || failedLogo ? language : banner?.he ? "he" : "en";
   const flat = banner?.[activeLanguage] ?? banner?.he ?? banner?.en;
   const background = layered ? (layers?.background ?? flat) : flat;
   const src = [background, flat].find((url) => url && !failures.has(url));

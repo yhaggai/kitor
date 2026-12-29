@@ -1,5 +1,66 @@
 [
   {
+    "id": "frog-detective-1",
+    "title": "Frog Detective 1: The Haunted Island",
+    "title_he": "צפרדע בלש 1 – האי הרדוף",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/covers/frog-detective-1/en/6434547046e8.jpg",
+        "title": "Frog Detective 1: The Haunted Island"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/covers/frog-detective-1/he/d9365c868754.webp",
+        "title": "צפרדע בלש 1 – האי הרדוף"
+      }
+    },
+    "platforms": {
+      "windows": false,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "banner": {
+      "aspectRatio": 3.096774193548387,
+      "logo": "https://assets.kitor.click/banners/frog-detective-1/en/8c49ed31dc99.png",
+      "en": "https://assets.kitor.click/banners/frog-detective-1/en/5d270b3ac7ae.webp",
+      "logoHe": "https://assets.kitor.click/banners/frog-detective-1/he/0f66c3276d8a.png",
+      "he": "https://assets.kitor.click/banners/frog-detective-1/he/f085ecbb86fa.webp",
+      "layers": {
+        "background": "https://assets.kitor.click/banners/frog-detective-1/en/eee4f142648d.jpg",
+        "logo": "https://assets.kitor.click/banners/frog-detective-1/en/8c49ed31dc99.png",
+        "logoHe": "https://assets.kitor.click/banners/frog-detective-1/he/0f66c3276d8a.png",
+        "placement": {
+          "left": 2,
+          "top": 8,
+          "width": 43,
+          "height": 74
+        }
+      }
+    },
+    "descriptionHe": "מַרְטִין העצלן שומע רעשים מוזרים בלילה. מדעני הרפאים כבר חיפשו בכל האי, ועכשיו תורכם. קחו זכוכית מגדלת, שאלו את התושבים כמה שאלות וגלו מה באמת קורה כאן.",
+    "sourceUrl": "https://store.steampowered.com/app/963000/",
+    "screenshot": "https://assets.kitor.click/screenshots/frog-detective-1/de17b84f7939141f.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/frog-detective-1/de17b84f7939141f.jpg",
+        "alt": "The detective welcomes the Supervisor back in Indonesian.",
+        "altHe": "הבלש מברך את המפקח על שובו באינדונזית."
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/frog-detective-1/d50f511333e41359.jpg",
+        "alt": "Orbit tells the detective to stop.",
+        "altHe": "אורביט קורא לבלש לעצור."
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/frog-detective-1/15254e227225433e.jpg",
+        "alt": "The Hebrew title and menu beside the detective.",
+        "altHe": "שם המשחק והתפריט בעברית לצד הבלש."
+      }
+    ],
+    "translationCredit": "Kitor",
+    "steamAppId": 963000
+  },
+  {
     "id": "a-short-hike",
     "added_on": "2026-12-17",
     "title": "A Short Hike",
@@ -37,11 +98,7 @@
   },
   {
     "id": "little-misfortune",
-    "tags": [
-      "hot-kitor",
-      "indie",
-      "story"
-    ],
+    "tags": ["hot-kitor", "indie", "story"],
     "added_on": "2026-12-16",
     "title": "Little Misfortune",
     "title_he": "ליטל מיספורצ׳ן",
@@ -95,11 +152,7 @@
   },
   {
     "id": "firewatch",
-    "tags": [
-      "hot-kitor",
-      "indie",
-      "story"
-    ],
+    "tags": ["hot-kitor", "indie", "story"],
     "added_on": "2026-12-27",
     "title": "Firewatch",
     "title_he": "פיירווטש",
@@ -134,13 +187,7 @@
   },
   {
     "id": "truberbrook",
-    "tags": [
-      "hot-kitor",
-      "indie",
-      "puzzle",
-      "sci-fi",
-      "story"
-    ],
+    "tags": ["hot-kitor", "indie", "puzzle", "sci-fi", "story"],
     "added_on": "2026-12-16",
     "title": "Trüberbrook",
     "title_he": "טרוברברוק",
@@ -225,11 +272,7 @@
   },
   {
     "id": "nelly-cootalot",
-    "tags": [
-      "hot-kitor",
-      "indie",
-      "story"
-    ],
+    "tags": ["hot-kitor", "indie", "story"],
     "added_on": "2026-12-16",
     "title": "Nelly Cootalot: The Fowl Fleet",
     "title_he": "נלי קוטלוט: צי העופות",
@@ -270,10 +313,7 @@
   },
   {
     "id": "mutazione",
-    "tags": [
-      "hot-kitor",
-      "indie"
-    ],
+    "tags": ["hot-kitor", "indie"],
     "added_on": "2026-12-16",
     "title": "Mutazione",
     "title_he": "מוטציונה",
@@ -343,11 +383,7 @@
   },
   {
     "id": "undertale",
-    "tags": [
-      "hot-kitor",
-      "indie",
-      "story"
-    ],
+    "tags": ["hot-kitor", "indie", "story"],
     "added_on": "2026-10-25",
     "title": "UNDERTALE",
     "title_he": "אנדרטייל",
@@ -388,10 +424,7 @@
   },
   {
     "id": "monkey-se",
-    "tags": [
-      "classic",
-      "comedy"
-    ],
+    "tags": ["classic", "comedy"],
     "added_on": "2025-12-28",
     "title": "The Secret of Monkey Island — Classic",
     "title_he": "הסוד של אי הקופים",
@@ -423,10 +456,7 @@
   },
   {
     "id": "monkey2-se",
-    "tags": [
-      "classic",
-      "comedy"
-    ],
+    "tags": ["classic", "comedy"],
     "added_on": "2026-01-10",
     "title": "Monkey Island 2: LeChuck's Revenge — Classic",
     "title_he": "אי הקופים 2 נקמתו של לצ׳אק",
@@ -458,11 +488,7 @@
   },
   {
     "id": "sq1sci",
-    "tags": [
-      "classic",
-      "comedy",
-      "sci-fi"
-    ],
+    "tags": ["classic", "comedy", "sci-fi"],
     "added_on": "2026-01-10",
     "title": "Space Quest I: Roger Wilco in the Sarien Encounter (VGA Remake)",
     "title_he": "מסע בחלל 1 VGA",
@@ -492,10 +518,7 @@
   },
   {
     "id": "kyra1-cd",
-    "tags": [
-      "classic",
-      "fantasy"
-    ],
+    "tags": ["classic", "fantasy"],
     "added_on": "2026-01-11",
     "title": "The Legend of Kyrandia",
     "title_he": "אגדת קירנדיה",
@@ -526,10 +549,7 @@
   },
   {
     "id": "pq1",
-    "tags": [
-      "classic",
-      "detective"
-    ],
+    "tags": ["classic", "detective"],
     "added_on": "2026-10-25",
     "title": "Police Quest: In Pursuit of the Death Angel (EGA)",
     "title_he": "משימה משטרתית",
@@ -559,11 +579,7 @@
   },
   {
     "id": "sq1",
-    "tags": [
-      "classic",
-      "comedy",
-      "sci-fi"
-    ],
+    "tags": ["classic", "comedy", "sci-fi"],
     "added_on": "2026-10-25",
     "title": "Space Quest I: The Sarien Encounter (EGA)",
     "title_he": "מסע בחלל 1 EGA",
@@ -593,11 +609,7 @@
   },
   {
     "id": "sq2",
-    "tags": [
-      "classic",
-      "comedy",
-      "sci-fi"
-    ],
+    "tags": ["classic", "comedy", "sci-fi"],
     "added_on": "2026-10-25",
     "title": "Space Quest II: Vohaul’s Revenge",
     "title_he": "מסע בחלל 2",
@@ -627,11 +639,7 @@
   },
   {
     "id": "sq3",
-    "tags": [
-      "classic",
-      "comedy",
-      "sci-fi"
-    ],
+    "tags": ["classic", "comedy", "sci-fi"],
     "added_on": "2026-10-25",
     "title": "Space Quest III: The Pirates of Pestulon",
     "title_he": "מסע בחלל 3",
@@ -662,11 +670,7 @@
   },
   {
     "id": "sq4",
-    "tags": [
-      "classic",
-      "comedy",
-      "sci-fi"
-    ],
+    "tags": ["classic", "comedy", "sci-fi"],
     "added_on": "2026-11-01",
     "title": "Space Quest IV: Roger Wilco and the Time Rippers",
     "title_he": "מסע בחלל IV: רוג׳ר וילקו וקורעי הזמן",
@@ -695,11 +699,7 @@
   },
   {
     "id": "sq5",
-    "tags": [
-      "classic",
-      "comedy",
-      "sci-fi"
-    ],
+    "tags": ["classic", "comedy", "sci-fi"],
     "added_on": "2026-10-25",
     "title": "Space Quest V: The Next Mutation",
     "title_he": "מסע בחלל 5",
@@ -729,9 +729,7 @@
   },
   {
     "id": "broken-sword-reforged",
-    "tags": [
-      "hot-kitor"
-    ],
+    "tags": ["hot-kitor"],
     "added_on": "2026-12-16",
     "title": "Broken Sword - Shadow of the Templars: Reforged",
     "title_he": "חרב שבורה: צל אבירי המקדש — Reforged",
@@ -772,9 +770,7 @@
   },
   {
     "id": "sq6",
-    "tags": [
-      "classic"
-    ],
+    "tags": ["classic"],
     "added_on": "2026-11-01",
     "title": "Space Quest 6: Roger Wilco in the Spinal Frontier",
     "title_he": "מסע בחלל 6",
@@ -799,10 +795,7 @@
   },
   {
     "id": "torin",
-    "tags": [
-      "classic",
-      "fantasy"
-    ],
+    "tags": ["classic", "fantasy"],
     "added_on": "2026-10-25",
     "title": "Torin’s Passage",
     "title_he": "המסע של טורין",
@@ -832,11 +825,7 @@
   },
   {
     "id": "spyfox",
-    "tags": [
-      "classic",
-      "kids",
-      "comedy"
-    ],
+    "tags": ["classic", "kids", "comedy"],
     "added_on": "2026-10-25",
     "title": "Spy Fox in Dry Cereal",
     "title_he": "ספיי פוקס",
@@ -877,10 +866,7 @@
   },
   {
     "id": "pajama",
-    "tags": [
-      "classic",
-      "kids"
-    ],
+    "tags": ["classic", "kids"],
     "added_on": "2026-10-25",
     "title": "Pajama Sam: No Need to Hide When It’s Dark Outside",
     "title_he": "פיג׳מה סם",
@@ -921,11 +907,7 @@
   },
   {
     "id": "toonstruck",
-    "tags": [
-      "classic",
-      "comedy",
-      "fantasy"
-    ],
+    "tags": ["classic", "comedy", "fantasy"],
     "added_on": "2026-10-25",
     "title": "Toonstruck",
     "title_he": "טונסטרק",
@@ -966,11 +948,7 @@
   },
   {
     "id": "gob2",
-    "tags": [
-      "classic",
-      "puzzle",
-      "fantasy"
-    ],
+    "tags": ["classic", "puzzle", "fantasy"],
     "added_on": "2026-10-25",
     "title": "Gobliins 2: The Prince Buffoon",
     "title_he": "גובלינים 2",
@@ -1000,11 +978,7 @@
   },
   {
     "id": "tlj",
-    "tags": [
-      "classic",
-      "fantasy",
-      "story"
-    ],
+    "tags": ["classic", "fantasy", "story"],
     "added_on": "2026-10-25",
     "title": "The Longest Journey",
     "title_he": "המסע הארוך ביותר",
@@ -1046,10 +1020,7 @@
   },
   {
     "id": "sky",
-    "tags": [
-      "classic",
-      "sci-fi"
-    ],
+    "tags": ["classic", "sci-fi"],
     "added_on": "2026-10-25",
     "title": "Beneath a Steel Sky",
     "title_he": "מתחת לשמי הפלדה",
@@ -1090,11 +1061,7 @@
   },
   {
     "id": "stanley-parable",
-    "tags": [
-      "indie",
-      "comedy",
-      "story"
-    ],
+    "tags": ["indie", "comedy", "story"],
     "added_on": "2026-10-25",
     "title": "The Stanley Parable (2013)",
     "title_he": "המשל של סטנלי",
@@ -1135,11 +1102,7 @@
   },
   {
     "id": "tesla-effect",
-    "tags": [
-      "detective",
-      "sci-fi",
-      "comedy"
-    ],
+    "tags": ["detective", "sci-fi", "comedy"],
     "added_on": "2026-10-25",
     "title": "Tesla Effect: A Tex Murphy Adventure",
     "title_he": "אפקט טסלה",
@@ -1180,11 +1143,7 @@
   },
   {
     "id": "ethan-carter",
-    "tags": [
-      "indie",
-      "detective",
-      "story"
-    ],
+    "tags": ["indie", "detective", "story"],
     "added_on": "2026-10-25",
     "title": "The Vanishing of Ethan Carter (original)",
     "title_he": "ההיעלמות של איתן קרטר",
@@ -1225,9 +1184,7 @@
   },
   {
     "id": "life-is-strange",
-    "tags": [
-      "story"
-    ],
+    "tags": ["story"],
     "added_on": "2026-10-25",
     "title": "Life Is Strange — Episodes 1–3",
     "title_he": "החיים מוזרים",
@@ -1268,11 +1225,7 @@
   },
   {
     "id": "portal2",
-    "tags": [
-      "puzzle",
-      "comedy",
-      "sci-fi"
-    ],
+    "tags": ["puzzle", "comedy", "sci-fi"],
     "added_on": "2026-10-25",
     "title": "Portal 2",
     "title_he": "פורטל 2",
@@ -1313,11 +1266,7 @@
   },
   {
     "id": "journey-down1",
-    "tags": [
-      "indie",
-      "comedy",
-      "story"
-    ],
+    "tags": ["indie", "comedy", "story"],
     "added_on": "2026-10-25",
     "title": "The Journey Down: Chapter One",
     "title_he": "המסע למטה",
@@ -1358,11 +1307,7 @@
   },
   {
     "id": "kathy-rain-dc",
-    "tags": [
-      "indie",
-      "detective",
-      "thriller"
-    ],
+    "tags": ["indie", "detective", "thriller"],
     "added_on": "2026-10-25",
     "title": "Kathy Rain: Director's Cut",
     "title_he": "קתי ריין",
@@ -1403,10 +1348,7 @@
   },
   {
     "id": "drifter",
-    "tags": [
-      "indie",
-      "thriller"
-    ],
+    "tags": ["indie", "thriller"],
     "added_on": "2026-10-25",
     "title": "The Drifter",
     "title_he": "הנווד",
@@ -1447,10 +1389,7 @@
   },
   {
     "id": "owlboy",
-    "tags": [
-      "hot-kitor",
-      "indie"
-    ],
+    "tags": ["hot-kitor", "indie"],
     "added_on": "2026-10-26",
     "title": "ילד הינשוף — Owlboy",
     "title_he": "ילד הינשוף",
@@ -1490,10 +1429,7 @@
   },
   {
     "id": "tentacle",
-    "tags": [
-      "classic",
-      "comedy"
-    ],
+    "tags": ["classic", "comedy"],
     "added_on": "2026-10-26",
     "title": "Day of the Tentacle (Classic)",
     "title_he": "יומו של הטנטקל",
@@ -1523,11 +1459,7 @@
   },
   {
     "id": "day-of-the-tentacle-remastered",
-    "tags": [
-      "hot-kitor",
-      "classic",
-      "comedy"
-    ],
+    "tags": ["hot-kitor", "classic", "comedy"],
     "added_on": "2026-10-26",
     "title": "Day of the Tentacle Remastered",
     "title_he": "יומו של הטנטקל",
@@ -1567,11 +1499,7 @@
   },
   {
     "id": "grim-fandango-remastered",
-    "tags": [
-      "classic",
-      "comedy",
-      "detective"
-    ],
+    "tags": ["classic", "comedy", "detective"],
     "added_on": "2026-10-28",
     "title": "Grim Fandango Remastered",
     "title_he": "גרים פנדנגו",
@@ -1612,11 +1540,7 @@
   },
   {
     "id": "monkey-se-native",
-    "tags": [
-      "hot-kitor",
-      "classic",
-      "comedy"
-    ],
+    "tags": ["hot-kitor", "classic", "comedy"],
     "added_on": "2026-10-28",
     "title": "The Secret of Monkey Island: Special Edition (Native Remastered)",
     "title_he": "הסוד של אי הקופים",
@@ -1647,11 +1571,7 @@
   },
   {
     "id": "monkey2-se-native",
-    "tags": [
-      "hot-kitor",
-      "classic",
-      "comedy"
-    ],
+    "tags": ["hot-kitor", "classic", "comedy"],
     "added_on": "2026-10-28",
     "title": "Monkey Island 2: LeChuck's Revenge Special Edition (Native Remastered)",
     "title_he": "אי הקופים 2 נקמתו של לצ׳אק",
@@ -1682,11 +1602,7 @@
   },
   {
     "id": "silver-pines",
-    "tags": [
-      "indie",
-      "horror",
-      "thriller"
-    ],
+    "tags": ["indie", "horror", "thriller"],
     "added_on": "2026-10-31",
     "title": "Silver Pines",
     "title_he": "סילבר פיינס",
@@ -1726,10 +1642,7 @@
   },
   {
     "id": "jenny-leclue",
-    "tags": [
-      "indie",
-      "detective"
-    ],
+    "tags": ["indie", "detective"],
     "added_on": "2026-11-06",
     "title": "Jenny LeClue - Detectivu",
     "title_he": "ג׳ני לקלו – הבלשית",
@@ -1769,10 +1682,7 @@
   },
   {
     "id": "disco-elysium",
-    "tags": [
-      "hot-kitor",
-      "detective"
-    ],
+    "tags": ["hot-kitor", "detective"],
     "added_on": "2026-11-13",
     "title": "Disco Elysium – The Final Cut",
     "title_he": "דיסקו אליסיום",
@@ -1813,9 +1723,7 @@
   },
   {
     "id": "moomin-midsummer-madness",
-    "tags": [
-      "hot-kitor"
-    ],
+    "tags": ["hot-kitor"],
     "added_on": "2026-11-14",
     "title": "Moomin: Midsummer Madness",
     "title_he": "מומינים: ההצגה הגדולה",
@@ -1846,12 +1754,7 @@
   },
   {
     "id": "shivah",
-    "tags": [
-      "hot-kitor",
-      "indie",
-      "detective",
-      "thriller"
-    ],
+    "tags": ["hot-kitor", "indie", "detective", "thriller"],
     "added_on": "2026-12-15",
     "title": "The Shivah",
     "title_he": "השבעה",
@@ -1892,11 +1795,7 @@
   },
   {
     "id": "gemini-rue",
-    "tags": [
-      "hot-kitor",
-      "indie",
-      "thriller"
-    ],
+    "tags": ["hot-kitor", "indie", "thriller"],
     "added_on": "2026-12-15",
     "title": "Gemini Rue",
     "title_he": "קללת תאומים",
@@ -1965,11 +1864,7 @@
   },
   {
     "id": "open-roads",
-    "tags": [
-      "hot-kitor",
-      "indie",
-      "story"
-    ],
+    "tags": ["hot-kitor", "indie", "story"],
     "added_on": "2026-12-16",
     "title": "Open Roads",
     "covers": {
@@ -2009,12 +1904,7 @@
   },
   {
     "id": "unavowed",
-    "tags": [
-      "hot-kitor",
-      "indie",
-      "detective",
-      "thriller"
-    ],
+    "tags": ["hot-kitor", "indie", "detective", "thriller"],
     "added_on": "2026-12-16",
     "title": "Unavowed",
     "title_he": "הנסתרים",
@@ -2078,11 +1968,7 @@
   },
   {
     "id": "oxenfree",
-    "tags": [
-      "hot-kitor",
-      "indie",
-      "story"
-    ],
+    "tags": ["hot-kitor", "indie", "story"],
     "added_on": "2026-12-15",
     "title": "OXENFREE",
     "title_he": "אוקסנפרי",
@@ -2123,10 +2009,7 @@
   },
   {
     "id": "the-first-tree",
-    "tags": [
-      "indie",
-      "story"
-    ],
+    "tags": ["indie", "story"],
     "added_on": "2026-12-16",
     "title": "The First Tree",
     "title_he": "העץ הראשון",
@@ -2169,10 +2052,7 @@
   },
   {
     "id": "runaway",
-    "tags": [
-      "classic",
-      "story"
-    ],
+    "tags": ["classic", "story"],
     "added_on": "2026-12-23",
     "title": "Runaway: A Road Adventure",
     "title_he": "Runaway — הרפתקה בדרכים",
@@ -2258,9 +2138,7 @@
   },
   {
     "id": "curse-of-monkey-island",
-    "tags": [
-      "hot-kitor"
-    ],
+    "tags": ["hot-kitor"],
     "added_on": "2026-12-26",
     "title": "The Curse of Monkey Island Remastered",
     "title_he": "הקללה של אי הקופים – הגרסה המחודשת",

@@ -319,11 +319,22 @@ async fn download_layout(
         }
         return Err("This game's registered folder is missing. Remove that library entry before downloading again.".into());
     }
-    let mut native_staging = if product.additional_depots.is_empty() {
+    let native_staging = if product.additional_depots.is_empty() {
         native_source(product, state, progress_app).await?
     } else {
         Some(download_depot_set(product, state, progress_app).await?)
     };
+    import_layout(product, state, install_root, progress_app, native_staging).await
+}
+
+async fn import_layout(
+    product: &SteamProduct,
+    state: &crate::AppState,
+    install_root: &Path,
+    progress_app: Option<&tauri::AppHandle>,
+    mut native_staging: Option<(tempfile::TempDir, PathBuf)>,
+) -> Result<crate::models::game::Model, String> {
+    let recipe = product.games.first().ok_or("Missing import recipe")?;
     let source = if let Some((_, source)) = &native_staging {
         if !product.required_files.iter().all(|name| source.join(name).is_file()) {
             return Err(retain_download(&mut native_staging, "Downloaded Steam files do not match the supported game edition".into()));
@@ -842,3 +853,6 @@ fn retain_download(staging: &mut Option<(tempfile::TempDir, PathBuf)>, error: St
 #[cfg(test)]
 #[path = "steam_download_retention_tests.rs"]
 mod retention_tests;
+
+#[cfg(all(test, target_os = "macos", debug_assertions))]
+mod frog_tests;

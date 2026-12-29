@@ -51,6 +51,7 @@ export const GameId = {
   Toonstruck: "toonstruck",
   TorinsPassage: "torin",
   Firewatch: "firewatch",
+  FrogDetective1: "frog-detective-1",
   Truberbrook: "truberbrook",
   CurseOfMonkeyIsland: "curse-of-monkey-island",
   Unavowed: "unavowed",

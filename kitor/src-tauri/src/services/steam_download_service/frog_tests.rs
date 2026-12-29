@@ -1,0 +1,212 @@
+use super::*;
+use crate::services::{
+    game_service, native_launch, package_source::PackageSource, patch_lifecycle, registry_service,
+};
+use std::os::unix::fs::PermissionsExt;
+
+const ID: &str = "frog-detective-1";
+const PROGRAM: &str = "The_Haunted_Island.app/Contents/MacOS/The Haunted Island";
+
+fn product() -> SteamProduct {
+    let recipes: Vec<SteamProduct> = serde_json::from_str(include_str!(
+        "../../../../../patches-workspace/frog-detective-1/he/steam_products.candidate.json"
+    ))
+    .unwrap();
+    let product = recipes.into_iter().next().unwrap();
+    assert_eq!((product.app_id, product.depot_id), (963000, 963002));
+    assert_eq!(product.games[0].id, ID);
+    assert!(product.supports_current_platform());
+    assert_eq!(product.executable_paths, [PROGRAM]);
+    product
+}
+
+#[test]
+fn frog_preview_is_gated_until_live_verification() {
+    let product = product();
+    assert!(!capabilities(product.app_id, ID).supported);
+    assert!(!capabilities(product.app_id, "other-game").supported);
+}
+
+fn verify_install(root: &Path, storage: &Path) {
+    let registry = registry_service::load_registry().unwrap();
+    let game = registry.games.iter().find(|g| g.scummvm_id == ID).unwrap();
+    assert_eq!(game.translation_beta, Some(true));
+    assert!(game_service::detect_game_for_id(root, ID)
+        .unwrap()
+        .is_some());
+    let patch = &game.patches[0];
+    let source = PackageSource::resolve_for_target(patch, &game.behavior, ID, root).unwrap();
+    let PackageSource::LocalPreview(archive) = &source else {
+        panic!("Expected local beta")
+    };
+    let stage = storage.join("stage");
+    std::fs::create_dir(&stage).unwrap();
+    source
+        .stage(&stage, archive, ID, "he", &patch.version, root)
+        .unwrap();
+    let profile = game.behavior.launch_profile_for_root(root, true);
+    let command = native_launch::native_command(&profile, root)
+        .unwrap()
+        .unwrap();
+    assert_eq!(command.get_program(), root.join(PROGRAM).as_os_str());
+    assert_ne!(
+        root.join(PROGRAM).metadata().unwrap().permissions().mode() & 0o111,
+        0
+    );
+    let manifest: serde_json::Value =
+        serde_json::from_slice(&std::fs::read(stage.join("patch.json")).unwrap()).unwrap();
+    let files = manifest["platforms"]["osx"]["files"].as_array().unwrap();
+    assert_eq!(files.len(), 5);
+    let check = |key: &str| {
+        for file in files {
+            let path = root.join(file["path"].as_str().unwrap());
+            assert_eq!(
+                patch_lifecycle::hash(&path).unwrap(),
+                file[key].as_str().unwrap()
+            );
+        }
+    };
+    check("original_sha256");
+    let backup = patch_lifecycle::install(
+        &stage,
+        "patch.json",
+        root,
+        storage,
+        ID,
+        "he",
+        &patch.version,
+        "osx",
+    )
+    .unwrap();
+    check("installed_sha256");
+    if std::env::var_os("FROG_VERIFY_LAUNCH").is_some() {
+        let log = storage.join("unity.log");
+        let mut child = native_launch::native_command(&profile, root)
+            .unwrap()
+            .unwrap()
+            .args([
+                "-screen-fullscreen",
+                "0",
+                "-screen-width",
+                "1600",
+                "-screen-height",
+                "900",
+                "-logFile",
+            ])
+            .arg(&log)
+            .args(["-LOC_I2 Language", "עברית"])
+            .spawn()
+            .unwrap();
+        for _ in 0..60 {
+            if child.try_wait().unwrap().is_some()
+                || std::fs::read_to_string(&log)
+                    .unwrap_or_default()
+                    .contains("saved language: עברית")
+            {
+                break;
+            }
+            std::thread::sleep(Duration::from_secs(1));
+        }
+        let running = child.try_wait().unwrap().is_none();
+        if running {
+            child.kill().unwrap();
+            child.wait().unwrap();
+        }
+        let output = std::fs::read_to_string(&log).unwrap();
+        println!(
+            "Launch path {}. Hebrew selected {}",
+            root.join(PROGRAM).display(),
+            output.contains("saved language: עברית")
+        );
+        if !running || !output.contains("saved language: עברית") {
+            println!(
+                "Unity log tail {}",
+                output.lines().rev().take(12).collect::<Vec<_>>().join("\n")
+            );
+        }
+        assert!(running && output.contains("saved language: עברית"));
+    }
+    patch_lifecycle::uninstall(&backup, root).unwrap();
+    check("original_sha256");
+}
+
+#[tokio::test]
+#[ignore = "Requires authenticated Steam ownership of app 963000 and a fresh macOS depot download"]
+async fn frog_managed_download() {
+    let directory = tempfile::tempdir().unwrap();
+    let data = directory.path().canonicalize().unwrap();
+    let state = crate::AppState {
+        db: crate::db::init_db(&data).await.unwrap(),
+        app_data_dir: data.clone(),
+    };
+    let game = download_layout(&product(), &state, &data.join("games"), None)
+        .await
+        .unwrap();
+    let root = Path::new(&game.install_path);
+    assert_eq!(root, data.join("games/frog-detective-1-steam"));
+    verify_install(root, &data);
+}
+
+#[test]
+#[ignore = "Requires an original Steam copy in FROG_STEAM_ROOT"]
+fn frog_local_install_and_rollback() {
+    let source = PathBuf::from(std::env::var_os("FROG_STEAM_ROOT").unwrap());
+    let directory = tempfile::tempdir().unwrap();
+    let root = directory.path().join("game");
+    std::fs::create_dir(&root).unwrap();
+    let recipe = product();
+    for name in &recipe.required_files {
+        let file = root.join(name);
+        std::fs::create_dir_all(file.parent().unwrap()).unwrap();
+        std::fs::copy(source.join(name), file).unwrap();
+    }
+    verify_install(&root, directory.path());
+}
+
+#[tokio::test]
+#[ignore = "Requires authenticated Steam ownership of app 963000 and a fresh macOS depot download"]
+async fn frog_client_download() {
+    let directory = tempfile::tempdir().unwrap();
+    let data = directory.path().canonicalize().unwrap();
+    let state = crate::AppState {
+        db: crate::db::init_db(&data).await.unwrap(),
+        app_data_dir: data.clone(),
+    };
+    let game = import_layout(&product(), &state, &data.join("games"), None, None)
+        .await
+        .unwrap();
+    let root = Path::new(&game.install_path);
+    assert_eq!(root, data.join("games/frog-detective-1-steam"));
+    verify_install(root, &data);
+}
+
+#[tokio::test]
+#[ignore = "Requires an original Steam installation and a local Hebrew preview archive"]
+async fn frog_managed_local_import() {
+    let original = PathBuf::from(std::env::var_os("FROG_STEAM_ROOT").unwrap());
+    let directory = tempfile::tempdir().unwrap();
+    let data = directory.path().canonicalize().unwrap();
+    let state = crate::AppState {
+        db: crate::db::init_db(&data).await.unwrap(),
+        app_data_dir: data.clone(),
+    };
+    let staging = tempfile::tempdir_in(&data).unwrap();
+    let source = staging.path().join("content");
+    std::fs::create_dir(&source).unwrap();
+    let recipe = product();
+    for name in &recipe.copy_paths {
+        copy_checked(&original.join(name), &source.join(name)).unwrap();
+    }
+    let game = import_layout(
+        &recipe,
+        &state,
+        &data.join("games"),
+        None,
+        Some((staging, source)),
+    )
+    .await
+    .unwrap();
+    let root = Path::new(&game.install_path);
+    assert_eq!(root, data.join("games/frog-detective-1-steam"));
+    verify_install(root, &data);
+}

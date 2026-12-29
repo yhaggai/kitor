@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "scummvm_id": "frog-detective-1",
+  "language": "he",
+  "version": "0.1.6",
+  "release_revision": 1,
+  "filename": "frog-detective-1-he-0.1.6-osx.zip",
+  "platforms": {
+    "osx": {
+      "files": [
+        {
+          "path": "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/803561c1e8f0cf3127ea120c7d9c0d1a.bundle",
+          "operation": "modify",
+          "original_sha256": "d4893d3ba5934f12d4c08f163fe7bcf7b1742c49cca84cd5c3e68fcf6d6d081e",
+          "installed_sha256": "b10610cc21aec3e424201443adf521ad409e168b162e9b0f06880ccbe5f79e93",
+          "source": {
+            "kind": "bsdiff",
+            "path": "delta/803561c1e8f0cf3127ea120c7d9c0d1a.bundle.bsdiff",
+            "sha256": "59869e5963a2fd1258359d85856d640f5b389bb9bf56b771391a28479a982789",
+            "input": "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/803561c1e8f0cf3127ea120c7d9c0d1a.bundle"
+          }
+        },
+        {
+          "path": "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/9a88d53ce6c65f01a8dbd5e5967f8835.bundle",
+          "operation": "modify",
+          "original_sha256": "47cee9d49ab228397105e612c4cfde29bc2f6649f605804a0d625636391d4898",
+          "installed_sha256": "2b3924c85c6b7937dce67b6bba6bef48128a8f59951a9367883d710e5c318320",
+          "source": {
+            "kind": "bsdiff",
+            "path": "delta/9a88d53ce6c65f01a8dbd5e5967f8835.bundle.bsdiff",
+            "sha256": "356ecc2745204834b5ef2dcae219ea5dcd4a61c342f93ab7a1ff499f01356faa",
+            "input": "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/9a88d53ce6c65f01a8dbd5e5967f8835.bundle"
+          }
+        },
+        {
+          "path": "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/c183fa31a799786c0c2b10459fa9a3b6.bundle",
+          "operation": "modify",
+          "original_sha256": "456c8374ebb8523a3c70f4e0f04964ffe795157d9daa26bd7d93d83d63b3aafa",
+          "installed_sha256": "bff0020f5c3cd607315171f3608092d1cc17ff38a8a3adbe83da5f8ee87bf9b8",
+          "source": {
+            "kind": "bsdiff",
+            "path": "delta/c183fa31a799786c0c2b10459fa9a3b6.bundle.bsdiff",
+            "sha256": "f4b062c009475c115639b7e2ca711c9d8c783e7d5337abfd15066560595e3b58",
+            "input": "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/c183fa31a799786c0c2b10459fa9a3b6.bundle"
+          }
+        },
+        {
+          "path": "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/d68fb42ec39d0ee26c03c65622d9f9a1.bundle",
+          "operation": "modify",
+          "original_sha256": "e815326a8f3ed9d7c662814bb8909fea0c45141f29ab760b094ee2967fd6c9a3",
+          "installed_sha256": "1e1472d5812aa387902b01aee5203fad0537e466c1b822fc5d72d44b27bfcdc5",
+          "source": {
+            "kind": "bsdiff",
+            "path": "delta/d68fb42ec39d0ee26c03c65622d9f9a1.bundle.bsdiff",
+            "sha256": "266393646a185e01585495fb704e827879d73bf312b4ab8c997c138cea3d7d21",
+            "input": "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/d68fb42ec39d0ee26c03c65622d9f9a1.bundle"
+          }
+        },
+        {
+          "path": "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/ec1ceffe7db845194b6a9039e614f211.bundle",
+          "operation": "modify",
+          "original_sha256": "e9eed8755e1235efe3f716e7f5af8e19de6830f4a65180a8503522f58428d786",
+          "installed_sha256": "bdf0e5e8b685ffa15a00e253f84c9f9ab8c43ca35496545bd8417d9966038a87",
+          "source": {
+            "kind": "bsdiff",
+            "path": "delta/ec1ceffe7db845194b6a9039e614f211.bundle.bsdiff",
+            "sha256": "035f3dbb8890b903993c7626171235ef05640a5f3386b881f18fba22e45d5f1a",
+            "input": "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/ec1ceffe7db845194b6a9039e614f211.bundle"
+          }
+        }
+      ]
+    }
+  }
+}
