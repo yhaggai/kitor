@@ -1,0 +1,78 @@
+---
+import type { CatalogGame } from "../lib/catalog";
+
+const { images, locale } = Astro.props as {
+  images: NonNullable<CatalogGame["screenshots"]>;
+  locale: "he" | "en";
+};
+const he = locale === "he";
+---
+<game-gallery role="group" aria-label={he ? "צילומי מסך" : "Screenshots"}>
+  {images.map((image, index) => (
+    <a href={image.src} target="_blank" rel="noopener" hidden={index !== 0}>
+      <img src={image.src} alt={he ? image.altHe : image.alt} loading="lazy" />
+    </a>
+  ))}
+  {images.length > 1 && (
+    <div dir="ltr" hidden>
+      <button type="button" aria-label={he ? "צילום המסך הקודם" : "Previous screenshot"}>‹</button>
+      <span aria-live="polite" aria-atomic="true">1 / {images.length}</span>
+      <button type="button" aria-label={he ? "צילום המסך הבא" : "Next screenshot"}>›</button>
+    </div>
+  )}
+</game-gallery>
+
+<script>
+  class GameGallery extends HTMLElement {
+    connectedCallback() {
+      const controls = this.querySelector("div");
+      if (!controls) return;
+      const slides = this.querySelectorAll("a");
+      const [previous, next] = controls.querySelectorAll("button");
+      const counter = controls.querySelector("span")!;
+      let index = 0;
+      const move = (offset: number) => {
+        const focused = slides[index] === document.activeElement;
+        slides[index].hidden = true;
+        index = (index + offset + slides.length) % slides.length;
+        slides[index].hidden = false;
+        if (focused) slides[index].focus();
+        counter.textContent = `${index + 1} / ${slides.length}`;
+      };
+      previous.onclick = () => move(-1);
+      next.onclick = () => move(1);
+      this.onkeydown = event => {
+        if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+          event.preventDefault();
+          move(event.key === "ArrowLeft" ? -1 : 1);
+        }
+      };
+      controls.hidden = false;
+    }
+  }
+  customElements.define("game-gallery", GameGallery);
+</script>
+
+<style>
+  game-gallery, a:not([hidden]), img { display: block; }
+  img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 8px; }
+  div:not([hidden]) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-block-start: 12px;
+  }
+  button {
+    width: 44px;
+    height: 44px;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    background: transparent;
+    color: inherit;
+    font-size: 28px;
+    cursor: pointer;
+  }
+  button:hover { background: #263545; }
+  :is(a, button):focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+</style>
