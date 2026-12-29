@@ -1,5 +1,32 @@
 [
   {
+    "id": "fran-bow",
+    "added_on": "2026-12-29",
+    "title": "Fran Bow",
+    "title_he": "פראן בו",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/fran-bow/en/6c146102878c.webp"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/fran-bow/he/b9624a020350.webp"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": false
+    },
+    "hebrew": false,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/fran-bow/en/b03301c5e72e.jpg",
+      "he": "https://assets.kitor.click/banners/fran-bow/he/b03301c5e72e.jpg",
+      "logo": "https://assets.kitor.click/banners/fran-bow/en/397781d5389d.png",
+      "logoHe": "https://assets.kitor.click/banners/fran-bow/he/54d7653d373d.png",
+      "aspectRatio": 3.096774193548387
+    },
+    "steamAppId": 362680
+  },
+  {
     "id": "a-short-hike",
     "added_on": "2026-12-17",
     "title": "A Short Hike",
