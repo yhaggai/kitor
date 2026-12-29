@@ -16,9 +16,9 @@ test("retired desktop artwork falls back to the game title", () => {
   expect(html).not.toContain("<img");
 });
 
-test("a remote cover remains available when the other language has no local artwork", () => {
+test("Drifter uses hosted covers for both languages", () => {
   const covers = getCatalogCovers("drifter");
-  expect(covers?.en.src).toBe("");
+  expect(covers?.en.src).toStartWith("https://assets.kitor.click/covers/drifter/en/");
   expect(covers?.he.src).toStartWith("https://assets.kitor.click/");
 });
 

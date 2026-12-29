@@ -13,12 +13,17 @@ test("every patch entry has its own Hebrew banner", () => {
     const banner = banners[game.scummvm_id as keyof typeof banners];
     expect(banner).toBeDefined();
     const prefix = `/banners/${game.scummvm_id}/`;
-    expect(banner.he).toStartWith(`https://assets.kitor.click${prefix}he/`);
+    const hebrewArt = "logoHe" in banner ? banner.logoHe : banner.he;
+    expect(hebrewArt).toStartWith(`https://assets.kitor.click${prefix}he/`);
+    if ("logoHe" in banner) {
+      expect(banner.he).toStartWith(`https://assets.kitor.click${prefix}`);
+      expect(banner.logoHe).not.toBe(banner.he);
+    }
     if ("en" in banner) {
       expect(banner.en).toStartWith(`https://assets.kitor.click${prefix}en/`);
     }
     expect(banner.aspectRatio).toBeGreaterThan(1);
-    urls.add(banner.he);
+    urls.add(hebrewArt);
   }
   expect(urls.size).toBe(registry.games.filter((game) => game.patches.length).length);
 });
