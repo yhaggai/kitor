@@ -12,34 +12,35 @@
     "communityTranslation": false
   },
   "runaway": {
-    "description": "בריאן עומד לסיים את לימודיו בניו יורק כשמפגש מקרי עם ג׳ינה מסבך אותו עם המאפיה. השניים יוצאים למנוסה ברחבי ארצות הברית. בדרך הם פוגשים דמויות משונות ומנסים להבין מה רודפיהם מחפשים ולמי אפשר להאמין.",
-    "descriptionEn": "Brian is about to graduate in New York when a chance encounter with Gina lands him in trouble with the Mafia. As they flee across the United States, they meet a cast of eccentric strangers and try to figure out what their pursuers want and whom they can trust.",
+    "description": "בריאן, סטודנט לפיזיקה בניו יורק, עומד לצאת ללימודים בקליפורניה. בדרכו הוא דורס בטעות צעירה בשם ג׳ינה וממהר להביא אותה לבית החולים. כשמתברר שאנשי המאפיה רודפים אחריה, השניים יוצאים יחד למנוסה. מה יש בצלב הקטן שג׳ינה נושאת איתה, ולמה כולם רוצים להשיג אותו?",
+    "descriptionEn": "Brian, a physics student in New York, is about to leave for California when he hits Gina with his car and rushes her to the hospital. When he learns the Mafia is after her, the two go on the run. What’s so special about the little crucifix Gina carries, and why does everyone want it?",
     "sourceUrl": "https://store.steampowered.com/app/7210/",
     "communityTranslation": false
   },
   "firewatch": {
-    "description": "בקיץ 1989 הנרי מתחיל לעבוד כתצפיתן שריפות ביערות ויומינג. דליילה, הממונה עליו, נמצאת במגדל מרוחק וקולה מגיע אליו במכשיר הקשר. כשאירועים מוזרים מוציאים אותו מהמגדל, השניים מנסים להבין מי עוד נמצא ביער.",
-    "descriptionEn": "In the summer of 1989, Henry takes a job watching for fires in the Wyoming wilderness. His supervisor, Delilah, is a voice on the radio in a distant tower. When strange events draw Henry out of his lookout, the two try to figure out who else is in the woods.",
+    "description": "בקיץ 1989 הנרי עוזב את הבית ומקבל עבודה כתצפיתן שריפות ביערות ויומינג. מהמגדל שלו הוא משקיף על מרחבים עצומים, וקולה של דליילה, הממונה עליו, מגיע אליו במכשיר הקשר. כשמשהו משונה קורה ביער, הנרי יורד מהמגדל ויוצא לבדוק מה קרה. אתם בוחרים מה לספר לדליילה ומה לשמור לעצמכם.",
+    "descriptionEn": "In the summer of 1989, Henry leaves home to work as a fire lookout in Wyoming. From his tower he can see for miles, and his supervisor Delilah is always a radio call away. When something strange happens in the forest, Henry climbs down to investigate. You decide what to tell Delilah and what to keep to yourself.",
     "sourceUrl": "https://store.steampowered.com/app/383870/Firewatch/",
     "communityTranslation": false
   },
   "curse-of-monkey-island": {
-    "description": "טבעת אירוסים מקוללת הופכת את אילנה לפסל זהב. כפיסדבק יוצא למסע בין איים כדי להסיר את הקללה, ובדרך מתמודד עם פיראטים בקרבות עלבונות מחורזים. המשחק כולל גם גרסת HD מרהיבה שיצרה קהילת המעריצים.",
-    "descriptionEn": "A cursed engagement ring turns Elaine into a gold statue. Guybrush sets sail to break the curse, trading rhyming insults with pirates along the way. The game also includes a stunning HD edition created by the fan community.",
+    "description": "כפיסדבק מציע לאילנה נישואים בטבעת שמצא על ספינת הפיראט לה־צ׳אק. לרוע מזלו, הטבעת מקוללת ואילנה הופכת לפסל זהב. כדי להסיר את הקללה עליו לגייס צוות, למצוא יהלום גדול במיוחד ולנצח בקרבות חרבות שבהם כל עלבון דורש תשובה מחורזת. לצד המשחק המקורי זמינה גם גרסת HD שיצרו מעריצים.",
+    "descriptionEn": "Guybrush proposes to Elaine with a ring he found aboard LeChuck’s ship. Unfortunately, the ring is cursed and Elaine turns into a golden statue. To break the curse, he must recruit a crew, find an enormous diamond and win sword fights where every insult calls for a rhyming comeback. A fan-made HD edition is also available.",
     "metadataSource": "patches-metadata/006_the_curse_of_monkey_island.json",
     "originalReleaseDate": "1997-11-11",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/784897705447661/",
     "communityTranslation": true
   },
   "little-misfortune": {
-    "description": "הרפתקה סיפורית מאת Killmonday Games. ילדה בת שמונה בשם מיספורצ׳ן יוצאת ליער בחברת מר קול בחיפוש אחר אושר נצחי לאמה. הבחירות שלה משפיעות על הסיפור.",
+    "description": "מיספורצ׳ן בת השמונה רוצה להעניק לאמא שלה אושר נצחי. מר קול מבטיח לה שתזכה בו אם תשחק במשחק שלו, והיא יוצאת בעקבותיו אל היער. בדרך היא פוגשת שועל מסתורי ונקלעת למצבים משונים. אתם מחליטים איך היא תגיב, ולכל בחירה יש השלכות.",
     "metadataSource": "patches-metadata/180_little_misfortune.json",
     "sourceUrl": "https://store.steampowered.com/app/714120/",
-    "communityTranslation": false
+    "communityTranslation": false,
+    "descriptionEn": "Eight-year-old Misfortune wants to give her mother eternal happiness. Mr. Voice promises she can win it by playing his game, so she follows him into the woods. There she meets a mysterious fox and finds herself in some strange situations. You choose how she responds, and every choice has consequences."
   },
   "mutazione": {
-    "description": "קאי מפליגה למוטציונה כדי לטפל בסבה החולה. בין שיחות עם השכנים לטיפוח גנים מוזיקליים היא מגלה את סודות הקהילה. צילומי המסך מציגים גרסת ניסיון של התרגום לעברית עם ניקוד.",
-    "descriptionEn": "Kai sails to Mutazione to care for her ailing grandfather. Between tending musical gardens and chatting with neighbors, she uncovers the community’s secrets. These screenshots preview the Hebrew translation with vowel marks.",
+    "description": "קאי בת החמש־עשרה מגיעה לאי מוטציונה כדי לטפל בסבה החולה. מהר מאוד היא מכירה את השכנים, שומעת את הרכילות המקומית ומגלה שלכל אחד יש סוד. בין ביקורים ושיחות היא שותלת גנים מוזיקליים, שבהם כל צמח מוסיף צליל משלו.",
+    "descriptionEn": "Fifteen-year-old Kai arrives on the island of Mutazione to care for her ailing grandfather. Before long she knows the neighbors, hears the local gossip and discovers that everyone has a secret. Between visits she grows musical gardens where each plant adds a sound of its own.",
     "metadataSource": "patches-workspace/mutazione/he/README.md",
     "sourceUrl": "https://store.steampowered.com/app/1080750/",
     "communityTranslation": false
@@ -48,157 +49,183 @@
     "description": "אנו לוקחים אתכם שוב למסע בזמן אל אותו יום גורלי שדומה במפתיע לקודמיו. רוג'ר, שרת ספינת החלל, שוב נרדם בארון השירות, נותן לאבק הקוסמי להיסחף באקראיות בריק החלל. אולם הפעם משהו בכל זאת שונה, רחשים מבוהלים נשמעים מעבר לדלת, וצפירות אזעקה מחרישות את חלל האוויר. רוג'ר מתעורר בבהלה ויוצא מהארון כשהוא משפשף את עיניו לבדוק את המתרחש. את מה שהוא מגלה שם הוא לא ישכח לעולם ועד, וגם אנחנו לא.",
     "metadataSource": "patches-metadata/017_space_quest_the_sarien_encounter_vga.json",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/1017911895479573",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Roger Wilco, the janitor aboard the Arcada, wakes from a nap in a supply closet to the sound of alarms. The ship is under attack, and the fate of his home planet rests on whether he can escape with a stolen scientific discovery. This remake gives his first adventure a new look."
   },
   "kyra1-cd": {
     "description": "קרני שמש ראשונות מלטפות את יערות העד המוריקים, פלגי מים זכים מפכים בין חגווי הסלע, אדמת היער העשירה מתכסה באדרת פריחה שופעת, ציפורי השיר מצייצות בחן, ובעלי חיים זריזים וחמקמקים מקפצים בין השיחים, בוקר חדש וססגוני עלה על ממלכת קירנדיה.\n\nברנדון הצעיר משכים קום לעבודת יומו ואץ רץ הוא לבקר את סבא חיליק במרומי בית העץ. אך אבוי שוד ושבר! סבא הפך לפסל אבן על ידי מלקולם ליצן החצר שסרח והפך למכשף אכזר ונטול מעצורים. ברנדון נשבע כי לא ינוח ולא ישקוט עד אשר יציל את יושבי היער והממלכה מידי הליצן המרושע.",
     "metadataSource": "patches-metadata/027_the_legend_of_kyrandia_book_one.json",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/840226783248086/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Brandon sets out to visit his grandfather in the treetops of Kyrandia and finds him turned to stone. Malcolm, the royal jester, has unleashed his magic on the kingdom. To break the spell, Brandon must explore the forest, find enchanted gems and learn to use their powers."
   },
   "pq1": {
     "description": "בני בונדס הוא שוטר תנועה חביב שבסך הכול רוצה למלא את מכסת הדוחות היומית ולבלות את הערב במועדון השוטרים המקומי. אבל רצה הגורל ואיכשהו הצטלבו דרכיו עם ארגון פשע רב זרועות שבראשו עומד מלאך המוות בכבודו ובעצמו! האם בני יצליח להכריע ולהפליל את ראש הנחש? הכל כרגיל תלוי בכם.",
     "metadataSource": "patches-metadata/016_police_quest_in_pursuit_of_the_death_angel.json",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/834363283834436/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Sonny Bonds starts his shift as a traffic officer in Lytton. A routine call draws him into the hunt for a dangerous criminal known as the Death Angel. Follow police procedure, gather evidence and build a case that will stand up in court."
   },
   "sq1": {
     "description": "תצטרפו להרפתקה הראשונה של רוג׳ר וילקו בגרסה המקורית עם גרפיקה של EGA. כמובן, מדובר במסע בחלל פרק ראשון (Space Quest 1). תיהנו מכל ההומור, מכל הדרכים למות, ומכל הניקיון של השרת האס!",
     "metadataSource": "patches-metadata/136_space_quest_1_the_sarien_encounter_ega.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1893489874588433/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "When the Sariens raid the research ship Arcada, its janitor Roger Wilco is asleep in a supply closet. He wakes to a deserted ship and a race to save his home planet. Explore the original EGA adventure with a keyboard and a well-timed command."
   },
   "sq3": {
     "description": "רוג'ר ווילקו מצוייד בכישורי שרת מקצועי משייט לו בספינת חלל ששטה לה במסלול לא מוגדר, כשלפתע צצה מולם מיכלית עצומה לאיסוף אשפה שמיימית ששואבת את הספינה אל קירבה. מכאן העניינים רק מתחילים להתדרדר.",
     "metadataSource": "patches-metadata/018_space_quest_iii_the_pirates_of_pestulon.json",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/715358449068254/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "A giant garbage freighter swallows Roger Wilco’s escape pod. To get off the ship, he must piece together a spacecraft from the scrap around him. His next stop is a rescue mission for two game designers held captive by a software company."
   },
   "sq5": {
     "description": "הפעם רוג'ר ווילקו, גיבורנו שבימים כתיקונם נושא מטאטא ודלי, מצליח להתקבל למשרת פיקוד על ספינת חלל - טוב, מכולת אשפה - ונקלע למאבק מול מוטנטים שמנסים לרייר את היקום הידוע, בזמן שהוא צריך להתמודד עם הטרמינייטורית מרשות הדואר, הגרסא היותר-חמודה של הנוסע השמיני, תאונות משגר, והכל מבלי לשכוח את המשימה המרכזית שלו - לאסוף זבל מהחלל.",
     "metadataSource": "patches-metadata/072_space_quest_v_the_next_mutation.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/permalink/1360601411210618/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Roger Wilco finally gets his own starship. It happens to be a garbage scow. The new captain and his crew soon find themselves up against a spreading mutation that threatens the galaxy."
   },
   "spyfox": {
     "description": "באי הבדיוני אצידופילוס השוכן בארכיפלג יוון, וויליאם הנער מנכ\"ל תאגיד צוף עיזים, זומם לחסל לחלוטין את מוצרי חלב הפרה ולהשליט את תנובת העיזים הפגומה שלו על תעשיית החלב העולמית. שועל חשאי שבמקרה שוהה בטיסה מעל האי, מקבל שיחה מקופה פרוטה המודיעה לו על המצב החמור ומטילה עליו את משימת חייו, מניעת ייבוש קערות הקורנפלקס של ילדי העולם המורעבים.",
     "metadataSource": "patches-metadata/068_spy_fox_in_dry_cereal.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1352741975329895/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Someone has kidnapped the world’s dairy cows. On the Greek island of Acidophilus, secret agent Spy Fox investigates a scheme to replace every drop of cow’s milk with goat’s milk. Try out spy gadgets, question suspects and track down the missing herd."
   },
   "pajama": {
     "description": "סאם הקטן מאד מפחד לישון בחושך. אבל כשאמא אומרת שהלילה הוא ילד גדול ומכבה לו את האור, סאם מחליט להתחפש לגיבור על. הוא חוגר את כלי הנשק שלו (קופסת אוכל, מסיכה ופנס) ויוצא להילחם בחושך בכבודו ובעצמו!",
     "metadataSource": "patches-metadata/069_pajama_sam_no_need_to_hide_when_it_s_dark_outside.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1353949765209116",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Sam is afraid of the dark. With a mask, a flashlight and a lunchbox, he sets off through his closet to catch Darkness. In the Land of Darkness, the friends he meets help him see the night differently."
   },
   "toonstruck": {
     "description": "דרו בלנק הוא אנימטור סרטים ממורמר שמאייר סדרת ארנבונים מצליחה. אך יום אחד מנהלו הקשוח דורש ממנו לעדכן את העיצוב למשהו יותר חדשני. כשהוא אפוף בהתקף היסטריה וייאוש הוא נשאב לתוך העולם המצויר שם הוא פוגש את יצירי כפיו הצבעוניים ובראשם את הארנב המוטרף פלקס ווילדלי. ביחד הם יוצאים למסע הצלת הממלכה המאושרת והעליזה מידי הרוזן נפריוס המרושע המאיים להפוך אותה למקום קודר ואפל.",
     "metadataSource": "patches-metadata/076_toonstruck.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1396014141002678",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Cartoonist Drew Blanc falls asleep at his desk and wakes up inside a cartoon. With his own creation Flux Wildly at his side, he must find a way to stop Count Nefarious from turning a cheerful kingdom into a nightmare."
   },
   "gob2": {
     "description": "בפרק זה אנו שולטים בשני גובלינים - פינגוּס החכם והביישן, ווינקל הטיפש והאמיץ, שמטרתם היא לחלץ את הנסיך הצעיר שנחטף על ידי שד שהפכו לשוטה החצר ולהחזירו בריא ושלם לאביו המלך. כל חידה וחידה במשחק ניתנת לפתרון על ידי אחד מהגובלינים בהתאם לתכונותיו הייחודיות ולעיתים בשילוב של שניהם ביחד.",
     "metadataSource": "patches-metadata/090_gobliins_2_the_prince_buffoon.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/926432064627557",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "A demon has kidnapped the prince. Clever, cautious Fingus and fearless, impulsive Winkle set off to bring him home. Switch between the two goblins and time their actions to solve puzzles that neither can manage alone."
   },
   "sky": {
     "description": "החיים לא האירו פנים לרוברט פוסטר. כילד קטן וחינני מסוקו התרסק מעל מדבריות השממה והוא היחיד ששרד את ההתרסקות מכל משפחתו. שבט מקומי מאמץ את רוברט ומגדלו כאחד מבניו. רוברט גדל לנער חסון ומוכשר ושוכח את חייו הישנים בעיר הגדולה.\n\nכעבור שנים רבות נוחת שוב מסוק ועליו חיילי איגוד הערים במחנה השבט, חוטף את רוברט ומשמיד את הכפר כולו על תושביו. הדבר היחיד שרוברט מצליח להציל מבין ההריסות בטרם נגרר באכזריות, זה את לוח האם של חברו הטוב ביותר, ג'ואי הרובוט. לוח אם זה משמש כמוחו ואישיותו של ג'ואי ועתיד להיכנס לכל מיני מכשירי חשמל וללוות אותו בכל עת צרה ומצוקה.\n\nהמסוק ועליו רוברט השבוי מתקרב לשמי העיר הגדולה, לוח הפיקוד מתחיל להשתבש והוא מתרסק לתוך הקומה ה-100 של אחד מגורדי השחקים הרבים הענקיים הפזורים בעיר. כמו תמיד גם הפעם רוברט הוא היחיד ששורד (תזכרו בפעם הבאה כשאתם עולים על מסוק, לא לקחת אותו איתכם).\n\nמכאן ואילך רוברט נאלץ לשרוד לבדו בעיר הענקית כשהוא נרדף על ידי צבא מרושע, מערכת מחשבי על בשם חניבעל ששולטת על כל פרט ופרט מחיי היומיום, ושאר תלאות ומכאובים. ביחד עם חברו הרובוט שמתפקד עכשיו כשואב אבק ביתי, הם יוצאים למסע בעיר העגומה בניסיון להציל את עצמם ואת יתר התושבים מידי שלטון העריצות.",
     "metadataSource": "patches-metadata/112_beneath_a_steel_sky.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1709390876331668",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Soldiers abduct Robert Foster from the wasteland where he grew up. After their helicopter crashes in Union City, he escapes with the circuit board that holds the personality of his robot friend Joey. Find Joey new bodies and explore the city to learn why the authorities wanted Robert."
   },
   "stanley-parable": {
     "description": "אחת התגובות המעניינות שעלו לגבי התרגום של \"סטנלי כמשל\" היא שלא מדובר במשחק. ובכן, בעיני הוא לא סתם משחק - הוא משחק הרפתקאות, שמושפע באופן מאוד ברור מהקודמים לו בז'אנר, וספציפית משחקי טקסט. נכון, מה שהשחקן עושה במשחק זה בעיקר ללכת, וההנאה מתקבלת מגילוי עלילתי ולא מפתרון חידות, ועדיין - הוא בו בעת פארודיה ואמירה על האם השליטה בנראטיב היא של השחקן או היוצר, בזמן שהוא בכל זאת משחק עם נראטיב מתפצל, ומאוד מהנה בתור שכזה.",
     "metadataSource": "patches-metadata/022_the_stanley_parable_2013.json",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/1107855336485228/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Stanley spends his days pressing buttons at a desk. One morning the instructions stop and his coworkers vanish. A narrator tells him where to go next. Follow the voice or take a different door and see how the story changes."
   },
   "ethan-carter": {
     "description": "פול פרוספרו, בלש המתפרנס מחקירת תופעות על טבעיות, רגיל לקבל מכתבי מעריצים רבים מדי יום ביומו. אולם באחד הימים מבצבץ מתיבת הדואר שלו מכתב מאת ילד בשם איתן קרטר וכבר ממילות הפתיחה מבין פול שאין זה מקרה ככל המקרים. איתן משדר אותות מצוקה ומספר לו על האימה האורבת בעמק מסתורי החבוי בינות להרים שם מתגורר הוא ביחד עם בני משפחתו.\n\nפול שם פעמיו לדרך ומגיע לחבל ארץ רחב ידיים פורה ורענן, מעיינות מים ונהרות בוקעים בבקעה ובהר, יערות עד ושדות מוריקים מנוקדים בכפרים ובתים, אולם נפש חיה אין - המקום שומם מאדם. פול אוזר מותניו ומגייס את כוחותיו המיוחדים כדי לחקור את פלאי ומסתורי המקום ולפתור את תעלומת התושבים הנעדרים. אין שום דרך לתאר את ההרפתקאות המסעירות המחכות לכם שם, רק דבר אחד מובטח, בסופו של דבר אף עין לא תישאר יבשה.",
     "metadataSource": "patches-metadata/075_the_vanishing_of_ethan_carter.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/permalink/1388383521765740/?mibextid=rS40aB7S9Ucbxw6v",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "A letter from a young admirer brings paranormal detective Paul Prospero to Red Creek Valley. Ethan Carter has disappeared. Explore the valley, examine clues and reconstruct the events that led to a series of violent deaths."
   },
   "life-is-strange": {
     "description": "מקס היא נערה ביישנית וחביבה ששבה לעיירת הולדתה בלקוול שבמפרץ ארקדיה לאחר שעקרה משם עם הוריה בהיותה ילדה, כדי ללמוד בבית הספר לצילום אצל מורה מפורסם שנחשב לאחד הטובים במדינה. מקס עושה צעדים ראשונים להתחבב על מוריה וחבריה אך בשלב מסוים היא מבינה שיש לה כוח מיוחד שעתיד לשנות את חייה, היא מסוגלת להשיב את הזמן לאחור ולהשפיע ולעצב אירועים שונים כפי ראות עיניה. מכאן מתחילה עלילה סוערת ומפותלת שמשתרעת על פני חמישה פרקים גדושים באירועים מרתקים ובלתי נשכחים.",
     "metadataSource": "patches-metadata/077_life_is_strange_episode_1_3.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1399725470631545",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Max Caulfield returns to Arcadia Bay to study photography at Blackwell Academy. When she discovers she can rewind time, she gets a chance to change her decisions and reconnect with her childhood friend Chloe. Across five episodes, even small choices carry consequences."
   },
   "portal2": {
     "description": "אף אחד לא ציפה שפורטל הראשון יהיה הצלחה גדולה כפי שהיה. אבל משחקיות מבריקה, שמלמדת את השחקן בהדרגתיות איך לנצח את המשחק, המונולוגים המשעשעים של גלאדוס, ועוגה אחת (או פחות) שהפכה למם ויראלי, הפכו את פורטל לאחד המשחקים המוערכים והמצליחים אי פעם. המשחק השני עשה דרך ארוכה ומפותלת יותר אלינו, וכמעט נגנז, אבל התוצר הסופי שקיבלנו הוא כל מה שיכולנו לבקש בעקבות הראשון, ויותר מזה:\n\nהחידות נותנות לנו אתגרים וחפצים חדשים לשחק איתם, העלילה מתרחבת לעולם משחק עם היסטוריה, ו(טוב, מספר בודד של) דמויות, שמדובבות באופן נפלא ונראות נושמות וחיות על המסך כמו היו משהו מסרט של פיקסאר. נוסף על כך, חברת Valve העניקה לנו מצב משחק לשני משתתפים, כלי לייצור פשוט של שלבים, ועוד המון דברים שיכולתי למנות כאן אבל אתם כנראה כאן בשביל לשמוע על הגרסא העברית.",
     "metadataSource": "patches-metadata/087_portal_2.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1523199624950795",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Chell wakes up in the ruins of Aperture Science. With a portal gun and help from a talkative robot called Wheatley, she searches for a way out. Use gels, beams and moving platforms to solve the tests, or tackle a separate campaign with a friend."
   },
   "journey-down1": {
     "description": "בפינה שכוחה במפרץ קינגספורט בואכה הכרך הסואן סנט ארמנדו, שוכנת לה תחנת דלק מוזנחת אותה מנהלים האחים בוואנה וקיטו, שני נערים שגדלו ברחובות ואומצו על ידי אבא קואננדודו הרחום והחנון. לא מזמן הוא נעלם מעל פני האדמה והוריש להם את התחנה הדולפת.\n\nלקוחות אין וכסף מנלן, חברת החשמל מאבדת סבלנות ומאיימת בניתוק, והאחים לא יודעים את נפשם מרוב תסכול. ואז כשערב אחד נכנסת לקוחה ומציעה להם הצעה שאין לסרב לה, הם כמובן נעתרים בשמחה, רק שהם לא יודעים לאיזו הרפתקה מסמרת שיער הם נכנסים...\n\n\"המסע לארץ תחתיות\" הוא קווסט הצבע והקלק קלאסי באווירה אפרו-קריבית, מלא בדמויות משעשעות ומרתקות בהשראת משחקי אי הקופים ודומיו, והרבה אתגרים שיתנו לדמיונכם הפרוע לעבוד שעות נוספות.",
     "metadataSource": "patches-metadata/099_the_journey_down.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1627312777872812/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Bwana and Kito run a struggling gas station on the edge of Kingsport Bay. When a stranger asks for help finding a missing journal, the brothers set out to repair their plane and uncover what happened to their adoptive father."
   },
   "kathy-rain-dc": {
     "description": "סיפורנו מתרחש בשנות התשעים. קת'י ריין, סטונדטית לתקשורת נחושה וציניקנית, המתמודדת עם עבר לא פשוט והורות מנוכרת, מתבשרת על מותו הפתאומי של סבה האהוב יוסף ריין. כשהיא חמושה באופנוע הארלי (המכונה בשפתה קייטנוע) חפיסת סיגריות תמידית ופנקס, יוצאת קת'י אל עיירת הולדתה על מנת להיפרד מסבה ולחקור את תעלומת מותו והמורשת המסתורית שהותיר אחריו.\n\nתוך כדי שהיא עוקבת אחר שובל הרמזים, צצות ועולות שאלות כבדות משקל: מה חיפש יוסף באמת באותו לילה לפני שנים רבות? מה הפך אותו לצל אדם, מרותק לכיסא גלגלים? איזה סוד לקחה איתה אל הקבר אמנית צעירה שהתאבדה, ומדוע כל כך הרבה אנשים בעינות קונוול נעדרים, מתים, או מאבדים את שפיותם?\n\nקת'י ריין הוא משחק הצבע והקלק עם המון נוסטלגיה ואהבה לימי הזוהר של הקווסטים, גרפיקה נוטפת צבעוניות ופיקסלים, פסקול ואפקטים שיכניסו אתכם ישירות לאווירה הגשומה והכפרית אפופת המסתורין, ושליטה פשוטה אינטואיטיבית וקולחת נטולת סיבוכים מיותרים. זהו משחק שמשלב בין נוסטלגיה לאיכות מודרנית - כזה שירגישו בו בבית גם לוחמי הרפתקאות למודי קרבות, וגם שחקנים חדשים שעושים זה עתה את צעדיהם הראשונים בז'אנר.",
     "metadataSource": "patches-metadata/121_kathy_rain_director_s_cut.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1797129740891114",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "In the 1990s, journalism student Kathy Rain returns to her hometown for her grandfather’s funeral. A conversation with her grandmother leaves her wondering what happened to him years earlier. She follows the clues on her motorcycle with a notebook and a tape recorder."
   },
   "drifter": {
     "description": "מיק קרטר, אדם בודד שנדד במשך שנים ממקום למקום, מנסה לברוח מעברו ולהשאיר מאחור את חייו העגומים. לאחר שנים בדרכים, הוא נאלץ לחזור לעיר הולדתו בעקבות פטירתה של אמו, אך מהר מאוד מגלה שהחזרה הביתה תהפוך לסיוט הגדול ביותר שלו.\n\nכבר בתחילת המסע שלו, מיק נקלע במקרה (או שלא?) לרצח אלים ומסתורי. רגעים לאחר מכן הוא עצמו מוצא את מותו… אבל המוות הוא רק ההתחלה. באופן בלתי מוסבר, מיק חוזר אחורה בזמן ומתעורר זמן קצר לפני הרגע שבו נהרג. כעת עליו להבין מה באמת קורה סביבו, מי רודף אחריו, ומה הקשר בין האירועים המוזרים שהוא חווה לבין העבר שממנו ניסה לברוח.",
     "metadataSource": "patches-metadata/160_the_drifter.json",
     "sourceUrl": "https://www.facebook.com/share/p/1LEcjZ4Kyj/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Mick Carter returns home for his mother’s funeral and witnesses a brutal murder. Moments later he dies, only to wake up just before it happens. Each time he relives those moments, he has a chance to learn who is hunting him and why."
   },
   "monkey-se": {
-    "description": "גייבראש ת׳ריפווד חולם להפוך לפיראט אימתני, אבל הדרך אל התואר רצופה מבחנים מגוחכים, דו־קרבות עלבונות ודמויות בלתי נשכחות. כשהפיראט לה־צ׳אק מאיים על המושלת איליין, החלום הופך למסע הצלה באיים הקריביים.\n\nהרפתקת הצבע־והקלק קומית של חידות, אוצרות וסודות, שבה לשון חדה מועילה לא פחות מחרב.",
+    "description": "גייבראש ת׳ריפווד מגיע לאי מֵיילֵי בתקווה להגשים את חלומו ולהפוך לפיראט. כדי להתקבל עליו לעבור שלושה מבחנים, ובהם דו־קרב חרבות שבו העלבון הנכון חשוב יותר מהמכה. כשהפיראט הרפאי לה־צ׳אק חוטף את המושלת איליין, גייבראש יוצא בעקבותיו לאי הקופים.",
     "metadataSource": "patches-metadata/004_the_secret_of_monkey_island.json",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/418070868797015/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Guybrush Threepwood arrives on Mêlée Island dreaming of becoming a pirate. He must pass three trials, including a sword fight where the right insult matters more than the blade. When the ghost pirate LeChuck kidnaps Governor Elaine Marley, Guybrush follows him to Monkey Island."
   },
   "monkey2-se": {
-    "description": "גייבראש ת׳ריפווד יוצא לחפש אוצר אגדי, אך לה־צ׳אק חוזר לחייו ומאיים להפוך את ההרפתקה לסיוט. בין איים משונים, חידות ערמומיות ופיראטים בעלי חוש הומור מפוקפק, עליו להקדים את יריבו ולגלות מה מסתתר מאחורי האוצר.\n\nהפרק השני בסדרת אי הקופים משלב הומור פרוע, דמויות צבעוניות וסיפור מלא תפניות.",
+    "description": "אחרי שהביס את לה־צ׳אק, גייבראש ת׳ריפווד מחפש את האוצר האגדי ביג וופ. באי סקאב הוא מסתבך עם הפיראט לארגו לה־גראנד, שמחזיר את לה־צ׳אק לחיים בתור זומבי. כדי למצוא את האוצר לפני שאויבו ישיג אותו, גייבראש צריך לאסוף ארבעה חלקים של מפה שהתפזרו בין האיים.",
     "metadataSource": "patches-metadata/005_monkey_island_2_lechuck_s_revenge.json",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/1105072610096834/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "After defeating LeChuck, Guybrush Threepwood sets out to find the legendary treasure of Big Whoop. On Scabb Island he crosses Largo LaGrande, who brings LeChuck back as a zombie. To find the treasure before his old enemy catches him, Guybrush must track down four pieces of a map scattered across the islands."
   },
   "sq2": {
     "description": "רוג׳ר וילקו, השרת שהפך לגיבור בעל כורחו, נקלע שוב לצרות כשווהאל מבקש לנקום בו. מסע ההיחלצות מוביל אותו דרך ג׳ונגל מסוכן ומתקנים מאיימים, עם חידות, מלכודות והומור חללי בכל פינה.",
     "metadataSource": "patches-metadata/130_space_quest_ii_vohaul_s_revenge.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1864116760859078/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Sludge Vohaul wants revenge on Roger Wilco. When a prison transport crashes on the jungle planet Labion, Roger gets a chance to escape. Help him survive the jungle and foil Vohaul’s plan for his home planet."
   },
   "torin": {
     "description": "טורין יוצא לחפש את הוריו שנחטפו, ויורד אל עולמות קסומים החבויים במעמקי האדמה. לצדו בוגל, חברו הנאמן, שמסייע לו להתמודד עם המכשולים בדרך.\n\nהרפתקה מצוירת מבית סיירה, המשלבת פנטזיה, חידות והומור בסיפור על משפחה, אומץ וגילוי עצמי.",
     "metadataSource": "patches-metadata/019_torin_s_passage.json",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/591304524806981/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Someone has kidnapped Torin’s parents. With his shape-shifting companion Boogle, he descends through the layers of the world beneath his home. Each new realm brings unfamiliar customs, strange creatures and clues to his family’s whereabouts."
   },
   "tlj": {
     "description": "אפריל ריאן נשאבת למסע בין סטארק וארקדיה, שני עולמות שהאיזון ביניהם מתערער. מפגשים עם דמויות יוצאות דופן, חלומות וחידות חושפים בהדרגה את תפקידה בסיפור גדול ממנה.\n\nהמסע הארוך ביותר הוא הרפתקת הצבע־והקלק עשירה בדיאלוגים, הומור וקסם, שמחברת בין עולמות ובין שאלות על זהות וגורל.",
     "metadataSource": "patches-metadata/107_the_longest_journey.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/permalink/1680515765885846/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Art student April Ryan discovers she can travel between Stark, a world of science, and Arcadia, a world of magic. As the balance between them falters, she must learn why both worlds depend on her."
   },
   "tesla-effect": {
     "description": "טקס מרפי חוזר להרפתקה בלשית המשלבת חקירה, חידות וסיפור קולנועי. המשחק ממשיך את סדרת הקווסטים הוותיקה ומזמין אתכם לפגוש מחדש את הבלש בעולם עתידני אפל ומלא הומור.",
     "metadataSource": "patches-metadata/036_tesla_effect_a_tex_murphy_adventure.json",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/356128024991300/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Private detective Tex Murphy wakes up in New San Francisco with seven years missing from his memory. Search the city for clues, question suspects and piece together the case through live-action scenes and puzzles."
   },
   "tentacle": {
     "description": "ברנרד, הוגי ולוורן יוצאים לעצור טנטקל סגול שזומם להשתלט על העולם. תקלה במכונת הזמן מפזרת אותם בתקופות שונות, והדרך להצלת העתיד עוברת בשיתוף פעולה בין העבר, ההווה והעתיד.\n\nהרפתקה מצוירת ומשעשעת של לוקאסארטס, שבה שינוי קטן בעבר יכול להפוך לפתרון מפתיע מאות שנים אחר כך.",
     "metadataSource": "patches-metadata/176_day_of_the_tentacle_classic.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/342895866314516/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Purple Tentacle plans to take over the world. A faulty time machine strands Bernard, Hoagie and Laverne in three different eras. Pass objects through time and change the past to help the others in the present and future."
   },
   "grim-fandango-remastered": {
     "description": "מני קלאוורה עובד כסוכן נסיעות בארץ המתים, אבל מפגש עם לקוחה חדשה מסבך אותו בפרשה גדולה בהרבה מהעבודה היומיומית. במסע מלא מזימות, חברות וגעגוע הוא מנסה לחשוף את האמת ולתקן עוול.\n\nגרים פנדנגו משלב הומור שחור, אווירת סרטי בלשים ועולם חזותי בהשראת יום המתים המקסיקני.",
     "metadataSource": "patches-metadata/011_grim_fandango_not_the_remastered_version.json",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/356883714915731/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Manny Calavera sells travel packages to the recently deceased. When a deserving client receives a terrible deal, he suspects someone is rigging the system. Follow Manny through four years in the Land of the Dead as he tries to put things right."
   },
   "undertale": {
     "originalReleaseDate": "2015-09-15",
@@ -211,73 +238,85 @@
     "originalReleaseDate": "1991-03-04",
     "description": "רוג׳ר וילקו מסתבך בהרפתקה שמדלגת בין תקופות שונות של מסע בחלל. סכנות מהעבר ומהעתיד רודפות אחריו, והשרת המפורסם צריך להסתמך על תושייה ומזל כדי לשרוד.\n\nקומדיית מדע בדיוני עם חידות, מסע בזמן ובדיחות על משחקי מחשב ועל הגיבור עצמו.",
     "sourceUrl": "https://www.gog.com/en/game/space_quest_4_5_6",
-    "communityTranslation": false
+    "communityTranslation": false,
+    "descriptionEn": "Roger Wilco is dragged into a future where an old enemy has returned. Borrow a time machine, visit earlier and later chapters of Space Quest and work out how to get back to the present."
   },
   "sq6": {
     "originalReleaseDate": "1995-07-11",
     "description": "רוג׳ר וילקו חוזר לעוד הרפתקה חללית מלאה צרות, מפגשים מוזרים וחידות. גם כשהוא מנסה להתרחק מהסתבכויות, היקום מוצא דרכים חדשות להעמיד את השרת חסר המזל במבחן.\n\nהפרק השישי בסדרה ממשיך את מסורת ההומור הפרוע והפרודיה על עולם המדע הבדיוני.",
     "sourceUrl": "https://www.gog.com/en/game/space_quest_4_5_6",
-    "communityTranslation": false
+    "communityTranslation": false,
+    "descriptionEn": "Demoted to janitor aboard the DeepShip 86, Roger Wilco hopes for a quiet shore leave. A kidnapping and a medical emergency send him on a mission that takes him inside another person’s body."
   },
   "nelly-cootalot": {
-    "description": "נלי קוטלוט, שודדת ים עם חולשה לציפורים, יוצאת בעקבות הברון רחב־זקן וצי העופות שחטף. בדרך לאוצר הים השביעי תפתרו חידות, תתחרו במרוצי אצילים ותמריאו בספינת אוויר לצד סבסטיאן, עוף המים השנון.",
+    "description": "נלי קוטלוט, שודדת ים שאוהבת ציפורים, יוצאת להציל להקת עופות שהברון רחב־זקן השתלט עליהם. בעקבותיו היא מגיעה לנמלים נידחים, משתתפת במרוץ אצילים וממריאה בספינת אוויר. לצדה נמצא סבסטיאן, עוף מים שנון שעוזר לה בחיפוש אחר אוצר הים השביעי.",
     "metadataSource": "patches-workspace/nelly-cootalot/he/README.md",
     "sourceUrl": "https://store.steampowered.com/app/317320/",
-    "communityTranslation": false
+    "communityTranslation": false,
+    "descriptionEn": "Nelly Cootalot, a pirate with a soft spot for birds, sets out to rescue a flock under Baron Widebeard’s control. His trail leads her to distant ports, a race for aristocrats and a trip aboard an airship. Sebastian, a sharp-witted waterfowl, joins her search for the Treasure of the Seventh Sea."
   },
   "owlboy": {
     "originalReleaseDate": "2016-11-01",
     "description": "הרפתקת פלטפורמות עלילתית בעולם השוכן בין העננים. עופו בשמים, חקרו מקומות חדשים וקחו את חבריכם למסע כדי להיעזר בכישוריהם.\n\nעולם מפורט באמנות פיקסלים מחבר בין גילוי, פעולה וקשרים עם הדמויות שפוגשים בדרך.",
     "sourceUrl": "https://store.steampowered.com/app/115800/Owlboy/",
-    "communityTranslation": false
+    "communityTranslation": false,
+    "descriptionEn": "Otus, a young owl who cannot speak, struggles to live up to his teacher’s expectations. When sky pirates attack his village, he takes flight with his friends. Carry different companions into battle and use their abilities to explore the islands above the clouds."
   },
   "jenny-leclue": {
     "originalReleaseDate": "2019-09-19",
     "description": "ג׳ני לקלו היא בלשית צעירה וסקרנית בעולם מלא תעלומות. הצטרפו אליה לחקירה שמשלבת מפגשים עם דמויות צבעוניות, חיפוש רמזים ופתרון חידות.\n\nהרפתקה מצוירת ששמה במרכז את הסיפור, הדמויות והחדווה שבגילוי האמת.",
     "sourceUrl": "https://store.steampowered.com/app/319870/Jenny_LeClue__Detectivu/",
-    "communityTranslation": false
+    "communityTranslation": false,
+    "descriptionEn": "Young detective Jenny LeClue has a real mystery to solve when her mother is accused of murder. Search the quiet town of Arthurton for evidence, study suspects’ reactions and decide which leads to follow."
   },
   "silver-pines": {
     "originalReleaseDate": "2026-10-08",
     "description": "בעיירה אמריקאית קטנה מסתתרות תעלומות וסכנות מסויטות. חקרו את סביבותיה, פתרו חידות והתמודדו עם האיומים שבדרך תוך ניהול זהיר של המשאבים המעטים שברשותכם.\n\nהרפתקת אימה והישרדות המשלבת חקירה וגילוי של אזורים מחוברים.",
     "sourceUrl": "https://store.steampowered.com/app/2333000/Silver_Pines/",
-    "communityTranslation": false
+    "communityTranslation": false,
+    "descriptionEn": "A small American town hides a nightmare. Explore its streets and buildings, solve puzzles and ration your supplies as you face the creatures lurking in Silver Pines."
   },
   "monkey-se-native": {
-    "description": "גייבראש ת׳ריפווד חולם להפוך לפיראט אימתני, אבל הדרך אל התואר רצופה מבחנים מגוחכים, דו־קרבות עלבונות ודמויות בלתי נשכחות. כשהפיראט לה־צ׳אק מאיים על המושלת איליין, החלום הופך למסע הצלה באיים הקריביים.\n\nהרפתקת הצבע־והקלק קומית של חידות, אוצרות וסודות, שבה לשון חדה מועילה לא פחות מחרב.",
+    "description": "גייבראש ת׳ריפווד מגיע לאי מֵיילֵי בתקווה להגשים את חלומו ולהפוך לפיראט. כדי להתקבל עליו לעבור שלושה מבחנים, ובהם דו־קרב חרבות שבו העלבון הנכון חשוב יותר מהמכה. כשהפיראט הרפאי לה־צ׳אק חוטף את המושלת איליין, גייבראש יוצא בעקבותיו לאי הקופים.",
     "metadataSource": "patches-metadata/004_the_secret_of_monkey_island.json",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/permalink/418070868797015/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Guybrush Threepwood arrives on Mêlée Island dreaming of becoming a pirate. He must pass three trials, including a sword fight where the right insult matters more than the blade. When the ghost pirate LeChuck kidnaps Governor Elaine Marley, Guybrush follows him to Monkey Island."
   },
   "monkey2-se-native": {
-    "description": "גייבראש ת׳ריפווד יוצא לחפש אוצר אגדי, אך לה־צ׳אק חוזר לחייו ומאיים להפוך את ההרפתקה לסיוט. בין איים משונים, חידות ערמומיות ופיראטים בעלי חוש הומור מפוקפק, עליו להקדים את יריבו ולגלות מה מסתתר מאחורי האוצר.\n\nהפרק השני בסדרת אי הקופים משלב הומור פרוע, דמויות צבעוניות וסיפור מלא תפניות.",
+    "description": "אחרי שהביס את לה־צ׳אק, גייבראש ת׳ריפווד מחפש את האוצר האגדי ביג וופ. באי סקאב הוא מסתבך עם הפיראט לארגו לה־גראנד, שמחזיר את לה־צ׳אק לחיים בתור זומבי. כדי למצוא את האוצר לפני שאויבו ישיג אותו, גייבראש צריך לאסוף ארבעה חלקים של מפה שהתפזרו בין האיים.",
     "metadataSource": "patches-metadata/005_monkey_island_2_lechuck_s_revenge.json",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/1105072610096834/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "After defeating LeChuck, Guybrush Threepwood sets out to find the legendary treasure of Big Whoop. On Scabb Island he crosses Largo LaGrande, who brings LeChuck back as a zombie. To find the treasure before his old enemy catches him, Guybrush must track down four pieces of a map scattered across the islands."
   },
   "day-of-the-tentacle-remastered": {
     "description": "ברנרד, הוגי ולוורן יוצאים לעצור טנטקל סגול שזומם להשתלט על העולם. תקלה במכונת הזמן מפזרת אותם בתקופות שונות, והדרך להצלת העתיד עוברת בשיתוף פעולה בין העבר, ההווה והעתיד.\n\nהרפתקה מצוירת ומשעשעת של לוקאסארטס, שבה שינוי קטן בעבר יכול להפוך לפתרון מפתיע מאות שנים אחר כך.",
     "metadataSource": "patches-metadata/176_day_of_the_tentacle_classic.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/342895866314516/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Purple Tentacle plans to take over the world. A faulty time machine strands Bernard, Hoagie and Laverne in three different eras. Pass objects through time and change the past to help the others in the present and future."
   },
   "dig": {
     "metadataSource": "patches-metadata/003_the_dig.json",
     "description": "אסטרואיד בגודל של ירח קטן דוהר לעבר כדור הארץ, ומפקד המשימה בוסטון לאו יוצא לעצור אותו יחד עם העיתונאית מגי רובינס והגיאולוג לודגר ברינק. אחרי שהאסטרואיד משנה את מסלולו, השלושה מוצאים את עצמם בעולם זר ונטוש, מלא בטכנולוגיה של תרבות שנעלמה. כדי לשוב הביתה עליהם להבין מה קרה שם, ומה הם מוכנים להשאיר מאחור.",
     "sourceUrl": "https://www.gog.com/en/game/the_dig",
-    "communityTranslation": false
+    "communityTranslation": false,
+    "descriptionEn": "An asteroid is heading for Earth. Commander Boston Low, journalist Maggie Robbins and geologist Ludger Brink are sent to divert it. A discovery inside the asteroid carries them to an alien world where they must decipher ancient machinery to find a way home."
   },
   "moomin-midsummer-madness": {
     "originalReleaseDate": "2026-11-12",
     "description": "שיטפון פתאומי מציף את עמק המומינים וסוחף את משפחת מומין אל תיאטרון ישן שצף על המים. הצטרפו למומינטרול ולמאי הקטנה כשהם חוקרים את התיאטרון, פוגשים חברים ותיקים ופותרים חידות בדרך הביתה. ההרפתקה המאוירת מבוססת על ספרה של טובה ינסון, ״מוּמינים: ההצגה הגדולה״.",
     "sourceUrl": "https://store.steampowered.com/app/4463520/",
-    "communityTranslation": false
+    "communityTranslation": false,
+    "descriptionEn": "A flood sweeps through Moominvalley and carries the Moomin family to an old floating theatre. Join Moomintroll and Little My as they explore the stage and discover what lies behind the curtains."
   },
   "disco-elysium": {
     "description": "משחק תפקידים בלשי מאת ZA/UM. אתם מגלמים בלש שאיבד את זיכרונו ונשלח לחקור רצח ברוואשול. אפשר להתקין תרגום חלקי לעברית דרך קיטור.",
     "metadataSource": "patches-metadata/177_disco_elysium.json",
     "sourceUrl": "https://store.steampowered.com/app/632470/",
-    "communityTranslation": false
+    "communityTranslation": false,
+    "descriptionEn": "A detective wakes up with no memory of who he is. A body hangs behind his hotel in Revachol, and a new partner is waiting downstairs. Investigate the murder, question witnesses and decide which of the competing voices in your head to trust."
   },
   "unavowed": {
     "originalReleaseDate": "2018-08-08",
@@ -291,18 +330,21 @@
     "description": "גופתו של ג'ק לאודר בן הקהילה היהודית במנהטן נמצאה מוטלת ברחובות העיר. החשד נופל על רבו לשעבר הרב ראסל סטון. המניע: סכום כסף לא מבוטל שהוריש לו ג'ק בצוואתו. הרב ראסל שגם ככה בית הכנסת שלו אינו סובל מעודף מתפללים, יוצא למסע לטיהור שמו ומציאת הרוצח האמיתי.",
     "metadataSource": "patches-metadata/097_the_shivah.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/1600278030576287/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Rabbi Russell Stone learns that a former member of his Manhattan congregation has been murdered and left him a fortune. With the police asking questions, Stone sets out to discover why the man chose him."
   },
   "gemini-rue": {
     "description": "עזריאל אודין, מתנקש לשעבר, נקלע לכוכב הלכת שטוף הגשם ברקוס בחיפוש אחר אדם מסתורי. במקביל, בקצה אחר של הגלקסיה, אדם בשם דלתא-שש מתעורר במוסד סגור ללא כל זיכרון, ונאלץ להימלט בטרם יאבד סופית את זהותו ואת חייו. איכשהו דרכיהם של השניים מצטלבות וביחד הם משנסים מותניים ומנסים לשנות את גורלה של הגלקסיה כולה.",
     "metadataSource": "patches-metadata/164_gemini_rue.json",
     "sourceUrl": "https://www.facebook.com/groups/hebrewadventure/posts/2038544370082982",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "Former assassin Azriel Odin searches the rain-soaked planet Barracus for a missing man. Elsewhere, a prisoner known as Delta-Six wakes up with no memory of his past. Follow both investigations to discover how their lives intersect."
   },
   "open-roads": {
     "description": "בזמן שהן אורזות את חפציה של סבתא, טס ואמה אופל מוצאות בעליית הגג צרור מכתבים ישנים. השתיים יוצאות בעקבות הרמזים למסע בין בתי נופש נטושים, ובדרך מגלות עד כמה שונה הסבתא שהכירה טס מהאמא שאופל זוכרת.",
     "sourceUrl": "https://store.steampowered.com/app/1497360/Open_Roads/",
-    "communityTranslation": false
+    "communityTranslation": false,
+    "descriptionEn": "While packing up her grandmother’s belongings, Tess and her mother Opal find old letters in the attic. They set off on a road trip to abandoned family vacation homes, where each discovery gives them something new to talk about."
   },
   "truberbrook": {
     "description": "בשנת 1967 זוכה הפיזיקאי האמריקאי הנס טנהאוזר בחופשה בכפר הגרמני טרוברברוק, בהגרלה שלא זכור לו שהשתתף בה. כשמישהו גונב את רשימות המחקר שלו מחדרו בפונדק, הנס יוצא בעקבות הגנב בעזרת האנתרופולוגית גרטשן.",
@@ -311,16 +353,18 @@
     "communityTranslation": false
   },
   "broken-sword-reforged": {
-    "description": "פיצוץ בבית קפה בפריז מוביל את התייר האמריקאי ג׳ורג׳ סטובארט ואת צלמת העיתונות ניקו בעקבות סודם של אבירי המקדש. הגרסה המחודשת מבוססת על התרגום של הרפתקה בעברית למשחק המקורי.",
+    "description": "ג׳ורג׳ סטובארט, תייר אמריקאי בפריז, יושב בבית קפה כשאדם מחופש לליצן נכנס פנימה. רגע אחר כך המקום מתפוצץ. יחד עם צלמת העיתונות ניקו קולאר, ג׳ורג׳ עוקב אחר הרמזים ברחבי אירופה ומעבר לה, עד לפרשה שמקורה בימי אבירי המקדש. הגרסה המחודשת מבוססת על התרגום של הרפתקה בעברית למשחק המקורי.",
     "metadataSource": "patches-metadata/024_broken_sword_the_shadow_of_the_templars.json",
     "sourceUrl": "https://www.facebook.com/groups/200491360554968/posts/893408704596560/",
-    "communityTranslation": true
+    "communityTranslation": true,
+    "descriptionEn": "American tourist George Stobbart is sitting outside a Paris café when a man dressed as a clown walks in. Moments later the café explodes. With photojournalist Nico Collard, George follows clues across Europe and beyond to a mystery dating back to the Knights Templar. The Hebrew text in this edition draws on the original translation by Harpatka BeIvrit."
   },
   "oxenfree": {
     "description": "אלכס וחבריה מגיעים למסיבה באי אדוארדס ופותחים בטעות שער לעולם הרוחות.",
     "metadataSource": "patches-metadata/179_oxenfree.json",
     "sourceUrl": "https://store.steampowered.com/app/388880/",
-    "communityTranslation": false
+    "communityTranslation": false,
+    "descriptionEn": "Alex and her friends head to Edwards Island for a night around a bonfire. They accidentally open a rift to a world of ghosts. Tune Alex’s radio to strange frequencies and choose what to say as the group tries to find a way home."
   },
   "the-first-tree": {
     "description": "שועלה מחפשת את גוריה בנופי אלסקה. בדרך אל העץ הראשון היא מוצאת חפצים מילדותו של ג׳וזף, שמספר לרייצ׳ל על אביו ועל המרחק שנפער ביניהם.",
@@ -328,6 +372,12 @@
     "originalReleaseDate": "2017-09-14",
     "metadataSource": "patches-workspace/the-first-tree/he/provenance.json",
     "sourceUrl": "https://store.steampowered.com/app/555150/",
+    "communityTranslation": false
+  },
+  "full-throttle-remastered": {
+    "description": "בן, מנהיג כנופיית אופנוענים, מתעורר במגרש גרוטאות בלי האופנוע שלו ובלי חבריו. בזמן שהוא מחפש אותם, הוא מגלה שמנסים להפליל את הכנופיה ברצח. בעזרת מורין, מכונאית שמכירה היטב את אופנועי הקורלי, בן חוזר לכביש ויוצא בעקבות הרוצח.",
+    "descriptionEn": "Ben, the leader of the Polecats biker gang, wakes up in a scrapyard with his motorcycle wrecked and his crew gone. While searching for them he discovers a plot to frame the gang for murder. With help from Maureen, a mechanic who knows Corley motorcycles inside out, Ben gets back on the road to track down the killer.",
+    "sourceUrl": "https://store.steampowered.com/app/228360/",
     "communityTranslation": false
   }
 }
