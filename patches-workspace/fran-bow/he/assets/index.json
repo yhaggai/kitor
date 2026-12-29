@@ -1,0 +1,746 @@
+[
+  {
+    "key": "ch1_adelaida",
+    "file": "sharedassets37.assets",
+    "id": 296,
+    "sprite": "ad_eng",
+    "width": 208,
+    "height": 312
+  },
+  {
+    "key": "ch1_alarmtext",
+    "file": "sharedassets41.assets",
+    "id": 433,
+    "sprite": "spr_larmtext_0",
+    "width": 134,
+    "height": 29
+  },
+  {
+    "key": "ch1_bigduoletter",
+    "file": "sharedassets43.assets",
+    "id": 313,
+    "sprite": "hn_eng",
+    "width": 212,
+    "height": 284
+  },
+  {
+    "key": "ch1_daddy",
+    "file": "sharedassets22.assets",
+    "id": 112,
+    "sprite": "spr_dadywasnot_eng",
+    "width": 201,
+    "height": 58
+  },
+  {
+    "key": "ch1_deadnursecode",
+    "file": "resources.assets",
+    "id": 7693,
+    "sprite": "code_eng",
+    "width": 196,
+    "height": 268
+  },
+  {
+    "key": "ch1_endofmaze",
+    "file": "sharedassets41.assets",
+    "id": 434,
+    "sprite": "spr_endofthemaze_eng",
+    "width": 206,
+    "height": 101
+  },
+  {
+    "key": "ch1_franjournal",
+    "file": "sharedassets34.assets",
+    "id": 271,
+    "sprite": "franj_eng",
+    "width": 208,
+    "height": 312
+  },
+  {
+    "key": "ch1_franjournal_redCloseup",
+    "file": "sharedassets34.assets",
+    "id": 272,
+    "sprite": "spr_whodidit_eng",
+    "width": 217,
+    "height": 321
+  },
+  {
+    "key": "ch1_franjournal_redSmall",
+    "file": "sharedassets34.assets",
+    "id": 273,
+    "sprite": "spr_small_redjournal_fran_eng",
+    "width": 42,
+    "height": 61
+  },
+  {
+    "key": "ch1_generaljournal_redCloseup",
+    "file": "sharedassets25.assets",
+    "id": 61,
+    "sprite": "spr_youcansee_eng",
+    "width": 225,
+    "height": 323
+  },
+  {
+    "key": "ch1_generaljournal_redSmall",
+    "file": "sharedassets33.assets",
+    "id": 495,
+    "sprite": "spr_small_redjournal_general_eng",
+    "width": 42,
+    "height": 61
+  },
+  {
+    "key": "ch1_graceletter",
+    "file": "resources.assets",
+    "id": 7694,
+    "sprite": "spr_gracelettext_eng",
+    "width": 244,
+    "height": 319
+  },
+  {
+    "key": "ch1_inpain",
+    "file": "sharedassets36.assets",
+    "id": 506,
+    "sprite": "spr_in_pain_eng",
+    "width": 242,
+    "height": 60
+  },
+  {
+    "key": "ch1_itward",
+    "file": "sharedassets28.assets",
+    "id": 10,
+    "sprite": "spr_twinrom_itward_eng",
+    "width": 273,
+    "height": 144
+  },
+  {
+    "key": "ch1_itwasnotme",
+    "file": "sharedassets34.assets",
+    "id": 274,
+    "sprite": "spr_itwasnotme_eng",
+    "width": 274,
+    "height": 99
+  },
+  {
+    "key": "ch1_liesinbox",
+    "file": "sharedassets43.assets",
+    "id": 314,
+    "sprite": "spr_liesinbox_eng",
+    "width": 148,
+    "height": 95
+  },
+  {
+    "key": "ch1_notesonwall",
+    "file": "sharedassets34.assets",
+    "id": 275,
+    "sprite": "fn_eng",
+    "width": 641,
+    "height": 358
+  },
+  {
+    "key": "ch1_notesonwall_redCloseup",
+    "file": "sharedassets34.assets",
+    "id": 276,
+    "sprite": "spr_bignotesred_eng",
+    "width": 663,
+    "height": 386
+  },
+  {
+    "key": "ch1_nursebook",
+    "file": "sharedassets40.assets",
+    "id": 473,
+    "sprite": "mb_eng",
+    "width": 530,
+    "height": 295
+  },
+  {
+    "key": "ch1_nurseletterbig",
+    "file": "sharedassets40.assets",
+    "id": 474,
+    "sprite": "r_eng",
+    "width": 310,
+    "height": 408
+  },
+  {
+    "key": "ch1_patients",
+    "file": "sharedassets23.assets",
+    "id": 559,
+    "sprite": "pa_eng",
+    "width": 207,
+    "height": 310
+  },
+  {
+    "key": "ch1_philjournal",
+    "file": "sharedassets33.assets",
+    "id": 496,
+    "sprite": "phil_eng",
+    "width": 208,
+    "height": 312
+  },
+  {
+    "key": "ch1_reachthekey",
+    "file": "sharedassets23.assets",
+    "id": 560,
+    "sprite": "spr_reachthekey_eng",
+    "width": 171,
+    "height": 84
+  },
+  {
+    "key": "ch1_robertjournal",
+    "file": "sharedassets25.assets",
+    "id": 62,
+    "sprite": "op_eng",
+    "width": 199,
+    "height": 290
+  },
+  {
+    "key": "ch1_theyaredead",
+    "file": "sharedassets45.assets",
+    "id": 243,
+    "sprite": "spr_in_theydead_eng",
+    "width": 266,
+    "height": 77
+  },
+  {
+    "key": "ch1_tohappiness",
+    "file": "sharedassets33.assets",
+    "id": 497,
+    "sprite": "spr_tohappiness_eng",
+    "width": 203,
+    "height": 137
+  },
+  {
+    "key": "ch1_watchstep",
+    "file": "sharedassets40.assets",
+    "id": 475,
+    "sprite": "spr_in_watchstep_eng",
+    "width": 216,
+    "height": 67
+  },
+  {
+    "key": "ch1_wc",
+    "file": "sharedassets29.assets",
+    "id": 42,
+    "sprite": "spr_wcredrum_eng",
+    "width": 238,
+    "height": 166
+  },
+  {
+    "key": "ch2_badpotion",
+    "file": "resources.assets",
+    "id": 7695,
+    "sprite": "badpot_eng",
+    "width": 313,
+    "height": 419
+  },
+  {
+    "key": "ch2_bakingpowder",
+    "file": "sharedassets70.assets",
+    "id": 467,
+    "sprite": "spr_kbed_powderbig_eng",
+    "width": 133,
+    "height": 122
+  },
+  {
+    "key": "ch2_bednote",
+    "file": "sharedassets70.assets",
+    "id": 468,
+    "sprite": "spr_bednotetext_eng",
+    "width": 353,
+    "height": 162
+  },
+  {
+    "key": "ch2_exterminator",
+    "file": "resources.assets",
+    "id": 7696,
+    "sprite": "spr_extermitext_eng",
+    "width": 263,
+    "height": 97
+  },
+  {
+    "key": "ch2_faketicket",
+    "file": "resources.assets",
+    "id": 7697,
+    "sprite": "spr_handdrawtick_eng",
+    "width": 248,
+    "height": 199
+  },
+  {
+    "key": "ch2_goodpotion",
+    "file": "resources.assets",
+    "id": 7698,
+    "sprite": "goodpot_eng",
+    "width": 313,
+    "height": 359
+  },
+  {
+    "key": "ch2_leonbook_p1",
+    "file": "resources.assets",
+    "id": 7699,
+    "sprite": "Page1",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p10",
+    "file": "resources.assets",
+    "id": 7700,
+    "sprite": "page10",
+    "width": 603,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p11",
+    "file": "resources.assets",
+    "id": 7701,
+    "sprite": "page11",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p12",
+    "file": "resources.assets",
+    "id": 7702,
+    "sprite": "page12",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p13",
+    "file": "resources.assets",
+    "id": 7703,
+    "sprite": "Page13",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p14",
+    "file": "resources.assets",
+    "id": 7704,
+    "sprite": "Page14",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p15",
+    "file": "resources.assets",
+    "id": 7705,
+    "sprite": "Page15",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p16",
+    "file": "resources.assets",
+    "id": 7706,
+    "sprite": "Page16",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p17",
+    "file": "resources.assets",
+    "id": 7707,
+    "sprite": "Page17",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p18",
+    "file": "resources.assets",
+    "id": 7708,
+    "sprite": "Page18",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p19",
+    "file": "resources.assets",
+    "id": 7709,
+    "sprite": "Page19",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p2",
+    "file": "resources.assets",
+    "id": 7710,
+    "sprite": "page2",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p20",
+    "file": "resources.assets",
+    "id": 7711,
+    "sprite": "Page20",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p3",
+    "file": "resources.assets",
+    "id": 7712,
+    "sprite": "Page3",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p4",
+    "file": "resources.assets",
+    "id": 7713,
+    "sprite": "page4",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p5",
+    "file": "resources.assets",
+    "id": 7714,
+    "sprite": "Page5",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p6",
+    "file": "resources.assets",
+    "id": 7715,
+    "sprite": "Page6",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p7",
+    "file": "resources.assets",
+    "id": 7716,
+    "sprite": "Page7",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p8",
+    "file": "resources.assets",
+    "id": 7717,
+    "sprite": "Page8",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_leonbook_p9",
+    "file": "resources.assets",
+    "id": 7718,
+    "sprite": "page9",
+    "width": 602,
+    "height": 405
+  },
+  {
+    "key": "ch2_letter",
+    "file": "sharedassets56.assets",
+    "id": 45,
+    "sprite": "spr_twinbox_letter_eng",
+    "width": 258,
+    "height": 301
+  },
+  {
+    "key": "ch2_mom",
+    "file": "sharedassets56.assets",
+    "id": 46,
+    "sprite": "spr_twinbox_mom_eng",
+    "width": 60,
+    "height": 49
+  },
+  {
+    "key": "ch2_queenmeat",
+    "file": "sharedassets59.assets",
+    "id": 260,
+    "sprite": "qm_eng",
+    "width": 205,
+    "height": 113
+  },
+  {
+    "key": "ch2_twinhairhead",
+    "file": "resources.assets",
+    "id": 7719,
+    "sprite": "spr_twinhairhead_eng",
+    "width": 218,
+    "height": 18
+  },
+  {
+    "key": "ch2_wallmessage",
+    "file": "sharedassets54.assets",
+    "id": 311,
+    "sprite": "spr_outwintext_eng",
+    "width": 152,
+    "height": 180
+  },
+  {
+    "key": "ch2_wellsign",
+    "file": "sharedassets65.assets",
+    "id": 164,
+    "sprite": "spr_makeentry_eng",
+    "width": 245,
+    "height": 132
+  },
+  {
+    "key": "ch3_bigriddle",
+    "file": "resources.assets",
+    "id": 7720,
+    "sprite": "rid_eng",
+    "width": 250,
+    "height": 146
+  },
+  {
+    "key": "ch4_fireBerries",
+    "file": "sharedassets111.assets",
+    "id": 278,
+    "sprite": "fbr_eng",
+    "width": 257,
+    "height": 352
+  },
+  {
+    "key": "ch4_homenote",
+    "file": "sharedassets120.assets",
+    "id": 569,
+    "sprite": "spr_fhome_notetext_eng",
+    "width": 100,
+    "height": 35
+  },
+  {
+    "key": "ch4_homesign",
+    "file": "sharedassets103.assets",
+    "id": 245,
+    "sprite": "spr_moose_home_eng",
+    "width": 50,
+    "height": 15
+  },
+  {
+    "key": "ch4_homesign_red",
+    "file": "sharedassets103.assets",
+    "id": 246,
+    "sprite": "spr_moose_hell_eng",
+    "width": 64,
+    "height": 31
+  },
+  {
+    "key": "ch4_paper",
+    "file": "sharedassets122.assets",
+    "id": 24,
+    "sprite": "np_eng",
+    "width": 590,
+    "height": 331
+  },
+  {
+    "key": "Ch5_ekog",
+    "file": "resources.assets",
+    "id": 7721,
+    "sprite": "eko_eng",
+    "width": 502,
+    "height": 344
+  },
+  {
+    "key": "Ch5_finalpicture",
+    "file": "sharedassets128.assets",
+    "id": 291,
+    "sprite": "spr_finpictext_eng",
+    "width": 488,
+    "height": 51
+  },
+  {
+    "key": "Ch5_insanecard",
+    "file": "sharedassets130.assets",
+    "id": 254,
+    "sprite": "spr_phonelocotext_eng",
+    "width": 113,
+    "height": 50
+  },
+  {
+    "key": "Ch5_insert",
+    "file": "sharedassets140.assets",
+    "id": 232,
+    "sprite": "spr_mach_insert_eng",
+    "width": 66,
+    "height": 35
+  },
+  {
+    "key": "Ch5_jacketnote",
+    "file": "sharedassets142.assets",
+    "id": 175,
+    "sprite": "spr_bath_jacktext_eng",
+    "width": 165,
+    "height": 77
+  },
+  {
+    "key": "Ch5_riddle",
+    "file": "resources.assets",
+    "id": 7722,
+    "sprite": "spr_froomclose_ridtext_eng",
+    "width": 223,
+    "height": 263
+  },
+  {
+    "key": "Chapter 1",
+    "file": "sharedassets4.assets",
+    "id": 76,
+    "sprite": "spr_anlock_ch1name_eng",
+    "width": 154,
+    "height": 26
+  },
+  {
+    "key": "Chapter 2",
+    "file": "sharedassets4.assets",
+    "id": 77,
+    "sprite": "spr_anlock_ch2name_eng",
+    "width": 154,
+    "height": 22
+  },
+  {
+    "key": "Chapter 3",
+    "file": "sharedassets4.assets",
+    "id": 78,
+    "sprite": "spr_anlock_ch3name_eng",
+    "width": 184,
+    "height": 39
+  },
+  {
+    "key": "Chapter 4",
+    "file": "sharedassets4.assets",
+    "id": 79,
+    "sprite": "spr_anlock_ch4name_eng",
+    "width": 154,
+    "height": 26
+  },
+  {
+    "key": "Chapter 5",
+    "file": "sharedassets4.assets",
+    "id": 80,
+    "sprite": "spr_anlock_ch5name_eng",
+    "width": 227,
+    "height": 29
+  },
+  {
+    "key": "Chapters",
+    "file": "sharedassets3.assets",
+    "id": 73,
+    "sprite": "spr_mButton_chapters_0",
+    "width": 121,
+    "height": 32
+  },
+  {
+    "key": "Combine",
+    "file": "resources.assets",
+    "id": 7723,
+    "sprite": "spr_combine_eng",
+    "width": 143,
+    "height": 67
+  },
+  {
+    "key": "Continue",
+    "file": "sharedassets3.assets",
+    "id": 74,
+    "sprite": "spr_mButton_cont_0",
+    "width": 154,
+    "height": 30
+  },
+  {
+    "key": "Credits",
+    "file": "sharedassets1.assets",
+    "id": 750,
+    "sprite": "spr_opcredits_1",
+    "width": 153,
+    "height": 105
+  },
+  {
+    "key": "Examine",
+    "file": "resources.assets",
+    "id": 7724,
+    "sprite": "spr_examine_eng",
+    "width": 139,
+    "height": 68
+  },
+  {
+    "key": "Load",
+    "file": "sharedassets1.assets",
+    "id": 751,
+    "sprite": "spr_pButton_load_eng",
+    "width": 68,
+    "height": 23
+  },
+  {
+    "key": "Lost&Found",
+    "file": "resources.assets",
+    "id": 7725,
+    "sprite": "spr_lostnfound_eng",
+    "width": 208,
+    "height": 46
+  },
+  {
+    "key": "MainMenu",
+    "file": "sharedassets1.assets",
+    "id": 752,
+    "sprite": "spr_pButton_main_eng",
+    "width": 159,
+    "height": 27
+  },
+  {
+    "key": "NewGame",
+    "file": "sharedassets3.assets",
+    "id": 75,
+    "sprite": "spr_mButton_new_0",
+    "width": 160,
+    "height": 34
+  },
+  {
+    "key": "OffButton",
+    "file": "sharedassets1.assets",
+    "id": 753,
+    "sprite": "spr_options_onoff_0",
+    "width": 50,
+    "height": 48
+  },
+  {
+    "key": "OnButton",
+    "file": "sharedassets1.assets",
+    "id": 754,
+    "sprite": "spr_options_on_eng",
+    "width": 50,
+    "height": 48
+  },
+  {
+    "key": "Options",
+    "file": "sharedassets3.assets",
+    "id": 76,
+    "sprite": "spr_mButton_options_0",
+    "width": 144,
+    "height": 31
+  },
+  {
+    "key": "Options (Pause)",
+    "file": "sharedassets1.assets",
+    "id": 755,
+    "sprite": "spr_pButton_options_eng",
+    "width": 109,
+    "height": 27
+  },
+  {
+    "key": "Quit",
+    "file": "sharedassets3.assets",
+    "id": 77,
+    "sprite": "spr_menuItem_quit_0",
+    "width": 137,
+    "height": 86
+  },
+  {
+    "key": "Save",
+    "file": "sharedassets1.assets",
+    "id": 756,
+    "sprite": "spr_pButton_save_eng",
+    "width": 76,
+    "height": 21
+  },
+  {
+    "key": "Use",
+    "file": "resources.assets",
+    "id": 7726,
+    "sprite": "spr_use_eng",
+    "width": 133,
+    "height": 70
+  }
+]
