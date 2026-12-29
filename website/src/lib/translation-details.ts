@@ -10,6 +10,17 @@ export const translationDetails: Partial<
     }
   >
 > = {
+  "frog-detective-1": {
+    edition: "Steam · macOS",
+    scope: [
+      "דיאלוגים, תפריטים ופריטי ממשק בעברית. הדיבוב נשאר באנגלית.",
+      "Hebrew dialogue, menus and interface text. Audio remains in English.",
+    ],
+    status: [
+      "גרסת בדיקה מקומית ל־macOS. התרגום עדיין אינו זמין להורדה בקיטור.",
+      "Local macOS preview. The Hebrew patch is not yet available through Kitor.",
+    ],
+  },
   "full-throttle-remastered": {
     scope: [
       "כתוביות, דיאלוגים, תפריטים ומסכי עזרה ובונוס. בדיקת הטקסט בלוח המטוס עדיין ממתינה.",
