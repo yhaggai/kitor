@@ -270,3 +270,56 @@ fn frog_recipe_matches_only_the_expected_edition_and_platform() {
         std::fs::write(file, []).unwrap();
     }
 }
+
+#[test]
+fn frog_candidate_refresh_is_limited_to_the_signed_macos_recipe() {
+    use base64::{engine::general_purpose::STANDARD, Engine};
+    use registry_service::{
+        signed_registry::{load_from, validate_update},
+        Registry,
+    };
+    use ring::signature::{Ed25519KeyPair, KeyPair};
+    use serde_json::json;
+    let bundled: Registry =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let mut registry = serde_json::to_value(&bundled).unwrap();
+    let candidate = json!([product()]);
+    let key = Ed25519KeyPair::from_seed_unchecked(&[3; 32]).unwrap();
+    let public = STANDARD.encode(key.public_key().as_ref());
+    let snapshot = |revision, registry: &serde_json::Value| {
+        let payload =
+            json!({"schema_version": 1, "revision": revision, "registry": registry}).to_string();
+        json!({"signature": STANDARD.encode(key.sign(payload.as_bytes()).as_ref()), "payload": payload}).to_string()
+    };
+    let temp = tempfile::tempdir().unwrap();
+    let cache = temp.path().join("games.json");
+    let refresh = |signed: &str| {
+        validate_update(&cache, signed.as_bytes(), &public)?;
+        std::fs::write(&cache, signed).unwrap();
+        Ok::<_, String>(
+            load_from(&cache, &public, &bundled)
+                .unwrap()
+                .steam_products
+                .unwrap(),
+        )
+    };
+    let supported = |products| {
+        let capabilities = capabilities_from(products, 963000, "frog-detective-1");
+        serde_json::to_value(capabilities).unwrap()["supported"] == true
+    };
+    registry["steam_products"] = json!([]);
+    let initial = snapshot(1, &registry);
+    assert!(!supported(refresh(&initial).unwrap()));
+    registry["steam_products"] = candidate;
+    let updated = snapshot(2, &registry);
+    assert_eq!(
+        supported(refresh(&updated).unwrap()),
+        cfg!(target_os = "macos")
+    );
+    assert!(refresh(&initial).is_err());
+    registry["steam_products"][0]["app_id"] = json!(963001);
+    assert!(refresh(&snapshot(3, &registry)).is_err());
+    assert_eq!(std::fs::read_to_string(&cache).unwrap(), updated);
+    registry["steam_products"] = json!([]);
+    assert!(!supported(refresh(&snapshot(3, &registry)).unwrap()));
+}

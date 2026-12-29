@@ -80,7 +80,7 @@ fn read(path: &Path) -> Result<Vec<u8>, String> {
     Ok(bytes)
 }
 
-fn load_from(path: &Path, key: &str, bundled: &Registry) -> Option<Registry> {
+pub(crate) fn load_from(path: &Path, key: &str, bundled: &Registry) -> Option<Registry> {
     verify(&read(path).ok()?, key, bundled)
         .ok()
         .map(|(_, registry)| registry)
