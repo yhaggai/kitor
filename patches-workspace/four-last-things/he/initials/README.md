@@ -1,6 +1,6 @@
 # Kitor Four engraved initials
 
-The five AD-tagged menu labels in he.tsv (5259–5263) provide the exact pointed initial clusters. ornament.py cuts the shaped letters from a new vector block with two branches of paired leaves, corner buds and a diamond crown. The block is drawn in font units and keeps the source y positions. The material determines the ink colour. Antoine Drop Caps served as a reference for contrast and scale. No game outlines are imported into the Hebrew face.
+The five AD-tagged menu labels in catalog.csv (5259–5263) provide the exact pointed initial clusters. ornament.py cuts the shaped letters from a new vector block with two branches of paired leaves, corner buds and a diamond crown. The block is drawn in font units and keeps the source y positions. The material determines the ink colour. Antoine Drop Caps served as a reference for contrast and scale. No game outlines are imported into the Hebrew face.
 
 The first cluster uses its normal private-use code plus 0x400 only during presentation. The readable master, encoded table and ordinary speech glyphs stay unchanged. The font remains under the included David Libre OFL. No translation or pointing changes in this pass.
 

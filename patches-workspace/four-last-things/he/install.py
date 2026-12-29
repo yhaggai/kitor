@@ -21,16 +21,35 @@ def apply(game, remove=False):
                 raise ValueError(name)
             files[p]=raw
         original=dll.read_bytes()
-        if dll.resolve()!=dll or backup.is_symlink() or sha(original)!=meta["patched" if remove else "stock"]:
+        if dll.resolve()!=dll or backup.is_symlink():
             raise ValueError("Unexpected game build or installation state")
         if remove:
-            if sha(backup.read_bytes())!=meta["stock"] or any(p.read_bytes()!=v for p,v in files.items()):
-                raise ValueError("Modified files detected. Keeping the backup.")
-            backup.replace(dll)
-            for p in files:
-                p.unlink()
-            (data/"FourArt").rmdir()
+            stock = backup.read_bytes()
+            restored = sha(original) == meta["stock"]
+            if sha(stock) != meta["stock"] or not restored and sha(original) != meta["patched"]:
+                raise ValueError("Unexpected game build or installation state")
+            for path, expected in files.items():
+                if restored and not path.exists():
+                    continue
+                if path.read_bytes() != expected:
+                    raise ValueError("Modified files detected. Keeping the backup.")
+            # The stock DLL marks removal in progress. Keep the backup until cleanup succeeds.
+            if not restored:
+                temp = dll.with_suffix(".four-restore")
+                if not temp.exists():
+                    temp.hardlink_to(backup)
+                if temp.is_symlink() or not temp.samefile(backup):
+                    raise ValueError("Unexpected restore file")
+                temp.replace(dll)
+            for path in files:
+                path.unlink(missing_ok=True)
+            art = data / "FourArt"
+            if art.exists():
+                art.rmdir()
+            backup.unlink()
         else:
+            if sha(original) != meta["stock"]:
+                raise ValueError("Unexpected game build or installation state")
             import bsdiff4
             patched=bsdiff4.patch(original,z.read("delta"))
             if sha(patched)!=meta["patched"] or backup.exists() or any(p.exists() for p in files):

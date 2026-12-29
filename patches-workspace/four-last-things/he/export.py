@@ -22,19 +22,27 @@ def edges(text):
     return text[:len(text) - len(text.lstrip())], text[len(text.rstrip()):]
 
 
+def catalog_rows():
+    with (ROOT / "catalog.csv").open(encoding="utf-8-sig", newline="") as stream:
+        reader = csv.reader(stream, strict=True)
+        if next(reader) != ["id", "scene", "speaker", "english", "hebrew"]:
+            raise ValueError("Unexpected catalog header")
+        for key, scene, speaker, english, hebrew in reader:
+            yield int(key), english, hebrew
+
+
 def export(output, partial):
     rows = json.loads((ROOT / "source.json").read_text(encoding="utf-8-sig"))
     source = {row["id"]: row["english"] for row in rows}
     if len(rows) != 2098 or len(source) != len(rows):
         raise ValueError("Unexpected source coverage")
     translated = {}
-    for line in (ROOT / "he.tsv").read_text(encoding="utf-8-sig").splitlines():
-        key, text = line.split("\t", 1)
-        key = int(key)
+    for key, english, text in catalog_rows():
         if key in translated or key not in source:
             raise ValueError(f"Duplicate or unknown ID {key}")
-        text = text.replace(r"\n", "\n")
         original = source[key].replace("\r\n", "\n").replace("\r", "\n")
+        if english != original:
+            raise ValueError(f"Source changed at {key}")
         if key == 5007 and (len(text.split("]")) != 4 or not all(text.split("]"))):
             raise ValueError("Expected four ordered statue labels")
         if edges(original) != edges(text):

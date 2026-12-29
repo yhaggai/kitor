@@ -1,6 +1,7 @@
 """Compile directly authored clusters into single glyphs for Unity's text reveal."""
 from pathlib import Path
 import json, re, sys
+from export import catalog_rows
 from fontTools.ttLib import TTFont
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.pens.transformPen import TransformPen
@@ -17,7 +18,7 @@ source = root / "fonts/DavidLibre-Bold.ttf"
 tt = TTFont(source)
 face = hb.Font(hb.Face(source.read_bytes()))
 glyphs = tt.getGlyphSet()
-text = (root / "he.tsv").read_text(encoding="utf-8-sig")
+text = "\n".join(text for _, _, text in catalog_rows())
 text += "עִבְרִית אַרְבַּעַת הַדְּבָרִים הָאַחֲרוֹנִים טוֹעֵן..."
 clusters = sorted(set(re.findall(r"[א-ת][\u05b0-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7]+",text)))
 mapping = {}

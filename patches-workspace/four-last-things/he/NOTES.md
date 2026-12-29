@@ -1,4 +1,4 @@
-Steam 503400 build 26276780. Office, 3304–3333, direct pointed draft by gpt-6.3-astra (low). Source IDs join he.tsv to source.json. No runtime verification yet.
+Steam 503400 build 26276780. Office, 3304–3333, direct pointed draft by gpt-6.3-astra (low). Source IDs join catalog.csv to source.json. No runtime verification yet.
 
 Pronunciations inferred, pending audio review. Oskar אוֹסְקָר, Adam and Eve אָדָם וְחַוָּה, Bosch בּוֹשׁ, Rabelais רַבְּלֶה, Bruegel בְּרוֹיְגֶל. Preserve the dynamic first name before each surname.
 

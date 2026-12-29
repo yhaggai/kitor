@@ -10,6 +10,9 @@ from PIL import Image, ImageChops
 import UnityPy
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT.parent))
+from export import catalog_rows
+
 FONT = ROOT.parent / 'fonts/DavidLibre-Bold.ttf'
 face = freetype.Face(str(FONT))
 font = hb.Font(hb.Face(FONT.read_bytes()))
@@ -55,8 +58,7 @@ def build(data, scratch):
     scratch.mkdir(parents=True, exist_ok=True)
     with (ROOT/'copy.tsv').open(encoding='utf-8-sig') as f:
         copy = {r['key']:r['hebrew'] for r in csv.DictReader(f,delimiter='\t')}
-    with (ROOT.parent/'he.tsv').open(encoding='utf-8-sig') as f:
-        he = {int(i):s for i,s in csv.reader(f,delimiter='\t',quoting=csv.QUOTE_NONE)}
+    he = {key: text for key, _, text in catalog_rows()}
     def add(name,text,w,h,sz):
         emit(scratch,name,text,w,h,sz)
 

@@ -30,7 +30,7 @@ The two poem icons 0/336 and 576 show small ornamental script. No legible Englis
 
 ## Rebuild and load
 
-From the repository root, run `./patches-workspace/four-last-things/he/visual-assets/build.ps1 -Data <pristine-Unity-data-directory>`. Set `-Python` to the Python 3.11 executable if needed. On Windows the builder uses .NET Framework 4.x and Python dependencies installed in `dist/four-tools`. Versions verified were Pillow 13.0.0, UnityPy 1.25.4, uharfbuzz 0.57.0 and freetype-py 2.5.1. The build also uses ../he.tsv and ../fonts/DavidLibre-Bold.ttf.
+From the repository root, run `./patches-workspace/four-last-things/he/visual-assets/build.ps1 -Data <pristine-Unity-data-directory>`. Set `-Python` to the Python 3.11 executable if needed. On Windows the builder uses .NET Framework 4.x and Python dependencies installed in `dist/four-tools`. Versions verified were Pillow 13.0.0, UnityPy 1.25.4, uharfbuzz 0.57.0 and freetype-py 2.5.1. The build also uses ../catalog.csv and ../fonts/DavidLibre-Bold.ttf.
 
 1. build_art.py authenticates the 26 texture streams in manifest.json, reads RGBA and DXT5 input, and shapes logical text at double resolution with HarfBuzz and FreeType. Five entries remain untouched, covering two exit frames, two blank parchment assets and the composer names.
 2. Compose.cs uses bounded ink masks and deterministic interpolation from nearby material. It preserves the alpha plane except for the two loading labels and the byline above its ornamental border. The last printed exit frame intentionally clips at the top. No animation clip or scene file changes.

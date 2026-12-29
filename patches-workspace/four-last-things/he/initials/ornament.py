@@ -1,12 +1,16 @@
 """Kitor Four initials. A carved vine frame with the pointed letter cut in relief."""
 import re
+import sys
 from pathlib import Path
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.pens.reverseContourPen import ReverseContourPen
 from fontTools.pens.transformPen import TransformPen
 
 ROOT = Path(__file__).resolve().parent
-INITIALS = re.findall(r'<font="AD">([^<]+)</font>', (ROOT.parent / "he.tsv").read_text(encoding="utf-8-sig"))
+sys.path.insert(0, str(ROOT.parent))
+from export import catalog_rows
+
+INITIALS = re.findall(r'<font="AD">([^<]+)</font>', "\n".join(text for _, _, text in catalog_rows()))
 
 
 def ornament(pen):

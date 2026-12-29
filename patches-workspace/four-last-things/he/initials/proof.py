@@ -4,6 +4,7 @@ import json, re, sys
 from fontTools.ttLib import TTFont
 from PIL import Image, ImageFont, ImageDraw
 from ornament import INITIALS, ROOT, add_initials
+from export import catalog_rows
 
 d=Path(sys.argv[1]).resolve()
 out=d.parent/"four-initials"
@@ -31,7 +32,7 @@ draw=ImageDraw.Draw(im)
 draw.text((28,22),"FOUR LAST THINGS    /    OFFLINE TYPE PROOF",rust,head)
 for x,label in zip([28,510,964],["Antoine Drop Caps + Petrock","Previous Hebrew","Kitor Four   /   carved initials"]):
     draw.text((x,70),label,dark,head)
-rows=[s.split("\t")[1] for s in (ROOT.parent/"he.tsv").read_text(encoding="utf-8-sig").splitlines() if '<font="AD">' in s or s.startswith('4605\t')]
+rows = [text for key, _, text in catalog_rows() if '<font="AD">' in text or key == 4605]
 eng=[r["english"] for r in json.loads((ROOT.parent/'source.json').read_text(encoding='utf8')) if r["id"] in [5259,5260,5261,5262,5263,4605]]
 rows.sort(key=lambda s:'AD' not in s)
 eng.sort(key=lambda s:'AD' not in s)
