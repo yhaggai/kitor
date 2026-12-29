@@ -1,0 +1,276 @@
+{
+  "scummvm_id": "four-last-things",
+  "language": "he",
+  "version": "0.1.0",
+  "release_revision": 1,
+  "filename": "four-last-things-he-0.1.0-windows.zip",
+  "schema_version": 1,
+  "platforms": {
+    "windows": {
+      "files": [
+        {
+          "path": "Four Last Things_Data/Managed/Assembly-CSharp.dll",
+          "operation": "modify",
+          "installed_sha256": "430d5288f0f99377c599fbcd9d4b9431d602f11b6671e837985b9883a3364a5f",
+          "source": {
+            "kind": "bsdiff",
+            "path": "payload/assembly.bsdiff",
+            "sha256": "44aaff1dc27d730299537399a28caeb7becacfe0c7613faef1a16614d6f6a8fc",
+            "input": "Four Last Things_Data/Managed/Assembly-CSharp.dll"
+          },
+          "original_sha256": "71281181f296593ac9a45b6dce4919a84e3e7ab031fb79588f5d0214ddf1f557"
+        },
+        {
+          "path": "Four Last Things_Data/FourHebrew.csv",
+          "operation": "create",
+          "installed_sha256": "cc265ed4e06ab3162d3458b259275876a149be25295bb2aa1ba0fe33e3209793",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourHebrew.csv",
+            "sha256": "cc265ed4e06ab3162d3458b259275876a149be25295bb2aa1ba0fe33e3209793"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/KitorFour.ttf",
+          "operation": "create",
+          "installed_sha256": "f01a53a3b1ab5c765a02139220caafeddae645a35a0292d67aea790825d3354e",
+          "source": {
+            "kind": "copy",
+            "path": "payload/KitorFour.ttf",
+            "sha256": "f01a53a3b1ab5c765a02139220caafeddae645a35a0292d67aea790825d3354e"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/DavidLibre-OFL.txt",
+          "operation": "create",
+          "installed_sha256": "702d0196d9eda3009b1d9de5ab45effc2f3254592cd4ccdf45d6560f25b0676c",
+          "source": {
+            "kind": "copy",
+            "path": "payload/DavidLibre-OFL.txt",
+            "sha256": "702d0196d9eda3009b1d9de5ab45effc2f3254592cd4ccdf45d6560f25b0676c"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/Managed/FourHebrew.dll",
+          "operation": "create",
+          "installed_sha256": "759ef03e57d2aa2fab190249d7e2cbfe468436faded1316ae8144260da87c373",
+          "source": {
+            "kind": "copy",
+            "path": "payload/Managed/FourHebrew.dll",
+            "sha256": "759ef03e57d2aa2fab190249d7e2cbfe468436faded1316ae8144260da87c373"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/Credits3.png",
+          "operation": "create",
+          "installed_sha256": "deac6fd8a2da6ccd5011f181c089e911b31ee7e9370876e6ddbe10c597c12f48",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/Credits3.png",
+            "sha256": "deac6fd8a2da6ccd5011f181c089e911b31ee7e9370876e6ddbe10c597c12f48"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/FLT_dongle.png",
+          "operation": "create",
+          "installed_sha256": "e9aee3d9367035a860d0fadfc837b1d2ac86db3d9084944adc9be1a30da5e569",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/FLT_dongle.png",
+            "sha256": "e9aee3d9367035a860d0fadfc837b1d2ac86db3d9084944adc9be1a30da5e569"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/ITM_toDoList2 2.png",
+          "operation": "create",
+          "installed_sha256": "3c398c331c6aa331737f52f54b351239a823dc7ca0899fa3b5aae787d968c8d3",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/ITM_toDoList2 2.png",
+            "sha256": "3c398c331c6aa331737f52f54b351239a823dc7ca0899fa3b5aae787d968c8d3"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/ITM_toDoList2.png",
+          "operation": "create",
+          "installed_sha256": "62b02cbea03381d23cdfd2397bd090d813fccad012e71a91984688fbe3bb6362",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/ITM_toDoList2.png",
+            "sha256": "62b02cbea03381d23cdfd2397bd090d813fccad012e71a91984688fbe3bb6362"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/Loading copy.png",
+          "operation": "create",
+          "installed_sha256": "a1f930e748c8a078ebd8474661480639c36564af4d2d37f00e0760030d99f35e",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/Loading copy.png",
+            "sha256": "a1f930e748c8a078ebd8474661480639c36564af4d2d37f00e0760030d99f35e"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/Loading.png",
+          "operation": "create",
+          "installed_sha256": "d30c7973097f3c39f33df51be279f678cb6dffaa58f9de90e8ef9c6bb7eb6bc7",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/Loading.png",
+            "sha256": "d30c7973097f3c39f33df51be279f678cb6dffaa58f9de90e8ef9c6bb7eb6bc7"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/banner0000.png",
+          "operation": "create",
+          "installed_sha256": "f4108c0bbc7bd1da6a5e2290f73bfb0af4bc3e3d31102a944a74f612ef469aa7",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/banner0000.png",
+            "sha256": "f4108c0bbc7bd1da6a5e2290f73bfb0af4bc3e3d31102a944a74f612ef469aa7"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/banner0001.png",
+          "operation": "create",
+          "installed_sha256": "b2183c6a0593db1b59b83cde7f0cbe1ef7d9e1ef85d54f3b4fc4cd77f1baf66f",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/banner0001.png",
+            "sha256": "b2183c6a0593db1b59b83cde7f0cbe1ef7d9e1ef85d54f3b4fc4cd77f1baf66f"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/banner0002.png",
+          "operation": "create",
+          "installed_sha256": "42a6baddb34968c9e8cdfcc23bd6f237e8a45dec2f634c5178177cc3cb3cd5ba",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/banner0002.png",
+            "sha256": "42a6baddb34968c9e8cdfcc23bd6f237e8a45dec2f634c5178177cc3cb3cd5ba"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/bannerexit0000.png",
+          "operation": "create",
+          "installed_sha256": "cfaedd79a5e09b9b532eef5dca0bee01748cbdaefec98ecd7622be3a7ff138be",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/bannerexit0000.png",
+            "sha256": "cfaedd79a5e09b9b532eef5dca0bee01748cbdaefec98ecd7622be3a7ff138be"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/bannerexit0001.png",
+          "operation": "create",
+          "installed_sha256": "9146b254390b467e9d2227404797cbfad326026d5c4304b3f68773f370353d03",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/bannerexit0001.png",
+            "sha256": "9146b254390b467e9d2227404797cbfad326026d5c4304b3f68773f370353d03"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/bannerexit0002.png",
+          "operation": "create",
+          "installed_sha256": "18283509020c4525eb0a21830fe03eb765e1269a4d4fca432db185703c065b02",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/bannerexit0002.png",
+            "sha256": "18283509020c4525eb0a21830fe03eb765e1269a4d4fca432db185703c065b02"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/bannerexit0003.png",
+          "operation": "create",
+          "installed_sha256": "7ddde4ebcb0e6f99474ec071003c742d788585ad5b89cabbbf9d7d452a59b79e",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/bannerexit0003.png",
+            "sha256": "7ddde4ebcb0e6f99474ec071003c742d788585ad5b89cabbbf9d7d452a59b79e"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/cred1.png",
+          "operation": "create",
+          "installed_sha256": "d9844a35052c55aead4d4ae683a1670b0ff4b07ab34b5b46b29ebfb57b409ce9",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/cred1.png",
+            "sha256": "d9844a35052c55aead4d4ae683a1670b0ff4b07ab34b5b46b29ebfb57b409ce9"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/cred3.png",
+          "operation": "create",
+          "installed_sha256": "a42a176506d44f0a16d2267f1ac7d806dce3a6f109929cbc9a2c2e662c31238b",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/cred3.png",
+            "sha256": "a42a176506d44f0a16d2267f1ac7d806dce3a6f109929cbc9a2c2e662c31238b"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/cred5.png",
+          "operation": "create",
+          "installed_sha256": "b79ebe0a29ca215a2a0ed4504dfe9747a5f536dd5ce1faf799c7bed20ceeded6",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/cred5.png",
+            "sha256": "b79ebe0a29ca215a2a0ed4504dfe9747a5f536dd5ce1faf799c7bed20ceeded6"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/sign0000.png",
+          "operation": "create",
+          "installed_sha256": "65f48cda260ee76db7ac4cf2e225010bbb1e70bc3e87b4f43f32cb3f94a3760e",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/sign0000.png",
+            "sha256": "65f48cda260ee76db7ac4cf2e225010bbb1e70bc3e87b4f43f32cb3f94a3760e"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/sign0001.png",
+          "operation": "create",
+          "installed_sha256": "56d2cd5d95649cf56af9ee7df0e14dc4fff8761f65c513ac032f7cab1e13651b",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/sign0001.png",
+            "sha256": "56d2cd5d95649cf56af9ee7df0e14dc4fff8761f65c513ac032f7cab1e13651b"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/sign0002.png",
+          "operation": "create",
+          "installed_sha256": "7aae5e1bb7b967e8d6f6d9a122a3e0e37e31fc776301e8f972d40eb3b87afe0a",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/sign0002.png",
+            "sha256": "7aae5e1bb7b967e8d6f6d9a122a3e0e37e31fc776301e8f972d40eb3b87afe0a"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/sign0003.png",
+          "operation": "create",
+          "installed_sha256": "385a9631b744f9cf486ec62b987755215561bd202a558f68a1f58af362a52930",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/sign0003.png",
+            "sha256": "385a9631b744f9cf486ec62b987755215561bd202a558f68a1f58af362a52930"
+          }
+        },
+        {
+          "path": "Four Last Things_Data/FourArt/undeText.png",
+          "operation": "create",
+          "installed_sha256": "5d7a0e5bd2015d50806ed12fa73165164bd1033de008da9bc749775c69527dfb",
+          "source": {
+            "kind": "copy",
+            "path": "payload/FourArt/undeText.png",
+            "sha256": "5d7a0e5bd2015d50806ed12fa73165164bd1033de008da9bc749775c69527dfb"
+          }
+        }
+      ]
+    }
+  }
+}

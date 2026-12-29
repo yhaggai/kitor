@@ -1,6 +1,7 @@
 {
   "studios": {
     "wormwood-studios": { "name": "Wormwood Studios" },
+    "joe-richardson": { "name": "Joe Richardson" },
     "wadjet-eye": {
       "name": "Wadjet Eye Games",
       "logo": "https://assets.kitor.click/studio-logos/wadjet-eye/07772b91bd4b.png",
@@ -283,6 +284,11 @@
       "originalDevelopers": ["wormwood-studios"],
       "publishers": ["Wadjet Eye Games"],
       "source": "https://store.steampowered.com/app/227000/"
+    },
+    "four-last-things": {
+      "originalDevelopers": ["joe-richardson"],
+      "publishers": ["Joe Richardson"],
+      "source": "https://store.steampowered.com/app/503400/"
     },
     "unavowed": {
       "originalDevelopers": ["wadjet-eye"],

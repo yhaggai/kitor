@@ -62,6 +62,29 @@
     ]
   },
   {
+    "app_id": 503400,
+    "depot_id": 503401,
+    "platform": "windows",
+    "title": "Four Last Things",
+    "importer": "layout",
+    "cache_key": "503400-503401",
+    "games": [
+      {
+        "id": "four-last-things",
+        "title": "Four Last Things",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Four Last Things.exe",
+      "Four Last Things_Data/app.info",
+      "Four Last Things_Data/Managed/Assembly-CSharp.dll",
+      "Four Last Things_Data/sharedassets0.assets"
+    ],
+    "copy_depot": true
+  },
+  {
     "app_id": 383870,
     "depot_id": 383872,
     "title": "Firewatch",

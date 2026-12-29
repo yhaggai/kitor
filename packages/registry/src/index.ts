@@ -6,6 +6,7 @@ export const GameId = {
   DiscoElysium: "disco-elysium",
   Drifter: "drifter",
   EthanCarter: "ethan-carter",
+  FourLastThings: "four-last-things",
   FullThrottleRemastered: "full-throttle-remastered",
   GeminiRue: "gemini-rue",
   Gobliins2: "gob2",

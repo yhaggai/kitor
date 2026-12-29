@@ -10,9 +10,15 @@ const banners = new Map(catalog.map(({ id, banner }) => [id, banner]));
 let ids;
 try {
   const registry = await readJson(registryUrl);
+  const registered = new Set(registry.games.map((game) => game.scummvm_id));
+  for (const game of registry.games) {
+    const published = game.patches.some((patch) => patch.language === "he" && patch.publish !== false);
+    const entry = catalog.find(({ id }) => id === game.scummvm_id);
+    if (entry?.hebrew !== published) throw new Error("Incorrect Hebrew availability for " + game.scummvm_id);
+  }
   ids = [
-    ...registry.games.map((game) => game.scummvm_id),
-    ...catalog.filter((game) => game.localPreview).map((game) => game.id),
+    ...registered,
+    ...catalog.filter((game) => game.localPreview && !registered.has(game.id)).map((game) => game.id),
   ];
 } catch (error) {
   if (error.code !== "ENOENT") throw error;

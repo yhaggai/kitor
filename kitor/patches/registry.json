@@ -209,6 +209,121 @@
       }
     },
     {
+      "scummvm_id": "four-last-things",
+      "title": "Four Last Things",
+      "title_he": "אַרְבַּעַת הַדְּבָרִים הָאַחֲרוֹנִים",
+      "added_on": "2026-12-29",
+      "steam_app_id": 503400,
+      "discover_without_patch": true,
+      "translation_beta": true,
+      "tags": ["indie", "comedy", "puzzle"],
+      "cover_url": "https://assets.kitor.click/covers/four-last-things/en/f6532331a20e.jpg",
+      "platforms": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [],
+        "file_patterns": []
+      },
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0-download1",
+          "release_revision": 2,
+          "author": "Kitor",
+          "source_type": "github",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-four-last-things-he-v0.1.0-download1/four-last-things-he-0.1.0-download1.zip",
+          "filename": "four-last-things-he-0.1.0-download1.zip",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "description": "Windows Steam build 26276780. Select English for pointed Hebrew dialogue, menus and artwork. Full playthrough pending.",
+          "checksum": "eb4a715117722c11ae0397032717076012d1c84bf9aec62a18bc363ffedc1161",
+          "file_size": 13985181
+        }
+      ],
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Four Last Things.exe",
+                "Four Last Things_Data/app.info",
+                "Four Last Things_Data/Managed/Assembly-CSharp.dll",
+                "Four Last Things_Data/sharedassets0.assets"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Four Last Things_Data/app.info",
+                  "equals": "Joe Richardson Games\nFour Last Things",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Four Last Things.exe",
+                "Four Last Things_Data/app.info",
+                "Four Last Things_Data/Managed/Assembly-CSharp.dll",
+                "Four Last Things_Data/sharedassets0.assets"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Four Last Things_Data/app.info",
+                  "equals": "Joe Richardson Games\nFour Last Things",
+                  "normalization": "trim_crlf"
+                }
+              ],
+              "ancestor": 1,
+              "selected_name": "Four Last Things_Data"
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "windows": {
+                "program": "Four Last Things.exe",
+                "required_files": [
+                  "Four Last Things_Data/app.info",
+                  "Four Last Things_Data/Managed/Assembly-CSharp.dll",
+                  "Four Last Things_Data/sharedassets0.assets"
+                ],
+                "env": {
+                  "SteamAppId": "503400",
+                  "SteamGameId": "503400"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "Four Last Things.exe",
+                "required_files": [
+                  "Four Last Things_Data/app.info",
+                  "Four Last Things_Data/Managed/Assembly-CSharp.dll",
+                  "Four Last Things_Data/sharedassets0.assets"
+                ],
+                "env": {
+                  "SteamAppId": "503400",
+                  "SteamGameId": "503400"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "scummvm_id": "a-short-hike",
       "title": "A Short Hike",
       "title_he": "טִיּוּל קָצָר",

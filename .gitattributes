@@ -20,3 +20,5 @@ patches-workspace/firewatch/he/catalog.csv whitespace=cr-at-eol,-blank-at-eol
 # Registry validation compares the generated files byte for byte on both OSes.
 kitor/patches/registry.schema.json text eol=lf
 kitor/src-tauri/src/services/registry_vocabulary.rs text eol=lf
+# Dialogue fragments retain their leading and trailing spaces.
+patches-workspace/four-last-things/he/catalog.csv whitespace=-trailing-space
