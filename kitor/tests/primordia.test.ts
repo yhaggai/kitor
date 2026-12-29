@@ -13,6 +13,12 @@ test("Primordia shows both sets of hosted art across install and removal", () =>
     } as Game);
     const language = installed ? "he" : "en";
     expect(summary.translationBeta).toBe(true);
+    expect(summary.screenshots).toHaveLength(4);
+    for (const image of summary.screenshots ?? []) {
+      expect(image.src).toContain("https://assets.kitor.click/screenshots/primordia/");
+      expect(image.altHe).toMatch(/[א-ת]/);
+      expect(image.sourceUrl).toContain("/primordia/he/GALLERY.md");
+    }
     expect(summary.coverLanguage).toBe(language);
     expect(summary.covers?.[language].src).toContain("/primordia/" + language + "/");
     expect(summary.banner?.[language]).toContain("/primordia/" + language + "/");
