@@ -1,24 +1,24 @@
-import { globSync, readFileSync } from "node:fs";
-import { homedir } from "node:os";
+import { readFileSync } from "node:fs";
 import { load } from "unity-asset-reader";
 import { makeFonts } from "./atlas.ts";
+import { edition } from "./edition.ts";
 import { layout } from "./rtl.ts";
 
-const dir =
-  homedir() +
-  "/Library/Application Support/Steam/steamapps/common/Frog_Detective_1/The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/";
+const { dir, bundles, stage } = edition();
 
 import assert from "node:assert/strict";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { parse } from "csv-parse/sync";
 import { rewriteBundle, serialize } from "./unity.ts";
 
-const [file] = globSync("9a88d*.bundle", { cwd: dir });
+const file = bundles.language;
 const raw = readFileSync(dir + file);
 const rows: string[][] = parse(readFileSync("translation-catalog.csv"), { from_line: 2 });
-mkdirSync("stage", { recursive: true });
+mkdirSync(stage, { recursive: true });
 const encode = makeFonts(
   dir,
+  stage,
+  [bundles.neat, bundles.messy],
   rows.map((r) => r[2]),
   rows.find((r) => r[0] === "_menu/options/language_name")![2]
 );
@@ -57,7 +57,7 @@ for (const a of load(raw).assets()) {
   const out = rewriteBundle(raw, new Map([[a.pathId, serialize(a.reader, tree)]]));
   const asset = [...load(out).assets()].find((b) => b.pathId === a.pathId)!;
   assert.deepEqual(asset.reader.readTypeTree(), tree);
-  mkdirSync("stage", { recursive: true });
-  writeFileSync("stage/" + file, out);
+  mkdirSync(stage, { recursive: true });
+  writeFileSync(stage + file, out);
   console.log(rows.length, "verified");
 }

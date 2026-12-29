@@ -1,0 +1,34 @@
+{
+  "steam_tags": [
+    "Comedy",
+    "Short",
+    "Funny",
+    "Casual",
+    "Cute",
+    "Detective",
+    "Mystery",
+    "Relaxing",
+    "Colorful",
+    "Investigation",
+    "Exploration",
+    "Walking Simulator",
+    "Point & Click",
+    "Adventure",
+    "Interactive Fiction",
+    "Singleplayer",
+    "Soundtrack",
+    "Indie",
+    "Great Soundtrack",
+    "Story Rich"
+  ],
+  "age_rating": {
+    "age": "E",
+    "source": "ESRB",
+    "url": "https://www.esrb.org/ratings/39868/frog-detective/",
+    "scope": "Frog Detective: The Entire Mystery (Nintendo Switch)",
+    "content": {
+      "en": "Mild language",
+      "he": "שפה גסה קלה"
+    }
+  }
+}

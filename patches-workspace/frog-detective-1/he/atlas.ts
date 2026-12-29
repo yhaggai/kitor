@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { globSync, readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { createCanvas, GlobalFonts } from "@napi-rs/canvas";
 import { load, readBundle } from "unity-asset-reader";
 import { dialogueGlyphs, layout } from "./rtl.ts";
@@ -72,7 +72,13 @@ function render(s: string, weight: number) {
     sdf[i] = Math.max(0, Math.min(255, 128 + ((outside[i] - inside[i]) * 127) / pad));
   return { width, height, advance, left, top, sdf };
 }
-export function makeFonts(dir: string, strings: string[], label: string) {
+export function makeFonts(
+  dir: string,
+  stage: string,
+  fonts: string[],
+  strings: string[],
+  label: string
+) {
   const chars = [
     ...new Set([
       label,
@@ -84,8 +90,8 @@ export function makeFonts(dir: string, strings: string[], label: string) {
     ]),
   ];
   const codes = new Map(chars.map((s, i) => [s, s.length === 1 ? s.charCodeAt(0) : 0xe100 + i]));
-  writeFileSync("stage/codes.json", JSON.stringify(Object.fromEntries(codes)));
-  for (const file of globSync("{d68fb,ec1ce}*.bundle", { cwd: dir })) {
+  writeFileSync(stage + "codes.json", JSON.stringify(Object.fromEntries(codes)));
+  for (const file of fonts) {
     const raw = readFileSync(dir + file),
       assets = [...load(raw).assets()];
     const font = assets.find((a) => a.type === "MonoBehaviour")!,
@@ -176,7 +182,7 @@ export function makeFonts(dir: string, strings: string[], label: string) {
       atlas
     );
     assert.deepEqual(Buffer.from(readBundle(out).files[1].data), atlas);
-    writeFileSync("stage/" + file, out);
+    writeFileSync(stage + file, out);
     console.log(ft.m_Name, codes.size, factor);
   }
   return (s: string) =>

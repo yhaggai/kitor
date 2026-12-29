@@ -1,9 +1,7 @@
-import { globSync, readFileSync } from "node:fs";
-import { homedir } from "node:os";
+import { readFileSync } from "node:fs";
+import { edition } from "./edition.ts";
 
-const dir =
-  homedir() +
-  "/Library/Application Support/Steam/steamapps/common/Frog_Detective_1/The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/";
+const { dir, bundles, stage } = edition();
 
 import { readBundle } from "unity-asset-reader";
 
@@ -42,7 +40,7 @@ import { rewriteBundle } from "./unity.ts";
 
 const pad = 20,
   n = 1024,
-  file = globSync("c183fa*.bundle", { cwd: dir })[0];
+  file = bundles.title;
 const source = readFileSync(dir + file);
 assert(GlobalFonts.registerFromPath("PlaypenSansHebrew.ttf", "Playpen"));
 const canvas = createCanvas(n, n),
@@ -81,5 +79,8 @@ for (let i = 0; i < n * n; i++)
   px.data.set([198, 220, 110, (decoded[(1023 - (i >> 10)) * n + (i % n)] - 115) * 10], 4 * i);
 c.putImageData(px, 0, 0);
 ctx.drawImage(canvas, 33, 198, 756, 610, 0, 0, 378, 305);
-writeFileSync("title-he.png", proof.toBuffer("image/png"));
-writeFileSync("stage/" + file, out);
+writeFileSync(
+  stage === "stage/" ? "title-he.png" : stage + "title-he.png",
+  proof.toBuffer("image/png")
+);
+writeFileSync(stage + file, out);

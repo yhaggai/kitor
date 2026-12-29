@@ -28,3 +28,9 @@ The expected SHA-256 is `ee7be9818d2975844dd4baa4ff06f8d1f6192ede8953468435ad5e3
 The direct Steam recipe is staged in steam_products.candidate.json. Steam identified the macOS depot but reported no connection to content servers. Windows depot 963001 also failed to download. Keep direct installation gated until the authenticated download, import and Hebrew launch pass. The registry entry is a debug-only beta with publication disabled.
 
 The [capture notes](https://assets.kitor.click/screenshots/frog-detective-1/review-be5dfcc4d120.txt) describe the three verified gallery shots. The [asset verification record](../../../assets/game-banners/frog-detective-1-upload-verification.json) includes the public URLs, sizes and hashes.
+
+## Windows candidate
+
+Set FROG_WINDOWS_ROOT to the verified Windows depot root containing the executable and its matching Unity data directory. Set FROG_WINDOWS_BUILD to the verified Steam build ID. The same four Node build steps resolve the five assets from that edition's Addressables catalog and write separate Windows deltas, evidence and patch.windows.candidate.json. Pass that manifest to the shared package builder with --platform windows. Confirm the edition, runtime and launch in Windows before enabling the route or registering its deltas for publishing.
+
+The Steam listing and the scoped Nintendo Switch collection rating are recorded in store-metadata.json. The metadata fields require the newer registry schema that supports Steam tags and age ratings.

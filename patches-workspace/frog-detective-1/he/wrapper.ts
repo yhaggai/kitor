@@ -1,10 +1,8 @@
-import { globSync, readFileSync } from "node:fs";
-import { homedir } from "node:os";
+import { readFileSync } from "node:fs";
 import { load } from "unity-asset-reader";
+import { edition } from "./edition.ts";
 
-const dir =
-  homedir() +
-  "/Library/Application Support/Steam/steamapps/common/Frog_Detective_1/The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/";
+const { dir, bundles, stage } = edition();
 
 import assert from "node:assert/strict";
 import { writeFileSync } from "node:fs";
@@ -12,7 +10,7 @@ import { createCanvas, GlobalFonts, loadImage } from "@napi-rs/canvas";
 import { decodeTexture2D, encodePng, initTexture } from "unity-asset-reader-texture";
 import { rewriteBundle, serialize } from "./unity.ts";
 
-const file = globSync("803561*.bundle", { cwd: dir })[0];
+const file = bundles.wrapper;
 const raw = readFileSync(dir + file);
 const find = (b: Buffer) => [...load(b).assets()].find((a) => a.type === "Texture2D")!;
 const asset = find(raw),
@@ -63,5 +61,5 @@ assert.deepEqual(rebuilt.reader.readTypeTree(), t);
 await initTexture();
 const image = await decodeTexture2D(rebuilt.reader.read());
 assert.equal(image.width, 512);
-writeFileSync("wrapper-he.png", encodePng(image));
-writeFileSync("stage/" + file, out);
+writeFileSync(stage === "stage/" ? "wrapper-he.png" : stage + "wrapper-he.png", encodePng(image));
+writeFileSync(stage + file, out);
