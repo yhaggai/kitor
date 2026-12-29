@@ -97,6 +97,6 @@ if(import.meta.main){
   {path:'acsetup.cfg',operation:'modify',original_sha256:hash(config),installed_sha256:hash(settings),source:{kind:'copy',...asset('acsetup.cfg',settings)}},
   {path:'Hebrew.tra',operation:'install',installed_sha256:hash(tra),source:{kind:'copy',...asset('Hebrew.tra',tra)}}
  ]
- const version='0.2.2'
+ const version='0.2.3'
  writeFileSync('patch.'+platform+'.candidate.json',JSON.stringify({schema_version:1,release_revision:1,scummvm_id:'primordia',language:'he',version,filename:'primordia-he-'+version+'.zip',platforms:{[platform]:{files}}},null,2)+'\n')
 }

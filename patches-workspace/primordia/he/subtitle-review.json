@@ -1,0 +1,1593 @@
+[
+  {
+    "id": "20d0be3ced80337b-1",
+    "scene": "game28.dta",
+    "source": "&21 The Metropolitans fragged our civilians, and Legion told us to strike back.",
+    "hebrew": "&21 אַנְשֵׁי מֶטְרוֹפּוֹל פּוֹצְצוּ אֶת הָאֶזְרָחִים שֶׁלָּנוּ, וְלִיגְ'יוֹן פָּקַד עָלֵינוּ לְהַחֲזִיר מַכָּה.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 38947,
+        "speakerHint": "c187",
+        "previous": [
+          "&19 See, we're Urbanian robots.",
+          "&20 Long time back, Urbani and Metropol got to fighting over something, who knows what."
+        ],
+        "next": [
+          "&22 Word was, some big airship of ours was supposed to knock out Metropol's defenses, and we'd just come in for mop up.",
+          "&23 But the Metros took our ship down with their own heavy hitter, some giant named Goliath."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Infinitive, match 1336f5d5befb1381-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "b45e403666425598-1",
+    "scene": "game28.dta",
+    "source": "&67 I owe you one, sir.  If I ever see you again, I'll be sure to repay the favor.",
+    "hebrew": "&67 אֲנִי חַיָּב לְךָ טוֹבָה, הַמְפַקֵּד. אִם נִפָּגֵשׁ שׁוּב, אֶדְאַג לְהַחֲזִיר לְךָ.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 192067,
+        "speakerHint": "c187",
+        "previous": [
+          "&1165 No, you didn't.  I've been to the tower.  All you did was ding the metal.",
+          "&66 Well, for once I can't complain about the b'sodding pea-shooters they gave me."
+        ],
+        "next": [
+          "&71 Well, sir, I'll be crashed.",
+          "&1166 Under the \"Refuge Rule,\" you're fine, given the minimal damage you caused."
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 192581,
+        "speakerHint": "c187",
+        "previous": [
+          "&1166 Under the \"Refuge Rule,\" you're fine, given the minimal damage you caused.",
+          "&66 Well, for once I can't complain about the b'sodding pea-shooters they gave me."
+        ],
+        "next": [
+          "&2081 No need to show him this again.",
+          "show_decryp_module_187"
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 42591,
+        "speakerHint": "c187",
+        "previous": [
+          "&835 All you did was ding the metal.",
+          "&66 Well, for once I can't complain about the b'sodding pea-shooters they gave me."
+        ],
+        "next": [
+          "&836 I met Primer.",
+          "&68 He still crazy?"
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Infinitive, match 1336f5d5befb1381-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "3aae404b7a4065a6-1",
+    "scene": "game28.dta",
+    "source": "&80 The law obligated me to save you, Horatio.",
+    "hebrew": "&80 הַחֹק חִיֵּב אוֹתִי לְהַצִּיל אוֹתְךָ, הוֹרֵישִׁיוֹ.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 55116,
+        "speakerHint": "cClarity",
+        "previous": [
+          "&1033 Clarity, you saved our lives.",
+          "&1034 Compared to that, running an errand is nothing."
+        ],
+        "next": [
+          "&81 I would have done the same for MetroMind.",
+          "&82 But . . . ."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "clar79–84 and ego1033–34. Horatio refers to both lives. Clarity twice names Horatio and contrasts him specifically with MetroMind.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "28c53b9129fad082-1",
+    "scene": "game28.dta",
+    "source": "&83 I am glad it was you that I saved.",
+    "hebrew": "&83 אֲנִי שְׂמֵחָה שֶׁדַּוְקָא אוֹתְךָ הִצַּלְתִּי.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 55206,
+        "speakerHint": "cClarity",
+        "previous": [
+          "&81 I would have done the same for MetroMind.",
+          "&82 But . . . ."
+        ],
+        "next": [
+          "&84 I wish you justice.",
+          "&1035 Why aren't you with Arbiter?"
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "clar79–84, singular referent of the contrast and subsequent blessing.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "36cc7c83018103b1-1",
+    "scene": "game28.dta",
+    "source": "&126 And why should I?  Oil smooths the rough edges from when Rex was ripped away from me.",
+    "hebrew": "&126 וּמַדּוּעַ שֶׁאֶפְסִיק? הַשֶּׁמֶן מַחֲלִיק אֶת הַקְּצָווֹת הַמְּשֻׁנָּנִים שֶׁנּוֹתְרוּ כְּשֶׁקָּרְעוּ אֶת רֶקְס מִמֶּנִּי.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 65016,
+        "speakerHint": "cOswald",
+        "previous": [
+          "oswalddrinkscold",
+          "&125 Whatever for?  I'm celebrating!"
+        ],
+        "next": [
+          "&127 Oh, stop being such a scold.",
+          "&1066 What exactly happened with the gold chain?"
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "First person of להפסיק. See 93df274fc5cee855-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "314cf3997c8c9b84-1",
+    "scene": "game28.dta",
+    "source": "&663 I mean, seriously, this is like finding a bit in a terabyte.",
+    "hebrew": "&663 בֶּאֱמֶת, זֶה כְּמוֹ לִמְצֹא בִּיט בְּטֶרָה בַּיְט.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 66134,
+        "speakerHint": "cCrispin",
+        "previous": [
+          "&204 One of them must be of use to us.",
+          "&662 Boss, at this point can I suggest we just deactivate ourselves and quit?"
+        ],
+        "next": [
+          "&1070 We are not giving up.  Period.",
+          "&1067 The same thing happened to me."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Standard pointing for the adverb.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "7740accb22377192-1",
+    "scene": "game28.dta",
+    "source": "&2011 Is there a signal to transmit to Factor that would get his attention?",
+    "hebrew": "&2011 יֵשׁ אוֹת שֶׁאֶפְשָׁר לְשַׁדֵּר לְפַקְטוֹר כְּדֵי לִמְשֹׁךְ אֶת תְּשׂוּמַת לִבּוֹ?",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 70369,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&175 In any case, the lexical inconvenience is more than offset by the sartorial benefits.",
+          "&2010 We found a large radio tower in the Factor complex in the Underworks."
+        ],
+        "next": [
+          "&176 As far as I know, Factor has been deactivated.",
+          "&177 And, as for a signal, perhaps there is one, but I have no idea."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Construct with לבו, matches 4544a7956e1cfb3b-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "d28b5286117df46b-1",
+    "scene": "game28.dta",
+    "source": "&18 CPU cycles.  *Brain* power.  The kind of power she really wants.",
+    "hebrew": "&18 מַחְזוֹרֵי מְעַבֵּד. כֹּחַ *מוֹחַ*. זֶה סוּג הַכֹּחַ שֶׁהִיא בֶּאֱמֶת רוֹצָה.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 109919,
+        "speakerHint": "cCornelius",
+        "previous": [
+          "&901 Megacycles?",
+          "&17 Yes, megacycles, you ninny."
+        ],
+        "next": [
+          "&19 Her own low-rate processor was made for running trains, not a city.",
+          "&902 Could someone else judge your case?"
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "3d8660dcaaf8ccd9-1",
+    "scene": "game28.dta",
+    "source": "&34 And, moreover, each robot is designed with either a quad-core, a linear-type, or a multiplex processor architecture.",
+    "hebrew": "&34 וּמִלְּבַד זֹאת, לְכָל רוֹבּוֹט מְעַבֵּד מֵאֶחָד מִשְּׁלֹשָׁה סוּגִים: מְרֻבַּע לִבּוֹת, קַוִּי אוֹ מְרֻבָּב.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 111590,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&33 Each robot is either a Factorbuilt or a Sturnweilerbuilt.",
+          "&27 Blasted Sturnweilers!"
+        ],
+        "next": [
+          "&717 (This is ridiculous!)",
+          "&28 Pay attention!  Factor or Sturnweiler!  Quad-core, linear-type, or multiplex!"
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 112357,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&32 At the Binomial Biennial, seven robots in the Probabilitists' Circle are gathered for a party.",
+          "&33 Each robot is either a Factorbuilt or a Sturnweilerbuilt."
+        ],
+        "next": [
+          "&36 Now I will tell you three things about these Probabilitists.",
+          "&37 First, there are more Factorbuilt robots than Sturnweilerbuilts."
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 118098,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&32 At the Binomial Biennial, seven robots in the Probabilitists' Circle are gathered for a party.",
+          "&33 Each robot is either a Factorbuilt or a Sturnweilerbuilt."
+        ],
+        "next": [
+          "&36 Now I will tell you three things about these Probabilitists.",
+          "&37 First, there are more Factorbuilt robots than Sturnweilerbuilts."
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 120403,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&32 At the Binomial Biennial, seven robots in the Probabilitists' Circle are gathered for a party.",
+          "&33 Each robot is either a Factorbuilt or a Sturnweilerbuilt."
+        ],
+        "next": [
+          "&36 Now I will tell you three things about these Probabilitists.",
+          "&37 First, there are more Factorbuilt robots than Sturnweilerbuilts."
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 123083,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&32 At the Binomial Biennial, seven robots in the Probabilitists' Circle are gathered for a party.",
+          "&33 Each robot is either a Factorbuilt or a Sturnweilerbuilt."
+        ],
+        "next": [
+          "&36 Now I will tell you three things about these Probabilitists.",
+          "&37 First, there are more Factorbuilt robots than Sturnweilerbuilts."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "e866daaab732c870-1",
+    "scene": "game28.dta",
+    "source": "&38 Second, every linear-type robot was built by Factor.",
+    "hebrew": "&38 שֵׁנִית, כָּל רוֹבּוֹט בַּעַל מְעַבֵּד קַוִּי נִבְנָה בִּידֵי פַקְטוֹר.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 111770,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&36 Now I will tell you three things about these Probabilitists.",
+          "&37 First, there are more Factorbuilt robots than Sturnweilerbuilts."
+        ],
+        "next": [
+          "&39 Finally, Sturnweiler never built a robot with a quad-core.",
+          "&29 Now listen!"
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 112447,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&36 Now I will tell you three things about these Probabilitists.",
+          "&37 First, there are more Factorbuilt robots than Sturnweilerbuilts."
+        ],
+        "next": [
+          "&39 Finally, Sturnweiler never built a robot with a quad-core.",
+          "&29 Now listen!"
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 118188,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&36 Now I will tell you three things about these Probabilitists.",
+          "&37 First, there are more Factorbuilt robots than Sturnweilerbuilts."
+        ],
+        "next": [
+          "&39 Finally, Sturnweiler never built a robot with a quad-core.",
+          "&29 Now listen!"
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 120493,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&36 Now I will tell you three things about these Probabilitists.",
+          "&37 First, there are more Factorbuilt robots than Sturnweilerbuilts."
+        ],
+        "next": [
+          "&39 Finally, Sturnweiler never built a robot with a quad-core.",
+          "&51 Now answer this."
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 123173,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&36 Now I will tell you three things about these Probabilitists.",
+          "&37 First, there are more Factorbuilt robots than Sturnweilerbuilts."
+        ],
+        "next": [
+          "&39 Finally, Sturnweiler never built a robot with a quad-core.",
+          "&51 Now answer this."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "ba3e6980bb2a7cb3-1",
+    "scene": "game28.dta",
+    "source": "&39 Finally, Sturnweiler never built a robot with a quad-core.",
+    "hebrew": "&39 וּלְבַסּוֹף, שְׁטֶרְנְוַיְלֶר מֵעוֹלָם לֹא בָּנָה רוֹבּוֹט עִם מְעַבֵּד מְרֻבַּע לִבּוֹת.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 111800,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&37 First, there are more Factorbuilt robots than Sturnweilerbuilts.",
+          "&38 Second, every linear-type robot was built by Factor."
+        ],
+        "next": [
+          "&29 Now listen!",
+          "&30 Which of the following statements about the Probabilitists' Circle cannot possibly be true?"
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 112477,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&37 First, there are more Factorbuilt robots than Sturnweilerbuilts.",
+          "&38 Second, every linear-type robot was built by Factor."
+        ],
+        "next": [
+          "&29 Now listen!",
+          "&30 Which of the following statements about the Probabilitists' Circle cannot possibly be true?"
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 118218,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&37 First, there are more Factorbuilt robots than Sturnweilerbuilts.",
+          "&38 Second, every linear-type robot was built by Factor."
+        ],
+        "next": [
+          "&29 Now listen!",
+          "&30 Which of the following statements about the Probabilitists' Circle cannot possibly be true?"
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 120523,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&37 First, there are more Factorbuilt robots than Sturnweilerbuilts.",
+          "&38 Second, every linear-type robot was built by Factor."
+        ],
+        "next": [
+          "&51 Now answer this.",
+          "&52 If exactly two Factorbuilt robots have the same type of processor architecture, then which of the following must be true?"
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 123203,
+        "speakerHint": "cOswald",
+        "previous": [
+          "&37 First, there are more Factorbuilt robots than Sturnweilerbuilts.",
+          "&38 Second, every linear-type robot was built by Factor."
+        ],
+        "next": [
+          "&51 Now answer this.",
+          "&56 Which of the following types of processor architecture might you find in a Probabilitist built by Sturnweiler?"
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "635faa994adab563-1",
+    "scene": "game28.dta",
+    "source": "Five robots have linear processors.",
+    "hebrew": "לַחֲמִשָּׁה רוֹבּוֹטִים יֵשׁ מְעַבְּדִים קַוִּיִּים.",
+    "context": [],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "8cc5c690414bd000-1",
+    "scene": "game28.dta",
+    "source": "Five robots have quad-core processors.",
+    "hebrew": "לַחֲמִשָּׁה רוֹבּוֹטִים יֵשׁ מְעַבְּדִים מְרֻבְּעֵי לִבּוֹת.",
+    "context": [],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "72d8d74ca110a9b0-1",
+    "scene": "game28.dta",
+    "source": "Four robots have multiplex processors.",
+    "hebrew": "לְאַרְבָּעָה רוֹבּוֹטִים יֵשׁ מְעַבְּדִים מְרֻבָּבִים.",
+    "context": [],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "bb4299eab85a20bb-1",
+    "scene": "game28.dta",
+    "source": "&929 Five robots have linear processors.",
+    "hebrew": "&929 לַחֲמִשָּׁה רוֹבּוֹטִים יֵשׁ מְעַבְּדִים קַוִּיִּים.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 116193,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&928 Good-bye.",
+          "&58 Cheerio."
+        ],
+        "next": [
+          "&46 Failure, failure!",
+          "&47 Clearly you are unfit to judge our case."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "f475ec3624649b62-1",
+    "scene": "game28.dta",
+    "source": "&930 Five robots have quad-core processors.",
+    "hebrew": "&930 לַחֲמִשָּׁה רוֹבּוֹטִים יֵשׁ מְעַבְּדִים מְרֻבְּעֵי לִבּוֹת.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 116617,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&47 Clearly you are unfit to judge our case.",
+          "&48 Now go bother someone else."
+        ],
+        "next": [
+          "&46 Failure, failure!",
+          "&47 Clearly you are unfit to judge our case."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "a85db761183604d2-1",
+    "scene": "game28.dta",
+    "source": "&931 Four robots have multiplex processors.",
+    "hebrew": "&931 לְאַרְבָּעָה רוֹבּוֹטִים יֵשׁ מְעַבְּדִים מְרֻבָּבִים.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 117041,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&47 Clearly you are unfit to judge our case.",
+          "&48 Now go bother someone else."
+        ],
+        "next": [
+          "&46 Failure, failure!",
+          "&47 Clearly you are unfit to judge our case."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "4086ad88d9979e4a-1",
+    "scene": "game28.dta",
+    "source": "One of the seven robots has a quad-core processor.",
+    "hebrew": "לְאֶחָד מִשִּׁבְעַת הָרוֹבּוֹטִים יֵשׁ מְעַבֵּד מְרֻבַּע לִבּוֹת.",
+    "context": [],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "946d0749de467f8d-1",
+    "scene": "game28.dta",
+    "source": "Two of the seven robots have linear-type processors.",
+    "hebrew": "לִשְׁנַיִם מִשִּׁבְעַת הָרוֹבּוֹטִים יֵשׁ מְעַבְּדִים קַוִּיִּים.",
+    "context": [],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "3af0014126afbd23-1",
+    "scene": "game28.dta",
+    "source": "Four of the seven robots have multiplex processors.",
+    "hebrew": "לְאַרְבָּעָה מִשִּׁבְעַת הָרוֹבּוֹטִים יֵשׁ מְעַבְּדִים מְרֻבָּבִים.",
+    "context": [],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "40758b4af3e632ec-1",
+    "scene": "game28.dta",
+    "source": "&52 If exactly two Factorbuilt robots have the same type of processor architecture, then which of the following must be true?",
+    "hebrew": "&52 אִם בְּדִיּוּק לִשְׁנֵי רוֹבּוֹטִים מַעֲשֵׂה פַקְטוֹר יֵשׁ מְעַבְּדִים מֵאוֹתוֹ סוּג, אֵיזוֹ מֵהַטְּעָנוֹת הַבָּאוֹת חַיֶּבֶת לִהְיוֹת נְכוֹנָה?",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 118439,
+        "speakerHint": "cCornelius",
+        "previous": [
+          "&50 The preceding facts are unchanged.",
+          "&51 Now answer this."
+        ],
+        "next": [
+          "&935 One of the seven robots has a quad-core processor.",
+          "&46 Failure, failure!"
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 120583,
+        "speakerHint": "cCornelius",
+        "previous": [
+          "&39 Finally, Sturnweiler never built a robot with a quad-core.",
+          "&51 Now answer this."
+        ],
+        "next": [
+          "&53 Correct.",
+          "&54 Here is the third question."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "1851430dbe28cb12-1",
+    "scene": "game28.dta",
+    "source": "&935 One of the seven robots has a quad-core processor.",
+    "hebrew": "&935 לְאֶחָד מִשִּׁבְעַת הָרוֹבּוֹטִים יֵשׁ מְעַבֵּד מְרֻבַּע לִבּוֹת.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 118498,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&51 Now answer this.",
+          "&52 If exactly two Factorbuilt robots have the same type of processor architecture, then which of the following must be true?"
+        ],
+        "next": [
+          "&46 Failure, failure!",
+          "&47 Clearly you are unfit to judge our case."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "84c82089d05f98b0-1",
+    "scene": "game28.dta",
+    "source": "&936 Two of the seven robots have linear-type processors.",
+    "hebrew": "&936 לִשְׁנַיִם מִשִּׁבְעַת הָרוֹבּוֹטִים יֵשׁ מְעַבְּדִים קַוִּיִּים.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 118922,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&47 Clearly you are unfit to judge our case.",
+          "&48 Now go bother someone else."
+        ],
+        "next": [
+          "&46 Failure, failure!",
+          "&47 Clearly you are unfit to judge our case."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "f01c113c118bf3f5-1",
+    "scene": "game28.dta",
+    "source": "&938 Four of the seven robots have multiplex processors.",
+    "hebrew": "&938 לְאַרְבָּעָה מִשִּׁבְעַת הָרוֹבּוֹטִים יֵשׁ מְעַבְּדִים מְרֻבָּבִים.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 119405,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&48 Now go bother someone else.",
+          "&937 Three of the seven robots were built by Sturnweiler."
+        ],
+        "next": [
+          "&46 Failure, failure!",
+          "&47 Clearly you are unfit to judge our case."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processors, align the courtroom puzzle choices and speech with the CPU inventory item.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "5122af48e49fa1e0-1",
+    "scene": "game28.dta",
+    "source": "&5 Do you?",
+    "hebrew": "&5 הָאָמְנָם?",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 129802,
+        "speakerHint": "cFactotum",
+        "previous": [
+          "&4 Now I ask again: by what right have you called for help?",
+          "&1095 I need the Council Code so that I can enter the Tower."
+        ],
+        "next": [
+          "&6 The city is full of robots with many needs.",
+          "&7 They do not come here and transmit a cry for help."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Question, same form as the other instances of really.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "132b4e1bbb69a32f-1",
+    "scene": "game28.dta",
+    "source": "Sarah Elmaleh as Clarity Arbiterbuilt",
+    "hebrew": "Sarah Elmaleh בְּתוֹר קְלֵרִיטִי מַעֲשֵׂה אַרְבִּיטֶר",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 4421,
+        "speakerHint": "i_daryl",
+        "previous": [
+          "Miranda Gauvin as Charity Arbiterbuilt",
+          "Miranda Gauvin as Memento Moribuilt"
+        ],
+        "next": [
+          "Daryl Lathon as Leopold Steeplebuilt",
+          "Abe Goldfarb as Crispin Horatiobuilt"
+        ]
+      }
+    ],
+    "question": "Is the name supported by recorded speech?",
+    "evidence": "speech.vox comm45.ogg, Dave Gilbert identifies Clarity’s actress. Full credit remains Sarah Elmaleh.",
+    "status": "reviewed, keep original Latin credit or confirmed form"
+  },
+  {
+    "id": "894ccb78e7798940-1",
+    "scene": "game28.dta",
+    "source": "Abe Goldfarb as Crispin Horatiobuilt",
+    "hebrew": "Abe Goldfarb בְּתוֹר קְרִיסְפִּין מַעֲשֵׂה הוֹרֵישִׁיוֹ",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 4493,
+        "speakerHint": "i_logan",
+        "previous": [
+          "Sarah Elmaleh as Clarity Arbiterbuilt",
+          "Daryl Lathon as Leopold Steeplebuilt"
+        ],
+        "next": [
+          "Logan Cunningham as Horatio Nullbuilt",
+          "Michael Gambino as Goliath Manbuilt"
+        ]
+      }
+    ],
+    "question": "Is the name supported by recorded speech?",
+    "evidence": "speech.vox comm44.ogg and comm46.ogg, Dave Gilbert identifies Crispin’s actor.",
+    "status": "reviewed, keep original Latin credit or confirmed form"
+  },
+  {
+    "id": "fbbc1364eedbb5f2-1",
+    "scene": "game28.dta",
+    "source": "Commentary[[Nathaniel Chambers: Music",
+    "hebrew": "דִּבְרֵי הַיּוֹצְרִים[[מוּזִיקָה: Nathaniel Chambers",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 5702,
+        "speakerHint": "GetT",
+        "previous": [
+          "Commentary[[Victor Pflug",
+          "Commentary[[James Spanos: Programmer"
+        ],
+        "next": [
+          "%s[[\"%s\"",
+          "&%d  "
+        ]
+      }
+    ],
+    "question": "Is the name supported by recorded speech?",
+    "evidence": "room21.crm points to comm88.ogg, composer speaks about bath sound effects without saying his name. Reading inferred from the spelling in his commentary credit.",
+    "status": "pending audio"
+  },
+  {
+    "id": "ee34b1a11238a671-1",
+    "scene": "game28.dta",
+    "source": "&1149 So, Clarity, any idea what was behind those big blast doors down in the Underworks?",
+    "hebrew": "&1149 תַּגִּידִי, קְלֵרִיטִי, יֵשׁ לָךְ מֻשָּׂג מָה הָיָה מֵאֲחוֹרֵי דַּלְתוֹת הַהֶדֶף הַגְּדוֹלוֹת הָהֵן לְמַטָּה בַּמִּפְעָלִים הַתַּת קַרְקָעִיִּים?",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 28339,
+        "speakerHint": "cCrispin",
+        "previous": [
+          "&268 Factor himself, I believe.",
+          "&1148 Well, sounds like we need to get 'em open, then, boss."
+        ],
+        "next": [
+          "&268 Factor himself, I believe.",
+          "&1148 Well, sounds like we need to get 'em open, then, boss."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Article before stressed he.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "3096477fe5089301-1",
+    "scene": "game28.dta",
+    "source": "-CPU/monitor",
+    "hebrew": "-מְעַבֵּד/מָסָךְ",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 32319,
+        "speakerHint": "GetT",
+        "previous": [
+          "-cable",
+          "&401 The cable carries the pulse to the computer."
+        ],
+        "next": [
+          "&402 The computer decodes the information and displays it on the monitor.",
+          "SENSOR PLANS"
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 119441,
+        "speakerHint": "GetT",
+        "previous": [
+          "-connector",
+          "-cable"
+        ],
+        "next": [
+          "SYSTEM USER",
+          "SYSTEM USER"
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "2e134aad4a7da248-1",
+    "scene": "game28.dta",
+    "source": "&1105 Better just to leave it alone.",
+    "hebrew": "&1105 עָדִיף פָּשׁוּט לְהָנִיחַ לָזֶה.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 5231,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&2062 I can't see anything to do with it.",
+          "&2063 There's nothing worth bothering with."
+        ],
+        "next": [
+          "&35 There's no time for that.",
+          "&439 It's completely fried."
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 6821,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&2062 I can't see anything to do with it.",
+          "&2063 There's nothing worth bothering with."
+        ],
+        "next": [
+          "&35 There's no time for that.",
+          "&439 It's completely fried."
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 8291,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&2062 I can't see anything to do with it.",
+          "&2063 There's nothing worth bothering with."
+        ],
+        "next": [
+          "&1107 Hey, you.",
+          "&439 It's completely fried."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Infinitive in the sense of leaving something alone.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "b093d03f2eb8be38-1",
+    "scene": "game28.dta",
+    "source": "&11 Slag off.",
+    "hebrew": "&11 לַגְּרוּטָאוֹת אִתְּךָ.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 127724,
+        "speakerHint": "cBee",
+        "previous": [
+          "character_bee_interact",
+          "&10 Can't you see I'm trying to spin down?"
+        ],
+        "next": [
+          "",
+          "SYSTEM RESET"
+        ]
+      },
+      {
+        "scene": "room20.crm",
+        "word": 23369,
+        "speakerHint": "Character::SayT",
+        "previous": [
+          "&9 And there are worse things to lose than a power core.",
+          "&2183 Wait!"
+        ],
+        "next": [
+          "&10 *distortion*",
+          "&188 Dunno what you've been up to, tyro, but yer poking at the wrong socket."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "bee10–11 to Horatio, triggered again after ego2183. The preceding direct masculine address fixes the target.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "24292169cced696c-1",
+    "scene": "game28.dta",
+    "source": "&2091 No. It's time to get my power core back.",
+    "hebrew": "&2091 לֹא. הִגִּיעַ הַזְּמַן לְהַחֲזִיר לְעַצְמִי אֶת לִבַּת הַכֹּחַ שֶׁלִּי.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 286859,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&596 He'll just gun me down.",
+          "&708 No.  It's time to go to the tower and finish this."
+        ],
+        "next": [
+          "&1397 There's nothing more for us down there.",
+          "&1115 (I'd be seen.)"
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 288797,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&596 He'll just gun me down.",
+          "&708 No.  It's time to go to the tower and finish this."
+        ],
+        "next": [
+          "&1115 (I'd be seen.)",
+          "&596 He'll just gun me down."
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 289681,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&596 He'll just gun me down.",
+          "&708 No.  It's time to go to the tower and finish this."
+        ],
+        "next": [
+          "&1397 There's nothing more for us down there.",
+          "&1115 (I'd be seen.)"
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 290699,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&708 No.  It's time to go to the tower and finish this.",
+          "&1397 There's nothing more for us down there."
+        ],
+        "next": [
+          "&1115 (I'd be seen.)",
+          "&596 He'll just gun me down."
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 291843,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&596 He'll just gun me down.",
+          "&708 No.  It's time to go to the tower and finish this."
+        ],
+        "next": [
+          "&1115 (I'd be seen.)",
+          "&596 He'll just gun me down."
+        ]
+      },
+      {
+        "scene": "room32.crm",
+        "word": 2298,
+        "speakerHint": "cEgo",
+        "previous": [
+          "firstloadroom32",
+          "&891 Well, boss, somewhere in there is our power core."
+        ],
+        "next": [
+          "&2203 It's already open.",
+          "xxxx"
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Infinitive, match 1336f5d5befb1381-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "0f0e22e7e4225096-1",
+    "scene": "game28.dta",
+    "source": "&1466 The energy sensor requires a sodium iodide crystal connected to a cable, which in turn needs to be connected to a CPU and a monitor.",
+    "hebrew": "&1466 לְחַיְשַׁן הָאֶנֶרְגִּיָּה דָּרוּשׁ גְּבִישׁ נַתְרָן יוֹדִי מְחֻבָּר לְכֶבֶל. אֶת הַכֶּבֶל יֵשׁ לְחַבֵּר לְמְעַבֵּד וּלְצָג.",
+    "context": [
+      {
+        "scene": "game28.dta",
+        "word": 322242,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&1129 Let's cut a little cable off.",
+          "&1130 No need to cut it again."
+        ],
+        "next": [
+          "&1466 The energy sensor requires a sodium iodide crystal connected to a cable, which in turn needs to be connected to a CPU and a monitor.",
+          "&965 Maybe some day the transmitter will give us a power source in return, huh, boss?"
+        ]
+      },
+      {
+        "scene": "game28.dta",
+        "word": 322429,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&1130 No need to cut it again.",
+          "&1466 The energy sensor requires a sodium iodide crystal connected to a cable, which in turn needs to be connected to a CPU and a monitor."
+        ],
+        "next": [
+          "&965 Maybe some day the transmitter will give us a power source in return, huh, boss?",
+          "&1467 Very funny."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "805cc24c513b74c6-1",
+    "scene": "dictionary",
+    "source": "Blooper[[Sarah Elmaleh as Clarity[[\"Repair tasks\"",
+    "hebrew": "פִּסְפּוּס[[Sarah Elmaleh בְּתוֹר קְלֵרִיטִי[[\"מְשִׂימוֹת תִּקּוּן\"",
+    "context": [],
+    "question": "Is the name supported by recorded speech?",
+    "evidence": "comm45. Match the full Latin credit of 132b4e1bbb69a32f-1. Avoid giving a conflicting surname.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "fefb4ef90bb1632c-1",
+    "scene": "room2.crm",
+    "source": "&2351 We need to recover our power core.",
+    "hebrew": "&2351 אֲנַחְנוּ צְרִיכִים לְהַחֲזִיר לְעַצְמֵנוּ אֶת לִבַּת הַכֹּחַ שֶׁלָּנוּ.",
+    "context": [
+      {
+        "scene": "room2.crm",
+        "word": 2558,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&1525 We need to get to engineering.",
+          "&264 So? What's the plan, boss?"
+        ],
+        "next": [
+          "&40 Or we could just take the train to Metropol and live in luxury!",
+          "&30 First of all, there is no train to Metropol, and, second, even with full charges, we can't just walk there."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Infinitive, match 1336f5d5befb1381-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "59bfcf5d5394924e-1",
+    "scene": "room28.crm",
+    "source": "&1672 I salvaged a sarcasm co-processor from it for Crispin.",
+    "hebrew": "&1672 חִלַּצְתִּי מִמֶּנּוּ מְעַבֵּד עֵזֶר לְצִינִיּוּת בִּשְׁבִיל קְרִיסְפִּין.",
+    "context": [
+      {
+        "scene": "room28.crm",
+        "word": 5217,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&1671 A broken robot I dragged out of the junkpile.",
+          "robohotexchange"
+        ],
+        "next": [
+          "&165 Yeah -- it works great.",
+          "&1670 It's actually made of hard plastic, not glass."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Processor, singular as in 68ab84f7c6d0f578-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "f094e6b48370e278-1",
+    "scene": "room28.crm",
+    "source": "&1676 Easy enough to add the good old junkpile's coordinates back in, though.",
+    "hebrew": "&1676 לְפָחוֹת קַל לְהַחֲזִיר אֶת נְקֻדּוֹת הַצִּיּוּן שֶׁל עֲרֵמַת הַגְּרוּטָאוֹת הַיְּשָׁנָה וְהַטּוֹבָה.",
+    "context": [
+      {
+        "scene": "room28.crm",
+        "word": 6428,
+        "speakerHint": "cEgo",
+        "previous": [
+          "&1674 I must have dropped the datapouch when I was thrown out of the UNNIIC.",
+          "&1675 B'sod!  Its memory got wiped."
+        ],
+        "next": [
+          "&1677 I must have dropped my datapouch when I was thrown out of the UNNIIC.",
+          "take_tape_28"
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Infinitive, match 1336f5d5befb1381-1.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "74c4adc192aae978-1",
+    "scene": "room41.crm",
+    "source": "&10 HALT.",
+    "hebrew": "&10 לַעֲצֹר.",
+    "context": [
+      {
+        "scene": "room41.crm",
+        "word": 1508,
+        "speakerHint": "cHench",
+        "previous": [
+          "&17 I've heard enough.",
+          "&18 This meeting is adjourned."
+        ],
+        "next": [
+          "&5 Charity, only you can save your builder.",
+          "&4 What do you mean?"
+        ]
+      },
+      {
+        "scene": "room41.crm",
+        "word": 6511,
+        "speakerHint": "cHench",
+        "previous": [
+          "&53 But I did, Crispin.",
+          "&54 You see, I have guns of my own."
+        ],
+        "next": [
+          "&914 You've *got* to be kidding me.",
+          "&915 Didn't we kill this thing, boss?"
+        ]
+      },
+      {
+        "scene": "room41.crm",
+        "word": 20615,
+        "speakerHint": "cHench",
+        "previous": [
+          "&1908 It would have no effect.",
+          "&1897 They're shut tight."
+        ],
+        "next": [
+          "&10 HALT.",
+          "&1909 It's a dead monitor."
+        ]
+      },
+      {
+        "scene": "room41.crm",
+        "word": 21124,
+        "speakerHint": "cHench",
+        "previous": [
+          "&1897 They're shut tight.",
+          "&10 HALT."
+        ],
+        "next": [
+          "&1909 It's a dead monitor.",
+          "generator_look_generatorroom41"
+        ]
+      },
+      {
+        "scene": "room43.crm",
+        "word": 2547,
+        "speakerHint": "cHench",
+        "previous": [
+          "&143 It is the \"Voice of Metropol.\"",
+          "&1917 A radio receiver."
+        ],
+        "next": [
+          "&1918 I can't use the transmitter to send a message.",
+          "&1919 This ends now."
+        ]
+      },
+      {
+        "scene": "room45.crm",
+        "word": 6781,
+        "speakerHint": "cHench",
+        "previous": [
+          "&1813 (Crispin, get ready.  I'm going to try something.)",
+          "Text only"
+        ],
+        "next": [
+          "Text only",
+          "&10 HALT."
+        ]
+      },
+      {
+        "scene": "room45.crm",
+        "word": 6896,
+        "speakerHint": "cHench",
+        "previous": [
+          "&10 HALT.",
+          "Text only"
+        ],
+        "next": [
+          "Text only",
+          "&10 HALT."
+        ]
+      },
+      {
+        "scene": "room45.crm",
+        "word": 7178,
+        "speakerHint": "cHench",
+        "previous": [
+          "&10 HALT.",
+          "Text only"
+        ],
+        "next": [
+          "&1814 (Now!)",
+          "&924 Well, that was fun."
+        ]
+      },
+      {
+        "scene": "room50.crm",
+        "word": 11515,
+        "speakerHint": "cHench",
+        "previous": [
+          "Primordia and failure.",
+          "We tricked him."
+        ],
+        "next": [
+          "&14 DO NOT ATTEMPT TO FLEE.",
+          "&15 TERMINATION AUTHORIZED."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "henc10 repeated in rooms 41, 43, 45 and 50 across different addressees. Infinitive command avoids assuming a female listener.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "9644f8c1241c4f6c-1",
+    "scene": "room41.crm",
+    "source": "&15 You have tried to persuade Arbiter to make peace.",
+    "hebrew": "&15 נִסִּיתְ לְשַׁכְנֵעַ אֶת אַרְבִּיטֶר לַעֲשׂוֹת שָׁלוֹם.",
+    "context": [
+      {
+        "scene": "room41.crm",
+        "word": 2004,
+        "speakerHint": "cMTV",
+        "previous": [
+          "&5 I . . . I do not see how that would be my fault.",
+          "&14 Oh, come now."
+        ],
+        "next": [
+          "&16 You have tried, but you have failed.",
+          "&17 That is because Arbiter built you to fail."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "mtv14–18. MetroMind addresses Charity, then refers to her sister. Feminine singular, final tav.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "54d289c13a8f9b8d-1",
+    "scene": "room41.crm",
+    "source": "&16 You have tried, but you have failed.",
+    "hebrew": "&16 נִסִּיתְ, אֲבָל נִכְשַׁלְתְּ.",
+    "context": [
+      {
+        "scene": "room41.crm",
+        "word": 2034,
+        "speakerHint": "cMTV",
+        "previous": [
+          "&14 Oh, come now.",
+          "&15 You have tried to persuade Arbiter to make peace."
+        ],
+        "next": [
+          "&17 That is because Arbiter built you to fail.",
+          "&18 In the end, neither you nor your sister can change his mind."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "mtv14–18. MetroMind addresses Charity, then refers to her sister. Feminine singular, final tav.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "7dcfc0845509a618-1",
+    "scene": "room41.crm",
+    "source": "&912 If you can see so far ahead, maybe you should've foreseen this:",
+    "hebrew": "&912 אִם אַתְּ רוֹאָה כָּל כָּךְ רָחוֹק, אוּלַי הָיִיתְ צְרִיכָה לִצְפּוֹת מֵרֹאשׁ גַּם אֶת זֶה:",
+    "context": [
+      {
+        "scene": "room41.crm",
+        "word": 6104,
+        "speakerHint": "cCrispin",
+        "previous": [
+          "&51 We advanced machines can see thousands of turns ahead.",
+          "&52 They knew the game was lost long before the final play."
+        ],
+        "next": [
+          "&913 We're in your stronghold, and Clarity has a big gun.",
+          "&53 But I did, Crispin."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Crispin addresses MetroMind explicitly as feminine singular.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "ee499feb689a4c62-1",
+    "scene": "room41.crm",
+    "source": "&10 HALT!",
+    "hebrew": "&10 לַעֲצֹר!",
+    "context": [
+      {
+        "scene": "room41.crm",
+        "word": 14710,
+        "speakerHint": "cHench",
+        "previous": [
+          "&192 Go ahead.",
+          "&1897 They're shut tight."
+        ],
+        "next": [
+          "room41_hench",
+          "&1898 She's dead."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "Same henc10 recording with exclamation point.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "bd67bce579baa2ec-1",
+    "scene": "room41.crm",
+    "source": "&137 Hardly.",
+    "hebrew": "&137 רָחוֹק מִזֶּה.",
+    "context": [
+      {
+        "scene": "room41.crm",
+        "word": 22092,
+        "speakerHint": "cMTV",
+        "previous": [
+          "generator_look_generatorroom41",
+          "&1910 This huge generator must power the city."
+        ],
+        "next": [
+          "&138 The entire tower is full of generators and power sources that I have scavenged from this dying world.",
+          "&1911 It's a generator."
+        ]
+      }
+    ],
+    "question": "Check the current wording and pointing against the surrounding scene.",
+    "evidence": "ego1910, mtv137–138. MetroMind rejects the claim that one generator powers the city.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "dec34358099576e3-1",
+    "scene": "room69.crm",
+    "source": "Nathaniel Chambers Thanks",
+    "hebrew": "תּוֹדוֹת מֵאֵת Nathaniel Chambers",
+    "context": [
+      {
+        "scene": "room69.crm",
+        "word": 16738,
+        "speakerHint": "Credits",
+        "previous": [
+          "The AGS Community",
+          " "
+        ],
+        "next": [
+          "Andrea Lynn Kaplan-Chambers",
+          "Barbara Hunt"
+        ]
+      }
+    ],
+    "question": "Is the name supported by recorded speech?",
+    "evidence": "room21.crm points to comm88.ogg, composer speaks about bath sound effects without saying his name. Reading inferred from the spelling in his commentary credit.",
+    "status": "pending audio"
+  },
+  {
+    "id": "3e531241db18f474-1",
+    "scene": "room16.crm",
+    "source": "Abe is from Long Island.",
+    "hebrew": "אֵיְבּ מִלּוֹנְג אַיְלַנְד.",
+    "context": [
+      {
+        "scene": "room16.crm",
+        "word": 6453,
+        "speakerHint": "i_abe",
+        "previous": [
+          "&1467 Very funny.",
+          "&1458 Are you telling me to go jump in a lake, boss?"
+        ],
+        "next": [
+          "Philosophy behind Primordia.",
+          "The title."
+        ]
+      }
+    ],
+    "question": "Is the name supported by recorded speech?",
+    "evidence": "speech.vox comm44.ogg and comm46.ogg, Dave Gilbert identifies Crispin’s actor.",
+    "status": "reviewed, keep original Latin credit or confirmed form"
+  },
+  {
+    "id": "4e423bb9f4cf10e4-1",
+    "scene": "room21.crm",
+    "source": "Nathaniel takes a bath.",
+    "hebrew": "נְתַנְיֶאל עוֹשֶׂה אַמְבַּטְיָה.",
+    "context": [
+      {
+        "scene": "room21.crm",
+        "word": 15350,
+        "speakerHint": "i_nathan",
+        "previous": [
+          "Mushmouth.",
+          "Car doors and talking robots."
+        ],
+        "next": [
+          "Drums and the underworks.",
+          "first_enter_shellfactor_22"
+        ]
+      }
+    ],
+    "question": "Is the name supported by recorded speech?",
+    "evidence": "room21.crm points to comm88.ogg, composer speaks about bath sound effects without saying his name. Reading inferred from the spelling in his commentary credit.",
+    "status": "pending audio"
+  },
+  {
+    "id": "4741ab7bf443d29c-1",
+    "scene": "room23.crm",
+    "source": "This won't happen in a Blackwell game.",
+    "hebrew": "זֶה לֹא יִקְרֶה בְּמִשְׂחָק מִסִּדְרַת בְּלַקְוֶל.",
+    "context": [
+      {
+        "scene": "room23.crm",
+        "word": 5946,
+        "speakerHint": "i_abe",
+        "previous": [
+          "&2197 I was going to say \"helpful.\"",
+          "&241 Not gonna happen."
+        ],
+        "next": [
+          "clarity_first_cutscenelong",
+          "&1641 MetroMind."
+        ]
+      }
+    ],
+    "question": "Is the name supported by recorded speech?",
+    "evidence": "comm46 and bloo23. The name of the game series is pronounced Blackwell.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "58507800597c6d7f-1",
+    "scene": "room24.crm",
+    "source": "Abe sings about Clarity.",
+    "hebrew": "אֵיְבּ שָׁר עַל קְלֵרִיטִי.",
+    "context": [
+      {
+        "scene": "room24.crm",
+        "word": 3316,
+        "speakerHint": "i_abe",
+        "previous": [
+          "&1198 Now that I have it, I'd rather keep it.",
+          "&1644 It's been completely stripped of any useful parts."
+        ],
+        "next": [
+          "Sarah has a funny laugh.",
+          "Sturpert?"
+        ]
+      },
+      {
+        "scene": "room56.crm",
+        "word": 14736,
+        "speakerHint": "i_abe",
+        "previous": [
+          "&1198 Now that I have it, I'd rather keep it.",
+          "&1644 It's been completely stripped of any useful parts."
+        ],
+        "next": [
+          "Sarah has a funny laugh.",
+          "Sturpert?"
+        ]
+      }
+    ],
+    "question": "Is the name supported by recorded speech?",
+    "evidence": "speech.vox comm44.ogg and comm46.ogg, Dave Gilbert identifies Crispin’s actor.",
+    "status": "reviewed, keep original Latin credit or confirmed form"
+  },
+  {
+    "id": "3fda6f5d2db2f4b4-1",
+    "scene": "room24.crm",
+    "source": "Sarah has a funny laugh.",
+    "hebrew": "לְסֶרָה יֵשׁ צְחוֹק מַצְחִיק.",
+    "context": [
+      {
+        "scene": "room24.crm",
+        "word": 3389,
+        "speakerHint": "i_sarah",
+        "previous": [
+          "&1644 It's been completely stripped of any useful parts.",
+          "Abe sings about Clarity."
+        ],
+        "next": [
+          "Sturpert?",
+          "Tells it like it is."
+        ]
+      },
+      {
+        "scene": "room56.crm",
+        "word": 14809,
+        "speakerHint": "i_sarah",
+        "previous": [
+          "&1644 It's been completely stripped of any useful parts.",
+          "Abe sings about Clarity."
+        ],
+        "next": [
+          "Sturpert?",
+          "Tells it like it is."
+        ]
+      }
+    ],
+    "question": "Is the name supported by recorded speech?",
+    "evidence": "comm45. Dave Gilbert pronounces the actress’s first name with the vowel in Sarah, not a Hebrew biblical name.",
+    "status": "integrated, pending scene review"
+  },
+  {
+    "id": "8b6820fe4c8c33ef-1",
+    "scene": "room28.crm",
+    "source": "Abe has hit his peak.",
+    "hebrew": "אֵיְבּ הִגִּיעַ לַשִּׂיא.",
+    "context": [
+      {
+        "scene": "room28.crm",
+        "word": 9180,
+        "speakerHint": "i_abe",
+        "previous": [
+          "&1474 No way -- you *know* how hard it is to get sand out of my chassis, boss!",
+          "&2202 It would be easier to just dig it up."
+        ],
+        "next": [
+          "Local versus remote voice acting.",
+          "Coming up with a style."
+        ]
+      }
+    ],
+    "question": "Is the name supported by recorded speech?",
+    "evidence": "speech.vox comm44.ogg and comm46.ogg, Dave Gilbert identifies Crispin’s actor.",
+    "status": "reviewed, keep original Latin credit or confirmed form"
+  },
+  {
+    "id": "b202da549681ae5f-1",
+    "scene": "dictionary",
+    "source": "Comentary[[Nathaniel Chambers: Music",
+    "hebrew": "דִּבְרֵי הַיּוֹצְרִים[[מוּזִיקָה: Nathaniel Chambers",
+    "context": [],
+    "question": "Is the name supported by recorded speech?",
+    "evidence": "room21.crm points to comm88.ogg, composer speaks about bath sound effects without saying his name. Reading inferred from the spelling in his commentary credit.",
+    "status": "pending audio"
+  }
+]

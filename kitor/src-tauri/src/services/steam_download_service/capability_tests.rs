@@ -118,3 +118,84 @@ fn capabilities_use_the_active_recipe_list() {
         assert!(!capabilities_from(vec![], app_id, &id).supported);
     }
 }
+#[test]
+fn primordia_steam_capability_matches_detection_and_both_launch_modes() {
+    let registry: serde_json::Value =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry["games"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .find(|entry| entry["scummvm_id"] == "primordia")
+        .unwrap();
+    assert_eq!(game["steam_app_id"], 227000);
+    assert_eq!(game["platforms"]["linux"], false);
+    let catalog = bundled_products();
+    let pair: Vec<_> = catalog.iter().filter(|p| p.app_id == 227000).collect();
+    assert_eq!(pair.len(), 2);
+    for (platform, depot, selector, folder, launcher, data) in [
+        (
+            "osx",
+            227002,
+            None,
+            "Primordia.app",
+            "Contents/MacOS/AGS",
+            "Contents/Resources/ac2game.dat",
+        ),
+        (
+            "windows",
+            227001,
+            Some("windows"),
+            ".",
+            "Primordia.exe",
+            "Primordia.ags",
+        ),
+    ] {
+        let product = pair.iter().find(|p| p.depot_id == depot).unwrap();
+        assert_eq!(product.platform.as_deref(), selector);
+        assert_eq!(game["platforms"][platform], true);
+        assert_eq!(product.games.len(), 1);
+        assert_eq!(product.games[0].id, "primordia");
+        let layout = game["behavior"]["detection"]["layouts"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .find(|item| item["root"] == folder && item["data"].is_string() == (platform == "osx"))
+            .unwrap();
+        assert_eq!(layout["file_checks"][0]["equals"], "227000");
+        let files = layout["required_files"].as_array().unwrap();
+        assert_eq!(product.required_files.len(), files.len());
+        assert!(files.iter().any(|file| file == data));
+        assert!(files.iter().any(|file| file == launcher));
+        for file in files {
+            let path = file.as_str().unwrap();
+            let expected = if folder == "." {
+                path.to_owned()
+            } else {
+                format!("{folder}/{path}")
+            };
+            assert!(product.required_files.contains(&expected));
+        }
+        if platform == "osx" {
+            assert_eq!(
+                product.executable_paths,
+                ["Primordia.app/Contents/MacOS/AGS"]
+            );
+            assert_eq!(product.copy_paths, ["Primordia.app"]);
+        } else {
+            assert!(product.copy_depot);
+        }
+        for mode in ["original", "patched"] {
+            assert_eq!(
+                game["behavior"]["launch"][mode]["commands"][platform]["program"],
+                launcher
+            );
+        }
+    }
+    assert_eq!(
+        capabilities(227000, "primordia").supported,
+        cfg!(any(target_os = "macos", target_os = "windows"))
+    );
+    assert!(!capabilities(227000, "gemini-rue").supported);
+    assert!(!capabilities(80310, "primordia").supported);
+}

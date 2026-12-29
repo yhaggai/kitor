@@ -1,6 +1,212 @@
 {
   "games": [
     {
+      "scummvm_id": "primordia",
+      "age_rating": {
+        "age": "6+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/227000/",
+        "content": {
+          "en": "Alcohol or tobacco",
+          "he": "אלכוהול או טבק"
+        }
+      },
+      "steam_tags": [
+        "Point & Click",
+        "Adventure",
+        "Post-apocalyptic",
+        "Sci-fi",
+        "Robots",
+        "Indie",
+        "Pixel Graphics",
+        "Atmospheric",
+        "Story Rich",
+        "Multiple Endings",
+        "Cyberpunk",
+        "Noir",
+        "Dystopian",
+        "2D",
+        "Singleplayer",
+        "Puzzle",
+        "Steampunk",
+        "Dark",
+        "Choices Matter",
+        "Retro"
+      ],
+      "added_on": "2026-12-28",
+      "tags": [
+        "indie"
+      ],
+      "steam_app_id": 227000,
+      "title": "Primordia",
+      "title_he": "פרימורדיה",
+      "translation_beta": true,
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [],
+        "file_patterns": []
+      },
+      "patches": [],
+      "behavior": {
+        "launch": {
+          "original": {
+            "commands": {
+              "windows": {
+                "program": "Primordia.exe"
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Primordia.app",
+                "method": "executable",
+                "program": "Contents/MacOS/AGS",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/ac2game.dat"
+                ],
+                "executable_files": [
+                  "Contents/MacOS/AGS"
+                ],
+                "env": {
+                  "SteamAppId": "227000",
+                  "SteamGameId": "227000"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "Primordia.exe"
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Primordia.app",
+                "method": "executable",
+                "program": "Contents/MacOS/AGS",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/ac2game.dat"
+                ],
+                "executable_files": [
+                  "Contents/MacOS/AGS"
+                ],
+                "env": {
+                  "SteamAppId": "227000",
+                  "SteamGameId": "227000"
+                }
+              }
+            }
+          }
+        },
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "required_files": [
+                "Primordia.exe",
+                "Primordia.ags",
+                "ENGV.tmp",
+                "agsteam-unified.dll",
+                "steam_api.dll",
+                "SDL2.dll",
+                "acsetup.cfg",
+                "steam_appid.txt",
+                "speech.vox",
+                "audio.vox"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "steam_appid.txt",
+                  "equals": "227000",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox",
+                "Contents/Resources/ENGV.tmp",
+                "Contents/Resources/libagsteam.dylib"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "227000",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": "Primordia.app",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox",
+                "Contents/Resources/ENGV.tmp",
+                "Contents/Resources/libagsteam.dylib"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "227000",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox",
+                "Contents/Resources/ENGV.tmp",
+                "Contents/Resources/libagsteam.dylib"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "227000",
+                  "normalization": "trim_crlf"
+                }
+              ],
+              "ancestor": 2,
+              "selected_name": "Resources"
+            }
+          ]
+        }
+      }
+    },
+    {
       "scummvm_id": "a-short-hike",
       "title": "A Short Hike",
       "title_he": "טִיּוּל קָצָר",

@@ -164,26 +164,26 @@
   {
     "english": "Nathaniel",
     "hebrew": "נְתַנְיֶאל",
-    "evidence": "street and commentary captions",
+    "evidence": "room21.crm points to comm88.ogg, composer speaks about bath sound effects without saying his name. Reading inferred from the spelling in his commentary credit.",
     "status": "pending audio"
   },
   {
     "english": "Abe",
     "hebrew": "אֵיְבּ",
-    "evidence": "street and commentary captions",
-    "status": "pending audio"
+    "evidence": "speech.vox comm44.ogg and comm46.ogg, Dave Gilbert identifies Crispin’s actor.",
+    "status": "heard"
   },
   {
     "english": "Sarah",
-    "hebrew": "סָרָה",
-    "evidence": "street and commentary captions",
-    "status": "pending audio"
+    "hebrew": "סֶרָה",
+    "evidence": "speech.vox comm45.ogg, Dave Gilbert identifies Clarity’s actress. Full credit remains Sarah Elmaleh.",
+    "status": "heard"
   },
   {
     "english": "Blackwell",
-    "hebrew": "בְּלֶקְוֶל",
-    "evidence": "street and commentary captions",
-    "status": "pending audio"
+    "hebrew": "בְּלַקְוֶל",
+    "evidence": "speech.vox comm46.ogg and bloo23.ogg, series title.",
+    "status": "heard"
   },
   {
     "english": "Calliope Station",

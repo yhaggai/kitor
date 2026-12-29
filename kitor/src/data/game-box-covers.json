@@ -1,4 +1,12 @@
 {
+  "primordia": {
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/primordia/en/557bb93a0861.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/primordia/he/59c9a6aa8423.png"
+    }
+  },
   "firewatch": {
     "en": {
       "src": "https://assets.kitor.click/covers/firewatch/en/7a70a09eccdf.webp",

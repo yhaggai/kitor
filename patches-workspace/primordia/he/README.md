@@ -1,8 +1,16 @@
 # Primordia Hebrew beta
 
+## Candidate 0.2.3
+
+Steam build 27697428. The Windows x64 launcher embeds the verified patch, checks the game files and uses temporary settings and saves. The Steam installation is read-only. Use Play.cmd as described in launcher/README.txt. Windows gameplay awaits the owner's test. The release gate remains closed.
+
+GPT-6 reviewed subtitle evidence and corrected 43 keyed entries in editorial-edits.json. Reasoning effort was unavailable. See subtitle-review.json for the queue. Nathaniel's name remains inferred from a written credit. Fourteen additional sprites include all map labels. See ASSET-AUDIT.md for exclusions. Shared title, environmental and keypad sprites remain Hebrew while installed.
+
+From a fresh checkout, first run `bun kitor/tools/hydrate_patch_inputs.ts --manifest patches-workspace/primordia/he/patch.universal.candidate.json` at the repository root.
+
 ## Artwork in 0.2.2
 
-GPT-6 prepared the Hebrew artwork and companion translation. Reasoning effort was unavailable. The Hebrew selector uses ten illustrated Gospel slots. Shared title frames and keypad prompts remain Hebrew when switching languages until uninstall. The title lettering uses an image-generated transparent Hebrew design. Keep title-he.png with the build sources. The original voice track, puzzle inputs and gallery originals remain unchanged. The engineering diagram, environmental details and full gameplay still need visual review.
+GPT-6 prepared the Hebrew artwork and companion translation. Reasoning effort was unavailable. The Hebrew selector uses ten illustrated Gospel slots. Shared title frames and keypad prompts remain Hebrew when switching languages until uninstall. The title lettering uses an image-generated transparent Hebrew design. Keep title-he.png with the build sources. The original voice track, puzzle inputs and gallery originals remain unchanged. See the later audit for the diagram and signs.
 
 On macOS, run `swift fallen.swift "$R/../../../Fallen.pdf"` here to typeset fallen-he.txt beside each original page. Keep the resulting Fallen-he.pdf local for personal reading. It includes the original illustrations and is excluded from the patch.
 

@@ -1,3 +1,4 @@
+import {environment} from "./environment.ts"
 import {book,keypad} from "./gospel.ts"
 import {toolbar} from "./toolbar.ts"
 import {pointed} from "./clusters.ts"
@@ -64,6 +65,7 @@ export function menu(files:ReturnType<typeof unpack>){
  toolbar(set,idx)
  book(set,idx)
  keypad(set,idx)
+ environment(set,idx)
  const count=idx.readUInt32LE(20)
  for(let i=6022;i<=6031;i++){
   const offset=Number(idx.readBigUInt64LE(24+4*count+8*i))
