@@ -250,6 +250,57 @@ fn first_tree_requires_the_runner_and_unity_assets() {
         check_mac(Path::new(&root));
     }
 }
+#[test]
+fn primordia_windows_requires_the_separate_ags_archive() {
+    use super::super::registry_service::{steam_recipes, Registry};
+    let registry: Registry =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry.games.iter().find(|g| g.scummvm_id == "primordia").unwrap();
+    game.behavior.validate().unwrap();
+    let products: Vec<steam_recipes::SteamProduct> =
+        serde_json::from_str(include_str!("../../../data/steam_products.json")).unwrap();
+    let pair: Vec<_> = products.into_iter().filter(|p| p.app_id == 227000).collect();
+    assert_eq!(pair.len(), 2);
+    steam_recipes::validate_products(&pair, &registry.games).unwrap();
+    let product = pair.iter().find(|p| p.depot_id == 227001).unwrap();
+    assert_eq!(product.platform.as_deref(), Some("windows"));
+    let temp = tempfile::tempdir().unwrap();
+    for file in &product.required_files {
+        put(temp.path(), file, b"fixture");
+    }
+    assert!(detect(game, temp.path()).is_none());
+    put(temp.path(), "steam_appid.txt", b"227000");
+    assert_eq!(detect(game, temp.path()), temp.path().canonicalize().ok());
+    fs::remove_file(temp.path().join("Primordia.ags")).unwrap();
+    assert!(detect(game, temp.path()).is_none());
+}
+
+#[test]
+fn primordia_mac_requires_the_matching_steam_id_and_layout_file() {
+    use super::super::registry_service::{steam_recipes, Registry};
+    let registry: Registry =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry.games.iter().find(|g| g.scummvm_id == "primordia").unwrap();
+    game.behavior.validate().unwrap();
+    let products: Vec<steam_recipes::SteamProduct> =
+        serde_json::from_str(include_str!("../../../data/steam_products.json")).unwrap();
+    let product = products.iter().find(|p| p.app_id == 227000 && p.depot_id == 227002).unwrap();
+    steam_recipes::validate_products(std::slice::from_ref(product), &registry.games).unwrap();
+    let temp = tempfile::tempdir().unwrap();
+    let bundle = temp.path().join("Primordia.app");
+    let data = bundle.join("Contents/Resources");
+    for file in &product.required_files {
+        put(temp.path(), file, b"fixture");
+    }
+    put(&data, "steam_appid.txt", b"80310");
+    assert!(detect(game, temp.path()).is_none());
+    put(&data, "steam_appid.txt", b"227000\r\n");
+    for root in [temp.path(), bundle.as_path(), data.as_path()] {
+        assert_eq!(detect(game, root), data.canonicalize().ok());
+    }
+    fs::remove_file(data.join("ENGV.tmp")).unwrap();
+    assert!(detect(game, temp.path()).is_none());
+}
 
 #[test]
 fn four_last_things_requires_the_steam_layout_and_resolves_one_root() {

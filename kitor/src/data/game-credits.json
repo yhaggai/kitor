@@ -1,5 +1,6 @@
 {
   "studios": {
+    "wormwood-studios": { "name": "Wormwood Studios" },
     "joe-richardson": { "name": "Joe Richardson" },
     "wadjet-eye": {
       "name": "Wadjet Eye Games",
@@ -279,6 +280,11 @@
     }
   },
   "games": {
+    "primordia": {
+      "originalDevelopers": ["wormwood-studios"],
+      "publishers": ["Wadjet Eye Games"],
+      "source": "https://store.steampowered.com/app/227000/"
+    },
     "four-last-things": {
       "originalDevelopers": ["joe-richardson"],
       "publishers": ["Joe Richardson"],

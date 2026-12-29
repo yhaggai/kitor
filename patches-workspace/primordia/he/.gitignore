@@ -1,0 +1,14 @@
+samples/
+node_modules/
+Hebrew.tra
+local-play/
+payload/
+primordia.csv
+
+scenes.jsonl
+glyphs.png
+glyphs.svg
+comparison.png
+bounds.json
+controls.json
+dist/

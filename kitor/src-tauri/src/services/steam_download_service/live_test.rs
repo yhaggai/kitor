@@ -57,3 +57,67 @@ async fn firewatch_steam_download_and_register() {
         .remove(0);
     assert_eq!(game.id, again.id);
 }
+
+#[cfg(all(debug_assertions, any(target_os = "macos", target_os = "windows")))]
+#[tokio::test]
+#[ignore = "Requires entitled Steam 227000, the local preview ZIP, and 5 GB of temporary storage"]
+async fn primordia_managed_steam_preview() {
+    use crate::services::{
+        native_launch, package_source::PackageSource, patch_lifecycle, registry_service,
+    };
+    let tmp = tempfile::tempdir_in(std::env::temp_dir().canonicalize().unwrap()).unwrap();
+    let state = crate::AppState {
+        db: crate::db::init_db(&tmp.path().to_path_buf()).await.unwrap(),
+        app_data_dir: tmp.path().to_path_buf(),
+    };
+    let id = "primordia";
+    let game = super::download(227000, vec![id.into()], &state)
+        .await
+        .unwrap()
+        .remove(0);
+    assert_eq!(game.scummvm_id, id);
+    let target = std::path::PathBuf::from(game.install_path)
+        .canonicalize()
+        .unwrap();
+    assert!(target.starts_with(tmp.path().canonicalize().unwrap()));
+    let registry: registry_service::Registry =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let def = registry.games.iter().find(|g| g.scummvm_id == id).unwrap();
+    let patch = &def.patches[0];
+    assert_eq!(patch.publish, Some(false));
+    let source = PackageSource::resolve_for_target(patch, &def.behavior, id, &target).unwrap();
+    let PackageSource::LocalPreview(ref archive) = source else {
+        panic!("Expected local candidate")
+    };
+    let stage = tempfile::tempdir_in(tmp.path()).unwrap();
+    source
+        .stage(stage.path(), archive, id, "he", &patch.version, &target)
+        .unwrap();
+    let journal = patch_lifecycle::install(
+        stage.path(),
+        "patch.json",
+        &target,
+        &tmp.path().join("journal"),
+        id,
+        "he",
+        &patch.version,
+        patch_lifecycle::platform(),
+    )
+    .unwrap();
+    assert!(target.join("Hebrew.tra").is_file());
+    let profile = def.behavior.launch_profile(true);
+    let command = native_launch::native_command(&profile, &target)
+        .unwrap()
+        .unwrap();
+    assert!(std::path::Path::new(command.get_program())
+        .canonicalize()
+        .unwrap()
+        .starts_with(tmp.path().canonicalize().unwrap()));
+    println!(
+        "Verified managed app 227000, {} and Hebrew {}",
+        target.display(),
+        patch.version
+    );
+    patch_lifecycle::uninstall(&journal, &target).unwrap();
+    assert!(!target.join("Hebrew.tra").exists());
+}

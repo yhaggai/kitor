@@ -1,6 +1,214 @@
 {
   "games": [
     {
+      "scummvm_id": "primordia",
+      "added_on": "2026-12-28",
+      "tags": ["indie"],
+      "steam_app_id": 227000,
+      "title": "Primordia",
+      "title_he": "פרימורדיה",
+      "translation_beta": true,
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [],
+        "file_patterns": []
+      },
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.2.4",
+          "author": "Kitor",
+          "description": "גרסת בדיקה עם כתוביות מנוקדות וממשק בעברית. הדיבוב באנגלית. עברית מחליפה את האפשרות להונגרית.",
+          "publish": false,
+          "source_type": "local-preview",
+          "download_url": "local-preview://primordia",
+          "filename": "primordia-he-0.2.4.zip",
+          "release_revision": 1,
+          "install_manifest": "patch.json",
+          "checksum": "fea8c0dedf1b080e8a16a8866cf19533684f03965ed7bdca2da31e39b0e02897",
+          "file_size": 4788614,
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": "27697428",
+              "depot_id": "227001",
+              "manifest_id": "8248046859383091666",
+              "evidence": "patches-workspace/primordia/he/provenance.json",
+              "match_files": {
+                "ENGV.tmp": "bd7d33f6d6ff02a1876fd00a2b37531fd91aa37da2d6fb3ad45392b4a464f0d3",
+                "Primordia.ags": "fa3eef90277fa9c918ea6f53e8edc47810361d16544eb1d3f80cef1b2d2346be",
+                "acsetup.cfg": "971e9ee5b180140824e75f7029f0cd7f544497bad586dffab2ba2fc6e4e1c966"
+              }
+            },
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "27697428",
+              "depot_id": "227002",
+              "manifest_id": "1567441693720033761",
+              "evidence": "patches-workspace/primordia/he/provenance.json",
+              "match_files": {
+                "ENGV.tmp": "bd7d33f6d6ff02a1876fd00a2b37531fd91aa37da2d6fb3ad45392b4a464f0d3",
+                "ac2game.dat": "fa3eef90277fa9c918ea6f53e8edc47810361d16544eb1d3f80cef1b2d2346be",
+                "acsetup.cfg": "971e9ee5b180140824e75f7029f0cd7f544497bad586dffab2ba2fc6e4e1c966"
+              }
+            }
+          ]
+        }
+      ],
+      "behavior": {
+        "launch": {
+          "original": {
+            "commands": {
+              "windows": {
+                "program": "Primordia.exe"
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Primordia.app",
+                "method": "executable",
+                "program": "Contents/MacOS/AGS",
+                "working_directory": "bundle_resources",
+                "required_files": ["Contents/Resources/ac2game.dat"],
+                "executable_files": ["Contents/MacOS/AGS"],
+                "env": {
+                  "SteamAppId": "227000",
+                  "SteamGameId": "227000"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "Primordia.exe"
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Primordia.app",
+                "method": "executable",
+                "program": "Contents/MacOS/AGS",
+                "working_directory": "bundle_resources",
+                "required_files": ["Contents/Resources/ac2game.dat"],
+                "executable_files": ["Contents/MacOS/AGS"],
+                "env": {
+                  "SteamAppId": "227000",
+                  "SteamGameId": "227000"
+                }
+              }
+            }
+          }
+        },
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "required_files": [
+                "Primordia.exe",
+                "Primordia.ags",
+                "ENGV.tmp",
+                "agsteam-unified.dll",
+                "steam_api.dll",
+                "SDL2.dll",
+                "acsetup.cfg",
+                "steam_appid.txt",
+                "speech.vox",
+                "audio.vox"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "steam_appid.txt",
+                  "equals": "227000",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox",
+                "Contents/Resources/ENGV.tmp",
+                "Contents/Resources/libagsteam.dylib"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "227000",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": "Primordia.app",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox",
+                "Contents/Resources/ENGV.tmp",
+                "Contents/Resources/libagsteam.dylib"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "227000",
+                  "normalization": "trim_crlf"
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/AGS",
+                "Contents/Resources/ac2game.dat",
+                "Contents/Resources/libagsteam-unified.dylib",
+                "Contents/Resources/libsteam_api.dylib",
+                "Contents/Resources/acsetup.cfg",
+                "Contents/Resources/steam_appid.txt",
+                "Contents/Resources/speech.vox",
+                "Contents/Resources/audio.vox",
+                "Contents/Resources/ENGV.tmp",
+                "Contents/Resources/libagsteam.dylib"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "Contents/Resources/steam_appid.txt",
+                  "equals": "227000",
+                  "normalization": "trim_crlf"
+                }
+              ],
+              "ancestor": 2,
+              "selected_name": "Resources"
+            }
+          ]
+        }
+      }
+    },
+    {
       "scummvm_id": "fran-bow",
       "title": "Fran Bow",
       "title_he": "פראן בו",

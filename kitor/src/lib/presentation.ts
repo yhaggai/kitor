@@ -88,6 +88,7 @@ export function gameSummary(game: Game): GameSummary {
     title: classicTitles[game.scummvm_id] ?? game.title,
     titleHe: game.title_he ?? undefined,
     ...artwork(game),
+    coverLanguage: patched ? "he" : "en",
     status: unhealthy
       ? "attention"
       : patched

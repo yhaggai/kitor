@@ -87,7 +87,12 @@ for (const game of [
     if (url.protocol !== "https:" || url.hostname !== "assets.kitor.click")
       throw new Error(`Expected Cloudflare artwork for ${game.scummvm_id} (${lang})`);
   }
-  const translation = game.patches.find((patch) => patch.language === "he");
+  const translation = game.patches.find(
+    (patch) => patch.language === "he" && patch.publish !== false
+  );
+  const preview = game.patches.find(
+    (patch) => patch.language === "he" && patch.source_type === "local-preview"
+  );
   const description = descriptions[game.scummvm_id];
   const gallery = galleries[game.scummvm_id];
   for (const { src } of gallery ?? []) {
@@ -106,7 +111,7 @@ for (const game of [
     covers,
     platforms: game.platforms,
     hebrew: Boolean(translation),
-    ...(game.localPreview && {
+    ...((game.localPreview || (!translation && preview)) && {
       localPreview: true,
     }),
     banner: gameBanner(game.scummvm_id),
@@ -118,7 +123,7 @@ for (const game of [
       ? gallery.map(({ src, alt, altHe }) => ({ src, alt, altHe }))
       : undefined,
     translationCredit:
-      translation?.author ??
+      translation?.author ?? preview?.author ??
       (game.localPreview ? "Hebrew Adventure; Kitor native adaptation" : undefined),
     steamAppId: game.steam_app_id,
     gogSlug: game.gog?.slug,

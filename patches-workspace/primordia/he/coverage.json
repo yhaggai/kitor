@@ -1,0 +1,324 @@
+{
+  "summary": {
+    "dictionaryUnion": 8079,
+    "drafted": 7227,
+    "voicedDrafts": 5674,
+    "unmatchedCandidates": 2
+  },
+  "coverage": [
+    {
+      "file": "game28.dta",
+      "spokenKeys": 4131,
+      "drafted": 4131
+    },
+    {
+      "file": "room1.crm",
+      "spokenKeys": 14,
+      "drafted": 14
+    },
+    {
+      "file": "room2.crm",
+      "spokenKeys": 58,
+      "drafted": 58
+    },
+    {
+      "file": "room3.crm",
+      "spokenKeys": 29,
+      "drafted": 29
+    },
+    {
+      "file": "room4.crm",
+      "spokenKeys": 60,
+      "drafted": 60
+    },
+    {
+      "file": "room5.crm",
+      "spokenKeys": 29,
+      "drafted": 29
+    },
+    {
+      "file": "room6.crm",
+      "spokenKeys": 100,
+      "drafted": 100
+    },
+    {
+      "file": "room7.crm",
+      "spokenKeys": 71,
+      "drafted": 71
+    },
+    {
+      "file": "room8.crm",
+      "spokenKeys": 42,
+      "drafted": 42
+    },
+    {
+      "file": "room9.crm",
+      "spokenKeys": 5,
+      "drafted": 5
+    },
+    {
+      "file": "room10.crm",
+      "spokenKeys": 22,
+      "drafted": 22
+    },
+    {
+      "file": "room11.crm",
+      "spokenKeys": 91,
+      "drafted": 91
+    },
+    {
+      "file": "room12.crm",
+      "spokenKeys": 1,
+      "drafted": 1
+    },
+    {
+      "file": "room13.crm",
+      "spokenKeys": 38,
+      "drafted": 38
+    },
+    {
+      "file": "room14.crm",
+      "spokenKeys": 54,
+      "drafted": 54
+    },
+    {
+      "file": "room15.crm",
+      "spokenKeys": 49,
+      "drafted": 49
+    },
+    {
+      "file": "room16.crm",
+      "spokenKeys": 40,
+      "drafted": 40
+    },
+    {
+      "file": "room17.crm",
+      "spokenKeys": 23,
+      "drafted": 23
+    },
+    {
+      "file": "room18.crm",
+      "spokenKeys": 22,
+      "drafted": 22
+    },
+    {
+      "file": "room19.crm",
+      "spokenKeys": 5,
+      "drafted": 5
+    },
+    {
+      "file": "room20.crm",
+      "spokenKeys": 59,
+      "drafted": 59
+    },
+    {
+      "file": "room21.crm",
+      "spokenKeys": 51,
+      "drafted": 51
+    },
+    {
+      "file": "room22.crm",
+      "spokenKeys": 15,
+      "drafted": 15
+    },
+    {
+      "file": "room23.crm",
+      "spokenKeys": 23,
+      "drafted": 23
+    },
+    {
+      "file": "room24.crm",
+      "spokenKeys": 29,
+      "drafted": 29
+    },
+    {
+      "file": "room26.crm",
+      "spokenKeys": 53,
+      "drafted": 53
+    },
+    {
+      "file": "room28.crm",
+      "spokenKeys": 56,
+      "drafted": 56
+    },
+    {
+      "file": "room30.crm",
+      "spokenKeys": 13,
+      "drafted": 13
+    },
+    {
+      "file": "room31.crm",
+      "spokenKeys": 11,
+      "drafted": 11
+    },
+    {
+      "file": "room32.crm",
+      "spokenKeys": 61,
+      "drafted": 61
+    },
+    {
+      "file": "room33.crm",
+      "spokenKeys": 59,
+      "drafted": 59
+    },
+    {
+      "file": "room34.crm",
+      "spokenKeys": 33,
+      "drafted": 33
+    },
+    {
+      "file": "room35.crm",
+      "spokenKeys": 10,
+      "drafted": 10
+    },
+    {
+      "file": "room36.crm",
+      "spokenKeys": 28,
+      "drafted": 28
+    },
+    {
+      "file": "room37.crm",
+      "spokenKeys": 23,
+      "drafted": 23
+    },
+    {
+      "file": "room38.crm",
+      "spokenKeys": 2,
+      "drafted": 2
+    },
+    {
+      "file": "room39.crm",
+      "spokenKeys": 16,
+      "drafted": 16
+    },
+    {
+      "file": "room40.crm",
+      "spokenKeys": 1,
+      "drafted": 1
+    },
+    {
+      "file": "room41.crm",
+      "spokenKeys": 142,
+      "drafted": 142
+    },
+    {
+      "file": "room42.crm",
+      "spokenKeys": 2,
+      "drafted": 2
+    },
+    {
+      "file": "room43.crm",
+      "spokenKeys": 12,
+      "drafted": 12
+    },
+    {
+      "file": "room44.crm",
+      "spokenKeys": 29,
+      "drafted": 29
+    },
+    {
+      "file": "room45.crm",
+      "spokenKeys": 44,
+      "drafted": 44
+    },
+    {
+      "file": "room47.crm",
+      "spokenKeys": 13,
+      "drafted": 13
+    },
+    {
+      "file": "room48.crm",
+      "spokenKeys": 27,
+      "drafted": 27
+    },
+    {
+      "file": "room49.crm",
+      "spokenKeys": 49,
+      "drafted": 49
+    },
+    {
+      "file": "room50.crm",
+      "spokenKeys": 64,
+      "drafted": 64
+    },
+    {
+      "file": "room54.crm",
+      "spokenKeys": 1,
+      "drafted": 1
+    },
+    {
+      "file": "room56.crm",
+      "spokenKeys": 51,
+      "drafted": 51
+    },
+    {
+      "file": "room57.crm",
+      "spokenKeys": 8,
+      "drafted": 8
+    },
+    {
+      "file": "room59.crm",
+      "spokenKeys": 7,
+      "drafted": 7
+    },
+    {
+      "file": "room60.crm",
+      "spokenKeys": 111,
+      "drafted": 111
+    },
+    {
+      "file": "room61.crm",
+      "spokenKeys": 11,
+      "drafted": 11
+    },
+    {
+      "file": "room62.crm",
+      "spokenKeys": 13,
+      "drafted": 13
+    },
+    {
+      "file": "room63.crm",
+      "spokenKeys": 11,
+      "drafted": 11
+    },
+    {
+      "file": "room64.crm",
+      "spokenKeys": 5,
+      "drafted": 5
+    },
+    {
+      "file": "room65.crm",
+      "spokenKeys": 36,
+      "drafted": 36
+    },
+    {
+      "file": "room66.crm",
+      "spokenKeys": 2,
+      "drafted": 2
+    },
+    {
+      "file": "room67.crm",
+      "spokenKeys": 30,
+      "drafted": 30
+    },
+    {
+      "file": "room68.crm",
+      "spokenKeys": 4,
+      "drafted": 4
+    }
+  ],
+  "unmatched": [
+    {
+      "name": "room1.crm",
+      "key": "&9 K"
+    },
+    {
+      "name": "room46.crm",
+      "key": "&0 ?"
+    }
+  ],
+  "germanAlternates": [
+    "dc4eb398f2300788-1",
+    "51665eb62950a6d0-1"
+  ]
+}

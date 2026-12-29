@@ -1,5 +1,73 @@
 [
   {
+    "id": "primordia",
+    "tags": [
+      "indie"
+    ],
+    "added_on": "2026-12-28",
+    "title": "Primordia",
+    "title_he": "פרימורדיה",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/primordia/en/557bb93a0861.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/primordia/he/59c9a6aa8423.png"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": false,
+    "localPreview": true,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/primordia/en/b94981f2e46b.png",
+      "he": "https://assets.kitor.click/banners/primordia/he/3b3dc0c74701.png",
+      "aspectRatio": 3.096774193548387,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/primordia/en/7ae5a912f021.jpg",
+        "logo": "https://assets.kitor.click/banners/primordia/en/c54181d5c184.png",
+        "logoHe": "https://assets.kitor.click/banners/primordia/he/bfc8a6df1df3.png",
+        "placement": {
+          "left": 1,
+          "top": 1,
+          "width": 29,
+          "height": 51
+        }
+      }
+    },
+    "descriptionHe": "הוריישיו וקריספין חיים בספינת אוויר נטושה בעולם שבו בני האדם נעלמו מזמן. כשרובוט מסתורי גונב את ליבת הכוח של הספינה, השניים יוצאים בעקבותיו אל העיר מטרופול ומגלים מה עלה בגורל יוצריהם.",
+    "descriptionEn": "Horatio and Crispin live in a derelict airship long after humanity has vanished. When a mysterious robot steals their power core, the pair follow its trail to Metropol, where clues to the fate of their creators await.",
+    "sourceUrl": "https://store.steampowered.com/app/227000/",
+    "screenshot": "https://assets.kitor.click/screenshots/primordia/477765af245202ca.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/primordia/477765af245202ca.jpg",
+        "alt": "Hebrew dialogue on the deck of the UNNIIC",
+        "altHe": "שיחה בעברית על סיפון הספינה"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/primordia/77a78f406ec5b655.jpg",
+        "alt": "Primordia’s Hebrew title and main menu",
+        "altHe": "מסך הפתיחה והתפריט הראשי בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/primordia/153944f2fa9cd6bf.jpg",
+        "alt": "Hebrew speech, subtitles and save settings",
+        "altHe": "הגדרות דיבוב, כתוביות ושמירה בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/primordia/a45070d6e80e00db.jpg",
+        "alt": "Mouse controls in the Hebrew game guide",
+        "altHe": "הוראות שימוש בעכבר במדריך המשחק בעברית"
+      }
+    ],
+    "translationCredit": "Kitor",
+    "steamAppId": 227000
+  },
+  {
     "id": "fran-bow",
     "added_on": "2026-12-29",
     "title": "Fran Bow",

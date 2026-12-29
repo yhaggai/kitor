@@ -463,3 +463,41 @@ async fn remaster_play_updates_the_matching_library_entry() {
         assert_eq!(row.last_played.map(format_last_played), (row.scummvm_id == slug).then(|| played.clone()));
     }
 }
+#[tokio::test]
+async fn primordia_manual_selection_and_repeated_steam_scans_agree() {
+    let products: serde_json::Value =
+        serde_json::from_str(include_str!("../../../data/steam_products.json")).unwrap();
+    for (key, depot, relative) in [
+        ("KITOR_PRIMORDIA_MAC", 227002, "Primordia.app/Contents/Resources"),
+        ("KITOR_PRIMORDIA_WINDOWS", 227001, ""),
+    ] {
+        let temp = tempfile::tempdir().unwrap();
+        let root = if let Some(path) = std::env::var_os(key) {
+            PathBuf::from(path).canonicalize().unwrap()
+        } else {
+            let root = temp.path().join("Steam/Primordia");
+            let recipe = products.as_array().unwrap().iter()
+                .find(|p| p["app_id"] == 227000 && p["depot_id"] == depot).unwrap();
+            for file in recipe["required_files"].as_array().unwrap() {
+                let path = root.join(file.as_str().unwrap());
+                std::fs::create_dir_all(path.parent().unwrap()).unwrap();
+                std::fs::write(path, "fixture").unwrap();
+            }
+            std::fs::write(root.join(relative).join("steam_appid.txt"), "227000").unwrap();
+            root
+        };
+        let expected = root.join(relative).canonicalize().unwrap();
+        let db = crate::db::init_db(&temp.path().join("db")).await.unwrap();
+        for (selection, count) in [(&root, 1), (&root, 0), (&expected, 0)] {
+            let manual = detect_game_for_id(selection, "primordia").unwrap().unwrap();
+            assert_eq!(PathBuf::from(manual.install_path), expected);
+            let found = scan_directory(&db, selection.to_str().unwrap(), temp.path().into()).await.unwrap();
+            assert_eq!(found.len(), count, "{key} at {selection:?}");
+        }
+        let library = get_games_with_patches(&db, temp.path().into()).await.unwrap();
+        assert_eq!(library.len(), 1);
+        assert_eq!(library[0].scummvm_id, "primordia");
+        assert_eq!(PathBuf::from(&library[0].install_path), expected);
+        assert!(!library[0].requires_scummvm);
+    }
+}

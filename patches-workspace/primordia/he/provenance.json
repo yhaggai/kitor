@@ -1,0 +1,42 @@
+{
+  "title": "Primordia",
+  "game": "primordia",
+  "language": "he",
+  "source": "patches-workspace/primordia/he/translation-catalog.csv",
+  "translation": "Kitor Hebrew beta, GPT-6 draft from the installed English game. Reasoning effort unavailable.",
+  "translation_beta": true,
+  "status": "candidate",
+  "release_ready": false,
+  "owned_stores": [
+    "Steam"
+  ],
+  "store": "https://store.steampowered.com/app/227000/Primordia/",
+  "build": "27697428",
+  "ags": "3.6.1.35",
+  "identity": 263302343,
+  "macOS": {
+    "depot": "227002",
+    "manifest": "1567441693720033761",
+    "root": "Primordia.app/Contents/Resources",
+    "architectures": [
+      "arm64",
+      "x86_64"
+    ],
+    "package": "patch.osx.candidate.json",
+    "status": "Native AGS gameplay smoke test, save and load, menu, achievements and reversible package tested."
+  },
+  "shared": {
+    "depot": "227004",
+    "manifest": "2589876586781136891"
+  },
+  "windows": {
+    "depot": "227001",
+    "manifest": "8248046859383091666",
+    "status": "Verified Steam download via Kitor. Reversible Windows package tested using Kitor on macOS. Hebrew title menu verified from the patched Windows archive in Mac AGS 3.6.1.35. Native Windows runtime unverified.",
+    "package": "patch.windows.candidate.json",
+    "exe_sha256": "c72898cc26fba02ff39a5ae77237ee71f4e65f88458d9d642787f6c9042eaa0c"
+  },
+  "distribution": "Requires the original game. No original game archive, voice, music or engine included. Release pending review.",
+  "universal_candidate": "patch.universal.candidate.json",
+  "library_check": "Both Steam roots detected on macOS with temporary Kitor databases. Repeat scans and manual selection return the same data path without duplicate games."
+}

@@ -83,6 +83,9 @@ const storeLinks = [
     )}
     <div class="game-guide-intro">
       <div class="game-guide-copy">
+        {game.localPreview && details?.status && (
+          <p class="lead">{t(...details.status)}</p>
+        )}
         {game.hebrew && (
           <>
             <h2>{t("רוצים לשחק בעברית?", "Want to play in Hebrew?")}</h2>
