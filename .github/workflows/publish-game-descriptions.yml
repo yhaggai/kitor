@@ -7,7 +7,7 @@ on:
       - "kitor/src/lib/descriptionFeedSchema.ts"
       - "kitor/tools/build-description-feed.ts"
       - ".github/workflows/publish-game-descriptions.yml"
-      - "tools/ci-wrangler/package*.json"
+      - ".github/scripts/publish-description-feed.sh"
   push:
     branches: [v1]
     paths:
@@ -15,7 +15,7 @@ on:
       - "kitor/src/lib/descriptionFeedSchema.ts"
       - "kitor/tools/build-description-feed.ts"
       - ".github/workflows/publish-game-descriptions.yml"
-      - "tools/ci-wrangler/package*.json"
+      - ".github/scripts/publish-description-feed.sh"
   workflow_dispatch:
 
 permissions:
@@ -54,7 +54,6 @@ jobs:
         with:
           node-version: 24
       - run: node kitor/tools/build-description-feed.ts game-descriptions-v1.json
-      - run: npm ci --prefix tools/ci-wrangler
       - name: Fetch descriptions secrets from Infisical
         if: vars.INFISICAL_CI_PROJECT_SLUG != ''
         uses: Infisical/secrets-action@d2e351f16c6ca20d17c85e6c992e04bdeb64e87d # v1.0.18
@@ -70,5 +69,5 @@ jobs:
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.KITOR_DESCRIPTION_R2_TOKEN || env.KITOR_DESCRIPTION_R2_TOKEN }}
-          WRANGLER_SEND_METRICS: "false"
+          INFISICAL_DESCRIPTIONS_SERVICE_TOKEN: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.INFISICAL_DESCRIPTIONS_SERVICE_TOKEN || '' }}
         run: bash .github/scripts/publish-description-feed.sh
