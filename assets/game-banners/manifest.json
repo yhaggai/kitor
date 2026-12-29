@@ -59,6 +59,24 @@
       }
     },
     {
+      "game_id": "four-last-things",
+      "title": "Four Last Things",
+      "hebrew_title": "אַרְבַּעַת הַדְּבָרִים הָאַחֲרוֹנִים",
+      "canonical_artwork_id": "four-last-things",
+      "object_key": "banners/four-last-things/en/85bc32a971fa.jpg",
+      "url": "https://assets.kitor.click/banners/four-last-things/en/85bc32a971fa.jpg",
+      "sha256": "85bc32a971fadd6ec16b9caa3a90f3e087822093dce4b775602b6085aafd9a06",
+      "bytes": 459473,
+      "width": 1920,
+      "height": 620,
+      "sources": [
+        {
+          "source": "Steam library hero with separate localized logo",
+          "source_page": "https://store.steampowered.com/app/503400/"
+        }
+      ]
+    },
+    {
       "game_id": "truberbrook",
       "title": "Trüberbrook",
       "hebrew_title": "טרוברברוק",

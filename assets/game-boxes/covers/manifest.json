@@ -58,6 +58,44 @@
       }
     },
     {
+      "game_id": "four-last-things",
+      "title": "Four Last Things",
+      "covers": {
+        "en": {
+          "object_key": "covers/four-last-things/en/f6532331a20e.jpg",
+          "sha256": "f6532331a20eb3d721fc0cfe9b04d8cdc7473eb06cc963216b56dc9a4ece0a54",
+          "bytes": 75188,
+          "width": 300,
+          "height": 450,
+          "file": "covers/four-last-things/en/f6532331a20e.jpg",
+          "original_url": "https://assets.kitor.click/covers/four-last-things/en/f6532331a20e.jpg",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/four-last-things/en/f6532331a20e.jpg",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/four-last-things/en/f6532331a20e.jpg",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/four-last-things/en/f6532331a20e.jpg"
+          },
+          "source": "Steam library cache",
+          "source_page": "https://store.steampowered.com/app/503400/"
+        },
+        "he": {
+          "object_key": "covers/four-last-things/he/f4c781702e90.png",
+          "sha256": "f4c781702e90f11dd796f17790f1ccb44b5be5b697003b43f39023fd86201336",
+          "bytes": 3937434,
+          "width": 1024,
+          "height": 1536,
+          "file": "covers/four-last-things/he/f4c781702e90.png",
+          "original_url": "https://assets.kitor.click/covers/four-last-things/he/f4c781702e90.png",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/four-last-things/he/f4c781702e90.png",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/four-last-things/he/f4c781702e90.png",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/four-last-things/he/f4c781702e90.png"
+          },
+          "source": "OpenAI imagegen, original angel banner and pilgrim composition",
+          "source_page": "https://store.steampowered.com/app/503400/"
+        }
+      }
+    },
+    {
       "game_id": "truberbrook",
       "title": "Trüberbrook",
       "covers": {
