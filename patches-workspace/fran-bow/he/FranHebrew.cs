@@ -1,6 +1,7 @@
 using System;
 using System.IO;
 using System.Collections.Generic;
+using System.Runtime.CompilerServices;
 using AC;
 using UnityEngine;
 using TMPro;
@@ -117,6 +118,15 @@ public static partial class FranHebrew
         }
     }
 
+    sealed class ThoughtAlignment
+    {
+        public readonly TextAlignmentOptions Original;
+        public ThoughtAlignment(TMP_Text label) { Original = label.alignment; }
+    }
+
+    static readonly ConditionalWeakTable<TMP_Text, ThoughtAlignment> thoughtAlignments =
+        new ConditionalWeakTable<TMP_Text, ThoughtAlignment>();
+
     public static void SetLabel(TMP_Text label, string text)
     {
         bool rtl = IsHebrew(text);
@@ -124,7 +134,20 @@ public static partial class FranHebrew
         {
             PrepareFont(label);
             if (label.textPreprocessor == null) label.textPreprocessor = HebrewNumbers.Instance;
-            if (label.name == "Text_Thoughts") label.alignment = TextAlignmentOptions.Right;
+            if (label.name == "Text_Thoughts")
+            {
+                thoughtAlignments.GetValue(label, item => new ThoughtAlignment(item));
+                label.alignment = TextAlignmentOptions.Right;
+            }
+        }
+        else
+        {
+            ThoughtAlignment saved;
+            if (thoughtAlignments.TryGetValue(label, out saved))
+            {
+                label.alignment = saved.Original;
+                thoughtAlignments.Remove(label);
+            }
         }
         if (rtl || (font && label.font && label.font.fallbackFontAssetTable != null &&
                     label.font.fallbackFontAssetTable.Contains(font)))
