@@ -34,33 +34,62 @@ if (!token && process.env.INFISICAL_DESCRIPTIONS_SERVICE_TOKEN) {
 }
 if (!token) throw new Error("Missing description publisher credential");
 
-const verification = await request(
-  "https://api.cloudflare.com/client/v4/accounts/" + account + "/tokens/verify",
-  token
-);
-if (verification.result?.status !== "active") throw new Error("Inactive R2 account token");
+const api = "https://api.cloudflare.com/client/v4/";
+const accountUrl = api + "accounts/" + account;
+const file = "game-descriptions-v1.json";
+const key = "catalog/" + file;
+const contentType = "application/json; charset=utf-8";
+const cacheControl = "public, max-age=300";
+const auth = { Authorization: "Bearer " + token };
+const verification = await fetch(accountUrl + "/tokens/verify", {
+  headers: auth,
+  redirect: "error",
+  signal: AbortSignal.timeout(30000),
+});
+if ([401, 403].includes(verification.status)) {
+  const user = await request(api + "user/tokens/verify", token);
+  if (user.result?.status !== "active") throw new Error("Inactive Cloudflare user token");
+  const url = accountUrl + "/r2/buckets/kitor-assets/objects/" + key;
+  const body = readFileSync(file);
+  const upload = await fetch(url, {
+    method: "PUT",
+    headers: { ...auth, "Content-Type": contentType, "Cache-Control": cacheControl },
+    body,
+    redirect: "error",
+    signal: AbortSignal.timeout(30000),
+  });
+  if (!upload.ok) throw new Error("R2 upload failed with HTTP " + upload.status);
+  const stored = await fetch(url, { headers: auth, redirect: "error", signal: AbortSignal.timeout(30000) });
+  if (!stored.ok || !body.equals(Buffer.from(await stored.arrayBuffer()))) {
+    throw new Error("R2 feed mismatch");
+  }
+  console.log("Published and verified " + key);
+  process.exit(0);
+}
+if (!verification.ok) throw new Error("Cloudflare verification failed with HTTP " + verification.status);
+const accountToken = (await verification.json()).result;
+if (accountToken?.status !== "active") throw new Error("Inactive R2 account token");
 
 // R2 account tokens use the token ID and SHA-256 of the token as S3 credentials.
 const env = {
   PATH: process.env.PATH,
-  AWS_ACCESS_KEY_ID: verification.result.id,
+  AWS_ACCESS_KEY_ID: accountToken.id,
   AWS_SECRET_ACCESS_KEY: createHash("sha256").update(token).digest("hex"),
   AWS_DEFAULT_REGION: "auto",
   AWS_EC2_METADATA_DISABLED: "true",
 };
-const file = "game-descriptions-v1.json";
 const target = [
   "--endpoint-url", "https://" + account + ".r2.cloudflarestorage.com",
-  "--bucket", "kitor-assets", "--key", "catalog/" + file,
+  "--bucket", "kitor-assets", "--key", key,
 ];
 const directory = mkdtempSync(join(tmpdir(), "kitor-descriptions-"));
 const downloaded = join(directory, file);
 try {
   execFileSync("aws", ["s3api", "put-object", ...target, "--body", file,
-    "--content-type", "application/json; charset=utf-8", "--cache-control", "public, max-age=300"], { env });
+    "--content-type", contentType, "--cache-control", cacheControl], { env });
   execFileSync("aws", ["s3api", "get-object", ...target, downloaded], { env });
   if (!readFileSync(file).equals(readFileSync(downloaded))) throw new Error("R2 feed mismatch");
-  console.log("Published and verified catalog/" + file);
+  console.log("Published and verified " + key);
 } finally {
   rmSync(directory, { recursive: true, force: true });
 }
