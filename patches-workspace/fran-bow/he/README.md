@@ -19,6 +19,24 @@ Staging checks the original assembly and resource hashes and regenerates coverag
 
 ## Install and restore
 
-With the game closed, back up Fran Bow_Data/Managed/Assembly-CSharp.dll as Assembly-CSharp.dll.pre-hebrew. Copy the staged FranLabels folder, DavidLibre-OFL.txt, FranHebrew.otf, Hebrew.txt, FranScenes.txt and Managed/FranHebrew.dll into the corresponding locations under Fran Bow_Data. Replace Managed/Assembly-CSharp.dll last.
+Close the game. In `Fran Bow_Data/Managed`, keep the original `Assembly-CSharp.dll.pre-hebrew` across reinstalls and updates. Run this PowerShell check before copying any patch files:
 
-To restore, switch to English in the game, exit and restore the original DLL from the matching build. Remove only the added patch files. Keep saves and original assets intact. Recheck compatibility after Steam updates.
+```powershell
+$original = "3d2ad82f899118cf36f5c8f8e0244d34e495709c7d1ed3c8bcabb08096656cef"
+$dll = "Assembly-CSharp.dll"
+$backup = "$dll.pre-hebrew"
+if (Test-Path -LiteralPath $backup) {
+    if ((Get-FileHash -LiteralPath $backup -Algorithm SHA256).Hash -ne $original) {
+        throw "Backup does not match build 11189293. Stop and recover the original DLL."
+    }
+} else {
+    if ((Get-FileHash -LiteralPath $dll -Algorithm SHA256).Hash -ne $original) {
+        throw "Installed DLL is not the original. Stop and recover the original DLL."
+    }
+    [System.IO.File]::Copy((Resolve-Path $dll).Path, (Join-Path $PWD $backup), $false)
+}
+```
+
+If the check fails, stop. For updates, restore the verified original first and check that Steam still reports build 11189293. Copy the staged FranLabels folder, DavidLibre-OFL.txt, FranHebrew.otf, Hebrew.txt, FranScenes.txt and Managed/FranHebrew.dll into the corresponding locations under Fran Bow_Data. Replace Managed/Assembly-CSharp.dll last.
+
+To restore, switch to English in the game, exit and verify the backup hash against the value above and restore the original DLL from the matching build before deleting any patch files. Remove only the added patch files. Keep saves and original assets intact. Recheck compatibility after Steam updates.
