@@ -10,6 +10,25 @@ Match the requested scope. A glossary review can end with editorial changes. A p
 
 The 2026-10-31 skill edit used OpenAI Codex with model gpt-6-astra and low reasoning effort.
 
+## Parallel Kitor translation
+
+For a full Kitor game translation, the lead owns discovery, terminology, integration and final verification. Keep narrower requests scoped. Workers reading this file inherit its quality requirements and never dispatch more agents.
+
+During discovery, identify the edition, pristine inputs, launch route and how to modify and reopen the game safely. Prepare a shared brief as you go with the game ID, paths, existing glossary and pronunciation dictionary, known title and terms, uncertainties, build instructions and separate staging directories.
+
+As soon as opening and modifying the game is understood, launch exactly four distinct agents concurrently. Issue all four launches before waiting for any result. Send each the brief and require it to open and follow its linked skill first. Do not delay dispatch for a completed glossary, full extraction, renderer prototypes or another agent’s output.
+
+1. [In-game assets](../hebrew-game-assets/SKILL.md) owns non-dialogue UI, textures, signs, manuscripts and other embedded artwork.
+2. [Full subtitles](../hebrew-game-subtitles/SKILL.md) owns all dialogue, captions, choices, speaker keys, editorial passes and subtitle QA, including dialogue embedded in images.
+3. [Kitor presentation, detection and direct install](../kitor-localization-integration/SKILL.md) owns both banners, the Game Asset, the detection rule and verified Kitor direct install on each target desktop platform.
+4. [Localized screenshots](../kitor-game-screenshots/SKILL.md) owns shot planning, live capture, curation and staged gallery entries. Plan immediately alongside translation. The screenshot agent must take no screenshots, including test or provisional captures, until the lead confirms that BOTH completed translated assets and completed translated subtitles (all passes and QA) are integrated in the same verified playable build and supplies its build ID. Earlier renderer QA belongs to the lead and translation workers.
+
+The subtitle agent supplies wording for dialogue images and the asset agent edits their pixels. Workers write only their assigned sources and staged outputs. For mixed tables, shared registries or bundles, return keyed changes to the lead. Only the lead merges shared files, edits common build and renderer code, installs or packages the combined result. Coordinate exclusive access to a live game. Run the menu and subtitle prototypes below immediately with the workers before scaling affected text. Continue independent work during checks.
+
+The lead maintains the complete canonical glossary and pronunciation dictionary. Collect evidence and proposed additions from all four, resolve conflicts against the source, broadcast revisions promptly and require affected workers to recheck earlier output. Each worker returns paths, coverage, checks, evidence and remaining issues. Integrate available outputs without waiting for final screenshots. Follow all four through completion, returning defects to their owners.
+
+Merge by stable ID against pristine inputs, reconcile terms across all surfaces and check for gaps, collisions and unintended changes. Merge the third agent’s staged install changes before its live test. Rebuild and reopen the combined artifact. Confirm playability and both completed translations before releasing the screenshot agent to capture. Have the screenshot worker verify every selection against it and recapture discrepancies. Review the final set and merge verified gallery entries within the authorized scope. Repeat the renderer, language switching, rollback and beta contribution checks below as applicable. Verify both banners, Game Asset and detection in Kitor against the same edition and run the applicable [patch integration checks](../kitor-add-game-patch/SKILL.md#build-integrate-and-test). Require the third agent’s [direct-install evidence](../kitor-localization-integration/SKILL.md#verify-direct-install) per OS and store route. Coordinate its fresh managed install test on the integrated build. Verify capability regression results and the full in-app download through Hebrew launch. Keep unverified routes gated and onboarding incomplete for missing required routes. After authorized merge and publication, confirm the higher signed catalog revision and recheck capability after refresh. Report pending publication separately. Report each worker’s results and combined verification separately. Keep blocked or unverified requirements explicit and never declare full completion with missing work.
+
 ## Translation tools
 
 Do not use Python for localization work, including one-off commands. Use strict TypeScript on Node.js for scripts that extract, edit, validate or package translations. Port any required steps from legacy Python or JavaScript scripts to TypeScript before running them. Pin dependencies with a lockfile, document the Node version, run npm ci and npm run typecheck in the patch workspace, then regenerate and compare coverage, rendered output and package hashes.
@@ -44,13 +63,13 @@ Maintain a glossary with the English label, canonical Hebrew name, aliases, gram
 
 Give each recurring speaker a short voice note grounded in their lines. Record how the mood changes between scenes and how to express it in Hebrew through vocabulary, rhythm, pauses or interruptions. Read both sides of an exchange together. In a car argument, Alice telling Eddie ״תעצור״ and Eddie telling Alice ״תירגעי״ require different agreement even when their lines occur in the same table.
 
-## Queue dialogue with uncertain agreement
+## Persistent subtitle review queue
 
-Whenever the right Hebrew gender or singular/plural form is unclear, add the line to a separate review queue in the localization workspace. Record the stable dialogue ID, source line, scene or branch if known, whose agreement is unclear (speaker, addressee or third-person referent), and the question to resolve. Keep a naturally unmarked draft where possible while the line is pending.
+Keep a separate persistent review queue in the localization workspace across batches, passes and sessions. Flag unclear gender or number (singular/plural), unclear meaning or tone, ambiguous jokes or idioms, and mismatches with spoken dialogue. Record each stable dialogue ID separately, even for repeated text. Include the source line, current Hebrew draft, surrounding exchange, scene or branch if known, issue and question to resolve. For agreement, identify the uncertain speaker, addressee or third-person referent. For a mismatch, note how the spoken line differs from the text.
 
-Review the original voice acting for the line and the surrounding exchange first. Listen for names, replies and other cues that identify who is speaking, who is being addressed, and whether the line refers to one person or a group. If the audio is unavailable or inconclusive, run the game when possible and reach the matching scene or branch. Use who is present, who responds and what happens on screen to resolve the agreement, then check that the Hebrew subtitle fits the exchange.
+Review the original voice acting for the line and the surrounding exchange first. Listen for names, replies, delivery, emphasis and pauses. Check who speaks, who is addressed, whether one person or a group is meant, and how the setup and response affect interpretation. If audio is unavailable or inconclusive, run the game when possible and reach the matching scene or branch. Use who is present, who responds and what happens on screen to resolve the question. Check that the Hebrew subtitle fits the exchange.
 
-Record the evidence and apply the verified wording to the editable translation before closing the queue entry. If the scene is inaccessible or the evidence remains inconclusive, keep the entry pending and retain naturally unmarked wording where possible.
+Close an entry only after recording the evidence and decision, applying any verified correction to the editable translation and checking the result in context. If the wording was already correct, record why it stands. If a needed scene is inaccessible or evidence remains inconclusive, keep the item pending across passes, retain naturally unmarked wording where possible and continue other work.
 
 ## Translate and edit
 
@@ -79,6 +98,8 @@ Show the user a labeled side-by-side image with one row per style and columns fo
 Before approving a Hebrew font change, render a complete glyph contact sheet from the actual built font or atlas: all 22 letters, all five final forms, and every precomposed niqqud cluster used by the patch. Draw shared baseline and body-height guides at a fixed size; label code points and record glyph bounds. Inspect every cell, distinguishing intentional ascenders (lamed), descenders (final forms and qof), and the raised yod from accidental baseline shifts. Check mark collisions, clipping and consistent body placement in pointed and unpointed glyphs. Preserve authored niqqud; this is a rendering audit, not vowel generation. Save the sheets and findings, fix demonstrated defects, then regenerate and review the affected sheets. State which styles and in-game checks remain unverified; offline alignment alone does not establish renderer compatibility.
 
 ## Test in the renderer
+
+The separate curated gallery assignment uses planned capture sessions after the integrated build is ready and does not require per-batch screenshots.
 
 Prototype a visible menu label and a punctuated subtitle before scaling up. If text is blank, inspect the game's font warnings, active atlas and fallback chain. Test final Hebrew letter forms and styled text. Check reading order on wrapped lines containing names, numbers, controller icons and Latin text. Apply visual-order conversion only at build time when the renderer needs it. Reversing an entire paragraph breaks line flow and mixed-direction text.
 
