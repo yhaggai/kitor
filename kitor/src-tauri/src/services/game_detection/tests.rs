@@ -250,3 +250,37 @@ fn first_tree_requires_the_runner_and_unity_assets() {
         check_mac(Path::new(&root));
     }
 }
+
+#[test]
+fn four_last_things_requires_the_steam_layout_and_resolves_one_root() {
+    let registry: super::super::registry_service::Registry =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry.games.iter().find(|g| g.scummvm_id == "four-last-things").unwrap();
+    game.behavior.validate().unwrap();
+    assert_eq!(game.steam_app_id, Some(503400));
+    use super::super::registry_service::steam_recipes;
+    let products: Vec<steam_recipes::SteamProduct> =
+        serde_json::from_str(include_str!("../../../data/steam_products.json")).unwrap();
+    let product = products.iter().find(|p| p.app_id == 503400).unwrap();
+    assert_eq!(product.depot_id, 503401);
+    steam_recipes::validate_products(std::slice::from_ref(product), &registry.games).unwrap();
+    let dir = tempfile::tempdir().unwrap();
+    let root = dir.path();
+    for marker in ["Four Last Things.exe", "Four Last Things_Data/Managed/Assembly-CSharp.dll",
+                   "Four Last Things_Data/sharedassets0.assets"] {
+        put(root, marker, b"fixture");
+        assert!(detect(game, root).is_none());
+    }
+    put(root, "Four Last Things_Data/app.info", b"Other studio\nOther game");
+    assert!(detect(game, root).is_none());
+    put(root, "Four Last Things_Data/app.info", b"Joe Richardson Games\r\nFour Last Things\r\n");
+    let check = |path: &Path| {
+        let roots: std::collections::HashSet<_> = [path.to_path_buf(), path.join("Four Last Things_Data"), path.to_path_buf()]
+            .iter().map(|p| detect(game, p).unwrap()).collect();
+        assert_eq!(roots, std::collections::HashSet::from([path.canonicalize().unwrap()]));
+    };
+    check(root);
+    if let Some(path) = std::env::var_os("KITOR_FOUR_ROOT") {
+        check(Path::new(&path));
+    }
+}

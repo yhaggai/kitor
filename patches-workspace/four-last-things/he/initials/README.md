@@ -1,0 +1,9 @@
+# Kitor Four engraved initials
+
+The five AD-tagged menu labels in catalog.csv (5259–5263) provide the exact pointed initial clusters. ornament.py cuts the shaped letters from a new vector block with two branches of paired leaves, corner buds and a diamond crown. The block is drawn in font units and keeps the source y positions. The material determines the ink colour. Antoine Drop Caps served as a reference for contrast and scale. No game outlines are imported into the Hebrew face.
+
+The first cluster uses its normal private-use code plus 0x400 only during presentation. The readable master, encoded table and ordinary speech glyphs stay unchanged. The font remains under the included David Libre OFL. No translation or pointing changes in this pass.
+
+Run proof.py with the dist/four-he path after build_font.py. It expects 40-resources.ttf (Antoine Drop Caps), 1614-sharedassets0.ttf (Kingthings Petrock), clusters.tsv and KitorFour.ttf there. Preserve the original pre-quill Hebrew build as dist/four-initials/previous.ttf. This file can be rebuilt by skipping cut and add_initials in a separate copy of build_font.py.
+
+comparison.jpg compares the menu and a dialogue sample at 42 px with 84 px English, 65 px previous Hebrew and 50 px proposed Hebrew initials. initials.png checks the five new glyphs at 154 px with baseline and body guides. bounds.json records pixel bounds relative to the centre baseline. The earlier 357 body samples are handled by the main font builder. All five blocks fit the sheet, vowel marks remain inside their frames and the yod is intentionally raised. The offline rendering cannot establish in-game fit or whether thin leaves survive Unity atlas generation. Check these in the menu at the chosen resolution. Light, italic and bold italic variations are outside this initial set.

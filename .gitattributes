@@ -16,3 +16,6 @@ kitor/patches/registry.json text eol=lf
 patches-workspace/the-first-tree/he/the-first-tree-contributions.csv whitespace=cr-at-eol,-blank-at-eol
 patches-workspace/the-first-tree/he/subtitles_en.xml whitespace=cr-at-eol,-blank-at-eol
 patches-workspace/firewatch/he/catalog.csv whitespace=cr-at-eol,-blank-at-eol
+
+# Dialogue fragments retain their leading and trailing spaces.
+patches-workspace/four-last-things/he/he.tsv whitespace=-trailing-space
