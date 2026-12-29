@@ -33,6 +33,31 @@
       "hebrew": "צפרדע בלש 1 – האי הרדוף"
     },
     {
+      "id": "four-last-things",
+      "edition": "Four Last Things",
+      "hebrew": "אַרְבַּעַת הַדְּבָרִים הָאַחֲרוֹנִים",
+      "source": [
+        {
+          "role": "background",
+          "url": "https://assets.kitor.click/banners/four-last-things/en/85bc32a971fa.jpg",
+          "sha256": "85bc32a971fadd6ec16b9caa3a90f3e087822093dce4b775602b6085aafd9a06",
+          "source": "https://store.steampowered.com/app/503400/"
+        },
+        {
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/four-last-things/en/74dd57507467.png",
+          "sha256": "74dd57507467a273a58e8f4496903a3d80cd4c44fcfc717df4f4e20893fa8072",
+          "source": "https://store.steampowered.com/app/503400/"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/four-last-things/he/f4108c0bbc7b.png",
+          "sha256": "f4108c0bbc7bd1da6a5e2290f73bfb0af4bc3e3d31102a944a74f612ef469aa7",
+          "source": "FourArt/banner0000.png"
+        }
+      ]
+    },
+    {
       "id": "curse-of-monkey-island",
       "edition": "The Curse of Monkey Island Remastered",
       "source": [

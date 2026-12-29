@@ -12,6 +12,7 @@
     "superhot-presents": {
       "name": "SUPERHOT PRESENTS"
     },
+    "joe-richardson": { "name": "Joe Richardson" },
     "wadjet-eye": {
       "name": "Wadjet Eye Games",
       "logo": "https://assets.kitor.click/studio-logos/wadjet-eye/07772b91bd4b.png",
@@ -294,6 +295,11 @@
       "originalDevelopers": ["grace-bruxner", "thomas-bowker"],
       "publishers": ["worm-club", "superhot-presents"],
       "source": "https://store.steampowered.com/app/963000/"
+    },
+    "four-last-things": {
+      "originalDevelopers": ["joe-richardson"],
+      "publishers": ["Joe Richardson"],
+      "source": "https://store.steampowered.com/app/503400/"
     },
     "unavowed": {
       "originalDevelopers": ["wadjet-eye"],
