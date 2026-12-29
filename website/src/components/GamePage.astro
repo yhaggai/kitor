@@ -4,7 +4,8 @@ import { relatedGames } from "../generated/relatedGames";
 import Layout from "../layouts/Layout.astro";
 import { type CatalogGame, gameGuideTitle, games } from "../lib/catalog";
 import { fallbackInstallerUrl, installers } from "../lib/downloads";
-import { gameGuideNotes } from "../lib/game-guide-notes";
+import PlatformIcon from "./PlatformIcon.astro";
+import GameGallery from "./GameGallery.astro";
 import { platformNames, translationDetails } from "../lib/translation-details";
 import Box from "./Box";
 import GameCard from "./GameCard.astro";
@@ -16,14 +17,7 @@ const home = en ? "/en/" : "/";
 const name = (en ? game.title : game.title_he) || game.title;
 const searchTitle = gameGuideTitle(game, locale);
 const details = translationDetails[game.id];
-const platforms = Object.entries(game.platforms)
-  .filter(([, supported]) => supported)
-  .map(([platform]) => platformNames[platform] ?? platform);
-const status = details?.status
-  ? t(...details.status)
-  : game.hebrew
-    ? t("חבילת תרגום זמינה בקיטור.", "A Hebrew patch is available in Kitor.")
-    : t("אין כרגע חבילת תרגום בקיטור.", "Kitor does not currently offer a Hebrew patch.");
+const platforms = Object.keys(game.platforms).filter(platform => game.platforms[platform]);
 const description = game.hebrew
   ? t(
       `איך לשחק ב־${name} בעברית עם קיטור. בדקו את פרטי המשחק והורידו את האפליקציה.`,
@@ -39,7 +33,7 @@ const suggestions = relatedGames(
 );
 const otherLocale = en ? "he" : "en";
 const boxLanguage = game.covers[locale].src ? locale : otherLocale;
-const note = gameGuideNotes[game.id]?.[locale];
+
 const gameDescription = en ? game.descriptionEn : game.descriptionHe;
 const translationCreditParts = game.translationCredit?.split(/(\bAdventureBrew\b)/i);
 const adventureBrewGroupUrl = "https://www.facebook.com/groups/hebrewadventure";
@@ -59,76 +53,8 @@ const storeLinks = [
         <BannerArtwork banner={game.banner} language={locale} title={name} client:load />
       </div>
     )}
-    <div class="game-guide-intro">
-      <div class="game-guide-copy">
-        <h1><bdi>{searchTitle}</bdi></h1>
-        {!en && game.title_he && <p class="quiet"><bdi>{game.title}</bdi></p>}
-        <p class="lead">{game.localPreview && details?.status
-          ? status
-          : game.hebrew
-          ? t("רוצים לשחק בעברית? הורידו את קיטור והוסיפו את העותק שלכם של המשחק לקיטור.", "Want to play in Hebrew? Download Kitor and add your own copy of the game.")
-          : t("רוצים לשחק? הורידו את קיטור והוסיפו את העותק שלכם של המשחק לקיטור. למשחק הזה אין כרגע תרגום בקיטור.", "Want to play? Download Kitor and add your own copy of the game. Kitor does not currently offer a Hebrew patch for this title.")}
-        </p>
-        <div class="game-download-control" dir="ltr">
-          <a class="button" id="game-download" href={home + "#download"} dir={en ? "ltr" : "rtl"}>
-            <span id="game-download-label">{t("הורידו את קיטור", "Download Kitor")}</span>
-            <span aria-hidden="true">↓</span>
-          </a>
-          <details id="game-installers" class="game-installers">
-            <summary class="button" aria-label={t("כל גרסאות ההורדה", "All installer options")}>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </summary>
-            <ul class="installer-options">
-              {installers.map(({ id, label }) => (
-                <li>
-                  <a data-game-installer={id} href={fallbackInstallerUrl(id)}>
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      {id.startsWith("windows") ? (
-                        <path d="M2 4.8 11 3.5V11H2Zm10-1.5L22 2v9H12ZM2 12h9v7.5L2 18.2Zm10 0h10v10l-10-1.5Z" />
-                      ) : (
-                        <path d="M17.1 12.4c0-2 1.6-3 1.7-3.1-1-1.5-2.7-1.7-3.3-1.7-1.4-.2-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.6 0-3.1.9-3.9 2.3-1.7 2.9-.4 7.2 1.2 9.5.8 1.1 1.7 2.3 2.9 2.3 1.2-.1 1.7-.8 3.2-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.3.9-1.3 1.2-2.6 1.2-2.7-.1 0-2.7-1-2.7-4.3ZM14.7 6.1c.7-.9 1.2-2 1.1-3.1-1 .1-2.2.7-3 1.5-.7.8-1.2 1.9-1.1 3 1.1.1 2.3-.6 3-1.4Z" />
-                      )}
-                    </svg>
-                    <span>{label}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </details>
-        </div>
-      </div>
-      {game.covers[boxLanguage].src && (
-        <div class="game-guide-box">
-          <Box {locale} title={name} covers={game.covers} defaultLanguage={boxLanguage} client:load />
-        </div>
-      )}
-    </div>
-
-    <section class="game-guide-section">
-      <h2>{t("תרגום ותאימות", "Translation and compatibility")}</h2>
-      <dl class="translation-details">
-        <dt>{t("מה תורגם", "What was translated")}</dt>
-        <dd>{details?.scope
-          ? t(...details.scope)
-          : game.hebrew
-            ? t("היקף התרגום לא מתועד בקטלוג.", "The catalog has no record of the translation coverage.")
-            : t("אין חבילת תרגום שאפשר לבדוק.", "There is no patch to assess.")}</dd>
-        <dt>{t("סטטוס התרגום", "Translation status")}</dt>
-        <dd>{status}</dd>
-        <dt>{t("גרסאות נתמכות", "Supported editions")}</dt>
-        <dd>
-          {game.hebrew || game.localPreview ? (
-            <>
-              {details?.edition && <div><bdi>{details.edition}</bdi></div>}
-              {platforms.length > 0 && <div><bdi>{platforms.join(" · ")}</bdi></div>}
-              {!details?.edition && t("המהדורה המדויקת לא מתועדת בקטלוג.", "The catalog has no record of the exact edition.")}
-            </>
-          ) : t("אין מהדורה נתמכת לתרגום בקיטור.", "No edition has a supported Hebrew patch in Kitor.")}
-        </dd>
-      </dl>
-      {note && <p>{note}</p>}
-    </section>
-
+    <h1><bdi>{searchTitle}</bdi></h1>
+    {!en && game.title_he && <p class="quiet"><bdi>{game.title}</bdi></p>}
     <section class="game-guide-section">
       <h2>{t("פרטי המשחק", "Game details")}</h2>
       {gameDescription && <p class="game-guide-description">{gameDescription}</p>}
@@ -150,16 +76,61 @@ const storeLinks = [
     {game.screenshots?.length ? (
       <section class="game-guide-section">
         <h2>{t("צילומי מסך", "Screenshots")}</h2>
-        <div class="game-gallery">
-          {game.screenshots.map(image => (
-            <a href={image.src} target="_blank" rel="noopener">
-              <img src={image.src} alt={t(image.altHe, image.alt)} loading="lazy" />
-            </a>
-          ))}
-        </div>
+        <GameGallery images={game.screenshots} {locale} />
       </section>
     ) : game.screenshot && (
       <img class="game-guide-screenshot" src={game.screenshot} alt={t(`צילום מסך מתוך ${name}`, `${name} screenshot`)} loading="lazy" />
+    )}
+    <div class="game-guide-intro">
+      <div class="game-guide-copy">
+        {game.hebrew && (
+          <>
+            <h2>{t("רוצים לשחק בעברית?", "Want to play in Hebrew?")}</h2>
+            <p class="lead">{t("הורידו את קיטור והוסיפו את העותק שלכם של המשחק.", "Download Kitor and add your own copy of the game.")}</p>
+          </>
+        )}
+        <div class="game-download-control" dir="ltr">
+          <a class="button" id="game-download" href={home + "#download"} dir={en ? "ltr" : "rtl"}>
+            <span id="game-download-label">{t("הורידו את קיטור", "Download Kitor")}</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <details id="game-installers" class="game-installers">
+            <summary class="button" aria-label={t("כל גרסאות ההורדה", "All installer options")}>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+            </summary>
+            <ul class="installer-options">
+              {installers.map(({ id, label }) => (
+                <li>
+                  <a data-game-installer={id} href={fallbackInstallerUrl(id)}>
+                    <PlatformIcon windows={id.startsWith("windows")} />
+                    <span>{label}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </details>
+        </div>
+      </div>
+      {game.covers[boxLanguage].src && (
+        <div class="game-guide-box">
+          <Box {locale} title={name} covers={game.covers} defaultLanguage={boxLanguage} client:load />
+        </div>
+      )}
+    </div>
+
+    {(game.hebrew || game.localPreview) && (details?.edition || platforms.length > 0) && (
+      <section class="game-guide-section">
+        <h2>{t("גרסאות נתמכות", "Supported editions")}</h2>
+        {details?.edition && <p><bdi>{details.edition}</bdi></p>}
+        <div class="platforms">
+          {platforms.map(platform => (
+            <span>
+              {(platform === "windows" || platform === "osx") && <PlatformIcon windows={platform === "windows"} />}
+              <bdi>{platformNames[platform] ?? platform}</bdi>
+            </span>
+          ))}
+        </div>
+      </section>
     )}
     {suggestions.length > 0 && (
       <section>
@@ -258,6 +229,7 @@ const storeLinks = [
   }
   .game-guide-copy { flex: 1 1 480px; min-width: 0; }
   .game-guide-box { width: min(100%, 300px); margin-inline: auto; }
+  .game-guide-section { margin-block-start: 40px; }
   .game-guide h1 { font-size: clamp(2rem, 6vw, 4rem); }
   .game-guide h2 { font-size: clamp(1.5rem, 4vw, 2rem); }
   .game-guide .lead { margin-block: 16px 24px; }
@@ -324,13 +296,8 @@ const storeLinks = [
   .game-guide-links .text-link { overflow-wrap: anywhere; }
   .game-guide-section { max-width: 72ch; }
   .game-guide-section p { margin-block: 12px; }
-  .translation-details dt { font-weight: 700; }
-  .translation-details dd { margin: 4px 0 16px; overflow-wrap: anywhere; }
-  .translation-details ul { margin-block: 8px; }
+  .platforms, .platforms span { display: flex; align-items: center; gap: 8px; }
+  .platforms { flex-wrap: wrap; gap: 20px; margin-block: 12px; }
   .game-guide-description { white-space: pre-line; }
-  .game-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 900px; }
-  .game-gallery a:first-child { grid-column: 1 / -1; }
-  .game-gallery img { display: block; width: 100%; border-radius: 8px; }
-  .game-gallery a:is(:hover, :focus-visible) { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 8px; }
   .game-guide-screenshot { display: block; max-width: min(100%, 720px); height: auto; margin-block-start: 24px; }
 </style>
