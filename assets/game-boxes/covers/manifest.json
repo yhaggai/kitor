@@ -47,6 +47,44 @@
       }
     },
     {
+      "game_id": "primordia",
+      "title": "Primordia",
+      "covers": {
+        "en": {
+          "file": "covers/primordia/en/557bb93a0861.jpg",
+          "sha256": "557bb93a08613e916ebbb3b6357dc015302fe970f4bd23dd210c22dd81bea5ed",
+          "bytes": 50487,
+          "width": 300,
+          "height": 450,
+          "object_key": "covers/primordia/en/557bb93a0861.jpg",
+          "original_url": "https://assets.kitor.click/covers/primordia/en/557bb93a0861.jpg",
+          "source": "Steam library cover",
+          "source_page": "https://store.steampowered.com/app/227000/",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/primordia/en/557bb93a0861.jpg",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/primordia/en/557bb93a0861.jpg",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/primordia/en/557bb93a0861.jpg"
+          }
+        },
+        "he": {
+          "file": "covers/primordia/he/59c9a6aa8423.png",
+          "sha256": "59c9a6aa84232ca0e1d3e992c0a0078344b2b0aeee158bc36d42dfe2e650f619",
+          "bytes": 1956360,
+          "width": 1024,
+          "height": 1536,
+          "object_key": "covers/primordia/he/59c9a6aa8423.png",
+          "original_url": "https://assets.kitor.click/covers/primordia/he/59c9a6aa8423.png",
+          "source": "AI-localized adaptation of Steam artwork",
+          "source_page": "https://store.steampowered.com/app/227000/",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/primordia/he/59c9a6aa8423.png",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/primordia/he/59c9a6aa8423.png",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/primordia/he/59c9a6aa8423.png"
+          }
+        }
+      }
+    },
+    {
       "game_id": "fran-bow",
       "title": "Fran Bow",
       "title_he": "פראן בו",

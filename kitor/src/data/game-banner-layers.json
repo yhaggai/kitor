@@ -11,6 +11,18 @@
     "logoHe": "https://assets.kitor.click/banners/frog-detective-1/he/0f66c3276d8a.png",
     "source": "https://assets.kitor.click/banners/frog-detective-1/he/f085ecbb86fa.webp"
   },
+  "primordia": {
+    "source": "https://assets.kitor.click/banners/primordia/he/3b3dc0c74701.png",
+    "background": "https://assets.kitor.click/banners/primordia/en/7ae5a912f021.jpg",
+    "logo": "https://assets.kitor.click/banners/primordia/en/c54181d5c184.png",
+    "logoHe": "https://assets.kitor.click/banners/primordia/he/bfc8a6df1df3.png",
+    "placement": {
+      "left": 1,
+      "top": 1,
+      "width": 29,
+      "height": 51
+    }
+  },
   "curse-of-monkey-island": {
     "source": "https://assets.kitor.click/banners/curse-of-monkey-island/he/f69355fd833c.png",
     "background": "https://assets.kitor.click/banners/curse-of-monkey-island/en/3ae02d985974.jpg",

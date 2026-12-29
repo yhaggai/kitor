@@ -1,0 +1,368 @@
+[
+  {
+    "english": "Gamma",
+    "hebrew": "גַּמָּא",
+    "evidence": "ego265.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Horatio",
+    "hebrew": "הוֹרֵישִׁיוֹ",
+    "evidence": "cris19.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Crispin",
+    "hebrew": "קְרִיסְפִּין",
+    "evidence": "ego5.ogg and ego1120.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "UNNIIC",
+    "hebrew": "יוּנִיק",
+    "evidence": "ego3.ogg, like unique",
+    "status": "heard"
+  },
+  {
+    "english": "Metropol",
+    "hebrew": "מֶטְרוֹפּוֹל",
+    "evidence": "cris27.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Gordium",
+    "hebrew": "גּוֹרְדִיוּם",
+    "evidence": "ego546.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "labori",
+    "hebrew": "לֵיבּוֹרַי",
+    "evidence": "ego1535.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "gynoid",
+    "hebrew": "גַּיְנוֹאִידִית",
+    "evidence": "cris176.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Scraper",
+    "hebrew": "סְקְרֵיְפֶּר",
+    "evidence": "ego740.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Clarity",
+    "hebrew": "קְלֵרִיטִי",
+    "evidence": "ego1938.ogg and ego1033.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Emma",
+    "hebrew": "אֶמָּה",
+    "evidence": "ego88.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Ever-Faithful",
+    "hebrew": "נֶאֱמַן עַד",
+    "evidence": "ego118.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Goliath",
+    "hebrew": "גָּלְיָת",
+    "evidence": "ego199.ogg and ego204.ogg, biblical name",
+    "status": "heard"
+  },
+  {
+    "english": "Alpha",
+    "hebrew": "אַלְפָא",
+    "evidence": "ego204.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Beta",
+    "hebrew": "בֵּיתָא",
+    "evidence": "ego204.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Nullbuilt",
+    "hebrew": "מַעֲשֵׂה אַיִן",
+    "evidence": "ego205.ogg, translated builder suffix",
+    "status": "heard"
+  },
+  {
+    "english": "Horus",
+    "hebrew": "הוֹרוּס",
+    "evidence": "mm67.ogg, conventional Hebrew name",
+    "status": "heard"
+  },
+  {
+    "english": "MetroMind",
+    "hebrew": "מֶטְרוֹמַיְנְד",
+    "evidence": "clar414.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Memorious",
+    "hebrew": "מֶמוֹרִיוּס",
+    "evidence": "clar413.ogg and ego1576.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Arbiter",
+    "hebrew": "אַרְבִּיטֶר",
+    "evidence": "ego1303 and clar173",
+    "status": "heard"
+  },
+  {
+    "english": "Factor",
+    "hebrew": "פַקְטוֹר",
+    "evidence": "ego1622 and clar173",
+    "status": "heard"
+  },
+  {
+    "english": "Steeple",
+    "hebrew": "סְטִיפֶּל",
+    "evidence": "clar173",
+    "status": "heard"
+  },
+  {
+    "english": "Charity",
+    "hebrew": "צֶ'רִיטִי",
+    "evidence": "clar175",
+    "status": "heard"
+  },
+  {
+    "english": "Chrysalid",
+    "hebrew": "קְרִיסָלִיד",
+    "evidence": "ego1612",
+    "status": "heard"
+  },
+  {
+    "english": "Oswald",
+    "hebrew": "אוֹזְוַלְד",
+    "evidence": "ego1590 and clar415",
+    "status": "heard"
+  },
+  {
+    "english": "Armstrong",
+    "hebrew": "אַרְמְסְטְרוֹנְג",
+    "evidence": "oswa77.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Leopold",
+    "hebrew": "לֵאוֹפּוֹלְד",
+    "evidence": "ego1148.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Nathaniel",
+    "hebrew": "נְתַנְיֶאל",
+    "evidence": "speech.vox comm140.ogg at 00:12. Mark Yohalem names Nathaniel after Victor and James. Keep the English first-name reading in room21.crm, comm88 bath caption.",
+    "status": "heard"
+  },
+  {
+    "english": "Abe",
+    "hebrew": "אֵיְבּ",
+    "evidence": "speech.vox comm44.ogg and comm46.ogg, Dave Gilbert identifies Crispin’s actor.",
+    "status": "heard"
+  },
+  {
+    "english": "Sarah",
+    "hebrew": "סֶרָה",
+    "evidence": "speech.vox comm45.ogg, Dave Gilbert identifies Clarity’s actress. Full credit remains Sarah Elmaleh.",
+    "status": "heard"
+  },
+  {
+    "english": "Blackwell",
+    "hebrew": "בְּלַקְוֶל",
+    "evidence": "speech.vox comm46.ogg and bloo23.ogg, series title.",
+    "status": "heard"
+  },
+  {
+    "english": "Calliope Station",
+    "hebrew": "תַּחֲנַת קַלַיּוֹפִּי",
+    "evidence": "cris886 and ego1705",
+    "status": "heard"
+  },
+  {
+    "english": "187th Legionbuilt",
+    "hebrew": "מִסְפָּר 187 מַעֲשֵׂה לִיגְ'יוֹן",
+    "evidence": "ego1700",
+    "status": "heard"
+  },
+  {
+    "english": "Crier",
+    "hebrew": "כָּרוֹז",
+    "evidence": "clar429",
+    "status": "heard"
+  },
+  {
+    "english": "Primordium",
+    "hebrew": "תְּקוּפַת הָרֵאשִׁית",
+    "evidence": "metr2",
+    "status": "heard"
+  },
+  {
+    "english": "Memento Moribuilt",
+    "hebrew": "מֶמֶנְטוֹ מַעֲשֵׂה מוֹרִי",
+    "evidence": "ego1896",
+    "status": "heard"
+  },
+  {
+    "english": "Urbani",
+    "hebrew": "אוּרְבָּנִי",
+    "evidence": "18777",
+    "status": "heard"
+  },
+  {
+    "english": "Legion",
+    "hebrew": "לִיגְ'יוֹן",
+    "evidence": "18777",
+    "status": "heard"
+  },
+  {
+    "english": "Surly Company",
+    "hebrew": "פְּלֻגַּת הַזְּעוּפִים",
+    "evidence": "18780",
+    "status": "heard"
+  },
+  {
+    "english": "Leobuilt",
+    "hebrew": "מַעֲשֵׂה לֵאוֹ",
+    "evidence": "ever98",
+    "status": "heard"
+  },
+  {
+    "english": "Quentin Questron",
+    "hebrew": "קְוֶנְטִין קְוֶסְטְרוֹן",
+    "evidence": "ego514",
+    "status": "heard"
+  },
+  {
+    "english": "Thanatos",
+    "hebrew": "תָּנָטוֹס",
+    "evidence": "ego574",
+    "status": "heard"
+  },
+  {
+    "english": "Crispy",
+    "hebrew": "קְרִיסְפִּי",
+    "evidence": "leop209.ogg",
+    "status": "heard"
+  },
+  {
+    "english": "Rex",
+    "hebrew": "רֶקְס",
+    "evidence": "oswa71",
+    "status": "heard"
+  },
+  {
+    "english": "Laurence",
+    "hebrew": "לוֹרֶנְס",
+    "evidence": "oswa72",
+    "status": "heard"
+  },
+  {
+    "english": "Cornelius",
+    "hebrew": "קוֹרְנִילְיוּס",
+    "evidence": "ego917",
+    "status": "heard"
+  },
+  {
+    "english": "G.E.C.K.",
+    "hebrew": "גֶּק",
+    "evidence": "leop123",
+    "status": "heard"
+  },
+  {
+    "english": "Civitas",
+    "hebrew": "סִיוִיטָס",
+    "evidence": "leop147",
+    "status": "heard"
+  },
+  {
+    "english": "Gimbal Lapitabuilt",
+    "hebrew": "גִּימְבָּל מַעֲשֵׂה לַפִּיטָה",
+    "evidence": "ego1247",
+    "status": "heard"
+  },
+  {
+    "english": "Stirling",
+    "hebrew": "סְטִירְלִינְג",
+    "evidence": "leop160",
+    "status": "heard"
+  },
+  {
+    "english": "Nova Robotics",
+    "hebrew": "נוֹבָה רוֹבּוֹטִיקְס",
+    "evidence": "leop170",
+    "status": "heard"
+  },
+  {
+    "english": "Harrington Junction",
+    "hebrew": "צֹמֶת הָרִינְגְטוֹן",
+    "evidence": "ego1278",
+    "status": "heard"
+  },
+  {
+    "english": "Primer",
+    "hebrew": "פְּרַיְמֶר",
+    "evidence": "ego978",
+    "status": "heard"
+  },
+  {
+    "english": "Factotum",
+    "hebrew": "פַקְטוֹטוּם",
+    "evidence": "ego1457",
+    "status": "heard"
+  },
+  {
+    "english": "Waldo Sturnweilerbuilt",
+    "hebrew": "וָלְדּוֹ מַעֲשֵׂה שְׁטֶרְנְוַיְלֶר",
+    "evidence": "clar242",
+    "status": "heard"
+  },
+  {
+    "english": "Mandelbrot",
+    "hebrew": "מַנְדֶּלְבְּרוֹט",
+    "evidence": "gimb1",
+    "status": "heard"
+  },
+  {
+    "english": "Sierpinski",
+    "hebrew": "סֶרְפִּינְסְקִי",
+    "evidence": "gimb20",
+    "status": "heard"
+  },
+  {
+    "english": "Scraper Sturnweilerbuilt",
+    "hebrew": "סְקְרֵיְפֶּר מַעֲשֵׂה שְׁטֶרְנְוַיְלֶר",
+    "evidence": "clar20",
+    "status": "heard"
+  },
+  {
+    "english": "Municipa",
+    "hebrew": "מְיוּנִיסִיפָּה",
+    "evidence": "meme66",
+    "status": "heard"
+  },
+  {
+    "english": "Herringbus",
+    "hebrew": "הֶרִינְגְבּוּס",
+    "evidence": "fore2",
+    "status": "heard"
+  },
+  {
+    "english": "Zgred",
+    "hebrew": "זְגְרֶד",
+    "evidence": "cris397",
+    "status": "heard"
+  }
+]

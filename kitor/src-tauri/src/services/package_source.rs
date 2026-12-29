@@ -24,6 +24,8 @@ impl PackageSource {
             && patch.source_type == super::registry_service::SourceType::LocalPreview
         {
             let archive = match (id, patch.download_url.as_str()) {
+                ("primordia", "local-preview://primordia") if patch.publish == Some(false)
+                    && patch.version == "0.2.4" => Some("primordia/he/dist/primordia-he-0.2.4.zip"),
                 ("frog-detective-1", "local-preview://frog-detective-1") =>
                     Some("frog-detective-1/he/dist/frog-detective-1-he-0.1.6-osx.zip"),
                 ("curse-of-monkey-island", "local-preview://curse-of-monkey-island") =>

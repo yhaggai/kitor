@@ -119,5 +119,31 @@
       "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/unavowed/he/README.md#gallery",
       "altHe": "שלט הניאון בכניסה לבר של סמי בברונקס עם כתוביות בעברית מנוקדת"
     }
+  ],
+  "primordia": [
+    {
+      "src": "https://assets.kitor.click/screenshots/primordia/477765af245202ca.jpg",
+      "alt": "Hebrew dialogue on the deck of the UNNIIC",
+      "altHe": "שיחה בעברית על סיפון הספינה",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/3e4be3ae9dc7fbc2bbad1c0d1595cc0fc57ab87b/patches-workspace/primordia/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/primordia/77a78f406ec5b655.jpg",
+      "alt": "Primordia’s Hebrew title and main menu",
+      "altHe": "מסך הפתיחה והתפריט הראשי בעברית",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/3e4be3ae9dc7fbc2bbad1c0d1595cc0fc57ab87b/patches-workspace/primordia/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/primordia/153944f2fa9cd6bf.jpg",
+      "alt": "Hebrew speech, subtitles and save settings",
+      "altHe": "הגדרות דיבוב, כתוביות ושמירה בעברית",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/3e4be3ae9dc7fbc2bbad1c0d1595cc0fc57ab87b/patches-workspace/primordia/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/primordia/a45070d6e80e00db.jpg",
+      "alt": "Mouse controls in the Hebrew game guide",
+      "altHe": "הוראות שימוש בעכבר במדריך המשחק בעברית",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/3e4be3ae9dc7fbc2bbad1c0d1595cc0fc57ab87b/patches-workspace/primordia/he/GALLERY.md"
+    }
   ]
 }

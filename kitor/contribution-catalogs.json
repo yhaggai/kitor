@@ -1,5 +1,28 @@
 [
   {
+    "id": "primordia",
+    "game": "primordia",
+    "title": "Primordia",
+    "label": "Hebrew with niqqud",
+    "path": "patches-workspace/primordia/he/translation-catalog.csv",
+    "header": [
+      "id",
+      "context",
+      "english",
+      "hebrew"
+    ],
+    "key": 0,
+    "context": [
+      1
+    ],
+    "english": 2,
+    "editable": [
+      3
+    ],
+    "skip": 1,
+    "tokens": "^ *&[0-9]+ *|%[ds]|[0-9]+|\\*|\\[BLANK\\]|\\[|\\]|[A-Za-z]+"
+  },
+  {
     "id": "frog-detective-1",
     "game": "frog-detective-1",
     "title": "Frog Detective 1: The Haunted Island",

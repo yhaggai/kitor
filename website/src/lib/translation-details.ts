@@ -21,6 +21,17 @@ export const translationDetails: Partial<
       "Local macOS preview. The Hebrew patch is not yet available through Kitor.",
     ],
   },
+  "primordia": {
+    edition: "Steam · Windows / macOS",
+    scope: [
+      "כתוביות, תפריטים וחלק מהאיורים בעברית. הדיבוב נשאר באנגלית.",
+      "Hebrew subtitles, menus and selected artwork. Audio remains in English.",
+    ],
+    status: [
+      "גרסת בדיקה מקומית. התרגום עדיין אינו זמין להורדה בקיטור.",
+      "Local preview. The Hebrew patch is not yet available through Kitor.",
+    ],
+  },
   "full-throttle-remastered": {
     scope: [
       "כתוביות, דיאלוגים, תפריטים ומסכי עזרה ובונוס. בדיקת הטקסט בלוח המטוס עדיין ממתינה.",

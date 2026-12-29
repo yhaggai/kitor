@@ -1,5 +1,67 @@
 [
   {
+    "app_id": 227000,
+    "depot_id": 227001,
+    "platform": "windows",
+    "title": "Primordia",
+    "importer": "layout",
+    "cache_key": "227000-227001-8248046859383091666",
+    "games": [
+      {
+        "id": "primordia",
+        "title": "Primordia",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Primordia.exe",
+      "Primordia.ags",
+      "ENGV.tmp",
+      "agsteam-unified.dll",
+      "steam_api.dll",
+      "SDL2.dll",
+      "acsetup.cfg",
+      "steam_appid.txt",
+      "speech.vox",
+      "audio.vox"
+    ],
+    "copy_depot": true
+  },
+  {
+    "app_id": 227000,
+    "depot_id": 227002,
+    "title": "Primordia",
+    "importer": "layout",
+    "cache_key": "227000-227002-1567441693720033761",
+    "games": [
+      {
+        "id": "primordia",
+        "title": "Primordia",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Primordia.app/Contents/MacOS/AGS",
+      "Primordia.app/Contents/Resources/ac2game.dat",
+      "Primordia.app/Contents/Resources/libagsteam-unified.dylib",
+      "Primordia.app/Contents/Resources/libsteam_api.dylib",
+      "Primordia.app/Contents/Resources/acsetup.cfg",
+      "Primordia.app/Contents/Resources/steam_appid.txt",
+      "Primordia.app/Contents/Resources/speech.vox",
+      "Primordia.app/Contents/Resources/audio.vox",
+      "Primordia.app/Contents/Resources/ENGV.tmp",
+      "Primordia.app/Contents/Resources/libagsteam.dylib"
+    ],
+    "executable_paths": [
+      "Primordia.app/Contents/MacOS/AGS"
+    ],
+    "copy_paths": [
+      "Primordia.app"
+    ]
+  },
+  {
     "app_id": 503400,
     "depot_id": 503401,
     "platform": "windows",

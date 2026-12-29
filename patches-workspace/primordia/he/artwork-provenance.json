@@ -1,0 +1,91 @@
+{
+  "id": "primordia",
+  "edition": "Steam 227000 build 27697428",
+  "date": "2026-12-29",
+  "source_page": "https://store.steampowered.com/app/227000/",
+  "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/227000/library_600x900.jpg",
+  "cache": "Steam/appcache/librarycache/227000 (library_hero.jpg, logo.png)",
+  "hebrew": "פרימורדיה",
+  "prompt": "Image one is the official Primordia cover. Edit image one in portrait 2:3. Preserve its exact composition, robots, cyan crystal, lighting, brown tower and brushed smoke. Replace ONLY the English top title with the single Hebrew word פרימורדיה in the cyan neon logo from the second reference, top centered, precise and crisp, read right to left פ ר י מ ו ר ד י ה . All nine letters in one word. No other text. Preserve all art below the title exactly.",
+  "method": "ImageGen localized cover with existing title-he.png and official Steam cover. Title and faces checked. Smoke and painted textures slightly redrawn. Original English title placement unavailable on textless hero. Place both logos in the left negative space above Crispin for a clear opening composition.",
+  "hosting": "Verified all seven originals byte for byte on assets.kitor.click and fetched all six JPEG cover variants on 2026-12-29",
+  "assets": [
+    {
+      "file": "covers/primordia/en/557bb93a0861.jpg",
+      "sha256": "557bb93a08613e916ebbb3b6357dc015302fe970f4bd23dd210c22dd81bea5ed",
+      "bytes": 50487,
+      "width": 300,
+      "height": 450,
+      "object_key": "covers/primordia/en/557bb93a0861.jpg",
+      "original_url": "https://assets.kitor.click/covers/primordia/en/557bb93a0861.jpg",
+      "source": "Steam library cover",
+      "source_page": "https://store.steampowered.com/app/227000/"
+    },
+    {
+      "file": "covers/primordia/he/59c9a6aa8423.png",
+      "sha256": "59c9a6aa84232ca0e1d3e992c0a0078344b2b0aeee158bc36d42dfe2e650f619",
+      "bytes": 1956360,
+      "width": 1024,
+      "height": 1536,
+      "object_key": "covers/primordia/he/59c9a6aa8423.png",
+      "original_url": "https://assets.kitor.click/covers/primordia/he/59c9a6aa8423.png",
+      "source": "AI-localized adaptation of Steam artwork",
+      "source_page": "https://store.steampowered.com/app/227000/"
+    },
+    {
+      "file": "banners/primordia/en/7ae5a912f021.jpg",
+      "sha256": "7ae5a912f0211fbb9d9f6185893d7b3bc6236a42d86da4575cf8bf98504c845b",
+      "bytes": 99538,
+      "width": 1920,
+      "height": 620,
+      "object_key": "banners/primordia/en/7ae5a912f021.jpg",
+      "original_url": "https://assets.kitor.click/banners/primordia/en/7ae5a912f021.jpg",
+      "source": "Steam library hero",
+      "source_page": "https://store.steampowered.com/app/227000/"
+    },
+    {
+      "file": "banners/primordia/en/c54181d5c184.png",
+      "sha256": "c54181d5c18465846266e959513f07cc3ead9d2c6425dfa4e0674aba45d53505",
+      "bytes": 100037,
+      "width": 640,
+      "height": 360,
+      "object_key": "banners/primordia/en/c54181d5c184.png",
+      "original_url": "https://assets.kitor.click/banners/primordia/en/c54181d5c184.png",
+      "source": "Steam logo",
+      "source_page": "https://store.steampowered.com/app/227000/"
+    },
+    {
+      "file": "banners/primordia/en/b94981f2e46b.png",
+      "sha256": "b94981f2e46b65c8f3a751a2a02a3777980d6ba9dfe2cd31182a7a53d2d1635a",
+      "bytes": 750576,
+      "width": 1920,
+      "height": 620,
+      "object_key": "banners/primordia/en/b94981f2e46b.png",
+      "original_url": "https://assets.kitor.click/banners/primordia/en/b94981f2e46b.png",
+      "source": "Flattened GameBanner layout",
+      "source_page": "https://store.steampowered.com/app/227000/"
+    },
+    {
+      "file": "banners/primordia/he/bfc8a6df1df3.png",
+      "sha256": "bfc8a6df1df3d0a387f7926d7e108d81ecc612e7c65b65e0600b4779e4495e75",
+      "bytes": 1154797,
+      "width": 2171,
+      "height": 724,
+      "object_key": "banners/primordia/he/bfc8a6df1df3.png",
+      "original_url": "https://assets.kitor.click/banners/primordia/he/bfc8a6df1df3.png",
+      "source": "ImageGen Hebrew title from patch",
+      "source_page": "https://store.steampowered.com/app/227000/"
+    },
+    {
+      "file": "banners/primordia/he/3b3dc0c74701.png",
+      "sha256": "3b3dc0c747012c9f5bdb9597874bf94fb601e97bddcde53b8d846b41a7162682",
+      "bytes": 742665,
+      "width": 1920,
+      "height": 620,
+      "object_key": "banners/primordia/he/3b3dc0c74701.png",
+      "original_url": "https://assets.kitor.click/banners/primordia/he/3b3dc0c74701.png",
+      "source": "Flattened GameBanner layout",
+      "source_page": "https://store.steampowered.com/app/227000/"
+    }
+  ]
+}

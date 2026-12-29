@@ -587,6 +587,11 @@ __pycache__/
 /patches-workspace/pq1/he/upstream-deltas/VIEWDIR.delta
 /patches-workspace/pq1/he/upstream-deltas/VOL.0.delta
 /patches-workspace/pq1/he/upstream-deltas/WORDS.TOK.delta
+/patches-workspace/primordia/he/payload/Hebrew.tra
+/patches-workspace/primordia/he/payload/acsetup.cfg
+/patches-workspace/primordia/he/payload/archive.json
+/patches-workspace/primordia/he/payload/layout.json
+/patches-workspace/primordia/he/title-he.png
 /patches-workspace/runaway/he/payload/xdelta3.exe
 /patches-workspace/shivah/he/payload/Hebrew.tra
 /patches-workspace/shivah/he/payload/Shivah.exe.json

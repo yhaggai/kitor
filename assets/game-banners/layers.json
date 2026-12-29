@@ -33,6 +33,43 @@
       "hebrew": "צפרדע בלש 1 – האי הרדוף"
     },
     {
+      "id": "primordia",
+      "edition": "Primordia",
+      "hebrew": "פרימורדיה",
+      "source": [
+        {
+          "role": "background",
+          "url": "https://assets.kitor.click/banners/primordia/en/7ae5a912f021.jpg",
+          "sha256": "7ae5a912f0211fbb9d9f6185893d7b3bc6236a42d86da4575cf8bf98504c845b",
+          "source": "https://store.steampowered.com/app/227000/"
+        },
+        {
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/primordia/en/c54181d5c184.png",
+          "sha256": "c54181d5c18465846266e959513f07cc3ead9d2c6425dfa4e0674aba45d53505",
+          "source": "https://store.steampowered.com/app/227000/"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/primordia/he/bfc8a6df1df3.png",
+          "sha256": "bfc8a6df1df3d0a387f7926d7e108d81ecc612e7c65b65e0600b4779e4495e75",
+          "source": "patches-workspace/primordia/he/artwork-provenance.json"
+        },
+        {
+          "role": "flat",
+          "url": "https://assets.kitor.click/banners/primordia/he/3b3dc0c74701.png",
+          "sha256": "3b3dc0c747012c9f5bdb9597874bf94fb601e97bddcde53b8d846b41a7162682",
+          "source": "patches-workspace/primordia/he/artwork-provenance.json"
+        }
+      ],
+      "placement": {
+        "left": 1,
+        "top": 1,
+        "width": 29,
+        "height": 51
+      }
+    },
+    {
       "id": "four-last-things",
       "edition": "Four Last Things",
       "hebrew": "אַרְבַּעַת הַדְּבָרִים הָאַחֲרוֹנִים",
