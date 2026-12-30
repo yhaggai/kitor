@@ -9,7 +9,8 @@ export function validateLine(key: string, english: string, hebrew: string) {
     /^text\/(?:75349\/572920|75350\/572927|75352\/572943|75353\/572950|75355\/572966|75356\/572973)$/.test(
       key
     );
-  if (!speechOnly && !english.replace(controls, "").trim()) {
+  const controlOnly = english.split(controls).every((part) => !part.trim());
+  if (!speechOnly && controlOnly) {
     assert.equal(hebrew, english, key + " is a control-only record");
     return;
   }
