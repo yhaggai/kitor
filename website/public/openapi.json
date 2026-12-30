@@ -1,0 +1,79 @@
+{
+  "openapi": "3.1.0",
+  "info": { "title": "Kitor game catalog", "version": "1.0.0" },
+  "paths": {
+    "/api/games/memoria.json": {
+      "get": {
+        "operationId": "getMemoria",
+        "summary": "Get Memoria catalog details and artwork",
+        "responses": {
+          "200": {
+            "description": "Steam edition 243200",
+            "content": {
+              "application/json": { "schema": { "$ref": "#/components/schemas/Memoria" } }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Cover": {
+        "type": "object",
+        "required": ["src"],
+        "properties": { "src": { "type": "string", "format": "uri-reference" } }
+      },
+      "Memoria": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "title_he",
+          "steamAppId",
+          "platforms",
+          "hebrew",
+          "covers",
+          "banner",
+          "descriptionHe",
+          "descriptionEn"
+        ],
+        "properties": {
+          "id": { "const": "memoria" },
+          "title": { "type": "string" },
+          "title_he": { "type": "string" },
+          "added_on": { "type": "string", "format": "date" },
+          "steamAppId": { "const": 243200 },
+          "sourceUrl": { "type": "string", "format": "uri" },
+          "descriptionHe": { "type": "string" },
+          "descriptionEn": { "type": "string" },
+          "hebrew": {
+            "type": "boolean",
+            "description": "A published Hebrew patch is available in the catalog."
+          },
+          "platforms": { "type": "object", "additionalProperties": { "type": "boolean" } },
+          "covers": {
+            "type": "object",
+            "required": ["he", "en"],
+            "properties": {
+              "he": { "$ref": "#/components/schemas/Cover" },
+              "en": { "$ref": "#/components/schemas/Cover" }
+            }
+          },
+          "banner": {
+            "type": "object",
+            "required": ["en", "he", "logo", "logoHe", "aspectRatio"],
+            "properties": {
+              "en": { "type": "string", "format": "uri-reference" },
+              "he": { "type": "string", "format": "uri-reference" },
+              "logo": { "type": "string", "format": "uri-reference" },
+              "logoHe": { "type": "string", "format": "uri-reference" },
+              "aspectRatio": { "type": "number", "exclusiveMinimum": 0 },
+              "layers": { "type": "object" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

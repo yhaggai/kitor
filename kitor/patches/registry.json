@@ -6863,6 +6863,185 @@
           }
         }
       ]
+    },
+    {
+      "scummvm_id": "memoria",
+      "title": "The Dark Eye: Memoria",
+      "title_he": "העין האפלה — ממוריה",
+      "added_on": "2026-12-30",
+      "steam_app_id": 243200,
+      "discover_without_patch": true,
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [
+          "Contents/MacOS/Memoria",
+          "Memoria.app/Contents/MacOS/Memoria",
+          "memoria.exe"
+        ],
+        "file_patterns": []
+      },
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/Memoria",
+                "Contents/Resources/data.vis",
+                "Contents/Resources/lua/voices_EN.lua",
+                "Contents/Resources/videos/video.vv032",
+                "Contents/Info.plist"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Contents/MacOS/Memoria",
+                  "algorithm": "sha256",
+                  "size": 12732428,
+                  "values": ["3668f82c72a38d309ef3e9521182bfa94d683e2dfdd1f6e4a3f1cbba9b4f8f97"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Contents/Resources/data.vis",
+                  "algorithm": "sha256",
+                  "size": 80470139,
+                  "values": ["6d61941b376a38a09dab856e36c55214287093c677c04a9387ac943644db22c6"]
+                }
+              ]
+            },
+            {
+              "root": "Memoria.app",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/Memoria",
+                "Contents/Resources/data.vis",
+                "Contents/Resources/lua/voices_EN.lua",
+                "Contents/Resources/videos/video.vv032",
+                "Contents/Info.plist"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Contents/MacOS/Memoria",
+                  "algorithm": "sha256",
+                  "size": 12732428,
+                  "values": ["3668f82c72a38d309ef3e9521182bfa94d683e2dfdd1f6e4a3f1cbba9b4f8f97"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Contents/Resources/data.vis",
+                  "algorithm": "sha256",
+                  "size": 80470139,
+                  "values": ["6d61941b376a38a09dab856e36c55214287093c677c04a9387ac943644db22c6"]
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "memoria.exe",
+                "data.vis",
+                "lua/voices_EN.lua",
+                "videos/video.vv032",
+                "steam_api.dll",
+                "SDL2.dll",
+                "avcodec-54.dll",
+                "avformat-54.dll",
+                "avutil-52.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "memoria.exe",
+                  "algorithm": "sha256",
+                  "size": 6397952,
+                  "values": ["5a9870924b61041dac45608dc557ba0dbf383784210a12f702101af06cc8c16f"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "data.vis",
+                  "algorithm": "sha256",
+                  "size": 80470139,
+                  "values": ["6d61941b376a38a09dab856e36c55214287093c677c04a9387ac943644db22c6"]
+                }
+              ]
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Memoria.app",
+                "method": "executable",
+                "program": "Contents/MacOS/Memoria",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/data.vis",
+                  "Contents/Resources/lua/voices_EN.lua",
+                  "Contents/Resources/videos/video.vv032",
+                  "Contents/Info.plist"
+                ],
+                "executable_files": ["Contents/MacOS/Memoria"],
+                "env": {
+                  "SteamAppId": "243200",
+                  "SteamGameId": "243200"
+                }
+              },
+              "windows": {
+                "program": "memoria.exe",
+                "required_files": [
+                  "data.vis",
+                  "lua/voices_EN.lua",
+                  "videos/video.vv032",
+                  "steam_api.dll",
+                  "SDL2.dll",
+                  "avcodec-54.dll",
+                  "avformat-54.dll",
+                  "avutil-52.dll"
+                ],
+                "env": {
+                  "SteamAppId": "243200",
+                  "SteamGameId": "243200"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Memoria.app",
+                "method": "executable",
+                "program": "Contents/MacOS/Memoria",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/data.vis",
+                  "Contents/Resources/lua/voices_EN.lua",
+                  "Contents/Resources/videos/video.vv032",
+                  "Contents/Info.plist"
+                ],
+                "executable_files": ["Contents/MacOS/Memoria"],
+                "env": {
+                  "SteamAppId": "243200",
+                  "SteamGameId": "243200"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patches": [],
+      "cover_url": "https://assets.kitor.click/covers/memoria/en/3288cdabee65.webp",
+      "translation_beta": true
     }
   ],
   "metadata": {

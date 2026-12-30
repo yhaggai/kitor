@@ -1154,6 +1154,46 @@
         "title": "פַיְירְווֹטְשׁ",
         "review": "Hebrew lettering inspected at full resolution. Background and logos remain separate."
       }
+    },
+    {
+      "game_id": "memoria",
+      "title": "The Dark Eye: Memoria",
+      "canonical_artwork_id": "memoria",
+      "hebrew_title": "ממוריה",
+      "english": {
+        "width": 1920,
+        "height": 620,
+        "sha256": "4ab19395804199ff4c0c827a19c7fbdf379c3ab71eb1a1b6595466a03769e738",
+        "bytes": 101648,
+        "object_key": "banners/memoria/en/4ab193958041.webp",
+        "url": "https://assets.kitor.click/banners/memoria/en/4ab193958041.webp"
+      },
+      "width": 1920,
+      "height": 620,
+      "sha256": "1347517e9fd37b38bf5a0a7bc832826493b3c69bc94e4aef12e60b6c2f8cf978",
+      "bytes": 111070,
+      "object_key": "banners/memoria/he/1347517e9fd3.webp",
+      "url": "https://assets.kitor.click/banners/memoria/he/1347517e9fd3.webp",
+      "logo": {
+        "width": 640,
+        "height": 360,
+        "sha256": "17fe3182509797b6012cd6ce94471c069fb93ee1156e0787db189fbc530efee0",
+        "bytes": 182244,
+        "object_key": "banners/memoria/en/17fe31825097.png",
+        "url": "https://assets.kitor.click/banners/memoria/en/17fe31825097.png"
+      },
+      "logoHe": {
+        "width": 1672,
+        "height": 941,
+        "sha256": "863bde963bb8f1f7fc694257297c01b56421574d7db25889aa64a8fcbdb6a253",
+        "bytes": 2055399,
+        "object_key": "banners/memoria/he/863bde963bb8.png",
+        "url": "https://assets.kitor.click/banners/memoria/he/863bde963bb8.png"
+      },
+      "source": {
+        "store": "https://store.steampowered.com/app/243200/",
+        "method": "Steam hero and Hebrew title adaptation using ImageGen"
+      }
     }
   ],
   "updated_on": "2026-12-27"
