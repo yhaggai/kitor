@@ -383,6 +383,34 @@
         "480": [480, 720],
         "960": [960, 1440]
       }
+    },
+    {
+      "game_id": "deponia",
+      "language": "en",
+      "verified_on": "2026-12-30",
+      "object_key": "covers/deponia/en/7fd233e557e3.webp",
+      "original_sha256_verified": true,
+      "variant_480_verified": true,
+      "variant_dimensions": [300, 450],
+      "verified_variants": {
+        "240": [240, 360],
+        "480": [300, 450],
+        "960": [300, 450]
+      }
+    },
+    {
+      "game_id": "deponia",
+      "language": "he",
+      "verified_on": "2026-12-30",
+      "object_key": "covers/deponia/he/bb3c43afec28.webp",
+      "original_sha256_verified": true,
+      "variant_480_verified": true,
+      "variant_dimensions": [300, 450],
+      "verified_variants": {
+        "240": [240, 360],
+        "480": [300, 450],
+        "960": [300, 450]
+      }
     }
   ]
 }

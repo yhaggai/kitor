@@ -4,6 +4,7 @@ export const GameId = {
   AShortHike: "a-short-hike",
   BrokenSwordReforged: "broken-sword-reforged",
   DayOfTheTentacleRemastered: "day-of-the-tentacle-remastered",
+  Deponia: "deponia",
   DiscoElysium: "disco-elysium",
   Drifter: "drifter",
   EthanCarter: "ethan-carter",

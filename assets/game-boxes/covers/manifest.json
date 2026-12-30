@@ -10516,6 +10516,44 @@
           }
         }
       }
+    },
+    {
+      "game_id": "deponia",
+      "title": "Deponia",
+      "covers": {
+        "en": {
+          "file": "covers/deponia/en/7fd233e557e3.webp",
+          "sha256": "7fd233e557e3c4cdd58947ba8cfa3f24fc92c5e1034c26e997299680110ece98",
+          "bytes": 220498,
+          "width": 300,
+          "height": 450,
+          "object_key": "covers/deponia/en/7fd233e557e3.webp",
+          "original_url": "https://assets.kitor.click/covers/deponia/en/7fd233e557e3.webp",
+          "source": "Steam library cover",
+          "source_page": "https://store.steampowered.com/app/214340/",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/deponia/en/7fd233e557e3.webp",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/deponia/en/7fd233e557e3.webp",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/deponia/en/7fd233e557e3.webp"
+          }
+        },
+        "he": {
+          "file": "covers/deponia/he/bb3c43afec28.webp",
+          "sha256": "bb3c43afec28819900f33d3987918dbbc0baaf0449b4746f8f9859f0f3e9d751",
+          "bytes": 219170,
+          "width": 300,
+          "height": 450,
+          "object_key": "covers/deponia/he/bb3c43afec28.webp",
+          "original_url": "https://assets.kitor.click/covers/deponia/he/bb3c43afec28.webp",
+          "source": "Steam library cover with AI-localized title area only",
+          "source_page": "https://store.steampowered.com/app/214340/",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/deponia/he/bb3c43afec28.webp",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/deponia/he/bb3c43afec28.webp",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/deponia/he/bb3c43afec28.webp"
+          }
+        }
+      }
     }
   ],
   "updated_on": "2026-12-27"

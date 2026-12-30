@@ -164,7 +164,7 @@ async fn frog_managed_download() {
         db: crate::db::init_db(&data).await.unwrap(),
         app_data_dir: data.clone(),
     };
-    let game = download_layout(&product(), &state, &data.join("games"), None)
+    let game = download_layout(false, &product(), &state, &data.join("games"), None)
         .await
         .unwrap();
     let root = Path::new(&game.install_path);
