@@ -1,5 +1,6 @@
 import { useTranslation } from "../i18n";
 import type { GameStatus } from "../types";
+import styles from "./StatusBadge.module.css";
 
 export const statusLabels: Record<GameStatus, string> = {
   ready: "Translation installed",
@@ -11,7 +12,7 @@ export const statusLabels: Record<GameStatus, string> = {
 export function StatusBadge({ status }: { status: GameStatus }) {
   const { t } = useTranslation();
   return (
-    <span className={`kt-status kt-status--${status}`}>
+    <span data-status className={`${styles.status} ${styles[status] ?? ""}`}>
       <span aria-hidden="true" />
       {t(statusLabels[status])}
     </span>

@@ -1,5 +1,6 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import logo from "../assets/kitor-logo.svg?raw";
+import styles from "./BrandLogo.module.css";
 import { BrandSteam } from "./BrandSteam";
 
 /** Preserve the original logo at rest; emit illustrated steam on pointer hover. */
@@ -42,7 +43,7 @@ export function BrandLogo({ className = "" }: { className?: string }) {
 
   return (
     <div
-      className={`kt-brand-logo ${className}`}
+      className={`${styles.brandLogo} ${className}`}
       data-steaming={active || undefined}
       onPointerEnter={(event) => {
         if (event.pointerType !== "touch") startSteam();
@@ -51,7 +52,7 @@ export function BrandLogo({ className = "" }: { className?: string }) {
       onPointerCancel={stopSteam}
     >
       <div
-        className="kt-brand-artwork"
+        className={styles.brandArtwork}
         // biome-ignore lint/security/noDangerouslySetInnerHtml: Trusted, bundled SVG artwork; never user-supplied markup.
         dangerouslySetInnerHTML={{ __html: artwork }}
       />

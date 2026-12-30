@@ -2,6 +2,7 @@ import { type ComponentType, type ReactNode, type Ref, useLayoutEffect, useRef }
 import { useTranslation } from "../i18n";
 import { type AnimatedIconHandle, HomeIcon, LibraryIcon, SettingsIcon } from "../icons";
 import type { Collection } from "../types";
+import styles from "./AppShell.module.css";
 import { BrandLogo } from "./BrandLogo";
 
 type NavIcon = ComponentType<{
@@ -80,12 +81,12 @@ export function AppShell({
   }, [hasAccount]);
 
   return (
-    <div className="kitor-theme kt-shell">
-      <a className="kt-skip-link" href="#kitor-main">
+    <div className={`kitor-theme ${styles.shell}`}>
+      <a className={styles.skipLink} href="#kitor-main">
         {t("Skip to content")}{" "}
       </a>
-      <aside ref={sidebarRef} className="kt-sidebar">
-        <div className="kt-brand">
+      <aside ref={sidebarRef} className={styles.sidebar}>
+        <div className={styles.brand}>
           <BrandLogo />
         </div>
         <nav aria-label={t("Main navigation")} data-active={active}>
@@ -102,7 +103,7 @@ export function AppShell({
             onClick={() => onNavigate("library")}
           />
         </nav>
-        <div className="kt-sidebar-bottom">
+        <div className={styles.sidebarBottom}>
           <NavButton
             label={t("Settings")}
             icon={SettingsIcon}
@@ -112,9 +113,9 @@ export function AppShell({
           {footer}
         </div>
       </aside>
-      <main ref={mainRef} id="kitor-main" className="kt-main" tabIndex={-1}>
+      <main ref={mainRef} id="kitor-main" className={styles.main} tabIndex={-1}>
         {hasAccount && (
-          <div ref={accountRef} className="kt-account-bar">
+          <div ref={accountRef} className={styles.accountBar}>
             {account}
           </div>
         )}

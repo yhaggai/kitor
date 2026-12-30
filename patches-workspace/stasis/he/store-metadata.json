@@ -1,0 +1,33 @@
+{
+  "steam_tags": [
+    "Point & Click",
+    "Isometric",
+    "Sci-fi",
+    "Horror",
+    "Adventure",
+    "Atmospheric",
+    "Story Rich",
+    "Old School",
+    "Singleplayer",
+    "Psychological Horror",
+    "2D",
+    "1980s",
+    "Space",
+    "Indie",
+    "Puzzle",
+    "Retro",
+    "Cinematic",
+    "FMV",
+    "Dark",
+    "2.5D"
+  ],
+  "age_rating": {
+    "age": "18+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/380150/STASIS/",
+    "content": {
+      "en": "Bad language, violence",
+      "he": "שָׂפָה בּוֹטָה, אֲלִימוּת"
+    }
+  }
+}

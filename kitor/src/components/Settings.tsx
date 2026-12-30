@@ -1,5 +1,5 @@
 import { ManageMenu, scummvmIcon, useTranslation } from "@kitor/ui";
-
+import typographyStyles from "@kitor/ui/components/Typography.module.css";
 import { invoke } from "@tauri-apps/api/core";
 import {
   AlertCircle,
@@ -24,6 +24,7 @@ import { Progress } from "@/components/ui/progress";
 import { useDialog } from "@/hooks/useDialog";
 import { useSettingsState } from "@/hooks/useSettingsState";
 import { useAppStore } from "@/store/store";
+import styles from "./Settings.module.css";
 
 type ScummVMStatus = {
   downloaded: boolean;
@@ -175,9 +176,11 @@ export default function Settings() {
   };
 
   return (
-    <div className="kt-native-settings space-y-6">
+    <div className={`${styles.nativeSettings} space-y-6`}>
       <div>
-        <p className="kt-eyebrow">{t("MAKE YOURSELF AT HOME")}</p>
+        <p data-eyebrow className={typographyStyles.eyebrow}>
+          {t("MAKE YOURSELF AT HOME")}
+        </p>
         <h1 className="text-4xl font-bold mb-2">{t("Settings")}</h1>
         <p className="text-muted-foreground">
           {t("Configure Kitor and check system requirements")}

@@ -237,3 +237,40 @@ fn moomin_mac_install_and_restore() {
     assert_eq!(fs::read(target.join("save.dat")).unwrap(), b"original");
     assert_eq!(fs::read(target.join("later.dat")).unwrap(), b"later");
 }
+
+#[cfg(debug_assertions)]
+#[test]
+fn stasis_preview_requires_the_pinned_unpublished_archive() {
+    let registry: crate::services::registry_service::Registry =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry.games.iter().find(|g| g.scummvm_id == "stasis").unwrap();
+    let patch = &game.patches[0];
+    let tmp = tempfile::tempdir().unwrap();
+    let resolve = |p: &PatchDefinition| PackageSource::resolve_for_target(p, &game.behavior, "stasis", tmp.path());
+    let mut altered = patch.clone();
+    altered.publish = Some(true);
+    assert!(resolve(&altered).is_err());
+    altered = patch.clone();
+    altered.checksum = Some("0".repeat(64));
+    assert!(resolve(&altered).is_err());
+
+    // CI runs library tests before building packages. A missing ZIP must fail closed.
+    let archive = Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("../../patches-workspace/stasis/he/dist/stasis-he-0.1.21.zip");
+    if !archive.exists() {
+        assert!(resolve(patch).is_err());
+        return;
+    }
+    let source = resolve(patch).unwrap();
+    assert!(matches!(&source, PackageSource::LocalPreview(path) if path == &archive));
+    let staging = tmp.path().join("stage");
+    fs::create_dir(&staging).unwrap();
+    source.stage(&staging, &archive, "stasis", "he", &patch.version, tmp.path()).unwrap();
+    let manifest: serde_json::Value =
+        serde_json::from_slice(&fs::read(staging.join("patch.json")).unwrap()).unwrap();
+    assert_eq!(manifest["scummvm_id"], "stasis");
+    assert_eq!(manifest["version"], patch.version);
+    for platform in ["osx", "windows"] {
+        assert!(!manifest["platforms"][platform]["files"].as_array().unwrap().is_empty());
+    }
+}
