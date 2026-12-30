@@ -1,0 +1,23 @@
+.installSplit {
+  display: flex;
+  direction: ltr;
+  width: 100%;
+}
+.installSplit > button:first-child {
+  flex: 1;
+  min-width: 0;
+  border-radius: var(--kt-radius) 0 0 var(--kt-radius);
+}
+.installArrow {
+  display: grid;
+  flex: 0 0 44px;
+  place-items: center;
+  border-left: 1px solid #d6d6d6;
+  border-radius: 0 var(--kt-radius) var(--kt-radius) 0;
+  background: #fff;
+  color: #1a1a1a;
+}
+.installArrow:hover:not(:disabled),
+.installArrow[data-state="open"] {
+  background: #f4f4f4;
+}

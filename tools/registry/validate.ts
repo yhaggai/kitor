@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { registryJsonSchema } from "@kitor/registry/schema";
-import { isDescriptionText } from "../../kitor/src/lib/descriptionFeedSchema";
+import { validateDescriptions } from "./descriptions";
 import { rustVocabulary } from "./rust";
 import { validateRegistry } from "./schema";
 
@@ -17,16 +17,7 @@ try {
   const descriptions = JSON.parse(
     readFileSync(new URL("../../kitor/src/data/game-descriptions.he.json", import.meta.url), "utf8")
   );
-  const missing = registry.games
-    .map((game) => game.scummvm_id)
-    .filter(
-      (id) =>
-        !isDescriptionText(descriptions[id]?.description) ||
-        !isDescriptionText(descriptions[id]?.descriptionEn)
-    );
-  if (missing.length) {
-    throw new Error("Missing or invalid Hebrew or English game descriptions: " + missing.join(", "));
-  }
+  validateDescriptions(registry.games, descriptions);
   if (process.argv.includes("--write-schema")) {
     writeFileSync(schemaPath, generated);
     writeFileSync(rustPath, generatedRust);

@@ -330,9 +330,21 @@
       "sourceUrl": "https://github.com/yhaggai/kitor/blob/bece395bb7a1326b9c48132b086b87fd858252ea/patches-workspace/fran-bow/he/README.md"
     },
     {
-      "src": "https://assets.kitor.click/screenshots/fran-bow/60688d92081a370c.jpg",
-      "alt": "Hebrew content warning beside the family photograph",
-      "altHe": "אזהרת תוכן בעברית לצד התצלום המשפחתי של פראן",
+      "src": "https://assets.kitor.click/screenshots/fran-bow/1db7e1488a659ef9.jpg",
+      "alt": "Fran reads her Hebrew patient file in the hospital room",
+      "altHe": "פראן קוראת את התיק הרפואי שלה בעברית בחדר האשפוז",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/bece395bb7a1326b9c48132b086b87fd858252ea/patches-workspace/fran-bow/he/README.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/fran-bow/f3e84b839038463f.jpg",
+      "alt": "The medical book with a brain diagram labeled in Hebrew",
+      "altHe": "ספר הרפואה של האחות ובו תרשים המוח עם כיתובים בעברית",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/bece395bb7a1326b9c48132b086b87fd858252ea/patches-workspace/fran-bow/he/README.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/fran-bow/04e712fc7f608c99.jpg",
+      "alt": "The nurse reports on Fran in Hebrew",
+      "altHe": "דוח האחות בעברית על מצבה של פראן",
       "sourceUrl": "https://github.com/yhaggai/kitor/blob/bece395bb7a1326b9c48132b086b87fd858252ea/patches-workspace/fran-bow/he/README.md"
     }
   ],

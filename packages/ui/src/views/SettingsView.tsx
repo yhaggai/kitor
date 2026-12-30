@@ -17,8 +17,11 @@ import gogIcon from "../assets/providers/gog.png";
 import scummvmIcon from "../assets/providers/scummvm.svg";
 import steamIcon from "../assets/providers/steam.png";
 import { Button } from "../components/Button";
+import flowDialogStyles from "../components/FlowDialog.module.css";
 import { ManageMenu } from "../components/ManageMenu";
+import typographyStyles from "../components/Typography.module.css";
 import { useTranslation } from "../i18n";
+import styles from "./SettingsView.module.css";
 
 const actionIcons: Record<string, LucideIcon> = {
   "check-app": RefreshCw,
@@ -56,17 +59,17 @@ function SettingsCard({
 }) {
   const { t } = useTranslation();
   return (
-    <section className="kt-action-card kt-settings-card">
-      <div className="kt-settings-card-header">
-        <div className="kt-provider-icon" aria-hidden="true">
+    <section className={`${flowDialogStyles.actionCard} ${styles.settingsCard}`}>
+      <div className={styles.settingsCardHeader}>
+        <div className={styles.providerIcon} aria-hidden="true">
           {icon}
         </div>
-        <div className="kt-settings-card-copy">
-          <h2 className="kt-settings-card-title">
+        <div className={styles.settingsCardCopy}>
+          <h2 className={styles.settingsCardTitle}>
             {title}
             {status && (
               <span
-                className={`kt-integration-dot kt-integration-dot--${status}`}
+                className={`${styles.integrationDot} ${styles[status] ?? ""}`}
                 aria-hidden="true"
               />
             )}
@@ -75,7 +78,7 @@ function SettingsCard({
         </div>
         <ManageMenu label={t("Manage {0}", [title])}>{children}</ManageMenu>
       </div>
-      {detail && <p className="kt-settings-card-detail">{detail}</p>}
+      {detail && <p className={styles.settingsCardDetail}>{detail}</p>}
     </section>
   );
 }
@@ -97,12 +100,12 @@ export function SettingsView({
 }) {
   const { t } = useTranslation();
   const buttons = (items: [string, string][]) => (
-    <div className="kt-flow-actions">
+    <div data-flow-actions className={flowDialogStyles.flowActions}>
       {items.map(([id, label]) => {
         const Icon = actionIcons[id];
         return (
           <Button key={id} variant="secondary" onClick={() => onAction(id)}>
-            {Icon && <Icon size={18} aria-hidden="true" className="kt-action-icon" />}
+            {Icon && <Icon size={18} aria-hidden="true" className={styles.actionIcon} />}
             {label}
           </Button>
         );
@@ -111,10 +114,12 @@ export function SettingsView({
   );
   return (
     <section>
-      <p className="kt-eyebrow">{t("MAKE YOURSELF AT HOME")}</p>
+      <p data-eyebrow className={typographyStyles.eyebrow}>
+        {t("MAKE YOURSELF AT HOME")}
+      </p>
       <h1>{t("Settings")}</h1>
       <p>{t("Accounts, game runtimes and Kitor updates.")}</p>
-      <div className="kt-settings-grid">
+      <div className={styles.settingsGrid}>
         <SettingsCard
           title={t("Kitor updates")}
           icon={<img src={kitorIcon} alt="" />}

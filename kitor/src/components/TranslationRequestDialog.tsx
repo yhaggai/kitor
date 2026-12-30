@@ -14,6 +14,7 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { BUG_REPORT_EMAIL } from "@/lib/bugReport";
+import requestFieldStyles from "./RequestField.module.css";
 
 export default function TranslationRequestDialog() {
   const { t } = useTranslation();
@@ -55,8 +56,7 @@ export default function TranslationRequestDialog() {
     }
   }
 
-  const fieldClass =
-    "kt-request-field w-full rounded-md border border-input bg-background px-3 py-2 text-sm";
+  const fieldClass = `${requestFieldStyles.requestField} w-full rounded-md border border-input bg-background px-3 py-2 text-sm`;
 
   return (
     <Dialog>

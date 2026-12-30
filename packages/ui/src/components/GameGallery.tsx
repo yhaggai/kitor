@@ -3,7 +3,9 @@ import { type KeyboardEvent, useState } from "react";
 import { useTranslation } from "../i18n";
 import type { GameSummary } from "../types";
 import { Button } from "./Button";
+import expandStyles from "./ExpandIcon.module.css";
 import { FlowDialog } from "./FlowDialog";
+import styles from "./GameGallery.module.css";
 
 export function GameGallery({
   title,
@@ -33,13 +35,13 @@ export function GameGallery({
         image.alt ||
         t("{0} — screenshot {1}", [title, index + 1])
       }
-      className={expanded ? "kt-gallery-expanded" : "kt-gallery-image"}
+      className={expanded ? styles.galleryExpanded : styles.galleryImage}
       loading={expanded ? "eager" : "lazy"}
       onError={() => setFailed((previous) => [...previous, image.src])}
     />
   );
   const controls = (
-    <div className="kt-gallery-controls" dir="ltr">
+    <div className={styles.galleryControls} dir="ltr">
       <Button
         variant="secondary"
         aria-label={t("Previous screenshot")}
@@ -63,29 +65,30 @@ export function GameGallery({
   );
   return (
     <section
-      className="kt-gallery"
+      data-gallery
+      className={styles.gallery}
       aria-label={t("{0} screenshots", [title])}
       aria-roledescription="carousel"
       onKeyDown={keyboard}
     >
-      <div className="kt-gallery-heading">
+      <div className={styles.galleryHeading}>
         <h2>{t("Gallery")}</h2>
         {controls}
       </div>
       <button
         type="button"
-        className="kt-gallery-preview"
+        className={styles.galleryPreview}
         aria-label={t("Enlarge screenshot {0}", [index + 1])}
         aria-haspopup="dialog"
         onClick={() => setOpen(true)}
       >
         {picture()}
-        <span className="kt-box-expand">
+        <span className={expandStyles.boxExpand}>
           <Expand size={18} />
         </span>
       </button>
       {images.length > 1 && (
-        <fieldset className="kt-gallery-thumbnails" aria-label={t("Choose screenshot")}>
+        <fieldset className={styles.galleryThumbnails} aria-label={t("Choose screenshot")}>
           {images.map((item, position) => (
             <button
               type="button"
@@ -103,7 +106,7 @@ export function GameGallery({
         <FlowDialog
           title={t("{0} · Gallery", [title])}
           onClose={() => setOpen(false)}
-          className="kt-gallery-dialog"
+          className={styles.galleryDialog}
         >
           {picture(true)}
           {controls}

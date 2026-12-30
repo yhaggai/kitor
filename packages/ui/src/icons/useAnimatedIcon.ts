@@ -1,5 +1,6 @@
 import { useAnimation } from "motion/react";
 import { type HTMLAttributes, type Ref, useImperativeHandle } from "react";
+import animatedSvgIconStyles from "./AnimatedSvgIcon.module.css";
 
 export type AnimatedIconHandle = {
   startAnimation: () => void;
@@ -30,5 +31,5 @@ export function useAnimatedIcon(ref: Ref<AnimatedIconHandle> | undefined) {
 }
 
 export function iconClassName(className?: string) {
-  return ["kt-animated-icon", className].filter(Boolean).join(" ");
+  return [animatedSvgIconStyles.animatedIcon, className].filter(Boolean).join(" ");
 }

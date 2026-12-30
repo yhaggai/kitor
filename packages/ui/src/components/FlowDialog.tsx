@@ -1,6 +1,8 @@
 import { type ReactNode, useEffect, useId, useRef } from "react";
 import { useTranslation } from "../i18n";
 import { Button } from "./Button";
+import styles from "./FlowDialog.module.css";
+import typographyStyles from "./Typography.module.css";
 
 /** Native modal gives every flow focus containment, Escape and focus restoration. */
 export function FlowDialog({
@@ -34,7 +36,7 @@ export function FlowDialog({
   return (
     <dialog
       ref={ref}
-      className={`kitor-theme kt-dialog ${className}`}
+      className={`kitor-theme ${styles.dialog} ${className}`}
       aria-labelledby={id}
       aria-describedby={description ? `${id}-description` : undefined}
       onCancel={(event) => {
@@ -43,12 +45,14 @@ export function FlowDialog({
       }}
     >
       <header>
-        <p className="kt-eyebrow">KITOR</p>
+        <p data-eyebrow className={typographyStyles.eyebrow}>
+          KITOR
+        </p>
         <h2 id={id}>{title}</h2>
         {description && <p id={`${id}-description`}>{description}</p>}
       </header>
-      <div className="kt-flow-body">{children}</div>
-      <footer className="kt-flow-actions">
+      <div className={styles.flowBody}>{children}</div>
+      <footer data-flow-actions className={styles.flowActions}>
         {dismissible && (
           <Button variant="secondary" onClick={onClose}>
             {t("Close")}{" "}
@@ -62,7 +66,7 @@ export function FlowDialog({
 
 export function OperationProgress({ value, step }: { value: number; step: string }) {
   return (
-    <div className="kt-progress">
+    <div className={styles.progress}>
       <label>
         {step}
         <progress aria-label={step} value={value} max={100} />
@@ -84,10 +88,10 @@ export function ActionCard({
   children: ReactNode;
 }) {
   return (
-    <section className="kt-action-card">
+    <section className={styles.actionCard}>
       <h2>{title}</h2>
       {description && <p>{description}</p>}
-      <div className="kt-flow-body">{children}</div>
+      <div className={styles.flowBody}>{children}</div>
     </section>
   );
 }
