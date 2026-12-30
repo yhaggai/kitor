@@ -536,36 +536,40 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
                       {t(patchOptionLabel(selectedPatch?.language ?? "", patchLanguages))}
                       <ChevronDown size={16} aria-hidden="true" />
                     </DropdownMenu.Trigger>
-                    <DropdownMenu.Content
-                      className="kt-collection-menu z-50"
-                      style={{ width: "var(--radix-dropdown-menu-trigger-width)" }}
-                      align="start"
-                      sideOffset={6}
-                      collisionPadding={8}
-                    >
-                      <DropdownMenu.RadioGroup
-                        aria-labelledby={`translation-label-${game.id}`}
-                        value={selectedPatch?.language ?? ""}
-                        onValueChange={(value) => {
-                          const choice = patchLanguages?.find((option) => option === value);
-                          if (choice) setTranslationChoice(choice);
-                        }}
+                    <DropdownMenu.Portal>
+                      <DropdownMenu.Content
+                        className="z-50 max-h-[var(--radix-dropdown-menu-content-available-height)] overflow-y-auto rounded-md border bg-popover p-1 text-popover-foreground shadow-lg"
+                        style={{ width: "var(--radix-dropdown-menu-trigger-width)" }}
+                        align="start"
+                        sideOffset={6}
+                        collisionPadding={8}
                       >
-                        {patchLanguages?.map((option) => (
-                          <DropdownMenu.RadioItem
-                            key={option}
-                            value={option}
-                            disabled={busy}
-                            className="kt-collection-option"
-                          >
-                            <DropdownMenu.ItemIndicator>
-                              <Check size={15} aria-hidden="true" />
-                            </DropdownMenu.ItemIndicator>
-                            <span>{t(patchOptionLabel(option, patchLanguages))}</span>
-                          </DropdownMenu.RadioItem>
-                        ))}
-                      </DropdownMenu.RadioGroup>
-                    </DropdownMenu.Content>
+                        <DropdownMenu.RadioGroup
+                          aria-labelledby={`translation-label-${game.id}`}
+                          value={selectedPatch?.language ?? ""}
+                          onValueChange={(value) => {
+                            const choice = patchLanguages?.find((option) => option === value);
+                            if (choice) setTranslationChoice(choice);
+                          }}
+                        >
+                          {patchLanguages?.map((option) => (
+                            <DropdownMenu.RadioItem
+                              key={option}
+                              value={option}
+                              disabled={busy}
+                              className="flex cursor-pointer items-center gap-2 rounded-sm px-2 py-2 text-sm outline-none data-[highlighted]:bg-accent data-[disabled]:opacity-50"
+                            >
+                              <span className="flex size-4 shrink-0 items-center justify-center">
+                                <DropdownMenu.ItemIndicator>
+                                  <Check size={15} aria-hidden="true" />
+                                </DropdownMenu.ItemIndicator>
+                              </span>
+                              <span>{t(patchOptionLabel(option, patchLanguages))}</span>
+                            </DropdownMenu.RadioItem>
+                          ))}
+                        </DropdownMenu.RadioGroup>
+                      </DropdownMenu.Content>
+                    </DropdownMenu.Portal>
                   </DropdownMenu.Root>
                   {activePatch?.language && (
                     <p className="text-xs text-muted-foreground">
