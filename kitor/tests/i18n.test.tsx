@@ -86,9 +86,9 @@ test("the game description is shown once, above the gallery", () => {
   expect(html.match(/פסקה מלאה על המשחק\./g)).toHaveLength(1);
   expect(html).not.toContain("על המשחק<");
   expect(html).not.toContain("סקירה");
-  const art = html.slice(html.indexOf("kt-detail-art"), html.indexOf("kt-detail-copy"));
+  const art = html.slice(html.indexOf("data-detail-art"), html.indexOf("data-detail-copy"));
   expect(art).toContain("Play!");
-  expect(html.indexOf("פסקה מלאה על המשחק.")).toBeLessThan(html.indexOf("kt-gallery"));
+  expect(html.indexOf("פסקה מלאה על המשחק.")).toBeLessThan(html.indexOf("data-gallery"));
   expect(html).toContain("תרגום קהילתי");
   expect(html).toContain('-translation"');
   expect(html).not.toContain('-תרגום"');

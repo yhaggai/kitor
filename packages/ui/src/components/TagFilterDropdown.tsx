@@ -2,6 +2,7 @@ import * as Dropdown from "@radix-ui/react-dropdown-menu";
 import { Check, X } from "lucide-react";
 import { categoryEmoji, categoryLabel, type GameCategory } from "../categories";
 import { useTranslation } from "../i18n";
+import menuStyles from "./CollectionMenu.module.css";
 import styles from "./TagFilterDropdown.module.css";
 
 type TagFilterDropdownProps = {
@@ -43,11 +44,17 @@ export function TagFilterDropdown({
             </>
           )}
         </Dropdown.Trigger>
-        <Dropdown.Content className="kt-collection-menu" align="start" sideOffset={4}>
+        <Dropdown.Content
+          data-collection-menu
+          className={menuStyles.collectionMenu}
+          align="start"
+          sideOffset={4}
+        >
           {availableTags.map((tag) => (
             <Dropdown.CheckboxItem
               key={tag}
-              className="kt-collection-option"
+              data-collection-option
+              className={menuStyles.collectionOption}
               checked={tags.includes(tag)}
               onSelect={(event) => event.preventDefault()}
               onCheckedChange={() => onToggle(tag)}

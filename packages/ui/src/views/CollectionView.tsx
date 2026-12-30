@@ -3,14 +3,17 @@ import { Check, ListFilter, Search, SlidersHorizontal, X } from "lucide-react";
 import { type ReactNode, useState } from "react";
 import { categoryLabel, orderedCategories } from "../categories";
 import { Button } from "../components/Button";
+import menuStyles from "../components/CollectionMenu.module.css";
 import { type GameSortOrder, sortGamesByRelease } from "../components/GameSort";
 import { GameTile } from "../components/GameTile";
 import { TagFilterDropdown } from "../components/TagFilterDropdown";
 import filterStyles from "../components/TagFilterDropdown.module.css";
+import typographyStyles from "../components/Typography.module.css";
 import { useTranslation } from "../i18n";
 import type { Collection, GameSummary, Studio } from "../types";
 import { useCollectionFilters } from "../useCollectionFilters";
 import { CategoryRow } from "./CategoryRow";
+import styles from "./CollectionView.module.css";
 
 const HOME_VIEW_STORAGE_KEY = "kitor-home-view";
 
@@ -26,7 +29,12 @@ function MenuOption({
   children: ReactNode;
 }) {
   return (
-    <Dropdown.RadioItem className="kt-collection-option" value={value} disabled={disabled}>
+    <Dropdown.RadioItem
+      data-collection-option
+      className={menuStyles.collectionOption}
+      value={value}
+      disabled={disabled}
+    >
       <Dropdown.ItemIndicator>
         <Check size={15} aria-hidden="true" />
       </Dropdown.ItemIndicator>
@@ -148,13 +156,12 @@ export function CollectionView({
   );
 
   return (
-    <section
-      className="kt-collection"
-      aria-label={collection === "library" ? t("My Games") : t("Home")}
-    >
-      <header className="kt-page-header">
+    <section data-collection aria-label={collection === "library" ? t("My Games") : t("Home")}>
+      <header className={styles.pageHeader}>
         <div>
-          <p className="kt-eyebrow">{t("YOUR NEXT ADVENTURE")}</p>
+          <p data-eyebrow className={typographyStyles.eyebrow}>
+            {t("YOUR NEXT ADVENTURE")}
+          </p>
           <h1>{collection === "library" ? t("My Games") : t("Home")}</h1>
           <p>
             {collection === "library"
@@ -164,11 +171,11 @@ export function CollectionView({
         </div>
         {toolbar}
       </header>
-      <div className="kt-collection-controls">
-        <div className="kt-toolbar">
-          <label className="kt-search">
+      <div className={styles.collectionControls}>
+        <div className={styles.toolbar}>
+          <label className={styles.searchField}>
             <Search size={19} />
-            <span className="kt-sr-only">{t("Search games")}</span>
+            <span className={typographyStyles.srOnly}>{t("Search games")}</span>
             <input
               type="search"
               placeholder={t("Search your next adventure…")}
@@ -180,23 +187,28 @@ export function CollectionView({
             />
           </label>
           {isHome ? (
-            <div className="kt-collection-menu-actions">
+            <div className={styles.collectionMenuActions}>
               <Dropdown.Root dir={direction} modal={false}>
                 <Dropdown.Trigger
-                  className="kt-collection-menu-trigger"
+                  className={styles.collectionMenuTrigger}
                   aria-label={t("Filter games")}
                   title={t("Filter games")}
                   data-filtered={filter !== "all" || undefined}
                 >
                   <ListFilter size={17} aria-hidden="true" />
                 </Dropdown.Trigger>
-                <Dropdown.Content className="kt-collection-menu" align="end" sideOffset={6}>
+                <Dropdown.Content
+                  data-collection-menu
+                  className={menuStyles.collectionMenu}
+                  align="end"
+                  sideOffset={6}
+                >
                   <Dropdown.RadioGroup
                     aria-label={t("Translation status")}
                     value={filter}
                     onValueChange={setFilter}
                   >
-                    <Dropdown.Label className="kt-collection-menu-label">
+                    <Dropdown.Label className={menuStyles.collectionMenuLabel}>
                       {t("Translation status")}
                     </Dropdown.Label>
                     {filters.map(({ id, label, count }) => (
@@ -209,19 +221,24 @@ export function CollectionView({
               </Dropdown.Root>
               <Dropdown.Root dir={direction} modal={false}>
                 <Dropdown.Trigger
-                  className="kt-collection-menu-trigger"
+                  className={styles.collectionMenuTrigger}
                   aria-label={t("Display options")}
                   title={t("Display options")}
                 >
                   <SlidersHorizontal size={17} aria-hidden="true" />
                 </Dropdown.Trigger>
-                <Dropdown.Content className="kt-collection-menu" align="end" sideOffset={6}>
+                <Dropdown.Content
+                  data-collection-menu
+                  className={menuStyles.collectionMenu}
+                  align="end"
+                  sideOffset={6}
+                >
                   <Dropdown.RadioGroup
                     aria-label={t("Grouping")}
                     value={isBrowsingHome ? homeView : "grid"}
                     onValueChange={(value) => changeHomeView(value as HomeView)}
                   >
-                    <Dropdown.Label className="kt-collection-menu-label">
+                    <Dropdown.Label className={menuStyles.collectionMenuLabel}>
                       {t("Grouping")}
                     </Dropdown.Label>
                     <MenuOption value="categories" disabled={!isBrowsingHome}>
@@ -240,7 +257,7 @@ export function CollectionView({
                       {t("No grouping")}
                     </MenuOption>
                   </Dropdown.RadioGroup>
-                  <Dropdown.Separator className="kt-collection-menu-separator" />
+                  <Dropdown.Separator className={menuStyles.collectionMenuSeparator} />
                   <Dropdown.RadioGroup
                     aria-label={t("Ordering")}
                     value={homeSort}
@@ -248,7 +265,7 @@ export function CollectionView({
                       setHomeSort(value as GameSortOrder);
                     }}
                   >
-                    <Dropdown.Label className="kt-collection-menu-label">
+                    <Dropdown.Label className={menuStyles.collectionMenuLabel}>
                       {t("Ordering")}
                     </Dropdown.Label>
                     <MenuOption value="default">{t("Default order")}</MenuOption>
@@ -264,7 +281,7 @@ export function CollectionView({
             </div>
           ) : (
             <select
-              className="kt-game-filter"
+              className={styles.gameFilter}
               aria-label={t("Filter games")}
               value={filter}
               onChange={(event) => setFilter(event.target.value)}
@@ -292,7 +309,7 @@ export function CollectionView({
         </div>
         {isHome && activeFilter && (
           <button
-            className="kt-collection-filter-chip"
+            className={styles.collectionFilterChip}
             type="button"
             aria-label={t("Remove filter: {0}", [activeFilter.label])}
             onClick={() => setFilter("all")}
@@ -304,22 +321,22 @@ export function CollectionView({
       </div>
       {feedback}
       {loading ? (
-        <output className="kt-empty" style={{ display: "block" }}>
+        <output className={styles.empty} style={{ display: "block" }}>
           {t("Loading your adventures…")}{" "}
         </output>
       ) : error ? (
-        <div className="kt-empty" role="alert">
+        <div className={styles.empty} role="alert">
           <h2>{t("Couldn’t load games")}</h2>
           <p>{error}</p>
           {onRetry && <Button onClick={onRetry}>{t("Try again")}</Button>}
         </div>
       ) : matches.length ? (
         <>
-          <output className="kt-sr-only">
+          <output className={typographyStyles.srOnly}>
             {matches.length} {t("games")}
           </output>
           {showCategories || showStudios || showYears ? (
-            <div className="kt-category-rows" key={navigationResetKey}>
+            <div className={styles.categoryRows} key={navigationResetKey}>
               {visibleRecent.length > 0 && (
                 <CategoryRow
                   title={t("Recently Played")}
@@ -383,7 +400,7 @@ export function CollectionView({
               )}
             </div>
           ) : (
-            <div className="kt-game-grid">
+            <div data-game-grid className={styles.gameGrid}>
               {sortGamesByRelease(matches, isHome ? homeSort : "default").map((game) => (
                 <GameTile
                   key={game.id}
@@ -397,7 +414,7 @@ export function CollectionView({
           )}
         </>
       ) : (
-        <div className="kt-empty">
+        <div className={styles.empty}>
           <h2>{games.length ? t("No matching adventures") : t("Your collection starts here")}</h2>
           <p>
             {games.length

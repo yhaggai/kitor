@@ -1,7 +1,9 @@
 import { useTranslation } from "@kitor/ui";
+import flowDialogStyles from "@kitor/ui/components/FlowDialog.module.css";
 import { invoke } from "@tauri-apps/api/core";
 import { useCallback, useEffect, useState } from "react";
 import { type Game, useAppStore } from "@/store/store";
+import gameActionsStyles from "./GameActions.module.css";
 
 type Status = "patch" | "missing" | "waiting" | "ready" | "unsupported";
 
@@ -11,7 +13,7 @@ export function ComiRemaster({ gameId, children }: { gameId: string; children: R
   if (gameId !== "curse-of-monkey-island") return children;
   return (
     <>
-      <label className="kt-field w-full">
+      <label className={`${flowDialogStyles.field} w-full`}>
         {t("Game edition")}
         <select value={edition} onChange={(event) => setEdition(event.target.value)}>
           <option value="hd">{t("HD Remastered")}</option>
@@ -78,7 +80,7 @@ function RemasterActions() {
     <div className="space-y-2">
       <button
         type="button"
-        className="kt-game-action kt-game-action--play"
+        className={`${gameActionsStyles.gameAction} ${gameActionsStyles.gameActionPlay}`}
         disabled={busy || (!status && !error)}
         onClick={() => run(status === "ready" ? "play" : status === "patch" ? "apply" : "install")}
       >
@@ -104,7 +106,7 @@ function RemasterActions() {
       {status === "ready" && (
         <button
           type="button"
-          className="kt-game-action kt-game-action--link"
+          className={`${gameActionsStyles.gameAction} ${gameActionsStyles.gameActionLink}`}
           disabled={busy}
           onClick={() => run("remove")}
         >

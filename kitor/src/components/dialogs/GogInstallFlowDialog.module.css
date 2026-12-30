@@ -1,0 +1,115 @@
+@keyframes steam-download-progress {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(300%);
+  }
+}
+.steamDownloadIndicator {
+  animation: steam-download-progress 1.5s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .steamDownloadIndicator {
+    animation: none;
+    margin-inline: auto;
+  }
+}
+
+/* Fixed physical columns match the installer reference in both interface languages. */
+.gogInstaller {
+  display: flex;
+  flex-direction: row-reverse;
+  direction: ltr;
+  width: min(680px, calc(100vw - 32px));
+  max-width: 680px;
+  min-height: min(360px, calc(100dvh - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+  gap: 0;
+  overflow-y: auto;
+}
+.gogInstallerSteps {
+  flex: 0 0 220px;
+  margin: 0;
+  padding: 54px 22px 28px;
+  list-style: none;
+  background: var(--kt-surface);
+}
+.gogInstallerSteps li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: var(--kt-muted);
+}
+.gogInstallerSteps svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.gogInstallerSteps .isCurrent {
+  color: var(--kt-text);
+}
+.gogInstallerSteps .isComplete {
+  color: #22c55e;
+}
+.gogInstallerMain {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 54px 30px 28px;
+}
+.gogInstaller[dir="rtl"] .gogInstallerMain,
+.gogInstaller[dir="rtl"] .gogInstallerSteps {
+  direction: rtl;
+}
+.gogInstallerStatus,
+.gogInstallerHeading {
+  display: flex;
+  flex-direction: column;
+}
+.gogInstallerStatus {
+  gap: 14px;
+}
+.gogInstallerHeading {
+  gap: 8px;
+}
+.gogInstallerActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+.gogInstallerProgress {
+  height: 8px;
+  overflow: hidden;
+  background: var(--kt-surface);
+}
+.gogInstallerProgress > div {
+  height: 100%;
+  background: #00aeef;
+  transition: width 200ms;
+}
+@media (max-width: 540px) {
+  .gogInstaller {
+    flex-direction: column;
+    max-height: calc(100dvh - 32px);
+    overflow-y: auto;
+  }
+  .gogInstallerSteps {
+    flex-basis: auto;
+    padding: 42px 24px 12px;
+  }
+  .gogInstallerSteps li {
+    margin-bottom: 12px;
+  }
+  .gogInstallerMain {
+    min-height: 260px;
+    padding: 28px 24px;
+  }
+}

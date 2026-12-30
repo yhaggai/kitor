@@ -2,6 +2,7 @@ import { gameTitle } from "../hebrewTitle";
 import { useTranslation } from "../i18n";
 import type { GameSummary } from "../types";
 import { GameCover } from "./GameCover";
+import styles from "./GameTile.module.css";
 import { StatusBadge, statusLabels } from "./StatusBadge";
 
 export function GameTile({
@@ -23,18 +24,18 @@ export function GameTile({
   return (
     <button
       type="button"
-      className={`kt-game-tile ${highlighted ? "kt-game-tile--highlighted" : ""}`}
+      className={`${styles.gameTile} ${highlighted ? styles.gameTileHighlighted : ""}`}
       data-game-tile={game.id}
       aria-label={`${t("Explore game")} ${title}${showStatus ? ` ${t(statusLabels[game.status])}` : ""}${beta ? `, ${beta}` : ""}`}
       onClick={(event) => onOpen(game, event.currentTarget)}
     >
       <GameCover game={game} />
       {beta && (
-        <span className="kt-beta-corner" aria-hidden="true">
+        <span className={styles.betaCorner} aria-hidden="true">
           <span>{beta}</span>
         </span>
       )}
-      <span className="kt-game-title" dir="auto">
+      <span data-game-title className={styles.gameTitle} dir="auto">
         {title}
       </span>
       {showStatus && <StatusBadge status={game.status} />}

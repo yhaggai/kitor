@@ -1,0 +1,55 @@
+.gameTile {
+  container-type: inline-size;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  border: 0;
+  padding: 10px;
+  margin: -10px;
+  background: transparent;
+  color: var(--kt-text);
+  text-align: start;
+  border-radius: 12px;
+  min-width: 0;
+}
+.betaCorner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 70px;
+  height: 70px;
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none;
+}
+.betaCorner > span {
+  position: absolute;
+  top: 17px;
+  left: -25px;
+  width: 110px;
+  padding-block: 3px;
+  transform: rotate(-45deg);
+  background: #f8c65d;
+  color: #241706;
+  font-size: 12px;
+  font-weight: 750;
+  line-height: 1.25;
+  text-align: center;
+}
+.gameTileHighlighted {
+  outline: 2px solid var(--kt-accent);
+}
+.gameTitle {
+  margin-block: 18px 6px;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gameTile:hover [data-game-cover] {
+    translate: none;
+  }
+}
