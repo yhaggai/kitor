@@ -32,11 +32,6 @@ export function useCollectionFilters(
   }
 
   const searchTerm = query.trim().toLowerCase();
-  // Explicit searches can discover games for other platforms.
-  const browsingHome = collection === "discovery" && !searchTerm;
-  const visibleGames = browsingHome
-    ? games.filter((game) => game.supportsCurrentPlatform !== false)
-    : games;
   const inStatus = (game: GameSummary, status: string) =>
     status === "all" || game.status === status;
   const filters = [
@@ -45,11 +40,11 @@ export function useCollectionFilters(
     { id: "available", label: t("Translation available") },
   ].map((option) => ({
     ...option,
-    count: visibleGames.filter((game) => inStatus(game, option.id)).length,
+    count: games.filter((game) => inStatus(game, option.id)).length,
   }));
   const activeFilter = filters.find(({ id }) => id !== "all" && id === filter);
 
-  const matches = visibleGames.filter((game) => {
+  const matches = games.filter((game) => {
     if (!inStatus(game, filter)) return false;
     if (tags.length && !tags.some((tag) => game.tags?.includes(tag))) return false;
     if (!searchTerm) return true;
@@ -77,6 +72,6 @@ export function useCollectionFilters(
     clearTags: () => setTags([]),
     clearFilters,
     matches,
-    isBrowsingHome: browsingHome && !tags.length,
+    isBrowsingHome: collection === "discovery" && !searchTerm && !tags.length,
   };
 }
