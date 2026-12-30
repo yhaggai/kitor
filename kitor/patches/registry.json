@@ -175,7 +175,23 @@
           }
         }
       },
-      "patches": [],
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.0.5-preview",
+          "release_revision": 1,
+          "author": "Kitor",
+          "download_url": "local-preview://deponia",
+          "source_type": "local-preview",
+          "filename": "deponia-he-0.0.5-preview-osx.zip",
+          "checksum": "601fbc02f6c52849c9834f61e72d325026106201a1489e26db53d3ab97c5a803",
+          "file_size": 54631302,
+          "description": "גרסת בטא בעברית למק עם ניקוד, כתוביות ותפריטים בעברית. בוחרים באנגלית בהגדרות המשחק.",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "publish": false
+        }
+      ],
       "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214340/library_600x900_2x.jpg"
     },
     {
