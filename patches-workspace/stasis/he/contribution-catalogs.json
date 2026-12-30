@@ -1,0 +1,24 @@
+{
+  "id": "stasis",
+  "game": "stasis",
+  "title": "STASIS",
+  "label": "Hebrew",
+  "path": "patches-workspace/stasis/he/translation-catalog.csv",
+  "header": [
+    "key",
+    "english",
+    "hebrew",
+    "context",
+    "audio"
+  ],
+  "key": 0,
+  "context": [
+    1,
+    3
+  ],
+  "editable": [
+    2
+  ],
+  "skip": 1,
+  "tokens": "\\\\n|<[^>]+>|%[sdif]|\\{[0-9]+\\}"
+}
