@@ -26,6 +26,8 @@ impl PackageSource {
             let archive = match (id, patch.download_url.as_str()) {
                 ("primordia", "local-preview://primordia") if patch.publish == Some(false)
                     && patch.version == "0.2.4" => Some("primordia/he/dist/primordia-he-0.2.4.zip"),
+                ("frog-detective-1", "local-preview://frog-detective-1") =>
+                    Some("frog-detective-1/he/dist/frog-detective-1-he-0.1.6-osx.zip"),
                 ("curse-of-monkey-island", "local-preview://curse-of-monkey-island") =>
                     Some("curse-of-monkey-island/he/dist/COMI-Hebrew-1.1-kitor1.zip"),
                 ("curse-of-monkey-island", "local-preview://curse-of-monkey-island-hd") =>
@@ -36,7 +38,7 @@ impl PackageSource {
                 let path = Path::new(env!("CARGO_MANIFEST_DIR"))
                     .join("../../patches-workspace").join(archive);
                 if patch.checksum.as_deref() != Some(super::patch_lifecycle::hash(&path)?.as_str()) {
-                    return Err("Local preview package checksum mismatch".into());
+                    return Err(format!("Local {id} package checksum mismatch"));
                 }
                 return Ok(Self::LocalPreview(path));
             }

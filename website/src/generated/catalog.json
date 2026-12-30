@@ -1,5 +1,68 @@
 [
   {
+    "id": "frog-detective-1",
+    "title": "Frog Detective 1: The Haunted Island",
+    "title_he": "צפרדע בלש 1 – האי הרדוף",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/covers/frog-detective-1/en/6434547046e8.jpg",
+        "title": "Frog Detective 1: The Haunted Island"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/covers/frog-detective-1/he/d9365c868754.webp",
+        "title": "צפרדע בלש 1 – האי הרדוף"
+      }
+    },
+    "platforms": {
+      "windows": false,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": false,
+    "localPreview": true,
+    "banner": {
+      "aspectRatio": 3.096774193548387,
+      "logo": "https://assets.kitor.click/banners/frog-detective-1/en/8c49ed31dc99.png",
+      "en": "https://assets.kitor.click/banners/frog-detective-1/en/5d270b3ac7ae.webp",
+      "logoHe": "https://assets.kitor.click/banners/frog-detective-1/he/0f66c3276d8a.png",
+      "he": "https://assets.kitor.click/banners/frog-detective-1/he/f085ecbb86fa.webp",
+      "layers": {
+        "background": "https://assets.kitor.click/banners/frog-detective-1/en/eee4f142648d.jpg",
+        "logo": "https://assets.kitor.click/banners/frog-detective-1/en/8c49ed31dc99.png",
+        "logoHe": "https://assets.kitor.click/banners/frog-detective-1/he/0f66c3276d8a.png",
+        "placement": {
+          "left": 2,
+          "top": 8,
+          "width": 43,
+          "height": 74
+        }
+      }
+    },
+    "descriptionHe": "מַרְטִין העצלן שומע רעשים מוזרים בלילה. מדעני הרפאים כבר חיפשו בכל האי, ועכשיו תורכם. קחו זכוכית מגדלת, שאלו את התושבים כמה שאלות וגלו מה באמת קורה כאן.",
+    "descriptionEn": "Martin the sloth hears strange noises at night. The ghost scientists have already searched the island. Now it’s your turn. Grab your magnifying glass, question the locals and find out what’s really going on.",
+    "sourceUrl": "https://store.steampowered.com/app/963000/",
+    "screenshot": "https://assets.kitor.click/screenshots/frog-detective-1/de17b84f7939141f.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/frog-detective-1/de17b84f7939141f.jpg",
+        "alt": "The detective welcomes the Supervisor back in Indonesian.",
+        "altHe": "הבלש מברך את המפקח על שובו באינדונזית."
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/frog-detective-1/d50f511333e41359.jpg",
+        "alt": "Orbit tells the detective to stop.",
+        "altHe": "אורביט קורא לבלש לעצור."
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/frog-detective-1/15254e227225433e.jpg",
+        "alt": "The Hebrew title and menu beside the detective.",
+        "altHe": "שם המשחק והתפריט בעברית לצד הבלש."
+      }
+    ],
+    "translationCredit": "Kitor",
+    "steamAppId": 963000
+  },
+  {
     "id": "primordia",
     "tags": [
       "indie"

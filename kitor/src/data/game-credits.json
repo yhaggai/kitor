@@ -1,5 +1,17 @@
 {
   "studios": {
+    "grace-bruxner": {
+      "name": "Grace Bruxner"
+    },
+    "thomas-bowker": {
+      "name": "Thomas Bowker"
+    },
+    "worm-club": {
+      "name": "worm club"
+    },
+    "superhot-presents": {
+      "name": "SUPERHOT PRESENTS"
+    },
     "wormwood-studios": { "name": "Wormwood Studios" },
     "joe-richardson": { "name": "Joe Richardson" },
     "wadjet-eye": {
@@ -280,6 +292,11 @@
     }
   },
   "games": {
+    "frog-detective-1": {
+      "originalDevelopers": ["grace-bruxner", "thomas-bowker"],
+      "publishers": ["worm-club", "superhot-presents"],
+      "source": "https://store.steampowered.com/app/963000/"
+    },
     "primordia": {
       "originalDevelopers": ["wormwood-studios"],
       "publishers": ["Wadjet Eye Games"],

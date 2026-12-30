@@ -1,0 +1,22 @@
+# Voice and pronunciation notes
+
+- Detective (d), הַבַּלָּשׁ. Opening phone 000–009. Friendly, emphatic greeting, then dry uncertainty after showing off Indonesian. Masculine singular (הוּא, אַתָּה) per Italian coraggioso at 1673. Formal agency greeting in 836, unfailingly deferential to Lobster Cop in 842 and 1669. Full name צְפַרְדֵּעַ בַּלָּשׁ.
+- Supervisor (super), הַמְפַקֵּחַ. Phone 001–007. Casual, excited about the trip. Masculine singular (הוּא, אַתָּה) per shipped French Le patron at 295 and Italian Supervisore. Keep the small talk short.
+- Indonesia, אִינְדּוֹנֶזְיָה. Conventional Hebrew, inferred from written source. Retain the Indonesian greeting.
+- Martin (sloth), מַרְטִין, masculine singular, he/him at 1653–54. Spelling-based reading. Anxious about noises and books, 718–719.
+- Lobster Cop (lc), הַשּׁוֹטֵר לוֹבְּסְטֶר, masculine role per German Kommissar at 275. Use full title for the deadpan callback at 859 to 1667. Reading inferred.
+- Mystery Monkey (mm), קוֹף הַתַּעֲלוּמוֹת, masculine grammatical agreement per Italian ammiratore at 1167. Use role in 1664 before the introduction. Excitable blog fan, emphatic short bursts in 1166–1174.
+- Warlock Woods, יַעַר הַמְּכַשְּׁפִים, translated place name at 855.
+- Ghost scientist, מַדְעַן רוּחוֹת רְפָאִים. Preserve ambiguity and repeat the phrase verbatim in 1656–57.
+- Larry (larry, lobster), לָארִי, masculine singular per “boy” at 669. Big, excited announcements turn sheepish as soon as the detective corrects him. Keep both apologies identical. Reading inferred.
+- Fresh X (freshx, crocodile), פְרֶשׁ אֶקְס. Relaxed slang, mock-commercial enthusiasm at 902, hesitation at 907. Gender unresolved, neutral first and second person. Reading inferred. D-TEK becomes בִּי־לָאשׁ, a stage-name twist on בַּלָּשׁ. Doctor Tightsmile becomes דּוֹקְטוֹר חִיּוּכִי in both product mentions. Keep the repeated tooth reference.
+- Finley (finley), פִינְלִי, feminine singular (הִיא, אַתְּ) per 775–776 and Italian 697. Name inferred. Laughs off danger and speaks matter-of-factly even when stuck in a cave. Brisk and competitive once dancing comes up.
+- Grace Bruxner (grace), גְּרֵייס בְּרוּקְסְנֶר, provisional surname reading. 786–796 directly address the audience as a group, with a measured, polite explanation framed by the detective's emphatic rejection of books. Review pronunciation if spoken evidence becomes available.
+- Mo (mo, mouse), מוֹ, spelling-based. Masculine singular per Italian ridicolo at 1238, 1240 and uno at 815. Speaks in short anxious bursts. Let the silences build to the confession at 1269. Repeat פָּדִיחוֹת at 1238–41 and 1319. Preserve the crush on Mystery Monkey. Use masculine grammatical forms for the monkey following Italian 1167, 1281, despite neutral English them.
+- MysteryMonkey49, קוֹף הַתַּעֲלוּמוֹת49. Keep the number for the online handle only. Witchtown, עִיר הַמְּכַשֵּׁפוֹת. Breakdancing, בְּרֵייקְדַאנְס. MouseWash, עַכְבָּרוּחַ, a mouse and breath pun, paired with מֵי הַפֶּה. Adapt ghost/toast to רוּחוֹת/אֲרוּחוֹת and the punchline to enjoying food at 1297.
+- Larry's ingredients in order are מִשְׁחַת שִׁנַּיִם, צֶמֶר, זָהָב and פַּסְטָה. Keep his habit of cutting off the detective until the cave scene.
+- Orbit (orbit, duck), אוֹרְבִּיט. Masculine singular per Italian certo at 963. Short alarmed orders turn into stubborn deadpan. Repeat בְּכוֹנְנוּת at 937 and 990. Adapt potato pronunciation to מְעָרָה / מוּעָרָה at 968–970.
+- Koala (koala), קוֹאָלָה. Masculine singular per French épanoui at 1025 and Italian uno scienziato at 1080. Matter-of-fact in the water, then amazed by the magnet.
+- Bernie (bernie, wombat), בֶּרְנִי. Masculine singular per Italian sincero at 1569. Self-doubt gives way to knowing asides, then excitement about spy gear. Distinct from Barney, בַּרְנִי, in 1401.
+- Noodle (noodle, sheep), נוּדְל. Feminine singular per Italian annoiata and Spanish aburrida at 1334. Bored, then disgusted by wool, then generous. Adapt knock yourself out to תִּתְפָּרֵעַ at 1410–1414.
+- Martin's island branch shifts from panic to slow calm. Emphasize the repeated depths joke in 1497–98 and the confused guided exorcism at 1523. Name readings above are inferred, pending any voice evidence. The invented cyber web address is sounded out as סַיְבֶּר וֶבּ נְקֻדָּה קוֹם.

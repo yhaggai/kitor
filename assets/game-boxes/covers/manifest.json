@@ -9,6 +9,44 @@
   },
   "games": [
     {
+      "game_id": "frog-detective-1",
+      "title": "Frog Detective 1: The Haunted Island",
+      "covers": {
+        "en": {
+          "file": "covers/frog-detective-1/en/6434547046e8.jpg",
+          "sha256": "6434547046e84f153f4e2b516c54b4dd504051a7285ecac753279226de998edf",
+          "bytes": 50294,
+          "width": 300,
+          "height": 450,
+          "object_key": "covers/frog-detective-1/en/6434547046e8.jpg",
+          "original_url": "https://assets.kitor.click/covers/frog-detective-1/en/6434547046e8.jpg",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/frog-detective-1/en/6434547046e8.jpg",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/frog-detective-1/en/6434547046e8.jpg",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/frog-detective-1/en/6434547046e8.jpg"
+          },
+          "source": "Steam library cache",
+          "source_page": "https://store.steampowered.com/app/963000/"
+        },
+        "he": {
+          "file": "covers/frog-detective-1/he/d9365c868754.webp",
+          "sha256": "d9365c868754caa262409a244eecc76396a80c43fa3b96a1cf241a71261fac97",
+          "bytes": 125532,
+          "width": 1024,
+          "height": 1536,
+          "object_key": "covers/frog-detective-1/he/d9365c868754.webp",
+          "original_url": "https://assets.kitor.click/covers/frog-detective-1/he/d9365c868754.webp",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/frog-detective-1/he/d9365c868754.webp",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/frog-detective-1/he/d9365c868754.webp",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/frog-detective-1/he/d9365c868754.webp"
+          },
+          "source": "Generated adaptation of Steam library cache with reviewed title",
+          "source_page": "https://store.steampowered.com/app/963000/"
+        }
+      }
+    },
+    {
       "game_id": "primordia",
       "title": "Primordia",
       "covers": {

@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://assets.kitor.click/patch-build-inputs/v2/d0db8dec3734ff484e4b4b32b9d23b976f5d8879aa1ca4c43af889402435c49a.bin",
+    "bytes": 8066851,
+    "sha256": "d0db8dec3734ff484e4b4b32b9d23b976f5d8879aa1ca4c43af889402435c49a"
+  },
+  {
+    "url": "https://assets.kitor.click/covers/frog-detective-1/en/6434547046e8.jpg",
+    "bytes": 50294,
+    "sha256": "6434547046e84f153f4e2b516c54b4dd504051a7285ecac753279226de998edf"
+  },
+  {
+    "url": "https://assets.kitor.click/covers/frog-detective-1/he/d9365c868754.webp",
+    "bytes": 125532,
+    "sha256": "d9365c868754caa262409a244eecc76396a80c43fa3b96a1cf241a71261fac97"
+  },
+  {
+    "url": "https://assets.kitor.click/banners/frog-detective-1/en/eee4f142648d.jpg",
+    "bytes": 98176,
+    "sha256": "eee4f142648d541ddcf65d35eb89c40dba32cfeb9767a5ffecc663fbbe86998d"
+  },
+  {
+    "url": "https://assets.kitor.click/banners/frog-detective-1/en/8c49ed31dc99.png",
+    "bytes": 123897,
+    "sha256": "8c49ed31dc99cd23664ab664246b991817df34d40086dac0eba4ca72d3080dad"
+  },
+  {
+    "url": "https://assets.kitor.click/banners/frog-detective-1/he/0f66c3276d8a.png",
+    "bytes": 279072,
+    "sha256": "0f66c3276d8ac82b4e3649e3cde23d1eaaa6f48da99eec938e413d80d012c42d"
+  },
+  {
+    "url": "https://assets.kitor.click/banners/frog-detective-1/he/f085ecbb86fa.webp",
+    "bytes": 73768,
+    "sha256": "f085ecbb86fadef5f7c4f5a8be5c54a1f008111567cc90019ca074deb1fea714"
+  },
+  {
+    "url": "https://assets.kitor.click/banners/frog-detective-1/en/5d270b3ac7ae.webp",
+    "bytes": 74408,
+    "sha256": "5d270b3ac7aef2a469ce2cb973d0915a5bc83eda2b0f822a5b7b27e8f026b7a2"
+  },
+  {
+    "url": "https://assets.kitor.click/screenshots/frog-detective-1/de17b84f7939141f.jpg",
+    "bytes": 163546,
+    "sha256": "de17b84f7939141f39e8ee29938f329e679e7ae594ce1e7a9731f22765bc0747"
+  },
+  {
+    "url": "https://assets.kitor.click/screenshots/frog-detective-1/d50f511333e41359.jpg",
+    "bytes": 159965,
+    "sha256": "d50f511333e41359b81d3ef1f17b12665caac3afbdbe818d6535ea922addf49d"
+  },
+  {
+    "url": "https://assets.kitor.click/screenshots/frog-detective-1/15254e227225433e.jpg",
+    "bytes": 202870,
+    "sha256": "15254e227225433ea511ea4ac1ad1c941e8502d567f32f405360374f8fd5e8db"
+  },
+  {
+    "url": "https://assets.kitor.click/screenshots/frog-detective-1/review-be5dfcc4d120.txt",
+    "bytes": 962,
+    "sha256": "be5dfcc4d120795b149563af7dcb451c93e98c1ee4f456e4294d0d1169d3912f"
+  }
+]

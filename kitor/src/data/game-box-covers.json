@@ -1,4 +1,14 @@
 {
+  "frog-detective-1": {
+    "en": {
+      "src": "https://assets.kitor.click/covers/frog-detective-1/en/6434547046e8.jpg",
+      "title": "Frog Detective 1: The Haunted Island"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/covers/frog-detective-1/he/d9365c868754.webp",
+      "title": "צפרדע בלש 1 – האי הרדוף"
+    }
+  },
   "primordia": {
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/primordia/en/557bb93a0861.jpg"

@@ -12,6 +12,19 @@
   },
   "games": [
     {
+      "game_id": "frog-detective-1",
+      "title": "Frog Detective 1: The Haunted Island",
+      "hebrew_title": "צפרדע בלש 1 – האי הרדוף",
+      "canonical_artwork_id": "frog-detective-1",
+      "sha256": "f085ecbb86fadef5f7c4f5a8be5c54a1f008111567cc90019ca074deb1fea714",
+      "bytes": 73768,
+      "width": 1920,
+      "height": 620,
+      "object_key": "banners/frog-detective-1/he/f085ecbb86fa.webp",
+      "url": "https://assets.kitor.click/banners/frog-detective-1/he/f085ecbb86fa.webp",
+      "english_url": "https://assets.kitor.click/banners/frog-detective-1/en/5d270b3ac7ae.webp"
+    },
+    {
       "game_id": "fran-bow",
       "title": "Fran Bow",
       "canonical_artwork_id": "fran-bow",

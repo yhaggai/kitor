@@ -12,10 +12,10 @@ pub struct DownloadProgress {
     pub percentage: u32,
 }
 
-pub async fn download_patch_file(
+pub async fn download_patch_file<R: tauri::Runtime>(
     url: &str,
     dest_path: &Path,
-    app_handle: &tauri::AppHandle,
+    app_handle: &tauri::AppHandle<R>,
     scummvm_id: &str,
 ) -> Result<(), String> {
     let started = std::time::Instant::now();

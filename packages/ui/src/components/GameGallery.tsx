@@ -9,7 +9,7 @@ export function GameGallery({
   title,
   screenshots = [],
 }: Pick<GameSummary, "title" | "screenshots">) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const [selected, setSelected] = useState(0);
   const [open, setOpen] = useState(false);
   const [failed, setFailed] = useState<string[]>([]);
@@ -28,7 +28,11 @@ export function GameGallery({
     <img
       key={image.src}
       src={image.src}
-      alt={image.alt || t("{0} — screenshot {1}", [title, index + 1])}
+      alt={
+        (language === "he" && image.altHe) ||
+        image.alt ||
+        t("{0} — screenshot {1}", [title, index + 1])
+      }
       className={expanded ? "kt-gallery-expanded" : "kt-gallery-image"}
       loading={expanded ? "eager" : "lazy"}
       onError={() => setFailed((previous) => [...previous, image.src])}

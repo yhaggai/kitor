@@ -1,0 +1,1572 @@
+key,english,hebrew
+_menu/back,back,חֲזָרָה
+_menu/confirm_no,nah,לֹא
+_menu/confirm_yes,yep,כֵּן
+_menu/continue,continue,הֶמְשֵׁךְ
+_menu/controls,Controls,מַקָּשִׁים
+_menu/credits,credits,קְרֶדִיטִים
+_menu/ep1_case_number,1,1
+_menu/ep1_sub_title,the haunted island,הָאִי הָרָדוּף
+_menu/load_save,loading save...,טוֹעֵן שְׁמִירָה...
+_menu/loading,loading...,טוֹעֵן...
+_menu/new_game,new game,מִשְׂחָק חָדָשׁ
+_menu/new_game_start,start new game?,לְהַתְחִיל מִשְׂחָק חָדָשׁ?
+_menu/options,options,אֶפְשָׁרוּיוֹת
+_menu/options/apply,apply,הַחָלָה
+_menu/options/audio,audio,שֵׁמַע
+_menu/options/camera_first,First Person Camera,מַצְלֵמָה בְּגוּף רִאשׁוֹן
+_menu/options/camera_third,Third Person Camera,מַצְלֵמָה בְּגוּף שְׁלִישִׁי
+_menu/options/controller_icons,icons,סְמָלִים
+_menu/options/fov,FOV: <fov>,שְׂדֵה רְאִיָּה: <fov>
+_menu/options/fullscreen,fullscreen,מָסָךְ מָלֵא
+_menu/options/input_controller,controller,בַּקָּר
+_menu/options/input_pc,keyboard + mouse,מִקְלֶדֶת + עַכְבָּר
+_menu/options/invert_horizontal,Horizontal Invert,הִפּוּךְ אָפְקִי
+_menu/options/invert_vertical,Vertical Invert,הִפּוּךְ אֲנָכִי
+_menu/options/language,language,שָׂפָה
+_menu/options/language_name,English (UK),עִבְרִית
+_menu/options/look_sensitivity,Look Sensitivity,רְגִישׁוּת הַמַּבָּט
+_menu/options/off,off,כָּבוּי
+_menu/options/on,on,פָּעִיל
+_menu/options/other,other,אַחֵר
+_menu/options/quality,quality,אֵיכוּת
+_menu/options/quality_level_0,fastest,הֲכִי מָהִיר
+_menu/options/quality_level_1,fast,מָהִיר
+_menu/options/quality_level_2,middle,בֵּינוֹנִי
+_menu/options/quality_level_3,good,טוֹב
+_menu/options/quality_level_4,great,מְעֻלֶּה
+_menu/options/quality_level_5,best,הֲכִי טוֹב
+_menu/options/resolution,resolution,רָזוֹלוּצְיָה
+_menu/options/title,Options,אֶפְשָׁרוּיוֹת
+_menu/options/vibration,vibration,רֶטֶט
+_menu/options/video,video,תְּצוּגָה
+_menu/options/volume_global,Global volume,עָצְמַת קוֹל כְּלָלִית
+_menu/options/volume_music,Music volume,עָצְמַת הַמּוּזִיקָה
+_menu/options/volume_sfx,Effects volume,עָצְמַת הָאֶפֶקְטִים
+_menu/pause_resume,Resume,חֲזָרָה לַמִּשְׂחָק
+_menu/play,play,לְשַׂחֵק
+_menu/press_start,press a button[i2s_PlayStation]press a button[i2s_Switch]press a button,לִלְחֹץ עַל כַּפְתּוֹר[i2s_PlayStation]לִלְחֹץ עַל כַּפְתּוֹר[i2s_Switch]לִלְחֹץ עַל כַּפְתּוֹר
+_menu/quit,quit,יְצִיאָה
+_menu/quit_confirm,are you sure?,בֶּאֱמֶת לָצֵאת?
+_menu/quit_no,no thanks,לֹא תּוֹדָה
+_menu/quit_yes,yep,כֵּן
+_menu/save_file_description,Save Data,נְתוּנֵי שְׁמִירָה
+_menu/save_quit,Save and Quit,שְׁמִירָה וִיצִיאָה
+_menu/scene_select,scene select,בְּחִירַת סְצֵנָה
+_menu/scene_select/fd1/1,1 - Phone Call,1 - שִׂיחַת טֶלֶפוֹן
+_menu/scene_select/fd1/2,2 - Boat,2 - סִירָה
+_menu/scene_select/fd1/3,3 - Island,3 - הָאִי
+_menu/scene_select/fd1/4,4 - Explode,4 - פִּיצוּץ
+_yarn/ep1_phonecall_phone/line:000_kl0hhh,"d: Hello, who is it!!","d: הָלוֹ, מִי זֶה?!"
+_yarn/ep1_phonecall_phone/line:001_t2mvt7,super: It's the Supervisor!,super: זֶה הַמְפַקֵּחַ!
+_yarn/ep1_phonecall_phone/line:002_usnga4,d: Hi Supervisor!,"d: הַי, הַמְפַקֵּחַ!"
+_yarn/ep1_phonecall_phone/line:003_15b53e,"super: Hey, how's life?","super: הֵי, מַה נִּשְׁמָע?"
+_yarn/ep1_phonecall_phone/line:004_rgeqaa,d: Yeah pretty good I reckon. How're things with you?,"d: דַּוְקָא דֵּי טוֹב, נִרְאֶה לִי. וְאֵיךְ אֶצְלְךָ?"
+_yarn/ep1_phonecall_phone/line:005_lqd2ah,super: Me and the wife just got back from Indonesia!,super: אִשְׁתִּי וַאֲנִי בְּדִיּוּק חָזַרְנוּ מֵאִינְדּוֹנֶזְיָה!
+_yarn/ep1_phonecall_phone/line:006_0g95v9,"d: Ah! Well, selamat datang kembali! That means welcome back, I think.","d: אָה! אָז selamat datang kembali! זֶה אוֹמֵר ״בְּרוּכִים הַשָּׁבִים״, נִרְאֶה לִי."
+_yarn/ep1_phonecall_phone/line:007_qsu05n,super: Thanks!,super: תּוֹדָה!
+_yarn/ep1_phonecall_phone/line:008_id4uy4,"d: Anyway,","d: בְּכָל אֹפֶן,"
+_yarn/ep1_phonecall_phone/line:009_re95ao,d: What're you calling about?,d: בְּקֶשֶׁר לְמָה הִתְקַשַּׁרְתָּ?
+_character/d,Detective,הַבַּלָּשׁ
+_character/super,Supervisor,הַמְפַקֵּחַ
+_controls/clue_powder_key,Left Click,לְחִיצָה שְׂמָאלִית
+_controls/interact,Interact,פְּעֻלָּה
+_controls/interact_key,Left Click,לְחִיצָה שְׂמָאלִית
+_controls/look,Look,מַבָּט
+_controls/look_key,Mouse,עַכְבָּר
+_controls/magnifier,Magnifier,זְכוּכִית מַגְדֶּלֶת
+_controls/magnifier_key,Right Click,לְחִיצָה יְמָנִית
+_controls/move,Move,תְּנוּעָה
+_controls/move_key,WASD,WASD
+_tut/interact,Interact using <input>,לְבִצּוּעַ פְּעֻלָּה: <input>
+_tut/interact_key,Left Click,לְחִיצָה שְׂמָאלִית
+_tut/look,Look around using <input>,לְהַבִּיט סָבִיב בְּעֶזְרַת <input>
+_tut/look_key,the Mouse,הָעַכְבָּר
+_tut/magnifier,Look through your magnifier with <input>,לְהַצִּיץ בִּזְכוּכִית הַמַּגְדֶּלֶת: <input>
+_tut/magnifier_key,Right Click,לְחִיצָה יְמָנִית
+_tut/move,Move using <input>,לָזוּז בְּעֶזְרַת <input>
+_tut/move_key,WASD,WASD
+_character/d_fullname,Frog Detective,צְפַרְדֵּעַ בַּלָּשׁ
+_character/lc,Lobster Cop,הַשּׁוֹטֵר לוֹבְּסְטֶר
+_character/martin,Martin,מַרְטִין
+_character/mm,Mystery Monkey,קוֹף הַתַּעֲלוּמוֹת
+_yarn/ep1_phonecall_door/line:000_97387s,d: I can't leave without my <highlight>magnifying glass</highlight>!,d: אִי אֶפְשָׁר לָצֵאת בְּלִי <highlight>הַזְּכוּכִית הַמַּגְדֶּלֶת</highlight> שֶׁלִּי!
+_yarn/ep1_phonecall_door/line:001_dz8x0k,d: Time to solve a mystery....,d: הִגִּיעַ הַזְּמַן לִפְתֹּר תַּעֲלוּמָה....
+_yarn/ep1_phonecall_mag/line:000_43m8gi,"d: Ah yes, my trusty <highlight>magnifying glass</highlight>.","d: אָה, כֵּן. <highlight>הַזְּכוּכִית הַמַּגְדֶּלֶת</highlight> הַנֶּאֱמָנָה שֶׁלִּי."
+_yarn/ep1_phonecall_mag/line:001_05optp,d: Can't solve mysteries without it!,d: אִי אֶפְשָׁר לִפְתֹּר תַּעֲלוּמוֹת בִּלְעָדֶיהָ!
+_yarn/ep1_phonecall_phone/line:010_ba44ln,super: Oh! Right!,super: אָה! נָכוֹן!
+_yarn/ep1_phonecall_phone/line:011_s5k94o,super: I have a case for ya.,super: יֵשׁ לִי תִּיק בִּשְׁבִילְךָ.
+_yarn/ep1_phonecall_phone/line:012_rzsmvd,d: Cool!,d: מַגְנִיב!
+_yarn/ep1_phonecall_phone/line:013_4siu5x,"super: It's a pretty spooky one, so hold on tight.","super: זֶה תִּיק דֵּי מַפְחִיד, אָז תַּחֲזִיק חָזָק."
+_yarn/ep1_phonecall_phone/line:014_rsagrq,d: I'm holding on!,d: מַחֲזִיק!
+_yarn/ep1_phonecall_phone/line:015_axq0fd,super: There's a little sloth who owns an island just off the bay.,super: יֵשׁ עַצְלָן קָטָן אֶחָד שֶׁיֵּשׁ לוֹ אִי מַמָּשׁ לְיַד הַמִּפְרָץ.
+_yarn/ep1_phonecall_phone/line:016_5qztn6,super: Martin's his name.,super: קוֹרְאִים לוֹ מַרְטִין.
+_yarn/ep1_phonecall_phone/line:017_k8ugkc,super: Says he's been hearing a ghost for about two weeks.,"super: לִדְבָרָיו, הוּא שׁוֹמֵעַ רוּחַ רְפָאִים כְּבָר אֵיזֶה שְׁבוּעַיִם."
+_yarn/ep1_phonecall_phone/line:018_du6sh2,"super: So, get this,","super: וְעַכְשָׁו תִּשְׁמַע קֶטַע,"
+_yarn/ep1_phonecall_phone/line:019_882n5a,super: He hires a team of GHOST SCIENTISTS!,super: הוּא שׂוֹכֵר צֶוֶת שֶׁל מַדְעֲנֵי רוּחוֹת רְפָאִים!
+_yarn/ep1_phonecall_phone/line:020_0ddj3g,d: What's a ghost scientist?,d: מַה זֶּה מַדְעַן רוּחוֹת רְפָאִים?
+_yarn/ep1_phonecall_phone/line:021_u6sbss,super: I dunno.,super: לֹא יוֹדֵעַ.
+_yarn/ep1_phonecall_phone/line:022_tzhw68,"super: Anyway, he hires some of em, right?","super: בְּקִצּוּר, הוּא שׂוֹכֵר כַּמָּה כָּאֵלֶּה, כֵּן?"
+_yarn/ep1_phonecall_phone/line:023_ovq2c4,super: And they can't find anything!,super: וְהֵם לֹא מוֹצְאִים כְּלוּם!
+_yarn/ep1_phonecall_phone/line:024_lb5jyt,super: They've been on the island for two weeks.,super: הֵם כְּבָר שְׁבוּעַיִם עַל הָאִי.
+_yarn/ep1_phonecall_phone/line:025_98xt1d,d: Whoa!,d: וָאוּ!
+_yarn/ep1_phonecall_phone/line:026_j02g3b,super: The ghost is still at large.,super: הָרוּחַ עוֹד לֹא נִתְפְּסָה.
+_yarn/ep1_phonecall_phone/line:027_aiveaw,"super: So, the head scientist there, a monkey, calls me up.","super: אָז מִתְקַשֵּׁר אֵלַי הַמַּדְעָן הָרָאשִׁי שָׁם, קוֹף אֶחָד."
+_yarn/ep1_phonecall_phone/line:028_hxoydk,"super: They need help, and they want the greatest investigator I have.","super: הֵם צְרִיכִים עֶזְרָה, וְהֵם רוֹצִים אֶת הַחוֹקֵר הֲכִי טוֹב שֶׁיֵּשׁ לִי."
+_yarn/ep1_phonecall_phone/line:029_gnlr5k,"super: So I said to them, ""I'll send my best investigator!""","super: אָז אָמַרְתִּי לָהֶם, ״אֶשְׁלַח אֶת הַחוֹקֵר הֲכִי טוֹב שֶׁלִּי!״"
+_yarn/ep1_phonecall_phone/line:030_cn8ap8,super: But Lobster Cop wasn't available.,super: אֲבָל הַשּׁוֹטֵר לוֹבְּסְטֶר לֹא הָיָה פָּנוּי.
+_yarn/ep1_phonecall_phone/line:031_p2pugd,super: So I'm asking you. The second best investigator.,super: אָז אֲנִי פּוֹנֶה אֵלֶיךָ. הַחוֹקֵר הַשֵּׁנִי הֲכִי טוֹב שֶׁלִּי.
+_yarn/ep1_phonecall_phone/line:032_wizz17,d: I fully understand. Lobster Cop's abilities far outweigh my own.,d: אֲנִי מֵבִין לְגַמְרֵי. הַכִּשּׁוּרִים שֶׁל הַשּׁוֹטֵר לוֹבְּסְטֶר עוֹלִים עַל שֶׁלִּי בְּהַרְבֵּה.
+_yarn/ep1_phonecall_phone/line:033_x22x8j,"super: Yeah, but you're pretty good.","super: כֵּן, אֲבָל גַּם אַתָּה דֵּי טוֹב."
+_yarn/ep1_phonecall_phone/line:034_uo24nf,"super: So, are you up for it?","super: אָז מָה, אַתָּה בָּעִנְיָן?"
+_yarn/ep1_phonecall_phone/line:035_m15ckt,"d: I dunno, it sounds very scary.","d: לֹא יוֹדֵעַ, זֶה נִשְׁמָע מַמָּשׁ מַפְחִיד."
+_yarn/ep1_phonecall_phone/line:036_xi21el,d: I'll have to be very brave.,d: אֶצְטָרֵךְ לִהְיוֹת אַמִּיץ מְאוֹד.
+_yarn/ep1_phonecall_phone/line:037_t3r4xb,"super: I believe in you, detective.","super: אֲנִי מַאֲמִין בְּךָ, בַּלָּשׁ."
+_yarn/ep1_phonecall_phone/line:038_rw6e7f,"d: That's just what I needed to hear. Thank you, Supervisor.","d: זֶה בְּדִיּוּק מַה שֶּׁהָיִיתִי צָרִיךְ לִשְׁמֹעַ. תּוֹדָה, הַמְפַקֵּחַ."
+_yarn/ep1_phonecall_phone/line:039_33q3ne,d: I'll do it!,d: אֲנִי אֶעֱשֶׂה אֶת זֶה!
+_yarn/ep1_phonecall_phone/line:040_tg9f5h,super: Wahoo!,super: יֵשׁ!
+_yarn/ep1_phonecall_phone/line:041_7a808o,d: Can you give me a summary of the case before I go?,d: אֶפְשָׁר לְקַבֵּל תַּקְצִיר שֶׁל הַתִּיק לִפְנֵי שֶׁאֲנִי יוֹצֵא?
+_yarn/ep1_phonecall_phone/line:042_bfb46v,super: Sure thing.,super: בֶּטַח.
+_yarn/ep1_phonecall_phone/line:043_anwq4f,super: The basics are:,super: אָז בְּקִצּוּר:
+_yarn/ep1_phonecall_phone/line:044_pik4ct,super: There's a sloth who is hearing a lot of spooky ghost noises around his island.,super: יֵשׁ עַצְלָן שֶׁשּׁוֹמֵעַ בְּכָל רַחֲבֵי הָאִי שֶׁלּוֹ הֲמוֹן רְעָשִׁים מַפְחִידִים שֶׁל רוּחוֹת רְפָאִים.
+_yarn/ep1_phonecall_phone/line:045_f2450l,"super: He calls a bunch of ghost scientists, but they're stumped.","super: הוּא מַזְעִיק חֲבוּרָה שֶׁל מַדְעֲנֵי רוּחוֹת רְפָאִים, אֲבָל אֵין לָהֶם מֻשָּׂג מַה קּוֹרֶה."
+_yarn/ep1_phonecall_phone/line:046_rsrhhn,super: It's up to you to solve the mystery of THE HAUNTED ISLAND.,super: וְעַכְשָׁו עָלֶיךָ לִפְתֹּר אֶת תַּעֲלוּמַת הָאִי הָרָדוּף!
+_yarn/ep1_phonecall_phone/line:047_88o6o0,"d: Why did you yell ""THE HAUNTED ISLAND"" like that?",d: לָמָּה צָעַקְתָּ כָּכָה ״הָאִי הָרָדוּף״?
+_yarn/ep1_phonecall_phone/line:048_z92zs3,super: Because that's the title of this case.,super: כִּי כָּכָה קוֹרְאִים לַתִּיק הַזֶּה.
+_yarn/ep1_phonecall_phone/line:049_fissc6,d: Fair enough.,d: הֶגְיוֹנִי.
+_yarn/ep1_phonecall_phone/line:050_axljpy,super: It's time for you to grab your <highlight>magnifying glass</highlight> and get going!,"super: קָדִימָה, קַח אֶת <highlight>הַזְּכוּכִית הַמַּגְדֶּלֶת</highlight> שֶׁלְּךָ וְצֵא לַדֶּרֶךְ!"
+_yarn/ep1_phonecall_phone/line:051_vsacmo,"d: See ya later, Supervisor!","d: לְהִתְרָאוֹת, הַמְפַקֵּחַ!"
+_yarn/ep1_phonecall_phone/line:052_u1d019,super: Good luck!,super: בְּהַצְלָחָה!
+_yarn/ep1_phonecall_phone/line:053_gszwsj,d: Thanks!,d: תּוֹדָה!
+_yarn/ep1_final_phone/line:000_q9hcw1,"d: Frog Detective Crime Solving Agency, Frog Detective speaking, how may I help you?","d: סוֹכְנוּת צְפַרְדֵּעַ בַּלָּשׁ לְפִעְנוּחַ פְּשָׁעִים, מְדַבֵּר צְפַרְדֵּעַ בַּלָּשׁ, אֵיךְ אֶפְשָׁר לַעֲזֹר?"
+_yarn/ep1_final_phone/line:001_01c0in,super: Detective!,super: בַּלָּשׁ!
+_yarn/ep1_final_phone/line:002_j2xwe4,d: Supervisor!,d: הַמְפַקֵּחַ!
+_yarn/ep1_final_phone/line:003_l39hfc,super: Great work on the haunted island mystery.,super: עֲבוֹדָה מְצֻיֶּנֶת עַל תַּעֲלוּמַת הָאִי הָרָדוּף.
+_yarn/ep1_final_phone/line:004_10sk6w,"d: Thank you, I tried really hard.","d: תּוֹדָה, מַמָּשׁ הִשְׁתַּדַּלְתִּי."
+_yarn/ep1_final_phone/line:005_32gqzt,super: I don't think even Lobster Cop could have solved that one.,super: לֹא נִרְאֶה לִי שֶׁאֲפִלּוּ הַשּׁוֹטֵר לוֹבְּסְטֶר הָיָה מַצְלִיחַ לִפְתֹּר אוֹתָהּ.
+_yarn/ep1_final_phone/line:006_y0uxa0,d: I think you're underestimating Lobster Cop.,d: לְדַעְתִּי אַתָּה מַמְעִיט בְּעֶרְכּוֹ שֶׁל הַשּׁוֹטֵר לוֹבְּסְטֶר.
+_yarn/ep1_final_phone/line:007_zwukxl,super: You're probably right.,super: אַתָּה כַּנִּרְאֶה צוֹדֵק.
+_yarn/ep1_final_phone/line:008_93t4mn,"super: Anyway, I saw you busted a groove at the dance competition!","super: בְּכָל אֹפֶן, רָאִיתִי אֵיךְ קָרַעְתָּ אֶת הָרַחֲבָה בְּתַחֲרוּת הָרִקּוּדִים!"
+_yarn/ep1_final_phone/line:009_tlj895,d: Yeah! Where did you see that?,d: כֵּן! אֵיפֹה רָאִיתָ אֶת זֶה?
+_yarn/ep1_final_phone/line:010_64gcu9,super: It was on TV! Every channel!,super: בַּטֶּלֶוִיזְיָה! בְּכָל הָעֲרוּצִים!
+_yarn/ep1_final_phone/line:011_u5n780,d: Every channel?,d: בְּכָל הָעֲרוּצִים?
+_yarn/ep1_final_phone/line:012_beaxa9,super: In HD!,super: בְּ־HD!
+_yarn/ep1_final_phone/line:013_8o3efh,d: Cool!!,d: מַגְנִיב!!
+_yarn/ep1_final_phone/line:014_mpijpq,d: I didn't even see any cameras.,d: אֲפִלּוּ לֹא רָאִיתִי מַצְלֵמוֹת.
+_yarn/ep1_final_phone/line:015_jakeg9,"super: Well, you certainly impressed the public.","super: בְּכָל מִקְרֶה, הַקָּהָל מַמָּשׁ הִתְרַשֵּׁם מִמְּךָ."
+_yarn/ep1_final_phone/line:016_5cggyg,super: My phone has been ringing off the hook!,super: הַטֶּלֶפוֹן שֶׁלִּי לֹא מַפְסִיק לְצַלְצֵל!
+_yarn/ep1_final_phone/line:017_5p97tp,super: Mostly the calls are about your dancing.,super: רֹב הַשִּׂיחוֹת הֵן בְּקֶשֶׁר לָרִקּוּד שֶׁלְּךָ.
+_yarn/ep1_final_phone/line:018_e30n4i,super: But I did get one call about a case.,super: אֲבָל הָיְתָה גַּם שִׂיחָה אַחַת בְּקֶשֶׁר לְתִיק.
+_yarn/ep1_final_phone/line:019_it2n2q,super: Have you heard of Warlock Woods?,super: שָׁמַעְתָּ עַל יַעַר הַמְּכַשְּׁפִים?
+_yarn/ep1_final_phone/line:020_gdi9bw,d: I haven't!,d: לֹא שָׁמַעְתִּי!
+_yarn/ep1_final_phone/line:021_1c8tbc,"super: Well, there's something very strange going on there.",super: אָז קוֹרֶה שָׁם מַשֶּׁהוּ מוּזָר מְאוֹד.
+_yarn/ep1_final_phone/line:022_34t4ao,super: They need our best investigator on the job.,super: הֵם צְרִיכִים בִּשְׁבִיל זֶה אֶת הַחוֹקֵר הֲכִי טוֹב שֶׁלָּנוּ.
+_yarn/ep1_final_phone/line:023_qxf1lt,d: Lobster Cop wasn't available?,d: הַשּׁוֹטֵר לוֹבְּסְטֶר לֹא הָיָה פָּנוּי?
+_yarn/ep1_final_phone/line:024_lu0hi4,super: Nah.,super: לֹא.
+_yarn/ep1_final_phone/line:025_psha77,"super: Can you handle another case, detective?","super: תּוּכַל לְהִתְמוֹדֵד עִם עוֹד תִּיק, בַּלָּשׁ?"
+_yarn/ep1_final_phone/line:026_xp11mi,d: I can handle anything!,d: אֲנִי יָכוֹל לְהִתְמוֹדֵד עִם הַכֹּל!
+_character/larry,Larry,לָארִי
+_yarn/ep1_cave_exp_larry/line:000_2605el,"d: Well, this is it.","d: טוֹב, הִנֵּה זֶה בָּא."
+_yarn/ep1_cave_exp_larry/line:001_tov72e,larry: Yup.,larry: כֵּן.
+_yarn/ep1_cave_exp_larry/line:002_uirjaz,larry: Time to blow this cave up!!,larry: הִגִּיעַ הַזְּמַן לְפוֹצֵץ אֶת הַמְּעָרָה הַזֹּאת!!
+_yarn/ep1_cave_exp_larry/line:003_jmb9we,d: Larry.,d: לָארִי.
+_yarn/ep1_cave_exp_larry/line:004_pr1jpd,d: Explosives are dangerous.,d: חָמְרֵי נֶפֶץ זֶה דָּבָר מְסֻכָּן.
+_yarn/ep1_cave_exp_larry/line:005_uvvfve,larry: Sorry.,larry: סְלִיחָה.
+_yarn/ep1_cave_exp_larry/line:006_8fzjw2,larry: Time to... carefully... blow this cave up.,larry: הִגִּיעַ הַזְּמַן לְפוֹצֵץ... בִּזְהִירוּת... אֶת הַמְּעָרָה הַזֹּאת.
+_yarn/ep1_cave_exp_larry/line:007_tredrh,d: Thanks.,d: תּוֹדָה.
+_yarn/ep1_cave_exp_larry/line:008_stiv4p,larry: No worries.,larry: בְּכֵיף.
+_yarn/ep1_cave_exp_larry/line:009_h0mrcl,d: I'm nervous!,d: אֲנִי בְּלַחַץ!
+_yarn/ep1_cave_exp_larry/line:010_egnoor,larry: Me too!,larry: גַּם אֲנִי!
+_yarn/ep1_cave_exp_larry/line:011_sx17zq,larry: And I'm not even coming into the cave.,larry: וַאֲנִי אֲפִלּוּ לֹא נִכְנָס לַמְּעָרָה.
+_yarn/ep1_cave_exp_larry/line:012_tdh1i7,d: You're not?,d: אַתָּה לֹא?
+_yarn/ep1_cave_exp_larry/line:013_ejar2z,larry: I don't like dark spaces.,larry: אֲנִי לֹא אוֹהֵב מְקוֹמוֹת חֲשׁוּכִים.
+_yarn/ep1_cave_exp_larry/line:014_7f09f3,"larry: I'm a sunny boy, baby!","larry: אֲנִי יֶלֶד שֶׁל שֶׁמֶשׁ, בֵּייבִּי!"
+_yarn/ep1_cave_exp_larry/line:015_7vr6ke,d: I'm not a baby...,d: אֲנִי לֹא תִּינוֹק...
+_yarn/ep1_cave_exp_larry/line:016_uvvfve,larry: Sorry.,larry: סְלִיחָה.
+_yarn/ep1_cave_exp_larry/line:017_bls9h3,"larry: Anyway, good luck.","larry: בְּכָל אֹפֶן, בְּהַצְלָחָה."
+_yarn/ep1_cave_exp_larry/line:018_v3mm0v,larry: Look after yourself in there.,larry: תִּשְׁמֹר עַל עַצְמְךָ שָׁם בִּפְנִים.
+_yarn/ep1_cave_exp_larry/line:019_68evru,"d: Thanks, Larry.","d: תּוֹדָה, לָארִי."
+_yarn/ep1_cave_exp_larry/line:020_uk9c95,larry: Let's do this.,"larry: יָאלְלָה, מַתְחִילִים."
+_yarn/ep1_dance_martin/line:000_idx5h9,martin: Okay I think we've practised enough!,"martin: טוֹב, נִרְאֶה לִי שֶׁהִתְאַמַּנּוּ מַסְפִּיק!"
+_yarn/ep1_dance_martin/line:001_ssvl52,martin: Wait a minute... Who's judging?,martin: רֶגַע אֶחָד... מִי שׁוֹפֵט?
+_yarn/ep1_dance_martin/line:002_33q3ne,d: I'll do it!,d: אֲנִי אֶשְׁפֹּט!
+_yarn/ep1_island_bed/line:000_mybkjg,d: It's always good to take a rest.,d: תָּמִיד טוֹב לָנוּחַ קְצָת.
+_yarn/ep1_island_boat/line:000_qrfo6m,d: This is fun!,d: אֵיזֶה כֵּיף!
+_yarn/ep1_island_boat/line:001_m3l2uj,d: But I gotta get back to work.,d: אֲבָל אֲנִי חַיָּב לַחֲזֹר לָעֲבוֹדָה.
+_yarn/ep1_island_broom/line:000_j3313k,"d: Ooh, a <highlight>broom</highlight>!","d: אוּוּ, <highlight>מַטְאֲטֵא</highlight>!"
+_yarn/ep1_island_hole_lobster/line:000_k92u8p,d: I can't get any further down!,d: אֲנִי לֹא מַצְלִיחַ לָרֶדֶת יוֹתֵר!
+_yarn/ep1_island_hole_sheep/line:000_en9ayi,d: Hmm... I should have listened to the sign.,d: הְמְמְ... הָיִיתִי צָרִיךְ לְהַקְשִׁיב לַשֶּׁלֶט.
+_yarn/ep1_island_magnet/line:000_h7aiew,d: This might come in handy!,d: זֶה עוֹד יָכוֹל לְהוֹעִיל!
+_yarn/ep1_island_pasta/line:000_i2va5c,d: Yum... But it's not mine!,d: יָאמִי... אֲבָל זֶה לֹא שֶׁלִּי!
+_character/freshx,Fresh X,פְרֶשׁ אֶקְס
+_yarn/ep1_island_croc/line:000_cwatk3,freshx: Back for questions?,freshx: חָזַרְתָּ לְעוֹד שְׁאֵלוֹת?
+_yarn/ep1_island_croc/line:001_hlnq7k,freshx: Howdy.,freshx: אַהְלָן.
+_yarn/ep1_island_croc/line:002_fj6twt,d: Hello.,d: שָׁלוֹם.
+_yarn/ep1_island_croc/line:003_pbhfmp,freshx: Are you the uhhh...,freshx: אַתָּה הָ... אֶהה...
+_yarn/ep1_island_croc/line:004_zqugnh,d: Yup.,d: כֵּן.
+_yarn/ep1_island_croc/line:005_la3wy4,freshx: Great! You brought my <highlight>toothpaste</highlight> shipment?,freshx: מְעֻלֶּה! הֵבֵאתָ אֶת הַמִּשְׁלוֹחַ שֶׁל <highlight>מִשְׁחַת הַשִּׁנַּיִם</highlight> שֶׁלִּי?
+_yarn/ep1_island_croc/line:006_tplcpe,d: Huh? Uhh...No.,d: מָה? אֶה... לֹא.
+_yarn/ep1_island_croc/line:007_j3l4rv,d: I'm the Detective.,d: אֲנִי הַבַּלָּשׁ.
+_yarn/ep1_island_croc/line:008_1ml68w,freshx: Oh! Okay. Can I call you D-TEK?,freshx: אָה! סַבָּבָּה. אֶפְשָׁר לִקְרֹא לְךָ בִּי־לָאשׁ?
+_yarn/ep1_island_croc/line:009_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_croc/line:010_rjy9c6,freshx: ...,freshx: ...
+_yarn/ep1_island_croc/line:011_4jcg2j,d: Yes.,d: כֵּן.
+_yarn/ep1_island_croc/line:012_rsachn,freshx: Nice.,freshx: מַגְנִיב.
+_yarn/ep1_island_croc/line:013_qhc5m1,"d: I have some questions, is that ok?","d: יֵשׁ לִי כַּמָּה שְׁאֵלוֹת, זֶה בְּסֵדֶר?"
+_yarn/ep1_island_croc/line:014_y2nww7,"freshx: Take it away, D-TEK.","freshx: תִּירֶה, בִּי־לָאשׁ."
+_yarn/ep1_island_croc/line:015_uj1fii,Your clothes...,הַבְּגָדִים...
+_yarn/ep1_island_croc/line:016_egul8r,Your smile...,הַחִיּוּךְ...
+_yarn/ep1_island_croc/line:017_6pzin3,Your smile...,הַחִיּוּךְ...
+_yarn/ep1_island_croc/line:018_vkva4l,<highlight>Mouthwash</highlight>...,<highlight>מֵי פֶּה</highlight>...
+_yarn/ep1_island_croc/line:019_cnynoy,Nothing right now. <dont_track>,שׁוּם דָּבָר כָּרֶגַע. <dont_track>
+_yarn/ep1_island_croc/line:020_eaez10,d: I'll come back later with some questions!,d: אֲנִי אַחֲזֹר אַחַר כָּךְ עִם כַּמָּה שְׁאֵלוֹת!
+_yarn/ep1_island_croc/line:021_gqsk5r,"freshx: See ya, D-TEK!","freshx: נִתְרָאֶה, בִּי־לָאשׁ!"
+_yarn/ep1_island_croc/line:022_39dlz1,d: Why aren't you wearing a lab coat like the other scientists?,d: לָמָּה בְּלִי חֲלוּק מַעְבָּדָה כְּמוֹ שְׁאָר הַמַּדְעָנִים?
+_yarn/ep1_island_croc/line:023_xbx0ed,freshx: It's my day off!,freshx: הַיּוֹם יוֹם הַחֹפֶשׁ שֶׁלִּי!
+_yarn/ep1_island_croc/line:024_xeyl7a,freshx: I've been working so hard for the last 2 weeks.,freshx: עָבַדְתִּי נוֹרָא קָשֶׁה בְּמֶשֶׁךְ 2 הַשָּׁבוּעוֹת הָאַחֲרוֹנִים.
+_yarn/ep1_island_croc/line:025_ut0fg0,freshx: It's very important to take a break and get some sun.,freshx: נוֹרָא חָשׁוּב לָקַחַת הַפְסָקָה וְלִתְפֹּס קְצָת שֶׁמֶשׁ.
+_yarn/ep1_island_croc/line:026_eiwd69,d: You're right!,d: נָכוֹן מְאוֹד!
+_yarn/ep1_island_croc/line:027_elwpp8,"d: Uh, not about the sun.","d: אֶה, לֹא בְּקֶשֶׁר לַשֶּׁמֶשׁ."
+_yarn/ep1_island_croc/line:028_bn70am,d: About taking the day off.,d: בְּקֶשֶׁר לְיוֹם הַחֹפֶשׁ.
+_yarn/ep1_island_croc/line:029_5rlk99,"freshx: Yeah, I didn't pick a great day for it.","freshx: כֵּן, לֹא בָּחַרְתִּי יוֹם מוּצְלָח בִּמְיֻחָד."
+_yarn/ep1_island_croc/line:030_43td87,d: Sorry to question you on your day off...,d: סְלִיחָה עַל הַתִּשְׁאוּל בְּיוֹם חֹפֶשׁ...
+_yarn/ep1_island_croc/line:031_g9e7rn,"d: I hope you don't mind me saying, but you have wonderful teeth.","d: אִם מֻתָּר לִי לְהָעִיר, אֵלֶּה שִׁנַּיִם נִפְלָאוֹת."
+_yarn/ep1_island_croc/line:032_ij3n4d,freshx: !!!,freshx: !!!
+_yarn/ep1_island_croc/line:033_e2wfm6,"freshx: Thank you, I'm so glad someone finally noticed!","freshx: תּוֹדָה, אֵיזֶה כֵּיף שֶׁסּוֹף סוֹף מִישֶׁהוּ שָׂם לֵב!"
+_yarn/ep1_island_croc/line:034_1qi7og,d: How do you keep them so pearly white?,d: אֵיךְ שׁוֹמְרִים עֲלֵיהֶן כָּכָה לְבָנוֹת כְּמוֹ פְּנִינִים?
+_yarn/ep1_island_croc/line:035_nxofjh,freshx: With <highlight>Doctor Tightsmile's 100-in-1 Tooth Whitening Cool Paste for Teeth™</highlight> of course!,"freshx: עִם <highlight>מִשְׁחַת הַשִּׁנַּיִם הַמְּרַעֲנֶנֶת לְהַלְבָּנַת שִׁנַּיִם 100 בְּ־1 שֶׁל דּוֹקְטוֹר חִיּוּכִי™</highlight>, כַּמּוּבָן!"
+_yarn/ep1_island_croc/line:036_y3uz0b,d: <highlight>Doctor Tightsmile's 100-in-1 Tooth Whitening Cool Paste for Teeth™</highlight>?,d: <highlight>מִשְׁחַת הַשִּׁנַּיִם הַמְּרַעֲנֶנֶת לְהַלְבָּנַת שִׁנַּיִם 100 בְּ־1 שֶׁל דּוֹקְטוֹר חִיּוּכִי™</highlight>?
+_yarn/ep1_island_croc/line:037_8hvplj,freshx: I get a shipment here every 3 days! I go through the stuff so quickly.,freshx: מַגִּיעַ אֵלַי מִשְׁלוֹחַ כָּל 3 יָמִים! זֶה נִגְמָר לִי כָּל כָּךְ מַהֵר.
+_yarn/ep1_island_croc/line:038_fl0jkv,freshx: I'm down to my last tube.,freshx: נִשְׁאֲרָה לִי רַק שְׁפוֹפֶרֶת אַחַת.
+_yarn/ep1_island_croc/line:039_pngfiv,d: Wow! Where can I get some of my own?,d: וָאוּ! אֵיפֹה אֲנִי יָכוֹל לְהַשִּׂיג לִי כָּזֹאת?
+_yarn/ep1_island_croc/line:040_g9tdsr,freshx: Do... Do you have teeth?,freshx: יֵשׁ... יֵשׁ לְךָ שִׁנַּיִם?
+_yarn/ep1_island_croc/line:041_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_croc/line:042_ax1712,"freshx: Um... Well, I could give you my tube...","freshx: אֶמְמְ... טוֹב, אוּלַי אֶתֵּן לְךָ אֶת הַשְּׁפוֹפֶרֶת שֶׁלִּי..."
+_yarn/ep1_island_croc/line:043_i1k79b,freshx: But I would need something else to keep my mouth fresh.,freshx: אֲבָל אָז אֶצְטָרֵךְ מַשֶּׁהוּ אַחֵר כְּדֵי שֶׁיִּהְיֶה לִי רֵיחַ טוֹב מֵהַפֶּה.
+_yarn/ep1_island_croc/line:044_bkzlr9,d: I'll think about it. Can I ask you some more questions?,d: אֲנִי אֶחְשֹׁב עַל זֶה. אֶפְשָׁר לִשְׁאֹל עוֹד כַּמָּה שְׁאֵלוֹת?
+_yarn/ep1_island_croc/line:045_5z54xx,d: hey what do u need again,d: הֵי מַה הָיָה חָסֵר שׁוּב
+_yarn/ep1_island_croc/line:046_17nfg6,freshx: <highlight>mouthwash</highlight>!,freshx: <highlight>מֵי פֶּה</highlight>!
+_yarn/ep1_island_croc/line:047_8m20is,d: cheers,d: תּוֹדָה
+_yarn/ep1_island_croc/line:048_aisson,d: I have some <highlight>mouthwash</highlight> for you!,d: הֵבֵאתִי <highlight>מֵי פֶּה</highlight>!
+_yarn/ep1_island_croc/line:049_yd7spk,freshx: Amazing! Thanks!,freshx: מַדְהִים! תּוֹדָה!
+_yarn/ep1_island_croc/line:050_10rnu8,d: Am I able to use your <highlight>toothpaste</highlight>?,d: אוּכַל לְהִשְׁתַּמֵּשׁ בְּ<highlight>מִשְׁחַת הַשִּׁנַּיִם</highlight>?
+_yarn/ep1_island_croc/line:051_yc4u25,"freshx: I almost forgot! Here you go, D-TEK!","freshx: כִּמְעַט שָׁכַחְתִּי! בְּבַקָּשָׁה, בִּי־לָאשׁ!"
+_character/finley,Finley,פִינְלִי
+_character/grace,Grace Bruxner,גְּרֵייס בְּרוּקְסְנֶר
+_character/mo,Mo,מוֹ
+_yarn/ep1_cave_finley/line:000_agbdsz,"finley: Oh, hi!","finley: אוֹ, הַי!"
+_yarn/ep1_cave_finley/line:001_tobpov,d: ?!?,d: ?!?
+_yarn/ep1_cave_finley/line:002_6vrq01,d: Who are you?!,d: מִי אַתְּ?!
+_yarn/ep1_cave_finley/line:003_vmoki2,d: Are you a ghost?!,d: אַתְּ רוּחַ רְפָאִים?!
+_yarn/ep1_cave_finley/line:004_i605qq,"finley: Haha, what?","finley: חָה חָה, מָה?"
+_yarn/ep1_cave_finley/line:005_7pm9u5,finley: I don't think so.,finley: לֹא נִרְאֶה לִי.
+_yarn/ep1_cave_finley/line:006_kuuh2o,d: ...,d: ...
+_yarn/ep1_cave_finley/line:007_5k6elk,d: Are you sure?,d: אַתְּ בְּטוּחָה?
+_yarn/ep1_cave_finley/line:008_3v6zlk,finley: Hmm...,finley: הְמְמְ...
+_yarn/ep1_cave_finley/line:009_i5p4dh,finley: Yup!,finley: כֵּן!
+_yarn/ep1_cave_finley/line:010_56a1b7,d: That's great!,d: אֵיזֶה יֹפִי!
+_yarn/ep1_cave_finley/line:011_svhkde,finley: You're not wrong.,finley: בָּזֶה אַתָּה צוֹדֵק.
+_yarn/ep1_cave_finley/line:012_v11fkt,"d: So, uh...","d: אָז, אֶה..."
+_yarn/ep1_cave_finley/line:013_sl6jji,d: Who are you?,d: מִי אַתְּ?
+_yarn/ep1_cave_finley/line:014_77ya0g,finley: Finley!,finley: פִינְלִי!
+_yarn/ep1_cave_finley/line:015_l0ozhg,finley: Who are you?,finley: וּמִי אַתָּה?
+_yarn/ep1_cave_finley/line:016_9ap6tk,d: The Detective!,d: הַבַּלָּשׁ!
+_yarn/ep1_cave_finley/line:017_vacyf3,finley: Howdy!,finley: אַהְלָן!
+_yarn/ep1_cave_finley/line:018_ugqkoo,d: Wait a minute...,d: רֶגַע אֶחָד...
+_yarn/ep1_cave_finley/line:019_0zmfy8,d: Finley...,d: פִינְלִי...
+_yarn/ep1_cave_finley/line:020_ut1532,d: I know that name...,d: הַשֵּׁם הַזֶּה מֻכָּר לִי...
+_yarn/ep1_cave_finley/line:021_vh19ma,finley: I'm pretty well known around local dance circles.,finley: אֲנִי דֵּי מֻכֶּרֶת בְּקֶרֶב הָרַקְדָנִים בָּאֵזוֹר.
+_yarn/ep1_cave_finley/line:022_2240j5,d: That's not it...,d: לֹא מִשָּׁם...
+_yarn/ep1_cave_finley/line:023_24wfog,d: Oh!!,d: אָה!!
+_yarn/ep1_cave_finley/line:024_si6d5x,d: You're Martin's friend!!,d: אַתְּ חֲבֵרָה שֶׁל מַרְטִין!!
+_yarn/ep1_cave_finley/line:025_ub7i5x,finley: Yeah!,finley: כֵּן!
+_yarn/ep1_cave_finley/line:026_wfq5iz,d: What are you doing down here?,d: מָה אַתְּ עוֹשָׂה פֹּה לְמַטָּה?
+_yarn/ep1_cave_finley/line:027_g2xyl2,finley: Practising for the dance competition.,finley: מִתְאַמֶּנֶת לְתַחֲרוּת הָרִקּוּדִים.
+_yarn/ep1_cave_finley/line:028_w0amhg,finley: It's tomorrow.,finley: הִיא מָחָר.
+_yarn/ep1_cave_finley/line:029_h01ey5,d: How long have you been down here?,d: כַּמָּה זְמַן אַתְּ כְּבָר פֹּה לְמַטָּה?
+_yarn/ep1_cave_finley/line:030_3kilw4,finley: Uhh... Hmm...,finley: אֶה... הְמְמְ...
+_yarn/ep1_cave_finley/line:031_xghoze,"finley: Jeez, like two weeks I guess?","finley: וַאי, אֵיזֶה שְׁבוּעַיִם, נִרְאֶה לִי?"
+_yarn/ep1_cave_finley/line:032_fznxz1,finley: I didn't even realise.,finley: אֲפִלּוּ לֹא שַׂמְתִּי לֵב.
+_yarn/ep1_cave_finley/line:033_rueeew,finley: Haha!,finley: חָה חָה!
+_yarn/ep1_cave_finley/line:034_p6idxe,d: Haha!,d: חָה חָה!
+_yarn/ep1_cave_finley/line:035_rfu13z,d: Wait... two weeks?!,d: רֶגַע... שְׁבוּעַיִם?!
+_yarn/ep1_cave_finley/line:036_i8gxrs,d: Have you seen any ghosts around?,d: רָאִית פֹּה בַּסְּבִיבָה רוּחוֹת רְפָאִים?
+_yarn/ep1_cave_finley/line:037_7bj1ka,"finley: Haha, nah.","finley: חָה חָה, לֹא."
+_yarn/ep1_cave_finley/line:038_hgku8k,finley: Just me down here.,finley: רַק אֲנִי פֹּה לְמַטָּה.
+_yarn/ep1_cave_finley/line:039_ppw4h7,d: Does Martin know you're here?,d: מַרְטִין יוֹדֵעַ שֶׁאַתְּ פֹּה?
+_yarn/ep1_cave_finley/line:040_s7e2vu,finley: I don't think so... he never comes down here.,finley: לֹא נִרְאֶה לִי... הוּא אַף פַּעַם לֹא יוֹרֵד לְכָאן.
+_yarn/ep1_cave_finley/line:041_qam7x5,d: Really? Why not?,d: בֶּאֱמֶת? לָמָּה לֹא?
+_yarn/ep1_cave_finley/line:042_4lymqh,finley: He thinks every dark space is haunted.,finley: הוּא חוֹשֵׁב שֶׁכָּל מָקוֹם חָשׁוּךְ הוּא מָקוֹם רָדוּף.
+_yarn/ep1_cave_finley/line:043_bv63rh,finley: He reads all those ghost books and thinks there's a ghost in every crevice.,finley: הוּא קוֹרֵא אֶת כָּל הַסְּפָרִים הָאֵלֶּה עַל רוּחוֹת רְפָאִים וְחוֹשֵׁב שֶׁיֵּשׁ רוּחַ בְּכָל סֶדֶק.
+_yarn/ep1_cave_finley/line:044_voyq5y,"finley: It's good for me, though! Perfect spot to train.",finley: לִי זֶה דַּוְקָא מַתְאִים! מָקוֹם מֻשְׁלָם לְאִמּוּנִים.
+_yarn/ep1_cave_finley/line:045_82clhn,d: You've...,d: אַתְּ...
+_yarn/ep1_cave_finley/line:046_nsu2kz,d: Been... dancing? For two weeks straight?,d: רוֹקֶדֶת... כְּבָר שְׁבוּעַיִם בָּרֶצֶף?
+_yarn/ep1_cave_finley/line:047_d0otge,"finley: Haha, yeah.","finley: חָה חָה, כֵּן."
+_yarn/ep1_cave_finley/line:048_zm5gz1,d: Aren't you tired?,d: אַתְּ לֹא עֲיֵפָה?
+_yarn/ep1_cave_finley/line:049_bl628c,"finley: I mean, I take naps!","finley: תִּשְׁמַע, אֲנִי מְנַמְנֶמֶת מִדֵּי פַּעַם!"
+_yarn/ep1_cave_finley/line:050_v2cy9o,finley: And these mushrooms are super nutritious.,finley: וְהַפִּטְרִיּוֹת הָאֵלֶּה מַמָּשׁ מְזִינוֹת.
+_yarn/ep1_cave_finley/line:051_0b1b6r,d: Gross!,d: אִיכְס!
+_yarn/ep1_cave_finley/line:052_0lc5jc,d: Mushrooms are disgusting.,d: פִּטְרִיּוֹת זֶה מַגְעִיל.
+_yarn/ep1_cave_finley/line:053_wiek0e,"finley: That's your opinion, detective.","finley: זוֹ דַּעְתְּךָ, בַּלָּשׁ."
+_yarn/ep1_cave_finley/line:054_gd38eq,"d: No, it's a fact.","d: לֹא, זוֹ עֻבְדָּה."
+_yarn/ep1_cave_finley/line:055_f3ozqt,finley: Okay.,finley: טוֹב.
+_yarn/ep1_cave_finley/line:056_35btb4,"d: Anyway, Martin's been super spooked out because he's been hearing weird noises all over the island.","d: בְּכָל אֹפֶן, מַרְטִין מֵת מִפַּחַד כִּי הוּא שׁוֹמֵעַ רְעָשִׁים מוּזָרִים בְּכָל רַחֲבֵי הָאִי."
+_yarn/ep1_cave_finley/line:057_wt9f8x,d: Any idea what the noises could be?,d: יֵשׁ לָךְ מֻשָּׂג מָה יָכוֹל לִגְרֹם לָרְעָשִׁים הָאֵלֶּה?
+_yarn/ep1_cave_finley/line:058_3v6zlk,finley: Hmm...,finley: הְמְמְ...
+_yarn/ep1_cave_finley/line:059_qythqe,finley: I've been listening to my radio while dancing.,finley: אֲנִי מַקְשִׁיבָה לָרַדְיוֹ שֶׁלִּי בִּזְמַן שֶׁאֲנִי רוֹקֶדֶת.
+_yarn/ep1_cave_finley/line:060_2evb0q,d: This cave has a lot of holes!,d: יֵשׁ הֲמוֹן חוֹרִים בַּמְּעָרָה הַזֹּאת!
+_yarn/ep1_cave_finley/line:061_hpsule,d: The sound from your radio could easily travel up to the surface.,d: הַצְּלִילִים מֵהָרַדְיוֹ שֶׁלָּךְ יְכוֹלִים בְּקַלּוּת לַעֲלוֹת עַד פְּנֵי הַשֶּׁטַח.
+_yarn/ep1_cave_finley/line:062_i08jns,"d: I bet it'd sound super warped, too!",d: וּבֶטַח הֵם גַּם נִשְׁמָעִים מַמָּשׁ מְעֻוָּתִים!
+_yarn/ep1_cave_finley/line:063_kuuh2o,d: ...,d: ...
+_yarn/ep1_cave_finley/line:064_9vmlyj,"d: You know you've been trapped in here, right?","d: אַתְּ יוֹדַעַת שֶׁהָיִית כְּלוּאָה פֹּה, כֵּן?"
+_yarn/ep1_cave_finley/line:065_vui30j,d: The cave has been blocked off by rocks.,d: סְלָעִים חָסְמוּ אֶת הַפֶּתַח שֶׁל הַמְּעָרָה.
+_yarn/ep1_cave_finley/line:066_zzl6ln,"finley: Haha, really?","finley: חָה חָה, בֶּאֱמֶת?"
+_yarn/ep1_cave_finley/line:067_h7f2o8,d: Haha.,d: חָה חָה.
+_yarn/ep1_cave_finley/line:068_cbhqgb,d: Yeah.,d: כֵּן.
+_yarn/ep1_cave_finley/line:069_mqqun4,finley: That's so funny.,finley: אֵיזֶה קֶטַע מַצְחִיק.
+_yarn/ep1_cave_finley/line:070_corb31,"d: Yeah, you could have died.","d: כֵּן, הָיִית יְכוֹלָה לָמוּת."
+_yarn/ep1_cave_finley/line:071_ghobhr,finley: Haha.,finley: חָה חָה.
+_yarn/ep1_cave_finley/line:072_gs8low,finley: Then I'd actually be a ghost.,finley: אָז בֶּאֱמֶת הָיִיתִי רוּחַ רְפָאִים.
+_yarn/ep1_cave_finley/line:073_es9cd3,d: I didn't even think of that.,d: עַל זֶה אֲפִלּוּ לֹא חָשַׁבְתִּי.
+_yarn/ep1_cave_finley/line:074_79b1zt,finley: Yeah.,finley: כֵּן.
+_yarn/ep1_cave_finley/line:075_kuuh2o,d: ...,d: ...
+_yarn/ep1_cave_finley/line:076_lraz28,finley: ...,finley: ...
+_yarn/ep1_cave_finley/line:077_p6idxe,d: Haha!,d: חָה חָה!
+_yarn/ep1_cave_finley/line:078_my8rp9,"d: Anyway, we should head back up to the island.","d: בְּכָל אֹפֶן, כְּדַאי שֶׁנַּעֲלֶה בַּחֲזָרָה לָאִי."
+_yarn/ep1_cave_finley/line:079_i5p4dh,finley: Yup!,finley: כֵּן!
+_yarn/ep1_exit_cave_martin/line:000_larkli,martin: ?!?,martin: ?!?
+_yarn/ep1_exit_cave_martin/line:001_zitj2w,martin: Finley?!,martin: פִינְלִי?!
+_yarn/ep1_exit_cave_martin/line:002_2i98f8,finley: Hi Martin!,"finley: הַי, מַרְטִין!"
+_yarn/ep1_exit_cave_martin/line:003_4nzs25,martin: Hi!,martin: הַי!
+_yarn/ep1_exit_cave_martin/line:004_278noi,finley: Hey!,finley: הֵי!
+_yarn/ep1_exit_cave_martin/line:005_4nzs25,martin: Hi!,martin: הַי!
+_yarn/ep1_exit_cave_martin/line:006_sra1mu,martin: What're you doing here?,martin: מָה אַתְּ עוֹשָׂה פֹּה?
+_yarn/ep1_exit_cave_martin/line:007_zg7p7d,finley: I was in the cave!,finley: הָיִיתִי בַּמְּעָרָה!
+_yarn/ep1_exit_cave_martin/line:008_1w5koy,martin: You...what?,martin: אַתְּ... מָה?
+_yarn/ep1_exit_cave_martin/line:009_p79kvj,martin: How did you get in?!,martin: אֵיךְ נִכְנַסְתְּ?!
+_yarn/ep1_exit_cave_martin/line:010_cfcold,martin: It's been sealed up for weeks!,martin: הִיא כְּבָר שָׁבוּעוֹת אֲטוּמָה!
+_yarn/ep1_exit_cave_martin/line:011_odyem6,"finley: Two weeks, to be exact.","finley: שְׁבוּעַיִם, אִם לְדַיֵּק."
+_yarn/ep1_exit_cave_martin/line:012_2abc2v,martin: ...,martin: ...
+_yarn/ep1_exit_cave_martin/line:013_k9ashq,martin: Wait a minute...,martin: רֶגַע אֶחָד...
+_yarn/ep1_exit_cave_martin/line:014_hm26mm,"d: As it turns out, there was never a ghost!",d: מִסְתַּבֵּר שֶׁמֵּעוֹלָם לֹא הָיְתָה כָּאן רוּחַ רְפָאִים!
+_yarn/ep1_exit_cave_martin/line:015_hsl1hx,"d: It was Finley in the cave, all along.",d: זֹאת הָיְתָה פִינְלִי בַּמְּעָרָה כָּל הַזְּמַן.
+_yarn/ep1_exit_cave_martin/line:016_hzoffv,"d: She was so wrapped up in practising, she didn't even notice the cave got caved in!","d: הִיא הָיְתָה כָּל כָּךְ שְׁקוּעָה בָּאִמּוּנִים, שֶׁאֲפִלּוּ לֹא שָׂמָה לֵב שֶׁהַמְּעָרָה קָרְסָה!"
+_yarn/ep1_exit_cave_martin/line:017_8yihyj,d: The noises from her radio carried up to the surface and sounded super spooky.,d: הָרְעָשִׁים מֵהָרַדְיוֹ שֶׁלָּהּ עָלוּ עַד פְּנֵי הַשֶּׁטַח וְנִשְׁמְעוּ מַמָּשׁ מַפְחִידִים.
+_yarn/ep1_exit_cave_martin/line:018_nn6q9u,martin: But...,martin: אֲבָל...
+_yarn/ep1_exit_cave_martin/line:019_139ofc,martin: My ghost books!,martin: הַסְּפָרִים שֶׁלִּי עַל רוּחוֹת רְפָאִים!
+_yarn/ep1_exit_cave_martin/line:020_4ws1oi,martin: I was so sure it was a ghost!,martin: הָיִיתִי כָּל כָּךְ בָּטוּחַ שֶׁזֹּאת רוּחַ רְפָאִים!
+_yarn/ep1_exit_cave_martin/line:021_3wdu8z,"finley: Nope, just me.","finley: לֹא, זֹאת רַק אֲנִי."
+_yarn/ep1_exit_cave_martin/line:022_468x22,"d: It just goes to show, you should never trust books.",d: זֶה רַק מַרְאֶה שֶׁאַף פַּעַם לֹא כְּדַאי לִסְמֹךְ עַל סְפָרִים.
+_yarn/ep1_exit_cave_martin/line:023_vsipgg,d: Always use the internet instead.,d: תָּמִיד עָדִיף לְהִשְׁתַּמֵּשׁ בָּאִינְטֶרְנֶט.
+_yarn/ep1_exit_cave_martin/line:024_ls37gz,"finley: Haha, yeah.","finley: חָה חָה, כֵּן."
+_yarn/ep1_exit_cave_martin/line:025_7cgpxu,"finley: Books are, without exception, factually inaccurate.","finley: בִּסְפָרִים, בְּלִי יוֹצֵא מִן הַכְּלָל, הָעֻבְדּוֹת לֹא מְדֻיָּקוֹת."
+_yarn/ep1_exit_cave_martin/line:026_577gcr,d: Yep.,d: כֵּן.
+_yarn/ep1_exit_cave_martin/line:027_dvut9r,grace: Hi there. Apologies for the interruption.,grace: שָׁלוֹם. סְלִיחָה עַל הַהַפְרָעָה.
+_yarn/ep1_exit_cave_martin/line:028_ab3wxh,grace: I hope you're enjoying the game.,grace: אֲנִי מְקַוָּה שֶׁאַתֶּם נֶהֱנִים מֵהַמִּשְׂחָק.
+_yarn/ep1_exit_cave_martin/line:029_qphc38,grace: I won't keep you for long.,grace: לֹא אֲעַכֵּב אֶתְכֶם זְמַן רַב.
+_yarn/ep1_exit_cave_martin/line:030_j81w8y,"grace: While I agree with The Detective on most issues,","grace: אַף שֶׁאֲנִי מַסְכִּימָה עִם הַבַּלָּשׁ בְּרֹב הַנּוֹשְׂאִים,"
+_yarn/ep1_exit_cave_martin/line:031_0l27dy,grace: There are contexts in which books can be very useful and informative.,grace: יֵשׁ מִקְרִים שֶׁבָּהֶם סְפָרִים יְכוֹלִים לְהוֹעִיל מְאוֹד וּלְסַפֵּק מֵידָע רַב.
+_yarn/ep1_exit_cave_martin/line:032_v48gjk,grace: It's important to check the validity of the author's sources.,grace: חָשׁוּב לִבְדֹּק אֶת אֲמִינוּת הַמְּקוֹרוֹת שֶׁעֲלֵיהֶם הִסְתַּמֵּךְ הַמְּחַבֵּר.
+_yarn/ep1_exit_cave_martin/line:033_ha07a6,grace: And to check the book is up-to-date.,grace: וְגַם לִבְדֹּק שֶׁהַסֵּפֶר עַדְכָּנִי.
+_yarn/ep1_exit_cave_martin/line:034_77gdya,"grace: The internet can also be a useful place to find information,","grace: גַּם הָאִינְטֶרְנֶט יָכוֹל לְשַׁמֵּשׁ מָקוֹר מֵידָע מוֹעִיל,"
+_yarn/ep1_exit_cave_martin/line:035_m1mw0w,grace: But make sure you're getting your information from a trusted site.,grace: אֲבָל וַדְּאוּ שֶׁהַמֵּידָע שֶׁאַתֶּם מְקַבְּלִים מַגִּיעַ מֵאֲתָר אָמִין.
+_yarn/ep1_exit_cave_martin/line:036_36bp0h,grace: Thank you for your time.,grace: תּוֹדָה שֶׁהִקְדַּשְׁתֶּם לִי מִזְּמַנְּכֶם.
+_yarn/ep1_exit_cave_martin/line:037_9a1f9b,grace: Enjoy the rest of the game.,grace: וְהֶמְשֵׁךְ מִשְׂחָק מְהַנֶּה.
+_yarn/ep1_exit_cave_martin/line:038_2x1uxh,"d: So, anyway, as I was saying--","d: אָז בְּכָל אֹפֶן, כְּמוֹ שֶׁאָמַרְתִּי--"
+_yarn/ep1_exit_cave_martin/line:039_gjft7b,d: Books have no place in our society.,d: אֵין לִסְפָרִים מָקוֹם בַּחֶבְרָה שֶׁלָּנוּ.
+_yarn/ep1_exit_cave_martin/line:040_xju8su,martin: Sure thing. That makes a lot of sense.,martin: בֶּטַח. זֶה הֶגְיוֹנִי לְגַמְרֵי.
+_yarn/ep1_exit_cave_martin/line:041_suwnhx,martin: Thank you for opening my eyes to the uselessness of books.,martin: תּוֹדָה שֶׁפָּקַחְתָּ אֶת עֵינַי. עַכְשָׁו אֲנִי מֵבִין שֶׁאֵין שׁוּם תּוֹעֶלֶת בִּסְפָרִים.
+_yarn/ep1_exit_cave_martin/line:042_8zk3vv,d: You're very welcome.,d: בְּשִׂמְחָה רַבָּה.
+_yarn/ep1_exit_cave_martin/line:043_jofmlo,"martin: So, just to be clear...","martin: אָז רֶגַע, רַק שֶׁיִּהְיֶה בָּרוּר..."
+_yarn/ep1_exit_cave_martin/line:044_blkv0k,martin: You were practising for the competition this whole time?,martin: כָּל הַזְּמַן הַזֶּה הִתְאַמַּנְתְּ לַתַּחֲרוּת?
+_yarn/ep1_exit_cave_martin/line:045_i5p4dh,finley: Yup!,finley: כֵּן!
+_yarn/ep1_exit_cave_martin/line:046_aro6vx,finley: I'm in it to win it.,finley: בָּאתִי כְּדֵי לְנַצֵּחַ.
+_yarn/ep1_exit_cave_martin/line:047_3hx1zu,d: I'm still not entirely sure what this dance competition involves...,d: אֲנִי עֲדַיִן לֹא לְגַמְרֵי מֵבִין מַה עוֹשִׂים בְּתַחֲרוּת הָרִקּוּדִים הַזֹּאת...
+_yarn/ep1_exit_cave_martin/line:048_c2eng7,finley: Dance competition.,finley: מִתְחָרִים בְּרִקּוּדִים.
+_yarn/ep1_exit_cave_martin/line:049_dnszmp,martin: Best dancer wins!,martin: מִי שֶׁרוֹקֵד הֲכִי טוֹב מְנַצֵּחַ!
+_yarn/ep1_exit_cave_martin/line:050_6j4a4e,d: Who else is competing?,d: מִי עוֹד מִתְחָרֶה?
+_yarn/ep1_exit_cave_martin/line:051_y1y7by,finley: Hmm...,finley: הְמְמְ...
+_yarn/ep1_exit_cave_martin/line:052_23bne2,finley: That's a good point.,finley: שְׁאֵלָה טוֹבָה.
+_yarn/ep1_exit_cave_martin/line:053_fq64mj,"finley: Just us, I guess!","finley: רַק שְׁנֵינוּ, נִרְאֶה לִי!"
+_yarn/ep1_exit_cave_martin/line:054_87tz0e,martin: Don't forget Mo the mouse!,martin: אַל תִּשְׁכְּחִי אֶת מוֹ הָעַכְבָּר!
+_yarn/ep1_exit_cave_martin/line:055_0nc1vc,finley: Who?,finley: מִי?
+_yarn/ep1_exit_cave_martin/line:056_jx4170,martin: One of the ghost scientists.,martin: אֶחָד מִמַּדְעֲנֵי רוּחוֹת הָרְפָאִים.
+_yarn/ep1_exit_cave_martin/line:057_e2ovif,finley: The what?,finley: אֶחָד מִמָּה?
+_yarn/ep1_exit_cave_martin/line:058_vtdatj,martin: Don't worry about it.,martin: לֹא מְשַׁנֶּה.
+_yarn/ep1_exit_cave_martin/line:059_ighii3,finley: I think we need more entrants...,finley: נִרְאֶה לִי שֶׁאֲנַחְנוּ צְרִיכִים עוֹד מִשְׁתַּתְּפִים...
+_yarn/ep1_exit_cave_martin/line:060_ve1ojb,d: I know a few hard-working friends who could use a good boogie.,d: אֲנִי מַכִּיר כַּמָּה חֲבֵרִים שֶׁעוֹבְדִים קָשֶׁה. לֹא יַזִּיק לָהֶם לְנַעֵר קְצָת אֶת הַגּוּף.
+_yarn/ep1_exit_cave_martin/line:061_wn9dv6,d: But they won't be here tomorrow.,d: אֲבָל מָחָר הֵם כְּבָר לֹא יִהְיוּ פֹּה.
+_yarn/ep1_exit_cave_martin/line:062_6njext,finley: Well... let's move the competition to TODAY!,finley: אָז... בּוֹאוּ נַקְדִּים אֶת הַתַּחֲרוּת לְהַיּוֹם!
+_yarn/ep1_exit_cave_martin/line:063_26i0uc,d: Yeah!!!,d: כֵּן!!!
+_yarn/ep1_exit_cave_martin/line:064_pvp1hr,martin: Yeah!!!,martin: כֵּן!!!
+_yarn/ep1_exit_cave_martin/line:065_bp8r9g,finley: Yeah!!,finley: כֵּן!!
+_yarn/ep1_exit_cave_martin/line:066_hz6e0v,"martin: Before we dance, I just wanna say...","martin: לִפְנֵי שֶׁנִּרְקֹד, אֲנִי רַק רוֹצֶה לוֹמַר..."
+_yarn/ep1_exit_cave_martin/line:067_mrpfbh,"martin: Thanks for solving the mystery, detective.","martin: תּוֹדָה שֶׁפָּתַרְתָּ אֶת הַתַּעֲלוּמָה, בַּלָּשׁ."
+_yarn/ep1_exit_cave_martin/line:068_9ftgca,d: No problem at all!,d: אֵין שׁוּם בְּעָיָה!
+_yarn/ep1_exit_cave_martin/line:069_sryo9m,d: I had a lot of help.,d: קִבַּלְתִּי הַרְבֵּה עֶזְרָה.
+_yarn/ep1_exit_cave_martin/line:070_xksr8k,d: Larry figured out where the noises were coming from.,d: לָארִי גִּלָּה מֵאֵיפֹה בָּאוּ הָרְעָשִׁים.
+_yarn/ep1_exit_cave_martin/line:071_czdfy4,martin: Larry...,martin: לָארִי...
+_yarn/ep1_exit_cave_martin/line:072_2vgtbt,martin: Is that the lobster? The one that talks over everybody?,martin: זֶה הַלּוֹבְּסְטֶר? זֶה שֶׁנִּכְנָס לְכֻלָּם לַדְּבָרִים?
+_yarn/ep1_exit_cave_martin/line:073_577gcr,d: Yep.,d: כֵּן.
+_yarn/ep1_exit_cave_martin/line:074_zi1b9j,martin: Well... I'll give my thanks to Larry too.,martin: טוֹב... אָז אֲנִי אוֹדֶה גַּם לְלָארִי.
+_yarn/ep1_exit_cave_martin/line:075_25mfil,"d: So, shall we boogie?","d: אָז מָה, נְנַעֵר קְצָת אֶת הַגּוּף?"
+_yarn/ep1_exit_cave_martin/line:076_2d6023,martin: Let's go!,martin: קָדִימָה!
+_yarn/ep1_island_lobster/line:000_rhspgq,larry: More questions?,larry: עוֹד שְׁאֵלוֹת?
+_yarn/ep1_island_lobster/line:001_mygnub,"larry: Hi, it's me, Larry.","larry: הַי, זֶה אֲנִי, לָארִי."
+_yarn/ep1_island_lobster/line:002_066phl,d: Hel--,d: שָׁל--
+_yarn/ep1_island_lobster/line:003_i5h7x5,larry: I did not do it.,larry: זֶה לֹא אֲנִי.
+_yarn/ep1_island_lobster/line:004_hu2gci,d: Huh?,d: מָה?
+_yarn/ep1_island_lobster/line:005_zwcior,larry: The noises are NOT coming from me.,larry: הָרְעָשִׁים לֹא בָּאִים מִמֶּנִּי.
+_yarn/ep1_island_lobster/line:006_wxbc5v,d: I didn't--,d: לֹא אָמַרְ--
+_yarn/ep1_island_lobster/line:007_vtzpzi,"larry: I, Larry,","larry: אֲנִי, לָארִי,"
+_yarn/ep1_island_lobster/line:008_uk3ge5,larry: DID NOT,larry: בְּשׁוּם פָּנִים וָאֹפֶן לֹא
+_yarn/ep1_island_lobster/line:009_8lok52,larry: make these spooky noises.,larry: עָשִׂיתִי אֶת הָרְעָשִׁים הַמַּפְחִידִים הָאֵלֶּה.
+_yarn/ep1_island_lobster/line:010_2ys6fe,"d: That's, like, more suspicious somehow.","d: אֵיכְשֶׁהוּ זֶה, כְּאִלּוּ, עוֹד יוֹתֵר חָשׁוּד."
+_yarn/ep1_island_lobster/line:011_hqtm2v,larry: WHAT?!,larry: מָה?!
+_yarn/ep1_island_lobster/line:012_2o7kwj,larry: Are you even listening?,larry: אַתָּה בִּכְלָל מַקְשִׁיב?
+_yarn/ep1_island_lobster/line:013_kf6apf,larry: I said I didn't make the noises!,larry: אָמַרְתִּי שֶׁלֹּא עָשִׂיתִי אֶת הָרְעָשִׁים!
+_yarn/ep1_island_lobster/line:014_nslpb7,d: No I heard! I just--,"d: לֹא, שָׁמַעְתִּי! אֲנִי רַק--"
+_yarn/ep1_island_lobster/line:015_d3n4rk,larry: I don't like being accused like this!,larry: אֲנִי לֹא אוֹהֵב שֶׁמַּאֲשִׁימִים אוֹתִי כָּכָה!
+_yarn/ep1_island_lobster/line:016_g0fl54,d: I'm not accusing yo--,d: אֲנִי לֹא מַאֲשִׁים אוֹתְ--
+_yarn/ep1_island_lobster/line:017_lufmcr,"larry: Oh, you're not?","larry: אָה, לֹא?"
+_yarn/ep1_island_lobster/line:018_w6bo2p,larry: That's such a relief.,larry: אֵיזוֹ הֲקָלָה.
+_yarn/ep1_island_lobster/line:019_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_lobster/line:020_86m0x0,larry: ...,larry: ...
+_yarn/ep1_island_lobster/line:021_y83jqb,d: Can I--,d: אֶפְשָׁר--
+_yarn/ep1_island_lobster/line:022_ajo88e,larry: Are you gonna ask me questions?,larry: אַתָּה הוֹלֵךְ לִשְׁאֹל אוֹתִי שְׁאֵלוֹת?
+_yarn/ep1_island_lobster/line:023_rki7sr,d: Ye--,d: כֵּ--
+_yarn/ep1_island_lobster/line:024_h13keu,"larry: Ask me them! The questions, I mean!","larry: שְׁאַל אוֹתִי אוֹתָן! אֶת הַשְּׁאֵלוֹת, זֹאת אוֹמֶרֶת!"
+_yarn/ep1_island_lobster/line:025_dmiyyf,The noises...,הָרְעָשִׁים...
+_yarn/ep1_island_lobster/line:026_x1kqed,Ingredients...,הַמַּרְכִּיבִים...
+_yarn/ep1_island_lobster/line:027_knim5t,d: Can you list the ingredients for the explosive device agai--,d: תּוּכַל לְפָרֵט אֶת הַמַּרְכִּיבִים שֶׁל מִטְעַן הַנֶּפֶץ עוֹד פַּ--
+_yarn/ep1_island_lobster/line:028_cby4ju,Explosion... <dont_track>,פִּיצוּץ... <dont_track>
+_yarn/ep1_island_lobster/line:029_cnynoy,Nothing right now. <dont_track>,שׁוּם דָּבָר כָּרֶגַע. <dont_track>
+_yarn/ep1_island_lobster/line:030_3dssm9,d: I'm good thanks!,"d: הַכֹּל בְּסֵדֶר, תּוֹדָה!"
+_yarn/ep1_island_lobster/line:031_zzk8j7,d: What can you tell me about the noi--,d: מָה אַתָּה יָכוֹל לְסַפֵּר לִי עַל הָרְעָ--
+_yarn/ep1_island_lobster/line:032_ruxu8r,"larry: Firstly, I am NOT THE ONE MAKING THEM.","larry: קֹדֶם כֹּל, לֹא אֲנִי זֶה שֶׁעוֹשֶׂה אוֹתָם."
+_yarn/ep1_island_lobster/line:033_577gcr,d: Yep.,d: כֵּן.
+_yarn/ep1_island_lobster/line:034_emozvu,larry: But I know where they're coming from.,larry: אֲבָל אֲנִי יוֹדֵעַ מֵאֵיפֹה הֵם בָּאִים.
+_yarn/ep1_island_lobster/line:035_zp3x9l,d: ?!?!,d: ?!?!
+_yarn/ep1_island_lobster/line:036_gvut33,d: What?!,d: מָה?!
+_yarn/ep1_island_lobster/line:037_czu1k4,larry: They're coming from the cave in the forest.,larry: הֵם בָּאִים מֵהַמְּעָרָה שֶׁבַּיַּעַר.
+_yarn/ep1_island_lobster/line:038_f3n2dm,d: Why haven't you told anyone?,d: לָמָּה לֹא סִפַּרְתָּ לְאַף אֶחָד?
+_yarn/ep1_island_lobster/line:039_o3sgyx,larry: Nobody listens to me.,larry: אַף אֶחָד לֹא מַקְשִׁיב לִי.
+_yarn/ep1_island_lobster/line:040_254bjb,"larry: They say stuff like ""Well Larry, if you won't listen to us we won't listen to you!""","larry: הֵם אוֹמְרִים דְּבָרִים כְּמוֹ ״טוֹב, לָארִי, אִם לֹא תַּקְשִׁיב לָנוּ, לֹא נַקְשִׁיב לְךָ!״"
+_yarn/ep1_island_lobster/line:041_wovcrg,"larry: Which is so weird, because I DO LISTEN.","larry: וְזֶה מַמָּשׁ מוּזָר, כִּי אֲנִי כֵּן מַקְשִׁיב."
+_yarn/ep1_island_lobster/line:042_wj4sp5,d: Maybe they mea--,d: אוּלַי הֵם מִתְכַּוְּ--
+_yarn/ep1_island_lobster/line:043_u70r3m,larry: I am a really great listener.,larry: אֲנִי יוֹדֵעַ לְהַקְשִׁיב מְצֻיָּן.
+_yarn/ep1_island_lobster/line:044_fs0f8a,d: So how do we get into the cave?,d: אָז אֵיךְ נִכְנָסִים לַמְּעָרָה?
+_yarn/ep1_island_lobster/line:045_675px8,"larry: Well, I need a few things.","larry: טוֹב, אֲנִי צָרִיךְ כַּמָּה דְּבָרִים."
+_yarn/ep1_island_lobster/line:046_fpyvwn,larry: To get through there you'll need some sort of explosive device.,larry: כְּדֵי לַעֲבֹר שָׁם תִּצְטָרֵךְ אֵיזֶה מִטְעַן נֶפֶץ.
+_yarn/ep1_island_lobster/line:047_7jxk9y,d: Is that safe?,d: זֶה בָּטוּחַ?
+_yarn/ep1_island_lobster/line:048_z6u4is,"larry: We're dealing with ghosts here, Detective. None of this is safe.","larry: יֵשׁ לָנוּ פֹּה עֵסֶק עִם רוּחוֹת רְפָאִים, בַּלָּשׁ. שׁוּם דָּבָר פֹּה לֹא בָּטוּחַ."
+_yarn/ep1_island_lobster/line:049_ngn3wi,"larry: Anyway, I'll need a few things.","larry: בְּכָל אֹפֶן, אֶצְטָרֵךְ כַּמָּה דְּבָרִים."
+_yarn/ep1_island_lobster/line:050_luo3x0,larry: I looked up an explosive recipe in one of the old chemistry books.,larry: מָצָאתִי מַתְכּוֹן לְחֹמֶר נֶפֶץ בְּאַחַד מִסִּפְרֵי הַכִּימְיָה הַיְּשָׁנִים.
+_yarn/ep1_island_lobster/line:051_6sz5ib,"larry: I need <highlight>toothpaste</highlight>, some <highlight>wool</highlight>, a chunk of pure <highlight>gold</highlight>, and some <highlight>pasta</highlight>.","larry: אֲנִי צָרִיךְ <highlight>מִשְׁחַת שִׁנַּיִם</highlight>, קְצָת <highlight>צֶמֶר</highlight>, גּוּשׁ <highlight>זָהָב</highlight> טָהוֹר וּקְצָת <highlight>פַּסְטָה</highlight>."
+_yarn/ep1_island_lobster/line:052_c2ulq8,"d: Oh, so the normal explosive ingredients then.","d: אָה, אָז הַמַּרְכִּיבִים הָרְגִילִים שֶׁל חֹמֶר נֶפֶץ."
+_yarn/ep1_island_lobster/line:053_9h8vd3,d: Just the standard explosive recipe.,d: סְתָם הַמַּתְכּוֹן הָרָגִיל לְחֹמֶר נֶפֶץ.
+_yarn/ep1_island_lobster/line:054_2h8aql,"larry: Yes. If you wanna get into that cave, bring me those ingredients!","larry: כֵּן. אִם אַתָּה רוֹצֶה לְהִכָּנֵס לַמְּעָרָה הַזֹּאת, תָּבִיא לִי אֶת הַמַּרְכִּיבִים הָאֵלֶּה!"
+_yarn/ep1_island_lobster/line:055_g29x09,d: I'll do my best.,d: אֶעֱשֶׂה כְּמֵיטַב יְכָלְתִּי.
+_yarn/ep1_island_lobster/line:056_wlv1f1,"larry: <highlight>Toothpaste</highlight>,","larry: <highlight>מִשְׁחַת שִׁנַּיִם</highlight>,"
+_yarn/ep1_island_lobster/line:057_1lgmoh,"larry: Some <highlight>wool</highlight>,","larry: קְצָת <highlight>צֶמֶר</highlight>,"
+_yarn/ep1_island_lobster/line:058_n1b58a,"larry: A chunk of pure <highlight>gold</highlight>,","larry: גּוּשׁ <highlight>זָהָב</highlight> טָהוֹר,"
+_yarn/ep1_island_lobster/line:059_dfq1p4,larry: And some <highlight>pasta</highlight>.,larry: וּקְצָת <highlight>פַּסְטָה</highlight>.
+_yarn/ep1_island_lobster/line:060_gszwsj,d: Thanks!,d: תּוֹדָה!
+_yarn/ep1_island_lobster/line:061_usauzb,d: Let's make some dynamite!,d: בּוֹא נָכִין דִּינָמִיט!
+_yarn/ep1_island_lobster/line:062_zlkwce,larry: Let's see...,larry: בּוֹא נִרְאֶה...
+_yarn/ep1_island_lobster/line:063_c4kel0,larry: Wow!!,larry: וָאוּ!!
+_yarn/ep1_island_lobster/line:064_vfmqj1,larry: You got everything?!,larry: הִשַּׂגְתָּ אֶת הַכֹּל?!
+_yarn/ep1_island_lobster/line:065_bej4b4,d: Yup!,d: כֵּן!
+_yarn/ep1_island_lobster/line:066_vczw38,larry: Amazing!!,larry: מַדְהִים!!
+_yarn/ep1_island_lobster/line:067_cxib9j,larry: Shall we make some dynamite?,larry: שֶׁנָּכִין דִּינָמִיט?
+_yarn/ep1_island_lobster/line:068_x1uhwp,Not yet...,עוֹד לֹא...
+_yarn/ep1_island_lobster/line:069_f66ppg,d: I'll come back soon!,d: אֲנִי אַחֲזֹר בְּקָרוֹב!
+_yarn/ep1_island_lobster/line:070_uvr9wo,Yes!,כֵּן!
+_yarn/ep1_island_lobster/line:071_mkwz8h,d: Let's do it!,"d: יָאלְלָה, מַתְחִילִים!"
+_yarn/ep1_island_lobster/line:072_16jvlv,"larry: Nice! I'll cook up some dynamite and we can get explodin', baby!","larry: מְעֻלֶּה! אֲנִי אֲבַשֵּׁל לָנוּ קְצָת דִּינָמִיט וְנַתְחִיל לְפוֹצֵץ, בֵּייבִּי!"
+_yarn/ep1_island_lobster/line:073_e4vkv9,larry: Not yet detective! we still need...,"larry: עוֹד לֹא, בַּלָּשׁ! עֲדַיִן חָסֵר לָנוּ..."
+_yarn/ep1_island_lobster/line:074_3pe79f,"larry: You're on the right track, but we still need...","larry: אַתָּה בַּדֶּרֶךְ הַנְּכוֹנָה, אֲבָל עוֹד חָסֵר לָנוּ..."
+_yarn/ep1_island_lobster/line:075_mgpssq,larry: <highlight>Toothpaste</highlight>...,larry: <highlight>מִשְׁחַת שִׁנַּיִם</highlight>...
+_yarn/ep1_island_lobster/line:076_ipgzam,larry: Some <highlight>wool</highlight>...,larry: קְצָת <highlight>צֶמֶר</highlight>...
+_yarn/ep1_island_lobster/line:077_2uitun,larry: Uh... <highlight>Gold</highlight>...,larry: אֶה... <highlight>זָהָב</highlight>...
+_yarn/ep1_island_lobster/line:078_7t4g9v,larry: <highlight>Pasta</highlight>...,larry: <highlight>פַּסְטָה</highlight>...
+_yarn/ep1_island_lobster/line:079_7t4bmr,larry: If you get those things we can get cookin'!,larry: אִם תַּשִּׂיג אֶת כָּל אֵלֶּה נוּכַל לְהַתְחִיל לְבַשֵּׁל!
+_yarn/ep1_island_monkey/line:000_4pemk5,"mm: Questions, yes!","mm: שְׁאֵלוֹת, כֵּן!"
+_yarn/ep1_island_monkey/line:001_4stt77,mm: Ah! You finally made it! Thanks for coming on such short notice.,mm: אָה! סוֹף סוֹף הִגַּעְתָּ! תּוֹדָה שֶׁבָּאתָ בְּהַתְרָאָה קְצָרָה כָּל כָּךְ.
+_yarn/ep1_island_monkey/line:002_x9aw80,mm: I've heard so much about your adventures! I'm a huge fan.,mm: שָׁמַעְתִּי כָּל כָּךְ הַרְבֵּה עַל הַהַרְפַּתְקָאוֹת שֶׁלְּךָ! אֲנִי מַעֲרִיץ שָׂרוּף.
+_yarn/ep1_island_monkey/line:003_qb0fv0,"d: Wow, that's very kind of you.","d: וָאוּ, זֶה מַמָּשׁ נֶחְמָד מִצִּדְּךָ."
+_yarn/ep1_island_monkey/line:004_1mt7co,"mm: When you figured out who was behind the forest theft in Witchtown, I couldn't believe it!","mm: כְּשֶׁגִּלִּיתָ מִי עָמַד מֵאֲחוֹרֵי גְּנֵבַת הַיַּעַר בְּעִיר הַמְּכַשֵּׁפוֹת, לֹא הֶאֱמַנְתִּי!"
+_yarn/ep1_island_monkey/line:005_wqoa4h,mm: I thought nobody would ever solve that mystery.,mm: חָשַׁבְתִּי שֶׁאַף אֶחָד לְעוֹלָם לֹא יִפְתֹּר אֶת הַתַּעֲלוּמָה הַזֹּאת.
+_yarn/ep1_island_monkey/line:006_xhf142,mm: I mean who steals an entire forest?!,"mm: כְּאִלּוּ, מִי גּוֹנֵב יַעַר שָׁלֵם?!"
+_yarn/ep1_island_monkey/line:007_d1105o,"d: Oh, you've been following my blog posts?","d: אָה, אַתָּה עוֹקֵב אַחֲרֵי הַפּוֹסְטִים שֶׁלִּי בַּבְּלוֹג?"
+_yarn/ep1_island_monkey/line:008_7bj2ml,mm: Yes! I'm MysteryMonkey49! I comment ALL THE TIME!,mm: כֵּן! אֲנִי קוֹף הַתַּעֲלוּמוֹת49! אֲנִי מֵגִיב כָּל הַזְּמַן!
+_yarn/ep1_island_monkey/line:009_fwdeps,mm: I even made a funny joke once and you responded!,mm: פַּעַם אֲפִלּוּ כָּתַבְתִּי בְּדִיחָה מַצְחִיקָה וְעָנִיתָ לִי!
+_yarn/ep1_island_monkey/line:010_wyluvx,"d: Of course, I remember! Hi MysteryMonkey49.","d: בֶּטַח, אֲנִי זוֹכֵר! הַי, קוֹף הַתַּעֲלוּמוֹת49."
+_yarn/ep1_island_monkey/line:011_9ij2sr,"mm: Please, MysteryMonkey49 is my online name.","mm: בְּחַיֶּיךָ, קוֹף הַתַּעֲלוּמוֹת49 זֶה הַשֵּׁם שֶׁלִּי בָּרֶשֶׁת."
+_yarn/ep1_island_monkey/line:012_byp3y2,mm: You can just call me MysteryMonkey.,mm: אַתָּה יָכוֹל לִקְרֹא לִי פָּשׁוּט קוֹף הַתַּעֲלוּמוֹת.
+_yarn/ep1_island_monkey/line:013_zieibd,d: Of course! Can I ask you some questions about this case?,d: כַּמּוּבָן! אֶפְשָׁר לִשְׁאֹל אוֹתְךָ כַּמָּה שְׁאֵלוֹת עַל הַתִּיק הַזֶּה?
+_yarn/ep1_island_monkey/line:014_qzlohf,"mm: Questions, yes!","mm: שְׁאֵלוֹת, כֵּן!"
+_yarn/ep1_island_monkey/line:015_xvkow2,mm: What would you like to know?,mm: מָה תִּרְצֶה לָדַעַת?
+_yarn/ep1_island_monkey/line:016_nmwxrb,The resident...,תּוֹשַׁב הָאִי...
+_yarn/ep1_island_monkey/line:017_2edzu7,Where to start...,מֵאֵיפֹה לְהַתְחִיל...
+_yarn/ep1_island_monkey/line:018_9els7z,Dance styles...,סִגְנוֹנוֹת רִקּוּד...
+_yarn/ep1_island_monkey/line:019_cnynoy,Nothing right now. <dont_track>,שׁוּם דָּבָר כָּרֶגַע. <dont_track>
+_yarn/ep1_island_monkey/line:020_gpfa7e,d: I think I'll come back later after some investigation.,"d: נִרְאֶה לִי שֶׁאַחֲזֹר אַחַר כָּךְ, אַחֲרֵי שֶׁאֶחְקֹר קְצָת."
+_yarn/ep1_island_monkey/line:021_t6zb2j,mm: See ya round.,mm: נִתְרָאֶה בַּסְּבִיבָה.
+_yarn/ep1_island_monkey/line:022_derpxq,d: May I ask who the resident of this island is?,d: אֶפְשָׁר לִשְׁאֹל מִי גָּר בָּאִי הַזֶּה?
+_yarn/ep1_island_monkey/line:023_eiwwp7,"mm: Ah, that'd be Martin. You can find him hiding in the forest. He thinks the ghost can't catch him there.","mm: אָה, זֶה מַרְטִין. הוּא מִתְחַבֵּא בַּיַּעַר. הוּא חוֹשֵׁב שֶׁהָרוּחַ לֹא תּוּכַל לִתְפֹּס אוֹתוֹ שָׁם."
+_yarn/ep1_island_monkey/line:024_c7pidv,"d: Hmm, very interesting. I'll investigate.","d: הְמְמְ, מְעַנְיֵן מְאוֹד. אֲנִי אֶחְקֹר אֶת הָעִנְיָן."
+_yarn/ep1_island_monkey/line:025_dmxmr0,d: Who should I talk to first?,d: עִם מִי כְּדַאי לִי לְדַבֵּר קֹדֶם?
+_yarn/ep1_island_monkey/line:026_9sejmp,mm: You're talking to me already!,mm: אִתִּי אַתָּה כְּבָר מְדַבֵּר!
+_yarn/ep1_island_monkey/line:027_kbmvfb,d: Okay! Who should I talk to second?,d: טוֹב! וְעִם מִי כְּדַאי לִי לְדַבֵּר אַחֲרֶיךָ?
+_yarn/ep1_island_monkey/line:028_h8h2ku,mm: Hmm...,mm: הְמְמְ...
+_yarn/ep1_island_monkey/line:029_kqa3zm,"mm: Larry, the tall red one!","mm: לָארִי, הַגָּבוֹהַּ הָאָדֹם!"
+_yarn/ep1_island_monkey/line:030_fgs9gv,mm: He always wants to meet new people.,mm: הוּא תָּמִיד רוֹצֶה לְהַכִּיר אֲנָשִׁים חֲדָשִׁים.
+_yarn/ep1_island_monkey/line:031_90mogm,mm: Although...,mm: בְּעֶצֶם...
+_yarn/ep1_island_monkey/line:032_kgw6h6,mm: I think mostly he wants new people to meet him.,mm: נִרְאֶה לִי שֶׁהוּא בְּעִקָּר רוֹצֶה שֶׁאֲנָשִׁים חֲדָשִׁים יַכִּירוּ אוֹתוֹ.
+_yarn/ep1_island_monkey/line:033_prr46m,mm: Not so much the other way around.,mm: פָּחוֹת לְהֵפֶךְ.
+_yarn/ep1_island_monkey/line:034_sq4kar,d: I'll check it out! Thanks!,d: אֲנִי אֶבְדֹּק אֶת זֶה! תּוֹדָה!
+_yarn/ep1_island_monkey/line:035_3sicn6,"d: Hey, so uhh... You uhh...","d: תַּגִּיד, אָז אֶה... אַתָּה אֶה..."
+_yarn/ep1_island_monkey/line:036_o6dxl7,mm: ?,mm: ?
+_yarn/ep1_island_monkey/line:037_m6wdho,d: You like... dancing? And umm... dance styles?,d: אַתָּה אוֹהֵב... לִרְקֹד? וְאֶמְמְ... סִגְנוֹנוֹת רִקּוּד?
+_yarn/ep1_island_monkey/line:038_v3p50o,mm: I don't understand.,mm: אֲנִי לֹא מֵבִין.
+_yarn/ep1_island_monkey/line:039_bc6mdb,d: Uhh...,d: אֶה...
+_yarn/ep1_island_monkey/line:040_rqeoh1,"mm: I like dancing a lot, if that's what you're asking?","mm: אֲנִי מְאוֹד אוֹהֵב לִרְקֹד, אִם זֶה מַה שֶּׁאַתָּה שׁוֹאֵל?"
+_yarn/ep1_island_monkey/line:041_4hlw25,d: Yeah! Kind of.,d: כֵּן! בְּעֵרֶךְ.
+_yarn/ep1_island_monkey/line:042_kgvq3c,d: What type of dancing do you like the best?,d: אֵיזֶה סוּג שֶׁל רִקּוּד אַתָּה הֲכִי אוֹהֵב?
+_yarn/ep1_island_monkey/line:043_11terg,"mm: Well, I basically only have one move.","mm: טוֹב, בְּעִקָּרוֹן יֵשׁ לִי רַק תְּנוּעָה אַחַת."
+_yarn/ep1_island_monkey/line:044_u1oy35,"d: Yeah, but like...","d: כֵּן, אֲבָל כְּאִלּוּ..."
+_yarn/ep1_island_monkey/line:045_cn97po,"d: Uh, if you saw someone dancing...","d: אֶה, אִם הָיִיתָ רוֹאֶה מִישֶׁהוּ רוֹקֵד..."
+_yarn/ep1_island_monkey/line:046_zxuf0l,"d: In what scenario would you most likely be like ""this is such a great dance!""",d: בְּאֵיזֶה מַצָּב הֲכִי סָבִיר שֶׁתַּגִּיד ״אֵיזֶה רִקּוּד נֶהְדָּר!״
+_yarn/ep1_island_monkey/line:047_6922kn,mm: What?,mm: מָה?
+_yarn/ep1_island_monkey/line:048_p3ygtf,d: I guess what I'm trying to ask is...What dance style do you like the best?,d: נִרְאֶה לִי שֶׁמַּה שֶּׁאֲנִי מְנַסֶּה לִשְׁאֹל זֶה... אֵיזֶה סִגְנוֹן רִקּוּד אַתָּה הֲכִי אוֹהֵב?
+_yarn/ep1_island_monkey/line:049_69u8rt,mm: Oh! Hmm...,mm: אוֹ! הְמְמְ...
+_yarn/ep1_island_monkey/line:050_r74e21,mm: I think breakdancing is so neat!,mm: בְּרֵייקְדַאנְס זֶה כָּל כָּךְ מַגְנִיב בְּעֵינַי!
+_yarn/ep1_island_monkey/line:051_9fhl7g,"mm: If I saw someone break dancing, wow! I would swoon.","mm: אִם הָיִיתִי רוֹאֶה מִישֶׁהוּ רוֹקֵד בְּרֵייקְדַאנְס, וָאוּ! הָיִיתִי מִתְעַלֵּף."
+_yarn/ep1_island_monkey/line:052_ws2esy,mm: I would even go so far to say...,mm: אֲנִי אֲפִלּוּ אַרְחִיק לֶכֶת וְאֹמַר...
+_yarn/ep1_island_monkey/line:053_lns32k,"mm: If I saw someone breakdance, I would be so deeply impressed,","mm: אִם הָיִיתִי רוֹאֶה מִישֶׁהוּ רוֹקֵד בְּרֵייקְדַאנְס, הָיִיתִי מִתְרַשֵּׁם כָּל כָּךְ,"
+_yarn/ep1_island_monkey/line:054_37nsul,mm: That I would want to hang out with them at all times forever.,mm: שֶׁהָיִיתִי רוֹצֶה לְבַלּוֹת אִתּוֹ כָּל הַזְּמַן לָנֶצַח.
+_yarn/ep1_island_monkey/line:055_56a1b7,d: That's great!,d: זֶה נֶהֱדָר!
+_yarn/ep1_island_monkey/line:056_gj4k3c,d: Sorry for such a strange question.,d: סְלִיחָה עַל הַשְּׁאֵלָה הַמּוּזָרָה.
+_yarn/ep1_island_monkey/line:057_u8bnwr,mm: That's okay! I'm sure it's important to the case.,mm: זֶה בְּסֵדֶר! אֲנִי בָּטוּחַ שֶׁזֶּה חָשׁוּב לַחֲקִירָה.
+_yarn/ep1_island_monkey/line:058_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_monkey/line:059_xop8qa,"d: Anyway, I'll see you later!","d: בְּכָל אֹפֶן, נִתְרָאֶה אַחַר כָּךְ!"
+_yarn/ep1_island_monkey/line:060_5uxjxk,mm: Bye!,mm: בַּי!
+_yarn/ep1_island_mouse/line:000_4ca75x,mo: You have some questions?,mo: יֵשׁ לְךָ כַּמָּה שְׁאֵלוֹת?
+_yarn/ep1_island_mouse/line:001_24gk7t,mo: ...,mo: ...
+_yarn/ep1_island_mouse/line:002_spjh86,d: Hi.,d: הַי.
+_yarn/ep1_island_mouse/line:003_3s0e8a,mo: Hello.,mo: שָׁלוֹם.
+_yarn/ep1_island_mouse/line:004_a2mujd,d: Are you okay?,d: אַתָּה בְּסֵדֶר?
+_yarn/ep1_island_mouse/line:005_24gk7t,mo: ...,mo: ...
+_yarn/ep1_island_mouse/line:006_mz6grc,mo: Yes.,mo: כֵּן.
+_yarn/ep1_island_mouse/line:007_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_mouse/line:008_5k6elk,d: Are you sure?,d: אַתָּה בָּטוּחַ?
+_yarn/ep1_island_mouse/line:009_qxri67,mo: Well...,mo: טוֹב...
+_yarn/ep1_island_mouse/line:010_j3j524,mo: I have just never talked to a detective before.,mo: פָּשׁוּט אַף פַּעַם עוֹד לֹא דִּבַּרְתִּי עִם בַּלָּשׁ.
+_yarn/ep1_island_mouse/line:011_5rw8qq,mo: I've heard so many nice things about you.,mo: שָׁמַעְתִּי עָלֶיךָ כָּל כָּךְ הַרְבֵּה דְּבָרִים טוֹבִים.
+_yarn/ep1_island_mouse/line:012_l9lx6j,mo: I don't want to be embarrassing.,mo: לֹא בָּא לִי לַעֲשׂוֹת פָּדִיחוֹת.
+_yarn/ep1_island_mouse/line:013_tobpov,d: ?!?,d: ?!?
+_yarn/ep1_island_mouse/line:014_qm4od2,mo: If I am embarrassing that would be very bad.,mo: אִם אֶעֱשֶׂה פָּדִיחוֹת זֶה יִהְיֶה רַע מְאוֹד.
+_yarn/ep1_island_mouse/line:015_0xggk5,d: You're not embarrassing!,d: אַתָּה לֹא עוֹשֶׂה פָּדִיחוֹת!
+_yarn/ep1_island_mouse/line:016_o1f21b,mo: That's very good news.,mo: אֵלֶּה חֲדָשׁוֹת טוֹבוֹת מְאוֹד.
+_yarn/ep1_island_mouse/line:017_u9zacs,mo: But the conversation isn't over. There's still time.,mo: אֲבָל הַשִּׂיחָה עוֹד לֹא נִגְמְרָה. יֵשׁ עוֹד זְמַן.
+_yarn/ep1_island_mouse/line:018_lsek21,mo: I have to be careful.,mo: אֲנִי צָרִיךְ לְהִזָּהֵר.
+_yarn/ep1_island_mouse/line:019_0g8s3f,d: Oh.,d: אָה.
+_yarn/ep1_island_mouse/line:020_cgfsw1,"d: Well, is it okay if I ask some questions?",d: אָז זֶה בְּסֵדֶר אִם אֶשְׁאַל כַּמָּה שְׁאֵלוֹת?
+_yarn/ep1_island_mouse/line:021_azdxjh,mo: You have some questions?,mo: יֵשׁ לְךָ כַּמָּה שְׁאֵלוֹת?
+_yarn/ep1_island_mouse/line:022_aqrq0l,mo: Questions. Yes.,mo: שְׁאֵלוֹת. כֵּן.
+_yarn/ep1_island_mouse/line:023_2vww9g,You're nervous...,אַתָּה לָחוּץ...
+_yarn/ep1_island_mouse/line:024_ik9rzy,The ghost...,רוּחַ הָרְפָאִים...
+_yarn/ep1_island_mouse/line:025_whh0he,That bottle...,הַבַּקְבּוּק הַזֶּה...
+_yarn/ep1_island_mouse/line:026_hw2kbl,Dance styles...,סִגְנוֹנוֹת רִקּוּד...
+_yarn/ep1_island_mouse/line:027_cnynoy,Nothing right now. <dont_track>,שׁוּם דָּבָר כָּרֶגַע. <dont_track>
+_yarn/ep1_island_mouse/line:028_kgoa4k,d: I'll come back later.,d: אֲנִי אַחֲזֹר אַחַר כָּךְ.
+_yarn/ep1_island_mouse/line:029_364zz8,"d: You seem very nervous, may I ask why?","d: אַתָּה נִרְאֶה מְאוֹד לָחוּץ, אֶפְשָׁר לִשְׁאֹל לָמָּה?"
+_yarn/ep1_island_mouse/line:030_ki3hc3,mo: Uh...,mo: אֶה...
+_yarn/ep1_island_mouse/line:031_etwdf6,mo: Because of the detective thing. I told you.,mo: בִּגְלַל הַקֶּטַע עִם הַבַּלָּשׁ. אָמַרְתִּי לְךָ.
+_yarn/ep1_island_mouse/line:032_xwmv36,mo: Um... I am afraid of detectives?,mo: אֶמְמְ... אֲנִי מְפַחֵד מִבַּלָּשִׁים?
+_yarn/ep1_island_mouse/line:033_jqondj,mo: Maybe when I was a kid I had a bad dream about a detective.,mo: אוּלַי כְּשֶׁהָיִיתִי יֶלֶד הָיָה לִי חֲלוֹם רַע עַל בַּלָּשׁ.
+_yarn/ep1_island_mouse/line:034_j608r7,"mo: Something like that, I dunno.","mo: מַשֶּׁהוּ כָּזֶה, לֹא יוֹדֵעַ."
+_yarn/ep1_island_mouse/line:035_w5ssbm,d: I'm sorry to hear about that dream.,d: צַר לִי לִשְׁמֹעַ עַל הַחֲלוֹם הַזֶּה.
+_yarn/ep1_island_mouse/line:036_hqs7fm,mo: What?,mo: מָה?
+_yarn/ep1_island_mouse/line:037_4ob1y7,mo: Oh. I didn't actually have a dream about that.,mo: אָה. לֹא בֶּאֱמֶת חָלַמְתִּי עַל זֶה.
+_yarn/ep1_island_mouse/line:038_472mor,d: So why are you so afraid of me?,d: אָז לָמָּה אַתָּה כָּל כָּךְ מְפַחֵד מִמֶּנִּי?
+_yarn/ep1_island_mouse/line:039_24gk7t,mo: ...,mo: ...
+_yarn/ep1_island_mouse/line:040_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_mouse/line:041_24gk7t,mo: ...,mo: ...
+_yarn/ep1_island_mouse/line:042_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_mouse/line:043_zpbw41,mo: FINE! You've worn me down.,mo: טוֹב! שָׁבַרְתָּ אוֹתִי.
+_yarn/ep1_island_mouse/line:044_txqouc,mo: Damn your extreme detective skills...,mo: לַעֲזָאזֵל עִם כִּשְׁרוֹן הַבִּלּוּשׁ הָאַדִּיר שֶׁלְּךָ...
+_yarn/ep1_island_mouse/line:045_3wyovk,mo: I'm nervous because of MysteryMonkey.,mo: אֲנִי לָחוּץ בִּגְלַל קוֹף הַתַּעֲלוּמוֹת.
+_yarn/ep1_island_mouse/line:046_tobpov,d: ?!?,d: ?!?
+_yarn/ep1_island_mouse/line:047_8z8kux,mo: MysteryMonkey is a huge fan of your blog so I don't want to make a fool of myself in front of you.,"mo: קוֹף הַתַּעֲלוּמוֹת מַעֲרִיץ אֶת הַבְּלוֹג שֶׁלְּךָ, אָז אֲנִי לֹא רוֹצֶה לַעֲשׂוֹת צְחוֹק מֵעַצְמִי מוּלְךָ."
+_yarn/ep1_island_mouse/line:048_vi6clf,mo: I just think MysteryMonkey is super neat.,"mo: פָּשׁוּט, קוֹף הַתַּעֲלוּמוֹת מַמָּשׁ מַגְנִיב בְּעֵינַי."
+_yarn/ep1_island_mouse/line:049_1h7pb7,mo: And I don't want to be embarrassing in case I mess everything up.,mo: וַאֲנִי לֹא רוֹצֶה לַעֲשׂוֹת פָּדִיחוֹת וּלְהָרֹס הַכֹּל.
+_yarn/ep1_island_mouse/line:050_luj41h,d: Oh...,d: אָה...
+_yarn/ep1_island_mouse/line:051_x6t93f,d: Well... is there anything I can do to help?,d: טוֹב... יֵשׁ מַשֶּׁהוּ שֶׁאֲנִי יָכוֹל לַעֲשׂוֹת כְּדֵי לַעֲזֹר?
+_yarn/ep1_island_mouse/line:052_cc0ooh,mo: Hmm...,mo: הְמְמְ...
+_yarn/ep1_island_mouse/line:053_ovcu8l,mo: There's a dance competition coming up tomorrow.,mo: מָחָר יֵשׁ תַּחֲרוּת רִקּוּדִים.
+_yarn/ep1_island_mouse/line:054_bjboue,mo: I want to compete and show MysteryMonkey that I'm really good at dancing.,mo: אֲנִי רוֹצֶה לְהִשְׁתַּתֵּף וּלְהַרְאוֹת לְקוֹף הַתַּעֲלוּמוֹת שֶׁאֲנִי רוֹקֵד מַמָּשׁ טוֹב.
+_yarn/ep1_island_mouse/line:055_6v1zj7,mo: But I don't know what style of dance will impress them.,mo: אֲבָל אֲנִי לֹא יוֹדֵעַ אֵיזֶה סִגְנוֹן רִקּוּד יַעֲשֶׂה עָלָיו רֹשֶׁם.
+_yarn/ep1_island_mouse/line:056_0seks8,mo: Could you ask MysteryMonkey and find out?,mo: תּוּכַל לִשְׁאֹל אֶת קוֹף הַתַּעֲלוּמוֹת וּלְבָרֵר?
+_yarn/ep1_island_mouse/line:057_cabym3,mo: I can give you this MouseWash <highlight>MouthWash</highlight> in return.,mo: בִּתְמוּרָה אוּכַל לָתֵת לְךָ אֶת <highlight>מֵי הַפֶּה</highlight> הָאֵלֶּה שֶׁל ״עַכְבָּרוּחַ״.
+_yarn/ep1_island_mouse/line:058_conbj9,d: Sure thing I'll do my best!,"d: בֶּטַח, אֶעֱשֶׂה כְּמֵיטַב יְכָלְתִּי!"
+_yarn/ep1_island_mouse/line:059_034vx9,d: What can you tell me about the ghost?,d: מָה אַתָּה יָכוֹל לְסַפֵּר לִי עַל רוּחַ הָרְפָאִים?
+_yarn/ep1_island_mouse/line:060_7hvnh8,mo: THERE'S A GHOST?,mo: יֵשׁ כָּאן רוּחַ רְפָאִים?
+_yarn/ep1_island_mouse/line:061_1jefcy,d: ?!,d: ?!
+_yarn/ep1_island_mouse/line:062_iihqr1,d: Aren't you a ghost scientist?,d: אַתָּה לֹא מַדְעַן רוּחוֹת?
+_yarn/ep1_island_mouse/line:063_7e5wh4,mo: ...Ohhhh...,mo: ...אָההה...
+_yarn/ep1_island_mouse/line:064_4cl5hh,mo: GHOST scientist.,mo: מַדְעַן רוּחוֹת.
+_yarn/ep1_island_mouse/line:065_pn9co8,mo: Not toast scientist.,mo: לֹא מַדְעַן אֲרוּחוֹת.
+_yarn/ep1_island_mouse/line:066_ulf6ni,mo: That makes so much more sense.,mo: זֶה הַרְבֵּה יוֹתֵר הֶגְיוֹנִי.
+_yarn/ep1_island_mouse/line:067_ye3g6k,d: You thought you were a... toast scientist?,d: חָשַׁבְתָּ שֶׁאַתָּה... מַדְעַן אֲרוּחוֹת?
+_yarn/ep1_island_mouse/line:068_7gului,mo: Yeah. I only took the job because... you know...,mo: כֵּן. לָקַחְתִּי אֶת הָעֲבוֹדָה רַק כִּי... אַתָּה יוֹדֵעַ...
+_yarn/ep1_island_mouse/line:069_j506tc,d: ?,d: ?
+_yarn/ep1_island_mouse/line:070_zsgbx9,mo: Uh... you know.,mo: אֶה... אַתָּה יוֹדֵעַ.
+_yarn/ep1_island_mouse/line:071_bbj94q,d: Because you like toast!,d: כִּי אַתָּה אוֹהֵב לֶאֱכֹל!
+_yarn/ep1_island_mouse/line:072_24gk7t,mo: ...,mo: ...
+_yarn/ep1_island_mouse/line:073_dz9beb,mo: Yeah.,mo: כֵּן.
+_yarn/ep1_island_mouse/line:074_6i2g8e,d: What have you been doing this whole time?,d: מָה עָשִׂיתָ כָּל הַזְּמַן הַזֶּה?
+_yarn/ep1_island_mouse/line:075_dqmp5h,"mo: Not thinking about ghosts, that's for sure! How spooky.","mo: לֹא חָשַׁבְתִּי עַל רוּחוֹת רְפָאִים, זֶה בָּטוּחַ! אֵיזֶה פַּחַד."
+_yarn/ep1_island_mouse/line:076_ryp1q0,d: So you haven't heard any weird noises?,d: אָז לֹא שָׁמַעְתָּ רְעָשִׁים מוּזָרִים?
+_yarn/ep1_island_mouse/line:077_my0eil,"mo: Oh, for sure! Heaps of weird noises.","mo: אוֹ, בֶּטַח! הֲמוֹן רְעָשִׁים מוּזָרִים."
+_yarn/ep1_island_mouse/line:078_3qhbht,"mo: I don't think they're coming from a ghost, though.",mo: אֲבָל לֹא נִרְאֶה לִי שֶׁזֹּאת רוּחַ רְפָאִים.
+_yarn/ep1_island_mouse/line:079_x7gsut,d: What makes you say that?,d: לָמָּה אַתָּה חוֹשֵׁב כָּכָה?
+_yarn/ep1_island_mouse/line:080_umwgxo,mo: I haven't seen anything floating around as if a ghost was holding it.,mo: לֹא רָאִיתִי שׁוּם דָּבָר מְרַחֵף בָּאֲוִיר כְּאִלּוּ רוּחַ רְפָאִים מַחֲזִיקָה אוֹתוֹ.
+_yarn/ep1_island_mouse/line:081_whuqcy,mo: That happens in the movies.,mo: בַּסְּרָטִים זֶה קוֹרֶה.
+_yarn/ep1_island_mouse/line:082_p4u0gl,"mo: I'll keep an eye out, though!",mo: אֲבָל אֶפְקַח עַיִן!
+_yarn/ep1_island_mouse/line:083_s7067u,d: Sure thing.,d: סַבָּבָּה.
+_yarn/ep1_island_mouse/line:084_vbtjjs,d: What's in that bottle next to you?,d: מָה יֵשׁ בַּבַּקְבּוּק הַזֶּה לְיָדְךָ?
+_yarn/ep1_island_mouse/line:085_z8dnmi,mo: That's my MouseWash <highlight>MouthWash</highlight>.,mo: אֵלּוּ <highlight>מֵי הַפֶּה</highlight> שֶׁלִּי מִבֵּית ״עַכְבָּרוּחַ״.
+_yarn/ep1_island_mouse/line:086_nuj54t,mo: I'm happy to give it to you if you can find out what type of dance style MysteryMonkey likes the best.,mo: אֶשְׂמַח לָתֵת לְךָ אוֹתָם אִם תְּבָרֵר אֵיזֶה סִגְנוֹן רִקּוּד קוֹף הַתַּעֲלוּמוֹת הֲכִי אוֹהֵב.
+_yarn/ep1_island_mouse/line:087_3op814,"d: I'll get to it, thanks!","d: אֲנִי כְּבָר נִגָּשׁ לָזֶה, תּוֹדָה!"
+_yarn/ep1_island_mouse/line:088_ngpkcn,"d: Hey, I talked to MysteryMonkey!","d: הֵי, דִּבַּרְתִּי עִם קוֹף הַתַּעֲלוּמוֹת!"
+_yarn/ep1_island_mouse/line:089_8d9iz5,mo: Oh my gosh...,mo: אוֹי וַאֲבוֹי...
+_yarn/ep1_island_mouse/line:090_4xy9n1,mo: Did you mention me?,mo: הִזְכַּרְתָּ אוֹתִי?
+_yarn/ep1_island_mouse/line:091_og4ytk,mo: What did MysteryMonkey say?,mo: מָה אָמַר קוֹף הַתַּעֲלוּמוֹת?
+_yarn/ep1_island_mouse/line:092_cjnl35,mo: Does MysteryMonkey hate me?,mo: קוֹף הַתַּעֲלוּמוֹת שׂוֹנֵא אוֹתִי?
+_yarn/ep1_island_mouse/line:093_2shpzr,mo: I'm so embarrassing...,mo: אֵיזֶה פָּדִיחוֹת אֲנִי עוֹשֶׂה...
+_yarn/ep1_island_mouse/line:094_acsqir,d: I didn't mention you!,d: לֹא הִזְכַּרְתִּי אוֹתְךָ!
+_yarn/ep1_island_mouse/line:095_f463m4,mo: Phew.,mo: פִיוּ.
+_yarn/ep1_island_mouse/line:096_kqf3s5,d: MysteryMonkey likes breakdancing the best.,d: קוֹף הַתַּעֲלוּמוֹת הֲכִי אוֹהֵב בְּרֵייקְדַאנְס.
+_yarn/ep1_island_mouse/line:097_ptonln,mo: Breakdancing...,mo: בְּרֵייקְדַאנְס...
+_yarn/ep1_island_mouse/line:098_s3qp9k,mo: I think I can do that.,mo: נִרְאֶה לִי שֶׁאֲנִי מְסֻגָּל.
+_yarn/ep1_island_mouse/line:099_g3l06j,mo: I gotta start practising now though!,mo: אֲבָל אֲנִי חַיָּב לְהַתְחִיל לְהִתְאַמֵּן עַכְשָׁו!
+_yarn/ep1_island_mouse/line:100_pvqie6,d: Good luck!,d: בְּהַצְלָחָה!
+_yarn/ep1_island_mouse/line:101_0sqbr8,mo: Thanks!,mo: תּוֹדָה!
+_yarn/ep1_island_mouse/line:102_2yfv19,"mo: Oh! Here's the <highlight>mouthwash</highlight>, before I forget.","mo: אָה! הִנֵּה <highlight>מֵי הַפֶּה</highlight>, לִפְנֵי שֶׁאֶשְׁכַּח."
+_yarn/ep1_island_mouse/line:103_m8uk5u,d: Cheers!,d: תּוֹדָה!
+_character/koala,Koala,קוֹאָלָה
+_character/orbit,Orbit,אוֹרְבִּיט
+_yarn/ep1_island_duck/line:000_va9frt,orbit: ALWAYS ASKING QUESTIONS...,orbit: תָּמִיד אַתָּה שׁוֹאֵל שְׁאֵלוֹת...
+_yarn/ep1_island_duck/line:001_id2bjs,"orbit: AHH, STOP RIGHT THERE!","orbit: אָהה, עֲצֹר בַּמָּקוֹם!"
+_yarn/ep1_island_duck/line:002_by11fp,d: ! ! !,d: ! ! !
+_yarn/ep1_island_duck/line:003_c6fn3j,d: WHY?,d: לָמָּה?
+_yarn/ep1_island_duck/line:004_9gg5al,orbit: MY SHELLS!!,orbit: הַצְּדָפוֹת שֶׁלִּי!!
+_yarn/ep1_island_duck/line:005_wr0ipu,orbit: DON'T STEP ON MY SHELLS!,orbit: אַל תִּדְרֹךְ עַל הַצְּדָפוֹת שֶׁלִּי!
+_yarn/ep1_island_duck/line:006_73z34i,d: Oh! I won't.,d: אוֹ! אֲנִי לֹא אֶדְרֹךְ.
+_yarn/ep1_island_duck/line:007_466gho,orbit: WE CAN'T BE SURE OF THAT.,orbit: אִי אֶפְשָׁר לִהְיוֹת בְּטוּחִים בָּזֶה.
+_yarn/ep1_island_duck/line:008_qbxr9p,d: I guess not.,d: כַּנִּרְאֶה שֶׁלֹּא.
+_yarn/ep1_island_duck/line:009_vb5kfg,orbit: They're very fragile and small!!,orbit: הֵן מַמָּשׁ עֲדִינוֹת וּקְטַנּוֹת!!
+_yarn/ep1_island_duck/line:010_akzewa,d: Aren't we all?,d: וּמִי מֵאִתָּנוּ לֹא?
+_yarn/ep1_island_duck/line:011_sw9var,orbit: I guess!! Please be careful.,orbit: יֵשׁ בָּזֶה מַשֶּׁהוּ!! בְּבַקָּשָׁה תִּזָּהֵר.
+_yarn/ep1_island_duck/line:012_uixnrt,d: Okay.,d: טוֹב.
+_yarn/ep1_island_duck/line:013_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_duck/line:014_1rvhdc,d: Are you still going to stand like that?,d: אַתָּה מִתְכַּוֵּן לְהַמְשִׁיךְ לַעֲמֹד כָּכָה?
+_yarn/ep1_island_duck/line:015_0i9ct4,orbit: YEAH.,orbit: כֵּן.
+_yarn/ep1_island_duck/line:016_7nilvv,d: Why?,d: לָמָּה?
+_yarn/ep1_island_duck/line:017_ffj7z1,orbit: I'm alarmed.,orbit: אֲנִי מְבֹהָל.
+_yarn/ep1_island_duck/line:018_do6n4b,orbit: I'm on alert.,orbit: אֲנִי בְּכוֹנְנוּת.
+_yarn/ep1_island_duck/line:019_8djk0c,orbit: I am protecting my shells.,orbit: אֲנִי מֵגֵן עַל הַצְּדָפוֹת שֶׁלִּי.
+_yarn/ep1_island_duck/line:020_zsktjz,orbit: From dangerous frog feet.,orbit: מִפְּנֵי רַגְלֵי צְפַרְדֵּעַ מְסֻכָּנוֹת.
+_yarn/ep1_island_duck/line:021_ttwvrq,d: Wow...,d: וָאוּ...
+_yarn/ep1_island_duck/line:022_oy25ya,orbit: Sorry.,orbit: סְלִיחָה.
+_yarn/ep1_island_duck/line:023_y5kvcs,orbit: I'm just worked up about my shells.,orbit: אֲנִי פָּשׁוּט נִלְחָץ בִּגְלַל הַצְּדָפוֹת שֶׁלִּי.
+_yarn/ep1_island_duck/line:024_upjifd,d: I don't mean to be rude but...,"d: אֲנִי לֹא רוֹצֶה לִהְיוֹת גַּס רוּחַ, אֲבָל..."
+_yarn/ep1_island_duck/line:025_1vaade,d: What shells?,d: אֵילוּ צְדָפוֹת?
+_yarn/ep1_island_duck/line:026_1axbf4,d: I can't see any shells.,d: אֲנִי לֹא רוֹאֶה שׁוּם צְדָפוֹת.
+_yarn/ep1_island_duck/line:027_sqqjyf,orbit: That's because they're small.,orbit: זֶה כִּי הֵן קְטַנּוֹת.
+_yarn/ep1_island_duck/line:028_wc9r7s,d: How small?,d: עַד כַּמָּה קְטַנּוֹת?
+_yarn/ep1_island_duck/line:029_ktuffz,orbit: Too small for your weak <highlight>magnifying glass</highlight>.,orbit: קְטַנּוֹת מִדַּי בִּשְׁבִיל <highlight>הַזְּכוּכִית הַמַּגְדֶּלֶת</highlight> הַחַלָּשָׁה שֶׁלְּךָ.
+_yarn/ep1_island_duck/line:030_pxx2w5,d: WOW.,d: וָאוּ.
+_yarn/ep1_island_duck/line:031_2j9w38,orbit: Sorry but it's the truth.,"orbit: מִצְטַעֵר, אֲבָל זוֹ הָאֱמֶת."
+_yarn/ep1_island_duck/line:032_zlo02g,orbit: I had to get this one specially made for my tiny shells.,orbit: אֶת זֹאת הָיִיתִי צָרִיךְ לְהַזְמִין בִּמְיֻחָד בִּשְׁבִיל הַצְּדָפוֹת הַזְּעִירוֹת שֶׁלִּי.
+_yarn/ep1_island_duck/line:033_6jikf2,d: Fine.,d: בְּסֵדֶר.
+_yarn/ep1_island_duck/line:034_fa1ds5,d: Can I ask you some questions now?,d: אֶפְשָׁר לִשְׁאֹל אוֹתְךָ כַּמָּה שְׁאֵלוֹת עַכְשָׁו?
+_yarn/ep1_island_duck/line:035_n5vlf5,orbit: Ask me questions. Just be CAREFUL!,orbit: שְׁאַל אוֹתִי שְׁאֵלוֹת. רַק תִּזָּהֵר!
+_yarn/ep1_island_duck/line:036_zndq5p,That cave...,הַמְּעָרָה הַהִיא...
+_yarn/ep1_island_duck/line:037_wuo1qb,Big <highlight>shell</highlight>...,<highlight>צְדָפָה</highlight> גְּדוֹלָה...
+_yarn/ep1_island_duck/line:038_8riq28,Tiny shells...,צְדָפוֹת זְעִירוֹת...
+_yarn/ep1_island_duck/line:039_tqjcko,Tiny shells...,צְדָפוֹת זְעִירוֹת...
+_yarn/ep1_island_duck/line:040_cnynoy,Nothing right now. <dont_track>,שׁוּם דָּבָר כָּרֶגַע. <dont_track>
+_yarn/ep1_island_duck/line:041_kgoa4k,d: I'll come back later.,d: אֲנִי אַחֲזֹר אַחַר כָּךְ.
+_yarn/ep1_island_duck/line:042_vi417c,d: Do you know anything about that cave?,d: אַתָּה יוֹדֵעַ מַשֶּׁהוּ עַל הַמְּעָרָה הַהִיא?
+_yarn/ep1_island_duck/line:043_larj1v,orbit: Huh? What? No.,orbit: הָא? מָה? לֹא.
+_yarn/ep1_island_duck/line:044_5oict3,orbit: I'm not even sure it's a cave.,orbit: אֲנִי בִּכְלָל לֹא בָּטוּחַ שֶׁזֹּאת מְעָרָה.
+_yarn/ep1_island_duck/line:045_xtj9fa,orbit: Just looks like a pile of rocks if you ask me.,"orbit: אִם אַתָּה שׁוֹאֵל אוֹתִי, זֹאת סְתָם עֲרֵמַת סְלָעִים."
+_yarn/ep1_island_duck/line:046_x2gx1j,d: It's a cave for sure.,d: זֹאת מְעָרָה בְּוַדָּאוּת.
+_yarn/ep1_island_duck/line:047_v6z014,"orbit: Well, I guess we'll just agree to disagree.","orbit: טוֹב, אָז נַסְכִּים שֶׁאֲנַחְנוּ לֹא מַסְכִּימִים."
+_yarn/ep1_island_duck/line:048_29gonu,d: It's literally a confirmed cave!,d: זֹאת מְעָרָה! יֵשׁ לָזֶה אִשּׁוּר רִשְׁמִי!
+_yarn/ep1_island_duck/line:049_xlerb5,"orbit: Potato, potAHto.","orbit: מְעָרָה, מוּעָרָה."
+_yarn/ep1_island_duck/line:050_6poend,d: Nobody pronounces it like potAHto.,d: אַף אֶחָד לֹא אוֹמֵר מוּעָרָה.
+_yarn/ep1_island_duck/line:051_zhekq2,orbit: I do.,orbit: אֲנִי כֵּן.
+_yarn/ep1_island_duck/line:052_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_duck/line:053_6fppyv,d: Really?,d: בֶּאֱמֶת?
+_yarn/ep1_island_duck/line:054_libu0i,orbit: Yeah.,orbit: כֵּן.
+_yarn/ep1_island_duck/line:055_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_duck/line:056_fissc6,d: Fair enough.,d: הֶגְיוֹנִי.
+_yarn/ep1_island_duck/line:057_mdbzom,d: I have a big <highlight>shell</highlight> if you want it!,d: יֵשׁ לִי <highlight>צְדָפָה</highlight> גְּדוֹלָה אִם אַתָּה רוֹצֶה!
+_yarn/ep1_island_duck/line:058_1hto88,orbit: What?!,orbit: מָה?!
+_yarn/ep1_island_duck/line:059_29fotw,orbit: How?!,orbit: אֵיךְ?!
+_yarn/ep1_island_duck/line:060_va4i7u,d: It's a long story...,d: זֶה סִפּוּר אָרֹךְ...
+_yarn/ep1_island_duck/line:061_cr2eyt,"orbit: Oh, in that case I don't care.","orbit: אָה, אִם כָּכָה זֶה לֹא מְעַנְיֵן אוֹתִי."
+_yarn/ep1_island_duck/line:062_6qb1sg,orbit: I hate stories.,orbit: אֲנִי שׂוֹנֵא סִפּוּרִים.
+_yarn/ep1_island_duck/line:063_uixnrt,d: Okay.,d: טוֹב.
+_yarn/ep1_island_duck/line:064_r5cbao,"orbit: Anyway, I totally want the shell!","orbit: בְּכָל אֹפֶן, אֲנִי מַמָּשׁ רוֹצֶה אֶת הַצְּדָפָה!"
+_yarn/ep1_island_duck/line:065_j3fo15,orbit: Can I swap you for it?,orbit: אֶפְשָׁר לַעֲשׂוֹת הַחְלָפוֹת?
+_yarn/ep1_island_duck/line:066_5tfgpo,orbit: I have this <highlight>magnifying glass</highlight> to look at the tiny shells.,orbit: יֵשׁ לִי <highlight>זְכוּכִית מַגְדֶּלֶת</highlight> כְּדֵי לְהִסְתַּכֵּל עַל הַצְּדָפוֹת הַזְּעִירוֹת.
+_yarn/ep1_island_duck/line:067_l46vo2,orbit: But I won't need it now that I have this big shell.,orbit: אֲבָל עַכְשָׁו שֶׁיֵּשׁ לִי צְדָפָה גְּדוֹלָה לֹא אֶצְטָרֵךְ אוֹתָהּ.
+_yarn/ep1_island_duck/line:068_xlb8s3,"d: Cool, thanks!","d: מַגְנִיב, תּוֹדָה!"
+_yarn/ep1_island_duck/line:069_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_duck/line:070_vzeqep,d: You're still standing weird.,d: אַתָּה עֲדַיִן עוֹמֵד מוּזָר.
+_yarn/ep1_island_duck/line:071_cv1bej,orbit: I'm still on alert.,orbit: אֲנִי עֲדַיִן בְּכוֹנְנוּת.
+_yarn/ep1_island_duck/line:072_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_duck/line:073_hqc7de,orbit: Here's the <highlight>magnifying glass</highlight>!,orbit: הִנֵּה <highlight>הַזְּכוּכִית הַמַּגְדֶּלֶת</highlight>!
+_yarn/ep1_island_duck/line:074_lkbefr,d: Why don't you just get a bigger <highlight>shell</highlight>?,d: לָמָּה לֹא פָּשׁוּט לְהַשִּׂיג <highlight>צְדָפָה</highlight> יוֹתֵר גְּדוֹלָה?
+_yarn/ep1_island_duck/line:075_5xvk6c,orbit: HA!,orbit: חָה!
+_yarn/ep1_island_duck/line:076_p47uum,orbit: Ha ha ha...,orbit: חָה חָה חָה...
+_yarn/ep1_island_duck/line:077_b3nlid,orbit: You FOOL!,orbit: אֵיזֶה שׁוֹטֶה אַתָּה!
+_yarn/ep1_island_duck/line:078_ja0xmr,d: Hey!,d: הֵי!
+_yarn/ep1_island_duck/line:079_oy25ya,orbit: Sorry.,orbit: סְלִיחָה.
+_yarn/ep1_island_duck/line:080_xwi91x,orbit: It's just that there's not many big <highlight>shells</highlight> around here.,orbit: פָּשׁוּט אֵין פֹּה הַרְבֵּה <highlight>צְדָפוֹת</highlight> גְּדוֹלוֹת.
+_yarn/ep1_island_duck/line:081_s4zxry,"orbit: If I could get one, sure.","orbit: אִם הָיִיתִי יָכוֹל לְהַשִּׂיג אַחַת, אָז בֶּטַח."
+_yarn/ep1_island_duck/line:082_yewa3k,orbit: This <highlight>magnifying glass</highlight> would be useless to me.,orbit: לֹא הָיָה לִי שׁוּם שִׁמּוּשׁ בַּ<highlight>זְּכוּכִית הַמַּגְדֶּלֶת</highlight> הַזֹּאת.
+_yarn/ep1_island_duck/line:083_mxr1qt,"orbit: But I don't see a big <highlight>shell</highlight> around here, do you?",orbit: אֲבָל אֲנִי לֹא רוֹאֶה פֹּה <highlight>צְדָפָה</highlight> גְּדוֹלָה. אַתָּה כֵּן?
+_yarn/ep1_island_duck/line:084_a3j71c,d: Hmm...,d: הְמְמְ...
+_yarn/ep1_island_duck/line:085_bed021,"d: Why are you looking at tiny shells, again?","d: תַּזְכִּיר לִי, לָמָּה אַתָּה מִסְתַּכֵּל עַל צְדָפוֹת זְעִירוֹת?"
+_yarn/ep1_island_duck/line:086_6o93l7,orbit: I don't care so much that they're tiny shells. I just love <highlight>shells</highlight> in general.,orbit: לֹא כָּל כָּךְ חָשׁוּב לִי שֶׁהֵן זְעִירוֹת. אֲנִי פָּשׁוּט אוֹהֵב <highlight>צְדָפוֹת</highlight> בִּכְלָל.
+_yarn/ep1_island_duck/line:087_vmmwrd,"orbit: If I had a big <highlight>shell</highlight>, I wouldn't need this <highlight>magnifying glass</highlight>. I only use it to look at tiny shells.","orbit: אִלּוּ הָיְתָה לִי <highlight>צְדָפָה</highlight> גְּדוֹלָה, לֹא הָיִיתִי צָרִיךְ אֶת <highlight>הַזְּכוּכִית הַמַּגְדֶּלֶת</highlight>. הִיא רַק בִּשְׁבִיל הַצְּדָפוֹת הַזְּעִירוֹת."
+_yarn/ep1_island_duck/line:088_xlb8s3,"d: Cool, thanks!","d: מַגְנִיב, תּוֹדָה!"
+_yarn/ep1_island_koala/line:000_khc6bx,koala: Always with the questioning...,koala: תָּמִיד עִם הַשְּׁאֵלוֹת...
+_yarn/ep1_island_koala/line:001_ve6jcl,koala: Hi!,koala: הַי!
+_yarn/ep1_island_koala/line:002_bybp60,d: Howdy!,d: אַהְלָן!
+_yarn/ep1_island_koala/line:003_o1paxq,d: What are you doing in there?,d: מָה אַתָּה עוֹשֶׂה שָׁם?
+_yarn/ep1_island_koala/line:004_jdlmlo,koala: Swimming.,koala: שׂוֹחֶה.
+_yarn/ep1_island_koala/line:005_rwn781,d: But there's a storm!,d: אֲבָל יֵשׁ סְעָרָה!
+_yarn/ep1_island_koala/line:006_ghom4d,"koala: Eh, it's not raining yet.","koala: נוּ, עוֹד לֹא יוֹרֵד גֶּשֶׁם."
+_yarn/ep1_island_koala/line:007_dkd6jq,"koala: Besides, it's not actually THAT unsafe to swim in storms.","koala: וְחוּץ מִזֶּה, זֶה לֹא בֶּאֱמֶת כָּל כָּךְ מְסֻכָּן לִשְׂחוֹת בִּסְעָרָה."
+_yarn/ep1_island_koala/line:008_scnqip,koala: Everyone keeps telling me to get out of the sea.,koala: כֻּלָּם כָּל הַזְּמַן אוֹמְרִים לִי לָצֵאת מֵהַיָּם.
+_yarn/ep1_island_koala/line:009_9ct93w,koala: But it's safer in here than it is up there.,koala: אֲבָל פֹּה יוֹתֵר בָּטוּחַ מֵאֲשֶׁר שָׁם לְמַעְלָה.
+_yarn/ep1_island_koala/line:010_oy30ti,d: Why's that?,d: אֵיךְ זֶה?
+_yarn/ep1_island_koala/line:011_l3p3hc,koala: No ghosts in the water.,koala: אֵין רוּחוֹת רְפָאִים בַּמַּיִם.
+_yarn/ep1_island_koala/line:012_74gx6i,koala: Ghosts can't swim.,koala: רוּחוֹת רְפָאִים לֹא יוֹדְעוֹת לִשְׂחוֹת.
+_yarn/ep1_island_koala/line:013_gqkct3,d: How do you know?,d: מֵאֵיפֹה אַתָּה יוֹדֵעַ?
+_yarn/ep1_island_koala/line:014_75nm2r,koala: Martin said.,koala: מַרְטִין אָמַר.
+_yarn/ep1_island_koala/line:015_p1lzhd,d: You don't look that happy in there.,d: אַתָּה לֹא נִרְאֶה כָּל כָּךְ מְאֻשָּׁר שָׁם.
+_yarn/ep1_island_koala/line:016_we0oek,koala: I guess I'm not.,koala: כַּנִּרְאֶה שֶׁאֲנִי בֶּאֱמֶת לֹא.
+_yarn/ep1_island_koala/line:017_csmr5g,d: Sorry to hear it.,d: צַר לִי לִשְׁמֹעַ.
+_yarn/ep1_island_koala/line:018_xihdzz,koala: Thanks.,koala: תּוֹדָה.
+_yarn/ep1_island_koala/line:019_bmfrhz,d: May I ask why you're so sad?,d: אֶפְשָׁר לִשְׁאֹל לָמָּה אַתָּה כָּל כָּךְ עָצוּב?
+_yarn/ep1_island_koala/line:020_1fs06x,"koala: Well, it's kinda silly.","koala: טוֹב, זֶה קְצָת טִפְּשִׁי."
+_yarn/ep1_island_koala/line:021_nvkveo,koala: I really want a <highlight>magnet</highlight>.,koala: אֲנִי נוֹרָא רוֹצֶה <highlight>מַגְנֵט</highlight>.
+_yarn/ep1_island_koala/line:022_pccuv6,d: ??,d: ??
+_yarn/ep1_island_koala/line:023_6gm631,koala: I told you it's silly!,koala: אָמַרְתִּי לְךָ שֶׁזֶּה טִפְּשִׁי!
+_yarn/ep1_island_koala/line:024_se6ls9,d: Why do you want a <highlight>magnet</highlight>?,d: לָמָּה אַתָּה רוֹצֶה <highlight>מַגְנֵט</highlight>?
+_yarn/ep1_island_koala/line:025_oo4yvn,koala: Well...,koala: טוֹב...
+_yarn/ep1_island_koala/line:026_rzeg9j,d: Go on!,"d: נוּ, תַּמְשִׁיךְ!"
+_yarn/ep1_island_koala/line:027_w77666,koala: My dream is to attach a <highlight>magnet</highlight> to a boat and hold on.,koala: הַחֲלוֹם שֶׁלִּי הוּא לְהַצְמִיד <highlight>מַגְנֵט</highlight> לְסִירָה וּלְהַחֲזִיק בּוֹ חָזָק.
+_yarn/ep1_island_koala/line:028_y13hak,d: Oh? Why?,d: אוֹ? לָמָּה?
+_yarn/ep1_island_koala/line:029_0dr914,koala: Boats are fast! I'm not fast.,koala: סִירוֹת הֵן מְהִירוֹת! אֲנִי לֹא מָהִיר.
+_yarn/ep1_island_koala/line:030_bq8ej0,"koala: If I hold onto the <highlight>magnet</highlight>, I'll be really fast too.","koala: אִם אַחֲזִיק בַּ<highlight>מַּגְנֵט</highlight>, גַּם אֲנִי אֶהְיֶה מַמָּשׁ מָהִיר."
+_yarn/ep1_island_koala/line:031_4tlm1m,d: Nice!,d: מַגְנִיב!
+_yarn/ep1_island_koala/line:032_1kfecg,koala: Right?!,koala: נָכוֹן?!
+_yarn/ep1_island_koala/line:033_o4jecc,koala: I don't have any idea where to find one though.,koala: רַק שֶׁאֵין לִי מֻשָּׂג אֵיפֹה לִמְצֹא אֶחָד.
+_yarn/ep1_island_koala/line:034_eped6l,"koala: And even if I did, there's no way I'm getting out of here.","koala: וְגַם אִם הָיִיתִי יוֹדֵעַ, אֵין מַצָּב שֶׁאֲנִי יוֹצֵא מִפֹּה."
+_yarn/ep1_island_koala/line:035_poibyc,koala: Not until the ghost is found.,koala: לְפָחוֹת עַד שֶׁיִּמְצְאוּ אֶת הָרוּחַ.
+_yarn/ep1_island_koala/line:036_2olh6z,d: That's interesting...,d: זֶה מְעַנְיֵן...
+_yarn/ep1_island_koala/line:037_obgpbt,koala: Is there anything you need to know?,koala: יֵשׁ מַשֶּׁהוּ שֶׁאַתָּה צָרִיךְ לָדַעַת?
+_yarn/ep1_island_koala/line:038_xs73bs,The <highlight>magnet</highlight>...,הַ<highlight>מַּגְנֵט</highlight>...
+_yarn/ep1_island_koala/line:039_ik9rzy,The ghost...,רוּחַ הָרְפָאִים...
+_yarn/ep1_island_koala/line:040_oo37fj,Not right now... <dont_track>,לֹא כָּרֶגַע... <dont_track>
+_yarn/ep1_island_koala/line:041_lgfo5f,"d: Nothing for the moment, but I'll come back.","d: כָּרֶגַע לֹא, אֲבָל אֲנִי אַחֲזֹר."
+_yarn/ep1_island_koala/line:042_194fcc,koala: Sure thing.,koala: אֵין בְּעָיָה.
+_yarn/ep1_island_koala/line:043_034vx9,d: What can you tell me about the ghost?,d: מָה אַתָּה יָכוֹל לְסַפֵּר לִי עַל רוּחַ הָרְפָאִים?
+_yarn/ep1_island_koala/line:044_wybk6k,"koala: Well... not much, I guess.","koala: טוֹב... לֹא הַרְבֵּה, נִרְאֶה לִי."
+_yarn/ep1_island_koala/line:045_rswm5o,koala: I heard noises coming from the holes around the island.,koala: שָׁמַעְתִּי רְעָשִׁים שֶׁבָּאוּ מֵהַחוֹרִים שֶׁפְּזוּרִים בָּאִי.
+_yarn/ep1_island_koala/line:046_ao4yov,koala: They freaked me out so badly that I grabbed my floaty and got in here.,koala: כָּל כָּךְ נִבְהַלְתִּי שֶׁחָטַפְתִּי אֶת גַּלְגַּל הַיָּם שֶׁלִּי וְנִכְנַסְתִּי לַמַּיִם.
+_yarn/ep1_island_koala/line:047_3hjwz2,d: How long have you been in the water for?,d: כַּמָּה זְמַן אַתָּה כְּבָר בַּמַּיִם?
+_yarn/ep1_island_koala/line:048_ypu919,koala: Hmm... Maybe two weeks?,koala: הְמְמְ... אוּלַי שְׁבוּעַיִם?
+_yarn/ep1_island_koala/line:049_ouic0f,d: Whoa! Are your feet wrinkly?,d: וָאוּ! כַּפּוֹת הָרַגְלַיִם שֶׁלְּךָ הִתְקַמְּטוּ?
+_yarn/ep1_island_koala/line:050_xxza1c,koala: Ew. I don't know.,koala: אִיכְס. לֹא יוֹדֵעַ.
+_yarn/ep1_island_koala/line:051_cvnvhv,d: You should check!,d: כְּדַאי לְךָ לִבְדֹּק!
+_yarn/ep1_island_koala/line:052_w9hlt5,koala: Maybe later.,koala: אוּלַי אַחַר כָּךְ.
+_yarn/ep1_island_koala/line:053_mot4no,d: I brought you a <highlight>magnet</highlight>!,d: הֵבֵאתִי לְךָ <highlight>מַגְנֵט</highlight>!
+_yarn/ep1_island_koala/line:054_e48d8w,koala: WHAT?,koala: מָה?
+_yarn/ep1_island_koala/line:055_6yq3e6,koala: Like... a real one?,koala: כְּאִלּוּ... אֲמִתִּי?
+_yarn/ep1_island_koala/line:056_nfmfze,koala: Are you for real?,koala: אַתָּה רְצִינִי?
+_yarn/ep1_island_koala/line:057_mwdfgp,d: Yeah!,d: כֵּן!
+_yarn/ep1_island_koala/line:058_ljc9la,"koala: This is a dream come true, thank you so much!","koala: זֶה חֲלוֹם שֶׁהִתְגַּשֵּׁם, תּוֹדָה רַבָּה!"
+_yarn/ep1_island_koala/line:059_7xswm4,d: No problem!,d: אֵין בְּעָיָה!
+_yarn/ep1_island_koala/line:060_ovpzmw,koala: In return I'll give you this big <highlight>shell</highlight>.,koala: בִּתְמוּרָה אֶתֵּן לְךָ אֶת הַ<highlight>צְּדָפָה</highlight> הַגְּדוֹלָה הַזֹּאת.
+_yarn/ep1_island_koala/line:061_hxh6fo,koala: I don't need it anyway.,koala: בְּמֵילָא אֵין לִי צֹרֶךְ בָּהּ.
+_yarn/ep1_island_koala/line:062_ve9jiw,"d: Great, thanks!","d: מְעֻלֶּה, תּוֹדָה!"
+_yarn/ep1_island_koala/line:063_6zacqi,koala: Wow... a real <highlight>magnet</highlight>...,koala: וָאוּ... <highlight>מַגְנֵט</highlight> אֲמִתִּי...
+_yarn/ep1_island_koala/line:064_uvdyxo,d: Why did you want that <highlight>magnet</highlight> again?,"d: תַּזְכִּיר לִי, לָמָּה רָצִיתָ אֶת הַ<highlight>מַּגְנֵט</highlight> הַזֶּה?"
+_yarn/ep1_island_koala/line:065_4lie00,"koala: So I can attach it to the back of a boat and zoom along, obviously.","koala: כְּדֵי לְהַצְמִיד אוֹתוֹ לַחֵלֶק הָאֲחוֹרִי שֶׁל סִירָה וּלְטוּס אִתָּהּ, כַּמּוּבָן."
+_yarn/ep1_island_koala/line:066_l99y10,"d: Ah, right!","d: אָה, נָכוֹן!"
+_yarn/ep1_island_koala/line:067_iqojc2,"koala: If it sweetens the deal, I can give you this big <highlight>shell</highlight> in return.","koala: אִם זֶה יַעֲזֹר לְשַׁכְנֵעַ אוֹתְךָ, אֶתֵּן לְךָ בִּתְמוּרָה אֶת הַ<highlight>צְּדָפָה</highlight> הַגְּדוֹלָה הַזֹּאת."
+_yarn/ep1_island_koala/line:068_v1ziwu,"koala: I thought it might be magnetic, but it's not.","koala: חָשַׁבְתִּי שֶׁאוּלַי הִיא מַגְנֵטִית, אֲבָל הִיא לֹא."
+_yarn/ep1_island_koala/line:069_vc2n50,d: Why would you think a <highlight>shell</highlight> was magnetic?,d: לָמָּה שֶׁתַּחְשֹׁב שֶׁ<highlight>צְּדָפָה</highlight> מַגְנֵטִית?
+_yarn/ep1_island_koala/line:070_vyhstw,"koala: How was I supposed to know? What am I, a scientist?","koala: מֵאֵיפֹה הָיִיתִי אָמוּר לָדַעַת? מָה אֲנִי, מַדְעָן?"
+_yarn/ep1_island_koala/line:071_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_koala/line:072_9syxbm,d: I-,d: אֲנִי-
+_yarn/ep1_island_koala/line:073_uixnrt,d: Okay.,d: טוֹב.
+_character/bernie,Bernie,בֶּרְנִי
+_character/noodle,Noodle,נוּדְל
+_yarn/ep1_island_wombat/line:000_s6lhfd,bernie: Questions questions questions...,bernie: שְׁאֵלוֹת שְׁאֵלוֹת שְׁאֵלוֹת...
+_yarn/ep1_island_wombat/line:001_30swi0,"bernie: Hey! You're that detective, right? The one that monkey keeps going on about?","bernie: הֵי! אַתָּה הַבַּלָּשׁ הַהוּא, נָכוֹן? זֶה שֶׁהַקּוֹף הַהוּא לֹא מַפְסִיק לְדַבֵּר עָלָיו?"
+_yarn/ep1_island_wombat/line:002_lqkzl6,d: That's me!,d: זֶה אֲנִי!
+_yarn/ep1_island_wombat/line:003_uf3gjn,bernie: I'm so glad they finally brought someone else in. I know nothing. I really shouldn't have taken this job.,bernie: אֵיזֶה מַזָּל שֶׁסּוֹף סוֹף הֵבִיאוּ עוֹד מִישֶׁהוּ. אֲנִי לֹא יוֹדֵעַ כְּלוּם. מַמָּשׁ לֹא הָיִיתִי צָרִיךְ לָקַחַת אֶת הָעֲבוֹדָה הַזֹּאת.
+_yarn/ep1_island_wombat/line:004_jjfz4x,d: Why did you take it?,d: לָמָּה לָקַחְתָּ אוֹתָהּ?
+_yarn/ep1_island_wombat/line:005_0j613q,bernie: I'll be honest. I thought it was a secret agent job.,bernie: אֶהְיֶה כֵּן אִתְּךָ. חָשַׁבְתִּי שֶׁמְּחַפְּשִׂים סוֹכֵן חֲשָׁאִי.
+_yarn/ep1_island_wombat/line:006_g3gard,d: Why would you think that?!,d: לָמָּה שֶׁתַּחְשֹׁב כָּכָה?!
+_yarn/ep1_island_wombat/line:007_ti7qov,"bernie: The job listing said ""Ghost Scientist"". That didn't seem like a real job to me.",bernie: בַּמּוֹדָעָה הָיָה כָּתוּב ״דָּרוּשׁ מַדְעַן רוּחוֹת רְפָאִים״. זֶה לֹא נִשְׁמַע לִי כְּמוֹ מִקְצוֹעַ אֲמִתִּי.
+_yarn/ep1_island_wombat/line:008_3ik3xf,"bernie: I thought it was like... a cover, you know?","bernie: חָשַׁבְתִּי שֶׁזֶּה כְּאִלּוּ... סִפּוּר כִּסּוּי, אַתָּה מֵבִין?"
+_yarn/ep1_island_wombat/line:009_9j6lfa,bernie: One that only smart people could figure out. Like me!,bernie: כָּזֶה שֶׁרַק אֲנָשִׁים חֲכָמִים יְכוֹלִים לְפַעְנֵחַ. כָּמוֹנִי!
+_yarn/ep1_island_wombat/line:010_frnndq,d: It still could be a cover. Maybe they're testing you...,d: זֶה עֲדַיִן יָכוֹל לִהְיוֹת סִפּוּר כִּסּוּי. אוּלַי בּוֹחֲנִים אוֹתְךָ...
+_yarn/ep1_island_wombat/line:011_jt0win,bernie: Oh no... You're right. I better look competent.,bernie: אוֹי לֹא... אַתָּה צוֹדֵק. כְּדַאי שֶׁאֵרָאֶה כְּאִלּוּ אֲנִי יוֹדֵעַ מָה אֲנִי עוֹשֶׂה.
+_yarn/ep1_island_wombat/line:012_4q9xyv,d: I'm only joking!,d: רַק צָחַקְתִּי!
+_yarn/ep1_island_wombat/line:013_qmggzi,bernie: Sure.,bernie: בֶּטַח.
+_yarn/ep1_island_wombat/line:014_0jhlxa,d: Can I ask you some questions about the case?,d: אֶפְשָׁר לִשְׁאֹל אוֹתְךָ כַּמָּה שְׁאֵלוֹת עַל הַתִּיק?
+_yarn/ep1_island_wombat/line:015_imqt09,bernie: What else do you want to know?,bernie: מָה עוֹד אַתָּה רוֹצֶה לָדַעַת?
+_yarn/ep1_island_wombat/line:016_k4wh7z,About this hole...,בְּקֶשֶׁר לַחוֹר הַזֶּה...
+_yarn/ep1_island_wombat/line:017_1b8m4e,Secret agent...,סוֹכֵן חֲשָׁאִי...
+_yarn/ep1_island_wombat/line:018_hcbqft,Magnifying glass...,זְכוּכִית מַגְדֶּלֶת...
+_yarn/ep1_island_wombat/line:019_hd62ia,<highlight>Magnifying glass</highlight>...,<highlight>זְכוּכִית מַגְדֶּלֶת</highlight>...
+_yarn/ep1_island_wombat/line:020_cnynoy,Nothing right now. <dont_track>,שׁוּם דָּבָר כָּרֶגַע. <dont_track>
+_yarn/ep1_island_wombat/line:021_h52uwk,d: I'll come back with some questions later!,d: אֲנִי אַחֲזֹר אַחַר כָּךְ עִם כַּמָּה שְׁאֵלוֹת!
+_yarn/ep1_island_wombat/line:022_lci16q,bernie: Suit yourself.,bernie: אֵיךְ שֶׁבָּא לְךָ.
+_yarn/ep1_island_wombat/line:023_yxifiw,d: What do you know about the noises coming from this hole?,d: מָה אַתָּה יוֹדֵעַ עַל הָרְעָשִׁים שֶׁבָּאִים מֵהַחוֹר הַזֶּה?
+_yarn/ep1_island_wombat/line:024_wag7nb,"bernie: I mean, I'm not great at this job (I'd be good at other jobs I'm just letting you know) BUT,","bernie: תִּרְאֶה, אֲנִי לֹא מַשֶּׁהוּ בָּעֲבוֹדָה הַזֹּאת (בַּעֲבוֹדוֹת אֲחֵרוֹת הָיִיתִי מַצְטַיֵּן, רַק שֶׁתֵּדַע), אֲבָל"
+_yarn/ep1_island_wombat/line:025_gauehr,bernie: It does seem like the noises coming from this hole aren't from a natural creature.,bernie: בֶּאֱמֶת נִרְאֶה שֶׁהָרְעָשִׁים מֵהַחוֹר הַזֶּה לֹא בָּאִים מִשּׁוּם יְצוּר שֶׁקַּיָּם בַּטֶּבַע.
+_yarn/ep1_island_wombat/line:026_coywyb,bernie: They seem otherworldly somehow. They have a weird and distinct tone.,bernie: יֵשׁ בָּהֶם מַשֶּׁהוּ שֶׁלֹּא מֵהָעוֹלָם הַזֶּה. יֵשׁ לָהֶם צְלִיל מוּזָר וְיָחִיד בְּמִינוֹ.
+_yarn/ep1_island_wombat/line:027_yn2l56,bernie: Sometimes it sounds like a bird's call.,bernie: לִפְעָמִים זֶה נִשְׁמָע כְּמוֹ קְרִיאָה שֶׁל צִפּוֹר.
+_yarn/ep1_island_wombat/line:028_16x1k9,bernie: But only sometimes.,bernie: אֲבָל רַק לִפְעָמִים.
+_yarn/ep1_island_wombat/line:029_ncr5q1,"d: Wow! That's a lot of good information, thanks.","d: וָאוּ! זֶה הֲמוֹן מֵידָע מוֹעִיל, תּוֹדָה."
+_yarn/ep1_island_wombat/line:030_1ooxkm,"bernie: Yes, I'm very good at...Finding things out, if you know what I mean.","bernie: כֵּן, אֲנִי מְאוֹד טוֹב בְּ... אִסּוּף מֵידָע, אִם אַתָּה מֵבִין לְמָה אֲנִי מִתְכַּוֵּן."
+_yarn/ep1_island_wombat/line:031_dsr8dx,d: Bernie I'm not a secret agent.,"d: בֶּרְנִי, אֲנִי לֹא סוֹכֵן חֲשָׁאִי."
+_yarn/ep1_island_wombat/line:032_ixgnvy,bernie: Uh-huh.,bernie: אַהָה.
+_yarn/ep1_island_wombat/line:033_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_wombat/line:034_zewlig,d: You mentioned you want to be a secret agent. Why?,d: אָמַרְתָּ שֶׁאַתָּה רוֹצֶה לִהְיוֹת סוֹכֵן חֲשָׁאִי. לָמָּה?
+_yarn/ep1_island_wombat/line:035_530wwf,bernie: Ughhhhhh.,bernie: אוּוּוּף.
+_yarn/ep1_island_wombat/line:036_16i1gb,bernie: Secret agents get THE BEST STUFF!,bernie: סוֹכְנִים חֲשָׁאִיִּים מְקַבְּלִים אֶת הַדְּבָרִים הֲכִי שָׁוִים!
+_yarn/ep1_island_wombat/line:037_6nk1na,bernie: Like... For example... You've got a cool <highlight>magnifying glass</highlight>. I want one of those!,bernie: כְּמוֹ... לְמָשָׁל... לְךָ יֵשׁ <highlight>זְכוּכִית מַגְדֶּלֶת</highlight> מַגְנִיבָה. אֲנִי רוֹצֶה כָּזֹאת!
+_yarn/ep1_island_wombat/line:038_pdv5zx,d: I'm not a secret agent.,d: אֲנִי לֹא סוֹכֵן חֲשָׁאִי.
+_yarn/ep1_island_wombat/line:039_inn61v,bernie: Sure you're not.,bernie: בֶּטַח שֶׁלֹּא.
+_yarn/ep1_island_wombat/line:040_4hs282,bernie: (Bernie winks),bernie: (בֶּרְנִי קוֹרֵץ)
+_yarn/ep1_island_wombat/line:041_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_wombat/line:042_9upnt3,"bernie: Even if I can't be a secret agent, the things I'd give up for a <highlight>magnifying glass</highlight>. There's nothing I want more!","bernie: גַּם אִם לֹא אוּכַל לִהְיוֹת סוֹכֵן חֲשָׁאִי, מָה לֹא הָיִיתִי נוֹתֵן בִּשְׁבִיל <highlight>זְכוּכִית מַגְדֶּלֶת</highlight>. אֵין דָּבָר שֶׁאֲנִי רוֹצֶה יוֹתֵר!"
+_yarn/ep1_island_wombat/line:043_rk0j1m,d: Interesting...,d: מְעַנְיֵן...
+_yarn/ep1_island_wombat/line:044_f1gv8u,d: Why did you want a magnifying glass again?,d: לָמָּה בְּעֶצֶם רָצִיתָ זְכוּכִית מַגְדֶּלֶת?
+_yarn/ep1_island_wombat/line:045_7m54u8,bernie: What do you mean WHY?,bernie: מַה זֹּאת אוֹמֶרֶת לָמָּה?
+_yarn/ep1_island_wombat/line:046_plkcu8,bernie: Everyone knows that the <highlight>magnifying glass</highlight> is the coolest of the secret agent items.,bernie: כֻּלָּם יוֹדְעִים שֶׁ<highlight>זְּכוּכִית מַגְדֶּלֶת</highlight> הִיא הַפְּרִיט הֲכִי מַגְנִיב בַּצִּיּוּד שֶׁל סוֹכֵן חֲשָׁאִי.
+_yarn/ep1_island_wombat/line:047_wme601,"bernie: How could you, a secret agent, not know that?!","bernie: אֵיךְ זֶה שֶׁאַתָּה, סוֹכֵן חֲשָׁאִי, לֹא יוֹדֵעַ אֶת זֶה?!"
+_yarn/ep1_island_wombat/line:048_j6ign3,"d: Listen,","d: תַּקְשִׁיב,"
+_yarn/ep1_island_wombat/line:049_vpwn8a,"bernie: Fine, fine, you're not a secret agent. Whatever.","bernie: טוֹב, טוֹב, אַתָּה לֹא סוֹכֵן חֲשָׁאִי. שֶׁיִּהְיֶה."
+_yarn/ep1_island_wombat/line:050_xdanl3,d: I have a spare <highlight>magnifying glass</highlight> if you're interested.,d: יֵשׁ לִי <highlight>זְכוּכִית מַגְדֶּלֶת</highlight> נוֹסֶפֶת אִם אַתָּה מְעֻנְיָן.
+_yarn/ep1_island_wombat/line:051_9cu5xz,bernie: !!!,bernie: !!!
+_yarn/ep1_island_wombat/line:052_u11ahn,bernie: Interested? Are you kidding me?,bernie: מְעֻנְיָן? אַתָּה צוֹחֵק עָלַי?
+_yarn/ep1_island_wombat/line:053_m8pia5,bernie: There's very literally nothing I want more!!,bernie: בֶּאֱמֶת אֵין בָּעוֹלָם שׁוּם דָּבָר שֶׁאֲנִי רוֹצֶה יוֹתֵר!!
+_yarn/ep1_island_wombat/line:054_bnex1a,d: Here you go!,d: בְּבַקָּשָׁה!
+_yarn/ep1_island_wombat/line:055_1xhvce,bernie: This is the best day ever! All my dreams are coming true!,bernie: זֶה הַיּוֹם הֲכִי טוֹב בַּחַיִּים שֶׁלִּי! כָּל הַחֲלוֹמוֹת שֶׁלִּי מִתְגַּשְּׁמִים!
+_yarn/ep1_island_wombat/line:056_bqcbcs,bernie: Is there anything I can do to repay you?,bernie: אֵיךְ אוּכַל לִגְמֹל לְךָ?
+_yarn/ep1_island_wombat/line:057_of5d4s,bernie: Do you need any help with your secret agent business?,bernie: אַתָּה צָרִיךְ עֶזְרָה בְּעִנְיְנֵי הָרִגּוּל שֶׁלְּךָ?
+_yarn/ep1_island_wombat/line:058_tj8fwl,"d: Again, not a secret agent.","d: שׁוּב, אֲנִי לֹא סוֹכֵן חֲשָׁאִי."
+_yarn/ep1_island_wombat/line:059_v7b8fl,"bernie: Fine, fine.","bernie: טוֹב, טוֹב."
+_yarn/ep1_island_wombat/line:060_kdln16,bernie: I could give you my lunch?,bernie: אוּלַי אֶתֵּן לְךָ אֶת אֲרוּחַת הַצָּהֳרַיִם שֶׁלִּי?
+_yarn/ep1_island_wombat/line:061_3yv9au,d: Oooooh. What's cookin'?,d: אוּוּוּ. מָה מִתְבַּשֵּׁל?
+_yarn/ep1_island_wombat/line:062_5dqbyz,"bernie: <highlight>Pasta</highlight>, as always.","bernie: <highlight>פַּסְטָה</highlight>, כָּרָגִיל."
+_yarn/ep1_island_wombat/line:063_kov20i,"bernie: If there's one thing I love, apart from the thrill of secrecy, it's <highlight>pasta</highlight>.","bernie: אִם יֵשׁ דָּבָר אֶחָד שֶׁאֲנִי אוֹהֵב חוּץ מֵהָרִגּוּשׁ שֶׁבַּחֲשָׁאִיּוּת, זֶה <highlight>פַּסְטָה</highlight>."
+_yarn/ep1_island_wombat/line:064_kzwzvp,"bernie: Anyway, my appetite is satiated from the deliciousness of this <highlight>magnifying glass</highlight>.","bernie: בְּכָל אֹפֶן, כְּבָר שָׂבַעְתִּי מֵרוֹב שֶׁ<highlight>הַזְּכוּכִית הַמַּגְדֶּלֶת</highlight> הַזֹּאת טְעִימָה."
+_yarn/ep1_island_wombat/line:065_wjtq9p,d: That's a weird way to word that.,d: זֹאת דֶּרֶךְ מוּזָרָה לְנַסֵּחַ אֶת זֶה.
+_yarn/ep1_island_wombat/line:066_akdqen,bernie: Whatever. Would you like the <highlight>pasta</highlight>?,bernie: שֶׁיִּהְיֶה. אַתָּה רוֹצֶה אֶת הַ<highlight>פַּסְטָה</highlight>?
+_yarn/ep1_island_wombat/line:067_sz57jq,d: Heck yeah!!,d: בֶּטַח שֶׁכֵּן!!
+_yarn/ep1_island_wombat/line:068_jmcin1,bernie: All yours!,bernie: כֻּלָּהּ שֶׁלְּךָ!
+_yarn/ep1_island_sheep/line:000_wnu4rk,"noodle: I may not have all the answers, but go ahead.","noodle: אוּלַי אֵין לִי אֶת כָּל הַתְּשׁוּבוֹת, אֲבָל שְׁאַל."
+_yarn/ep1_island_sheep/line:001_hgc20u,noodle: Hey!,noodle: הֵי!
+_yarn/ep1_island_sheep/line:002_m0fpp7,d: How's it hangin'?,d: מַה נִּשְׁמָע?
+_yarn/ep1_island_sheep/line:003_8thltu,"noodle: Eh, fine I guess. Bored, mostly.","noodle: אֶה, בְּסֵדֶר, נִרְאֶה לִי. בְּעִקָּר מְשַׁעֲמֵם לִי."
+_yarn/ep1_island_sheep/line:004_gup3vv,d: Bored?!,d: מְשַׁעֲמֵם לָךְ?!
+_yarn/ep1_island_sheep/line:005_fqnhoe,d: That's suspicious.,d: זֶה חָשׁוּד.
+_yarn/ep1_island_sheep/line:006_lebotx,noodle: Suspicious? Why?,noodle: חָשׁוּד? לָמָּה?
+_yarn/ep1_island_sheep/line:007_35wm8p,noodle: Surely you can't just say I'm suspicious.,"noodle: רֶגַע, אַתָּה לֹא יָכוֹל סְתָם כָּכָה לְהַגִּיד שֶׁאֲנִי חֲשׁוּדָה."
+_yarn/ep1_island_sheep/line:008_xoa2j2,d: There's no rule against it.,d: אֵין חֹק נֶגֶד זֶה.
+_yarn/ep1_island_sheep/line:009_3lvqwj,noodle: I'm not being suspicious at all!,noodle: אֲנִי בִּכְלָל לֹא מִתְנַהֶגֶת בְּצוּרָה חֲשׁוּדָה!
+_yarn/ep1_island_sheep/line:010_qbxr9p,d: I guess not.,d: כַּנִּרְאֶה שֶׁלֹּא.
+_yarn/ep1_island_sheep/line:011_0g7tw7,d: Sorry for calling you suspicious.,d: סְלִיחָה שֶׁקָּרָאתִי לָךְ חֲשׁוּדָה.
+_yarn/ep1_island_sheep/line:012_7c49ll,noodle: That's okay.,noodle: זֶה בְּסֵדֶר.
+_yarn/ep1_island_sheep/line:013_2p3lwj,d: Why are you bored?,d: לָמָּה מְשַׁעֲמֵם לָךְ?
+_yarn/ep1_island_sheep/line:014_ela3mu,d: Isn't hunting ghosts supposed to be exciting?,d: צַיִד רוּחוֹת רְפָאִים לֹא אָמוּר לִהְיוֹת מְרַגֵּשׁ?
+_yarn/ep1_island_sheep/line:015_s71026,"noodle: For the first week, sure. Not now though.","noodle: בַּשָּׁבוּעַ הָרִאשׁוֹן, בֶּטַח. עַכְשָׁו כְּבָר לֹא."
+_yarn/ep1_island_sheep/line:016_oqk298,noodle: I've been at this post the entire time!,noodle: אֲנִי בָּעֶמְדָּה הַזֹּאת כָּל הַזְּמַן!
+_yarn/ep1_island_sheep/line:017_qgmpja,noodle: I'm shedding everywhere.,noodle: אֲנִי מַשִּׁירָה צֶמֶר בְּכָל מָקוֹם.
+_yarn/ep1_island_sheep/line:018_0b1b6r,d: Gross!,d: אִיכְס!
+_yarn/ep1_island_sheep/line:019_3wbuvg,noodle: I know!,noodle: אֲנִי יוֹדַעַת!
+_yarn/ep1_island_sheep/line:020_wuhm0p,d: Do you mind if I ask you a few questions?,d: אִכְפַּת לָךְ אִם אֶשְׁאַל אוֹתָךְ כַּמָּה שְׁאֵלוֹת?
+_yarn/ep1_island_sheep/line:021_5ols4b,noodle: Ask away!,noodle: שְׁאַל חָפְשִׁי!
+_yarn/ep1_island_sheep/line:022_nn5wqh,Your <highlight>wool</highlight>...,הַ<highlight>צֶּמֶר</highlight> שֶׁלָּךְ...
+_yarn/ep1_island_sheep/line:023_mwcugp,<highlight>Broom</highlight>...,<highlight>מַטְאֲטֵא</highlight>...
+_yarn/ep1_island_sheep/line:024_f7nlb6,This hole...,הַחוֹר הַזֶּה...
+_yarn/ep1_island_sheep/line:025_cnynoy,Nothing right now. <dont_track>,שׁוּם דָּבָר כָּרֶגַע. <dont_track>
+_yarn/ep1_island_sheep/line:026_jgebzs,"d: No questions right now, thanks!","d: אֵין לִי שְׁאֵלוֹת כָּרֶגַע, תּוֹדָה!"
+_yarn/ep1_island_sheep/line:027_yor914,d: Why are you shedding so much?,d: לָמָּה אַתְּ מַשִּׁירָה כָּל כָּךְ הַרְבֵּה צֶמֶר?
+_yarn/ep1_island_sheep/line:028_sxb5mm,"noodle: I haven't had a trim in ages, it's so yuck.","noodle: לֹא הִסְתַּפַּרְתִּי כְּבָר שָׁנִים, זֶה כָּזֶה אִיכְס."
+_yarn/ep1_island_sheep/line:029_rhps79,noodle: Split ends everywhere...,noodle: קְצָווֹת מְפֻצָּלִים בְּכָל מָקוֹם...
+_yarn/ep1_island_sheep/line:030_nlignh,"noodle: I'm usually getting cut once a week, but it's been two weeks now.","noodle: בְּדֶרֶךְ כְּלָל גּוֹזְזִים אוֹתִי פַּעַם בְּשָׁבוּעַ, אֲבָל הַפַּעַם כְּבָר עָבְרוּ שְׁבוּעַיִם."
+_yarn/ep1_island_sheep/line:031_h34ad7,noodle: Yuuuuck. It's so gross.,noodle: אִיייייכְס. זֶה כָּל כָּךְ מַגְעִיל.
+_yarn/ep1_island_sheep/line:032_36zhs0,d: It's totally fine.,d: זֶה לְגַמְרֵי בְּסֵדֶר.
+_yarn/ep1_island_sheep/line:033_btjb3l,noodle: Thanks for trying to spare my feelings.,noodle: תּוֹדָה שֶׁאַתָּה מְנַסֶּה לֹא לִפְגֹּעַ בִּי.
+_yarn/ep1_island_sheep/line:034_jg1kbn,noodle: But there's <highlight>wool</highlight> everywhere.,noodle: אֲבָל יֵשׁ פֹּה <highlight>צֶמֶר</highlight> בְּכָל מָקוֹם.
+_yarn/ep1_island_sheep/line:035_6awnwa,noodle: I think everyone is grossed out by it.,noodle: נִרְאֶה לִי שֶׁזֶּה מַגְעִיל אֶת כֻּלָּם.
+_yarn/ep1_island_sheep/line:036_l5oojk,"d: Aw, surely that's not true.","d: אוֹי, זֶה בֶּטַח לֹא נָכוֹן."
+_yarn/ep1_island_sheep/line:037_k37jbw,"noodle: Eh, maybe not.","noodle: נוּ, אוּלַי לֹא."
+_yarn/ep1_island_sheep/line:038_988vw0,noodle: But it feels true in my heart.,noodle: אֲבָל בַּלֵּב אֲנִי מַרְגִּישָׁה שֶׁכֵּן.
+_yarn/ep1_island_sheep/line:039_h75lov,d: I think most people like <highlight>wool</highlight>.,d: לְדַעְתִּי רֹב הָאֲנָשִׁים אוֹהֲבִים <highlight>צֶמֶר</highlight>.
+_yarn/ep1_island_sheep/line:040_4alz8z,d: It's used for so much stuff.,d: עוֹשִׂים מִמֶּנּוּ הֲמוֹן דְּבָרִים.
+_yarn/ep1_island_sheep/line:041_yruqfz,noodle: Like what?,noodle: כְּמוֹ מָה?
+_yarn/ep1_island_sheep/line:042_g36da5,d: My jumper is made out of <highlight>wool</highlight>!,d: הַסְּוֶדֶר שֶׁלִּי עָשׂוּי מִ<highlight>צֶּמֶר</highlight>!
+_yarn/ep1_island_sheep/line:043_l210zc,"noodle: Haha, are you for real?","noodle: חָה חָה, אַתָּה רְצִינִי?"
+_yarn/ep1_island_sheep/line:044_mwdfgp,d: Yeah!,d: כֵּן!
+_yarn/ep1_island_sheep/line:045_rfugf6,noodle: That's weird.,noodle: זֶה מוּזָר.
+_yarn/ep1_island_sheep/line:046_bqtd0q,noodle: It's weird that you're wearing my hair.,noodle: זֶה מוּזָר שֶׁאַתָּה לוֹבֵשׁ אֶת הַשֵּׂעָר שֶׁלִּי.
+_yarn/ep1_island_sheep/line:047_86qjn1,noodle: <highlight>Wool</highlight> is pretty gross. That's why I keep mine short.,noodle: <highlight>צֶמֶר</highlight> זֶה דֵּי מַגְעִיל. בִּגְלַל זֶה אֲנִי מַקְפִּידָה לְקַצֵּר אֶת שֶׁלִּי.
+_yarn/ep1_island_sheep/line:048_kr0660,d: I don't think <highlight>wool</highlight> is gross at all!,d: לְדַעְתִּי <highlight>צֶמֶר</highlight> זֶה בִּכְלָל לֹא מַגְעִיל!
+_yarn/ep1_island_sheep/line:049_pjg2un,"noodle: Okay, but what if I wore a coat made of your slime?","noodle: טוֹב, אֲבָל מָה אִם הָיִיתִי לוֹבֶשֶׁת מְעִיל עָשׂוּי מֵהָרִיר שֶׁלְּךָ?"
+_yarn/ep1_island_sheep/line:050_vtj4rq,d: What?! Ew.,d: מָה?! אִיכְס.
+_yarn/ep1_island_sheep/line:051_caof9r,"noodle: Gross, right?","noodle: מַגְעִיל, נָכוֹן?"
+_yarn/ep1_island_sheep/line:052_bdofhg,"d: Sure, but...","d: בֶּטַח, אֲבָל..."
+_yarn/ep1_island_sheep/line:053_ahy04n,d: Slime is kinda gross anyway.,d: רִיר זֶה דֵּי מַגְעִיל בְּלִי קֶשֶׁר.
+_yarn/ep1_island_sheep/line:054_jggw8w,d: And I'm saying that as someone who is very slimy.,d: וַאֲנִי אוֹמֵר אֶת זֶה בְּתוֹר מִישֶׁהוּ מְאוֹד רִירִי.
+_yarn/ep1_island_sheep/line:055_5zxv50,d: <highlight>Wool</highlight> is worn by most people.,d: רֹב הָאֲנָשִׁים לוֹבְשִׁים <highlight>צֶמֶר</highlight>.
+_yarn/ep1_island_sheep/line:056_1erp2h,noodle: This is the first time I've heard of someone wearing <highlight>wool</highlight>!,noodle: זוֹ הַפַּעַם הָרִאשׁוֹנָה שֶׁאֲנִי שׁוֹמַעַת עַל מִישֶׁהוּ שֶׁלּוֹבֵשׁ <highlight>צֶמֶר</highlight>!
+_yarn/ep1_island_sheep/line:057_n7pyb6,d: I think that makes you the weird one.,d: נִרְאֶה לִי שֶׁבַּמִּקְרֶה הַזֶּה אַתְּ הַמּוּזָרָה.
+_yarn/ep1_island_sheep/line:058_2zjmld,"d: Plus, I'm pretty sure the shirt you're wearing is <highlight>wool</highlight>.","d: וְחוּץ מִזֶּה, אֲנִי דֵּי בָּטוּחַ שֶׁהַחֻלְצָה שֶׁאַתְּ לוֹבֶשֶׁת עֲשׂוּיָה מִ<highlight>צֶּמֶר</highlight>."
+_yarn/ep1_island_sheep/line:059_fqy96a,noodle: WHAT?!,noodle: מָה?!
+_yarn/ep1_island_sheep/line:060_5mfr4g,noodle: I'm wearing another sheep's hair?!,noodle: אֲנִי לוֹבֶשֶׁת שֵׂעָר שֶׁל כֶּבֶשׂ אַחֵר?!
+_yarn/ep1_island_sheep/line:061_ck6v3u,"d: I'm pretty sure, yeah.",d: אֲנִי דֵּי בָּטוּחַ שֶׁכֵּן.
+_yarn/ep1_island_sheep/line:062_hvo4g2,noodle: Gross!,noodle: אִיכְס!
+_yarn/ep1_island_sheep/line:063_f7i6gw,d: I'm happy to take your <highlight>wool</highlight> away from you if you'd like.,d: אֶשְׂמַח לָקַחַת מִמֵּךְ אֶת הַ<highlight>צֶּמֶר</highlight> שֶׁלָּךְ אִם תִּרְצִי.
+_yarn/ep1_island_sheep/line:064_g7nxdj,"d: I mean... your own <highlight>wool</highlight>, not your shirt.","d: זֹאת אוֹמֶרֶת... אֶת הַ<highlight>צֶּמֶר</highlight> שֶׁלָּךְ, לֹא אֶת הַחֻלְצָה."
+_yarn/ep1_island_sheep/line:065_k36cld,noodle: UGH yes please!! But you'll need something to clean it up with.,"noodle: אוּף, כֵּן, בְּבַקָּשָׁה!! אֲבָל תִּצְטָרֵךְ מַשֶּׁהוּ לְנַקּוֹת אִתּוֹ."
+_yarn/ep1_island_sheep/line:066_hqmtlu,noodle: Like a <highlight>broom</highlight>. Or like... fire.,noodle: כְּמוֹ <highlight>מַטְאֲטֵא</highlight>. אוֹ נַנִּיחַ... אֵשׁ.
+_yarn/ep1_island_sheep/line:067_n6szpr,"d: Cool, okay.","d: מַגְנִיב, בְּסֵדֶר."
+_yarn/ep1_island_sheep/line:068_cecf17,d: I probably won't use fire.,d: אֲנִי כַּנִּרְאֶה לֹא אֶשְׁתַּמֵּשׁ בְּאֵשׁ.
+_yarn/ep1_island_sheep/line:069_h8e1xf,noodle: Okay.,noodle: טוֹב.
+_yarn/ep1_island_sheep/line:070_u1wg06,noodle: (...Can't believe I'm wearing <highlight>wool</highlight>... What if it's Barney's?),noodle: (...לֹא מַאֲמִינָה שֶׁאֲנִי לוֹבֶשֶׁת <highlight>צֶמֶר</highlight>... וּמָה אִם זֶה שֶׁל בַּרְנִי?)
+_yarn/ep1_island_sheep/line:071_9vhbbx,d: Mind if I ask more questions?,d: אִכְפַּת לָךְ אִם אֶשְׁאַל עוֹד שְׁאֵלוֹת?
+_yarn/ep1_island_sheep/line:072_zavt0o,d: Hey! I got that <highlight>broom</highlight>. Ready to clean?,d: הֵי! הִשַּׂגְתִּי אֶת הַ<highlight>מַּטְאֲטֵא</highlight>. מוּכָנָה לְנִקָּיוֹן?
+_yarn/ep1_island_sheep/line:073_3tplxv,noodle: Yes! Amazing. Thanks detective.,"noodle: כֵּן! מַדְהִים. תּוֹדָה, בַּלָּשׁ."
+_yarn/ep1_island_sheep/line:074_msc48m,noodle: Can I keep this <highlight>broom</highlight>?,noodle: אֶפְשָׁר לְהַשְׁאִיר אֶצְלִי אֶת הַ<highlight>מַּטְאֲטֵא</highlight> הַזֶּה?
+_yarn/ep1_island_sheep/line:075_wyuho5,d: Absolutely!,d: בְּוַדַּאי!
+_yarn/ep1_island_sheep/line:076_lhaowj,d: Can I keep your <highlight>wool</highlight>?,d: וְאֶפְשָׁר לְהַשְׁאִיר אֶצְלִי אֶת הַ<highlight>צֶּמֶר</highlight> שֶׁלָּךְ?
+_yarn/ep1_island_sheep/line:077_uxik3x,noodle: ...,noodle: ...
+_yarn/ep1_island_sheep/line:078_q8mz3r,noodle: It's still weird.,noodle: זֶה עֲדַיִן מוּזָר.
+_yarn/ep1_island_sheep/line:079_uw2idy,"noodle: But yeah, knock yourself out.","noodle: אֲבָל כֵּן, תִּתְפָּרֵעַ."
+_yarn/ep1_island_sheep/line:080_p8oxr2,d: What?,d: מָה?
+_yarn/ep1_island_sheep/line:081_mp4f7d,"noodle: I mean, like,","noodle: זֹאת אוֹמֶרֶת, כְּאִלּוּ,"
+_yarn/ep1_island_sheep/line:082_jncjlc,noodle: Take all the <highlight>wool</highlight> you want.,noodle: קַח כַּמָּה <highlight>צֶמֶר</highlight> שֶׁאַתָּה רוֹצֶה.
+_yarn/ep1_island_sheep/line:083_nz93ci,noodle: Not physically knock yourself out.,noodle: לֹא שֶׁבֶּאֱמֶת תַּתְחִיל לְהִתְפָּרֵעַ.
+_yarn/ep1_island_sheep/line:084_rxu7n3,d: Phew.,d: אֵיזוֹ הֲקָלָה.
+_yarn/ep1_island_sheep/line:085_0yoh3d,d: What can you tell me about this hole?,d: מָה אַתְּ יְכוֹלָה לְסַפֵּר לִי עַל הַחוֹר הַזֶּה?
+_yarn/ep1_island_sheep/line:086_ca8gmu,noodle: I hate this hole!,noodle: אֲנִי שׂוֹנֵאת אֶת הַחוֹר הַזֶּה!
+_yarn/ep1_island_sheep/line:087_7nilvv,d: Why?,d: לָמָּה?
+_yarn/ep1_island_sheep/line:088_anyhp3,noodle: It never does anything.,noodle: הוּא אַף פַּעַם לֹא עוֹשֶׂה כְּלוּם.
+_yarn/ep1_island_sheep/line:089_ocl4we,d: It's... a hole...,d: זֶה... חוֹר...
+_yarn/ep1_island_sheep/line:090_6rgzdv,noodle: I'm a ghost scientist!,noodle: אֲנִי מַדְעָנִית רוּחוֹת רְפָאִים!
+_yarn/ep1_island_sheep/line:091_kogn7o,noodle: I wanna see ghosts!,noodle: אֲנִי רוֹצָה לִרְאוֹת רוּחוֹת רְפָאִים!
+_yarn/ep1_island_sheep/line:092_olxmpf,noodle: Not holes!,noodle: לֹא חוֹרִים!
+_yarn/ep1_island_sheep/line:093_u0exse,d: Maybe the ghost is in the hole. Have you looked?,d: אוּלַי הָרוּחַ בַּחוֹר. הִסְתַּכַּלְתְּ?
+_yarn/ep1_island_sheep/line:094_7d085w,noodle: I've looked. No ghosts in there.,noodle: הִסְתַּכַּלְתִּי. אֵין שָׁם רוּחוֹת.
+_yarn/ep1_island_sheep/line:095_xedulb,"noodle: It's a pretty deep hole, but gets smaller as you go down.","noodle: זֶה חוֹר דֵּי עָמֹק, אֲבָל כְּכָל שֶׁיּוֹרְדִים הוּא נַעֲשֶׂה צַר יוֹתֵר."
+_yarn/ep1_island_sheep/line:096_mgq4sk,noodle: So maybe there's a ghost further down.,noodle: אָז אוּלַי יֵשׁ רוּחַ יוֹתֵר לְמַטָּה.
+_yarn/ep1_island_sheep/line:097_gupbq0,d: Do you hear any ghost noises coming from the hole?,d: אַתְּ שׁוֹמַעַת קוֹלוֹת שֶׁל רוּחוֹת רְפָאִים מֵהַחוֹר?
+_yarn/ep1_island_sheep/line:098_277j9e,noodle: Sometimes.,noodle: לִפְעָמִים.
+_yarn/ep1_island_sheep/line:099_78ztc9,noodle: But not as many as Bernie and Larry's hole.,noodle: אֲבָל לֹא כְּמוֹ בַּחוֹר שֶׁל בֶּרְנִי וְלָארִי.
+_yarn/ep1_island_sheep/line:100_3qeuo8,noodle: Now THAT's a noisy hole.,noodle: זֶה כְּבָר חוֹר רוֹעֵשׁ בֶּאֱמֶת.
+_yarn/ep1_island_sheep/line:101_qlzjpb,noodle: I wish I could hang out there.,noodle: הַלְוַאי שֶׁהָיִיתִי יְכוֹלָה לְבַלּוֹת שָׁם.
+_yarn/ep1_island_sheep/line:102_o8ld85,d: Who's stopping you?,d: מִי עוֹצֵר בַּעֲדֵךְ?
+_yarn/ep1_island_sheep/line:103_ngzypl,noodle: The boss.,noodle: הַבּוֹס.
+_yarn/ep1_island_sheep/line:104_hq1c89,d: Who's the boss?,d: מִי הַבּוֹס?
+_yarn/ep1_island_sheep/line:105_fi5wgs,noodle: I...,noodle: אֲנִי...
+_yarn/ep1_island_sheep/line:106_1jompl,noodle: Don't know.,noodle: לֹא יוֹדַעַת.
+_yarn/ep1_island_sheep/line:107_esogma,noodle: Maybe MysteryMonkey?,noodle: אוּלַי קוֹף הַתַּעֲלוּמוֹת?
+_yarn/ep1_island_sheep/line:108_bnf0c4,d: Maybe?,d: אוּלַי?
+_yarn/ep1_island_sheep/line:109_xso68l,noodle: Maybe not.,noodle: אוּלַי לֹא.
+_yarn/ep1_island_sheep/line:110_uixnrt,d: Okay.,d: טוֹב.
+_yarn/ep1_island_sheep/line:111_bo00t1,d: Mind if I ask some more questions?,d: אִכְפַּת לָךְ אִם אֶשְׁאַל עוֹד כַּמָּה שְׁאֵלוֹת?
+_yarn/ep1_island_sloth/line:000_5iqa2m,martin: Go ahead.,martin: שְׁאַל.
+_yarn/ep1_island_sloth/line:001_wypz19,martin: WAH! Who are you?!,martin: אַהה! מִי אַתָּה?!
+_yarn/ep1_island_sloth/line:002_4i89th,"d: I didn't mean to startle you! I'm the frog detective, here from the agency.","d: לֹא הִתְכַּוַּנְתִּי לְהַבְהִיל אוֹתְךָ! אֲנִי צְפַרְדֵּעַ בַּלָּשׁ, בָּאתִי מֵהַסּוֹכְנוּת."
+_yarn/ep1_island_sloth/line:003_g0eb8k,martin: Oh! Okay. Don't sneak up on me like that.,martin: אָה! בְּסֵדֶר. אַל תִּתְגַּנֵּב אֵלַי כָּכָה.
+_yarn/ep1_island_sloth/line:004_nf2n5t,d: I was visible for the entire approach!,d: אֶפְשָׁר הָיָה לִרְאוֹת אוֹתִי כָּל הַדֶּרֶךְ לְכָאן!
+_yarn/ep1_island_sloth/line:005_tn853x,martin: Well... fine. I guess just don't look so spooky!,martin: טוֹב... בְּסֵדֶר. אָז פָּשׁוּט אַל תֵּרָאֶה כָּל כָּךְ מַפְחִיד!
+_yarn/ep1_island_sloth/line:006_ewj3ty,"d: Okay, I'll do my best.","d: בְּסֵדֶר, אֶעֱשֶׂה כְּמֵיטַב יְכָלְתִּי."
+_yarn/ep1_island_sloth/line:007_5c1dvq,martin: Sorry I'm so cranky. I haven't slept in two weeks!,martin: סְלִיחָה שֶׁאֲנִי כָּל כָּךְ עַצְבָּנִי. לֹא יָשַׁנְתִּי כְּבָר שְׁבוּעַיִם!
+_yarn/ep1_island_sloth/line:008_xkm4nx,"martin: I'm Martin, king of the island.","martin: אֲנִי מַרְטִין, מֶלֶךְ הָאִי."
+_yarn/ep1_island_sloth/line:009_ioq914,d: You're a king?!,d: אַתָּה מֶלֶךְ?!
+_yarn/ep1_island_sloth/line:010_tohkye,"martin: Well, when I got here there was nobody else on the island except for me and Finley.","martin: טוֹב, כְּשֶׁהִגַּעְתִּי לְכָאן לֹא הָיָה עַל הָאִי אַף אֶחָד חוּץ מִמֶּנִּי וּמִפִינְלִי."
+_yarn/ep1_island_sloth/line:011_sazefy,martin: So I thought it was fine to declare myself king.,martin: אָז חָשַׁבְתִּי שֶׁזֶּה בְּסֵדֶר לְהַכְרִיז עַל עַצְמִי כְּמֶלֶךְ.
+_yarn/ep1_island_sloth/line:012_zqiq2m,d: Finley?,d: פִינְלִי?
+_yarn/ep1_island_sloth/line:013_pwl8cd,martin: I don't think Finley cares about that sort of stuff. Finley mostly cares about the dance competition.,martin: לֹא נִרְאֶה לִי שֶׁלְּפִינְלִי אִכְפַּת מִדְּבָרִים כָּאֵלֶּה. אֶת פִינְלִי מְעַנְיֶנֶת בְּעִקָּר תַּחֲרוּת הָרִקּוּדִים.
+_yarn/ep1_island_sloth/line:014_c6zw9d,"d: No, I meant to ask-- who's Finley?","d: לֹא, הִתְכַּוַּנְתִּי לִשְׁאֹל-- מִי זֹאת פִינְלִי?"
+_yarn/ep1_island_sloth/line:015_nro84n,martin: Oh. Okay then.,"martin: אָה. טוֹב, אִם כָּכָה."
+_yarn/ep1_island_sloth/line:016_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_sloth/line:017_2abc2v,martin: ...,martin: ...
+_yarn/ep1_island_sloth/line:018_r2sbex,d: Do you mind if I ask a few questions?,d: אִכְפַּת לְךָ אִם אֶשְׁאַל כַּמָּה שְׁאֵלוֹת?
+_yarn/ep1_island_sloth/line:019_vdags6,martin: Go ahead.,martin: שְׁאַל.
+_yarn/ep1_island_sloth/line:020_ub1r0l,martin: Got questions for me?,martin: יֵשׁ לְךָ שְׁאֵלוֹת בִּשְׁבִילִי?
+_yarn/ep1_island_sloth/line:021_9cwh1z,Dance competition?,תַּחֲרוּת רִקּוּדִים?
+_yarn/ep1_island_sloth/line:022_hscc6q,Who's Finley?,מִי זֹאת פִינְלִי?
+_yarn/ep1_island_sloth/line:023_cm8odx,About the noises...,בְּקֶשֶׁר לָרְעָשִׁים...
+_yarn/ep1_island_sloth/line:024_9i75u6,Your nerves...,הַמֶּתַח שֶׁלְּךָ...
+_yarn/ep1_island_sloth/line:025_bcn6rd,Not at the moment. <dont_track>,לֹא כָּרֶגַע. <dont_track>
+_yarn/ep1_island_sloth/line:026_v3j2qp,d: No questions for the time being.,d: אֵין לִי שְׁאֵלוֹת בֵּינְתַיִם.
+_yarn/ep1_island_sloth/line:027_16tuxr,martin: No problemo.,martin: אֵין בְּעָיוֹת.
+_yarn/ep1_island_sloth/line:028_nco018,d: You mentioned a dance competition. Can you tell me a little more?,d: הִזְכַּרְתָּ תַּחֲרוּת רִקּוּדִים. תּוּכַל לְסַפֵּר לִי קְצָת יוֹתֵר?
+_yarn/ep1_island_sloth/line:029_iip1zr,martin: It's tomorrow.,martin: הִיא מָחָר.
+_yarn/ep1_island_sloth/line:030_uzhmh9,d: Anything else?,d: עוֹד מַשֶּׁהוּ?
+_yarn/ep1_island_sloth/line:031_0o0y4r,martin: Best dancer wins!!,martin: מִי שֶׁרוֹקֵד הֲכִי טוֹב מְנַצֵּחַ!!
+_yarn/ep1_island_sloth/line:032_5bl4nm,d: Okay.,d: טוֹב.
+_yarn/ep1_island_sloth/line:033_pupc0a,"d: You mentioned your friend Finley, who's that?","d: הִזְכַּרְתָּ אֶת פִינְלִי, חֲבֵרָה שֶׁלְּךָ. מִי זֹאת?"
+_yarn/ep1_island_sloth/line:034_5za7bj,martin: Finley lives on a nearby island and comes to visit every few days.,martin: פִינְלִי גָּרָה בְּאִי סָמוּךְ וּבָאָה לְבַקֵּר כָּל כַּמָּה יָמִים.
+_yarn/ep1_island_sloth/line:035_lj0rw4,martin: The last time I saw Finley she was talking about the song she wanted to dance to for the competition.,martin: בַּפַּעַם הָאַחֲרוֹנָה שֶׁרָאִיתִי אֶת פִינְלִי הִיא דִּבְּרָה עַל הַשִּׁיר שֶׁהִיא רָצְתָה לִרְקֹד לִצְלִילָיו בַּתַּחֲרוּת.
+_yarn/ep1_island_sloth/line:036_ibrz49,"martin: Her moves were pretty amazing, not like me. She'll probably win.","martin: הִיא רוֹקֶדֶת מַדְהִים, לֹא כָּמוֹנִי. הִיא בֶּטַח תְּנַצֵּחַ."
+_yarn/ep1_island_sloth/line:037_53agqp,"martin: I haven't seen her in a while, but she's probably still prepping for the competition. It's tomorrow.","martin: לֹא רָאִיתִי אוֹתָהּ כְּבָר דֵּי הַרְבֵּה זְמַן, אֲבָל הִיא בֶּטַח עוֹד מִתְכּוֹנֶנֶת לַתַּחֲרוּת. הִיא מָחָר."
+_yarn/ep1_island_sloth/line:038_ruslz1,"martin: Not that I'll be able to compete, what with this whole spooky situation going on.","martin: לֹא שֶׁאֲנִי אוּכַל לְהִשְׁתַּתֵּף, עִם כָּל הַסִּפּוּר הַמַּפְחִיד הַזֶּה."
+_yarn/ep1_island_sloth/line:039_bc04oj,martin: (Martin sighs),martin: (מַרְטִין נֶאֱנָח)
+_yarn/ep1_island_sloth/line:040_4lzq91,d: Can you tell me about the noises and where they're coming from?,d: תּוּכַל לְסַפֵּר לִי עַל הָרְעָשִׁים וּמֵאֵיפֹה הֵם בָּאִים?
+_yarn/ep1_island_sloth/line:041_dr2csz,martin: I'm not exactly sure where they're coming from but I know they're coming from a ghost.,"martin: אֲנִי לֹא בָּטוּחַ בְּדִיּוּק מֵאֵיפֹה הֵם בָּאִים, אֲבָל אֲנִי יוֹדֵעַ שֶׁזֹּאת רוּחַ רְפָאִים."
+_yarn/ep1_island_sloth/line:042_edz0uj,d: How do you know for sure?,d: אֵיךְ אַתָּה יוֹדֵעַ בְּוַדָּאוּת?
+_yarn/ep1_island_sloth/line:043_fo7puq,martin: I have a book about ghosts.,martin: יֵשׁ לִי סֵפֶר עַל רוּחוֹת רְפָאִים.
+_yarn/ep1_island_sloth/line:044_moaj55,"martin: It's called ""The Ghost Guide: Foolproof Ways To Detect A Spirit"". I read most of it.",martin: קוֹרְאִים לוֹ ״הַמַּדְרִיךְ לְרוּחוֹת רְפָאִים: שִׁיטוֹת בְּדוּקוֹת לְזִהוּי רוּחוֹת״. קָרָאתִי אֶת רֻבּוֹ.
+_yarn/ep1_island_sloth/line:045_h7s029,"martin: Anyway, in the book it says that most ghosts can't be seen. And, get this...","martin: בְּכָל אֹפֶן, כָּתוּב בַּסֵּפֶר שֶׁאֶת רֹב רוּחוֹת הָרְפָאִים אִי אֶפְשָׁר לִרְאוֹת. וְעַכְשָׁו תִּשְׁמַע קֶטַע..."
+_yarn/ep1_island_sloth/line:046_bw771t,martin: I HAVEN'T SEEN A SINGLE GHOST YET!,martin: עַד עַכְשָׁו לֹא רָאִיתִי אֲפִלּוּ רוּחַ אַחַת!
+_yarn/ep1_island_sloth/line:047_5wjdl6,martin: The proof is all there.,martin: הִנֵּה לְךָ כָּל הַהוֹכָחוֹת.
+_yarn/ep1_island_sloth/line:048_h1nzbi,"d: You seem super nervous, is there anything I can do to help?",d: אַתָּה נִרְאֶה מַמָּשׁ לָחוּץ. אֲנִי יָכוֹל לַעֲזֹר בְּמַשֶּׁהוּ?
+_yarn/ep1_island_sloth/line:049_phv9an,martin: It's just the ghost getting me down.,martin: זֹאת פָּשׁוּט הָרוּחַ הַזֹּאת שֶׁמּוֹרִידָה לִי אֶת מַצַּב הָרוּחַ.
+_yarn/ep1_island_sloth/line:050_fsdex3,martin: I haven't been able to sleep.,martin: אֲנִי לֹא מַצְלִיחַ לִישֹׁן.
+_yarn/ep1_island_sloth/line:051_x2mrgp,"martin: I'm kinda annoyed too, because I usually love hearing stories about ghosts.","martin: זֶה גַּם קְצָת מְעַצְבֵּן, כִּי בְּדֶרֶךְ כְּלָל אֲנִי מֵת עַל סִפּוּרֵי רוּחוֹת רְפָאִים."
+_yarn/ep1_island_sloth/line:052_o067g9,martin: I read all about them on the cyber web dot com.,martin: אֲנִי קוֹרֵא עֲלֵיהֶן הַכֹּל בְּסַיְבֶּר וֶבּ נְקֻדָּה קוֹם.
+_yarn/ep1_island_sloth/line:053_zaqqax,martin: But now... I'm living one.,martin: אֲבָל עַכְשָׁו... אֲנִי חַי בְּתוֹךְ סִפּוּר כָּזֶה.
+_yarn/ep1_island_sloth/line:054_2k0zd6,d: I'm sure we'll get to the bottom of things!,d: אֲנִי בָּטוּחַ שֶׁנֵּרֵד לְעֹמֶק הָעִנְיָן!
+_yarn/ep1_island_sloth/line:055_joxa36,martin: Bottom of the grave more like!,"martin: לְעֹמֶק הַקֶּבֶר, יוֹתֵר נָכוֹן!"
+_yarn/ep1_island_sloth/line:056_p8oxr2,d: What?,d: מָה?
+_yarn/ep1_island_sloth/line:057_j2rca7,martin: That made more sense in my head.,martin: בָּרֹאשׁ שֶׁלִּי זֶה נִשְׁמַע יוֹתֵר הֶגְיוֹנִי.
+_yarn/ep1_island_sloth/line:058_wjx5vy,"martin: I guess I mean like, we'll probably die before the mystery is solved.","martin: נִרְאֶה לִי שֶׁהִתְכַּוַּנְתִּי שֶׁכְּאִלּוּ, בֶּטַח נָמוּת עוֹד לִפְנֵי שֶׁהַתַּעֲלוּמָה תִּפָּתֵר."
+_yarn/ep1_island_sloth/line:059_8n0k7s,d: That's very dark!,d: זֶה מַמָּשׁ קוֹדֵר!
+_yarn/ep1_island_sloth/line:060_lxupzx,martin: Dark! Just like the conclusion to this tale!,martin: קוֹדֵר! בְּדִיּוּק כְּמוֹ הַסּוֹף שֶׁל הַסִּפּוּר הַזֶּה!
+_yarn/ep1_island_sloth/line:061_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_sloth/line:062_408zs2,martin: Sorry if I'm being dramatic.,martin: סְלִיחָה אִם אֲנִי דְּרָמָטִי.
+_yarn/ep1_island_sloth/line:063_540xp9,"d: You know I'm a good detective, right?","d: אַתָּה יוֹדֵעַ שֶׁאֲנִי בַּלָּשׁ טוֹב, נָכוֹן?"
+_yarn/ep1_island_sloth/line:064_u670qu,d: I've solved every case I've taken on!,d: פָּתַרְתִּי כָּל תִּיק שֶׁלָּקַחְתִּי עַל עַצְמִי!
+_yarn/ep1_island_sloth/line:065_h8su2t,d: Except the mystery of how to put a hat on.,d: חוּץ מִתַּעֲלוּמַת ״אֵיךְ חוֹבְשִׁים כּוֹבַע״.
+_yarn/ep1_island_sloth/line:066_u4xox1,d: My head is a strange shape.,d: יֵשׁ לָרֹאשׁ שֶׁלִּי צוּרָה מוּזָרָה.
+_yarn/ep1_island_sloth/line:067_lxkaq9,martin: It really is.,martin: בֶּאֱמֶת יֵשׁ לוֹ.
+_yarn/ep1_island_sloth/line:068_haerrb,"d: The point is,","d: מַה שֶּׁאֲנִי מְנַסֶּה לוֹמַר זֶה,"
+_yarn/ep1_island_sloth/line:069_fvv6jk,d: You're safe. I'm going to find the culprit.,d: שֶׁאַתָּה מוּגָן. אֲנִי אֶמְצָא אֶת הָאָשֵׁם.
+_yarn/ep1_island_sloth/line:070_g6gryx,d: The best thing you can do is sit and relax.,d: הֲכִי טוֹב שֶׁתֵּשֵׁב וְתֵרָגַע.
+_yarn/ep1_island_sloth/line:071_mumtse,d: Everything will be okay.,d: הַכֹּל יִהְיֶה בְּסֵדֶר.
+_yarn/ep1_island_sloth/line:072_a2kp0m,martin: I don't feel okay.,martin: אֲנִי לֹא מַרְגִּישׁ בְּסֵדֶר.
+_yarn/ep1_island_sloth/line:073_r97f4u,martin: I'm finding it really hard to calm down.,martin: מַמָּשׁ קָשֶׁה לִי לְהֵרָגַע.
+_yarn/ep1_island_sloth/line:074_31pyvc,"d: I understand, ghosts are scary!","d: אֲנִי מֵבִין, רוּחוֹת רְפָאִים זֶה מַפְחִיד!"
+_yarn/ep1_island_sloth/line:075_r3qkwj,d: But it might not be a ghost.,d: אֲבָל אוּלַי זֹאת בִּכְלָל לֹא רוּחַ רְפָאִים.
+_yarn/ep1_island_sloth/line:076_qava9o,martin: You really think it's not a ghost?,martin: אַתָּה בֶּאֱמֶת חוֹשֵׁב שֶׁזֹּאת לֹא רוּחַ רְפָאִים?
+_yarn/ep1_island_sloth/line:077_t1t5xv,d: I don't know for sure.,d: אֲנִי לֹא יוֹדֵעַ בְּוַדָּאוּת.
+_yarn/ep1_island_sloth/line:078_qx2vw9,martin: Oh...,martin: אוֹ...
+_yarn/ep1_island_sloth/line:079_984wyg,d: Let's try a visualisation exercise.,d: בּוֹא נְנַסֶּה תַּרְגִּיל בְּדִמְיוֹן מֻדְרָךְ.
+_yarn/ep1_island_sloth/line:080_5i1kjv,martin: What's a vis...u....lisishen.... exorcism?,martin: מַה זֶּה תַּרְ... גִּי... גֵּרוּשׁ שֵׁדִים מֻדְרָךְ?
+_yarn/ep1_island_sloth/line:081_l6jw91,d: It's a thing where we pretend.,d: זֶה תַּרְגִּיל שֶׁבּוֹ עוֹשִׂים בְּכָאִלּוּ.
+_yarn/ep1_island_sloth/line:082_abj6kk,d: Imagine...,d: דַּמְיֵן...
+_yarn/ep1_island_sloth/line:083_ftr2mm,"d: You're on a beach, surrounded by calming waves.","d: אַתָּה עַל חוֹף הַיָּם, מֻקָּף בְּגַלִּים מַרְגִּיעִים."
+_yarn/ep1_island_sloth/line:084_sqllvo,d: You can feel the cool breeze on your face.,d: אַתָּה מַרְגִּישׁ אֶת הָרוּחַ הַקְּרִירָה עַל הַפָּנִים.
+_yarn/ep1_island_sloth/line:085_s7b6if,"d: The waves slowly move in, and then out.","d: הַגַּלִּים מִתְקָרְבִים לְאַט, וְאָז מִתְרַחֲקִים."
+_yarn/ep1_island_sloth/line:086_5wqm2r,d: It is a safe beach.,d: זֶה חוֹף בָּטוּחַ.
+_yarn/ep1_island_sloth/line:087_n81a3o,martin: What beach is it?,martin: אֵיזֶה חוֹף זֶה?
+_yarn/ep1_island_sloth/line:088_utjvwv,d: This beach.,d: הַחוֹף הַזֶּה.
+_yarn/ep1_island_sloth/line:089_sbekf0,martin: This isn't a safe beach!,martin: זֶה לֹא חוֹף בָּטוּחַ!
+_yarn/ep1_island_sloth/line:090_mszyrp,martin: There's a ghost here!,martin: יֵשׁ פֹּה רוּחַ רְפָאִים!
+_yarn/ep1_island_sloth/line:091_v7a24u,"d: No, the ghost is on holiday.","d: לֹא, הָרוּחַ בְּחֻפְשָׁה."
+_yarn/ep1_island_sloth/line:092_ivcr8f,"martin: Oh, okay.","martin: אָה, בְּסֵדֶר."
+_yarn/ep1_island_sloth/line:093_jx18af,martin: Where is it?,martin: אֵיפֹה הִיא?
+_yarn/ep1_island_sloth/line:094_td7u3y,d: On a road trip.,d: בְּטִיּוּל בַּמְּכוֹנִית.
+_yarn/ep1_island_sloth/line:095_le65bk,martin: Cool!,martin: מַגְנִיב!
+_yarn/ep1_island_sloth/line:096_7t2kbe,martin: Can we visualise that we're on a road trip instead?,martin: אֶפְשָׁר בִּמְקוֹם זֶה לְדַמְיֵן שֶׁאֲנַחְנוּ בְּטִיּוּל בַּמְּכוֹנִית?
+_yarn/ep1_island_sloth/line:097_qytmnj,d: But the ghost is on the road trip...,d: אֲבָל הָרוּחַ בַּטִּיּוּל בַּמְּכוֹנִית...
+_yarn/ep1_island_sloth/line:098_7jttjf,martin: Great point. Continue.,martin: צוֹדֵק. תַּמְשִׁיךְ.
+_yarn/ep1_island_sloth/line:099_u02fx9,"d: Anyway, the waves are coming in and out slowly.","d: בְּכָל אֹפֶן, הַגַּלִּים מִתְקָרְבִים וּמִתְרַחֲקִים לְאַט."
+_yarn/ep1_island_sloth/line:100_azmmee,d: There's nothing to worry about.,d: אֵין מַה לִדְאֹג.
+_yarn/ep1_island_sloth/line:101_l3nakk,d: No ghosts around at all.,d: אֵין בַּסְּבִיבָה שׁוּם רוּחוֹת רְפָאִים.
+_yarn/ep1_island_sloth/line:102_apton1,martin: The ghost is on a road trip.,martin: הָרוּחַ בְּטִיּוּל בַּמְּכוֹנִית.
+_yarn/ep1_island_sloth/line:103_adwp2v,d: Yep. Nothing to fear.,d: כֵּן. אֵין מִמָּה לְפַחֵד.
+_yarn/ep1_island_sloth/line:104_jforb7,"d: A nice, sandy beach.",d: חוֹף חוֹלִי וְנָעִים.
+_yarn/ep1_island_sloth/line:105_0ni1oi,martin: Just me and the ocean.,martin: רַק אֲנִי וְהָאוֹקְיָנוֹס.
+_yarn/ep1_island_sloth/line:106_kuuh2o,d: ...,d: ...
+_yarn/ep1_island_sloth/line:107_2abc2v,martin: ...,martin: ...
+_yarn/ep1_island_sloth/line:108_5sjf0c,d: How do you feel?,d: אֵיךְ אַתָּה מַרְגִּישׁ?
+_yarn/ep1_island_sloth/line:109_kg1bhg,martin: So relaxed.,martin: כָּל כָּךְ רָגוּעַ.
+_yarn/ep1_island_sloth/line:110_i1istb,d: Great! Me too.,d: מְעֻלֶּה! גַּם אֲנִי.
+_yarn/ep1_island_sloth/line:111_qrbrzg,"martin: Thanks so much, detective.","martin: תּוֹדָה רַבָּה, בַּלָּשׁ."
+_yarn/ep1_island_sloth/line:112_vizgsc,d: That's ok!,d: בְּכֵיף!
+_yarn/ep1_island_sloth/line:113_uobs6m,martin: I want to give you something as thanks...,martin: אֲנִי רוֹצֶה לָתֵת לְךָ מַשֶּׁהוּ לְאוֹת תּוֹדָה...
+_yarn/ep1_island_sloth/line:114_butq45,martin: Perhaps a piece of my crown!,martin: אוּלַי חֲתִיכָה מֵהַכֶּתֶר שֶׁלִּי!
+_yarn/ep1_island_sloth/line:115_kuw01w,"d: Wow, that's so kind.","d: וָאוּ, זֶה מַמָּשׁ נֶחְמָד מִצִּדְּךָ."
+_yarn/ep1_island_sloth/line:116_i6f4vt,d: It's really heavy...,d: זֶה מַמָּשׁ כָּבֵד...
+_yarn/ep1_island_sloth/line:117_xqipdz,martin: It's made of pure <highlight>gold</highlight>.,martin: זֶה <highlight>זָהָב</highlight> טָהוֹר.
+_yarn/ep1_island_sloth/line:118_7nilvv,d: Why?,d: לָמָּה?
+_yarn/ep1_island_sloth/line:119_m3h5h0,martin: I like <highlight>gold</highlight>.,martin: אֲנִי אוֹהֵב <highlight>זָהָב</highlight>.
+_yarn/ep1_island_sloth/line:120_uixnrt,d: Okay.,d: טוֹב.
+_achievement/01_desc_locked,Find a detective tool.,לִמְצֹא כְּלִי בִּלּוּשׁ.
+_achievement/01_desc_unlocked,"Good detecting, friend!","עֲבוֹדַת בִּלּוּשׁ יָפָה, חָבֵר!"
+_achievement/01_title,PICKED IT UP,הֵרַמְתִּי!
+_achievement/02_desc_locked,Try to leave the haunted island.,לְנַסּוֹת לַעֲזֹב אֶת הָאִי הָרָדוּף.
+_achievement/02_desc_unlocked,You haven't even solved the mystery!,אֲפִלּוּ אֶת הַתַּעֲלוּמָה עוֹד לֹא פָּתַרְתָּ!
+_achievement/02_title,TRIED TO LEAVE,נִסִּיתִי לַעֲזֹב
+_achievement/03_desc,Normal explosive ingredients.,הַמַּרְכִּיבִים הָרְגִילִים שֶׁל חֹמֶר נֶפֶץ.
+_achievement/03_title,HUSTLED HARD,עָבַדְתִּי קָשֶׁה
+_achievement/04_desc,Aaaaaaaaah!!!!,אַההההההה!!!!
+_achievement/04_title,GOT SPOOKED,נִבְהַלְתִּי
+_achievement/05_desc,When will this game end?,מָתַי הַמִּשְׂחָק הַזֶּה יִגָּמֵר?
+_achievement/05_title,PICKED A WINNER,בָּחַרְתִּי מִי נִצַּח
+_achievement/06_desc,"Okay this is the end, right?","טוֹב, זֶה הַסּוֹף, נָכוֹן?"
+_achievement/06_title,ANSWERED THE CALL,עָנִיתִי לַשִּׂיחָה
+_alert/broom,got a broom!,הִשַּׂגְתִּי מַטְאֲטֵא!
+_alert/gold,got a chunk of pure gold!,הִשַּׂגְתִּי גּוּשׁ זָהָב טָהוֹר!
+_alert/magnet,got a magnet!,הִשַּׂגְתִּי מַגְנֵט!
+_alert/magnifying_glass,got your magnifying glass!,לָקַחְתִּי אֶת הַזְּכוּכִית הַמַּגְדֶּלֶת שֶׁלִּי!
+_alert/magnifying_glass_other,got a magnifying glass!,הִשַּׂגְתִּי זְכוּכִית מַגְדֶּלֶת!
+_alert/mouse_mouthwash,got mousewash mouthwash!,הִשַּׂגְתִּי מֵי פֶּה ״עַכְבָּרוּחַ״!
+_alert/pasta,got some pasta!,הִשַּׂגְתִּי פַּסְטָה!
+_alert/shell,got a shell!,הִשַּׂגְתִּי צְדָפָה!
+_alert/toothpaste,got some toothpaste!,הִשַּׂגְתִּי מִשְׁחַת שִׁנַּיִם!
+_alert/wool,got some wool!,הִשַּׂגְתִּי צֶמֶר!
+_character/barney,Barney,בַּרְנִי
+_character/everyone,Everyone,כֻּלָּם
+_credits/ep1/dan,"soundtrack
+Dan Golding","פַּסְקוֹל
+Dan Golding"
+_credits/ep1/grace,"a game by
+Grace Bruxner","מִשְׂחָק מֵאֵת
+Grace Bruxner"
+_credits/ep1/thanks_for_playing,thank you for playing,תּוֹדָה שֶׁשִּׂחַקְתֶּם
+_credits/ep1/tom,"programming
+Thomas Bowker","תִּכְנוּת
+Thomas Bowker"
+_env/fd1/clipboardnotes_desk,"<align=""center"">notes:</align>
+- some hole
+- noises?
+- need some toma
+toes for soup
+- who is ""ghosts""
+- I'm not qualifyd","<align=""center"">הַעֲרוֹת:</align>
+- אֵיזֶה חוֹר
+- רְעָשִׁים?
+- צָרִיךְ עַגְבָנִי
+וֹת לַמָּרָק
+- מִי זֶה ״רוּחוֹת״
+- אֵין לִי הַסְמָחָה"
+_env/fd1/clipboardnotes_monkey,"<align=""center"">notes:</align>
+hmm...
+maybe a man in a suit","<align=""center"">הַעֲרוֹת:</align>
+הְמְמְ...
+אוּלַי אִישׁ בַּחֲלִיפָה"
+_env/fd1/note1,remember! do not split up wen searching for ghosts like in scoby doo,לִזְכֹּר! לֹא לְהִתְפַּצֵּל כְּשֶׁמְּחַפְּשִׂים רוּחוֹת רְפָאִים כְּמוֹ בִּסְקוּבִּי דוּ
+_env/fd1/note2,who took my sunglases? give back,מִי לָקַח אֶת מִשְׁקְפֵי הַשֶּׁמֶשׁ שֶׁלִּי? לְהַחֲזִיר
+_env/fd1/note3,by me,מֵאִתִּי
+_env/fd1/note4,why you are back here,לָמָּה אַתָּה פֹּה מֵאָחוֹר
+_env/fd1/science_line,science line don't go in !!!,גְּבוּל הַמַּדָּע אֵין כְּנִיסָה !!!
+_env/ring_ring,ring ring,טְרִין טְרִין
+_intro/fd1/01_grace,GRACE BRUXNER PRESENTS,גְּרֵייס בְּרוּקְסְנֶר מַצִּיגָה
+_intro/fd1/02_frog,A FROG DETECTIVE ADVENTURE,הַרְפַּתְקָה שֶׁל צְפַרְדֵּעַ בַּלָּשׁ
+_intro/fd1/03_tom,"programming by
+Thomas Bowker","תִּכְנוּת
+Thomas Bowker"
+_intro/fd1/04_dan,"soundtrack by
+Dan Golding","פַּסְקוֹל
+Dan Golding"
+_intro/fd1/05_detective,"STARRING:
+THE DETECTIVE","בְּכִכּוּבוֹ שֶׁל
+הַבַּלָּשׁ"
+_intro/fd1/06_martin,MARTIN,מַרְטִין
+_intro/fd1/07_larry,LARRY,לָארִי
+_intro/fd1/08_mo,"MO 
+""THE MOUSE""
+ MOUSE","מוֹ
+״הָעַכְבָּר״
+עַכְבָּר"
+_intro/fd1/09_bernie,BERNIE,בֶּרְנִי
+_intro/fd1/10_freshx,FRESH X,פְרֶשׁ אֶקְס
+_intro/fd1/11_the_rest,AND THE REST,וְכָל הַשְּׁאָר
+_intro/fd1/12_title,"CASE #1
+The Haunted Island","תִּיק מִסְפָּר 1
+הָאִי הָרָדוּף"
+_menu/scene_select/fd1/5,5 - Cave,5 - הַמְּעָרָה
+_menu/scene_select/fd1/6,6 - Exit Cave,6 - יְצִיאָה מֵהַמְּעָרָה
+_menu/scene_select/fd1/7,7 - Dance,7 - רִקּוּד
+_menu/scene_select/fd1/8,8 - Goodbye,8 - פְּרֵדָה
+_menu/scene_select/fd1/9,9 - Office wrapup,9 - סִיּוּם בַּמִּשְׂרָד
+_other/ending/the_end,THE END,הַסּוֹף
+_other/fd1/detective_return,the detective will return in...,הַבַּלָּשׁ יַחֲזֹר בְּ...
+_other/fd1/pick_winner,PICK THE WINNER,בַּחֲרוּ מִי נִצַּח
+_other/later,a little bit later,קְצָת אַחֲרֵי כֵן
+_other/pick_winner,PICK THE WINNER,בַּחֲרוּ מִי נִצַּח
+_platform/general/sign_in,signing in...,מִתְחַבֵּר...
+_platform/general/sign_in_failed,Sign in failed.,הַהִתְחַבְּרוּת נִכְשְׁלָה.
+_platform/general/sign_in_timeout,Sign in timed out.,פַּג הַזְּמַן שֶׁהֻקְצָה לַהִתְחַבְּרוּת.
+_credits/ep1/special_thanks,"-special thanks-
+
+Doug Wilson
+Lisy Kane
+Terry Burdak
+Jake Strasser
+
+-thanks-
+
+Nico Disseldorp
+Stuart Gillespie-Cook
+Michael Mcmaster
+Wiley Wiggins
+Mickie Rubock
+Leura Smith
+Zach Chandler
+Jess Reddi Coronell
+Jackson Simpson
+Alexander Perrin
+Josh Tatangelo
+Izzy Gramp
+Cherie Davidson
+Helen Stuckey
+Shelley Lowe
+Matthew Rowland
+Kalonica Quigley 
+Lee Shang Lun
+Nick Suttner
+Greg Rice
+Jenny Jiao Hsia
+Jo Lammert
+Trent Kusters
+Adam Duncan
+Katie Stegs
+Lauren Clinnick
+Dominik Johann
+Ricky Haggett
+League of Geeks
+Double Fine
+Juegos Rancheros
+VicScreen
+Family + Friends
+Larry
+
+-sounds from-
+
+Beach Waves, Stereo Ambiance
+RockFall1b, AlanCat
+Phone Ring, cs272
+Ghost, Draconihype
+Ambience Cave, LittleRobotSoundFactory
+","-תּוֹדָה מְיֻחֶדֶת-
+
+Doug Wilson
+Lisy Kane
+Terry Burdak
+Jake Strasser
+
+-תּוֹדָה-
+
+Nico Disseldorp
+Stuart Gillespie-Cook
+Michael Mcmaster
+Wiley Wiggins
+Mickie Rubock
+Leura Smith
+Zach Chandler
+Jess Reddi Coronell
+Jackson Simpson
+Alexander Perrin
+Josh Tatangelo
+Izzy Gramp
+Cherie Davidson
+Helen Stuckey
+Shelley Lowe
+Matthew Rowland
+Kalonica Quigley 
+Lee Shang Lun
+Nick Suttner
+Greg Rice
+Jenny Jiao Hsia
+Jo Lammert
+Trent Kusters
+Adam Duncan
+Katie Stegs
+Lauren Clinnick
+Dominik Johann
+Ricky Haggett
+League of Geeks
+Double Fine
+Juegos Rancheros
+VicScreen
+מִשְׁפָּחָה וַחֲבֵרִים
+Larry
+
+-מְקוֹרוֹת הַצְּלִילִים-
+
+Beach Waves, Stereo Ambiance
+RockFall1b, AlanCat
+Phone Ring, cs272
+Ghost, Draconihype
+Ambience Cave, LittleRobotSoundFactory
+"
+_credits/localisation,"<b>Localisation</b>
+Project Management
+Spanish (Latam)
+German
+Italian
+Portuguese (Brazil)
+French
+Translator
+Reviewer
+LQA","<b>תַּרְגּוּם וְהַתְאָמָה</b>
+נִהוּל הַמֵּיזָם
+סְפָרַדִּית (אָמֵרִיקָה הַלָּטִינִית)
+גֶּרְמָנִית
+אִיטַלְקִית
+פּוֹרְטוּגָזִית (בְּרָזִיל)
+צָרְפָתִית
+תַּרְגּוּם
+עֲרִיכָה
+בַּקָּרַת אֵיכוּת לְשׁוֹנִית"
+_credits/localisation_additional,Additional Localisation Support,סִיּוּעַ נוֹסָף בַּתַּרְגּוּם
+_credits/localisation_full,"<b>Localisation</b>
+
+LocQuest
+
+Project Management
+Aurélie Perrin
+Guido Di Carlo
+
+Spanish (Latam)
+Translator - Anabel Morales
+Reviewer - Guido Di Carlo
+LQA - Anabel Morales
+
+German
+Translator - Niklas Horn
+Reviewer - Daniel Landes
+LQA - Niklas Horn
+
+Italian
+Translator - Chiara Di Modica
+Reviewer - Beatrice Ceruti
+LQA - Chiara Di Modica
+
+Portuguese (Brazil)
+Translator - Erin London
+Reviewer - Lucas Nunes
+LQA - Erin London
+LQA - Lucas Nunes
+
+French
+Translator - Lucie Teulières
+Reviewer - Aurélie Perrin
+LQA - Sarah Deville
+
+Additional Localisation Support
+
+Arabic - Mohammed Seif Eddine Chaib
+Danish - Tommy Nordkvist
+Dutch - Heleen Kleiboer
+Finnish - Isto Aitokari
+French (France) - Aurélie Perrin, Lucie Teulières
+French (Canada) - Nicolas Gagné
+German - Niklas Horn, Daniel Landes
+Italian - Beatrice Ceruti, Chiara Di Modica
+Norwegian - Stian Schultz
+Polish - Alicja Kaniecka
+Portuguese (Portugal) - José Rodrigues
+Portuguese (Brazil) - Lucas Nunes, Erin London
+Russian - Dmitry Kornyukhov
+Spanish (Spain) - Yasmina Casado González
+Spanish (Latam) - Anabel Morales, Guido Di Carlo
+Swedish - Kim Söderberg
+Turkish - Uygar Kibar
+Ukrainian - Denys Frolov","<b>תַּרְגּוּם וְהַתְאָמָה</b>
+
+LocQuest
+
+נִהוּל הַמֵּיזָם
+Aurélie Perrin
+Guido Di Carlo
+
+סְפָרַדִּית (אָמֵרִיקָה הַלָּטִינִית)
+תַּרְגּוּם - Anabel Morales
+עֲרִיכָה - Guido Di Carlo
+בַּקָּרַת אֵיכוּת לְשׁוֹנִית - Anabel Morales
+
+גֶּרְמָנִית
+תַּרְגּוּם - Niklas Horn
+עֲרִיכָה - Daniel Landes
+בַּקָּרַת אֵיכוּת לְשׁוֹנִית - Niklas Horn
+
+אִיטַלְקִית
+תַּרְגּוּם - Chiara Di Modica
+עֲרִיכָה - Beatrice Ceruti
+בַּקָּרַת אֵיכוּת לְשׁוֹנִית - Chiara Di Modica
+
+פּוֹרְטוּגָזִית (בְּרָזִיל)
+תַּרְגּוּם - Erin London
+עֲרִיכָה - Lucas Nunes
+בַּקָּרַת אֵיכוּת לְשׁוֹנִית - Erin London
+בַּקָּרַת אֵיכוּת לְשׁוֹנִית - Lucas Nunes
+
+צָרְפָתִית
+תַּרְגּוּם - Lucie Teulières
+עֲרִיכָה - Aurélie Perrin
+בַּקָּרַת אֵיכוּת לְשׁוֹנִית - Sarah Deville
+
+סִיּוּעַ נוֹסָף בַּתַּרְגּוּם
+
+עֲרָבִית - Mohammed Seif Eddine Chaib
+דָּנִית - Tommy Nordkvist
+הוֹלַנְדִּית - Heleen Kleiboer
+פִינִית - Isto Aitokari
+צָרְפָתִית (צָרְפַת) - Aurélie Perrin, Lucie Teulières
+צָרְפָתִית (קָנָדָה) - Nicolas Gagné
+גֶּרְמָנִית - Niklas Horn, Daniel Landes
+אִיטַלְקִית - Beatrice Ceruti, Chiara Di Modica
+נוֹרְוֵגִית - Stian Schultz
+פּוֹלָנִית - Alicja Kaniecka
+פּוֹרְטוּגָזִית (פּוֹרְטוּגָל) - José Rodrigues
+פּוֹרְטוּגָזִית (בְּרָזִיל) - Lucas Nunes, Erin London
+רוּסִית - Dmitry Kornyukhov
+סְפָרַדִּית (סְפָרַד) - Yasmina Casado González
+סְפָרַדִּית (אָמֵרִיקָה הַלָּטִינִית) - Anabel Morales, Guido Di Carlo
+שְׁוֵדִית - Kim Söderberg
+טוּרְקִית - Uygar Kibar
+אוּקְרָאִינִית - Denys Frolov"
+_credits/localisation_jp,"<b>Japanese Localisation</b>
+8-4, Ltd.
+
+Producer
+Tina Carter
+
+Translator
+Keiko Fukuichi
+
+Proofreader
+Alissa Staples
+
+Localisation Assistance
+Hiroyuki Matsushita
+Sami Ragone
+
+Japanese Logo
+Kentaro ""ANI"" Fujimoto
+(SUPERDELUXE GAMES)
+
+Special Thanks
+John Ricciardi
+Hiroko Minamoto","<b>תַּרְגּוּם לְיַפָּנִית</b>
+8-4, Ltd.
+
+הֲפָקָה
+Tina Carter
+
+תַּרְגּוּם
+Keiko Fukuichi
+
+הַגָּהָה
+Alissa Staples
+
+סִיּוּעַ בַּתַּרְגּוּם
+Hiroyuki Matsushita
+Sami Ragone
+
+סַמְלִיל בְּיַפָּנִית
+Kentaro ""ANI"" Fujimoto
+(SUPERDELUXE GAMES)
+
+תּוֹדָה מְיֻחֶדֶת
+John Ricciardi
+Hiroko Minamoto"
+_credits/other/localisation,Localisation,תַּרְגּוּם וְהַתְאָמָה
+_credits/porting,"<b>Porting</b>
+Thomas Bowker","<b>הֲמָרָה לְפְלַטְפוֹרְמוֹת נוֹסָפוֹת</b>
+Thomas Bowker"
+_credits/tem_full,"<b>Porting</b>
+Thomas Bowker
+
+<b>Special Thanks</b>
+Gwen Foster
+Future Friends
+Terry Burdak
+Sam Crisp
+Cole Williams
+Jason Bakker
+Lisy Kane
+Alan Zucconi
+Noddy
+Henry + Felix + Tully","<b>הֲמָרָה לְפְלַטְפוֹרְמוֹת נוֹסָפוֹת</b>
+Thomas Bowker
+
+<b>תּוֹדָה מְיֻחֶדֶת</b>
+Gwen Foster
+Future Friends
+Terry Burdak
+Sam Crisp
+Cole Williams
+Jason Bakker
+Lisy Kane
+Alan Zucconi
+Noddy
+Henry + Felix + Tully"
+_alert/monkey_fact,got a monkey fact!,גִּלִּיתִי מַשֶּׁהוּ עַל קוֹף הַתַּעֲלוּמוֹת!
+_controls/book,Notebook,מַחְבֶּרֶת
+_controls/book_key,Tab,Tab
+_controls/clue_powder,Clue powder,אַבְקַת רְמָזִים
+_controls/scooter,Scooter,קוֹרְקִינֶט
+_controls/scooter_key,Left Shift,Shift שְׂמָאלִי
+_menu/ep2_sub_title,the case of the invisible wizard,תַּעֲלוּמַת הַמְּכַשֵּׁפָה הַבִּלְתִּי נִרְאֵית
+_credits/ep3/land_acknowledge,"This game was made on the lands of the Wurundjeri and Bunurong people of the Kulin Nation. We pay our respects to their Elders, past and present.
+Sovereignty was never ceded.","הַמִּשְׂחָק נוֹצַר עַל אַדְמוֹת עַמֵּי הַווּרוּנְגֶ׳רִי וְהַבּוּנוּרוֹנְג מֵאֻמַּת קוּלִין. אָנוּ חוֹלְקִים כָּבוֹד לְזִקְנֵי הַקְּהִלּוֹת בֶּעָבָר וּבַהֹוֶה.
+הֵם מֵעוֹלָם לֹא וִתְּרוּ עַל רִבּוֹנוּתָם."
+_marketing/title/fd1,Frog Detective 1: The Haunted Island,צְפַרְדֵּעַ בַּלָּשׁ 1: הָאִי הָרָדוּף
+_marketing/title/fd1_sub,The Haunted Island,הָאִי הָרָדוּף
+_marketing/title/main,Frog Detective,צְפַרְדֵּעַ בַּלָּשׁ
+_marketing/description/fd1_header,"You're a detective, and a frog, and it's time to solve a mystery.","אַתָּה בַּלָּשׁ, וְגַם צְפַרְדֵּעַ, וְהִגִּיעַ הַזְּמַן לִפְתֹּר תַּעֲלוּמָה."
+_marketing/description/fd1_short,"Play as The Detective in this thrilling mystery of THE HAUNTED ISLAND! Meet a kooky cast of characters, with clues and quests to help you on your way.",הִכָּנְסוּ לְנַעֲלֵי הַבַּלָּשׁ וּפִתְרוּ אֶת תַּעֲלוּמַת הָאִי הָרָדוּף! הַכִּירוּ חֲבוּרָה שֶׁל טִפּוּסִים מוּזָרִים וְהֵעָזְרוּ בִּרְמָזִים וּבִמְשִׂימוֹת לְאֹרֶךְ הַדֶּרֶךְ.
+_marketing/description/fd1_full,"!! This is a short game :) 1 hour estimated completion time !!
+
+A small sloth has been haunted for weeks by a mysterious ghost that nobody can seem to track down. There's a mystery afoot, and the only one who can solve it is the renowned investigator known simply as The Detective. Finding clues and questioning suspects is just part of the job for such an experienced frog, but this case is a tough fly to catch.
+
+This is a 3D mystery exploration game!
+
+Cool features:
+ - a frog
+ - lots of new friends to meet
+ - amazing and nice original soundtrack
+ - a great time to be had","!! זֶה מִשְׂחָק קָצָר :) זְמַן מִשְׂחָק מְשֹׁעָר: 1 שָׁעָה !!
+
+כְּבָר שָׁבוּעוֹת שֶׁרוּחַ רְפָאִים מִסְתּוֹרִית רוֹדֶפֶת עַצְלָן קָטָן, וְאַף אֶחָד לֹא מַצְלִיחַ לַעֲלוֹת עַל עִקְּבוֹתֶיהָ. יֵשׁ כָּאן תַּעֲלוּמָה, וְרַק הַחוֹקֵר הַמְּהֻלָּל שֶׁמֻּכָּר לְכֻלָּם פָּשׁוּט בַּשֵּׁם ״הַבַּלָּשׁ״ יָכוֹל לִפְתֹּר אוֹתָהּ. בִּשְׁבִיל צְפַרְדֵּעַ מְנֻסֶּה כָּמוֹהוּ, מְצִיאַת רְמָזִים וְתִשְׁאוּל חֲשׁוּדִים הֵם חֵלֶק מֵהָעֲבוֹדָה. אֲבָל הַפַּעַם זֶה זְבוּב שֶׁקָּשֶׁה לִתְפֹּס.
+
+מִשְׂחַק חֲקִירָה וּמִסְתּוֹרִין בְּ־3 מְמַדִּים!
+
+מָה יֵשׁ בַּמִּשְׂחָק?
+ - צְפַרְדֵּעַ
+ - הֲמוֹן חֲבֵרִים חֲדָשִׁים לְהַכִּיר
+ - פַּסְקוֹל מְקוֹרִי מַדְהִים וְנָעִים
+ - הֲמוֹן כֵּיף"
+_marketing/trailers/fd1/gameplay_a,from the creator of ALIEN CASENO,מִיּוֹצֶרֶת ALIEN CASENO
+_marketing/trailers/fd1/gameplay_b,find spooky clues,מִצְאוּ רְמָזִים מַפְחִידִים
+_marketing/trailers/fd1/gameplay_c,and collect the evidence,וְאִסְפוּ אֶת הָרְאָיוֹת
+_marketing/trailers/fd1/gameplay_d,question suspects,תַּשְׁאֲלוּ חֲשׁוּדִים
+_marketing/patch_text,Bug fixes and performance improvements.,תִּקּוּנֵי תַּקָּלוֹת וְשִׁפּוּרֵי בִּצּוּעִים.
+_marketing/search_terms,"mystery, comedy, funny, crime, narrative, short, indie, frog, casual, adventure","מִסְתּוֹרִין, קוֹמֶדְיָה, מַצְחִיק, פֶּשַׁע, סִפּוּר, קָצָר, אִינְדִּי, צְפַרְדֵּעַ, קָלִיל, הַרְפַּתְקָה"

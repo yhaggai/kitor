@@ -84,3 +84,6 @@ opt-level = 3
 
 [profile.dev.package.kitor-steam]
 opt-level = 3
+
+[dev-dependencies]
+tauri = { version = "2.11.1", features = ["test"] }

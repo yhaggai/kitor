@@ -1,4 +1,16 @@
 {
+  "frog-detective-1": {
+    "placement": {
+      "left": 2,
+      "top": 8,
+      "width": 43,
+      "height": 74
+    },
+    "background": "https://assets.kitor.click/banners/frog-detective-1/en/eee4f142648d.jpg",
+    "logo": "https://assets.kitor.click/banners/frog-detective-1/en/8c49ed31dc99.png",
+    "logoHe": "https://assets.kitor.click/banners/frog-detective-1/he/0f66c3276d8a.png",
+    "source": "https://assets.kitor.click/banners/frog-detective-1/he/f085ecbb86fa.webp"
+  },
   "primordia": {
     "source": "https://assets.kitor.click/banners/primordia/he/3b3dc0c74701.png",
     "background": "https://assets.kitor.click/banners/primordia/en/7ae5a912f021.jpg",
