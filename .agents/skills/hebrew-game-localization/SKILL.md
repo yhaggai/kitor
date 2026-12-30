@@ -45,6 +45,12 @@ Do not use Python for localization work, including one-off commands. Use strict 
 
 Identify the build, text storage and active language slot. Keep an untouched source and inventory tables by stable entry ID. Preserve duplicate English strings under separate IDs. Look for shared key tables, scene names and speaker IDs before translating dialogue. A displayed label can hide an identity, and a phone or TV can carry several voices.
 
+### Windows Steam fingerprints
+
+Whenever a localization needs Windows detection or patch compatibility fingerprints, including for publication, look up the exact edition on [SteamDB](https://steamdb.info/). Use its depot and manifest listings to identify the Windows executable, shared data and language files. Check the public branch and build ID. SteamDB supplies metadata. Fetch the relevant depots through the user's authenticated Steam client for an owned game, following the [Steam Windows download skill](../steam-windows-download-macos/SKILL.md) on macOS. Reuse a verified local copy when available.
+
+Wait for each download to finish before hashing. Compute SHA-256 from pristine files and record their relative paths, app ID, build ID, depot and manifest IDs, and the evidence source. Verify the Windows files independently even when their names match macOS files. Use those hashes in the detection rules and supported build records. Publish the fingerprint metadata and permitted patch assets only. Keep original game files local. A depot download establishes file evidence, while launch and patch compatibility require separate testing.
+
 ## Onboard a new translation as beta
 
 When adding a Hebrew translation created from scratch, set `translation_beta` to `true` on the game's entry in `kitor/patches/registry.json` and enable contributions in Kitor as part of the same onboarding.
