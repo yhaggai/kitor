@@ -6,20 +6,16 @@
       "title": "STASIS",
       "title_he": "סְטֵייסִיס",
       "steam_app_id": 380150,
+      "discover_without_patch": true,
       "translation_beta": true,
-      "tags": [
-        "horror",
-        "indie"
-      ],
+      "tags": ["horror", "indie"],
       "platforms": {
         "osx": true,
         "windows": true,
         "linux": false
       },
       "detection_patterns": {
-        "unique_files": [
-          "Stasis.vis"
-        ],
+        "unique_files": ["Stasis.vis"],
         "file_patterns": []
       },
       "patches": [
@@ -103,19 +99,12 @@
                   "kind": "digest",
                   "algorithm": "sha256",
                   "path": "Contents/MacOS/Stasis",
-                  "values": [
-                    "86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"
-                  ]
+                  "values": ["86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"]
                 },
                 {
                   "kind": "prefix",
                   "path": "Contents/Resources/Stasis.vis",
-                  "bytes": [
-                    86,
-                    73,
-                    83,
-                    51
-                  ],
+                  "bytes": [86, 73, 83, 51],
                   "min_size": 5000000
                 }
               ]
@@ -157,19 +146,12 @@
                   "kind": "digest",
                   "algorithm": "sha256",
                   "path": "Contents/MacOS/Stasis",
-                  "values": [
-                    "86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"
-                  ]
+                  "values": ["86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"]
                 },
                 {
                   "kind": "prefix",
                   "path": "Contents/Resources/Stasis.vis",
-                  "bytes": [
-                    86,
-                    73,
-                    83,
-                    51
-                  ],
+                  "bytes": [86, 73, 83, 51],
                   "min_size": 5000000
                 }
               ]
@@ -211,19 +193,12 @@
                   "kind": "digest",
                   "algorithm": "sha256",
                   "path": "Contents/MacOS/Stasis",
-                  "values": [
-                    "86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"
-                  ]
+                  "values": ["86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"]
                 },
                 {
                   "kind": "prefix",
                   "path": "Contents/Resources/Stasis.vis",
-                  "bytes": [
-                    86,
-                    73,
-                    83,
-                    51
-                  ],
+                  "bytes": [86, 73, 83, 51],
                   "min_size": 5000000
                 }
               ],
@@ -252,31 +227,18 @@
                 "videos/video.vv024",
                 "scenes/scene.vs160"
               ],
-              "required_directories": [
-                "scenes",
-                "characters",
-                "videos",
-                "objects",
-                "interfaces"
-              ],
+              "required_directories": ["scenes", "characters", "videos", "objects", "interfaces"],
               "file_checks": [
                 {
                   "kind": "digest",
                   "algorithm": "sha256",
                   "path": "Stasis.exe",
-                  "values": [
-                    "944948591f0965a502c32a467852a596c1bcd5fbc2e0705ea9f8ef0c852c1e4c"
-                  ]
+                  "values": ["944948591f0965a502c32a467852a596c1bcd5fbc2e0705ea9f8ef0c852c1e4c"]
                 },
                 {
                   "kind": "prefix",
                   "path": "Stasis.vis",
-                  "bytes": [
-                    86,
-                    73,
-                    83,
-                    51
-                  ],
+                  "bytes": [86, 73, 83, 51],
                   "min_size": 5000000
                 }
               ]
@@ -308,13 +270,7 @@
                   "videos/video.vv024",
                   "scenes/scene.vs160"
                 ],
-                "required_directories": [
-                  "scenes",
-                  "characters",
-                  "videos",
-                  "objects",
-                  "interfaces"
-                ]
+                "required_directories": ["scenes", "characters", "videos", "objects", "interfaces"]
               },
               "osx": {
                 "root": "app_bundle",
@@ -322,9 +278,7 @@
                 "method": "app_bundle",
                 "program": "Contents/MacOS/Stasis",
                 "working_directory": "bundle_resources",
-                "executable_files": [
-                  "Contents/MacOS/Stasis"
-                ],
+                "executable_files": ["Contents/MacOS/Stasis"],
                 "required_files": [
                   "Contents/MacOS/Stasis",
                   "Contents/Info.plist",
@@ -382,13 +336,7 @@
                   "videos/video.vv024",
                   "scenes/scene.vs160"
                 ],
-                "required_directories": [
-                  "scenes",
-                  "characters",
-                  "videos",
-                  "objects",
-                  "interfaces"
-                ]
+                "required_directories": ["scenes", "characters", "videos", "objects", "interfaces"]
               },
               "osx": {
                 "root": "app_bundle",
@@ -396,9 +344,7 @@
                 "method": "app_bundle",
                 "program": "Contents/MacOS/Stasis",
                 "working_directory": "bundle_resources",
-                "executable_files": [
-                  "Contents/MacOS/Stasis"
-                ],
+                "executable_files": ["Contents/MacOS/Stasis"],
                 "required_files": [
                   "Contents/MacOS/Stasis",
                   "Contents/Info.plist",
@@ -437,11 +383,7 @@
     },
     {
       "scummvm_id": "frog-detective-1",
-      "tags": [
-        "indie",
-        "comedy",
-        "detective"
-      ],
+      "tags": ["indie", "comedy", "detective"],
       "added_on": "2026-12-28",
       "title": "Frog Detective 1: The Haunted Island",
       "title_he": "צפרדע בלש 1 – האי הרדוף",
