@@ -4,11 +4,11 @@ import { relatedGames } from "../generated/relatedGames";
 import Layout from "../layouts/Layout.astro";
 import { type CatalogGame, gameGuideTitle, games } from "../lib/catalog";
 import { fallbackInstallerUrl, installers } from "../lib/downloads";
-import PlatformIcon from "./PlatformIcon.astro";
-import GameGallery from "./GameGallery.astro";
 import { platformNames, translationDetails } from "../lib/translation-details";
 import Box from "./Box";
 import GameCard from "./GameCard.astro";
+import GameGallery from "./GameGallery.astro";
+import PlatformIcon from "./PlatformIcon.astro";
 
 const { game, locale } = Astro.props as { game: CatalogGame; locale: "he" | "en" };
 const en = locale === "en";
@@ -17,7 +17,7 @@ const home = en ? "/en/" : "/";
 const name = (en ? game.title : game.title_he) || game.title;
 const searchTitle = gameGuideTitle(game, locale);
 const details = translationDetails[game.id];
-const platforms = Object.keys(game.platforms).filter(platform => game.platforms[platform]);
+const platforms = Object.keys(game.platforms).filter((platform) => game.platforms[platform]);
 const description = game.hebrew
   ? t(
       `איך לשחק ב־${name} בעברית עם קיטור. בדקו את פרטי המשחק והורידו את האפליקציה.`,
@@ -79,7 +79,7 @@ const storeLinks = [
         <GameGallery images={game.screenshots} {locale} />
       </section>
     ) : game.screenshot && (
-      <img class="game-guide-screenshot" src={game.screenshot} alt={t(`צילום מסך מתוך ${name}`, `${name} screenshot`)} loading="lazy" />
+      <GameGallery images={[{ src: game.screenshot, alt: `${name} screenshot`, altHe: `צילום מסך מתוך ${name}` }]} {locale} />
     )}
     <div class="game-guide-intro">
       <div class="game-guide-copy">
