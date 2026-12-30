@@ -2587,5 +2587,30 @@
     ],
     "executable_paths": ["Satinav.app/Contents/MacOS/The Dark Eye - Chains of Satinav"],
     "copy_depot": true
+  },
+  {
+    "app_id": 203830,
+    "depot_id": 203837,
+    "additional_depots": [203831],
+    "platform": "windows",
+    "title": "The Dark Eye: Chains of Satinav",
+    "importer": "layout",
+    "cache_key": "203830-203837-17502313",
+    "games": [
+      {
+        "id": "chains-of-satinav",
+        "title": "The Dark Eye: Chains of Satinav",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "satinav.exe",
+      "data.vis",
+      "lua/voices_EN.lua",
+      "lua/io.lua",
+      "videos/video.vv004"
+    ],
+    "copy_depot": true
   }
 ]

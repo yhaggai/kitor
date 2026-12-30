@@ -57,15 +57,32 @@ for (const name of [...scripts, ...videos.map((n) => `videos/${n}`)]) {
   });
   console.log(name);
 }
+const windowsRoot = process.env.KITOR_SATINAV_WINDOWS_BASE;
+assert(windowsRoot, "Set KITOR_SATINAV_WINDOWS_BASE to Steam depot 203831");
+const windowsFiles = changes.map((change) => {
+  const path = change.path.replace(/^Contents\/Resources\//, "");
+  if (change.operation === "modify") {
+    assert.equal(hash(`${windowsRoot}/${path}`), change.original_sha256, path);
+    return { ...change, path, source: { ...change.source, input: path } };
+  }
+  return { ...change, path };
+});
 const manifest = {
   schema_version: 1,
   scummvm_id: "chains-of-satinav",
   language: "he",
-  version: "0.1.0",
+  version: "0.1.1",
   release_revision: 1,
-  filename: "chains-of-satinav-he-0.1.0-osx.zip",
-  platforms: { osx: {} },
-  files: changes,
+  filename: "chains-of-satinav-he-0.1.1.zip",
+  platforms: { osx: { files: changes }, windows: { files: windowsFiles } },
+  files: [],
 };
-writeFileSync("../patch.osx.candidate.json", `${JSON.stringify(manifest, null, 2)}\n`);
+const json = JSON.stringify(manifest, null, 2).replace(
+  /"files": \[\n[\s\S]*?\n {6}\]/g,
+  (block) => {
+    const files = JSON.parse(`{${block}}`).files;
+    return `"files": [\n${files.map((file: object) => `        ${JSON.stringify(file)}`).join(",\n")}\n      ]`;
+  }
+);
+writeFileSync("../patch.json", `${json}\n`);
 console.log(changes.length);

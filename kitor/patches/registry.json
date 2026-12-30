@@ -6872,7 +6872,7 @@
       "steam_app_id": 203830,
       "platforms": {
         "osx": true,
-        "windows": false,
+        "windows": true,
         "linux": false
       },
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/chains-of-satinav/en/4782a1f1a6cd.webp",
@@ -6931,6 +6931,31 @@
                   "values": ["e245dcb48860e7a80e0d75552441d3631c0892abb2869c758f44215109c27dac"]
                 }
               ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "satinav.exe",
+                "data.vis",
+                "lua/voices_EN.lua",
+                "lua/io.lua",
+                "videos/video.vv004"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "satinav.exe",
+                  "algorithm": "sha256",
+                  "values": ["0882cdaa34b1fb48c066637af211e6180380fe9999e55a57b2c08a4ff0535e1c"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "data.vis",
+                  "algorithm": "sha256",
+                  "values": ["e245dcb48860e7a80e0d75552441d3631c0892abb2869c758f44215109c27dac"]
+                }
+              ]
             }
           ]
         },
@@ -6952,6 +6977,19 @@
                 "root": "app_bundle",
                 "bundle_name": "Satinav.app",
                 "executable_files": ["Contents/MacOS/The Dark Eye - Chains of Satinav"]
+              },
+              "windows": {
+                "program": "satinav.exe",
+                "required_files": [
+                  "data.vis",
+                  "lua/voices_EN.lua",
+                  "lua/io.lua",
+                  "videos/video.vv004"
+                ],
+                "env": {
+                  "SteamAppId": "203830",
+                  "SteamGameId": "203830"
+                }
               }
             },
             "validate_on_import": true
@@ -6973,6 +7011,19 @@
                 "root": "app_bundle",
                 "bundle_name": "Satinav.app",
                 "executable_files": ["Contents/MacOS/The Dark Eye - Chains of Satinav"]
+              },
+              "windows": {
+                "program": "satinav.exe",
+                "required_files": [
+                  "data.vis",
+                  "lua/voices_EN.lua",
+                  "lua/io.lua",
+                  "videos/video.vv004"
+                ],
+                "env": {
+                  "SteamAppId": "203830",
+                  "SteamGameId": "203830"
+                }
               }
             },
             "validate_on_import": true
@@ -6982,15 +7033,15 @@
       "patches": [
         {
           "language": "he",
-          "version": "0.1.0",
+          "version": "0.1.1",
           "release_revision": 1,
           "author": "Kitor",
           "download_url": "local-preview://chains-of-satinav",
           "source_type": "local-preview",
-          "filename": "chains-of-satinav-he-0.1.0-osx.zip",
-          "checksum": "e70375ed9bfe23b73175fd8a1d6623f31e013bceb149885e137cdc111075328f",
-          "file_size": 33856110,
-          "description": "גרסת בטא מקומית למק עם כתוביות בעברית מנוקדת ודיבוב באנגלית. חלק מהטקסטים הדינמיים מופיעים באנגלית.",
+          "filename": "chains-of-satinav-he-0.1.1.zip",
+          "checksum": "a0da2baf8c892aa65ae4cc67a725c300fd90501fdd7614fb7626cd8336bb51fa",
+          "file_size": 37284205,
+          "description": "גרסת בטא מקומית למק ולווינדוס עם כתוביות בעברית מנוקדת ודיבוב באנגלית. חלק מהטקסטים הדינמיים מופיעים באנגלית.",
           "install_manifest": "patch.json",
           "publish": false,
           "supported_builds": [
@@ -7033,6 +7084,47 @@
                 "Contents/Resources/videos/video.vv025": "ce6acb268ee45e9242e2314c075fd787d999f8a2c9a6afb79a6b986a7c7f18fe",
                 "Contents/Resources/videos/video.vv042": "a4e01594719817f855e4dcf590a6411049c4bd05c60ec8e01480cc14e778614d",
                 "Contents/Resources/videos/video.vv043": "ab702c39ab363177ca6566cb98a383bee8173e0c39aaed1a272a1b41124712f3"
+              }
+            },
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": "17502313",
+              "depot_id": "203837",
+              "manifest_id": "8237730227075592017",
+              "evidence": "patches-workspace/chains-of-satinav/README.md",
+              "match_files": {
+                "lua/1_Game/chapter_1_dialogue_structure.lua": "9006247ae315882b108a3d5f660249684908d2476470def73546b03220c32420",
+                "lua/1_Game/chapter_2_dialogue_structure.lua": "e4be4044edbd18f748210ce51ccbe182670d81fe1b1bb949c748706de0fdfac0",
+                "lua/1_Game/chapter_3_dialogue_structure.lua": "8832c99c1a469bc143b00ba6b7c66d870fdce413fdb11f88f351f53ae42e0ec6",
+                "lua/1_Game/chapter_4_dialogue_structure.lua": "d14fb93cc682464aec7338784d40625530323d90cb1bc044f807bd3e95e9cb5a",
+                "lua/1_Game/chapter_5_dialogue_structure.lua": "ba13cefe1b470ed2ae08c5537d99f383e17af0c89af9a4db4f6c66e43c67c5a3",
+                "lua/voices_EN.lua": "c50adff2201f83fcd617975279af6763a2e1b5b1616d6ba1aa58fc9d37eaaa6c",
+                "lua/io.lua": "8c2b96d1d7dd53c4471020ef6e21acf79ce1c496774ed36c95263a858142c4cc",
+                "videos/video.vv004": "820c563ea83e8f847f0b90fc5db6a9c90e0756b75aecf2c8f766669882ec52e6",
+                "videos/video.vv005": "276e0987a4997eb3b9667199e763410e0444c5bda2cfa7d2b3f85d7eb398059b",
+                "videos/video.vv006": "d625f7c60a095e1de0101cab85bcd8c96d89f6ea636f2fc6b3846f6e797ecbbf",
+                "videos/video.vv007": "b18fb20f56dd1deea70941d5ad2741727bf966e5c887d39905b689619c07e33a",
+                "videos/video.vv008": "ed42ed2b7350e72a5e6ae4b868ba14314440df6d0162903db58a41be9d8a93c0",
+                "videos/video.vv009": "fe1d41988504a2c1660347d69a76d07747eae8df455be535bd9304cd11246e1d",
+                "videos/video.vv010": "a521a1077ccb08d117401ead4e4353face891fafc8e3020fb803812326655cc8",
+                "videos/video.vv011": "84d7cf2393c1ea184a21d362e1480eb97a96dc8d0e85fcfd9db646a3a29404ef",
+                "videos/video.vv012": "7f4405ce0bbb2b3552893b335160b13838afed326b1e685bc6f9fdd3aa5be42f",
+                "videos/video.vv013": "f97ddd761f86954850a10af5bf559eed7b3a1c1c402461ead45b5217322652ed",
+                "videos/video.vv014": "df46ec43911ecd26bb44b9f3449aa86b8f5378f76b66b69deed8b2953ce99ac3",
+                "videos/video.vv015": "8c104624218be86c1b6737c8a129f1ac26c3708db37acf80ff9a289a24d184e4",
+                "videos/video.vv016": "86e9ba65655dea4370dc57002f4ef025c7598c6c86a38583f5f8ff42e34750e3",
+                "videos/video.vv017": "4bd3c95dbe673d04c9cf737f5edaf2e57a63b97f72983ccccdc91b0969a95070",
+                "videos/video.vv018": "0e3947e10fbb2530bdafe91a16eb3c883306eb1a9f26597af4e1bb4c600209fc",
+                "videos/video.vv019": "31e5974f4da8955db51ca38ae4276d2fb1861cac4937a86dfd882e66fc1aa8e5",
+                "videos/video.vv020": "ab2f33305b19e20e4d075507016b2d927bba7797f9e218054a129e2c30600cb1",
+                "videos/video.vv021": "072d31a3557f2af6d728bc22edbb929a322fcab63bc758a7978d7232c437bcce",
+                "videos/video.vv022": "61a0ec0e79c503068dec61c818ddfeb33e7890fa18e4a417228135c5ed764391",
+                "videos/video.vv023": "1a8f033ca88fdb6d7af40c72f910085e2bfc57ca1eb4c1420b38df76fd63c16b",
+                "videos/video.vv024": "659133d7a9bf4f190508274f1a0a5413c4926d3eec12e98ee38ab6f8514159fb",
+                "videos/video.vv025": "ce6acb268ee45e9242e2314c075fd787d999f8a2c9a6afb79a6b986a7c7f18fe",
+                "videos/video.vv042": "a4e01594719817f855e4dcf590a6411049c4bd05c60ec8e01480cc14e778614d",
+                "videos/video.vv043": "ab702c39ab363177ca6566cb98a383bee8173e0c39aaed1a272a1b41124712f3"
               }
             }
           ]
