@@ -47,8 +47,8 @@ fn verify_install(root: &Path, storage: &Path) {
         .unwrap()
         .is_some());
     let patch = &game.patches[0];
-    let source = PackageSource::resolve_for_target(patch, &game.behavior, ID, root).unwrap();
-    let PackageSource::LocalPreview(archive) = &source else {
+    let source = PackageSource::resolve_for_target(patch, ID, root).unwrap();
+    let PackageSource::LocalPreview(archive) = &source.source else {
         panic!("Expected local beta")
     };
     let stage = storage.join("stage");

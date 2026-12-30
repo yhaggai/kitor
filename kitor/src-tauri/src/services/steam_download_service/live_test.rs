@@ -85,8 +85,8 @@ async fn primordia_managed_steam_preview() {
     let def = registry.games.iter().find(|g| g.scummvm_id == id).unwrap();
     let patch = &def.patches[0];
     assert_eq!(patch.publish, Some(false));
-    let source = PackageSource::resolve_for_target(patch, &def.behavior, id, &target).unwrap();
-    let PackageSource::LocalPreview(ref archive) = source else {
+    let source = PackageSource::resolve_for_target(patch, id, &target).unwrap();
+    let PackageSource::LocalPreview(ref archive) = source.source else {
         panic!("Expected local candidate")
     };
     let stage = tempfile::tempdir_in(tmp.path()).unwrap();
