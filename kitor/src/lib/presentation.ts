@@ -108,6 +108,18 @@ export function gameSummary(game: Game): GameSummary {
   };
 }
 
+// Discovery shows one card per game. The detail page still offers every compatible patch.
+export function discoveryPatches(patches: PatchWithStatus[]): PatchWithStatus[] {
+  const byGame = new Map<string, PatchWithStatus>();
+  for (const patch of patches) {
+    const current = byGame.get(patch.scummvm_id);
+    if (!current || (patch.patch_installed && !current.patch_installed)) {
+      byGame.set(patch.scummvm_id, patch);
+    }
+  }
+  return Array.from(byGame.values());
+}
+
 export function patchSummary(patch: PatchWithStatus): GameSummary {
   return {
     id: `${patch.scummvm_id}:${patch.language}:${patch.version}`,

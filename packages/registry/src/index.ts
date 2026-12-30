@@ -109,6 +109,7 @@ export type SourceType = (typeof SourceType)[keyof typeof SourceType];
 export const PatchLanguage = {
   Hebrew: "he",
   HebrewNiqqud: "he-x-nikud",
+  HebrewDub: "he-x-dub",
 } as const;
 export type PatchLanguage = (typeof PatchLanguage)[keyof typeof PatchLanguage];
 
