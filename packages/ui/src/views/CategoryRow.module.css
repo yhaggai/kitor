@@ -1,0 +1,203 @@
+.categoryRow {
+  min-width: 0;
+}
+.categoryHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-inline-end: var(--kt-main-gutter, 12px);
+}
+.categoryTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 36px;
+}
+.categoryTitle > svg,
+.categoryTitle > div:has(> svg) {
+  color: var(--kt-accent);
+  flex-shrink: 0;
+}
+.categoryTitle > div:has(> svg) svg {
+  width: 22px;
+  height: 22px;
+}
+.categoryTitle h2 {
+  font-size: clamp(17px, 2.4cqi, 23px);
+  line-height: 1.25;
+}
+.studioTitle {
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: 20px;
+  min-height: clamp(56px, 8cqi, 80px);
+}
+.studioTitle::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgb(223 180 99 / 38%);
+}
+.studioHeading {
+  margin: 0;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+.studioHeading > div:has(> svg) {
+  color: var(--kt-accent);
+  flex-shrink: 0;
+}
+.seriesLogo {
+  display: block;
+  width: min(60cqi, 380px);
+  max-width: 100%;
+  height: auto;
+}
+.studioLogo {
+  display: block;
+  width: auto;
+  height: clamp(56px, 8cqi, 80px);
+  max-width: min(55cqi, 280px);
+  object-fit: contain;
+}
+.studioLogo:has(+ bdi) {
+  max-width: 64px;
+  max-height: 52px;
+}
+.studioLogo[data-tone="light"] {
+  filter: brightness(0) invert(1);
+}
+/* Blend the backgrounds of legacy print marks into the dark shelf. */
+.studioLogo[data-tone="paper"] {
+  filter: grayscale(1) invert(1) contrast(1.3);
+  mix-blend-mode: screen;
+}
+.studioLogo[data-tone="screen"] {
+  filter: contrast(1.2) brightness(2);
+  mix-blend-mode: screen;
+}
+/* Campo Santo's transparent pixels form the lettering inside a dark rectangle. */
+.studioLogo[data-tone="cutout"] {
+  background-color: var(--kt-accent);
+  filter: grayscale(1) contrast(1.4);
+  mix-blend-mode: screen;
+}
+.categoryEmoji {
+  flex-shrink: 0;
+  object-fit: contain;
+}
+.categoryShelf {
+  --kt-row-columns: 2;
+  --kt-row-gap: 12px;
+  /* Both edge previews together take up one tile, with a gap on each side. */
+  --kt-row-tile: calc(100cqi / (var(--kt-row-columns) + 1) - var(--kt-row-gap));
+  --kt-row-peek: calc(var(--kt-row-tile) / 2 + var(--kt-row-gap));
+  position: relative;
+  isolation: isolate;
+}
+.categoryArrow {
+  position: absolute;
+  z-index: 1;
+  inset-block: 8px;
+  display: grid;
+  place-items: center;
+  width: var(--kt-row-peek);
+  padding: 0;
+  border: 0;
+  background: color-mix(in srgb, var(--kt-bg) 45%, transparent);
+  color: var(--kt-text);
+}
+.categoryArrowPrevious {
+  inset-inline-start: 0;
+}
+.categoryArrowNext {
+  inset-inline-end: 0;
+}
+.categoryArrow svg {
+  box-sizing: content-box;
+  padding: 10px 7px;
+  border-radius: 99px;
+  background: rgb(29 28 25 / 82%);
+  transition: opacity 160ms ease;
+}
+.categoryArrowPrevious svg {
+  justify-self: end;
+  translate: 50%;
+}
+.categoryArrowNext svg {
+  justify-self: start;
+  translate: -50%;
+}
+.categoryArrowPrevious:dir(rtl) svg {
+  translate: -50%;
+}
+.categoryArrowNext:dir(rtl) svg {
+  translate: 50%;
+}
+:global(.kitor-theme) .categoryArrow:focus-visible {
+  outline: none;
+}
+.categoryArrow:focus-visible svg {
+  outline: 2px solid var(--kt-accent);
+}
+@media (hover: hover) and (pointer: fine) {
+  .categoryArrow:not(:hover):not(:focus-visible) svg {
+    opacity: 0;
+  }
+}
+.categoryTrack {
+  /* Center the projected box at its resting angle so either edge cuts it in half. */
+  --kt-box-center-offset: -0.008106;
+  display: flex;
+  gap: var(--kt-row-gap);
+  padding-block: 8px;
+  padding-inline: var(--kt-row-peek);
+  scroll-padding-inline: var(--kt-row-peek);
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: none;
+  scroll-snap-type: inline mandatory;
+  scroll-behavior: smooth;
+}
+.categoryTrack::-webkit-scrollbar {
+  display: none;
+}
+.categoryTrack [data-game-tile] {
+  flex: 0 0 var(--kt-row-tile);
+  padding: 6px;
+  margin: 0;
+  scroll-snap-align: start;
+  outline-offset: -2px;
+}
+.categoryTrack [data-game-title] {
+  margin-block-start: 6px;
+}
+@container (min-width: 680px) {
+  .categoryShelf {
+    --kt-row-columns: 3;
+  }
+}
+@container (min-width: 920px) {
+  .categoryShelf {
+    --kt-row-columns: 4;
+  }
+}
+@container (min-width: 1180px) {
+  .categoryShelf {
+    --kt-row-columns: 5;
+  }
+}
+@container (min-width: 1460px) {
+  .categoryShelf {
+    --kt-row-columns: 6;
+  }
+}
+@container (min-width: 1740px) {
+  .categoryShelf {
+    --kt-row-columns: 7;
+  }
+}

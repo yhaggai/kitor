@@ -5,7 +5,8 @@
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
-    "./styles.css": "./src/styles.css"
+    "./styles.css": "./src/styles.css",
+    "./components/*.module.css": "./src/components/*.module.css"
   },
   "scripts": {
     "storybook": "storybook dev -p 6006 --no-open",

@@ -1,0 +1,21 @@
+.foundations {
+  padding: 40px;
+}
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-block: 24px;
+}
+.swatch {
+  width: 140px;
+  padding: 16px;
+  border: 1px solid var(--kt-border);
+  border-radius: 8px;
+}
+.swatch > span {
+  display: block;
+  height: 70px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+}

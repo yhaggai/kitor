@@ -18,7 +18,9 @@ export function useGameNavigation(resetKey?: number) {
   };
   const back = () => {
     returning.current =
-      root.current?.querySelector(".kt-details [data-game-cover]")?.getBoundingClientRect() || null;
+      root.current
+        ?.querySelector("[data-game-details] [data-game-cover]")
+        ?.getBoundingClientRect() || null;
     setSelectedId(null);
   };
   useLayoutEffect(() => {
@@ -34,7 +36,7 @@ export function useGameNavigation(resetKey?: number) {
     let animation: Animation | undefined;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const cover = selectedId
-      ? root.current?.querySelector<HTMLElement>(".kt-details [data-game-cover]")
+      ? root.current?.querySelector<HTMLElement>("[data-game-details] [data-game-cover]")
       : origin.current?.button.querySelector<HTMLElement>("[data-game-cover]");
     if (selectedId) {
       window.scrollTo({ top: 0, behavior: "instant" });

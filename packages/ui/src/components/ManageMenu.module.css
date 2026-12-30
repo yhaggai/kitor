@@ -1,0 +1,68 @@
+.manageMenu {
+  position: relative;
+}
+.manageTrigger {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  background: #30373c;
+  color: #bec5ca;
+  border: 1px solid #424a50;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.manageTrigger:hover,
+.manageTrigger[aria-expanded="true"] {
+  color: var(--kt-text);
+  background: #40494f;
+}
+.manageTrigger:focus-visible {
+  outline: 2px solid var(--kt-accent);
+  outline-offset: 3px;
+}
+.manageDropdown {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 8px);
+  inset-inline-end: 0;
+  width: min(320px, calc(100vw - 64px));
+  padding: 16px;
+  background: var(--kt-surface);
+  border: 1px solid var(--kt-border);
+  border-radius: 12px;
+  box-shadow: 0 16px 45px #0009;
+}
+.manageDropdown h2 {
+  margin: 0;
+  font-size: 16px;
+}
+.manageDropdown p {
+  font-size: 13px;
+  color: var(--kt-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+.manageDropdown [data-flow-actions] {
+  display: grid;
+  gap: 4px;
+}
+.manageDropdown [data-button] {
+  width: 100%;
+  justify-content: flex-start;
+  border-color: transparent;
+  background: transparent;
+}
+.manageDropdown [data-button]:hover {
+  background: var(--kt-bg);
+}
+fieldset.manageMenu {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+fieldset.manageDropdown {
+  margin: 0;
+  min-width: 0;
+}

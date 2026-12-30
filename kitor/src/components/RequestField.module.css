@@ -1,0 +1,5 @@
+:global(.kitor-theme) .requestField:focus-visible {
+  border-color: var(--kt-accent);
+  outline: 1px solid var(--kt-accent);
+  outline-offset: 0;
+}

@@ -1,6 +1,7 @@
 import { Store } from "@kitor/registry";
 import { Download, FolderOpen, type LucideIcon, RefreshCw, RotateCcw, Trash2 } from "lucide-react";
 import { useEffect, useState } from "react";
+import flowDialogStyles from "../components/FlowDialog.module.css";
 import {
   AppShell,
   Button,
@@ -15,6 +16,7 @@ import {
 } from "../index";
 import { games as fixtures } from "../mocks/games";
 import type { ReviewScenario } from "../mocks/operations";
+import settingsViewStyles from "../views/SettingsView.module.css";
 import { type FlowRequest, ReviewFlow } from "./ReviewFlow";
 
 const descriptions: Record<string, string> = {
@@ -237,7 +239,7 @@ export function CatalogDemo({
       disabled={busy || disabled}
       onClick={() => open(action)}
     >
-      {Icon && <Icon size={18} aria-hidden="true" className="kt-action-icon" />}
+      {Icon && <Icon size={18} aria-hidden="true" className={settingsViewStyles.actionIcon} />}
       {label}
     </Button>
   );
@@ -245,8 +247,8 @@ export function CatalogDemo({
   const owned = game?.status !== "unowned";
   const unhealthy = game?.status === "attention";
   const translation = game && (
-    <div className="kt-flow-body">
-      <label className="kt-field">
+    <div className={flowDialogStyles.flowBody}>
+      <label className={flowDialogStyles.field}>
         Translation edition
         <select value={choice} disabled={busy} onChange={(event) => setChoice(event.target.value)}>
           <option>Hebrew</option>
@@ -296,14 +298,14 @@ export function CatalogDemo({
           <Button variant="ghost" onClick={() => open("report")}>
             Report a bug
           </Button>
-          <p className="kt-review-note">Interactive preview · sample data</p>
+          <p className={flowDialogStyles.reviewNote}>Interactive preview · sample data</p>
         </>
       }
     >
       <div ref={navigation.root}>
-        {notice && <output className="kt-notice">{notice}</output>}
+        {notice && <output className={flowDialogStyles.notice}>{notice}</output>}
         {warnings && (
-          <details className="kt-notice">
+          <details className={flowDialogStyles.notice}>
             <summary>Scan warnings (1)</summary>
             <p>
               One GOG folder was inaccessible. Other folders were scanned successfully. Choose that
@@ -326,14 +328,14 @@ export function CatalogDemo({
           <>
             <SettingsView state={settings} onAction={open} />
             {appAvailable && (
-              <div className="kt-notice">
+              <div className={flowDialogStyles.notice}>
                 <h2>Kitor 1.1 is available</h2>
                 <p>Improved game detection and translation reliability.</p>
                 {actionButton("install-app", "Update and restart")}
               </div>
             )}
             {restartReady && (
-              <div className="kt-notice">
+              <div className={flowDialogStyles.notice}>
                 Kitor is ready to restart. {actionButton("restart", "Restart Kitor")}
               </div>
             )}
@@ -354,7 +356,7 @@ export function CatalogDemo({
                     key={collection}
                     label={collection === "library" ? "Manage library" : "Manage discovery"}
                   >
-                    <div className="kt-flow-actions">
+                    <div data-flow-actions className={flowDialogStyles.flowActions}>
                       {actionButton("scan", "Scan Steam & GOG")}
                       {actionButton("folder", "Add game from folder")}
                       {collection === "library" && (
@@ -404,7 +406,7 @@ export function CatalogDemo({
                   )
                 }
                 manage={
-                  <div className="kt-flow-body">
+                  <div className={flowDialogStyles.flowBody}>
                     <h2>Manage game</h2>
                     {unhealthy && (
                       <p>
@@ -413,7 +415,7 @@ export function CatalogDemo({
                       </p>
                     )}
                     {!owned && <p>This game isn’t installed yet.</p>}
-                    <div className="kt-flow-actions">
+                    <div data-flow-actions className={flowDialogStyles.flowActions}>
                       {owned ? (
                         <>
                           {actionButton("open-folder", "Open game folder", false, FolderOpen)}

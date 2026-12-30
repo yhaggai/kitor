@@ -83,7 +83,8 @@ describe("shared registry consumers", () => {
     expect(hasCategory(undefined, "all")).toBe(true);
   });
   test("niqqud choice selects and labels the matching translation", () => {
-    const available = Object.values(PatchLanguage).map((language) => ({
+    const languages = [PatchLanguage.Hebrew, PatchLanguage.HebrewNiqqud];
+    const available = languages.map((language) => ({
       language,
       release_revision: 1,
       version: "1",
@@ -94,9 +95,12 @@ describe("shared registry consumers", () => {
       PatchLanguage.HebrewNiqqud
     );
     expect(patchOptionLabel(PatchLanguage.HebrewNiqqud)).toBe("Hebrew with nikud");
-    expect(patchOptionLabel(PatchLanguage.Hebrew, Object.values(PatchLanguage))).toBe(
-      "Hebrew without nikud"
-    );
+    expect(patchOptionLabel(PatchLanguage.Hebrew, languages)).toBe("Hebrew without nikud");
     expect(patchOptionLabel("")).toBe("");
+  });
+
+  test("the plain Hebrew label distinguishes niqqud when dubbing is also available", () => {
+    const languages = [PatchLanguage.Hebrew, PatchLanguage.HebrewDub, PatchLanguage.HebrewNiqqud];
+    expect(patchOptionLabel(PatchLanguage.Hebrew, languages)).toBe("Hebrew without nikud");
   });
 });

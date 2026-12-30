@@ -68,7 +68,7 @@ test("home lists category rows and the library keeps a flat grid", () => {
   const home = renderToStaticMarkup(
     <CollectionView collection="discovery" games={catalog} onOpen={() => {}} />
   );
-  expect(home).toContain('class="kt-category-row"');
+  expect(home).toContain('data-category-row="true"');
   expect(home).not.toContain("All categories");
   expect(home).toContain("Old classic");
   expect(home).toContain("Detective");
@@ -77,8 +77,8 @@ test("home lists category rows and the library keeps a flat grid", () => {
     <CollectionView collection="library" games={catalog} onOpen={() => {}} />
   );
   expect(library).not.toContain("Old classic");
-  expect(library).not.toContain('class="kt-category-row"');
-  expect(library).toContain('class="kt-game-grid"');
+  expect(library).not.toContain('data-category-row="true"');
+  expect(library).toContain('data-game-grid="true"');
   expect(library).toContain("All games");
   setAppLanguage("he");
   const hebrew = renderToStaticMarkup(
