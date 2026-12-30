@@ -219,3 +219,34 @@ fn primordia_steam_capability_matches_detection_and_both_launch_modes() {
     assert!(!capabilities(227000, "gemini-rue").supported);
     assert!(!capabilities(80310, "primordia").supported);
 }
+
+#[test]
+fn satinav_steam_recipe_matches_macos_detection_and_launch() {
+    let registry: serde_json::Value =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry["games"].as_array().unwrap().iter()
+        .find(|g| g["scummvm_id"] == "chains-of-satinav").unwrap();
+    let products = bundled_products();
+    let product = products.iter().find(|p| p.app_id == 203830).unwrap();
+    assert_eq!(product.depot_id, 203840);
+    assert_eq!(product.additional_depots, [203841]);
+    assert_eq!(product.platform, None);
+    assert!(product.copy_depot);
+    assert_eq!(product.games[0].id, "chains-of-satinav");
+    assert_eq!(game["steam_app_id"], product.app_id);
+    assert_eq!(game["platforms"]["windows"], false);
+    assert_eq!(game["platforms"]["linux"], false);
+    assert_eq!(game["platforms"]["osx"], true);
+    let layout = &game["behavior"]["detection"]["layouts"][1];
+    for file in layout["required_files"].as_array().unwrap() {
+        let path = format!("Satinav.app/{}", file.as_str().unwrap());
+        assert!(product.required_files.contains(&path));
+    }
+    for mode in ["original", "patched"] {
+        let command = &game["behavior"]["launch"][mode]["commands"]["osx"];
+        let program = format!("Satinav.app/{}", command["program"].as_str().unwrap());
+        assert_eq!(product.executable_paths, [program]);
+        assert_eq!(command["working_directory"], "bundle_resources");
+    }
+    assert_eq!(capabilities(203830, "chains-of-satinav").supported, cfg!(target_os = "macos"));
+}

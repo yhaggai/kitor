@@ -1,0 +1,24 @@
+{
+  "id": "chains-of-satinav",
+  "steam_app_id": 203830,
+  "title": "The Dark Eye: Chains of Satinav",
+  "heDraft": "העין האפלה – שלשלאות סַטִינָב",
+  "assets": {
+    "library_600x900.jpg": {
+      "source": "https://cdn.cloudflare.steamstatic.com/steam/apps/203830/library_600x900.jpg",
+      "sha256": "9425a8da25153a61601c676326641441ef5e784243a3d44f3337bcefdeb2d210"
+    },
+    "library_hero.jpg": {
+      "source": "https://cdn.cloudflare.steamstatic.com/steam/apps/203830/library_hero.jpg",
+      "sha256": "8de1058bd88016ee30b677b662342aed5c0dd50f44b0a8eea02d9842905fedbc"
+    },
+    "logo.png": {
+      "source": "https://cdn.cloudflare.steamstatic.com/steam/apps/203830/logo.png",
+      "sha256": "59980a2ecf901e86a7b0b1994431a19e81f62239fb6cbee7023fb59c74debf0e"
+    }
+  },
+  "generated": {
+    "method": "imagegen",
+    "logoPrompt": "Edit only the English lettering on the two plaques. Upper plaque exact Hebrew \"העין האפלה\" lower plaque exact Hebrew \"שלשלאות סַטִינָב\". Preserve the original metallic typography, plaque shapes, composition, aspect ratio and all other details. Verify right to left Hebrew and vowel marks. Transparent outside the logo, tightly cropped."
+  }
+}

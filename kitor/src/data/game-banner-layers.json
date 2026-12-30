@@ -455,5 +455,17 @@
       "height": 46
     },
     "logoHe": "https://assets.kitor.click/banners/runaway/he/9de32831b0cf.webp"
+  },
+  "chains-of-satinav": {
+    "source": "/covers/chains-of-satinav/hero.jpg",
+    "background": "/covers/chains-of-satinav/hero.jpg",
+    "logo": "/covers/chains-of-satinav/logo-en.webp",
+    "logoHe": "/covers/chains-of-satinav/logo-he.webp",
+    "placement": {
+      "left": 32,
+      "top": 0,
+      "width": 36,
+      "height": 63
+    }
   }
 }

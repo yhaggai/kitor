@@ -24,6 +24,27 @@ const galleries = {
 };
 const banners = await read("kitor/src/data/game-banners.json");
 const layouts = await read("kitor/src/data/game-banner-layers.json");
+for (const [id, banner] of Object.entries(banners)) {
+  const layout = layouts[id];
+  const sources = new Set([
+    banner.en,
+    banner.he,
+    banner.logo,
+    banner.logoHe,
+    layout?.background,
+    layout?.logo,
+    layout?.logoHe,
+  ]);
+  for (const src of sources) {
+    if (!src?.startsWith(`/covers/${id}/`)) continue;
+    if (path.basename(src) !== src.slice(`/covers/${id}/`.length)) {
+      throw new Error(`Invalid bundled banner path: ${src}`);
+    }
+    const dest = path.join(root, "public", src);
+    await mkdir(path.dirname(dest), { recursive: true });
+    await copyFile(path.join(repo, "kitor/public", src), dest);
+  }
+}
 function gameBanner(id) {
   const banner = banners[id];
   const layout = layouts[id];
@@ -123,7 +144,8 @@ for (const game of [
       ? gallery.map(({ src, alt, altHe }) => ({ src, alt, altHe }))
       : undefined,
     translationCredit:
-      translation?.author ?? preview?.author ??
+      translation?.author ??
+      preview?.author ??
       (game.localPreview ? "Hebrew Adventure; Kitor native adaptation" : undefined),
     steamAppId: game.steam_app_id,
     gogSlug: game.gog?.slug,
@@ -137,7 +159,7 @@ const existing = await readFile(snapshot, "utf8").catch((error) => {
 });
 // Preserve the committed snapshot's formatting on repeated builds.
 if (JSON.stringify(JSON.parse(existing)) !== JSON.stringify(catalog)) {
-  await writeFile(snapshot, JSON.stringify(catalog, null, 2) + "\n");
+  await writeFile(snapshot, `${JSON.stringify(catalog, null, 2)}\n`);
 }
 await copyFile(
   path.join(repo, "kitor/src/lib/relatedGames.ts"),

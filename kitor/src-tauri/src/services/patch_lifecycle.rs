@@ -1507,3 +1507,7 @@ mod tests {
         assert!(f.game.join("music.ogg").exists());
     }
 }
+
+#[cfg(test)]
+#[path = "satinav_lifecycle_tests.rs"]
+mod satinav_lifecycle_tests;

@@ -5,20 +5,11 @@
     "title": "Primordia",
     "label": "Hebrew with niqqud",
     "path": "patches-workspace/primordia/he/translation-catalog.csv",
-    "header": [
-      "id",
-      "context",
-      "english",
-      "hebrew"
-    ],
+    "header": ["id", "context", "english", "hebrew"],
     "key": 0,
-    "context": [
-      1
-    ],
+    "context": [1],
     "english": 2,
-    "editable": [
-      3
-    ],
+    "editable": [3],
     "skip": 1,
     "tokens": "^ *&[0-9]+ *|%[ds]|[0-9]+|\\*|\\[BLANK\\]|\\[|\\]|[A-Za-z]+"
   },
@@ -643,22 +634,12 @@
     "title": "Four Last Things",
     "label": "Hebrew",
     "path": "patches-workspace/four-last-things/he/catalog.csv",
-    "header": [
-      "id",
-      "scene",
-      "speaker",
-      "english",
-      "hebrew"
-    ],
+    "header": ["id", "scene", "speaker", "english", "hebrew"],
     "key": 0,
     "speaker": 2,
-    "context": [
-      1
-    ],
+    "context": [1],
     "english": 3,
-    "editable": [
-      4
-    ],
+    "editable": [4],
     "skip": 1,
     "locked_keys": [
       "3521",
@@ -704,5 +685,55 @@
       "5291"
     ],
     "tokens": "\\[[^\\]]+\\]|<[^>]+>|\\{[^}]+\\}|%[sd]|[0-9]+|\\n"
+  },
+  {
+    "id": "chains-of-satinav",
+    "game": "chains-of-satinav",
+    "title": "The Dark Eye: Chains of Satinav",
+    "label": "Hebrew with niqqud",
+    "path": "patches-workspace/chains-of-satinav/he/translation-catalog.csv",
+    "header": ["key", "english", "hebrew"],
+    "key": 0,
+    "context": [],
+    "english": 1,
+    "editable": [2],
+    "skip": 1,
+    "locked_keys": [
+      "choice/5/D506/MC1/07/D506_m01_t07",
+      "choice/5/D511/MC1/01/D511_m01_t01",
+      "choice/5/D511/MC1/02/D511_m01_t02",
+      "choice/5/D511/MC1/03/D511_m01_t03",
+      "choice/5/D511/MC1/04/D511_m01_t04",
+      "text/11016",
+      "text/11018",
+      "text/11020",
+      "text/18729",
+      "text/19418",
+      "text/19420",
+      "text/19446",
+      "text/19452",
+      "text/19454",
+      "text/19470",
+      "text/19702",
+      "text/19703",
+      "text/19779",
+      "text/19790",
+      "text/25828",
+      "text/25829",
+      "text/25830",
+      "text/25831",
+      "text/25832",
+      "text/25834",
+      "text/25900",
+      "text/25901",
+      "text/28241",
+      "text/28244",
+      "text/28245",
+      "text/28246",
+      "text/28247",
+      "text/28251",
+      "text/30833"
+    ],
+    "tokens": "<[^>]+>|\\{[^}]+\\}|%\\w+|[0-9]+"
   }
 ]

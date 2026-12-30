@@ -171,3 +171,18 @@ fn source_sync_drops_applied_edits_and_preserves_pending_ones() {
     assert_eq!(reconcile_edits(config, source, &changed, &edits).unwrap(), None);
     assert_eq!(reconcile_edits(config, source, &removed, &edits).unwrap(), None);
 }
+
+#[test]
+fn satinav_catalog_accepts_pointed_hebrew_and_protects_controls_and_cipher() {
+    let config = catalog("chains-of-satinav").unwrap();
+    let source = include_str!("../../../../../patches-workspace/chains-of-satinav/he/translation-catalog.csv");
+    let entries = rows(config, source).unwrap();
+    let key = "2:choice/1/D102/MC1/01/D102_m01_t01";
+    assert!(entries.iter().any(|row| row.key == key));
+    let changes = BTreeMap::from([(key.to_owned(), "לְתַקֵּן אֶת הַכְּלוּב הַזֶּה".to_owned())]);
+    assert!(apply(config, source, &changes, true).unwrap().contains("הַכְּלוּב הַזֶּה"));
+    let invalid = BTreeMap::from([(key.to_owned(), "כְּלוּב<pa>".to_owned())]);
+    assert!(apply(config, source, &invalid, true).is_err());
+    let cipher = BTreeMap::from([("2:text/18729".to_owned(), "מִלָּה".to_owned())]);
+    assert!(apply(config, source, &cipher, true).is_err());
+}

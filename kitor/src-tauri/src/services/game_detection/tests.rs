@@ -335,3 +335,35 @@ fn four_last_things_requires_the_steam_layout_and_resolves_one_root() {
         check(Path::new(&path));
     }
 }
+
+#[test]
+#[cfg(target_os = "macos")]
+fn satinav_requires_the_steam_executable_and_matching_archive() {
+    let registry: super::super::registry_service::Registry =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry.games.iter().find(|g| g.steam_app_id == Some(203830)).unwrap();
+    game.behavior.validate().unwrap();
+    let temp = tempfile::tempdir().unwrap();
+    let bundle = temp.path().join("Satinav.app");
+    let layout = &game.behavior.detection.layouts[0];
+    for path in &layout.required_files {
+        put(&bundle, path, b"unrelated game");
+    }
+    assert!(detect(game, temp.path()).is_none());
+    assert!(detect(game, &bundle).is_none());
+    if let Some(folder) = std::env::var_os("KITOR_SATINAV_FIXTURE") {
+        let root = PathBuf::from(folder);
+        let app = root.join("Satinav.app");
+        let expected = Some(app.canonicalize().unwrap());
+        assert_eq!(detect(game, &root), expected);
+        assert_eq!(detect(game, &app), expected);
+        for path in &layout.required_files {
+            let target = bundle.join(path);
+            std::fs::remove_file(&target).unwrap();
+            std::fs::copy(app.join(path), target).unwrap();
+        }
+        assert_eq!(detect(game, temp.path()), Some(bundle.canonicalize().unwrap()));
+        std::fs::remove_file(bundle.join("Contents/Resources/lua/voices_EN.lua")).unwrap();
+        assert!(detect(game, temp.path()).is_none());
+    }
+}
