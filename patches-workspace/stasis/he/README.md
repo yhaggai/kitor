@@ -4,10 +4,10 @@ Steam app 380150. Select the Israeli flag in the language menu. On Mac this occu
 
 ## Supported originals
 
-| Platform | Depot | Manifest | Original Stasis.vis SHA-256 |
-| --- | --- | --- | --- |
-| macOS, build 5616936 | 380154 | 215479719024967061 | 332666f8489954d57d6f75309788dafe3aff416ed3bd8e3f064b907989c05056 |
-| Windows | 380152 | 7643902079216435154 | c48ac22e458610154a2617ccd1b6a7a07fa6a2bfa6287408099cd7890e49ead8 |
+| Platform             | Depot  | Manifest            | Original Stasis.vis SHA-256                                      |
+| -------------------- | ------ | ------------------- | ---------------------------------------------------------------- |
+| macOS, build 5616936 | 380154 | 215479719024967061  | 332666f8489954d57d6f75309788dafe3aff416ed3bd8e3f064b907989c05056 |
+| Windows              | 380152 | 7643902079216435154 | c48ac22e458610154a2617ccd1b6a7a07fa6a2bfa6287408099cd7890e49ead8 |
 
 Kitor applies a hash-checked BSDIFF to Stasis.vis and adds the listed kitorIL files beside it. On Mac the directory is Stasis.app/Contents/Resources. Use Kitor's normal uninstall to restore the archive and remove only managed artwork. Save files are outside the plan.
 
@@ -36,4 +36,4 @@ The source build creates disposable outputs in staged.local. Its development ZIP
 
 ## Validation and remaining checks
 
-Both editions passed archive reconstruction, original-language preservation, version checks and selective rollback on disposable copies. The live Mac checks used an isolated game, scripted scene entry and native game actions. They covered the menu, journals, elevator, three pushes, gunfire and both crew annex signs. Camera shake and fast rotation may shift the label slightly. Check occlusion and room re-entry in ordinary play. Windows still needs native gameplay testing. Steam download recipes and the contribution catalog definition are staged locally in this folder pending integration checks. Keep publication disabled.
+Both editions passed archive reconstruction, original-language preservation, version checks and selective rollback on disposable copies. The live Mac checks used an isolated game, scripted scene entry and native game actions. They covered the menu, journals, elevator, three pushes, gunfire and both crew annex signs. Camera shake and fast rotation may shift the label slightly. Check occlusion and room re-entry in ordinary play. Windows still needs native gameplay testing. The Steam download catalog includes both supported depots. The Hebrew patch remains a local preview.

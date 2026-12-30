@@ -1,5 +1,81 @@
 [
   {
+    "app_id": 380150,
+    "title": "STASIS",
+    "importer": "layout",
+    "games": [
+      {
+        "id": "stasis",
+        "title": "STASIS",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "depot_id": 380152,
+    "platform": "windows",
+    "required_files": [
+      "Stasis.exe",
+      "SDL2.dll",
+      "openal32.dll",
+      "steam_api.dll",
+      "avcodec-56.dll",
+      "avformat-56.dll",
+      "avutil-54.dll",
+      "swresample-1.dll",
+      "swscale-3.dll",
+      "ver_1.0.9.5.txt",
+      "Stasis.vis",
+      "config.ini",
+      "characters/character.vc000",
+      "scenes/scene.vs001",
+      "interfaces/interface.vi000",
+      "objects/object.vo",
+      "videos/video.vv024",
+      "scenes/scene.vs160"
+    ],
+    "copy_depot": true,
+    "cache_key": "380150-380152"
+  },
+  {
+    "app_id": 380150,
+    "title": "STASIS",
+    "importer": "layout",
+    "games": [
+      {
+        "id": "stasis",
+        "title": "STASIS",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "depot_id": 380154,
+    "required_files": [
+      "Stasis.app/Contents/MacOS/Stasis",
+      "Stasis.app/Contents/Info.plist",
+      "Stasis.app/Contents/Frameworks/libavcodec.56.dylib",
+      "Stasis.app/Contents/Frameworks/libavdevice.56.dylib",
+      "Stasis.app/Contents/Frameworks/libavfilter.5.dylib",
+      "Stasis.app/Contents/Frameworks/libavformat.56.dylib",
+      "Stasis.app/Contents/Frameworks/libavutil.54.dylib",
+      "Stasis.app/Contents/Frameworks/libopenal.dylib",
+      "Stasis.app/Contents/Frameworks/libsteam_api.dylib",
+      "Stasis.app/Contents/Frameworks/libswresample.1.dylib",
+      "Stasis.app/Contents/Frameworks/libswscale.3.dylib",
+      "Stasis.app/Contents/Frameworks/libz.1.dylib",
+      "Stasis.app/Contents/Resources/Stasis.vis",
+      "Stasis.app/Contents/Resources/config.ini",
+      "Stasis.app/Contents/Resources/characters/character.vc000",
+      "Stasis.app/Contents/Resources/scenes/scene.vs001",
+      "Stasis.app/Contents/Resources/interfaces/interface.vi000",
+      "Stasis.app/Contents/Resources/objects/object.vo",
+      "Stasis.app/Contents/Resources/videos/video.vv024",
+      "Stasis.app/Contents/Resources/scenes/scene.vs161"
+    ],
+    "copy_paths": ["Stasis.app"],
+    "executable_paths": ["Stasis.app/Contents/MacOS/Stasis"],
+    "cache_key": "380150-380154"
+  },
+  {
     "app_id": 963000,
     "depot_id": 963002,
     "title": "Frog Detective 1: The Haunted Island",
@@ -86,12 +162,8 @@
       "Primordia.app/Contents/Resources/ENGV.tmp",
       "Primordia.app/Contents/Resources/libagsteam.dylib"
     ],
-    "executable_paths": [
-      "Primordia.app/Contents/MacOS/AGS"
-    ],
-    "copy_paths": [
-      "Primordia.app"
-    ]
+    "executable_paths": ["Primordia.app/Contents/MacOS/AGS"],
+    "copy_paths": ["Primordia.app"]
   },
   {
     "app_id": 503400,
