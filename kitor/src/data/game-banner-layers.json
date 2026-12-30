@@ -1,4 +1,16 @@
 {
+  "stasis": {
+    "source": "https://assets.kitor.click/banners/stasis/he/aaaeb5e5efe9.png",
+    "background": "https://assets.kitor.click/banners/stasis/en/1aa03bd0ace2.jpg",
+    "logo": "https://assets.kitor.click/banners/stasis/en/415cf716f831.png",
+    "logoHe": "https://assets.kitor.click/banners/stasis/he/5a13aad76bef.png",
+    "placement": {
+      "left": 2,
+      "top": 18,
+      "width": 31,
+      "height": 55
+    }
+  },
   "frog-detective-1": {
     "placement": {
       "left": 2,

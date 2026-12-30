@@ -1,0 +1,19 @@
+.restoreDots {
+  display: inline-block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .restoreDots {
+    animation: restore-dots 1.2s steps(3, end) infinite;
+  }
+
+  @keyframes restore-dots {
+    from {
+      clip-path: inset(0 100% 0 0);
+    }
+    75%,
+    to {
+      clip-path: inset(0 0 0 0);
+    }
+  }
+}

@@ -1,0 +1,566 @@
+{
+  "STASIS": {
+    "he": "סְטֵייסִיס",
+    "source": "title, inferred"
+  },
+  "Cayne": {
+    "he": "קֵיין",
+    "source": "scene.vs089 00000"
+  },
+  "Docmate": {
+    "he": "דּוֹק־מֵייט",
+    "source": "scene.vs089 00012"
+  },
+  "John Maracheck": {
+    "he": "ג׳וֹן מָרָצֶ׳ק",
+    "source": "scene.vs089 00113",
+    "gender": "male",
+    "address": "ג׳וֹן",
+    "voice": "Gasping and disoriented in the storage room. Keep fragments and pauses."
+  },
+  "Rebecca": {
+    "he": "רֶבֶּקָה",
+    "source": "scene.vs089 00062",
+    "gender": "female",
+    "aliases": [
+      "Becca",
+      "בֶּקָה"
+    ]
+  },
+  "Ellen": {
+    "he": "אֶלֶן",
+    "source": "scene.vs089 00297",
+    "gender": "female"
+  },
+  "Te’ah Hensley": {
+    "he": "תֵּיאָה הֶנְסְלִי",
+    "source": "scene.vs089 00118,00154,00145",
+    "gender": "female",
+    "address": "תֵּיאָה"
+  },
+  "Groomlake": {
+    "he": "גְּרוּמְלֵייק",
+    "source": "scene.vs089 00131",
+    "gender": "female",
+    "sense": "ship"
+  },
+  "Geradus Malan": {
+    "he": "הֶרָדוּס מָלָאן",
+    "source": "scene.vs089 00272, first name provisional",
+    "address": "דּוֹקְטוֹר מָלָאן",
+    "gender": "male"
+  },
+  "Stephen Anderson": {
+    "he": "סְטִיבֶן אַנְדֶּרְסוֹן",
+    "source": "4413.0, inferred",
+    "gender": "male"
+  },
+  "Paul Jackson": {
+    "he": "פּוֹל גֶ׳קְסוֹן",
+    "source": "4422.0, inferred",
+    "gender": "male"
+  },
+  "Cicero Peters": {
+    "he": "סִיסֶרוֹ פִּיטֶרְס",
+    "source": "4434.0, inferred",
+    "gender": "male"
+  },
+  "Robert Freely": {
+    "he": "רוֹבֶּרְט פְרִילִי",
+    "source": "4395.0, inferred",
+    "voice": "Casual and blunt in maintenance memos. Keep lock-down instructions precise."
+  },
+  "Sarah Salvatore": {
+    "he": "שָׂרָה סַלְוָטוֹרֶה",
+    "source": "4374.0, inferred",
+    "gender": "female"
+  },
+  "Essex": {
+    "he": "אֶסֶקְס",
+    "source": "4452.0, inferred",
+    "gender": "male"
+  },
+  "Essels": {
+    "he": "אֶסֶלְס",
+    "source": "1904.0, inferred"
+  },
+  "BioMe": {
+    "he": "בַּיוֹמִי",
+    "source": "4470.0, provisional"
+  },
+  "Nagini": {
+    "he": "נָגִינִי",
+    "source": "4584.0, inferred"
+  },
+  "Jukka Cola": {
+    "he": "יוּקָה קוֹלָה",
+    "source": "6755.0, 16389.0"
+  },
+  "Neptune": {
+    "he": "נֶפְּטוּן",
+    "source": "16397.0"
+  },
+  "Amanda Thrip": {
+    "he": "אָמַנְדָּה תְרִיפּ",
+    "source": "20241.0, inferred"
+  },
+  "Don Parsley": {
+    "he": "דּוֹן פַּרְסְלִי",
+    "source": "20241.0, inferred"
+  },
+  "Hendry Cayne": {
+    "he": "הֶנְדְּרִי קֵיין",
+    "source": "20341.0, inferred"
+  },
+  "Neil": {
+    "he": "נִיל",
+    "source": "23208.0, inferred"
+  },
+  "Dr. Isaacs": {
+    "he": "ד״ר אַיְזֶקְס",
+    "source": "23196.0, inferred"
+  },
+  "Europa": {
+    "he": "אֵירוֹפָּה",
+    "source": "23199.0, inferred"
+  },
+  "Rosalind": {
+    "he": "רוֹזָלִינְד",
+    "source": "10502.0, inferred"
+  },
+  "O'Sullivan": {
+    "he": "אוֹ׳סָלִיבָן",
+    "source": "10439.0, inferred"
+  },
+  "Keane": {
+    "he": "קִין",
+    "source": "23325.0, inferred"
+  },
+  "Peters": {
+    "he": "פִּיטֶרְס",
+    "source": "23328.0, inferred"
+  },
+  "Elon": {
+    "he": "אִילוֹן",
+    "source": "23334.0, inferred"
+  },
+  "Samantha": {
+    "he": "סָמַנְתָה",
+    "source": "10457.0, inferred"
+  },
+  "Sarge": {
+    "he": "סָארְג׳",
+    "source": "23541.0, inferred",
+    "aliasOf": "Ivan Surato"
+  },
+  "REMI ANDRE BORGEN": {
+    "he": "רֶמִי אַנְדְּרֵה בּוֹרְגֶן",
+    "source": "28670.0, inferred from spelling"
+  },
+  "TOM VAN NEERIJNEN": {
+    "he": "טוֹם וָן נֵירַיְנֶן",
+    "source": "28672.0, inferred from spelling"
+  },
+  "JUSTIN LOTIS": {
+    "he": "גַ׳סְטִין לוֹטִיס",
+    "source": "28674.0, inferred from spelling"
+  },
+  "SERGEY KOPTEV": {
+    "he": "סֶרְגֵיי קוֹפְּטֶב",
+    "source": "28676.0, inferred from spelling"
+  },
+  "STEVEN CAMERON": {
+    "he": "סְטִיבֶן קָמֶרוֹן",
+    "source": "28678.0, inferred from spelling"
+  },
+  "EDWARD SHELDRICK": {
+    "he": "אֶדְוַרְד שֶׁלְדְּרִיק",
+    "source": "28680.0, inferred from spelling"
+  },
+  "DAVID LAGETTIE": {
+    "he": "דֵּיְוִיד לָגֶטִי",
+    "source": "28682.0, inferred from spelling"
+  },
+  "PAUL COOK": {
+    "he": "פּוֹל קוּק",
+    "source": "28684.0, inferred from spelling"
+  },
+  "VISA TOIVONEN": {
+    "he": "וִיסָה טוֹיְבוֹנֶן",
+    "source": "28686.0, inferred from spelling"
+  },
+  "MICHAEL MANUEL ANGELO DE VRIES": {
+    "he": "מַיְקֶל מָנוּאֵל אַנְגֶ׳לוֹ דֶּה פְרִיס",
+    "source": "28688.0, inferred from spelling"
+  },
+  "MATEI-EUGEN VASILE": {
+    "he": "מָטֵיי־אוֹיְגֶן וָסִילֶה",
+    "source": "28690.0, inferred from spelling"
+  },
+  "ERNEST GUNN": {
+    "he": "אֶרְנֶסְט גַּאן",
+    "source": "28692.0, inferred from spelling"
+  },
+  "E. TOUCH": {
+    "he": "א׳ טַאץ׳",
+    "source": "28694.0, inferred from spelling"
+  },
+  "KARL ANSTED": {
+    "he": "קַרְל אַנְסְטֶד",
+    "source": "28696.0, inferred from spelling"
+  },
+  "JAVIER TOMÉ": {
+    "he": "חַבְיֵר טוֹמֶה",
+    "source": "28698.0, inferred from spelling"
+  },
+  "SIR JORDI ESCOBAR": {
+    "he": "סֶר ז׳וֹרְדִי אֶסְקוֹבָּר",
+    "source": "28700.0, inferred from spelling"
+  },
+  "LEON BOSSCHAART": {
+    "he": "לֵאוֹן בּוֹסְכָארְט",
+    "source": "28702.0, inferred from spelling"
+  },
+  "CHRIS ROGERS": {
+    "he": "כְּרִיס רוֹגֶ׳רְס",
+    "source": "28704.0, inferred from spelling"
+  },
+  "CHARLES A YOUNG": {
+    "he": "צָ׳רְלְס א׳ יַאנְג",
+    "source": "28706.0, inferred from spelling"
+  },
+  "JIM TAYLOR": {
+    "he": "גִ׳ים טֵיְלוֹר",
+    "source": "28708.0, inferred from spelling"
+  },
+  "DONALD FRIER": {
+    "he": "דּוֹנַלְד פְרַיֶר",
+    "source": "28710.0, inferred from spelling"
+  },
+  "DRAKAN": {
+    "he": "דְּרָקָן",
+    "source": "28712.0, inferred from spelling"
+  },
+  "GRAYSON WENDELL": {
+    "he": "גְּרֵיְסוֹן וֶנְדֶּל",
+    "source": "28714.0, inferred from spelling"
+  },
+  "INGO GODAU": {
+    "he": "אִינְגּוֹ גּוֹדָאוּ",
+    "source": "28716.0, inferred from spelling"
+  },
+  "MARCOS H. VALDEZ III": {
+    "he": "מַרְקוֹס ה׳ וַלְדֶּס הַשְּׁלִישִׁי",
+    "source": "28718.0, inferred from spelling"
+  },
+  "EDWYN TIONG": {
+    "he": "אֶדְוִין טְיוֹנְג",
+    "source": "28720.0, inferred from spelling"
+  },
+  "A. J. SCHRADER": {
+    "he": "א׳ ג׳ שְׁרֵיְדֶר",
+    "source": "28722.0, inferred from spelling"
+  },
+  "THOMAS ROHORZKA": {
+    "he": "תּוֹמָס רוֹהוֹרְזְקָה",
+    "source": "28724.0, inferred from spelling"
+  },
+  "NUNO ANDRADE": {
+    "he": "נוּנוֹ אַנְדְּרָדֶה",
+    "source": "28726.0, inferred from spelling"
+  },
+  "THOMAS WHITE": {
+    "he": "תּוֹמָס וַיְט",
+    "source": "28728.0, inferred from spelling"
+  },
+  "NICOLAS VANDEMAELE-COUCHY": {
+    "he": "נִיקוֹלָא וַנְדֶּמָלֶה־קוּשִׁי",
+    "source": "28730.0, inferred from spelling"
+  },
+  "ALEXANDER BOKACH": {
+    "he": "אָלֶכְּסַנְדֶּר בּוֹקָאץ׳",
+    "source": "28732.0, inferred from spelling"
+  },
+  "ERLEND HOEL": {
+    "he": "אֶרְלֶנְד הוּאֵל",
+    "source": "28734.0, inferred from spelling"
+  },
+  "FRANK FLURY": {
+    "he": "פְרַנְק פְלוּרִי",
+    "source": "28856.0, inferred from spelling"
+  },
+  "ANDRÉ SENS": {
+    "he": "אַנְדְּרֵה סֶנְס",
+    "source": "28858.0, inferred from spelling"
+  },
+  "MANCHUCK": {
+    "he": "מַנְצ׳וּק",
+    "source": "28860.0, inferred from spelling"
+  },
+  "ROGER CALLAN": {
+    "he": "רוֹגֶ׳ר קָלָן",
+    "source": "28862.0, inferred from spelling"
+  },
+  "JAMES HERBERT": {
+    "he": "גֵ׳יְמְס הֶרְבֶּרְט",
+    "source": "28864.0, inferred from spelling"
+  },
+  "KEITA YAMADA": {
+    "he": "קֵיְטָה יָמָדָה",
+    "source": "28866.0, inferred from spelling"
+  },
+  "BRENDON BROWN": {
+    "he": "בְּרֶנְדּוֹן בְּרָאוּן",
+    "source": "28904.0, inferred from spelling"
+  },
+  "JOHN KERNAST": {
+    "he": "ג׳וֹן קֶרְנַסְט",
+    "source": "28906.0, inferred from spelling"
+  },
+  "IVAN SURATO": {
+    "he": "אִיוָואן סוּרָאטוֹ",
+    "source": "UI label 13216.0, spelling inferred",
+    "sourceIds": [
+      "13216.0"
+    ]
+  },
+  "RONALD ANDERSON": {
+    "he": "רוֹנַלְד אַנְדֶרְסוֹן",
+    "source": "UI label 13237.0, spelling inferred",
+    "sourceIds": [
+      "13237.0"
+    ]
+  },
+  "ALBERT OLSEN": {
+    "he": "אַלְבֶּרְט אוֹלְסֶן",
+    "source": "UI label 13300.0, spelling inferred",
+    "sourceIds": [
+      "13300.0"
+    ]
+  },
+  "ANDREW BRYAN": {
+    "he": "אַנְדְּרוּ בְּרַיְאָן",
+    "source": "UI label 13309.0, spelling inferred",
+    "sourceIds": [
+      "13309.0"
+    ]
+  },
+  "CLARA DANIELS": {
+    "he": "קְלָרָה דָּנִיֶּאלְס",
+    "source": "UI label 13339.0, spelling inferred",
+    "sourceIds": [
+      "13339.0"
+    ]
+  },
+  "PAUL HODGESON": {
+    "he": "פּוֹל הוֹדְגְ׳סוֹן",
+    "source": "UI label 13345.0, spelling inferred",
+    "sourceIds": [
+      "13345.0"
+    ]
+  },
+  "DR. RICK GRAEME": {
+    "he": "ד״ר רִיק גְּרֵיֶם",
+    "source": "UI label 13366.0, spelling inferred",
+    "sourceIds": [
+      "13366.0"
+    ]
+  },
+  "MIRIAM GOLBERG": {
+    "he": "מִירְיָם גּוֹלְבֶּרְג",
+    "source": "UI label 13421.0, spelling inferred",
+    "sourceIds": [
+      "13421.0"
+    ]
+  },
+  "GRANT PETERSON": {
+    "he": "גְּרַנְט פִּיטֶרְסוֹן",
+    "source": "UI label 13694.0, spelling inferred",
+    "sourceIds": [
+      "13694.0"
+    ]
+  },
+  "HARRY WOLDEN": {
+    "he": "הָארִי ווֹלְדֶן",
+    "source": "UI label 14022.0, spelling inferred",
+    "sourceIds": [
+      "14022.0"
+    ]
+  },
+  "ISABELLA SPALDING": {
+    "he": "אִיזַבֶּלָה סְפַּלְדִינְג",
+    "source": "UI label 14378.0, spelling inferred",
+    "sourceIds": [
+      "14378.0"
+    ]
+  },
+  "SHELBY ISACCSON": {
+    "he": "שֶׁלְבִּי אַיְזַקְסוֹן",
+    "source": "UI label 14632.0, spelling inferred",
+    "sourceIds": [
+      "14632.0"
+    ]
+  },
+  "STACEY DIPPENAAR": {
+    "he": "סְטֵייסִי דִּיפֶּנַאר",
+    "source": "UI label 14852.0, spelling inferred",
+    "sourceIds": [
+      "14852.0"
+    ]
+  },
+  "NEVILLE CHAMBERS": {
+    "he": "נֶווִיל צֶ׳יְמְבֶּרְס",
+    "source": "UI label 14989.0, spelling inferred",
+    "sourceIds": [
+      "14989.0"
+    ]
+  },
+  "ZANE ADAMS": {
+    "he": "זֵיין אָדַמְס",
+    "source": "UI label 15113.0, spelling inferred",
+    "sourceIds": [
+      "15113.0"
+    ]
+  },
+  "STEPHEN DRYSON": {
+    "he": "סְטִיבֶן דְּרַיְסוֹן",
+    "source": "UI label 15234.0, spelling inferred",
+    "sourceIds": [
+      "15234.0"
+    ]
+  },
+  "ERICA BOXER": {
+    "he": "אֶרִיקָה בּוֹקְסֶר",
+    "source": "UI label 15309.0, spelling inferred",
+    "sourceIds": [
+      "15309.0"
+    ]
+  },
+  "SADIE A. CALISTER": {
+    "he": "סֵיידִי א׳ קָלִיסְטֶר",
+    "source": "UI label 15384.0, spelling inferred",
+    "sourceIds": [
+      "15384.0"
+    ]
+  },
+  "ISAIAH AL'RAJCOOPAR": {
+    "he": "אַיְזַאיָה אַל־רָאגְ׳קוּפַּר",
+    "source": "UI label 15471.0, spelling inferred",
+    "sourceIds": [
+      "15471.0"
+    ]
+  },
+  "BURKE CARTER": {
+    "he": "בֶּרְק קַרְטֶר",
+    "source": "UI label 15594.0, spelling inferred",
+    "sourceIds": [
+      "15594.0"
+    ]
+  },
+  "ELEANOR F. WAY": {
+    "he": "אֶלֶנוֹר פ׳ וֵיי",
+    "source": "UI label 16217.0, spelling inferred",
+    "sourceIds": [
+      "16217.0"
+    ]
+  },
+  "ELANORE WAY": {
+    "he": "אֶלֶנוֹר וֵיי",
+    "source": "UI label 16632.0, spelling inferred",
+    "sourceIds": [
+      "16632.0"
+    ]
+  },
+  "DR. CLIFFORD BACKMAN": {
+    "he": "ד״ר קְלִיפוֹרְד בֶּקְמֶן",
+    "source": "UI label 19226.0, spelling inferred",
+    "sourceIds": [
+      "19226.0"
+    ]
+  },
+  "DR. MARVIN DE'SANTOS": {
+    "he": "ד״ר מַרְוִין דֶּה־סַנְטוֹס",
+    "source": "UI label 19449.0, spelling inferred",
+    "sourceIds": [
+      "19449.0"
+    ]
+  },
+  "DR. CHARLOTTE M. WILLIAMS": {
+    "he": "ד״ר שַׁרְלוֹט מ׳ וִילְיָאמְס",
+    "source": "UI label 19510.0, spelling inferred",
+    "sourceIds": [
+      "19510.0"
+    ]
+  },
+  "ROBERT LINCOLN": {
+    "he": "רוֹבֶּרְט לִינְקוֹלְן",
+    "source": "UI label 19557.0, spelling inferred",
+    "sourceIds": [
+      "19557.0"
+    ]
+  },
+  "DR. G. MALAN": {
+    "he": "ד״ר ג׳ מָלָאן",
+    "source": "UI label 19641.0, spelling inferred",
+    "sourceIds": [
+      "19641.0",
+      "19801.0"
+    ]
+  },
+  "REBECCA MARACHECK": {
+    "he": "רֶבֶּקָה מָרָצֶ׳ק",
+    "source": "UI 20218.0 and spoken given name 00062, surname 00113",
+    "sourceIds": [
+      "20218.0"
+    ]
+  },
+  "JARED WINSLOW": {
+    "he": "גֵּ׳רֶד וִינְסְלוֹ",
+    "source": "UI label 21891.0, spelling inferred",
+    "sourceIds": [
+      "21891.0"
+    ]
+  },
+  "SCOTT TANAKA": {
+    "he": "סְקוֹט טָנָקָה",
+    "source": "UI label 22245.0, spelling inferred",
+    "sourceIds": [
+      "22245.0"
+    ]
+  },
+  "DWAYNE H. JONES": {
+    "he": "דְּוֵיין ה׳ ג׳וֹנְס",
+    "source": "UI label 22432.0, spelling inferred",
+    "sourceIds": [
+      "22432.0"
+    ]
+  },
+  "AKIZA TENSCHU": {
+    "he": "אָקִיזָה טֶנְשׁוּ",
+    "source": "UI label 27239.0, spelling inferred",
+    "sourceIds": [
+      "27239.0"
+    ]
+  },
+  "DR. SEBASTIAN GRAY": {
+    "he": "ד״ר סֶבַּסְטִיָאן גְּרֵיי",
+    "source": "UI label 27833.0, spelling inferred",
+    "sourceIds": [
+      "27833.0"
+    ]
+  },
+  "ELLEN MARACHECK": {
+    "he": "אֶלֶן מָרָצֶ׳ק",
+    "source": "UI 27987.0 and spoken given name 00297, surname 00113",
+    "sourceIds": [
+      "27987.0"
+    ]
+  },
+  "TE'AH": {
+    "he": "תֵּיאָה",
+    "source": "UI 28632.0 and voice 00118, 00145, 00154",
+    "sourceIds": [
+      "28632.0"
+    ]
+  }
+}

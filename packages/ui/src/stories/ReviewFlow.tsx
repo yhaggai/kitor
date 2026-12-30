@@ -1,5 +1,6 @@
 import { Store } from "@kitor/registry";
 import { useEffect, useRef, useState } from "react";
+import flowDialogStyles from "../components/FlowDialog.module.css";
 import { Button, FlowDialog, OperationProgress } from "../index";
 import type { OperationResult, ReviewScenario } from "../mocks/operations";
 
@@ -111,7 +112,7 @@ export function ReviewFlow({
   }
   if (hidden)
     return (
-      <div className="kt-notice">
+      <div className={flowDialogStyles.notice}>
         <output>
           {phase === "busy"
             ? `${request.title} · ${progress?.step}`
@@ -167,7 +168,7 @@ export function ReviewFlow({
               </Button>
             )}
             <Button
-              className={destructive ? "kt-danger" : ""}
+              className={destructive ? flowDialogStyles.danger : ""}
               disabled={!!blocked}
               onClick={() => void run()}
             >
@@ -198,7 +199,7 @@ export function ReviewFlow({
         <>
           {needsFolder && (
             <>
-              <label className="kt-field">
+              <label className={flowDialogStyles.field}>
                 {action === "folder" ? "Game installation folder" : "Install location"}
                 <input
                   value={folder}
@@ -244,7 +245,7 @@ export function ReviewFlow({
           )}
           {secret && (
             <>
-              <label className="kt-field">
+              <label className={flowDialogStyles.field}>
                 Steam Web API key
                 <input
                   type="password"
@@ -268,7 +269,7 @@ export function ReviewFlow({
           )}
           {isReport && (
             <div
-              className="kt-flow-body"
+              className={flowDialogStyles.flowBody}
               onPaste={(event) => {
                 if (event.clipboardData.files.length) {
                   event.preventDefault();
@@ -276,7 +277,7 @@ export function ReviewFlow({
                 }
               }}
             >
-              <label className="kt-field">
+              <label className={flowDialogStyles.field}>
                 Game / patch (optional)
                 <input
                   value={reportGame}
@@ -284,7 +285,7 @@ export function ReviewFlow({
                   maxLength={200}
                 />
               </label>
-              <label className="kt-field">
+              <label className={flowDialogStyles.field}>
                 What went wrong?
                 <textarea
                   value={details}
@@ -293,7 +294,7 @@ export function ReviewFlow({
                   placeholder="Steps to reproduce, expected behavior, actual behavior and exact error."
                 />
               </label>
-              <label className="kt-field">
+              <label className={flowDialogStyles.field}>
                 Add screenshots
                 <input
                   type="file"
@@ -304,6 +305,7 @@ export function ReviewFlow({
               </label>
               <p>Paste or choose up to 5 images, 10 MB total.</p>
               {files.map((file, index) => (
+                // biome-ignore lint/suspicious/noArrayIndexKey: The preview accepts repeated attachment names.
                 <div key={`${file.name}-${index}`}>
                   {file.name}{" "}
                   <Button
@@ -314,7 +316,7 @@ export function ReviewFlow({
                   </Button>
                 </div>
               ))}
-              <label className="kt-check">
+              <label className={flowDialogStyles.check}>
                 <input
                   type="checkbox"
                   checked={diagnostics}
@@ -337,7 +339,7 @@ export function ReviewFlow({
         </>
       )}
       {error && (
-        <p role="alert" className="kt-error">
+        <p role="alert" className={flowDialogStyles.error}>
           {error}
         </p>
       )}

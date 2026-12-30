@@ -1,0 +1,37 @@
+:global(.kitor-theme) .button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 18px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-weight: 650;
+  line-height: 1.4;
+  transition:
+    background 160ms,
+    border-color 160ms;
+}
+:global(.kitor-theme) .primary {
+  background: var(--kt-accent);
+  color: var(--kt-accent-ink);
+}
+:global(.kitor-theme) .primary:hover {
+  background: #ffbf75;
+}
+:global(.kitor-theme) .secondary {
+  background: transparent;
+  border-color: var(--kt-border);
+  color: var(--kt-text);
+}
+:global(.kitor-theme) .secondary:hover {
+  border-color: var(--kt-accent);
+}
+:global(.kitor-theme) .ghost {
+  background: transparent;
+  color: var(--kt-muted);
+  padding-inline: 0;
+}
+:global(.kitor-theme) .ghost:hover {
+  color: var(--kt-text);
+}

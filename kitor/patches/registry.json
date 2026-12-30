@@ -1,6 +1,440 @@
 {
   "games": [
     {
+      "scummvm_id": "stasis",
+      "title": "STASIS",
+      "title_he": "סְטֵייסִיס",
+      "steam_app_id": 380150,
+      "translation_beta": true,
+      "tags": [
+        "horror",
+        "indie"
+      ],
+      "platforms": {
+        "osx": true,
+        "windows": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [
+          "Stasis.vis"
+        ],
+        "file_patterns": []
+      },
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.21",
+          "author": "Kitor",
+          "description": "גרסת בטא בעברית עם דיבוב באנגלית וניקוד לשמות נבחרים. בוחרים בדגל ישראל במסך השפות הראשי. במק הוא מחליף את דגל טורקיה.",
+          "publish": false,
+          "source_type": "local-preview",
+          "download_url": "local-preview://stasis",
+          "filename": "stasis-he-0.1.21.zip",
+          "release_revision": 1,
+          "install_manifest": "patch.json",
+          "checksum": "606334ef5024d0b3a202ad846c8af6f042ffc69d09fda137bf5840804aba90a1",
+          "file_size": 18787511,
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "5616936",
+              "depot_id": "380154",
+              "manifest_id": "215479719024967061",
+              "evidence": "patches-workspace/stasis/he/README.md",
+              "match_files": {
+                "Stasis.vis": "332666f8489954d57d6f75309788dafe3aff416ed3bd8e3f064b907989c05056"
+              }
+            },
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": null,
+              "depot_id": "380152",
+              "manifest_id": "7643902079216435154",
+              "evidence": "patches-workspace/stasis/he/README.md",
+              "match_files": {
+                "Stasis.vis": "c48ac22e458610154a2617ccd1b6a7a07fa6a2bfa6287408099cd7890e49ead8"
+              }
+            }
+          ]
+        }
+      ],
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/Stasis",
+                "Contents/Info.plist",
+                "Contents/Frameworks/libavcodec.56.dylib",
+                "Contents/Frameworks/libavdevice.56.dylib",
+                "Contents/Frameworks/libavfilter.5.dylib",
+                "Contents/Frameworks/libavformat.56.dylib",
+                "Contents/Frameworks/libavutil.54.dylib",
+                "Contents/Frameworks/libopenal.dylib",
+                "Contents/Frameworks/libsteam_api.dylib",
+                "Contents/Frameworks/libswresample.1.dylib",
+                "Contents/Frameworks/libswscale.3.dylib",
+                "Contents/Frameworks/libz.1.dylib",
+                "Contents/Resources/Stasis.vis",
+                "Contents/Resources/config.ini",
+                "Contents/Resources/characters/character.vc000",
+                "Contents/Resources/scenes/scene.vs001",
+                "Contents/Resources/interfaces/interface.vi000",
+                "Contents/Resources/objects/object.vo",
+                "Contents/Resources/videos/video.vv024",
+                "Contents/Resources/scenes/scene.vs161"
+              ],
+              "required_directories": [
+                "Contents/Resources/scenes",
+                "Contents/Resources/characters",
+                "Contents/Resources/videos",
+                "Contents/Resources/objects",
+                "Contents/Resources/interfaces"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "algorithm": "sha256",
+                  "path": "Contents/MacOS/Stasis",
+                  "values": [
+                    "86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"
+                  ]
+                },
+                {
+                  "kind": "prefix",
+                  "path": "Contents/Resources/Stasis.vis",
+                  "bytes": [
+                    86,
+                    73,
+                    83,
+                    51
+                  ],
+                  "min_size": 5000000
+                }
+              ]
+            },
+            {
+              "root": "Stasis.app",
+              "required_files": [
+                "Contents/MacOS/Stasis",
+                "Contents/Info.plist",
+                "Contents/Frameworks/libavcodec.56.dylib",
+                "Contents/Frameworks/libavdevice.56.dylib",
+                "Contents/Frameworks/libavfilter.5.dylib",
+                "Contents/Frameworks/libavformat.56.dylib",
+                "Contents/Frameworks/libavutil.54.dylib",
+                "Contents/Frameworks/libopenal.dylib",
+                "Contents/Frameworks/libsteam_api.dylib",
+                "Contents/Frameworks/libswresample.1.dylib",
+                "Contents/Frameworks/libswscale.3.dylib",
+                "Contents/Frameworks/libz.1.dylib",
+                "Contents/Resources/Stasis.vis",
+                "Contents/Resources/config.ini",
+                "Contents/Resources/characters/character.vc000",
+                "Contents/Resources/scenes/scene.vs001",
+                "Contents/Resources/interfaces/interface.vi000",
+                "Contents/Resources/objects/object.vo",
+                "Contents/Resources/videos/video.vv024",
+                "Contents/Resources/scenes/scene.vs161"
+              ],
+              "required_directories": [
+                "Contents/Resources/scenes",
+                "Contents/Resources/characters",
+                "Contents/Resources/videos",
+                "Contents/Resources/objects",
+                "Contents/Resources/interfaces"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "algorithm": "sha256",
+                  "path": "Contents/MacOS/Stasis",
+                  "values": [
+                    "86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"
+                  ]
+                },
+                {
+                  "kind": "prefix",
+                  "path": "Contents/Resources/Stasis.vis",
+                  "bytes": [
+                    86,
+                    73,
+                    83,
+                    51
+                  ],
+                  "min_size": 5000000
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Contents/MacOS/Stasis",
+                "Contents/Info.plist",
+                "Contents/Frameworks/libavcodec.56.dylib",
+                "Contents/Frameworks/libavdevice.56.dylib",
+                "Contents/Frameworks/libavfilter.5.dylib",
+                "Contents/Frameworks/libavformat.56.dylib",
+                "Contents/Frameworks/libavutil.54.dylib",
+                "Contents/Frameworks/libopenal.dylib",
+                "Contents/Frameworks/libsteam_api.dylib",
+                "Contents/Frameworks/libswresample.1.dylib",
+                "Contents/Frameworks/libswscale.3.dylib",
+                "Contents/Frameworks/libz.1.dylib",
+                "Contents/Resources/Stasis.vis",
+                "Contents/Resources/config.ini",
+                "Contents/Resources/characters/character.vc000",
+                "Contents/Resources/scenes/scene.vs001",
+                "Contents/Resources/interfaces/interface.vi000",
+                "Contents/Resources/objects/object.vo",
+                "Contents/Resources/videos/video.vv024",
+                "Contents/Resources/scenes/scene.vs161"
+              ],
+              "required_directories": [
+                "Contents/Resources/scenes",
+                "Contents/Resources/characters",
+                "Contents/Resources/videos",
+                "Contents/Resources/objects",
+                "Contents/Resources/interfaces"
+              ],
+              "data": "Contents/Resources",
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "algorithm": "sha256",
+                  "path": "Contents/MacOS/Stasis",
+                  "values": [
+                    "86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"
+                  ]
+                },
+                {
+                  "kind": "prefix",
+                  "path": "Contents/Resources/Stasis.vis",
+                  "bytes": [
+                    86,
+                    73,
+                    83,
+                    51
+                  ],
+                  "min_size": 5000000
+                }
+              ],
+              "ancestor": 2,
+              "selected_name": "Resources"
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "Stasis.exe",
+                "SDL2.dll",
+                "openal32.dll",
+                "steam_api.dll",
+                "avcodec-56.dll",
+                "avformat-56.dll",
+                "avutil-54.dll",
+                "swresample-1.dll",
+                "swscale-3.dll",
+                "ver_1.0.9.5.txt",
+                "Stasis.vis",
+                "config.ini",
+                "characters/character.vc000",
+                "scenes/scene.vs001",
+                "interfaces/interface.vi000",
+                "objects/object.vo",
+                "videos/video.vv024",
+                "scenes/scene.vs160"
+              ],
+              "required_directories": [
+                "scenes",
+                "characters",
+                "videos",
+                "objects",
+                "interfaces"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "algorithm": "sha256",
+                  "path": "Stasis.exe",
+                  "values": [
+                    "944948591f0965a502c32a467852a596c1bcd5fbc2e0705ea9f8ef0c852c1e4c"
+                  ]
+                },
+                {
+                  "kind": "prefix",
+                  "path": "Stasis.vis",
+                  "bytes": [
+                    86,
+                    73,
+                    83,
+                    51
+                  ],
+                  "min_size": 5000000
+                }
+              ]
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "windows": {
+                "program": "Stasis.exe",
+                "required_files": [
+                  "Stasis.exe",
+                  "SDL2.dll",
+                  "openal32.dll",
+                  "steam_api.dll",
+                  "avcodec-56.dll",
+                  "avformat-56.dll",
+                  "avutil-54.dll",
+                  "swresample-1.dll",
+                  "swscale-3.dll",
+                  "ver_1.0.9.5.txt",
+                  "Stasis.vis",
+                  "config.ini",
+                  "characters/character.vc000",
+                  "scenes/scene.vs001",
+                  "interfaces/interface.vi000",
+                  "objects/object.vo",
+                  "videos/video.vv024",
+                  "scenes/scene.vs160"
+                ],
+                "required_directories": [
+                  "scenes",
+                  "characters",
+                  "videos",
+                  "objects",
+                  "interfaces"
+                ]
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Stasis.app",
+                "method": "app_bundle",
+                "program": "Contents/MacOS/Stasis",
+                "working_directory": "bundle_resources",
+                "executable_files": [
+                  "Contents/MacOS/Stasis"
+                ],
+                "required_files": [
+                  "Contents/MacOS/Stasis",
+                  "Contents/Info.plist",
+                  "Contents/Frameworks/libavcodec.56.dylib",
+                  "Contents/Frameworks/libavdevice.56.dylib",
+                  "Contents/Frameworks/libavfilter.5.dylib",
+                  "Contents/Frameworks/libavformat.56.dylib",
+                  "Contents/Frameworks/libavutil.54.dylib",
+                  "Contents/Frameworks/libopenal.dylib",
+                  "Contents/Frameworks/libsteam_api.dylib",
+                  "Contents/Frameworks/libswresample.1.dylib",
+                  "Contents/Frameworks/libswscale.3.dylib",
+                  "Contents/Frameworks/libz.1.dylib",
+                  "Contents/Resources/Stasis.vis",
+                  "Contents/Resources/config.ini",
+                  "Contents/Resources/characters/character.vc000",
+                  "Contents/Resources/scenes/scene.vs001",
+                  "Contents/Resources/interfaces/interface.vi000",
+                  "Contents/Resources/objects/object.vo",
+                  "Contents/Resources/videos/video.vv024",
+                  "Contents/Resources/scenes/scene.vs161"
+                ],
+                "required_directories": [
+                  "Contents/Resources/scenes",
+                  "Contents/Resources/characters",
+                  "Contents/Resources/videos",
+                  "Contents/Resources/objects",
+                  "Contents/Resources/interfaces"
+                ]
+              }
+            },
+            "validate_on_import": true
+          },
+          "patched": {
+            "commands": {
+              "windows": {
+                "program": "Stasis.exe",
+                "required_files": [
+                  "Stasis.exe",
+                  "SDL2.dll",
+                  "openal32.dll",
+                  "steam_api.dll",
+                  "avcodec-56.dll",
+                  "avformat-56.dll",
+                  "avutil-54.dll",
+                  "swresample-1.dll",
+                  "swscale-3.dll",
+                  "ver_1.0.9.5.txt",
+                  "Stasis.vis",
+                  "config.ini",
+                  "characters/character.vc000",
+                  "scenes/scene.vs001",
+                  "interfaces/interface.vi000",
+                  "objects/object.vo",
+                  "videos/video.vv024",
+                  "scenes/scene.vs160"
+                ],
+                "required_directories": [
+                  "scenes",
+                  "characters",
+                  "videos",
+                  "objects",
+                  "interfaces"
+                ]
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Stasis.app",
+                "method": "app_bundle",
+                "program": "Contents/MacOS/Stasis",
+                "working_directory": "bundle_resources",
+                "executable_files": [
+                  "Contents/MacOS/Stasis"
+                ],
+                "required_files": [
+                  "Contents/MacOS/Stasis",
+                  "Contents/Info.plist",
+                  "Contents/Frameworks/libavcodec.56.dylib",
+                  "Contents/Frameworks/libavdevice.56.dylib",
+                  "Contents/Frameworks/libavfilter.5.dylib",
+                  "Contents/Frameworks/libavformat.56.dylib",
+                  "Contents/Frameworks/libavutil.54.dylib",
+                  "Contents/Frameworks/libopenal.dylib",
+                  "Contents/Frameworks/libsteam_api.dylib",
+                  "Contents/Frameworks/libswresample.1.dylib",
+                  "Contents/Frameworks/libswscale.3.dylib",
+                  "Contents/Frameworks/libz.1.dylib",
+                  "Contents/Resources/Stasis.vis",
+                  "Contents/Resources/config.ini",
+                  "Contents/Resources/characters/character.vc000",
+                  "Contents/Resources/scenes/scene.vs001",
+                  "Contents/Resources/interfaces/interface.vi000",
+                  "Contents/Resources/objects/object.vo",
+                  "Contents/Resources/videos/video.vv024",
+                  "Contents/Resources/scenes/scene.vs161"
+                ],
+                "required_directories": [
+                  "Contents/Resources/scenes",
+                  "Contents/Resources/characters",
+                  "Contents/Resources/videos",
+                  "Contents/Resources/objects",
+                  "Contents/Resources/interfaces"
+                ]
+              }
+            },
+            "validate_on_import": true
+          }
+        }
+      }
+    },
+    {
       "scummvm_id": "frog-detective-1",
       "added_on": "2026-12-28",
       "title": "Frog Detective 1: The Haunted Island",

@@ -1,12 +1,16 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import typographyStyles from "../components/Typography.module.css";
+import styles from "./Foundations.stories.module.css";
 
 function Foundations() {
   return (
-    <div className="kt-foundations">
-      <p className="kt-eyebrow">KITOR DESIGN SYSTEM</p>
+    <div className={styles.foundations}>
+      <p data-eyebrow className={typographyStyles.eyebrow}>
+        KITOR DESIGN SYSTEM
+      </p>
       <h1>Warm collection</h1>
       <p>Cream and navy branding. Charcoal shelves. Golden-orange actions.</p>
-      <div className="kt-swatches">
+      <div className={styles.swatches}>
         {[
           "brand-cream",
           "brand-navy",
@@ -22,7 +26,7 @@ function Foundations() {
           "success",
           "danger",
         ].map((token) => (
-          <div className="kt-swatch" key={token}>
+          <div className={styles.swatch} key={token}>
             <span style={{ background: `var(--kt-${token})` }} />
             {token}
             <br />

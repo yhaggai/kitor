@@ -1,5 +1,8 @@
 {
   "studios": {
+    "the-brotherhood": {
+      "name": "THE BROTHERHOOD"
+    },
     "grace-bruxner": {
       "name": "Grace Bruxner"
     },
@@ -292,6 +295,15 @@
     }
   },
   "games": {
+    "stasis": {
+      "originalDevelopers": [
+        "the-brotherhood"
+      ],
+      "publishers": [
+        "THE BROTHERHOOD"
+      ],
+      "source": "https://store.steampowered.com/app/380150/STASIS/"
+    },
     "frog-detective-1": {
       "originalDevelopers": ["grace-bruxner", "thomas-bowker"],
       "publishers": ["worm-club", "superhot-presents"],

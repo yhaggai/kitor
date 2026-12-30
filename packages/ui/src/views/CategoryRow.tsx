@@ -30,6 +30,7 @@ import {
   WandSparklesIcon,
 } from "../icons";
 import type { GameSummary, Studio } from "../types";
+import styles from "./CategoryRow.module.css";
 
 type CategoryIcon = ComponentType<{
   ref?: Ref<AnimatedIconHandle>;
@@ -104,29 +105,31 @@ export function CategoryRow({
     const track = trackRef.current;
     const tile = track?.firstElementChild;
     if (!track || !tile) return;
-    const styles = getComputedStyle(track);
-    const boxesPerPage = Number(styles.getPropertyValue("--kt-row-columns"));
-    const step = tile.getBoundingClientRect().width + parseFloat(styles.columnGap);
+    const trackStyles = getComputedStyle(track);
+    const boxesPerPage = Number(trackStyles.getPropertyValue("--kt-row-columns"));
+    const step = tile.getBoundingClientRect().width + parseFloat(trackStyles.columnGap);
     const firstBox = Math.round(Math.abs(track.scrollLeft) / step);
     const targetBox = Math.max(0, firstBox + direction * boxesPerPage);
-    track.scrollTo({ left: targetBox * step * (styles.direction === "rtl" ? -1 : 1) });
+    track.scrollTo({ left: targetBox * step * (trackStyles.direction === "rtl" ? -1 : 1) });
   }
 
   return (
-    <section className="kt-category-row" aria-labelledby={headingId}>
-      <div className="kt-category-header">
+    <section data-category-row className={styles.categoryRow} aria-labelledby={headingId}>
+      <div className={styles.categoryHeader}>
         {/* Hover only plays decorative icon motion; the heading itself is not a control. */}
         {/* biome-ignore lint/a11y/noStaticElementInteractions: Decorative icon animation on title hover. */}
         <div
-          className={studio ? "kt-category-title kt-studio-title" : "kt-category-title"}
+          className={
+            studio ? `${styles.categoryTitle} ${styles.studioTitle}` : styles.categoryTitle
+          }
           onMouseEnter={() => iconRef.current?.startAnimation()}
           onMouseLeave={() => iconRef.current?.stopAnimation()}
         >
           {studio ? (
-            <h2 id={headingId} className="kt-studio-heading">
+            <h2 id={headingId} className={styles.studioHeading}>
               {logo ? (
                 <img
-                  className="kt-studio-logo"
+                  className={styles.studioLogo}
                   data-tone={studio.logoTone}
                   src={logo}
                   alt={studio.emblem ? "" : title}
@@ -138,7 +141,13 @@ export function CategoryRow({
               {(!logo || studio.emblem) && <bdi>{title}</bdi>}
             </h2>
           ) : isHotKitor ? (
-            <img className="kt-category-emoji" src={hotKitorEmoji} alt="" width={30} height={30} />
+            <img
+              className={styles.categoryEmoji}
+              src={hotKitorEmoji}
+              alt=""
+              width={30}
+              height={30}
+            />
           ) : (
             <Icon ref={iconRef} size={22} />
           )}
@@ -149,11 +158,11 @@ export function CategoryRow({
           )}
         </div>
       </div>
-      <div className="kt-category-shelf">
+      <div className={styles.categoryShelf}>
         {!edges.start && (
           <button
             type="button"
-            className="kt-category-arrow kt-category-arrow--previous"
+            className={`${styles.categoryArrow} ${styles.categoryArrowPrevious}`}
             aria-label={t("Previous games")}
             aria-controls={trackId}
             onClick={() => page(-1)}
@@ -163,7 +172,7 @@ export function CategoryRow({
         )}
         <div
           id={trackId}
-          className="kt-category-track"
+          className={styles.categoryTrack}
           ref={trackRef}
           onScroll={(event) => updateEdges(event.currentTarget)}
         >
@@ -174,7 +183,7 @@ export function CategoryRow({
         {!edges.end && (
           <button
             type="button"
-            className="kt-category-arrow kt-category-arrow--next"
+            className={`${styles.categoryArrow} ${styles.categoryArrowNext}`}
             aria-label={t("Next games")}
             aria-controls={trackId}
             onClick={() => page(1)}

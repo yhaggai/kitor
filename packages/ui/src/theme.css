@@ -1,0 +1,87 @@
+/* Kitor / Warm collection. Public tokens are shared by the app and Storybook. */
+:root,
+.kitor-theme {
+  --kt-brand-cream: #feefce;
+  --kt-brand-navy: #123b59;
+  --kt-brand-orange: #f47918;
+  --kt-brand-gold: #ffac4e;
+  --kt-bg: #1d1c19;
+  --kt-sidebar: var(--kt-brand-cream);
+  --kt-surface: #27251f;
+  --kt-text: var(--kt-brand-cream);
+  --kt-muted: #b8b1a3;
+  --kt-border: #49443a;
+  --kt-accent: var(--kt-brand-gold);
+  --kt-accent-ink: #142f43;
+  --kt-success: #afc990;
+  --kt-danger: #f2a49b;
+  --kt-radius: 10px;
+  --kt-space-1: 4px;
+  --kt-space-2: 8px;
+  --kt-space-3: 12px;
+  --kt-space-4: 16px;
+  --kt-space-6: 24px;
+  --kt-space-8: 32px;
+  --kt-space-12: 48px;
+  --kt-motion: 380ms;
+  --kt-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+.kitor-theme {
+  color-scheme: dark;
+  color: var(--kt-text);
+  background: var(--kt-bg);
+  font-family: Inter, "Noto Sans Hebrew", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  min-height: 100%;
+}
+.kitor-theme *,
+.kitor-theme *::before,
+.kitor-theme *::after {
+  box-sizing: border-box;
+}
+.kitor-theme h1,
+.kitor-theme h2,
+.kitor-theme p {
+  margin-block: 0;
+}
+.kitor-theme button,
+.kitor-theme input {
+  font: inherit;
+}
+.kitor-theme button {
+  cursor: pointer;
+}
+.kitor-theme button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+.kitor-theme :focus-visible {
+  outline: 2px solid var(--kt-accent);
+  outline-offset: 5px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .kitor-theme *,
+  .kitor-theme *::before,
+  .kitor-theme *::after {
+    /* biome-ignore lint/complexity/noImportantStyles: Respect the system motion preference over all component styles. */
+    animation-duration: 0.01ms !important;
+    /* biome-ignore lint/complexity/noImportantStyles: Respect the system motion preference over all component styles. */
+    transition-duration: 0.01ms !important;
+    /* biome-ignore lint/complexity/noImportantStyles: Respect the system motion preference over all component styles. */
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Hebrew follows the document direction, including dialogs rendered in portals. */
+[dir="rtl"] .lucide-arrow-left,
+[dir="rtl"] .lucide-chevron-left,
+[dir="rtl"] .lucide-chevron-right {
+  transform: scaleX(-1);
+}
+input[type="url"],
+input[type="email"],
+input[type="password"] {
+  direction: ltr;
+  text-align: start;
+}

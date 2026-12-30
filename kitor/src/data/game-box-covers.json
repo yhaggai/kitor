@@ -1,4 +1,12 @@
 {
+  "stasis": {
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/stasis/en/b197d8c4d1ec.jpg"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/stasis/he/fcdca6dfa434.png"
+    }
+  },
   "frog-detective-1": {
     "en": {
       "src": "https://assets.kitor.click/covers/frog-detective-1/en/6434547046e8.jpg",

@@ -1,0 +1,30 @@
+.brandLogo {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.brandArtwork {
+  border-radius: inherit;
+}
+.brandArtwork > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: inherit;
+}
+.brandLogo :global(.kt-brand-steam) {
+  transition: opacity 500ms ease;
+}
+.brandLogo[data-steaming] :global(.kt-brand-steam) {
+  opacity: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .brandLogo[data-steaming] :global(.kt-brand-steam) {
+    opacity: 1;
+  }
+  .brandLogo :global(.kt-brand-steam) {
+    transition: none;
+  }
+}

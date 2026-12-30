@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "strict": true,
+    "module": "NodeNext",
+    "target": "ES2023",
+    "types": [
+      "node"
+    ],
+    "noUncheckedIndexedAccess": true,
+    "erasableSyntaxOnly": true
+  },
+  "exclude": [
+    "staged.local",
+    "node_modules"
+  ]
+}
