@@ -200,6 +200,7 @@
       "title": "STASIS",
       "title_he": "סְטֵייסִיס",
       "steam_app_id": 380150,
+      "discover_without_patch": true,
       "translation_beta": true,
       "tags": ["horror", "indie"],
       "platforms": {
