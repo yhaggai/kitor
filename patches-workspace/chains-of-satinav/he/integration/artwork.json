@@ -20,5 +20,43 @@
   "generated": {
     "method": "imagegen",
     "logoPrompt": "Edit only the English lettering on the two plaques. Upper plaque exact Hebrew \"העין האפלה\" lower plaque exact Hebrew \"שלשלאות סַטִינָב\". Preserve the original metallic typography, plaque shapes, composition, aspect ratio and all other details. Verify right to left Hebrew and vowel marks. Transparent outside the logo, tightly cropped."
-  }
+  },
+  "publication": [
+    {
+      "url": "https://assets.kitor.click/patch-build-inputs/v2/7607bec931de25f7e448244f7e635064aeb666ea26787b71621c170da42ae1f5.bin",
+      "sha256": "7607bec931de25f7e448244f7e635064aeb666ea26787b71621c170da42ae1f5",
+      "bytes": 28494386,
+      "verified": "Public download matched local bytes"
+    },
+    {
+      "url": "https://assets.kitor.click/covers/chains-of-satinav/en/4782a1f1a6cd.webp",
+      "sha256": "4782a1f1a6cde17a935f966c32e3a4ad868e2f362fae94a74acb221d43352d19",
+      "bytes": 60482,
+      "verified": "Public download matched local bytes"
+    },
+    {
+      "url": "https://assets.kitor.click/covers/chains-of-satinav/he/4aa040b6f86d.webp",
+      "sha256": "4aa040b6f86daf1407da0aa7e6ce5eb4ec329b3a7e6552d7077159cfeac00689",
+      "bytes": 187294,
+      "verified": "Public download matched local bytes"
+    },
+    {
+      "url": "https://assets.kitor.click/banners/chains-of-satinav/en/8de1058bd880.jpg",
+      "sha256": "8de1058bd88016ee30b677b662342aed5c0dd50f44b0a8eea02d9842905fedbc",
+      "bytes": 278670,
+      "verified": "Public download matched local bytes"
+    },
+    {
+      "url": "https://assets.kitor.click/banners/chains-of-satinav/en/1f0ac2296c44.webp",
+      "sha256": "1f0ac2296c441dd0bba0b245931cd2ec5b79cdd9d12911c692b186709516aaf8",
+      "bytes": 119322,
+      "verified": "Public download matched local bytes"
+    },
+    {
+      "url": "https://assets.kitor.click/banners/chains-of-satinav/he/ea350afbbc08.webp",
+      "sha256": "ea350afbbc082f1d1889101c5534df36d12103bc1964fc5f22bcf80e1e30e5dd",
+      "bytes": 827916,
+      "verified": "Public download matched local bytes"
+    }
+  ]
 }

@@ -24,27 +24,6 @@ const galleries = {
 };
 const banners = await read("kitor/src/data/game-banners.json");
 const layouts = await read("kitor/src/data/game-banner-layers.json");
-for (const [id, banner] of Object.entries(banners)) {
-  const layout = layouts[id];
-  const sources = new Set([
-    banner.en,
-    banner.he,
-    banner.logo,
-    banner.logoHe,
-    layout?.background,
-    layout?.logo,
-    layout?.logoHe,
-  ]);
-  for (const src of sources) {
-    if (!src?.startsWith(`/covers/${id}/`)) continue;
-    if (path.basename(src) !== src.slice(`/covers/${id}/`.length)) {
-      throw new Error(`Invalid bundled banner path: ${src}`);
-    }
-    const dest = path.join(root, "public", src);
-    await mkdir(path.dirname(dest), { recursive: true });
-    await copyFile(path.join(repo, "kitor/public", src), dest);
-  }
-}
 function gameBanner(id) {
   const banner = banners[id];
   const layout = layouts[id];

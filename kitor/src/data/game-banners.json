@@ -254,10 +254,10 @@
     "aspectRatio": 3.096774193548387
   },
   "chains-of-satinav": {
-    "en": "/covers/chains-of-satinav/hero.jpg",
-    "he": "/covers/chains-of-satinav/hero.jpg",
+    "en": "https://assets.kitor.click/banners/chains-of-satinav/en/8de1058bd880.jpg",
+    "he": "https://assets.kitor.click/banners/chains-of-satinav/en/8de1058bd880.jpg",
     "aspectRatio": 3.096774193548387,
-    "logo": "/covers/chains-of-satinav/logo-en.webp",
-    "logoHe": "/covers/chains-of-satinav/logo-he.webp"
+    "logo": "https://assets.kitor.click/banners/chains-of-satinav/en/1f0ac2296c44.webp",
+    "logoHe": "https://assets.kitor.click/banners/chains-of-satinav/he/ea350afbbc08.webp"
   }
 }

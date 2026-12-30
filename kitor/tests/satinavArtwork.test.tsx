@@ -1,5 +1,6 @@
 import { expect, test } from "bun:test";
-import { existsSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { GameBox, setAppLanguage } from "@kitor/ui";
 import { renderToStaticMarkup } from "react-dom/server";
 import { GameBanner } from "../../packages/ui/src/components/GameBanner";
@@ -21,12 +22,21 @@ test("Chains of Satinav loads both covers and the matching banner logo", () => {
           <GameBox game={game} />
         </>
       );
-      expect(html).toContain(`logo-${language}.webp`);
       expect(html).toContain("data-layered");
-      for (const file of ["hero.jpg", `logo-${language}.webp`, `${language}.webp`]) {
-        const path = `/covers/chains-of-satinav/${file}`;
-        expect(html).toContain(path);
-        expect(existsSync(new URL(`../public${path}`, import.meta.url))).toBe(true);
+      const paths = [
+        game.covers?.[language].src,
+        game.banner?.layers?.background,
+        language === "he" ? game.banner?.layers?.logoHe : game.banner?.layers?.logo,
+      ];
+      for (const [index, name] of [
+        `${language}.webp`,
+        "hero.jpg",
+        `logo-${language}.webp`,
+      ].entries()) {
+        const file = new URL(`../public/covers/chains-of-satinav/${name}`, import.meta.url);
+        const digest = createHash("sha256").update(readFileSync(file)).digest("hex");
+        expect(paths[index]).toContain(digest.slice(0, 12));
+        expect(html).toContain(paths[index]);
       }
     }
   } finally {

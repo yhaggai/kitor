@@ -470,12 +470,12 @@
   "chains-of-satinav": {
     "en": {
       "title": "The Dark Eye: Chains of Satinav",
-      "src": "/covers/chains-of-satinav/en.webp"
+      "src": "https://assets.kitor.click/covers/chains-of-satinav/en/4782a1f1a6cd.webp"
     },
     "he": {
       "title": "העין האפלה – שלשלאות סַטִינָב",
-      "src": "/covers/chains-of-satinav/he.webp",
-      "fallbackSrc": "/covers/chains-of-satinav/en.webp"
+      "src": "https://assets.kitor.click/covers/chains-of-satinav/he/4aa040b6f86d.webp",
+      "fallbackSrc": "https://assets.kitor.click/covers/chains-of-satinav/en/4782a1f1a6cd.webp"
     }
   }
 }

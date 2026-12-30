@@ -457,10 +457,10 @@
     "logoHe": "https://assets.kitor.click/banners/runaway/he/9de32831b0cf.webp"
   },
   "chains-of-satinav": {
-    "source": "/covers/chains-of-satinav/hero.jpg",
-    "background": "/covers/chains-of-satinav/hero.jpg",
-    "logo": "/covers/chains-of-satinav/logo-en.webp",
-    "logoHe": "/covers/chains-of-satinav/logo-he.webp",
+    "source": "https://assets.kitor.click/banners/chains-of-satinav/en/8de1058bd880.jpg",
+    "background": "https://assets.kitor.click/banners/chains-of-satinav/en/8de1058bd880.jpg",
+    "logo": "https://assets.kitor.click/banners/chains-of-satinav/en/1f0ac2296c44.webp",
+    "logoHe": "https://assets.kitor.click/banners/chains-of-satinav/he/ea350afbbc08.webp",
     "placement": {
       "left": 32,
       "top": 0,
