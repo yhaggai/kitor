@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { packHook, packImages } from "./pack-images.ts";
 
 const [original, art, movie, out] = process.argv.slice(2);
 assert(
@@ -13,7 +14,11 @@ const base = readFileSync(original);
 const input = hash(base);
 assert.equal(input, "59337fae8bbc3bdeb0aa155e901b7adf154ff8e1a91c6701af098efc98bff5e0");
 const source = (name: string) => readFileSync(join(import.meta.dirname, name));
-const hook = source("hook.lua");
+const text = source("hook.lua").toString();
+const images = new Set(Array.from(text.matchAll(/kitor-he\/([a-f0-9]{64}\.png)/g), (m) => m[1]!));
+assert.equal(images.size, 7396);
+const pack = packImages(art, [...images].sort());
+const hook = Buffer.from(packHook(text, pack.ranges));
 const delta = Buffer.concat([
   hook,
   Buffer.from("\n"),
@@ -30,33 +35,33 @@ const recipe = Buffer.from(
 );
 const root = "Deponia.app/Contents/Resources/";
 const lua = root + "lua/voices_EN.lua";
-const images = new Set(
-  Array.from(hook.toString().matchAll(/kitor-he\/([a-f0-9]{64}\.png)/g), (m) => m[1]!)
+const tracks = JSON.parse(readFileSync(join(movie, "cues.json"), "utf8")) as Record<
+  string,
+  { start: number; end: number; sprite: string }[]
+>;
+const cues = Object.values(tracks).flat();
+const captions = packImages(
+  movie,
+  cues.map((cue) => cue.sprite)
 );
-assert.equal(images.size, 7396);
-const clips = readdirSync(movie).sort();
-assert.equal(clips.length, 137);
-assert(clips.includes("captions.so") && clips.includes("cues.json"));
-mkdirSync(out);
+assert.equal(captions.ranges.size, 135);
+for (const cue of cues) Object.assign(cue, captions.ranges.get(cue.sprite));
 const files = [];
-for (const [dir, path, destination, names] of [
-  [art, "art", "kitor-he", images],
-  [movie, "movie", "kitor-movie", clips],
+mkdirSync(out);
+for (const [name, destination, data] of [
+  ["images.bin", "kitor-he", pack.bytes],
+  ["captions.bin", "kitor-movie", captions.bytes],
+  ["cues.json", "kitor-movie", Buffer.from(JSON.stringify(tracks))],
+  ["captions.so", "kitor-movie", readFileSync(join(movie, "captions.so"))],
 ] as const) {
-  mkdirSync(join(out, path));
-  for (const name of names) {
-    const data = readFileSync(join(dir, name));
-    const sha256 = hash(data);
-    if (name !== "captions.so" && name !== "cues.json") assert.equal(name, sha256 + ".png");
-    const entry = path + "/" + name;
-    writeFileSync(join(out, entry), data);
-    files.push({
-      path: root + destination + "/" + name,
-      operation: "create",
-      installed_sha256: sha256,
-      source: { kind: "copy", path: entry, sha256 },
-    });
-  }
+  const sha256 = hash(data);
+  writeFileSync(join(out, name), data);
+  files.push({
+    path: root + destination + "/" + name,
+    operation: "create",
+    installed_sha256: sha256,
+    source: { kind: "copy", path: name, sha256 },
+  });
 }
 files.push({
   path: lua,
@@ -66,7 +71,7 @@ files.push({
   source: { kind: "reconstruct", input: lua, path: "hook.json", sha256: hash(recipe) },
 });
 writeFileSync(join(out, "hook.json"), recipe);
-const version = "0.0.5-preview";
+const version = "0.0.6-preview";
 const manifest = {
   scummvm_id: "deponia",
   language: "he",

@@ -178,14 +178,14 @@
       "patches": [
         {
           "language": "he",
-          "version": "0.0.5-preview",
+          "version": "0.0.6-preview",
           "release_revision": 1,
           "author": "Kitor",
           "download_url": "local-preview://deponia",
           "source_type": "local-preview",
-          "filename": "deponia-he-0.0.5-preview-osx.zip",
-          "checksum": "601fbc02f6c52849c9834f61e72d325026106201a1489e26db53d3ab97c5a803",
-          "file_size": 54631302,
+          "filename": "deponia-he-0.0.6-preview-osx.zip",
+          "checksum": "15a9ed35a0866640d1d17bb3ef181402832619f7a96a1d7fdeb84dfe539b48f3",
+          "file_size": 50461397,
           "description": "גרסת בטא בעברית למק עם ניקוד, כתוביות ותפריטים בעברית. בוחרים באנגלית בהגדרות המשחק.",
           "post_install_script": null,
           "install_manifest": "patch.json",

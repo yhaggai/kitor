@@ -50,9 +50,11 @@ static void update(void) {
     }
     double ms=1000*(now-began);
     NSString *sprite=nil;
+    NSDictionary *selected=nil;
     for(NSDictionary *cue in tracks[file]) {
         if(ms>=[cue[@"start"] doubleValue] && ms<[cue[@"end"] doubleValue]) {
             sprite=cue[@"sprite"];
+            selected=cue;
             break;
         }
     }
@@ -71,7 +73,11 @@ static void update(void) {
     }
     if(![sprite isEqualToString:current]){
         if(sprite.length!=68 || ![sprite isEqualToString:sprite.lastPathComponent])return;
-        label.image=[[NSImage alloc] initWithContentsOfFile:[assets stringByAppendingPathComponent:sprite]];
+        NSData *archive=[NSData dataWithContentsOfFile:[assets stringByAppendingPathComponent:@"captions.bin"] options:NSDataReadingMappedIfSafe error:nil];
+        NSUInteger start=[selected[@"offset"] unsignedIntegerValue];
+        NSUInteger length=[selected[@"length"] unsignedIntegerValue];
+        if(!archive || start>archive.length || length>archive.length-start || !length){clearCaption();return;}
+        label.image=[[NSImage alloc] initWithData:[archive subdataWithRange:NSMakeRange(start,length)]];
         current=sprite;
     }
     NSSize size=view.bounds.size;

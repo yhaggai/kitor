@@ -596,5 +596,5 @@ fn deponia_preview_resolves_only_the_pinned_mac_archive() {
     assert_eq!(manifest["scummvm_id"], "deponia");
     assert_eq!(manifest["version"], patch.version);
     assert_eq!(manifest["release_revision"], patch.release_revision);
-    assert_eq!(manifest["platforms"]["osx"]["files"].as_array().unwrap().len(), 7534);
+    assert_eq!(manifest["platforms"]["osx"]["files"].as_array().unwrap().len(), 5);
 }
