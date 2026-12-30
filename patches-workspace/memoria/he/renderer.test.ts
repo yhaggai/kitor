@@ -29,6 +29,7 @@ test("a failed installation restores native text, and English bypasses all editi
   return {[2]=a,[7]=b}
  end
  io.open=function(path)
+  if path=="ranges.json" then return nil end
   if path=="images.json" then return {read=function()return '{"2":"2","7":"7","9999901":"9999901","9999902":"9999902"}' end,close=function()end} end
   if path=="text-language" then
    return {read=function()return mode end,close=function()end}
@@ -376,5 +377,32 @@ test("movie selector keeps stock audio, subtitles off and non-English display mo
  assert(not movie and values[737]=="")
  shown=true lang="DE|DE" setVideoLanguage()
  assert(not movie and values[737]==lang)
+ `);
+});
+
+test("packed image offsets are checked before changing game text", () => {
+  exercise(`
+ local assets,modulePath,rows,choices,dynamic="","",{},{},{}
+ local function memoriaTrace()end
+ local function collect()return {[1]={}}end
+ local valid=true
+ local installed=false
+ local function languagePreference()return {enabled=function()return true end,apply=function()installed=true end}end
+ local function attach()end
+ local data=string.char(137,80,78,71,13,10,26,10)
+ local function stream(value)
+  return {read=function()return value end,close=function()end,
+  seek=function(self,mode,offset)if mode=="end" then return 8 end return offset end}
+ end
+ io.open=function(path)
+  if path=="images.json" then return stream('{"1":"7","9999901":"7","9999902":"7"}') end
+  if path=="ranges.json" then return stream(valid and '{"7":[0,8]}' or '{"7":[1,8]}') end
+  if path=="images.bin" then return stream(data) end
+ end
+ local function start()
+ ${readFileSync("renderer/apply.lua", "utf8")}
+ end
+ valid=false start() assert(not installed)
+ valid=true start() assert(installed)
  `);
 });

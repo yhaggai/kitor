@@ -7039,7 +7039,40 @@
           }
         }
       },
-      "patches": [],
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0",
+          "author": "Kitor",
+          "description": "גרסת בדיקה למק עם ממשק וכתוביות בעברית ודיבוב באנגלית. בהגדרות המשחק אפשר לבחור בין עברית לאנגלית.",
+          "publish": false,
+          "source_type": "local-preview",
+          "download_url": "local-preview://memoria",
+          "filename": "memoria-he-0.1.0-osx.zip",
+          "release_revision": 1,
+          "install_manifest": "patch.json",
+          "checksum": "62220eac6f5746862db13311d488b2e662e87956acc1b01d3c11bf1876d876fb",
+          "file_size": 85291333,
+          "match_files": {
+            "Contents/MacOS/Memoria": "3668f82c72a38d309ef3e9521182bfa94d683e2dfdd1f6e4a3f1cbba9b4f8f97",
+            "Contents/Resources/data.vis": "6d61941b376a38a09dab856e36c55214287093c677c04a9387ac943644db22c6"
+          },
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "1456990",
+              "depot_id": "243202",
+              "manifest_id": "4278298678371141490",
+              "evidence": "patches-workspace/memoria/he/README.md",
+              "match_files": {
+                "Contents/MacOS/Memoria": "3668f82c72a38d309ef3e9521182bfa94d683e2dfdd1f6e4a3f1cbba9b4f8f97",
+                "Contents/Resources/data.vis": "6d61941b376a38a09dab856e36c55214287093c677c04a9387ac943644db22c6"
+              }
+            }
+          ]
+        }
+      ],
       "cover_url": "https://assets.kitor.click/covers/memoria/en/3288cdabee65.webp",
       "translation_beta": true
     }

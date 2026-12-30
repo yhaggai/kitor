@@ -103,9 +103,28 @@ int memoria_show(lua_State *state) {
         }
         NSString *imageID=images[[NSString stringWithFormat:@"%u",rowID]];
         if(!imageID)return 0;
+        static NSData *packed;
+        static NSDictionary *ranges;
+        if(!ranges) {
+            NSString *base=[NSBundle.mainBundle.resourcePath stringByAppendingPathComponent:@"memoria-he"];
+            NSData *index=[NSData dataWithContentsOfFile:[base stringByAppendingPathComponent:@"ranges.json"]];
+            if(index) {
+                ranges=[NSJSONSerialization JSONObjectWithData:index options:0 error:nil];
+                packed=[NSData dataWithContentsOfFile:[base stringByAppendingPathComponent:@"images.bin"] options:NSDataReadingMappedIfSafe error:nil];
+            }
+        }
+        NSImage *image=nil;
+        if(ranges) {
+            NSArray *range=ranges[imageID];
+            if(range.count!=2)return 0;
+            NSUInteger offset=[range[0] unsignedIntegerValue],size=[range[1] unsignedIntegerValue];
+            if(offset>packed.length || size>packed.length-offset)return 0;
+            image=[[NSImage alloc] initWithData:[packed subdataWithRange:NSMakeRange(offset,size)]];
+        } else {
         NSString *file=[NSString stringWithFormat:@"memoria-he/%@.png",imageID];
         NSString *path=[NSBundle.mainBundle.resourcePath stringByAppendingPathComponent:file];
-        NSImage *image=[[NSImage alloc] initWithContentsOfFile:path];
+        image=[[NSImage alloc] initWithContentsOfFile:path];
+        }
         if(!image) { fprintf(stderr,"missing image\n"); return 0; }
         if(!visible) visible=[NSMutableDictionary dictionary];
         [visible[@(rowID)] removeFromSuperview];

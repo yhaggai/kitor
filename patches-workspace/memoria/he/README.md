@@ -1,19 +1,27 @@
 # The Dark Eye: Memoria
 
-Steam app 243200, build 1456990. This is a discovery entry with a Hebrew translation under review. The Windows profile launches the original executable. The Hebrew overlay uses a macOS x86_64 module.
+The Hebrew preview targets Steam 243200 on macOS, build 1456990. Its x86_64 renderer uses the original English speech and adds Hebrew interface text and subtitles. The Windows profile supports discovery and original launch.
 
-## Reproduce the Mac trial
+## Build the preview
 
-Use the original Steam game and a disposable test copy. Do not place the game's files in the project. The Steam Mac depots are 243202 and 243204. The Windows detection fixture combines 243201 and 243203. The registry records exact executable and archive hashes. The Windows test checks detection only.
-
-From the repository root, hydrate the localized overlay files.
+From a clean checkout, run the Kitor package builder with Bun. It hydrates the SHA-256-pinned inputs from Cloudflare R2. The disposable debug preview uses the workspace dist folder.
 
 ```sh
-bun kitor/tools/hydrate_patch_inputs.ts --manifest patches-workspace/memoria/he/README.md
+bun kitor/tools/build_patch_packages.ts --platform osx --output patches-workspace/memoria/he/dist patches-workspace/memoria/he/patch.osx.candidate.json
 ```
 
-The input archive `inputs/mac-render.zip` contains the 7,774 deduplicated PNGs, image lookup, caption timeline and native module from the Mac trial. The SHA-256 is pinned in `kitor/tools/patch-build-inputs.json`. Build inputs exclude game binaries, original scripts, videos, saves and test screenshots. The archive is a renderer input, not a standalone patch.
+The expected archive is `memoria-he-0.1.0-osx.zip` with SHA-256 `62220eac6f5746862db13311d488b2e662e87956acc1b01d3c11bf1876d876fb`. The same archive is available at [Cloudflare R2](https://assets.kitor.click/patches/memoria/he/62220eac6f5746862db13311d488b2e662e87956acc1b01d3c11bf1876d876fb/memoria-he-0.1.0-osx.zip).
 
-Use Node 26, the locked dependencies, FFmpeg and the macOS toolchain. From this directory, run `npm ci`, `npm run typecheck` and `node --test *.test.ts`. The media tests require the local original and translated film fixtures. See review/renderer.md for the private inventory, build commands and trial evidence. The current build also requires the locally exported English runtime inventory and the original voice script. A clean checkout alone cannot launch the game.
+The plan reconstructs the English Lua script from the verified original and a Hebrew extension with QA triggers removed. It applies 22 video deltas using xdelta3 and creates five files under Contents/Resources/memoria-he. The indexed image store contains 7,774 unique PNGs for 13,696 IDs. The installer backs up only 23 originals. The generated archive contains no full game scripts, original movies, saves or game binaries.
 
-The managed installation, visual review, Windows Hebrew renderer and gallery remain pending. The Mac prototype was tested in an isolated game profile with English speech.
+## Edition evidence
+
+Steam Mac resource depot 243202 uses manifest 4278298678371141490. Runtime depot 243204 uses manifest 3674902249665920403. The Windows detector uses the merged 243201 and 243203 depots. Both layouts require exact executable and data.vis fingerprints. The Hebrew preview additionally requires the Mac file paths and the original script and movie checksums.
+
+The lifecycle harness tested installation and uninstall using copies of the original affected files. It verified the installed hashes, restored all 23 original files, removed the five created files and preserved two unrelated files. The native Windows test covered detection only.
+
+## Source review
+
+The editable catalog and review records are included here. For source regeneration use Node 26, the locked dependencies, FFmpeg and the Mac toolchain. The game inventory and pristine inputs are local. See review/renderer.md for trial evidence. The original renderer trial used separate PNGs. The preview packages these bytes in an indexed file. The input archive inputs/mac-render.zip preserves the original trial images for comparison.
+
+Run `npm ci`, `npm run typecheck` and `node --test *.test.ts` here. Movie tests require the local film fixtures. The release gate still requires native Windows Hebrew support, managed installation, editorial review, visual checks and a verified gallery.
