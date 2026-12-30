@@ -1,4 +1,180 @@
 {
+  "stasis": [
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/ef97d73653d7cf7d.png",
+      "altHe": "ג׳ון",
+      "alt": "STASIS — John",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/015680ca12f21476.png",
+      "altHe": "תיאה עונה",
+      "alt": "STASIS — Te’ah answers",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/79a37829df0aa3d2.png",
+      "altHe": "הגילוי",
+      "alt": "STASIS — Disclosure",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/65fd56b81ce97713.png",
+      "altHe": "מעבדת הכלאיים",
+      "alt": "STASIS — Hybrid lab",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/b4dd88a7fbbe6179.png",
+      "altHe": "הידרופוניקה",
+      "alt": "STASIS — Hydroponics",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/83b56e6a81d21e47.png",
+      "altHe": "ניסויים",
+      "alt": "STASIS — Experiments",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/11b85f0861d29c46.png",
+      "altHe": "יומן אישי",
+      "alt": "STASIS — Personal log",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/5ba80d0cab33a6e3.png",
+      "altHe": "רשומת יומן",
+      "alt": "STASIS — Journal entry",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/677c1da34aae1dc3.png",
+      "altHe": "מדריך טכני",
+      "alt": "STASIS — Technical manual",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/181eb1b601ee87dd.png",
+      "altHe": "בקרת המעלית",
+      "alt": "STASIS — Elevator controls",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/b27f33905feb5f7f.png",
+      "altHe": "תיאה הנסלי",
+      "alt": "STASIS — Te’ah Hensley",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/a0dc6fd55902993c.png",
+      "altHe": "ג׳ון משיב",
+      "alt": "STASIS — John responds",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/a7e76dedc5dc3e21.png",
+      "altHe": "תפריט ראשי",
+      "alt": "STASIS — Main menu",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/9d24f3e4d933c33a.png",
+      "altHe": "יומן",
+      "alt": "STASIS — Journal",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/d4b3b2e35a38f834.png",
+      "altHe": "מעלית",
+      "alt": "STASIS — Elevator",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/be6eb428a6f52a4c.png",
+      "altHe": "מדריך",
+      "alt": "STASIS — Manual",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/74bb1895ccc85c62.png",
+      "altHe": "כרטיס ניקובים",
+      "alt": "STASIS — Punch card",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/64673618fd6178b7.png",
+      "altHe": "תקריב הכרטיס",
+      "alt": "STASIS — Punch card detail",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/794775522eb5aa27.png",
+      "altHe": "ג׳וקה קולה",
+      "alt": "STASIS — Jukka Cola",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/235750e472bc836a.png",
+      "altHe": "תווית המשקה",
+      "alt": "STASIS — Jukka label",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/2808e8d798531cad.png",
+      "altHe": "אגף המגורים",
+      "alt": "STASIS — Crew annex",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/46288f8b271f1a4a.png",
+      "altHe": "חדר האוכל",
+      "alt": "STASIS — Dining room",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/aab81ca7ea05858c.png",
+      "altHe": "תחנת רכבת ב׳",
+      "alt": "STASIS — Tram B",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/366ff174c1b9469c.png",
+      "altHe": "דחיפה ראשונה",
+      "alt": "STASIS — First push",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/b4fd0717eadd140a.png",
+      "altHe": "עצירה שנייה",
+      "alt": "STASIS — Second stop",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/94b699f7b9430e12.png",
+      "altHe": "המכונה נופלת",
+      "alt": "STASIS — Tipping over",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/b7ac9b218b22ce41.png",
+      "altHe": "תחת אש",
+      "alt": "STASIS — Under fire",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/dd46b504583d2079.png",
+      "altHe": "המכונה הפגועה",
+      "alt": "STASIS — Damaged machine",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/stasis/8d2ae703f5993280.png",
+      "altHe": "אחרי הקרב",
+      "alt": "STASIS — After the firefight",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/v1/patches-workspace/stasis/he/GALLERY.md"
+    }
+  ],
   "frog-detective-1": [
     {
       "src": "https://assets.kitor.click/screenshots/frog-detective-1/de17b84f7939141f.jpg",
@@ -154,9 +330,21 @@
       "sourceUrl": "https://github.com/yhaggai/kitor/blob/bece395bb7a1326b9c48132b086b87fd858252ea/patches-workspace/fran-bow/he/README.md"
     },
     {
-      "src": "https://assets.kitor.click/screenshots/fran-bow/60688d92081a370c.jpg",
-      "alt": "Hebrew content warning beside the family photograph",
-      "altHe": "אזהרת תוכן בעברית לצד התצלום המשפחתי של פראן",
+      "src": "https://assets.kitor.click/screenshots/fran-bow/1db7e1488a659ef9.jpg",
+      "alt": "Fran reads her Hebrew patient file in the hospital room",
+      "altHe": "פראן קוראת את התיק הרפואי שלה בעברית בחדר האשפוז",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/bece395bb7a1326b9c48132b086b87fd858252ea/patches-workspace/fran-bow/he/README.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/fran-bow/f3e84b839038463f.jpg",
+      "alt": "The medical book with a brain diagram labeled in Hebrew",
+      "altHe": "ספר הרפואה של האחות ובו תרשים המוח עם כיתובים בעברית",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/bece395bb7a1326b9c48132b086b87fd858252ea/patches-workspace/fran-bow/he/README.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/fran-bow/04e712fc7f608c99.jpg",
+      "alt": "The nurse reports on Fran in Hebrew",
+      "altHe": "דוח האחות בעברית על מצבה של פראן",
       "sourceUrl": "https://github.com/yhaggai/kitor/blob/bece395bb7a1326b9c48132b086b87fd858252ea/patches-workspace/fran-bow/he/README.md"
     }
   ],

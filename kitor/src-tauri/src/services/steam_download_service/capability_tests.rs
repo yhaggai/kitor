@@ -38,13 +38,23 @@ fn recipe_platforms(product: &SteamProduct) -> &'static [&'static str] {
 
 #[test]
 fn recent_steam_games_match_download_capabilities_on_each_advertised_platform() {
+    // These games can patch an installed copy while the direct download is
+    // still being verified. Validate the candidate without enabling it.
+    let staged: Vec<SteamProduct> = [
+        include_str!("../../../../../patches-workspace/frog-detective-1/he/steam_products.candidate.json"),
+        include_str!("../../../../../patches-workspace/stasis/he/steam_products.pending.json"),
+    ]
+    .into_iter()
+    .flat_map(|json| serde_json::from_str::<Vec<SteamProduct>>(json).unwrap())
+    .collect();
     let registry: serde_json::Value = serde_json::from_str(include_str!(
         "../../../../patches/registry.json"
     )).unwrap();
     let products = products();
     let games = registry["games"].as_array().unwrap();
     for game in games.iter().filter(|game| {
-        game["added_on"].as_str().is_some_and(|date| date >= "2026-12-12")
+        (game["added_on"].as_str().is_some_and(|date| date >= "2026-12-12")
+            || game["scummvm_id"] == "stasis")
             && game["steam_app_id"].is_number()
     }) {
         let id = game["scummvm_id"].as_str().unwrap();
@@ -62,6 +72,30 @@ fn recent_steam_games_match_download_capabilities_on_each_advertised_platform() 
                 && game["patches"].as_array().is_some_and(Vec::is_empty)
                 && matching.is_empty()
             {
+                if os == std::env::consts::OS {
+                    assert!(!capabilities(app_id, id).supported, "{id}");
+                }
+                continue;
+            }
+            if matches!(id, "frog-detective-1" | "stasis") {
+                assert!(matching.is_empty(), "{id} direct download is still gated");
+                assert_eq!(game["translation_beta"], true);
+                let patches = game["patches"].as_array().unwrap();
+                assert_eq!(patches.len(), 1);
+                let patch = &patches[0];
+                assert_eq!(patch["publish"], false);
+                assert_eq!(patch["source_type"], "local-preview");
+                let candidates: Vec<_> = staged.iter().filter(|p| {
+                    p.app_id == app_id && recipe_platforms(p).contains(&os)
+                        && p.games.iter().any(|g| g.id == id)
+                }).collect();
+                assert_eq!(candidates.len(), 1, "{id} staged recipe on {os}");
+                let candidate = candidates[0];
+                assert!(!candidate.required_files.is_empty());
+                assert!(patch["supported_builds"].as_array().unwrap().iter().any(|build| {
+                    build["store"] == "steam" && build["platform"] == registry_platform
+                        && build["depot_id"] == candidate.depot_id.to_string()
+                }), "{id} staged depot on {os}");
                 if os == std::env::consts::OS {
                     assert!(!capabilities(app_id, id).supported, "{id}");
                 }

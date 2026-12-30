@@ -1,0 +1,69 @@
+[
+  {
+    "id": "freight",
+    "source": {
+      "mac": "LEVELS/STASIS Levels/Chapter 1/Puzzle Elevator Control/CH 1 FREIGHT Elevator NEW DETAIL.png#s#022#00001#",
+      "win": "LEVELS/STASIS Levels/Chapter 1/Puzzle Elevator Control/CH 1 FREIGHT Elevator NEW DETAIL.png#s#022#00001#"
+    },
+    "loose": "scenes/scene.vs022/00000001_d8e6b7df.png",
+    "sourceSha256": "f91230b140f1812d63a40b565a8f5a9d7e5f05e3d582e931c6df4b858d679163",
+    "overlay": "overlays/freight.png",
+    "overlaySha256": "59589bc9fd5aea1e27f13f314ffe4da15394f629e9ac256feb4d1055a5b2819c",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "mode": "source-over at 0,0 in native coordinates",
+    "tested": false
+  },
+  {
+    "id": "fan",
+    "source": {
+      "mac": "MENUS/LANGUAGES/FLAGS/Background languages new.png#s#103#00000#"
+    },
+    "loose": "scenes/scene.vs103/00000000_b2d20e4e.png",
+    "sourceSha256": "c78055d17ed39f37d6fb6c6db29753fcdda1359c947a5ada194f5fac32acf225",
+    "overlay": "overlays/fan.png",
+    "overlaySha256": "8cec16825ed58c4d4d4bf47a98a54b01fb6ee0606667b9490f810628e5bfeb1c",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "mode": "source-over at 0,0 in native coordinates",
+    "tested": false
+  },
+  {
+    "id": "tower",
+    "source": {
+      "mac": "LEVELS/STASIS Levels/Chapter 4/CH 4 Pod Move/Pod Control/POD Control NEW Detail Size.png#s#135#00000#",
+      "win": "LEVELS/STASIS Levels/Chapter 4/CH 4 Pod Move/Pod Control/POD Control NEW Detail Size.png#s#135#00000#"
+    },
+    "loose": "scenes/scene.vs135/00000000_00204d8e.png",
+    "sourceSha256": "2985b98b450cb1afceb1a1f21713136680b7074c861d8101fb1372c9d1e319a2",
+    "overlay": "overlays/tower.png",
+    "overlaySha256": "e5d5fe700dcc1c9e2fc7542ace64a95965afa5e422b6c967134f3a729ce06f0f",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "mode": "source-over at 0,0 in native coordinates",
+    "tested": false
+  },
+  {
+    "id": "manual",
+    "source": {
+      "mac": "PDA COMPUTER SCREENS/TERMINALS/SEED_E Operators.png#c#055#00000#",
+      "win": "PDA COMPUTER SCREENS/TERMINALS/SEED_E Operators.png#c#055#00000#"
+    },
+    "loose": "characters/character.vc055/00000000_0e950a7f.png",
+    "sourceSha256": "05447e16dac4c4dc4d0dea4a2b59f4d928b24d651c3ef8d0269572c0bffd672f",
+    "overlay": "overlays/manual.png",
+    "overlaySha256": "c6a5812587bd15664ada3bd2f44aef6095df1d7060a1e7b08cdb851db420489c",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "mode": "source-over at 0,0 in native coordinates",
+    "tested": false
+  }
+]

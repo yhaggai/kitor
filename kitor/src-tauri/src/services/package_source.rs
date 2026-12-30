@@ -26,6 +26,10 @@ impl PackageSource {
                 ("moomin-midsummer-madness", "local-preview://moomin-midsummer-madness", "he-x-dub")
                     if patch.publish == Some(false) && patch.version == "0.2.0" =>
                     Some("moomin-midsummer-madness/he-x-dub/dist/moomin-midsummer-madness-he-x-dub-0.2.0.zip"),
+                ("stasis", "local-preview://stasis", "he") if patch.publish == Some(false)
+                    && patch.version == "0.1.21"
+                    && patch.filename.as_deref() == Some("stasis-he-0.1.21.zip") =>
+                    Some("stasis/he/dist/stasis-he-0.1.21.zip"),
                 ("primordia", "local-preview://primordia", "he") if patch.publish == Some(false)
                     && patch.version == "0.2.4" => Some("primordia/he/dist/primordia-he-0.2.4.zip"),
                 ("frog-detective-1", "local-preview://frog-detective-1", "he") =>

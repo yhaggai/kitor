@@ -9,6 +9,44 @@
   },
   "games": [
     {
+      "game_id": "stasis",
+      "title": "STASIS",
+      "covers": {
+        "en": {
+          "file": "covers/stasis/en/b197d8c4d1ec.jpg",
+          "sha256": "b197d8c4d1ec75ad8bbd76eb244c0994bcba48097049b45e1e8687b75da94195",
+          "bytes": 246859,
+          "width": 600,
+          "height": 900,
+          "object_key": "covers/stasis/en/b197d8c4d1ec.jpg",
+          "original_url": "https://assets.kitor.click/covers/stasis/en/b197d8c4d1ec.jpg",
+          "source": "Steam library cover",
+          "source_page": "https://store.steampowered.com/app/380150/STASIS/",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/stasis/en/b197d8c4d1ec.jpg",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/stasis/en/b197d8c4d1ec.jpg",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/stasis/en/b197d8c4d1ec.jpg"
+          }
+        },
+        "he": {
+          "file": "covers/stasis/he/fcdca6dfa434.png",
+          "sha256": "fcdca6dfa434234fe095ad5e32026457728d64cbe3d6848e479b0f7f805e520d",
+          "bytes": 3229253,
+          "width": 1024,
+          "height": 1536,
+          "object_key": "covers/stasis/he/fcdca6dfa434.png",
+          "original_url": "https://assets.kitor.click/covers/stasis/he/fcdca6dfa434.png",
+          "source": "AI-localized Steam library cover",
+          "source_page": "https://store.steampowered.com/app/380150/STASIS/",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/stasis/he/fcdca6dfa434.png",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/stasis/he/fcdca6dfa434.png",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/stasis/he/fcdca6dfa434.png"
+          }
+        }
+      }
+    },
+    {
       "game_id": "frog-detective-1",
       "title": "Frog Detective 1: The Haunted Island",
       "covers": {
