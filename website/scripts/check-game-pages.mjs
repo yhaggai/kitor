@@ -14,6 +14,9 @@ try {
   for (const game of registry.games) {
     const published = game.patches.some((patch) => patch.language === "he" && patch.publish !== false);
     const entry = catalog.find(({ id }) => id === game.scummvm_id);
+    if (entry?.added_on !== game.added_on) {
+      throw new Error("Incorrect catalog date for " + game.scummvm_id);
+    }
     if (entry?.hebrew !== published) throw new Error("Incorrect Hebrew availability for " + game.scummvm_id);
   }
   ids = [

@@ -6,7 +6,9 @@ import * as Tooltip from "@radix-ui/react-tooltip";
 import { invoke } from "@tauri-apps/api/core";
 import { listen } from "@tauri-apps/api/event";
 import {
+  Check,
   CheckCircle,
+  ChevronDown,
   Download as DownloadIcon,
   FolderOpen,
   Play,
@@ -521,27 +523,54 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
               )}
               {(game.available_patches?.length ?? 0) > 1 && (
                 <div className="w-full space-y-2">
-                  <label className="block text-sm" htmlFor={`translation-${game.id}`}>
-                    {t("Translation")}{" "}
-                  </label>
-                  <select
-                    id={`translation-${game.id}`}
-                    className="w-full rounded-md border bg-background px-3 py-2 text-sm"
-                    value={selectedPatch?.language ?? ""}
-                    onChange={(event) => {
-                      const patch = game.available_patches?.find(
-                        (patch) => patch.language === event.target.value
-                      );
-                      if (patch) setTranslationChoice(patch.language);
-                    }}
-                    disabled={busy}
-                  >
-                    {game.available_patches?.map((patch) => (
-                      <option key={patch.language} value={patch.language}>
-                        {t(patchOptionLabel(patch.language, patchLanguages))}
-                      </option>
-                    ))}
-                  </select>
+                  <span id={`translation-label-${game.id}`} className="block text-sm">
+                    {t("Translation")}
+                  </span>
+                  <DropdownMenu.Root dir={language === "he" ? "rtl" : "ltr"} modal={false}>
+                    <DropdownMenu.Trigger
+                      id={`translation-${game.id}`}
+                      aria-labelledby={`translation-label-${game.id} translation-${game.id}`}
+                      className="flex w-full items-center justify-between gap-2 rounded-md border bg-background px-3 py-2 text-start text-sm disabled:opacity-50"
+                      disabled={busy}
+                    >
+                      {t(patchOptionLabel(selectedPatch?.language ?? "", patchLanguages))}
+                      <ChevronDown size={16} aria-hidden="true" />
+                    </DropdownMenu.Trigger>
+                    <DropdownMenu.Portal>
+                      <DropdownMenu.Content
+                        className="z-50 max-h-[var(--radix-dropdown-menu-content-available-height)] overflow-y-auto rounded-md border bg-popover p-1 text-popover-foreground shadow-lg"
+                        style={{ width: "var(--radix-dropdown-menu-trigger-width)" }}
+                        align="start"
+                        sideOffset={6}
+                        collisionPadding={8}
+                      >
+                        <DropdownMenu.RadioGroup
+                          aria-labelledby={`translation-label-${game.id}`}
+                          value={selectedPatch?.language ?? ""}
+                          onValueChange={(value) => {
+                            const choice = patchLanguages?.find((option) => option === value);
+                            if (choice) setTranslationChoice(choice);
+                          }}
+                        >
+                          {patchLanguages?.map((option) => (
+                            <DropdownMenu.RadioItem
+                              key={option}
+                              value={option}
+                              disabled={busy}
+                              className="flex cursor-pointer items-center gap-2 rounded-sm px-2 py-2 text-sm outline-none data-[highlighted]:bg-accent data-[disabled]:opacity-50"
+                            >
+                              <span className="flex size-4 shrink-0 items-center justify-center">
+                                <DropdownMenu.ItemIndicator>
+                                  <Check size={15} aria-hidden="true" />
+                                </DropdownMenu.ItemIndicator>
+                              </span>
+                              <span>{t(patchOptionLabel(option, patchLanguages))}</span>
+                            </DropdownMenu.RadioItem>
+                          ))}
+                        </DropdownMenu.RadioGroup>
+                      </DropdownMenu.Content>
+                    </DropdownMenu.Portal>
+                  </DropdownMenu.Root>
                   {activePatch?.language && (
                     <p className="text-xs text-muted-foreground">
                       {t("Installed:")} {t(patchOptionLabel(activePatch.language, patchLanguages))}
