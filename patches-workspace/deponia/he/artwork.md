@@ -16,4 +16,4 @@ Logo prompt
 
 > Transparent isolated Hebrew title logo. Replace the English word in image 1 with exactly דֶּפּוֹנְיָה, matching the bottom word of image 2 with all its vowel marks. Keep the dark rust orange weathered metal lettering, white outline and thin dark shadow. No background, no other words, no other objects. Wide horizontal layout with ample margins.
 
-Both overlays use the left side of the landscape, ending at 28.5% of its width. Kitor's local preview uses bundled assets under kitor/public/covers/deponia and kitor/public/banners/deponia. The 360 and 960 pixel WebKit checks used the actual React components in an isolated preview. Published artwork and the complete application view remain pending.
+Both overlays use the left side of the landscape, ending at 28.5% of its width. Kitor uses Cloudflare R2 artwork. The 360 and 960 pixel WebKit checks used the actual React components in an isolated preview. The seven hosted files matched the local hashes. The 240, 480 and 960 pixel cover requests returned widths of 240, 300 and 300 pixels.

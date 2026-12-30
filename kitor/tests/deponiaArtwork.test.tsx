@@ -1,12 +1,12 @@
 import { expect, test } from "bun:test";
-import { existsSync } from "node:fs";
 import { renderToStaticMarkup } from "react-dom/server";
+import uploads from "../../assets/game-banners/deponia-upload-verification.json";
 import { BannerArtwork } from "../../packages/ui/src/components/BannerArtwork";
 import { GameCover } from "../../packages/ui/src/components/GameCover";
 import registry from "../patches/registry.json";
 import { catalogGameSummary } from "../src/lib/presentation";
 
-test("Deponia uses bundled bilingual covers and keeps both logos left of Rufus", () => {
+test("Deponia uses Cloudflare bilingual covers and keeps both logos left of Rufus", () => {
   const entry = registry.games.find((game) => game.scummvm_id === "deponia")!;
   const game = catalogGameSummary(entry);
   const layers = game.banner!.layers!;
@@ -31,6 +31,10 @@ test("Deponia uses bundled bilingual covers and keeps both logos left of Rufus",
     expect(banner).toContain(language === "he" ? layers.logoHe! : layers.logo);
   }
   for (const file of files) {
-    expect(existsSync(new URL("../public" + file, import.meta.url))).toBe(true);
+    const url = new URL(file);
+    expect(url.origin).toBe("https://assets.kitor.click");
+    const upload = uploads.find((entry) => url.pathname.endsWith(new URL(entry.url).pathname));
+    expect(upload).toBeDefined();
+    expect(file).toContain(upload!.sha256.slice(0, 12));
   }
 });

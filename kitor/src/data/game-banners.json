@@ -254,10 +254,10 @@
     "aspectRatio": 3.096774193548387
   },
   "deponia": {
-    "en": "/banners/deponia/en.webp",
-    "he": "/banners/deponia/he.webp",
-    "logo": "/banners/deponia/en.png",
-    "logoHe": "/banners/deponia/he.png",
+    "en": "https://assets.kitor.click/banners/deponia/en/c4002efb3860.webp",
+    "he": "https://assets.kitor.click/banners/deponia/he/9c6be871931d.webp",
+    "logo": "https://assets.kitor.click/banners/deponia/en/3fd3f5ccda49.png",
+    "logoHe": "https://assets.kitor.click/banners/deponia/he/43e1a0e7ecb9.png",
     "aspectRatio": 3.096774193548387
   }
 }

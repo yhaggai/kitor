@@ -12,7 +12,6 @@ export function getCoverSrc(coverUrl: string | null | undefined): string | null 
   if (!coverUrl) return null;
 
   if (
-    /^\/covers\/deponia\/(en|he)\.webp$/.test(coverUrl) ||
     coverUrl === "/cover-sq6-he.jpg" ||
     coverUrl === "/covers/open-roads/he.webp" ||
     coverUrl === "/covers/open-roads/en.webp"

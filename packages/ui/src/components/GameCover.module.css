@@ -79,11 +79,6 @@
   transition: opacity 200ms;
 }
 
-/* Bundled artwork can finish loading before WebKit starts painting the box. */
-.art[src^="/covers/"] {
-  transition: none;
-}
-
 .art[data-loaded="true"] {
   opacity: 1;
 }
