@@ -1,0 +1,5 @@
+# STASIS Hebrew gallery
+
+Contains story spoilers. See [gallery.json](gallery.json) for each PNG, the gallery page and ZIP with SHA-256 digests. The 29 numbered images were captured in an isolated Mac game with scripted navigation. Images 01–06 and 09–10 retain earlier full pointing. Images 07, 08, 14 and 17 include the localized punch card. Images 18, 20 and 23 are details. Images 19–20 show the initial machine preview. Images 21–22 and 24–29 show the integrated signs and machine animation, including crops during the fall and shooting. Jukka-Hebrew.png is separate artwork.
+
+The English cover, hero and logo come from [Steam](https://store.steampowered.com/app/380150/STASIS/). The Hebrew cover and logo are ImageGen adaptations. See artwork-prompts.json. The punch card, Jukka labels and directional signs also use ImageGen. The scripts in assets/brands project the generated masters onto the scene and select native animation frames. Run node scene.ts and node motion.ts there to regenerate the layers. Compare them against kitorIL before updating the package.

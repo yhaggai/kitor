@@ -1,4 +1,9 @@
 {
+  "stasis": {
+    "en": "https://assets.kitor.click/banners/stasis/en/60cffae64f96.png",
+    "he": "https://assets.kitor.click/banners/stasis/he/aaaeb5e5efe9.png",
+    "aspectRatio": 3.096774193548387
+  },
   "frog-detective-1": {
     "aspectRatio": 3.096774193548387,
     "logo": "https://assets.kitor.click/banners/frog-detective-1/en/8c49ed31dc99.png",
