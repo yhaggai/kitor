@@ -25,7 +25,7 @@ The expected SHA-256 is `ee7be9818d2975844dd4baa4ff06f8d1f6192ede8953468435ad5e3
 
 ## Distribution status
 
-The direct Steam recipe is staged in steam_products.candidate.json. Steam identified the macOS depot but reported no connection to content servers. Windows depot 963001 also failed to download. Keep direct installation gated until the authenticated download, import and Hebrew launch pass. The registry entry is a debug-only beta with publication disabled.
+The macOS Steam recipe is bundled in [steam_products.json](../../../kitor/src-tauri/data/steam_products.json). The Hebrew patch remains a debug-only beta with publication disabled. The signed catalog excludes the game and its recipe while the preview is unpublished. There is no Windows recipe.
 
 The [capture notes](https://assets.kitor.click/screenshots/frog-detective-1/review-be5dfcc4d120.txt) describe the three verified gallery shots. The [asset verification record](../../../assets/game-banners/frog-detective-1-upload-verification.json) includes the public URLs, sizes and hashes.
 
@@ -47,7 +47,7 @@ export FROG_VERIFY_LAUNCH=1
 cargo test --manifest-path kitor/src-tauri/Cargo.toml --lib frog_managed_local_import -- --ignored --nocapture
 ```
 
-The live download tests use the same candidate recipe and a fresh managed library. Run frog_managed_download for the native Steam connection or frog_client_download for the installed Steam client. The native test waited on macOS Keychain. The Steam client recognized the 1,395-file macOS depot and failed before transferring any bytes. The Windows manifest request also failed. The public catalog remained at revision 6 during verification. Both direct-install routes require fresh download and runtime evidence before enabling publication.
+The live download tests use the bundled macOS recipe and a fresh managed library. Run frog_managed_download for the native Steam connection or frog_client_download for the installed Steam client. The native test waited on macOS Keychain. The Steam client recognized the 1,395-file macOS depot and failed before transferring any bytes. The Windows manifest request also failed. The public catalog remained at revision 6 during verification. Both direct-install routes require fresh download and runtime evidence before enabling publication.
 
 The desktop patch service test uses a mock Tauri event runtime and a disposable copy of the Steam files. It installs and removes the preview twice, checking the beta label, library state, recorded version, Hebrew language and restoration of every required file. To run it with the same FROG_STEAM_ROOT, use `cargo test --manifest-path kitor/src-tauri/Cargo.toml --lib frog_desktop_patch_service -- --ignored`.
 
