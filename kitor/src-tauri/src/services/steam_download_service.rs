@@ -245,24 +245,31 @@ fn layout_steam_client() -> Result<(PathBuf, PathBuf), String> {
 
 // Shared and platform depots may contain the same directories. Reject conflicting
 // files so a partial or mismatched build never overwrites another depot's files.
-fn merge_depot(source: &Path, destination: &Path, consume: bool) -> Result<(), String> {
+fn depot_exclusion(app: u32, depot: u32, source: &Path) -> Option<PathBuf> {
+    // Only Deponia’s optional Qt settings tool contains framework symlinks.
+    (app == 214340 && depot == 214352)
+        .then(|| source.join("Deponia.app/Contents/Applications/visconfig.app"))
+}
+
+fn merge_depot(source: &Path, destination: &Path, consume: bool, excluded: Option<&Path>) -> Result<(), String> {
     reject_links(source)?;
     for entry in std::fs::read_dir(source).map_err(|error| error.to_string())? {
         let entry = entry.map_err(|error| error.to_string())?;
         let from = entry.path();
+        if excluded == Some(from.as_path()) { continue; }
         let to = destination.join(entry.file_name());
         let kind = entry.file_type().map_err(|error| error.to_string())?;
         if !to.exists() {
             if kind.is_dir() {
                 std::fs::create_dir(&to).map_err(|error| error.to_string())?;
-                merge_depot(&from, &to, consume)?;
+                merge_depot(&from, &to, consume, excluded)?;
             } else if kind.is_file() {
                 transfer_verified(&from, &to, consume)?;
             } else {
                 return Err(format!("Unexpected Steam depot file type: {}", from.display()));
             }
         } else if kind.is_dir() && to.is_dir() {
-            merge_depot(&from, &to, consume)?;
+            merge_depot(&from, &to, consume, excluded)?;
         } else if !kind.is_file() || !to.is_file()
             || super::patch_lifecycle::hash(&from)? != super::patch_lifecycle::hash(&to)?
         {
@@ -295,13 +302,40 @@ async fn download_depot_set(
         super::install_cancellation::checkpoint()?;
         let target = destination.clone();
         let consume = native.is_some();
-        tokio::task::spawn_blocking(move || merge_depot(&source, &target, consume))
+        let excluded = depot_exclusion(product.app_id, depot, &source);
+        tokio::task::spawn_blocking(move || merge_depot(&source, &target, consume, excluded.as_deref()))
             .await.map_err(|error| error.to_string())??;
     }
     Ok((staging, destination))
 }
 
+fn reuse_layout(registered: &Path, destination: &Path, explicit: bool) -> Result<bool, String> {
+    if !registered.is_dir() {
+        return Err("This game's registered folder is missing. Remove that library entry before downloading again.".into());
+    }
+    if !explicit { return Ok(true); }
+    if !destination.try_exists().map_err(|e| e.to_string())? { return Ok(false); }
+    reject_links(destination)?;
+    if registered.canonicalize().map_err(|e| e.to_string())? == destination.canonicalize().map_err(|e| e.to_string())? {
+        return Ok(true);
+    }
+    Err("The selected installation folder already exists. Choose an empty destination.".into())
+}
+
+async fn ensure_no_layout_patches(state: &crate::AppState, id: &str) -> Result<(), String> {
+    use crate::models::installed_patch;
+    use sea_orm::{ColumnTrait, EntityTrait, QueryFilter};
+    if installed_patch::Entity::find()
+        .filter(installed_patch::Column::ScummvmId.eq(id))
+        .one(&state.db).await.map_err(|e| e.to_string())?.is_some()
+    {
+        return Err("A different installation has patch or recovery records. Restore it before switching folders.".into());
+    }
+    Ok(())
+}
+
 async fn download_layout(
+    explicit: bool,
     product: &SteamProduct,
     state: &crate::AppState,
     install_root: &Path,
@@ -314,16 +348,18 @@ async fn download_layout(
         .into_iter()
         .find(|g| g.scummvm_id == recipe.id)
     {
-        if Path::new(&game.install_path).is_dir() {
+        let destination = install_root.join(format!("{}-steam", recipe.id));
+        if reuse_layout(Path::new(&game.install_path), &destination, explicit)? {
             return Ok(game);
         }
-        return Err("This game's registered folder is missing. Remove that library entry before downloading again.".into());
+        ensure_no_layout_patches(state, &recipe.id).await?;
     }
     let native_staging = if product.additional_depots.is_empty() {
         native_source(product, state, progress_app).await?
     } else {
         Some(download_depot_set(product, state, progress_app).await?)
     };
+    if explicit { ensure_no_layout_patches(state, &recipe.id).await?; }
     import_layout(product, state, install_root, progress_app, native_staging).await
 }
 
@@ -723,6 +759,7 @@ async fn download_to_confirmed_inner(
     overwrite: bool,
     progress_app: Option<&tauri::AppHandle>,
 ) -> Result<Vec<crate::models::game::Model>, String> {
+    let explicit = install_root.is_some();
     let install_root = install_root.unwrap_or_else(|| state.app_data_dir.join("games"));
     if !install_root.is_absolute() { return Err("Choose an absolute installation folder".into()); }
     let _guard = DOWNLOAD.try_lock().map_err(|_| {
@@ -742,7 +779,7 @@ async fn download_to_confirmed_inner(
     }
     if matches!(product.importer, Importer::Layout) {
         if product.games.len() != 1 || game_ids.len() != 1 { return Err("Layout imports require one game".into()); }
-        return Ok(vec![Box::pin(download_layout(&product, state, &install_root, progress_app)).await?]);
+        return Ok(vec![Box::pin(download_layout(explicit, &product, state, &install_root, progress_app)).await?]);
     }
     let all = &product.games;
     let existing = super::game_service::get_all_games(&state.db).await?;
@@ -856,3 +893,7 @@ mod retention_tests;
 
 #[cfg(all(test, target_os = "macos", debug_assertions))]
 mod frog_tests;
+
+#[cfg(test)]
+#[path = "steam_download_service/deponia_tests.rs"]
+mod deponia_tests;

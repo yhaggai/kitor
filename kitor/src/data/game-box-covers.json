@@ -466,5 +466,15 @@
     "he": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/runaway/he/2120da470d12.png"
     }
+  },
+  "deponia": {
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/deponia/en/7fd233e557e3.webp",
+      "title": "Deponia"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/deponia/he/bb3c43afec28.webp",
+      "title": "דֶּפּוֹנְיָה"
+    }
   }
 }
