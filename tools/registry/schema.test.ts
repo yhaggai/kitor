@@ -30,6 +30,8 @@ describe("registry validation", () => {
         (undertale(r).behavior.launch.original.commands = { macos: { program: "game" } }),
     ],
     ["invalid hash", (r: typeof registry) => (undertale(r).patches[0].checksum = "abc")],
+    ["missing date", (r: typeof registry) => delete undertale(r).added_on],
+    ["null date", (r: typeof registry) => (undertale(r).added_on = null)],
     ["invalid date", (r: typeof registry) => (undertale(r).added_on = "2026-02-30")],
     ["duplicate identity", (r: typeof registry) => r.games.push(undertale(r))],
     [
