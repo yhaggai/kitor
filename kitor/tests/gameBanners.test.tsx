@@ -14,6 +14,15 @@ test("every patch entry has its own Hebrew banner", () => {
     expect(banner).toBeDefined();
     const prefix = `/banners/${game.scummvm_id}/`;
     const hebrewArt = "logoHe" in banner ? banner.logoHe : banner.he;
+    if (hebrewArt.startsWith(prefix)) {
+      expect(game.patches.every((patch) => patch.publish === false)).toBe(true);
+      expect(hebrewArt).toBe(prefix + "he.png");
+      expect(banner.he).toBe(prefix + "he.webp");
+      expect(banner.en).toBe(prefix + "en.webp");
+      expect(banner.aspectRatio).toBeGreaterThan(1);
+      urls.add(hebrewArt);
+      continue;
+    }
     expect(hebrewArt).toStartWith(`https://assets.kitor.click${prefix}he/`);
     if ("logoHe" in banner) {
       expect(banner.he).toStartWith(`https://assets.kitor.click${prefix}`);

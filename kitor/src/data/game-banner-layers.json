@@ -455,5 +455,17 @@
       "height": 46
     },
     "logoHe": "https://assets.kitor.click/banners/runaway/he/9de32831b0cf.webp"
+  },
+  "deponia": {
+    "source": "/banners/deponia/he.webp",
+    "background": "/banners/deponia/hero.webp",
+    "logo": "/banners/deponia/en.png",
+    "logoHe": "/banners/deponia/he.png",
+    "placement": {
+      "left": 3.5,
+      "top": 7,
+      "width": 25,
+      "height": 34
+    }
   }
 }

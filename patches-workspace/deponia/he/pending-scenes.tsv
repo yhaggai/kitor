@@ -1,0 +1,26 @@
+id	scene	visible_hebrew	question	status
+video.vv000.8.4	vv000 16.01-18.02	נוּ, אֶפְשָׁר לָגֶשֶׁת לָעִנְיָן?	letter delivery and speaker	pending story playback
+video.vv005.8.4	vv005 16.01-18.02	נוּ, אֶפְשָׁר לָגֶשֶׁת לָעִנְיָן?	letter delivery and speaker	pending story playback
+video.vv006.8.2	video.vv006	מַסְפִּיק!	That's enough vs "That's enough!" spoken sharply by a different voice; check character change.	pending story playback
+video.vv007.8.2	video.vv007	מַסְפִּיק!	That's enough vs "That's enough!" spoken sharply by a different voice; check character change.	pending story playback
+video.vv014.8.6	video.vv014	לֹא כָּל כָּךְ מַהֵר, יֶלֶד.	"sunny" appears a typo for sonny. Who is addressed?	pending story playback
+video.vv015.8.6	video.vv015	לֹא כָּל כָּךְ מַהֵר, יֶלֶד.	"sunny" appears a typo for sonny. Who is addressed?	pending story playback
+video.vv014.8.17	video.vv014	לֹא!	Recording says only No!	pending story playback
+video.vv015.8.17	video.vv015	לֹא!	Recording says only No!	pending story playback
+video.vv014.8.20	video.vv014	אִבַּדְתָּ מַשֶּׁהוּ?	"loose" vs spoken lose	pending story playback
+video.vv015.8.20	video.vv015	אִבַּדְתָּ מַשֶּׁהוּ?	"loose" vs spoken lose	pending story playback
+video.vv018.8.8	video.vv018	אַתָּה בְּסֵדֶר?	Speaker changes after cut?	pending story playback
+video.vv019.8.8	video.vv019	אַתָּה בְּסֵדֶר?	Speaker changes after cut?	pending story playback
+65562	1006 truck	״מְתוּקוֹשׁ.״	Is Sugarpuff preserved on screen?	pending story playback
+48632	1014 teleprinter	״אוֹ־אוֹ־אַ־תָּ־ה־אִ־י־דְ־י־וֹ־ט״?	Which letters are spoken?	pending story playback
+64337	1014 teleprinter	...רִ...	Should insult complete?	pending story playback
+41486	2001 meditation	פַּפַּפּ (PUPUP)	Does the horizon encode Latin glyphs?	pending story playback
+37082	2003 inverter	.רזָוּמ	Check the reversed message and punctuation in the inverter scene	pending story playback
+37083	2003 inverter	.םוּלכְּ הרֶוֹק אלֹ	Check the reversed message and punctuation in the inverter scene	pending story playback
+57212	3004 lift	רוּפוּס (R-U-F-U-S)	Is spoken spelling readable?	pending story playback
+57221	3004 lift	אָר, יוּ (R-U)...	Latin fragment and terminal ellipsis?	pending story playback
+43544	1017 stairs	אָז גּוֹל בַּמִּטְבָּח, אַה?	Is Toni alone being addressed or both?	pending visual
+49832	1005 cruiser	הַזְּרוֹעַ מוֹצִיאָה אֶת הָאֻמִּים מִתֵּבַת הַהִלּוּכִים.	Metal nuts or food?	pending visual
+64507	1013 shop	הַכֹּל שְׁקָרִים, שׁוֹמְעִים?	Is he protesting to Toni or the bird?	pending visual
+45906	1017 sponge	לְפִי הָרֵיחַ שֶׁל הַסְּפוֹג, הוּא כְּבָר סָפוּג בַּחֹמֶר הַזֶּה.	Is the German sentence consistent with object?	pending visual
+39606	3002 mop	כְּלוֹמַר, כָּל כָּךְ מְלֻכְלָךְ שֶׁלְּיַד הַסַּמָּן כָּתוּב ״מְלֻכְלָךְ״ אוֹ ״מְלֻכְלֶכֶת״.	What exact cursor labels indicate cleaning?	pending visual

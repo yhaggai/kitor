@@ -466,5 +466,15 @@
     "he": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/runaway/he/2120da470d12.png"
     }
+  },
+  "deponia": {
+    "en": {
+      "src": "/covers/deponia/en.webp",
+      "title": "Deponia"
+    },
+    "he": {
+      "src": "/covers/deponia/he.webp",
+      "title": "דֶּפּוֹנְיָה"
+    }
   }
 }

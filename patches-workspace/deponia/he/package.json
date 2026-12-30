@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@types/node": "26.6.12",
+    "csv-parse": "6.1.0",
+    "sharp": "0.35.5",
+    "typescript": "6.0.3"
+  }
+}

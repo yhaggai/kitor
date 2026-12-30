@@ -1,25 +1,198 @@
 {
   "games": [
     {
+      "scummvm_id": "deponia",
+      "title": "Deponia",
+      "title_he": "דפוניה",
+      "added_on": "2026-12-30",
+      "steam_app_id": 214340,
+      "tags": ["comedy", "puzzle", "sci-fi"],
+      "translation_beta": true,
+      "discover_without_patch": true,
+      "platforms": {
+        "windows": false,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": ["Deponia.app/Contents/MacOS/Deponia"],
+        "file_patterns": []
+      },
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Deponia.app/Contents/MacOS/Deponia",
+                "Deponia.app/Contents/Info.plist",
+                "Deponia.app/Contents/Frameworks/libsteam_api.dylib",
+                "Deponia.app/Contents/Resources/data.vis",
+                "Deponia.app/Contents/Resources/config.ini",
+                "Deponia.app/Contents/Resources/lua/io.lua",
+                "Deponia.app/Contents/Resources/lua/voices_EN.lua",
+                "Deponia.app/Contents/Resources/scenes/scene.vs000",
+                "Deponia.app/Contents/Resources/characters/character.vc000",
+                "Deponia.app/Contents/Resources/videos/video.vv000"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Deponia.app/Contents/MacOS/Deponia",
+                  "algorithm": "sha256",
+                  "values": ["e86a7915484b9d735ba966ec1e8178617b6660560f0e391ea59dfac0dc96d4bf"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Deponia.app/Contents/Resources/data.vis",
+                  "algorithm": "sha256",
+                  "values": ["641f0884f55848de1d860d4ff85e995b04b9fb6b477b5a3322e040d27c3c6d79"]
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Deponia.app/Contents/MacOS/Deponia",
+                "Deponia.app/Contents/Info.plist",
+                "Deponia.app/Contents/Frameworks/libsteam_api.dylib",
+                "Deponia.app/Contents/Resources/data.vis",
+                "Deponia.app/Contents/Resources/config.ini",
+                "Deponia.app/Contents/Resources/lua/io.lua",
+                "Deponia.app/Contents/Resources/lua/voices_EN.lua",
+                "Deponia.app/Contents/Resources/scenes/scene.vs000",
+                "Deponia.app/Contents/Resources/characters/character.vc000",
+                "Deponia.app/Contents/Resources/videos/video.vv000"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Deponia.app/Contents/MacOS/Deponia",
+                  "algorithm": "sha256",
+                  "values": ["e86a7915484b9d735ba966ec1e8178617b6660560f0e391ea59dfac0dc96d4bf"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Deponia.app/Contents/Resources/data.vis",
+                  "algorithm": "sha256",
+                  "values": ["641f0884f55848de1d860d4ff85e995b04b9fb6b477b5a3322e040d27c3c6d79"]
+                }
+              ],
+              "ancestor": 1,
+              "selected_name": "Deponia.app"
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Deponia.app/Contents/MacOS/Deponia",
+                "Deponia.app/Contents/Info.plist",
+                "Deponia.app/Contents/Frameworks/libsteam_api.dylib",
+                "Deponia.app/Contents/Resources/data.vis",
+                "Deponia.app/Contents/Resources/config.ini",
+                "Deponia.app/Contents/Resources/lua/io.lua",
+                "Deponia.app/Contents/Resources/lua/voices_EN.lua",
+                "Deponia.app/Contents/Resources/scenes/scene.vs000",
+                "Deponia.app/Contents/Resources/characters/character.vc000",
+                "Deponia.app/Contents/Resources/videos/video.vv000"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Deponia.app/Contents/MacOS/Deponia",
+                  "algorithm": "sha256",
+                  "values": ["e86a7915484b9d735ba966ec1e8178617b6660560f0e391ea59dfac0dc96d4bf"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Deponia.app/Contents/Resources/data.vis",
+                  "algorithm": "sha256",
+                  "values": ["641f0884f55848de1d860d4ff85e995b04b9fb6b477b5a3322e040d27c3c6d79"]
+                }
+              ],
+              "ancestor": 3,
+              "selected_name": "Resources"
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "validate_on_import": true,
+            "commands": {
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Deponia.app",
+                "working_directory": "bundle_resources",
+                "program": "Contents/MacOS/Deponia",
+                "env": {
+                  "SteamAppId": "214340",
+                  "SteamGameId": "214340"
+                },
+                "required_files": [
+                  "Contents/Info.plist",
+                  "Contents/Frameworks/libsteam_api.dylib",
+                  "Contents/Resources/data.vis",
+                  "Contents/Resources/config.ini",
+                  "Contents/Resources/lua/io.lua",
+                  "Contents/Resources/lua/voices_EN.lua",
+                  "Contents/Resources/scenes/scene.vs000",
+                  "Contents/Resources/characters/character.vc000",
+                  "Contents/Resources/videos/video.vv000"
+                ],
+                "executable_files": ["Contents/MacOS/Deponia"]
+              }
+            }
+          },
+          "patched": {
+            "validate_on_import": true,
+            "commands": {
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Deponia.app",
+                "working_directory": "bundle_resources",
+                "program": "Contents/MacOS/Deponia",
+                "env": {
+                  "SteamAppId": "214340",
+                  "SteamGameId": "214340"
+                },
+                "required_files": [
+                  "Contents/Info.plist",
+                  "Contents/Frameworks/libsteam_api.dylib",
+                  "Contents/Resources/data.vis",
+                  "Contents/Resources/config.ini",
+                  "Contents/Resources/lua/io.lua",
+                  "Contents/Resources/lua/voices_EN.lua",
+                  "Contents/Resources/scenes/scene.vs000",
+                  "Contents/Resources/characters/character.vc000",
+                  "Contents/Resources/videos/video.vv000"
+                ],
+                "executable_files": ["Contents/MacOS/Deponia"]
+              }
+            }
+          }
+        }
+      },
+      "patches": [],
+      "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214340/library_600x900_2x.jpg"
+    },
+    {
       "scummvm_id": "stasis",
       "added_on": "2026-12-30",
       "title": "STASIS",
       "title_he": "סְטֵייסִיס",
       "steam_app_id": 380150,
       "translation_beta": true,
-      "tags": [
-        "horror",
-        "indie"
-      ],
+      "tags": ["horror", "indie"],
       "platforms": {
         "osx": true,
         "windows": true,
         "linux": false
       },
       "detection_patterns": {
-        "unique_files": [
-          "Stasis.vis"
-        ],
+        "unique_files": ["Stasis.vis"],
         "file_patterns": []
       },
       "patches": [
@@ -103,19 +276,12 @@
                   "kind": "digest",
                   "algorithm": "sha256",
                   "path": "Contents/MacOS/Stasis",
-                  "values": [
-                    "86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"
-                  ]
+                  "values": ["86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"]
                 },
                 {
                   "kind": "prefix",
                   "path": "Contents/Resources/Stasis.vis",
-                  "bytes": [
-                    86,
-                    73,
-                    83,
-                    51
-                  ],
+                  "bytes": [86, 73, 83, 51],
                   "min_size": 5000000
                 }
               ]
@@ -157,19 +323,12 @@
                   "kind": "digest",
                   "algorithm": "sha256",
                   "path": "Contents/MacOS/Stasis",
-                  "values": [
-                    "86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"
-                  ]
+                  "values": ["86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"]
                 },
                 {
                   "kind": "prefix",
                   "path": "Contents/Resources/Stasis.vis",
-                  "bytes": [
-                    86,
-                    73,
-                    83,
-                    51
-                  ],
+                  "bytes": [86, 73, 83, 51],
                   "min_size": 5000000
                 }
               ]
@@ -211,19 +370,12 @@
                   "kind": "digest",
                   "algorithm": "sha256",
                   "path": "Contents/MacOS/Stasis",
-                  "values": [
-                    "86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"
-                  ]
+                  "values": ["86b1ecfbf9b6170727b6bfd81275489a2d257b847910e2b595eedeafe721585e"]
                 },
                 {
                   "kind": "prefix",
                   "path": "Contents/Resources/Stasis.vis",
-                  "bytes": [
-                    86,
-                    73,
-                    83,
-                    51
-                  ],
+                  "bytes": [86, 73, 83, 51],
                   "min_size": 5000000
                 }
               ],
@@ -252,31 +404,18 @@
                 "videos/video.vv024",
                 "scenes/scene.vs160"
               ],
-              "required_directories": [
-                "scenes",
-                "characters",
-                "videos",
-                "objects",
-                "interfaces"
-              ],
+              "required_directories": ["scenes", "characters", "videos", "objects", "interfaces"],
               "file_checks": [
                 {
                   "kind": "digest",
                   "algorithm": "sha256",
                   "path": "Stasis.exe",
-                  "values": [
-                    "944948591f0965a502c32a467852a596c1bcd5fbc2e0705ea9f8ef0c852c1e4c"
-                  ]
+                  "values": ["944948591f0965a502c32a467852a596c1bcd5fbc2e0705ea9f8ef0c852c1e4c"]
                 },
                 {
                   "kind": "prefix",
                   "path": "Stasis.vis",
-                  "bytes": [
-                    86,
-                    73,
-                    83,
-                    51
-                  ],
+                  "bytes": [86, 73, 83, 51],
                   "min_size": 5000000
                 }
               ]
@@ -308,13 +447,7 @@
                   "videos/video.vv024",
                   "scenes/scene.vs160"
                 ],
-                "required_directories": [
-                  "scenes",
-                  "characters",
-                  "videos",
-                  "objects",
-                  "interfaces"
-                ]
+                "required_directories": ["scenes", "characters", "videos", "objects", "interfaces"]
               },
               "osx": {
                 "root": "app_bundle",
@@ -322,9 +455,7 @@
                 "method": "app_bundle",
                 "program": "Contents/MacOS/Stasis",
                 "working_directory": "bundle_resources",
-                "executable_files": [
-                  "Contents/MacOS/Stasis"
-                ],
+                "executable_files": ["Contents/MacOS/Stasis"],
                 "required_files": [
                   "Contents/MacOS/Stasis",
                   "Contents/Info.plist",
@@ -382,13 +513,7 @@
                   "videos/video.vv024",
                   "scenes/scene.vs160"
                 ],
-                "required_directories": [
-                  "scenes",
-                  "characters",
-                  "videos",
-                  "objects",
-                  "interfaces"
-                ]
+                "required_directories": ["scenes", "characters", "videos", "objects", "interfaces"]
               },
               "osx": {
                 "root": "app_bundle",
@@ -396,9 +521,7 @@
                 "method": "app_bundle",
                 "program": "Contents/MacOS/Stasis",
                 "working_directory": "bundle_resources",
-                "executable_files": [
-                  "Contents/MacOS/Stasis"
-                ],
+                "executable_files": ["Contents/MacOS/Stasis"],
                 "required_files": [
                   "Contents/MacOS/Stasis",
                   "Contents/Info.plist",
@@ -437,11 +560,7 @@
     },
     {
       "scummvm_id": "frog-detective-1",
-      "tags": [
-        "indie",
-        "comedy",
-        "detective"
-      ],
+      "tags": ["indie", "comedy", "detective"],
       "added_on": "2026-12-28",
       "title": "Frog Detective 1: The Haunted Island",
       "title_he": "צפרדע בלש 1 – האי הרדוף",
