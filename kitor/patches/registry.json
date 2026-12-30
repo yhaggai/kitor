@@ -6210,7 +6210,10 @@
           },
           "patched": {
             "translation_variants": [
-              { "language": "he-x-nikud", "args": ["--translation", "Hebrew"] },
+              {
+                "language": "he-x-nikud",
+                "args": ["--translation", "Hebrew"]
+              },
               {
                 "language": "he",
                 "args": ["--translation", "HebrewPlain"],
@@ -7038,7 +7041,35 @@
           }
         }
       },
-      "patches": [],
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0-beta.4-download1",
+          "release_revision": 2,
+          "author": "Kitor",
+          "description": "גרסת בטא בעברית עם דיבוב באנגלית. בחרו בטקסט בעברית בתפריט הראשי. גרסה זו מיועדת למהדורת Steam למק.",
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "1499260",
+              "depot_id": "220751",
+              "manifest_id": "971671553140176935",
+              "evidence": "patches-workspace/chaos-on-deponia/he/README.md",
+              "match_files": {
+                "Deponia2.app/Contents/MacOS/Chaos on Deponia": "5e0a55e348fd8ce12b10d13fff1b6e3c301eec8b9363ba28c44a3252ce6913d6",
+                "Deponia2.app/Contents/Resources/data.vis": "7b36ae550eeecf347c4302844754c2728ccc421849961dfe32f44aa255654eac"
+              }
+            }
+          ],
+          "source_type": "github",
+          "filename": "chaos-on-deponia-he-0.1.0-beta.4-download1.zip",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-chaos-on-deponia-he-v0.1.0-beta.4-download1/chaos-on-deponia-he-0.1.0-beta.4-download1.zip",
+          "checksum": "d08c60da73bcc317f32aa8b3243ea6d80ecbf0e016c5ff10e23ba8068f80decf",
+          "file_size": 70026023,
+          "install_manifest": "patch.json"
+        }
+      ],
       "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220740/library_600x900.jpg"
     }
   ],
