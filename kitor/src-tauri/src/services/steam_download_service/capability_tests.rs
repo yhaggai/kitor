@@ -38,15 +38,9 @@ fn recipe_platforms(product: &SteamProduct) -> &'static [&'static str] {
 
 #[test]
 fn recent_steam_games_match_download_capabilities_on_each_advertised_platform() {
-    // These games can patch an installed copy while the direct download is
-    // still being verified. Validate the candidate without enabling it.
-    let staged: Vec<SteamProduct> = [
-        include_str!("../../../../../patches-workspace/frog-detective-1/he/steam_products.candidate.json"),
-        include_str!("../../../../../patches-workspace/stasis/he/steam_products.pending.json"),
-    ]
-    .into_iter()
-    .flat_map(|json| serde_json::from_str::<Vec<SteamProduct>>(json).unwrap())
-    .collect();
+    let staged: Vec<SteamProduct> = serde_json::from_str(include_str!(
+        "../../../../../patches-workspace/stasis/he/steam_products.pending.json"
+    )).unwrap();
     let registry: serde_json::Value = serde_json::from_str(include_str!(
         "../../../../patches/registry.json"
     )).unwrap();
@@ -77,7 +71,7 @@ fn recent_steam_games_match_download_capabilities_on_each_advertised_platform() 
                 }
                 continue;
             }
-            if matches!(id, "frog-detective-1" | "stasis") {
+            if id == "stasis" {
                 assert!(matching.is_empty(), "{id} direct download is still gated");
                 assert_eq!(game["translation_beta"], true);
                 let patches = game["patches"].as_array().unwrap();

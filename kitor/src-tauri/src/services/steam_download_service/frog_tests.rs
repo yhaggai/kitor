@@ -8,11 +8,13 @@ const ID: &str = "frog-detective-1";
 const PROGRAM: &str = "The_Haunted_Island.app/Contents/MacOS/The Haunted Island";
 
 fn product() -> SteamProduct {
-    let recipes: Vec<SteamProduct> = serde_json::from_str(include_str!(
-        "../../../../../patches-workspace/frog-detective-1/he/steam_products.candidate.json"
-    ))
-    .unwrap();
-    let product = recipes.into_iter().next().unwrap();
+    let product = bundled_products()
+        .into_iter()
+        .find(|product| product.games.iter().any(|game| game.id == ID))
+        .expect("Missing bundled Frog Detective recipe");
+    assert_eq!(product.platform, None);
+    assert_eq!(product.cache_key, "963000-963002-6540629157091176691");
+    assert_eq!(product.copy_paths, ["The_Haunted_Island.app"]);
     assert_eq!((product.app_id, product.depot_id), (963000, 963002));
     assert_eq!(product.games[0].id, ID);
     assert!(product.supports_current_platform());
@@ -21,10 +23,20 @@ fn product() -> SteamProduct {
 }
 
 #[test]
-fn frog_preview_is_gated_until_live_verification() {
+fn frog_macos_recipe_is_bundled_without_publishing_the_preview() {
     let product = product();
-    assert!(!capabilities(product.app_id, ID).supported);
-    assert!(!capabilities(product.app_id, "other-game").supported);
+    assert!(capabilities_from(bundled_products(), product.app_id, ID).supported);
+    assert!(!capabilities_from(bundled_products(), product.app_id, "other-game").supported);
+    let registry: registry_service::Registry =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry
+        .games
+        .iter()
+        .find(|game| game.scummvm_id == ID)
+        .unwrap();
+    assert!(!game.patches.is_empty());
+    assert!(game.patches.iter().all(|patch| patch.publish == Some(false)
+        && patch.source_type == registry_service::SourceType::LocalPreview));
 }
 
 fn verify_install(root: &Path, storage: &Path) {
