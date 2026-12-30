@@ -399,16 +399,13 @@ pub async fn download_and_install_patch<R: tauri::Runtime>(
         "[patch_service] Download destination: {}",
         download_path.display()
     );
-    let source = super::package_source::PackageSource::resolve_for_target(
-        patch, &game_def.behavior, &scummvm_id, &install_target,
+    let package = super::package_source::PackageSource::resolve_for_target(
+        patch, &scummvm_id, &install_target,
     )?;
-    let (download_url, checksum) = source.download_metadata(patch)?;
+    let (download_url, checksum) = package.download_metadata(patch)?;
     println!("[patch_service] Downloading from: {}", download_url);
-    match &source {
-        super::package_source::PackageSource::Download
-        | super::package_source::PackageSource::SpaceQuest4Scummvm
-        | super::package_source::PackageSource::OwlboyMacSteam
-        | super::package_source::PackageSource::OwlboyWindowsSteam => {
+    match &package.source {
+        super::package_source::PackageSource::Download => {
             download_service::download_patch_file(
                 &download_url,
                 &download_path,
@@ -456,7 +453,7 @@ pub async fn download_and_install_patch<R: tauri::Runtime>(
         .prefix("kitor-package-")
         .tempdir()
         .map_err(|e| e.to_string())?;
-    source.stage(
+    package.stage(
         staging.path(),
         &download_path,
         &scummvm_id,
