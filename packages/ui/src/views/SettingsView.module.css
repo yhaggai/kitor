@@ -1,0 +1,89 @@
+.settingsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  max-width: 920px;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+/* Settings keep provider identity and status visible; actions live in the gear menu. */
+.settingsCard {
+  padding: 22px;
+}
+.settingsCardHeader {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.providerIcon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 58px;
+  height: 58px;
+  border-radius: 14px;
+  background: var(--kt-bg);
+  color: var(--kt-muted);
+}
+.providerIcon img {
+  display: block;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+.settingsCardCopy {
+  flex: 1;
+  min-width: 0;
+}
+.settingsCardCopy p {
+  margin: 4px 0 0;
+  font-size: 14px;
+}
+.settingsCardDetail {
+  margin: 14px 0 0 76px;
+  font-size: 13px;
+}
+@media (max-width: 480px) {
+  .settingsCard {
+    padding: 16px;
+  }
+  .settingsCardHeader {
+    gap: 12px;
+  }
+  .providerIcon {
+    flex-basis: 44px;
+    height: 44px;
+  }
+  .providerIcon img {
+    width: 34px;
+    height: 34px;
+  }
+  .settingsCardDetail {
+    margin-inline-start: 0;
+  }
+}
+
+.settingsCardTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.integrationDot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  flex: 0 0 9px;
+  border-radius: 50%;
+}
+.ready {
+  background: #66ce89;
+}
+.attention {
+  background: #f0c75e;
+}
+.unavailable {
+  background: #f07878;
+}
+
+.actionIcon {
+  flex-shrink: 0;
+}

@@ -1,6 +1,7 @@
 import { type ReactNode, useEffect, useId, useRef, useState } from "react";
 import { useTranslation } from "../i18n";
 import { type AnimatedIconHandle, SettingsIcon } from "../icons";
+import styles from "./ManageMenu.module.css";
 
 export function ManageMenu({
   children,
@@ -22,14 +23,15 @@ export function ManageMenu({
     };
     document.addEventListener("pointerdown", close);
     root.current
-      ?.querySelector<HTMLButtonElement>(".kt-manage-dropdown button:not(:disabled)")
+      ?.querySelector<HTMLButtonElement>("[data-manage-dropdown] button:not(:disabled)")
       ?.focus();
     return () => document.removeEventListener("pointerdown", close);
   }, [open]);
   return (
     <fieldset
       aria-label={t(label)}
-      className="kt-manage-menu"
+      data-manage-menu
+      className={styles.manageMenu}
       ref={root}
       onBlur={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false);
@@ -44,7 +46,7 @@ export function ManageMenu({
           event.preventDefault();
           const buttons = Array.from(
             root.current?.querySelectorAll<HTMLButtonElement>(
-              ".kt-manage-dropdown button:not(:disabled)"
+              "[data-manage-dropdown] button:not(:disabled)"
             ) ?? []
           );
           const current = buttons.indexOf(document.activeElement as HTMLButtonElement);
@@ -62,7 +64,8 @@ export function ManageMenu({
       <button
         ref={trigger}
         type="button"
-        className="kt-manage-trigger"
+        data-manage-trigger
+        className={styles.manageTrigger}
         aria-label={t(label)}
         title={t(label)}
         aria-expanded={open}
@@ -78,7 +81,8 @@ export function ManageMenu({
         <fieldset
           aria-label={t(label)}
           id={id}
-          className="kt-manage-dropdown"
+          data-manage-dropdown
+          className={styles.manageDropdown}
           onMouseDown={(event) => {
             // WebKit can blur the focused menu item without focusing the clicked button.
             // Keep focus inside the menu until the button's click handler runs.

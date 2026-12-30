@@ -1,0 +1,92 @@
+.gameActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+[data-detail-art] .gameActions {
+  align-items: stretch;
+  width: 100%;
+}
+[data-detail-art] .gameActionSolid,
+[data-detail-art] .gameActionPlay {
+  width: 100%;
+  min-width: 0;
+  padding-inline: 12px;
+  text-align: center;
+}
+[data-detail-art] .gameActionOwn {
+  align-self: center;
+}
+.gameAction {
+  border: 0;
+  cursor: pointer;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.gameAction:focus-visible {
+  outline: 2px solid var(--kt-accent);
+  outline-offset: 3px;
+}
+.gameAction:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+.gameActionSolid {
+  min-width: 11rem;
+  padding: 12px 28px;
+  border-radius: var(--kt-radius);
+  background: #fff;
+  color: #1a1a1a;
+  font-size: 16px;
+}
+.gameActionSolid:hover:not(:disabled) {
+  background: #f4f4f4;
+}
+.gameActionPlay {
+  min-width: 9rem;
+  padding: 12px 32px;
+  border-radius: var(--kt-radius);
+  background: #16a34a;
+  color: #fff;
+  font-size: 18px;
+}
+.gameActionPlay:hover:not(:disabled) {
+  background: #15803d;
+}
+.gameActionOwn {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 650;
+}
+.gameActionOwn:hover {
+  background: #1d4ed8;
+}
+.gameActionLink {
+  padding: 0;
+  background: transparent;
+  color: #93c5fd;
+  font-size: 13px;
+  font-weight: 650;
+}
+.gameActionLink:hover:not(:disabled) {
+  color: #bfdbfe;
+}
+.gameActionNote {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  color: var(--kt-success);
+  font-size: 13px;
+  font-weight: 650;
+}
+.gameActionStatus {
+  margin: 0;
+  color: var(--kt-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}

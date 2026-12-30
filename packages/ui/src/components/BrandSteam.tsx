@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import styles from "./BrandSteam.module.css";
 
 type Point = { x: number; y: number };
 
@@ -59,7 +60,7 @@ export function BrandSteam({ id, active }: { id: string; active: boolean }) {
   const fade = useRef<Animation | null>(null);
 
   useEffect(() => {
-    const paths = svg.current?.querySelectorAll<SVGPathElement>(".kt-steam-ribbon");
+    const paths = svg.current?.querySelectorAll<SVGPathElement>("path[data-lane]");
     if (!paths) return;
     let frame = 0;
     const draw = (now: number) => {
@@ -90,7 +91,7 @@ export function BrandSteam({ id, active }: { id: string; active: boolean }) {
   return (
     <svg
       ref={svg}
-      className="kt-brand-steam-live"
+      className={styles.brandSteamLive}
       viewBox="0 0 1774 887"
       aria-hidden="true"
       focusable="false"
@@ -107,9 +108,9 @@ export function BrandSteam({ id, active }: { id: string; active: boolean }) {
         </mask>
       </defs>
       <g mask={`url(#${id}-mask)`}>
-        <path className="kt-steam-ribbon" data-lane="2" fill="#133a57" opacity="0.4" />
-        <path className="kt-steam-ribbon" data-lane="1" fill="#feca66" />
-        <path className="kt-steam-ribbon" data-lane="0" fill="#133a57" />
+        <path data-lane="2" fill="#133a57" opacity="0.4" />
+        <path data-lane="1" fill="#feca66" />
+        <path data-lane="0" fill="#133a57" />
       </g>
     </svg>
   );

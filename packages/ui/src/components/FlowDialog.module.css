@@ -1,0 +1,114 @@
+.flowActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.flowBody {
+  display: grid;
+  gap: 18px;
+}
+.dialog {
+  color: var(--kt-text);
+  background: var(--kt-surface);
+  border: 1px solid var(--kt-border);
+  border-radius: 18px;
+  width: min(600px, calc(100vw - 32px));
+  max-height: 85vh;
+  padding: 28px;
+  box-shadow: 0 24px 100px #0008;
+}
+.dialog::backdrop {
+  background: #080a0bd9;
+  backdrop-filter: blur(5px);
+}
+.dialog h2 {
+  font-size: 28px;
+  margin: 4px 0 16px;
+}
+.dialog p,
+.actionCard p {
+  color: var(--kt-muted);
+  line-height: 1.6;
+}
+.dialog footer {
+  margin-top: 28px;
+  justify-content: flex-end;
+}
+.field {
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+}
+.field input,
+.field textarea,
+.field select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  background: var(--kt-bg);
+  color: var(--kt-text);
+  border: 1px solid var(--kt-border);
+  border-radius: 8px;
+  font: inherit;
+}
+.field textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+.field input:focus-visible,
+.field textarea:focus-visible,
+.field select:focus-visible {
+  outline: 2px solid var(--kt-accent);
+  outline-offset: 3px;
+}
+
+.actionCard {
+  padding: 24px;
+  border: 1px solid var(--kt-border);
+  border-radius: 12px;
+  background: var(--kt-surface);
+}
+.actionCard h2 {
+  margin: 0;
+  font-size: 21px;
+}
+.progress label {
+  display: grid;
+  gap: 12px;
+}
+.progress progress {
+  width: 100%;
+  accent-color: var(--kt-accent);
+  height: 12px;
+}
+.progress output {
+  display: block;
+  margin-top: 12px;
+  color: var(--kt-muted);
+}
+.notice {
+  display: block;
+  padding: 14px 18px;
+  border: 1px solid var(--kt-border);
+  border-radius: 8px;
+  margin-bottom: 20px;
+  background: var(--kt-surface);
+}
+.error {
+  color: var(--kt-danger);
+}
+.danger {
+  color: var(--kt-danger);
+  border-color: var(--kt-danger);
+}
+.reviewNote {
+  font-size: 12px;
+  color: var(--kt-muted);
+  padding: 12px;
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

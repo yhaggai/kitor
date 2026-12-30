@@ -1,4 +1,5 @@
 import type { ButtonHTMLAttributes } from "react";
+import styles from "./Button.module.css";
 
 export type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
   variant?: "primary" | "secondary" | "ghost";
@@ -10,6 +11,11 @@ export function Button({
   ...props
 }: ButtonProps) {
   return (
-    <button type={type} className={`kt-button kt-button--${variant} ${className}`} {...props} />
+    <button
+      type={type}
+      data-button
+      className={`${styles.button} ${styles[variant] ?? ""} ${className}`}
+      {...props}
+    />
   );
 }

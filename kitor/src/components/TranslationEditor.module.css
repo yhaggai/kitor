@@ -1,4 +1,4 @@
-.translation-editor {
+.translationEditor {
   width: 96vw !important;
   max-width: 1500px !important;
   height: 92vh;
@@ -9,32 +9,32 @@
   background: #0c1422;
   color: #e6edf6;
 }
-.translation-heading {
+.translationHeading {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
   gap: 12px;
   padding-inline-end: 28px;
 }
-.translation-font-controls {
+.translationFontControls {
   display: flex;
   flex-shrink: 0;
   gap: 4px;
   direction: ltr;
 }
-.translation-heading h2 {
+.translationHeading h2 {
   font-size: 23px;
   margin: 5px 0 9px;
 }
-.translation-heading p {
+.translationHeading p {
   color: #9daec5;
 }
-.translation-eyebrow {
+.translationEyebrow {
   font-size: 10px;
   letter-spacing: 2px;
   color: #efb667;
 }
-.translation-notice {
+.translationNotice {
   font-size: 12px;
   background: #202439;
   border-inline-start: 3px solid #efb667;
@@ -42,21 +42,21 @@
   margin: 0;
   color: #d3d9e5;
 }
-.translation-error {
+.translationError {
   background: #471f2a;
   color: #ffb9bf;
   padding: 10px;
   border-radius: 6px;
   font-size: 13px;
 }
-.translation-toolbar {
+.translationToolbar {
   display: flex;
   align-items: center;
   gap: 12px;
   flex-wrap: wrap;
   font-size: 12px;
 }
-.translation-search {
+.translationSearch {
   flex: 1;
   display: flex;
   gap: 8px;
@@ -67,114 +67,114 @@
   padding: 8px 12px;
   min-width: 220px;
 }
-.translation-search input {
+.translationSearch input {
   background: transparent;
   border: 0;
   outline: none;
   width: 100%;
   color: inherit;
 }
-.translation-toolbar input[type="checkbox"] {
+.translationToolbar input[type="checkbox"] {
   margin-inline-end: 6px;
 }
-.translation-grid {
+.translationGrid {
   flex: 1;
   min-height: 150px;
 }
-.hebrew-cell {
+.hebrewCell {
   direction: rtl;
   text-align: right;
   font-size: 15px;
 }
-.changed-cell {
+.changedCell {
   background: #193e35 !important;
   color: #c2f5d8 !important;
 }
-.ag-popup textarea {
+.translationEditor :global(.ag-popup) textarea {
   direction: rtl;
 }
-.translation-footer {
+.translationFooter {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 10px;
   font-size: 12px;
 }
-.translation-footer small {
+.translationFooter small {
   display: block;
   color: #8d9db6;
   margin-top: 4px;
 }
-.translation-footer-actions {
+.translationFooterActions {
   display: flex;
   gap: 8px;
   align-items: center;
 }
-.saved-dot,
-.saving-dot {
+.savedDot,
+.savingDot {
   display: inline-block;
   width: 7px;
   height: 7px;
   border-radius: 50%;
   background: #65c4a0;
 }
-.saving-dot {
+.savingDot {
   background: #efb667;
 }
-.translation-review {
+.translationReview {
   flex: 1;
   overflow: auto;
   padding: 8px 5px;
 }
-.translation-review h3 {
+.translationReview h3 {
   font-size: 18px;
   font-weight: 600;
 }
-.translation-review > p {
+.translationReview > p {
   color: #9daec5;
   font-size: 13px;
   margin: 8px 0 18px;
 }
-.translation-review article {
+.translationReview article {
   border: 1px solid #2a3950;
   margin: 10px 0;
   padding: 14px;
   border-radius: 8px;
 }
-.translation-review article p {
+.translationReview article p {
   margin: 0 0 12px;
 }
-.translation-before,
-.translation-after {
+.translationBefore,
+.translationAfter {
   font-size: calc(1rem + var(--translation-text-size-offset));
   padding: 6px;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
-.translation-before {
+.translationBefore {
   background: #38232b;
   color: #e8b7bf;
 }
-.translation-after {
+.translationAfter {
   background: #16392f;
   color: #b9e6cf;
 }
-.translation-auth {
+.translationAuth {
   background: #19243a;
   padding: 18px;
   border-radius: 8px;
   margin-top: 18px;
 }
-.translation-auth p {
+.translationAuth p {
   font-size: 13px;
   margin: 10px 0;
 }
-.translation-code {
+.translationCode {
   letter-spacing: 3px;
   font-family: monospace;
   font-size: 20px;
 }
-.translation-celebration {
+.translationCelebration {
   flex: 1;
   min-height: 0;
   position: relative;
@@ -184,54 +184,54 @@
   background: radial-gradient(ellipse at top, #23443f 0%, #132732 45%, #101c2b 85%);
   text-align: center;
 }
-.translation-celebration-content {
+.translationCelebrationContent {
   position: relative;
   max-width: 620px;
   margin: auto;
   padding: clamp(24px, 4vh, 48px) 24px;
 }
-.translation-celebration-emoji {
+.translationCelebrationEmoji {
   display: block;
   font-size: 64px;
   margin-bottom: 16px;
 }
-.translation-celebration h3 {
+.translationCelebration h3 {
   font-size: clamp(26px, 3vw, 38px);
   font-weight: 700;
   margin: 12px 0;
   color: #f2fff9;
 }
-.translation-celebration p {
+.translationCelebration p {
   color: #bdcedc;
   line-height: 1.65;
   margin: 12px 0;
 }
-.translation-celebration .translation-celebration-thanks {
+.translationCelebration .translationCelebrationThanks {
   color: #e3efe9;
   font-size: 17px;
 }
-.translation-celebration-next {
+.translationCelebrationNext {
   background: #0c142266;
   border: 1px solid #365448;
   border-radius: 12px;
   padding: 18px 22px;
   margin: 24px 0;
 }
-.translation-celebration-next strong {
+.translationCelebrationNext strong {
   color: #a5ebc9;
 }
-.translation-celebration-next small {
+.translationCelebrationNext small {
   color: #9daec5;
   line-height: 1.5;
   display: block;
 }
-.translation-confetti {
+.translationConfetti {
   position: absolute;
   inset: 0;
   overflow: hidden;
   pointer-events: none;
 }
-.translation-confetti i {
+.translationConfetti i {
   position: absolute;
   top: -20px;
   left: var(--x);
@@ -241,7 +241,7 @@
   opacity: 0;
   animation: contribution-confetti 2.8s ease-out var(--delay) both;
 }
-.translation-confetti i:nth-child(3n) {
+.translationConfetti i:nth-child(3n) {
   border-radius: 50%;
   width: 10px;
   height: 10px;
@@ -260,102 +260,102 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .translation-confetti {
+  .translationConfetti {
     display: none;
   }
 }
 @media (max-width: 850px) {
-  .translation-editor {
+  .translationEditor {
     padding: 16px;
     height: 95vh;
   }
-  .translation-heading h2 {
+  .translationHeading h2 {
     font-size: 18px;
   }
-  .translation-footer {
+  .translationFooter {
     align-items: flex-start;
     flex-direction: column;
   }
-  .translation-footer-actions {
+  .translationFooterActions {
     align-self: flex-end;
   }
 }
 
-.translation-email-opt-in {
+.translationEmailOptIn {
   display: flex;
   align-items: center;
   gap: 0.65rem;
   margin-top: 1rem;
 }
-.translation-email-opt-in input {
+.translationEmailOptIn input {
   width: auto;
   flex-shrink: 0;
 }
-.translation-email-disclosure {
+.translationEmailDisclosure {
   font-size: 0.85rem;
   opacity: 0.8;
 }
 
-.translation-workspace {
+.translationWorkspace {
   display: flex;
   gap: 16px;
   min-height: 0;
   flex: 1;
 }
-.translation-lines,
-.translation-line-detail {
+.translationLines,
+.translationLineDetail {
   overflow: auto;
   border: 1px solid #34445e;
   border-radius: 8px;
 }
-.translation-lines {
+.translationLines {
   flex: 0 0 32%;
   padding: 6px;
 }
-.translation-lines > button {
+.translationLines > button {
   display: block;
   width: 100%;
   text-align: start;
   padding: 8px 10px;
   border-radius: 4px;
 }
-.translation-lines > button[aria-current="true"],
-.translation-words button[aria-pressed="true"] {
+.translationLines > button[aria-current="true"],
+.translationWords button[aria-pressed="true"] {
   background: #263955;
   box-shadow: inset 0 -2px #efb667;
 }
-.translation-lines span,
-.translation-lines small {
+.translationLines span,
+.translationLines small {
   display: block;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-.translation-lines span,
-.translation-line-detail p {
+.translationLines span,
+.translationLineDetail p {
   font-size: calc(1rem + var(--translation-text-size-offset));
 }
-.translation-workspace small {
+.translationWorkspace small {
   color: #a9b9ce;
 }
-.translation-line-detail {
+.translationLineDetail {
   flex: 1;
   min-width: 0;
   padding: 18px;
 }
-.translation-line-detail > * {
+.translationLineDetail > * {
   margin-bottom: 14px;
   display: block;
 }
-.translation-line-detail p,
-.translation-words {
+.translationLineDetail p,
+.translationWords {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
-.translation-words {
+.translationWords {
   font-size: calc(18px + var(--translation-text-size-offset));
 }
-.translation-line-detail textarea {
+.translationLineDetail textarea {
   display: block;
   width: 100%;
   min-height: 8rem;
@@ -368,21 +368,21 @@
   font-size: calc(18px + var(--translation-text-size-offset));
   line-height: 1.8;
 }
-.translation-line-detail .translation-word-actions {
+.translationLineDetail .translationWordActions {
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
 }
-.translation-words button {
+.translationWords button {
   color: #efce94;
   font-size: inherit;
   padding: 3px;
 }
 @media (max-width: 640px) {
-  .translation-workspace {
+  .translationWorkspace {
     flex-direction: column;
   }
-  .translation-lines {
+  .translationLines {
     flex-basis: 28%;
   }
 }
