@@ -20,6 +20,7 @@ const INSTALLERS_PATHS = [
   // package CI. Keep the trusted Windows decoder and app-specific tables.
   "kitor/patches/bundled-assets.json",
   "kitor/patches/compat-downloads.json",
+  "kitor/patches/package-compatibility.json",
   `patches-workspace/${GameId.PajamaSam}/he/payload/xdelta3.exe`,
   "kitor/tests/**",
   "kitor/tools/app_release.ts",

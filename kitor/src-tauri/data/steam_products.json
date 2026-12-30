@@ -1,5 +1,37 @@
 [
   {
+    "app_id": 963000,
+    "depot_id": 963002,
+    "title": "Frog Detective 1: The Haunted Island",
+    "importer": "layout",
+    "cache_key": "963000-963002-6540629157091176691",
+    "games": [
+      {
+        "id": "frog-detective-1",
+        "title": "Frog Detective 1: The Haunted Island",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "The_Haunted_Island.app/Contents/MacOS/The Haunted Island",
+      "The_Haunted_Island.app/Contents/Resources/Data/app.info",
+      "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/803561c1e8f0cf3127ea120c7d9c0d1a.bundle",
+      "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/9a88d53ce6c65f01a8dbd5e5967f8835.bundle",
+      "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/c183fa31a799786c0c2b10459fa9a3b6.bundle",
+      "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/d68fb42ec39d0ee26c03c65622d9f9a1.bundle",
+      "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/ec1ceffe7db845194b6a9039e614f211.bundle",
+      "The_Haunted_Island.app/Contents/Info.plist",
+      "The_Haunted_Island.app/Contents/Frameworks/GameAssembly.dylib",
+      "The_Haunted_Island.app/Contents/Frameworks/UnityPlayer.dylib",
+      "The_Haunted_Island.app/Contents/PlugIns/libsteam_api.bundle",
+      "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/catalog.json",
+      "The_Haunted_Island.app/Contents/Resources/Data/globalgamemanagers"
+    ],
+    "executable_paths": ["The_Haunted_Island.app/Contents/MacOS/The Haunted Island"],
+    "copy_paths": ["The_Haunted_Island.app"]
+  },
+  {
     "app_id": 227000,
     "depot_id": 227001,
     "platform": "windows",

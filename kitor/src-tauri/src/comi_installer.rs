@@ -175,7 +175,8 @@ fn install_patch(
         return Err("Hebrew patch checksum mismatch".into());
     }
     fs::create_dir_all(package).map_err(error)?;
-    crate::services::package_source::PackageSource::Download
+    use crate::services::package_source::{PackageSource, ResolvedPackage};
+    ResolvedPackage::from(PackageSource::Download)
         .stage(package, archive, GAME, "he", VERSION, root)?;
     if let Some((dir, game)) = preview(root)? {
         patch_lifecycle::uninstall(&dir, &game)?;

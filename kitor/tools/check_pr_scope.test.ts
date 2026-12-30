@@ -108,6 +108,7 @@ describe("PR scope", () => {
     for (const path of [
       "kitor/patches/bundled-assets.json",
       "kitor/patches/compat-downloads.json",
+      "kitor/patches/package-compatibility.json",
       WINDOWS_DECODER,
     ]) {
       expect(route([path])).toMatchObject({ installers: true, packages: true, package_games: "*" });
