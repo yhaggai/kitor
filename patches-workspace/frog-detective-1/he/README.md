@@ -47,7 +47,7 @@ export FROG_VERIFY_LAUNCH=1
 cargo test --manifest-path kitor/src-tauri/Cargo.toml --lib frog_managed_local_import -- --ignored --nocapture
 ```
 
-The live download tests use the bundled macOS recipe and a fresh managed library. Run frog_managed_download for the native Steam connection or frog_client_download for the installed Steam client. The native test waited on macOS Keychain. The Steam client recognized the 1,395-file macOS depot and failed before transferring any bytes. The Windows manifest request also failed. The public catalog remained at revision 6 during verification. Both direct-install routes require fresh download and runtime evidence before enabling publication.
+On 2026-12-30, `frog_client_download` downloaded the 1,395-file macOS depot through Steam and verified managed import, patching and rollback. Running `frog_managed_local_import` with `FROG_STEAM_ROOT` set to that fresh depot and `FROG_VERIFY_LAUNCH=1` confirmed Hebrew on launch and restart. These checks used temporary Kitor libraries. The native Steam connection (`frog_managed_download`) and Windows depot remain unverified.
 
 The desktop patch service test uses a mock Tauri event runtime and a disposable copy of the Steam files. It installs and removes the preview twice, checking the beta label, library state, recorded version, Hebrew language and restoration of every required file. To run it with the same FROG_STEAM_ROOT, use `cargo test --manifest-path kitor/src-tauri/Cargo.toml --lib frog_desktop_patch_service -- --ignored`.
 
