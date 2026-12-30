@@ -2458,7 +2458,7 @@
       "osx": true,
       "linux": false
     },
-    "hebrew": false,
+    "hebrew": true,
     "banner": {
       "en": "https://assets.kitor.click/banners/memoria/en/4ab193958041.webp",
       "he": "https://assets.kitor.click/banners/memoria/he/1347517e9fd3.webp",
@@ -2480,6 +2480,7 @@
     "descriptionHe": "גֵּרוֹן מחפש דרך להשיב לנוּרי את דמותה המקורית. סוחר מסתורי מציע לעזור לו בתמורה לפתרון חידה על סאדג׳ה, נסיכה שיצאה למלחמה לפני חמש מאות שנה. שני הסיפורים משתלבים בהרפתקה של קסמים וחידות.",
     "descriptionEn": "Geron wants to restore Nuri to her original form. A mysterious merchant offers to help if Geron can solve a riddle about Sadja, a princess who went to war five hundred years ago. Their stories meet in an adventure of magic and puzzles.",
     "sourceUrl": "https://store.steampowered.com/app/243200/",
+    "translationCredit": "Kitor",
     "steamAppId": 243200
   }
 ]
