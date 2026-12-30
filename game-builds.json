@@ -1,6 +1,163 @@
 {
-  "checkedAt": "2026-12-29T13:46:33.625Z",
+  "checkedAt": "2026-12-30T12:59:15.206Z",
   "rows": [
+    {
+      "key": "steam:380150",
+      "store": "steam",
+      "id": "380150",
+      "gameId": "stasis",
+      "title": "STASIS",
+      "supported": [
+        {
+          "store": "steam",
+          "platform": "osx",
+          "build_id": "5616936",
+          "depot_id": "380154",
+          "manifest_id": "215479719024967061",
+          "evidence": "patches-workspace/stasis/he/README.md",
+          "match_files": {
+            "Stasis.vis": "332666f8489954d57d6f75309788dafe3aff416ed3bd8e3f064b907989c05056"
+          },
+          "language": "he",
+          "patchVersion": "0.1.21",
+          "status": "match"
+        },
+        {
+          "store": "steam",
+          "platform": "windows",
+          "build_id": null,
+          "depot_id": "380152",
+          "manifest_id": "7643902079216435154",
+          "evidence": "patches-workspace/stasis/he/README.md",
+          "match_files": {
+            "Stasis.vis": "c48ac22e458610154a2617ccd1b6a7a07fa6a2bfa6287408099cd7890e49ead8"
+          },
+          "language": "he",
+          "patchVersion": "0.1.21",
+          "status": "match"
+        }
+      ],
+      "latest": {
+        "buildId": "5616936",
+        "manifests": {
+          "380151": "58290729047949713",
+          "380152": "7643902079216435154",
+          "380153": "6244896779358669826",
+          "380154": "215479719024967061",
+          "380155": "8863427451370227933",
+          "380156": "8161196573919795260",
+          "380157": "141810546578514108"
+        },
+        "releasedOn": "2022-03-23"
+      },
+      "availability": "ok",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
+      "change": null
+    },
+    {
+      "key": "steam:963000",
+      "store": "steam",
+      "id": "963000",
+      "gameId": "frog-detective-1",
+      "title": "Frog Detective 1: The Haunted Island",
+      "supported": [
+        {
+          "store": "steam",
+          "platform": "osx",
+          "build_id": "20248634",
+          "depot_id": "963002",
+          "manifest_id": "6540629157091176691",
+          "evidence": "patches-workspace/frog-detective-1/he/package-build.json",
+          "language": "he",
+          "patchVersion": "0.1.6",
+          "status": "match"
+        }
+      ],
+      "latest": {
+        "buildId": "20248634",
+        "manifests": {
+          "963001": "9150598021462795977",
+          "963002": "6540629157091176691"
+        },
+        "releasedOn": "2025-10-04"
+      },
+      "availability": "ok",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
+      "change": null
+    },
+    {
+      "key": "steam:227000",
+      "store": "steam",
+      "id": "227000",
+      "gameId": "primordia",
+      "title": "Primordia",
+      "supported": [
+        {
+          "store": "steam",
+          "platform": "windows",
+          "build_id": "27697428",
+          "depot_id": "227001",
+          "manifest_id": "8248046859383091666",
+          "evidence": "patches-workspace/primordia/he/provenance.json",
+          "match_files": {
+            "ENGV.tmp": "bd7d33f6d6ff02a1876fd00a2b37531fd91aa37da2d6fb3ad45392b4a464f0d3",
+            "Primordia.ags": "fa3eef90277fa9c918ea6f53e8edc47810361d16544eb1d3f80cef1b2d2346be",
+            "acsetup.cfg": "971e9ee5b180140824e75f7029f0cd7f544497bad586dffab2ba2fc6e4e1c966"
+          },
+          "language": "he",
+          "patchVersion": "0.2.4",
+          "status": "match"
+        },
+        {
+          "store": "steam",
+          "platform": "osx",
+          "build_id": "27697428",
+          "depot_id": "227002",
+          "manifest_id": "1567441693720033761",
+          "evidence": "patches-workspace/primordia/he/provenance.json",
+          "match_files": {
+            "ENGV.tmp": "bd7d33f6d6ff02a1876fd00a2b37531fd91aa37da2d6fb3ad45392b4a464f0d3",
+            "ac2game.dat": "fa3eef90277fa9c918ea6f53e8edc47810361d16544eb1d3f80cef1b2d2346be",
+            "acsetup.cfg": "971e9ee5b180140824e75f7029f0cd7f544497bad586dffab2ba2fc6e4e1c966"
+          },
+          "language": "he",
+          "patchVersion": "0.2.4",
+          "status": "match"
+        }
+      ],
+      "latest": {
+        "buildId": "27697428",
+        "manifests": {
+          "227001": "8248046859383091666",
+          "227002": "1567441693720033761",
+          "227003": "3065633693727010558",
+          "227004": "2589876586781136891",
+          "227007": "2609206472915390014"
+        },
+        "releasedOn": "2026-12-26"
+      },
+      "availability": "ok",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
+      "change": null
+    },
+    {
+      "key": "steam:503400",
+      "store": "steam",
+      "id": "503400",
+      "gameId": "four-last-things",
+      "title": "Four Last Things",
+      "supported": [],
+      "latest": {
+        "buildId": "26276780",
+        "manifests": {
+          "503401": "7854637055193134343"
+        },
+        "releasedOn": "2026-11-13"
+      },
+      "availability": "ok",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
+      "change": null
+    },
     {
       "key": "steam:714120",
       "store": "steam",
@@ -42,7 +199,7 @@
         "releasedOn": "2019-09-18"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -86,7 +243,7 @@
         "releasedOn": "2021-12-22"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -119,7 +276,7 @@
         "releasedOn": "2025-10-07"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -152,7 +309,7 @@
         "releasedOn": "2026-01-15"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -185,7 +342,7 @@
         "releasedOn": "2023-12-13"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -228,7 +385,7 @@
         "releasedOn": "2019-10-28"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -246,7 +403,7 @@
         "releasedOn": null
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -263,7 +420,7 @@
         "releasedOn": "2018-02-13"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -294,7 +451,7 @@
         "releasedOn": null
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -311,7 +468,7 @@
         "releasedOn": "2015-03-17"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -342,7 +499,7 @@
         "releasedOn": "2016-08-29"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -359,7 +516,7 @@
         "releasedOn": "2018-04-24"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -376,7 +533,7 @@
         "releasedOn": "2019-12-31"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -394,7 +551,7 @@
         "releasedOn": "2016-08-29"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -433,7 +590,7 @@
         "releasedOn": "2016-08-29"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -461,7 +618,7 @@
         "releasedOn": "2026-02-19"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -515,7 +672,7 @@
         "releasedOn": "2016-08-29"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -543,7 +700,7 @@
         "releasedOn": "2026-02-19"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -574,7 +731,7 @@
         "releasedOn": "2016-08-29"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -591,7 +748,7 @@
         "releasedOn": "2026-02-19"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -645,7 +802,7 @@
         "releasedOn": "2016-08-29"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -663,7 +820,7 @@
         "releasedOn": "2016-08-29"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -680,7 +837,7 @@
         "releasedOn": "2018-04-24"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -729,7 +886,7 @@
         "releasedOn": "2019-11-23"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -746,7 +903,7 @@
         "releasedOn": "2018-04-24"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -763,7 +920,7 @@
         "releasedOn": "2019-03-06"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -780,7 +937,7 @@
         "releasedOn": "2018-04-24"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -797,7 +954,7 @@
         "releasedOn": "2020-01-02"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -814,7 +971,7 @@
         "releasedOn": "2018-04-24"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -845,7 +1002,7 @@
         "releasedOn": null
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -862,7 +1019,7 @@
         "releasedOn": "2018-10-22"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -892,7 +1049,7 @@
         "releasedOn": "2018-04-24"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -909,7 +1066,7 @@
         "releasedOn": "2019-10-21"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -930,7 +1087,7 @@
         "releasedOn": "2016-12-27"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -950,7 +1107,7 @@
         "releasedOn": null
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -970,7 +1127,7 @@
         "releasedOn": null
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1010,7 +1167,7 @@
         "releasedOn": "2018-02-23"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1037,7 +1194,7 @@
         "releasedOn": "2026-12-07"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1057,7 +1214,7 @@
         "releasedOn": "2017-05-30"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1077,7 +1234,7 @@
         "releasedOn": "2025-10-06"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1109,7 +1266,7 @@
         "releasedOn": "2026-04-13"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1163,7 +1320,7 @@
         "releasedOn": "2026-11-10"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1209,7 +1366,7 @@
         "releasedOn": "2021-02-08"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1243,7 +1400,7 @@
         "releasedOn": "2021-02-08"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1271,7 +1428,7 @@
         "releasedOn": "2017-12-13"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1289,7 +1446,7 @@
         "releasedOn": null
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1318,7 +1475,7 @@
         "releasedOn": "2018-02-13"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1347,7 +1504,7 @@
         "releasedOn": null
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1375,7 +1532,7 @@
         "releasedOn": "2015-03-17"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1394,7 +1551,7 @@
         "releasedOn": "2026-12-17"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1434,7 +1591,7 @@
         "releasedOn": "2026-07-03"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1465,7 +1622,7 @@
         "releasedOn": "2026-12-17"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1507,6 +1664,39 @@
           "language": "he",
           "patchVersion": "0.1.6-download1",
           "status": "match"
+        },
+        {
+          "store": "steam",
+          "platform": "windows",
+          "build_id": "26887812",
+          "depot_id": "4463521",
+          "manifest_id": "8434829911156213579",
+          "evidence": "patches-workspace/moomin-midsummer-madness/he/compatibility.json",
+          "released_on": "2026-11-24",
+          "release_date_source": "https://steamdb.info/patchnotes/26887812/",
+          "language": "he-x-dub",
+          "patchVersion": "0.2.0",
+          "status": "match"
+        },
+        {
+          "store": "steam",
+          "platform": "osx",
+          "build_id": "26887812",
+          "depot_id": "4463522",
+          "manifest_id": "1085223756521198691",
+          "match_files": {
+            "Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle": "3b99d435e67895b184f03149915013c59c2d4ccb5e15cf289062f15779f0f47a",
+            "Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/fonts_assets_all_3ae674a3ed20eb5206180bd7ed665ae4.bundle": "e8b98f1f5fb432a944a1fe15e62380608526c9983e0cb8948c66bef93fb33b1d",
+            "Contents/Resources/Data/sharedassets0.assets": "bebe111a458229af1817a58be1ce281660fac688e0b8182c63ceeb4e7ce35aef",
+            "Contents/Resources/Data/StreamingAssets/aa/catalog.bin": "9f4181eecbf18b7f47f9d6aeb425935d59f79ef9d05c1cea90cb19428aebfdb2",
+            "Contents/Resources/Data/Managed/Assembly-CSharp.dll": "e63e5d3d538b023930e603b08378004eb9a0ae2025a56a4304ed7f6a012924ee"
+          },
+          "evidence": "patches-workspace/moomin-midsummer-madness/he/compatibility.osx.json",
+          "released_on": "2026-11-24",
+          "release_date_source": "https://steamdb.info/patchnotes/26887812/",
+          "language": "he-x-dub",
+          "patchVersion": "0.2.0",
+          "status": "match"
         }
       ],
       "latest": {
@@ -1518,7 +1708,7 @@
         "releasedOn": "2026-11-24"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1560,7 +1750,7 @@
         "releasedOn": "2026-09-23"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1602,7 +1792,7 @@
         "releasedOn": "2026-10-26"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1632,7 +1822,7 @@
         "releasedOn": "2025-10-09"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1676,7 +1866,7 @@
         "releasedOn": "2026-08-04"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1722,7 +1912,7 @@
         "releasedOn": "2026-02-04"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1763,7 +1953,7 @@
         "releasedOn": "2020-02-15"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     },
     {
@@ -1787,7 +1977,7 @@
         "releasedOn": "2018-06-01"
       },
       "availability": "ok",
-      "lastSuccessAt": "2026-12-29T13:46:33.625Z",
+      "lastSuccessAt": "2026-12-30T12:59:15.206Z",
       "change": null
     }
   ]
