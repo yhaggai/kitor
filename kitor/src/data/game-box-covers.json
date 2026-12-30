@@ -466,5 +466,15 @@
     "he": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/runaway/he/2120da470d12.png"
     }
+  },
+  "chaos-on-deponia": {
+    "en": {
+      "src": "/covers/chaos-on-deponia/en.webp",
+      "title": "Chaos on Deponia"
+    },
+    "he": {
+      "src": "/covers/chaos-on-deponia/he.webp",
+      "title": "כאוס בדפוניה"
+    }
   }
 }

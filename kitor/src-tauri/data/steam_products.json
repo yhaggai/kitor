@@ -86,12 +86,8 @@
       "Primordia.app/Contents/Resources/ENGV.tmp",
       "Primordia.app/Contents/Resources/libagsteam.dylib"
     ],
-    "executable_paths": [
-      "Primordia.app/Contents/MacOS/AGS"
-    ],
-    "copy_paths": [
-      "Primordia.app"
-    ]
+    "executable_paths": ["Primordia.app/Contents/MacOS/AGS"],
+    "copy_paths": ["Primordia.app"]
   },
   {
     "app_id": 503400,
@@ -2491,5 +2487,35 @@
       "ScummVM/monkey3/RESOURCE/LANGUAGE.TAB"
     ],
     "copy_paths": ["ScummVM/monkey3"]
+  },
+  {
+    "app_id": 220740,
+    "depot_id": 220751,
+    "additional_depots": [220752],
+    "title": "Chaos on Deponia",
+    "importer": "layout",
+    "cache_key": "220740-220751-220752-1499260",
+    "games": [
+      {
+        "id": "chaos-on-deponia",
+        "title": "Chaos on Deponia",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Deponia2.app/Contents/MacOS/Chaos on Deponia",
+      "Deponia2.app/Contents/Info.plist",
+      "Deponia2.app/Contents/Frameworks/libsteam_api.dylib",
+      "Deponia2.app/Contents/Resources/data.vis",
+      "Deponia2.app/Contents/Resources/config.ini",
+      "Deponia2.app/Contents/Resources/lua/io.lua",
+      "Deponia2.app/Contents/Resources/lua/voices_EN.lua",
+      "Deponia2.app/Contents/Resources/scenes/scene.vs000",
+      "Deponia2.app/Contents/Resources/characters/character.vc000",
+      "Deponia2.app/Contents/Resources/videos/video.vv000"
+    ],
+    "executable_paths": ["Deponia2.app/Contents/MacOS/Chaos on Deponia"],
+    "copy_depot": true
   }
 ]
