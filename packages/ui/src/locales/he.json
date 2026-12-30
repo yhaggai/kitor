@@ -585,6 +585,8 @@
   "{0} · {1} banner": "{0} · באנר ב{1}",
   "Hebrew without nikud": "עברית ללא ניקוד",
   "Hebrew with nikud": "עברית עם ניקוד",
+  "Hebrew with Hebrew voices": "עברית עם דיבוב עברי",
+  "Hebrew with original voices": "עברית עם הקולות המקוריים",
   "Please choose PNG, JPEG, or WebP screenshots.": "בחרו צילומי מסך מסוג PNG, JPEG או WebP.",
   "Add up to 5 screenshots, totaling no more than 10 MB.": "אפשר לצרף עד 5 צילומי מסך, בגודל כולל של עד 10 MB.",
   "Could not collect diagnostics. You can still send a report without them.": "איסוף נתוני האבחון נכשל. עדיין אפשר לשלוח דיווח בלעדיהם.",

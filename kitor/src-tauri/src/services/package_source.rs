@@ -20,17 +20,19 @@ impl PackageSource {
         // Allow an unpublished dual-platform build to exercise the normal
         // installer locally. Keep the registry checksum mandatory.
         #[cfg(debug_assertions)]
-        if patch.language == "he"
-            && patch.source_type == super::registry_service::SourceType::LocalPreview
+        if patch.source_type == super::registry_service::SourceType::LocalPreview
         {
-            let archive = match (id, patch.download_url.as_str()) {
-                ("primordia", "local-preview://primordia") if patch.publish == Some(false)
+            let archive = match (id, patch.download_url.as_str(), patch.language.as_str()) {
+                ("moomin-midsummer-madness", "local-preview://moomin-midsummer-madness", "he-x-dub")
+                    if patch.publish == Some(false) && patch.version == "0.2.0" =>
+                    Some("moomin-midsummer-madness/he-x-dub/dist/moomin-midsummer-madness-he-x-dub-0.2.0.zip"),
+                ("primordia", "local-preview://primordia", "he") if patch.publish == Some(false)
                     && patch.version == "0.2.4" => Some("primordia/he/dist/primordia-he-0.2.4.zip"),
-                ("frog-detective-1", "local-preview://frog-detective-1") =>
+                ("frog-detective-1", "local-preview://frog-detective-1", "he") =>
                     Some("frog-detective-1/he/dist/frog-detective-1-he-0.1.6-osx.zip"),
-                ("curse-of-monkey-island", "local-preview://curse-of-monkey-island") =>
+                ("curse-of-monkey-island", "local-preview://curse-of-monkey-island", "he") =>
                     Some("curse-of-monkey-island/he/dist/COMI-Hebrew-1.1-kitor1.zip"),
-                ("curse-of-monkey-island", "local-preview://curse-of-monkey-island-hd") =>
+                ("curse-of-monkey-island", "local-preview://curse-of-monkey-island-hd", "he") =>
                     Some("curse-of-monkey-island/he/hd/dist/COMI-HD-Hebrew-2.5.5-kitor2.zip"),
                 _ => None,
             };
