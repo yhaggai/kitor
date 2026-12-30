@@ -8,7 +8,9 @@ description: Translate or revise a video game's text and embedded artwork into H
 
 Match the requested scope. A glossary review can end with editorial changes. A playable patch needs a verified build and a reversible install.
 
-The 2026-10-31 skill edit used OpenAI Codex with model gpt-6-astra and low reasoning effort.
+## Testing model
+
+Use ChatGPT Sol for all localization testing, including automated checks, visual QA and live gameplay in the localized build. Assign Sol to every agent that runs or reviews tests. Do not use Astra for testing. If Sol is unavailable, report the affected checks as blocked and wait for Sol.
 
 ## Parallel Kitor translation
 
