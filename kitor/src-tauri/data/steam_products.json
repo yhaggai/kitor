@@ -1,5 +1,35 @@
 [
   {
+    "app_id": 214340,
+    "depot_id": 214351,
+    "additional_depots": [214352],
+    "title": "Deponia",
+    "importer": "layout",
+    "cache_key": "214340-214351-214352-25203957",
+    "games": [
+      {
+        "id": "deponia",
+        "title": "Deponia",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Deponia.app/Contents/MacOS/Deponia",
+      "Deponia.app/Contents/Info.plist",
+      "Deponia.app/Contents/Frameworks/libsteam_api.dylib",
+      "Deponia.app/Contents/Resources/data.vis",
+      "Deponia.app/Contents/Resources/config.ini",
+      "Deponia.app/Contents/Resources/lua/io.lua",
+      "Deponia.app/Contents/Resources/lua/voices_EN.lua",
+      "Deponia.app/Contents/Resources/scenes/scene.vs000",
+      "Deponia.app/Contents/Resources/characters/character.vc000",
+      "Deponia.app/Contents/Resources/videos/video.vv000"
+    ],
+    "executable_paths": ["Deponia.app/Contents/MacOS/Deponia"],
+    "copy_depot": true
+  },
+  {
     "app_id": 380150,
     "title": "STASIS",
     "importer": "layout",

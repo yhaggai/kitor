@@ -1,5 +1,8 @@
 {
   "studios": {
+    "daedalic-entertainment": {
+      "name": "Daedalic Entertainment"
+    },
     "the-brotherhood": {
       "name": "THE BROTHERHOOD"
     },
@@ -295,13 +298,14 @@
     }
   },
   "games": {
+    "deponia": {
+      "originalDevelopers": ["daedalic-entertainment"],
+      "publishers": ["Daedalic Entertainment"],
+      "source": "https://store.steampowered.com/app/214340/"
+    },
     "stasis": {
-      "originalDevelopers": [
-        "the-brotherhood"
-      ],
-      "publishers": [
-        "THE BROTHERHOOD"
-      ],
+      "originalDevelopers": ["the-brotherhood"],
+      "publishers": ["THE BROTHERHOOD"],
       "source": "https://store.steampowered.com/app/380150/STASIS/"
     },
     "frog-detective-1": {

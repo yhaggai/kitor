@@ -1154,6 +1154,19 @@
         "title": "פַיְירְווֹטְשׁ",
         "review": "Hebrew lettering inspected at full resolution. Background and logos remain separate."
       }
+    },
+    {
+      "game_id": "deponia",
+      "title": "Deponia",
+      "hebrew_title": "דֶּפּוֹנְיָה",
+      "canonical_artwork_id": "deponia",
+      "sha256": "9c6be871931df73f726728b759ab9cd1a167da3c7b7142c3bc14a7fe2da10db5",
+      "bytes": 314312,
+      "width": 1920,
+      "height": 620,
+      "object_key": "banners/deponia/he/9c6be871931d.webp",
+      "url": "https://assets.kitor.click/banners/deponia/he/9c6be871931d.webp",
+      "english_url": "https://assets.kitor.click/banners/deponia/en/c4002efb3860.webp"
     }
   ],
   "updated_on": "2026-12-27"
