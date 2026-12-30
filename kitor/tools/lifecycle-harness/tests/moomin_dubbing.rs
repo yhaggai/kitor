@@ -5,13 +5,29 @@ const ID: &str = "moomin-midsummer-madness";
 
 #[test]
 fn separate_options_match_the_same_originals() {
-    let registry = registry_service::load_registry().unwrap();
+    let registry: registry_service::Registry =
+        serde_json::from_str(include_str!("../../../patches/registry.json")).unwrap();
     let game = registry.games.iter().find(|g| g.scummvm_id == ID).unwrap();
     let hashes = game.patches[0].fingerprints();
     let choices = game.compatible_patches(|path| hashes.get(path).cloned());
     let languages: Vec<_> = choices.iter().map(|p| p.language.as_str()).collect();
     assert_eq!(languages, ["he", "he-x-dub"]);
     assert!(game.compatible_patches(|_| None).is_empty());
+}
+
+#[test]
+fn dubbed_preview_is_only_available_in_debug_builds() {
+    let registry = registry_service::load_registry().unwrap();
+    let game = registry.games.iter().find(|g| g.scummvm_id == ID).unwrap();
+    let languages: Vec<_> = game
+        .catalog_patches()
+        .map(|p| p.language.as_str())
+        .collect();
+    if cfg!(debug_assertions) {
+        assert_eq!(languages, ["he", "he-x-dub"]);
+    } else {
+        assert_eq!(languages, ["he"]);
+    }
 }
 
 #[test]
