@@ -43,6 +43,23 @@ pub fn scummvm_paths(
     Ok((launch, Some(data)))
 }
 
+/// Opt-in previews supplied by the same adapters that build their registry entries.
+#[cfg(any(debug_assertions, target_os = "windows"))]
+pub fn preview_archive(id: &str, url: &str) -> Result<Option<PathBuf>, String> {
+    if url != format!("local-preview://{id}") {
+        return Ok(None);
+    }
+    match id {
+        #[cfg(debug_assertions)]
+        "disco-elysium" => super::games::disco_elysium::preview_archive()?
+            .ok_or_else(|| "Local preview is not enabled".into()).map(Some),
+        #[cfg(target_os = "windows")]
+        super::games::full_throttle_remastered::GAME => super::games::full_throttle_remastered::preview_archive()?
+            .ok_or_else(|| "Local preview is not enabled".into()).map(Some),
+        _ => Ok(None),
+    }
+}
+
 #[cfg(test)]
 mod jenny_leclue_tests {
     use super::*;
