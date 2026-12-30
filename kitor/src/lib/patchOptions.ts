@@ -5,8 +5,12 @@ export function patchOptionLabel(
   language: PatchLanguage | "",
   languages: readonly PatchLanguage[] = []
 ): string {
-  if (language === PatchLanguage.Hebrew)
-    return languages.includes(PatchLanguage.HebrewNiqqud) ? "Hebrew without nikud" : "Hebrew";
+  if (language === PatchLanguage.HebrewDub) return "Hebrew with Hebrew voices";
+  if (language === PatchLanguage.Hebrew) {
+    if (languages.includes(PatchLanguage.HebrewNiqqud)) return "Hebrew without nikud";
+    if (languages.includes(PatchLanguage.HebrewDub)) return "Hebrew with original voices";
+    return "Hebrew";
+  }
   if (language === PatchLanguage.HebrewNiqqud) return "Hebrew with nikud";
   return language;
 }

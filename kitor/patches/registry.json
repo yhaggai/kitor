@@ -5074,6 +5074,57 @@
           "post_install_script": null,
           "install_manifest": "patch.json",
           "description": "Fresh Hebrew translation with niqqud and right-to-left layout for macOS and Windows Steam build 26887812. Includes dialogue, menus, journal, credits, fonts, and localized artwork."
+        },
+        {
+          "match_files": {
+            "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle": "832123f7f3da7a7aab962abeb435f0e007613e8a9b135a56e834133a96a5f728",
+            "Summer/Adventure_UE5_Data/StreamingAssets/aa/StandaloneWindows64/fonts_assets_all_2ab40165824cec60e96eea3c37ae678d.bundle": "072a7a9aa6e1a165e81b3ec3ec2d7d35c5cc17eeabc65dcba8e511037c4db3bf",
+            "Summer/Adventure_UE5_Data/sharedassets0.assets": "ad50c9ed6dcf3173721e3d4e3dcd466cf9fd83687fa05e443825f043439d208e",
+            "Summer/Adventure_UE5_Data/StreamingAssets/aa/catalog.bin": "36df88e1556c7df2c4f7739551c4a35ca858cfc954429780067e161543702f5e",
+            "Summer/Adventure_UE5_Data/Managed/Assembly-CSharp.dll": "fdf466abd36765c9e7f2b201a9e3228bebd701cf5b40baebd77818f5b449ab31"
+          },
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": "26887812",
+              "depot_id": "4463521",
+              "manifest_id": "8434829911156213579",
+              "evidence": "patches-workspace/moomin-midsummer-madness/he/compatibility.json",
+              "released_on": "2026-11-24",
+              "release_date_source": "https://steamdb.info/patchnotes/26887812/"
+            },
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "26887812",
+              "depot_id": "4463522",
+              "manifest_id": "1085223756521198691",
+              "match_files": {
+                "Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/database_assets_all_0ad0cdbc778081639de9c63a25bf1c9d.bundle": "3b99d435e67895b184f03149915013c59c2d4ccb5e15cf289062f15779f0f47a",
+                "Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/fonts_assets_all_3ae674a3ed20eb5206180bd7ed665ae4.bundle": "e8b98f1f5fb432a944a1fe15e62380608526c9983e0cb8948c66bef93fb33b1d",
+                "Contents/Resources/Data/sharedassets0.assets": "bebe111a458229af1817a58be1ce281660fac688e0b8182c63ceeb4e7ce35aef",
+                "Contents/Resources/Data/StreamingAssets/aa/catalog.bin": "9f4181eecbf18b7f47f9d6aeb425935d59f79ef9d05c1cea90cb19428aebfdb2",
+                "Contents/Resources/Data/Managed/Assembly-CSharp.dll": "e63e5d3d538b023930e603b08378004eb9a0ae2025a56a4304ed7f6a012924ee"
+              },
+              "evidence": "patches-workspace/moomin-midsummer-madness/he/compatibility.osx.json",
+              "released_on": "2026-11-24",
+              "release_date_source": "https://steamdb.info/patchnotes/26887812/"
+            }
+          ],
+          "language": "he-x-dub",
+          "version": "0.2.0",
+          "release_revision": 13,
+          "author": "Kitor",
+          "download_url": "local-preview://moomin-midsummer-madness",
+          "source_type": "local-preview",
+          "checksum": "a4f6881e3a4aabfe9bb27c242351bc762049c63836804211bc7d0c3909dace2b",
+          "file_size": 210263441,
+          "filename": "moomin-midsummer-madness-he-x-dub-0.2.0.zip",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "description": "Hebrew translation with niqqud and 3,846 Hebrew dialogue clips for Steam build 26887812 on Windows and macOS.",
+          "publish": false
         }
       ],
       "behavior": {
