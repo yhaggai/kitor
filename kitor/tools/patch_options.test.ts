@@ -48,3 +48,16 @@ test("Unavowed offers a single Hebrew patch, including for legacy installations"
   expect(selectedPatchOption(patches, [], "")?.version).toBe("0.2.0");
   expect(selectedPatchOption(patches, installed, "")?.language).toBe("he");
 });
+
+test("Moomin distinguishes the original voices from Hebrew dubbing", () => {
+  const game = registry.games.find((entry) => entry.scummvm_id === "moomin-midsummer-madness");
+  if (!game) throw new Error("Missing Moomin registry entry");
+  const languages = game.patches.map((patch) => patch.language);
+  expect(languages.map((language) => patchOptionLabel(language, languages))).toEqual([
+    "Hebrew with original voices",
+    "Hebrew with Hebrew voices",
+  ]);
+  expect(game.patches[1].publish).toBe(false);
+  expect(selectedPatchOption(game.patches, [], "")?.language).toBe("he");
+  expect(selectedPatchOption(game.patches, [], "he-x-dub")?.language).toBe("he-x-dub");
+});

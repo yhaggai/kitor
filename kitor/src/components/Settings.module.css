@@ -1,0 +1,35 @@
+.nativeSettings {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 40px;
+}
+@media (max-width: 700px) {
+  .nativeSettings {
+    padding: 20px;
+  }
+}
+
+.nativeSettings > :global(.rounded-lg) {
+  position: relative;
+}
+.nativeSettings > :global(.rounded-lg) > :global(.p-6):first-child {
+  padding-inline-end: 88px;
+}
+.nativeSettings [data-manage-menu] {
+  position: static;
+}
+.nativeSettings [data-manage-trigger] {
+  position: absolute;
+  inset-inline-end: 24px;
+  top: 24px;
+}
+.nativeSettings [data-manage-dropdown] {
+  top: 76px;
+  inset-inline-end: 24px;
+  display: grid;
+  gap: 8px;
+}
+.nativeSettings [data-manage-dropdown] > button {
+  width: 100%;
+  justify-content: flex-start;
+}

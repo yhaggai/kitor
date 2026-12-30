@@ -1,0 +1,23 @@
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  color: var(--kt-muted);
+}
+.status > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+.ready {
+  color: var(--kt-success);
+}
+.available {
+  color: var(--kt-accent);
+}
+.attention {
+  color: var(--kt-danger);
+}

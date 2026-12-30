@@ -2,6 +2,7 @@ import { RotateCcw, ZoomIn, ZoomOut } from "lucide-react";
 import { useRef, useState } from "react";
 import { useTranslation } from "../i18n";
 import type { GameSummary } from "../types";
+import styles from "./GameBox.module.css";
 import { type GameBoxLanguage, GameCover } from "./GameCover";
 
 /** Interactive bilingual box viewer used in the inspection modal. */
@@ -15,10 +16,10 @@ export function GameBox({ game }: { game: GameSummary }) {
   const changeZoom = (delta: number) =>
     setZoom((value) => Math.min(150, Math.max(75, value + delta)));
   return (
-    <div className="kt-box-viewer">
+    <div className={styles.boxViewer}>
       <button
         type="button"
-        className="kt-box-rotate"
+        className={styles.boxRotate}
         aria-label={t("Rotate {0} game box", [game.title])}
         aria-describedby={`box-help-${game.id}`}
         onKeyDown={(event) => {
@@ -55,7 +56,7 @@ export function GameBox({ game }: { game: GameSummary }) {
       >
         <GameCover game={game} language={language} rotation={rotation} zoom={zoom} />
       </button>
-      <fieldset className="kt-box-languages" aria-label={t("Box cover language")}>
+      <fieldset className={styles.boxLanguages} aria-label={t("Box cover language")}>
         {(["he", "en"] as const).map((side) => (
           <button
             key={side}
@@ -71,7 +72,7 @@ export function GameBox({ game }: { game: GameSummary }) {
           </button>
         ))}
       </fieldset>
-      <div className="kt-box-tools">
+      <div className={styles.boxTools}>
         <button
           type="button"
           aria-label={t("Zoom out")}
@@ -100,7 +101,7 @@ export function GameBox({ game }: { game: GameSummary }) {
           <RotateCcw size={16} />
         </button>
       </div>
-      <p className="kt-box-help" id={`box-help-${game.id}`}>
+      <p className={styles.boxHelp} id={`box-help-${game.id}`}>
         {t("Drag to rotate · Arrow keys to turn · + / − to zoom")}{" "}
       </p>
     </div>

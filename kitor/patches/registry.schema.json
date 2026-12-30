@@ -571,7 +571,8 @@
                   "type": "string",
                   "enum": [
                     "he",
-                    "he-x-nikud"
+                    "he-x-nikud",
+                    "he-x-dub"
                   ]
                 },
                 "version": {
@@ -986,7 +987,8 @@
                                   "type": "string",
                                   "enum": [
                                     "he",
-                                    "he-x-nikud"
+                                    "he-x-nikud",
+                                    "he-x-dub"
                                   ]
                                 },
                                 "args": {
@@ -1213,7 +1215,8 @@
                                       "type": "string",
                                       "enum": [
                                         "he",
-                                        "he-x-nikud"
+                                        "he-x-nikud",
+                                        "he-x-dub"
                                       ]
                                     },
                                     "args": {
@@ -1445,7 +1448,8 @@
                                       "type": "string",
                                       "enum": [
                                         "he",
-                                        "he-x-nikud"
+                                        "he-x-nikud",
+                                        "he-x-dub"
                                       ]
                                     },
                                     "args": {
@@ -1677,7 +1681,8 @@
                                       "type": "string",
                                       "enum": [
                                         "he",
-                                        "he-x-nikud"
+                                        "he-x-nikud",
+                                        "he-x-dub"
                                       ]
                                     },
                                     "args": {
@@ -1907,7 +1912,8 @@
                                   "type": "string",
                                   "enum": [
                                     "he",
-                                    "he-x-nikud"
+                                    "he-x-nikud",
+                                    "he-x-dub"
                                   ]
                                 },
                                 "args": {

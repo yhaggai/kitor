@@ -13,6 +13,7 @@ import { useGogLibrary } from "@/store/gog";
 import { useGogDownload } from "@/store/gogDownload";
 import { useGogInstallFlow } from "@/store/gogInstallFlow";
 import { useAppStore } from "@/store/store";
+import styles from "./GogInstallFlowDialog.module.css";
 
 export function GogInstallFlowDialog() {
   const { t, language } = useTranslation();
@@ -220,9 +221,9 @@ export function GogInstallFlowDialog() {
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <DialogContent className="gog-installer" dir={language === "he" ? "rtl" : "ltr"}>
+      <DialogContent className={styles.gogInstaller} dir={language === "he" ? "rtl" : "ltr"}>
         {showSteps && (
-          <ol className="gog-installer-steps" aria-label={t("Game installation")}>
+          <ol className={styles.gogInstallerSteps} aria-label={t("Game installation")}>
             {steps.map((step, i) => {
               const done = complete || i < index;
               const current = !complete && i === index;
@@ -231,7 +232,7 @@ export function GogInstallFlowDialog() {
                 <li
                   key={step}
                   aria-current={current ? "step" : undefined}
-                  className={done ? "is-complete" : current ? "is-current" : ""}
+                  className={done ? styles.isComplete : current ? styles.isCurrent : ""}
                 >
                   <Icon
                     aria-hidden="true"
@@ -243,12 +244,12 @@ export function GogInstallFlowDialog() {
             })}
           </ol>
         )}
-        <div className="gog-installer-main">
-          <div className="gog-installer-status" aria-live="polite">
+        <div className={styles.gogInstallerMain}>
+          <div className={styles.gogInstallerStatus} aria-live="polite">
             {complete && !failure && (
               <CheckCircle2 className="h-9 w-9 text-green-500" aria-hidden="true" />
             )}
-            <div className="gog-installer-heading">
+            <div className={styles.gogInstallerHeading}>
               <DialogTitle>
                 {cancelled
                   ? t("Installation cancelled")
@@ -308,10 +309,10 @@ export function GogInstallFlowDialog() {
                 aria-valuemin={0}
                 aria-valuemax={100}
                 aria-valuenow={percentage ?? undefined}
-                className="gog-installer-progress"
+                className={styles.gogInstallerProgress}
               >
                 <div
-                  className={percentage === null ? "steam-download-indicator" : ""}
+                  className={percentage === null ? styles.steamDownloadIndicator : ""}
                   style={{
                     width: percentage === null ? "33%" : `${percentage}%`,
                   }}
@@ -332,7 +333,7 @@ export function GogInstallFlowDialog() {
               </p>
             )}
           </div>
-          <div className="gog-installer-actions">
+          <div className={styles.gogInstallerActions}>
             {complete ? (
               <Button onClick={() => void play()} disabled={launchActive}>
                 {t("Play the game")}

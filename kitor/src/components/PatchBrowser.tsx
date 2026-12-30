@@ -10,7 +10,12 @@ import GameDetails from "@/components/GameDetails";
 import RelatedGames from "@/components/RelatedGames";
 import { Button } from "@/components/ui/button";
 import { usePatchBrowserState } from "@/hooks/usePatchBrowserState";
-import { type CatalogGame, catalogGameSummary, patchSummary } from "@/lib/presentation";
+import {
+  type CatalogGame,
+  catalogGameSummary,
+  discoveryPatches,
+  patchSummary,
+} from "@/lib/presentation";
 import { recentlyPlayed } from "@/lib/recentlyPlayed";
 
 import { type Game, type Patch, useAppStore } from "@/store/store";
@@ -121,7 +126,7 @@ export default function PatchBrowser({ navigationResetKey }: { navigationResetKe
           };
         });
 
-        actions.setPatches(patchesWithStatus);
+        actions.setPatches(discoveryPatches(patchesWithStatus));
       } catch (error) {
         setFailure(String(error));
         console.error("Failed to load patches:", error);

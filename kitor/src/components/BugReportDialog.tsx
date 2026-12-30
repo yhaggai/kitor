@@ -22,6 +22,7 @@ import {
   reportBody,
   SCREENSHOT_TYPES,
 } from "@/lib/bugReport";
+import requestFieldStyles from "./RequestField.module.css";
 
 function Screenshot({ file, onRemove }: { file: File; onRemove: () => void }) {
   const { t } = useTranslation();
@@ -162,8 +163,7 @@ export default function BugReportDialog({
     }
   }
 
-  const fieldClass =
-    "kt-request-field w-full rounded-md border border-input bg-background px-3 py-2 text-sm";
+  const fieldClass = `${requestFieldStyles.requestField} w-full rounded-md border border-input bg-background px-3 py-2 text-sm`;
   return (
     <Dialog
       open={open}
@@ -297,6 +297,7 @@ export default function BugReportDialog({
               <div className="grid grid-cols-3 gap-2">
                 {files.map((file, index) => (
                   <Screenshot
+                    // biome-ignore lint/suspicious/noArrayIndexKey: Attachments can share a filename and modification time.
                     key={`${file.name}-${file.lastModified}-${index}`}
                     file={file}
                     onRemove={() => setFiles(files.filter((_, i) => i !== index))}

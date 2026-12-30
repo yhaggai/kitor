@@ -25,6 +25,8 @@ import { useGogInstallFlow } from "@/store/gogInstallFlow";
 import { useNativeSteam } from "@/store/nativeSteam";
 import { useSteamStore } from "@/store/steam";
 import { type Game, useAppStore } from "@/store/store";
+import styles from "./CatalogGameActions.module.css";
+import gameActionsStyles from "./GameActions.module.css";
 
 type CatalogGameActionsProps = {
   scummvmId: string;
@@ -197,13 +199,13 @@ export function CatalogGameActions({
   }
 
   return (
-    <div className="kt-game-actions">
+    <div className={gameActionsStyles.gameActions}>
       {gogId || steamAppId ? (
-        <div className="kt-install-split">
+        <div className={styles.installSplit}>
           <button
             type="button"
             dir="auto"
-            className="kt-game-action kt-game-action--solid inline-flex items-center justify-center gap-2"
+            className={`${gameActionsStyles.gameAction} ${gameActionsStyles.gameActionSolid} inline-flex items-center justify-center gap-2`}
             onClick={() => void selectStore(primaryStore)}
             disabled={opening || waitingForSteam}
             aria-busy={waitingForSteam || undefined}
@@ -222,7 +224,7 @@ export function CatalogGameActions({
               <DropdownMenu.Trigger asChild>
                 <button
                   type="button"
-                  className="kt-game-action kt-install-arrow"
+                  className={`${gameActionsStyles.gameAction} ${styles.installArrow}`}
                   aria-label={t("Choose an install source")}
                   disabled={opening}
                 >
@@ -263,7 +265,7 @@ export function CatalogGameActions({
       ) : addToCartUrl ? (
         <button
           type="button"
-          className="kt-game-action kt-game-action--solid"
+          className={`${gameActionsStyles.gameAction} ${gameActionsStyles.gameActionSolid}`}
           onClick={() => void openUrl(addToCartUrl).catch((err) => setError(String(err)))}
         >
           {t("Get the game")}
@@ -279,21 +281,21 @@ export function CatalogGameActions({
         {t(refreshing ? "Looking for the installed game…" : "Refresh game")}
       </Button>
       {installationNotFound && (
-        <p role="status" className="kt-game-action-status">
+        <p role="status" className={gameActionsStyles.gameActionStatus}>
           {t("Kitor couldn't find the game installation.")}
         </p>
       )}
       {!ownsGog && !ownsSteam && (
         <button
           type="button"
-          className="kt-game-action kt-game-action--own"
+          className={`${gameActionsStyles.gameAction} ${gameActionsStyles.gameActionOwn}`}
           onClick={() => setAddOpen(true)}
         >
           {t("I already have the game")}
         </button>
       )}
       {error && (
-        <p role="alert" className="kt-game-action-status">
+        <p role="alert" className={gameActionsStyles.gameActionStatus}>
           {error}
         </p>
       )}

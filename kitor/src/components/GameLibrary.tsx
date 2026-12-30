@@ -1,4 +1,5 @@
 import { CollectionView, useGameNavigation, useTranslation } from "@kitor/ui";
+import flowDialogStyles from "@kitor/ui/components/FlowDialog.module.css";
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import { invoke } from "@tauri-apps/api/core";
 import { open } from "@tauri-apps/plugin-dialog";
@@ -192,7 +193,7 @@ export default function GameLibrary({ onRefresh, navigationResetKey }: GameLibra
           games={games.map(gameSummary)}
           onOpen={navigation.open}
           toolbar={
-            <div className="kt-flow-actions">
+            <div data-flow-actions className={flowDialogStyles.flowActions}>
               <Button variant="outline" onClick={checkUpdates} disabled={checkingUpdates}>
                 {checkingUpdates ? t("Checking…") : t("Check Translation Updates")}
               </Button>
@@ -214,6 +215,7 @@ export default function GameLibrary({ onRefresh, navigationResetKey }: GameLibra
                   <BugReportDialog details={scanWarnings.join("\n")} />
                   <ul>
                     {scanWarnings.map((warning, i) => (
+                      // biome-ignore lint/suspicious/noArrayIndexKey: A scan can report the same warning more than once.
                       <li key={`${i}-${warning}`}>{warning}</li>
                     ))}
                   </ul>

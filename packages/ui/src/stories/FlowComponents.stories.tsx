@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { useState } from "react";
 import { expect, fn, userEvent, within } from "storybook/test";
+import flowDialogStyles from "../components/FlowDialog.module.css";
 import { ActionCard, Button, FlowDialog, ManageMenu, OperationProgress } from "../index";
 
 function ComponentsDemo() {
@@ -11,10 +12,10 @@ function ComponentsDemo() {
         title="Game management"
         description="Secondary actions live behind the gear button."
       >
-        <div className="kt-flow-actions">
+        <div data-flow-actions className={flowDialogStyles.flowActions}>
           <Button onClick={fn()}>Play in Hebrew</Button>
           <ManageMenu>
-            <div className="kt-flow-actions">
+            <div data-flow-actions className={flowDialogStyles.flowActions}>
               <Button variant="secondary" onClick={fn()}>
                 Open game folder
               </Button>

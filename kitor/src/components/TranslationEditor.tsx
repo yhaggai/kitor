@@ -13,9 +13,9 @@ import {
   setTranslationCell,
   unpointHebrew,
 } from "@/lib/translationVariants";
-import "./TranslationEditor.css";
 import { type Contributor, useContributor } from "@/store/contributor";
 import type { ContributionCatalog } from "./TranslationContributionButton";
+import styles from "./TranslationEditor.module.css";
 
 type Row = {
   key: string;
@@ -521,7 +521,7 @@ export default function TranslationEditor({
     >
       <DialogContent
         dir={language === "he" ? "rtl" : "ltr"}
-        className="translation-editor"
+        className={styles.translationEditor}
         style={{ "--translation-text-size-offset": `${textSizeOffset}px` } as CSSProperties}
         onKeyDown={(event) => {
           if (
@@ -553,9 +553,11 @@ export default function TranslationEditor({
         }}
         onInteractOutside={(e) => e.preventDefault()}
       >
-        <div className="translation-heading">
+        <div className={styles.translationHeading}>
           <div>
-            <span className="translation-eyebrow">{t("COMMUNITY TRANSLATIONS · EXPERIMENT")}</span>
+            <span className={styles.translationEyebrow}>
+              {t("COMMUNITY TRANSLATIONS · EXPERIMENT")}
+            </span>
             <DialogTitle>
               {drifter
                 ? t("The Drifter — improve the Hebrew translation")
@@ -566,7 +568,7 @@ export default function TranslationEditor({
               {t("Find a line, edit your correction, then review and send a draft pull request.")}
             </DialogDescription>
           </div>
-          <div className="translation-font-controls">
+          <div className={styles.translationFontControls}>
             <Button
               type="button"
               variant="outline"
@@ -591,7 +593,7 @@ export default function TranslationEditor({
             </Button>
           </div>
         </div>
-        <p className="translation-notice">
+        <p className={styles.translationNotice}>
           {t(
             catalogId === "drifter"
               ? "This first POC edits Drifter’s stored text format: Hebrew is in display order. It does not install a patch or publish a release."
@@ -601,12 +603,12 @@ export default function TranslationEditor({
           )}
         </p>
         {speechError && !preview && (
-          <p role="alert" className="translation-error">
+          <p role="alert" className={styles.translationError}>
             {t(speechError)}
           </p>
         )}
         {(error || closeError) && (
-          <p role="alert" className="translation-error">
+          <p role="alert" className={styles.translationError}>
             {closeError
               ? t("Could not save the draft: {0}. Fix the correction before closing.", [closeError])
               : error}
@@ -614,7 +616,7 @@ export default function TranslationEditor({
         )}
         {sessionExpired && (
           <div className="space-y-2">
-            <p role="alert" className="translation-error">
+            <p role="alert" className={styles.translationError}>
               {t("Your session expired. Sign in again to send your corrections.")}
             </p>
             {signInError && <p role="alert">{t(signInError)}</p>}
@@ -631,14 +633,14 @@ export default function TranslationEditor({
           </div>
         )}
         {draft?.source_warning && (
-          <p role="status" className="translation-error">
+          <p role="status" className={styles.translationError}>
             {t("Showing the saved source snapshot.")} {t(draft.source_warning)}
           </p>
         )}
         {draft && !preview && (
           <>
-            <div className="translation-toolbar">
-              <label className="translation-search">
+            <div className={styles.translationToolbar}>
+              <label className={styles.translationSearch}>
                 <Search size={16} />
                 <input
                   aria-label={t("Search subtitles")}
@@ -716,8 +718,12 @@ export default function TranslationEditor({
                 <Redo2 size={16} />
               </Button>
             </div>
-            <div className="translation-workspace">
-              <aside ref={list} className="translation-lines" aria-label={t("Translation lines")}>
+            <div className={styles.translationWorkspace}>
+              <aside
+                ref={list}
+                className={styles.translationLines}
+                aria-label={t("Translation lines")}
+              >
                 {filtered.slice(0, visibleLimit).map(({ regular: item, pointed }, index) => (
                   <button
                     type="button"
@@ -742,9 +748,9 @@ export default function TranslationEditor({
                 {!filtered.length && <p>{t("No matching lines")}</p>}
               </aside>
               {row && (
-                <section className="translation-line-detail">
+                <section className={styles.translationLineDetail}>
                   {line.pointed && (
-                    <div className="translation-word-actions">
+                    <div className={styles.translationWordActions}>
                       {[false, true].map((pointed) => (
                         <Button
                           key={String(pointed)}
@@ -795,7 +801,7 @@ export default function TranslationEditor({
                     </details>
                   )}
                   {catalogId !== "drifter" && (
-                    <div className="translation-word-actions">
+                    <div className={styles.translationWordActions}>
                       <Button
                         variant="outline"
                         size="sm"
@@ -819,7 +825,7 @@ export default function TranslationEditor({
                           "Selecting a word sends this line to Dicta for contextual niqqud suggestions."
                         )}
                       </small>
-                      <div dir="rtl" className="translation-words">
+                      <div dir="rtl" className={styles.translationWords}>
                         {words.map(({ 0: token, index }) =>
                           /^[א-ת]/u.test(token) ? (
                             <button
@@ -837,7 +843,7 @@ export default function TranslationEditor({
                       </div>
                       {word && wordOffset !== null && (
                         <>
-                          <div className="translation-word-actions" dir="rtl">
+                          <div className={styles.translationWordActions} dir="rtl">
                             {options.map((option) => (
                               <Button
                                 key={option}
@@ -875,7 +881,7 @@ export default function TranslationEditor({
           </>
         )}
         {preview && !pr && (
-          <div className="translation-review">
+          <div className={styles.translationReview}>
             <h3>{reviewLabel(preview.changes.length)}</h3>
             <p>
               {t(
@@ -884,7 +890,7 @@ export default function TranslationEditor({
             </p>
             {drifter && (
               <>
-                <label className="translation-email-opt-in">
+                <label className={styles.translationEmailOptIn}>
                   <input
                     type="checkbox"
                     checked={emailOptIn}
@@ -893,7 +899,7 @@ export default function TranslationEditor({
                   />
                   {t("Email me when my contribution is approved and included in a patch.")}
                 </label>
-                <p className="translation-email-disclosure">
+                <p className={styles.translationEmailDisclosure}>
                   {t(
                     "Optional. You can contribute without emails. If selected, Kitor stores your verified Google email privately and uses Resend to deliver these updates. Each email includes a link to stop contribution emails. Selecting this again resumes emails for this new contribution."
                   )}
@@ -906,16 +912,16 @@ export default function TranslationEditor({
                   {change.english || change.context}
                   {change.variant && " · " + t(change.variant)}
                 </p>
-                <div className="translation-before" dir="auto">
+                <div className={styles.translationBefore} dir="auto">
                   − {change.before}
                 </div>
-                <div className="translation-after" dir="auto">
+                <div className={styles.translationAfter} dir="auto">
                   + {change.after}
                 </div>
               </article>
             ))}
             {!pr && (
-              <div className="translation-auth">
+              <div className={styles.translationAuth}>
                 <h3>{t("Contributing as {0}", [contributor.name])}</h3>
                 <p>
                   {t("Public contributor ID: {0}. Your email stays private.", [contributor.id])}
@@ -934,8 +940,11 @@ export default function TranslationEditor({
           </div>
         )}
         {pr && (
-          <section className="translation-celebration" aria-labelledby="contribution-success-title">
-            <div className="translation-confetti" aria-hidden="true">
+          <section
+            className={styles.translationCelebration}
+            aria-labelledby="contribution-success-title"
+          >
+            <div className={styles.translationConfetti} aria-hidden="true">
               {Array.from({ length: 48 }, (_, i) => (
                 <i
                   // biome-ignore lint/suspicious/noArrayIndexKey: Fixed decorative particles never reorder.
@@ -951,13 +960,15 @@ export default function TranslationEditor({
                 />
               ))}
             </div>
-            <div className="translation-celebration-content">
-              <span className="translation-celebration-emoji" aria-hidden="true">
+            <div className={styles.translationCelebrationContent}>
+              <span className={styles.translationCelebrationEmoji} aria-hidden="true">
                 🎉
               </span>
-              <span className="translation-eyebrow">{t("A LITTLE EDIT. A BETTER ADVENTURE.")}</span>
+              <span className={styles.translationEyebrow}>
+                {t("A LITTLE EDIT. A BETTER ADVENTURE.")}
+              </span>
               <h3 id="contribution-success-title">{t("Your contribution is in!")}</h3>
-              <p className="translation-celebration-thanks">
+              <p className={styles.translationCelebrationThanks}>
                 {t("Thank you for helping improve the Hebrew translation of {0}.", [catalog.title])}
               </p>
               <p>
@@ -967,7 +978,7 @@ export default function TranslationEditor({
                     : "Your corrections are ready for review. Once approved for release, they can be included in the next patch version."
                 )}
               </p>
-              <div className="translation-celebration-next">
+              <div className={styles.translationCelebrationNext}>
                 <strong>{t("What happens next?")}</strong>
                 <p>
                   {t(
@@ -981,9 +992,9 @@ export default function TranslationEditor({
             </div>
           </section>
         )}
-        <div className="translation-footer">
+        <div className={styles.translationFooter}>
           <div aria-live="polite">
-            <span className={saved ? "saved-dot" : "saving-dot"} /> {t(message)}
+            <span className={saved ? styles.savedDot : styles.savingDot} /> {t(message)}
             {draft && (
               <small>
                 {t("{0} lines · based on {1}", [
@@ -993,7 +1004,7 @@ export default function TranslationEditor({
               </small>
             )}
           </div>
-          <div className="translation-footer-actions">
+          <div className={styles.translationFooterActions}>
             {pr ? (
               <Button onClick={() => void close()}>{t("Done — thank you!")}</Button>
             ) : preview ? (
