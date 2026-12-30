@@ -145,5 +145,39 @@
       "altHe": "הוראות שימוש בעכבר במדריך המשחק בעברית",
       "sourceUrl": "https://github.com/yhaggai/kitor/blob/3e4be3ae9dc7fbc2bbad1c0d1595cc0fc57ab87b/patches-workspace/primordia/he/GALLERY.md"
     }
+  ],
+  "fran-bow": [
+    {
+      "src": "https://assets.kitor.click/screenshots/fran-bow/573df40dd9b8e9a2.jpg",
+      "alt": "Hebrew menu buttons on a notebook page",
+      "altHe": "כפתורי התפריט בעברית על דף המחברת של פראן",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/bece395bb7a1326b9c48132b086b87fd858252ea/patches-workspace/fran-bow/he/README.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/fran-bow/60688d92081a370c.jpg",
+      "alt": "Hebrew content warning beside the family photograph",
+      "altHe": "אזהרת תוכן בעברית לצד התצלום המשפחתי של פראן",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/bece395bb7a1326b9c48132b086b87fd858252ea/patches-workspace/fran-bow/he/README.md"
+    }
+  ],
+  "four-last-things": [
+    {
+      "src": "https://assets.kitor.click/screenshots/four-last-things/326cfc9777045f0c.jpg",
+      "alt": "Hebrew title banner and main menu",
+      "altHe": "כותרת המשחק והתפריט הראשי בעברית",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/bece395bb7a1326b9c48132b086b87fd858252ea/patches-workspace/four-last-things/he/README.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/four-last-things/b5a722fe048a6bf0.jpg",
+      "alt": "The seven sins on a handwritten Hebrew checklist",
+      "altHe": "רשימת שבעת החטאים בכתב יד עברי",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/bece395bb7a1326b9c48132b086b87fd858252ea/patches-workspace/four-last-things/he/README.md"
+    },
+    {
+      "src": "https://assets.kitor.click/screenshots/four-last-things/9f961c22fefa7821.jpg",
+      "alt": "Hebrew signposts at the crossroads",
+      "altHe": "שלטי הכוונה בעברית בצומת הדרכים",
+      "sourceUrl": "https://github.com/yhaggai/kitor/blob/bece395bb7a1326b9c48132b086b87fd858252ea/patches-workspace/four-last-things/he/README.md"
+    }
   ]
 }
