@@ -2,6 +2,7 @@
   "games": [
     {
       "scummvm_id": "stasis",
+      "added_on": "2026-12-30",
       "title": "STASIS",
       "title_he": "סְטֵייסִיס",
       "steam_app_id": 380150,
@@ -436,10 +437,16 @@
     },
     {
       "scummvm_id": "frog-detective-1",
+      "tags": [
+        "indie",
+        "comedy",
+        "detective"
+      ],
       "added_on": "2026-12-28",
       "title": "Frog Detective 1: The Haunted Island",
       "title_he": "צפרדע בלש 1 – האי הרדוף",
       "steam_app_id": 963000,
+      "cover_url": "https://assets.kitor.click/covers/frog-detective-1/en/6434547046e8.jpg",
       "translation_beta": true,
       "platforms": {
         "windows": false,

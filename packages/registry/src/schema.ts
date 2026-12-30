@@ -233,7 +233,7 @@ export const ArtworkSchema = z.strictObject({
 export type RegistryArtwork = z.infer<typeof ArtworkSchema>;
 export const GameSchema = z.strictObject({
   scummvm_id: text,
-  added_on: date.nullish(),
+  added_on: date,
   steam_app_id: uint.max(4294967295).nullish(),
   title: text,
   title_he: nullableText,
