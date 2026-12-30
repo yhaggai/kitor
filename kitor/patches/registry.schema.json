@@ -963,7 +963,8 @@
                 "type": "string",
                 "enum": [
                   "game_directory",
-                  "drifter_user_data"
+                  "drifter_user_data",
+                  "comi_hd_profile"
                 ]
               },
               "launch": {

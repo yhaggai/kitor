@@ -260,6 +260,7 @@ impl GameBehavior {
     }
     pub fn install_target(&self, root: &Path) -> Result<PathBuf, String> {
         match self.target {
+            InstallTarget::ComiHdProfile => super::games::comi_hd::profile(root),
             InstallTarget::DrifterUserData if cfg!(target_os = "macos") => {
                 super::games::drifter_patch::macos_target(
                     &std::env::home_dir().ok_or("Cannot locate home directory")?,
@@ -269,6 +270,11 @@ impl GameBehavior {
         }
     }
     pub fn validate_install_target(&self, root: &Path) -> Result<PathBuf, String> {
+        if self.target == InstallTarget::ComiHdProfile {
+            let profile = self.install_target(root)?;
+            std::fs::create_dir_all(&profile).map_err(|e| e.to_string())?;
+            return Ok(profile);
+        }
         if matches!(self.target, InstallTarget::DrifterUserData) && cfg!(target_os = "macos") {
             super::games::drifter_patch::validate_macos_build(root)?;
         }

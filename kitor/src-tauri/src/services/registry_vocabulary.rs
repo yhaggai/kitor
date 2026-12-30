@@ -162,6 +162,8 @@ pub enum InstallTarget {
     GameDirectory,
     #[serde(rename = "drifter_user_data")]
     DrifterUserData,
+    #[serde(rename = "comi_hd_profile")]
+    ComiHdProfile,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize)]
