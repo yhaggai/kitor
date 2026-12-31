@@ -5,20 +5,11 @@
     "title": "Primordia",
     "label": "Hebrew with niqqud",
     "path": "patches-workspace/primordia/he/translation-catalog.csv",
-    "header": [
-      "id",
-      "context",
-      "english",
-      "hebrew"
-    ],
+    "header": ["id", "context", "english", "hebrew"],
     "key": 0,
-    "context": [
-      1
-    ],
+    "context": [1],
     "english": 2,
-    "editable": [
-      3
-    ],
+    "editable": [3],
     "skip": 1,
     "tokens": "^ *&[0-9]+ *|%[ds]|[0-9]+|\\*|\\[BLANK\\]|\\[|\\]|[A-Za-z]+"
   },
@@ -643,22 +634,12 @@
     "title": "Four Last Things",
     "label": "Hebrew",
     "path": "patches-workspace/four-last-things/he/catalog.csv",
-    "header": [
-      "id",
-      "scene",
-      "speaker",
-      "english",
-      "hebrew"
-    ],
+    "header": ["id", "scene", "speaker", "english", "hebrew"],
     "key": 0,
     "speaker": 2,
-    "context": [
-      1
-    ],
+    "context": [1],
     "english": 3,
-    "editable": [
-      4
-    ],
+    "editable": [4],
     "skip": 1,
     "locked_keys": [
       "3521",
@@ -704,5 +685,20 @@
       "5291"
     ],
     "tokens": "\\[[^\\]]+\\]|<[^>]+>|\\{[^}]+\\}|%[sd]|[0-9]+|\\n"
+  },
+  {
+    "id": "chaos-on-deponia",
+    "game": "chaos-on-deponia",
+    "title": "Chaos on Deponia",
+    "label": "Hebrew",
+    "path": "patches-workspace/chaos-on-deponia/he/translation-catalog.csv",
+    "header": ["key", "english", "hebrew"],
+    "key": 0,
+    "speaker": null,
+    "context": [],
+    "english": 1,
+    "editable": [2],
+    "skip": 1,
+    "tokens": "<[^>]*>|\\{[^}]*\\}|%[sdif]|\\d+|[\\r\\n\\t]"
   }
 ]

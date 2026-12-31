@@ -4,7 +4,17 @@ Steam app 220740, build 1499260. Windows depot 220741 manifest 36578079284394143
 
 The beta uses English audio and Hebrew text. The default Hebrew display includes the main menu sign, hints, dialogue, choices and interface labels. The package contains two append-only BSDIFF40 deltas and a sprite archive. Windows installs those files at the game root. macOS installs them under `Deponia2.app/Contents/Resources`. The original game files and QA logs are excluded. Video subtitles and additional background lettering still require review. No gallery images are included.
 
-Build from the repository root with Bun. The download builder hydrates the three inputs from the SHA-256-pinned R2 manifest.
+Edit the Hebrew column in [translation-catalog.csv](translation-catalog.csv). Keep the `key,english,hebrew` header, stable Visionaire IDs, English source text and control tokens such as `<pa>`, `<br/>` and `{*}`. Hebrew stays in logical reading order, including niqqud. The catalog has 19,701 mapped rows.
+
+Sprite and Lua rebuilds still need a supported Steam copy of the game and a local work directory. Set `KITOR_CHAOS_WORK` to that directory, or use the ignored `work/` folder beside these sources. Generated sprites, deltas, original extracts and QA logs stay out of Git.
+
+```sh
+npm ci
+npm run typecheck
+npm test
+```
+
+The download builder hydrates the packaged inputs from the SHA-256-pinned R2 manifest. From the repository root:
 
 ```sh
 KITOR_PACKAGE_GAMES=chaos-on-deponia bun kitor/tools/build_download_packages.ts

@@ -1,0 +1,21 @@
+{
+  "name": "chaos-on-deponia-he",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "26.15.1"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test *.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3",
+    "fengari": "0.1.5"
+  },
+  "dependencies": {
+    "csv-parse": "6.1.0",
+    "sharp": "0.35.6"
+  }
+}

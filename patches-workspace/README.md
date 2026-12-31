@@ -29,6 +29,7 @@ a catalog change into a patch using a supported copy of the game.
 | Moomin: Midsummer Madness | [Regular and niqqud text](moomin-midsummer-madness/he/catalog.csv)                                    | [Build notes](moomin-midsummer-madness/he/README.md)                      |
 | Open Roads (Windows beta) | [Dialogue and choices](open-roads/he/translation-catalog.csv)                                         | [Build notes](open-roads/he/DIALOGUE.md)                                  |
 | Space Quest 6 (prototype) | [Messages](sq6/he/translation-catalog.csv)                                                            | [Build notes](sq6/he/README.md)                                           |
+| Chaos on Deponia          | [Dialogue, interface and hints](chaos-on-deponia/he/translation-catalog.csv)                          | [Build notes](chaos-on-deponia/he/README.md)                              |
 
 ## Contract
 
