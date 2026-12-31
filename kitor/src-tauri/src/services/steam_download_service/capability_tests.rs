@@ -245,3 +245,46 @@ fn chaos_on_deponia_steam_capability_matches_windows_and_macos_recipes() {
     );
     assert!(!capabilities(220740, "deponia").supported);
 }
+
+#[test]
+fn satinav_steam_recipes_match_detection_and_launch() {
+    let registry: serde_json::Value =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry["games"].as_array().unwrap().iter()
+        .find(|g| g["scummvm_id"] == "chains-of-satinav").unwrap();
+    let products = bundled_products();
+    let product = products.iter().find(|p| p.app_id == 203830 && p.platform.is_none()).unwrap();
+    assert_eq!(product.depot_id, 203840);
+    assert_eq!(product.additional_depots, [203841]);
+    assert_eq!(product.platform, None);
+    assert!(product.copy_depot);
+    assert_eq!(product.games[0].id, "chains-of-satinav");
+    assert_eq!(game["steam_app_id"], product.app_id);
+    assert_eq!(game["platforms"]["windows"], true);
+    assert_eq!(game["platforms"]["linux"], false);
+    assert_eq!(game["platforms"]["osx"], true);
+    let layout = &game["behavior"]["detection"]["layouts"][1];
+    for file in layout["required_files"].as_array().unwrap() {
+        let path = format!("Satinav.app/{}", file.as_str().unwrap());
+        assert!(product.required_files.contains(&path));
+    }
+    for mode in ["original", "patched"] {
+        let command = &game["behavior"]["launch"][mode]["commands"]["osx"];
+        let program = format!("Satinav.app/{}", command["program"].as_str().unwrap());
+        assert_eq!(product.executable_paths, [program]);
+        assert_eq!(command["working_directory"], "bundle_resources");
+    }
+    let windows = products.iter().find(|p| p.app_id == 203830 && p.platform.as_deref() == Some("windows")).unwrap();
+    assert_eq!(windows.depot_id, 203837);
+    assert_eq!(windows.additional_depots, [203831]);
+    assert!(windows.copy_depot);
+    assert_eq!(windows.games[0].id, "chains-of-satinav");
+    let windows_layout = &game["behavior"]["detection"]["layouts"][2];
+    for path in windows_layout["required_files"].as_array().unwrap() {
+        assert!(windows.required_files.iter().any(|file| file == path.as_str().unwrap()));
+    }
+    for mode in ["original", "patched"] {
+        assert_eq!(game["behavior"]["launch"][mode]["commands"]["windows"]["program"], "satinav.exe");
+    }
+    assert_eq!(capabilities(203830, "chains-of-satinav").supported, cfg!(any(target_os = "macos", target_os = "windows")));
+}

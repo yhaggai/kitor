@@ -485,6 +485,17 @@
       "title": "כאוס בדפוניה"
     }
   },
+  "chains-of-satinav": {
+    "en": {
+      "title": "The Dark Eye: Chains of Satinav",
+      "src": "https://assets.kitor.click/covers/chains-of-satinav/en/4782a1f1a6cd.webp"
+    },
+    "he": {
+      "title": "העין האפלה – שלשלאות סַטִינָב",
+      "src": "https://assets.kitor.click/covers/chains-of-satinav/he/4aa040b6f86d.webp",
+      "fallbackSrc": "https://assets.kitor.click/covers/chains-of-satinav/en/4782a1f1a6cd.webp"
+    }
+  },
   "deponia": {
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/deponia/en/7fd233e557e3.webp",
