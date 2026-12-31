@@ -3,6 +3,19 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { GameCover } from "../../packages/ui/src/components/GameCover";
 import { getCatalogCovers, getCoverSrc } from "../src/lib/utils";
 
+test("GameCover imports its own CSS module", async () => {
+  const source = await Bun.file(
+    new URL("../../packages/ui/src/components/GameCover.tsx", import.meta.url)
+  ).text();
+  const styles = await Bun.file(
+    new URL("../../packages/ui/src/components/GameCover.module.css", import.meta.url)
+  ).text();
+  expect(source).toContain('import styles from "./GameCover.module.css";');
+  for (const className of ["stage", "box", "shadow", "face", "cover", "art", "placeholder"]) {
+    expect(styles).toContain(`.${className}`);
+  }
+});
+
 test("retired desktop artwork falls back to the game title", () => {
   const cover = getCoverSrc("/drifter-en.jpg");
   const covers = getCatalogCovers("unknown-game");
