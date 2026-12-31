@@ -6876,12 +6876,12 @@
       "translation_beta": true,
       "discover_without_patch": true,
       "platforms": {
-        "windows": false,
+        "windows": true,
         "osx": true,
         "linux": false
       },
       "detection_patterns": {
-        "unique_files": ["Deponia2.app/Contents/MacOS/Chaos on Deponia"],
+        "unique_files": ["Deponia2.app/Contents/MacOS/Chaos on Deponia", "deponia2.exe"],
         "file_patterns": []
       },
       "behavior": {
@@ -6981,6 +6981,36 @@
               ],
               "ancestor": 3,
               "selected_name": "Resources"
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "deponia2.exe",
+                "steam_api.dll",
+                "SDL2.dll",
+                "data.vis",
+                "config.ini",
+                "lua/io.lua",
+                "lua/voices_EN.lua",
+                "scenes/scene.vs000",
+                "characters/character.vc000",
+                "videos/video.vv000"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "deponia2.exe",
+                  "algorithm": "sha256",
+                  "values": ["f3a4802e8ffb3027e44ac80d228ec54587830324a6b706edf3853216a7fff904"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "data.vis",
+                  "algorithm": "sha256",
+                  "values": ["7b36ae550eeecf347c4302844754c2728ccc421849961dfe32f44aa255654eac"]
+                }
+              ]
             }
           ]
         },
@@ -6988,6 +7018,24 @@
           "original": {
             "validate_on_import": true,
             "commands": {
+              "windows": {
+                "program": "deponia2.exe",
+                "env": {
+                  "SteamAppId": "220740",
+                  "SteamGameId": "220740"
+                },
+                "required_files": [
+                  "steam_api.dll",
+                  "SDL2.dll",
+                  "data.vis",
+                  "config.ini",
+                  "lua/io.lua",
+                  "lua/voices_EN.lua",
+                  "scenes/scene.vs000",
+                  "characters/character.vc000",
+                  "videos/video.vv000"
+                ]
+              },
               "osx": {
                 "root": "app_bundle",
                 "bundle_name": "Deponia2.app",
@@ -7015,6 +7063,24 @@
           "patched": {
             "validate_on_import": true,
             "commands": {
+              "windows": {
+                "program": "deponia2.exe",
+                "env": {
+                  "SteamAppId": "220740",
+                  "SteamGameId": "220740"
+                },
+                "required_files": [
+                  "steam_api.dll",
+                  "SDL2.dll",
+                  "data.vis",
+                  "config.ini",
+                  "lua/io.lua",
+                  "lua/voices_EN.lua",
+                  "scenes/scene.vs000",
+                  "characters/character.vc000",
+                  "videos/video.vv000"
+                ]
+              },
               "osx": {
                 "root": "app_bundle",
                 "bundle_name": "Deponia2.app",
@@ -7047,8 +7113,20 @@
           "version": "0.1.0-beta.4-download1",
           "release_revision": 2,
           "author": "Kitor",
-          "description": "גרסת בטא בעברית עם דיבוב באנגלית. בחרו בטקסט בעברית בתפריט הראשי. גרסה זו מיועדת למהדורת Steam למק.",
+          "description": "גרסת בטא בעברית עם דיבוב באנגלית. בחרו בטקסט בעברית בתפריט הראשי. גרסה זו מיועדת למהדורות Steam לחלונות ולמק.",
           "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": "1499260",
+              "depot_id": "220741",
+              "manifest_id": "3657807928439414344",
+              "evidence": "patches-workspace/chaos-on-deponia/he/README.md",
+              "match_files": {
+                "deponia2.exe": "f3a4802e8ffb3027e44ac80d228ec54587830324a6b706edf3853216a7fff904",
+                "data.vis": "7b36ae550eeecf347c4302844754c2728ccc421849961dfe32f44aa255654eac"
+              }
+            },
             {
               "store": "steam",
               "platform": "osx",
@@ -7065,8 +7143,8 @@
           "source_type": "github",
           "filename": "chaos-on-deponia-he-0.1.0-beta.4-download1.zip",
           "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-chaos-on-deponia-he-v0.1.0-beta.4-download1/chaos-on-deponia-he-0.1.0-beta.4-download1.zip",
-          "checksum": "d08c60da73bcc317f32aa8b3243ea6d80ecbf0e016c5ff10e23ba8068f80decf",
-          "file_size": 70026023,
+          "checksum": "08c2349e424602ed53a620f12b0eb54c21c3c0755d5c29ee14c747beeee22a48",
+          "file_size": 140051900,
           "install_manifest": "patch.json"
         }
       ],

@@ -1,8 +1,8 @@
 # Chaos on Deponia Hebrew beta
 
-Steam app 220740, macOS build 1499260. Depot 220751 manifest 971671553140176935 supplies game data. Depot 220752 manifest 5184475943799254717 supplies the runtime. The 351 files matched the Steam depot manifests. The registry pins the executable and data.vis. The patch also checks the original hashes of io.lua and voices_EN.lua.
+Steam app 220740, build 1499260. Windows depot 220741 manifest 3657807928439414344 supplies game data and depot 220742 manifest 6763240825786227064 supplies the runtime. macOS depot 220751 manifest 971671553140176935 supplies game data and depot 220752 manifest 5184475943799254717 supplies the runtime. The Windows and macOS `lua/io.lua`, `lua/voices_EN.lua` and `data.vis` files matched byte for byte. The registry pins each platform executable and `data.vis`. The patch also checks the original hashes of `io.lua` and `voices_EN.lua`.
 
-The beta uses English audio and Hebrew text. The default Hebrew display includes the main menu sign, hints, dialogue, choices and interface labels. The package contains two append-only BSDIFF40 deltas and a sprite archive. The original game files and QA logs are excluded. Video subtitles and additional background lettering still require review. No gallery images are included.
+The beta uses English audio and Hebrew text. The default Hebrew display includes the main menu sign, hints, dialogue, choices and interface labels. The package contains two append-only BSDIFF40 deltas and a sprite archive. Windows installs those files at the game root. macOS installs them under `Deponia2.app/Contents/Resources`. The original game files and QA logs are excluded. Video subtitles and additional background lettering still require review. No gallery images are included.
 
 Build from the repository root with Bun. The download builder hydrates the three inputs from the SHA-256-pinned R2 manifest.
 
@@ -10,4 +10,4 @@ Build from the repository root with Bun. The download builder hydrates the three
 KITOR_PACKAGE_GAMES=chaos-on-deponia bun kitor/tools/build_download_packages.ts
 ```
 
-The download plan selects the macOS default edition. Windows and Linux require separate verification.
+The download plan selects the Windows and macOS default editions. Linux still requires separate verification.

@@ -2517,5 +2517,35 @@
     ],
     "executable_paths": ["Deponia2.app/Contents/MacOS/Chaos on Deponia"],
     "copy_depot": true
+  },
+  {
+    "app_id": 220740,
+    "depot_id": 220741,
+    "additional_depots": [220742],
+    "platform": "windows",
+    "title": "Chaos on Deponia",
+    "importer": "layout",
+    "cache_key": "220740-220741-220742-1499260",
+    "games": [
+      {
+        "id": "chaos-on-deponia",
+        "title": "Chaos on Deponia",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "deponia2.exe",
+      "steam_api.dll",
+      "SDL2.dll",
+      "data.vis",
+      "config.ini",
+      "lua/io.lua",
+      "lua/voices_EN.lua",
+      "scenes/scene.vs000",
+      "characters/character.vc000",
+      "videos/video.vv000"
+    ],
+    "copy_depot": true
   }
 ]

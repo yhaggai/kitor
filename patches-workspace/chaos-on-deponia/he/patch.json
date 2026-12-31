@@ -3,8 +3,46 @@
   "scummvm_id": "chaos-on-deponia",
   "language": "he",
   "version": "0.1.0-beta.4",
-  "filename": "chaos-on-deponia-he-0.1.0-beta.4-osx.zip",
+  "filename": "chaos-on-deponia-he-0.1.0-beta.4.zip",
   "platforms": {
+    "windows": {
+      "files": [
+        {
+          "path": "kitor-he/sprites.bin",
+          "operation": "create",
+          "installed_sha256": "4e21e65bf2f67537b12d386d2bfae97bf88cfd660a0b480f54db11070d887e8b",
+          "source": {
+            "kind": "copy",
+            "path": "payload/Deponia2.app/Contents/Resources/kitor-he/sprites.bin",
+            "sha256": "4e21e65bf2f67537b12d386d2bfae97bf88cfd660a0b480f54db11070d887e8b"
+          }
+        },
+        {
+          "path": "lua/io.lua",
+          "operation": "modify",
+          "original_sha256": "8c2b96d1d7dd53c4471020ef6e21acf79ce1c496774ed36c95263a858142c4cc",
+          "installed_sha256": "ad0e2a19087be10f2a919b73fcebdca7052dcf5be81afc9454ca60644baf0816",
+          "source": {
+            "kind": "bsdiff",
+            "path": "delta/lua/io.lua.bsdiff",
+            "sha256": "5ddf17c072780378035194fb593a987aad494a9758e0a2c55d181d302cdd7dbc",
+            "input": "lua/io.lua"
+          }
+        },
+        {
+          "path": "lua/voices_EN.lua",
+          "operation": "modify",
+          "original_sha256": "be53d8261721ab8f82f818e58042628670916b8ce7978aad8fd7e8ca30d81e93",
+          "installed_sha256": "cc74b692ad86a5d43723ea84da26ec41ee1cae0a9421e38be8fe70e9d924e998",
+          "source": {
+            "kind": "bsdiff",
+            "path": "delta/lua/voices_EN.lua.bsdiff",
+            "sha256": "9f9dd6a4b3daa43a7ac85928d7a5708e090da761c39057db8827111db892607c",
+            "input": "lua/voices_EN.lua"
+          }
+        }
+      ]
+    },
     "osx": {
       "files": [
         {
