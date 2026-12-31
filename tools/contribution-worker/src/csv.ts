@@ -135,7 +135,8 @@ export async function apply(
         (config.id !== "drifter" && /[\u202a-\u202e\u2066-\u2069]/.test(value)) ||
         ((config.id.startsWith("undertale") ||
           config.id === "unavowed" ||
-          config.id === "primordia") &&
+          config.id === "primordia" ||
+          config.id === "chains-of-satinav") &&
           /[\r\n]/.test(value)) ||
         (config.id === "owlboy" &&
           before.match(/\|[\s\S]*$/)?.[0] !== value.match(/\|[\s\S]*$/)?.[0]) ||

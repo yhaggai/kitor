@@ -4,7 +4,7 @@ import { test } from "node:test";
 import { catalog } from "../src/catalogs";
 import { apply } from "../src/csv";
 
-test("Chains of Satinav keeps niqqud, ASS breaks, and token order", async () => {
+test("Chains of Satinav keeps niqqud, ASS breaks, token order, and single-line video text", async () => {
   const config = catalog("chains-of-satinav");
   const source = await readFile(new URL(`../../../${config.path}`, import.meta.url), "utf8");
   const pointed = "לְתַקֵּן אֶת הַכְּלוּב הַזֶּה";
@@ -31,4 +31,7 @@ test("Chains of Satinav keeps niqqud, ASS breaks, and token order", async () => 
   assert.ok(numbered);
   const swapped = numbered.replace("1.", "TMP.").replace("2.", "1.").replace("TMP.", "2.");
   await assert.rejects(apply(source, { "2:text/25684": swapped }, config), { status: 400 });
+  await assert.rejects(apply(source, { "2:video.vv004/eng/1": "כָּךְ\nנִרְאֶה" }, config), {
+    status: 400,
+  });
 });

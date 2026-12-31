@@ -200,4 +200,6 @@ fn satinav_catalog_accepts_pointed_hebrew_and_protects_controls_and_cipher() {
     assert_ne!(original, swapped);
     let reordered = BTreeMap::from([(numbered.to_owned(), swapped)]);
     assert!(apply(config, source, &reordered, true).is_err());
+    let newline = BTreeMap::from([("2:video.vv004/eng/1".to_owned(), "כָּךְ\nנִרְאֶה".to_owned())]);
+    assert!(apply(config, source, &newline, true).is_err());
 }
