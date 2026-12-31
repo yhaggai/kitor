@@ -10554,6 +10554,51 @@
           }
         }
       }
+    },
+    {
+      "game_id": "memoria",
+      "title": "The Dark Eye: Memoria",
+      "title_he": "העין האפלה — ממוריה",
+      "covers": {
+        "en": {
+          "width": 300,
+          "height": 450,
+          "sha256": "3288cdabee65bee1f1bdcb0c4860587dd53af06aca2b293f048cae86874e7b71",
+          "bytes": 45226,
+          "object_key": "covers/memoria/en/3288cdabee65.webp",
+          "url": "https://assets.kitor.click/covers/memoria/en/3288cdabee65.webp",
+          "file": "covers/memoria/en/3288cdabee65.webp",
+          "original_url": "https://assets.kitor.click/covers/memoria/en/3288cdabee65.webp",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/memoria/en/3288cdabee65.webp",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/memoria/en/3288cdabee65.webp",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/memoria/en/3288cdabee65.webp"
+          },
+          "source": {
+            "url": "https://store.steampowered.com/app/243200/",
+            "method": "Steam cover"
+          }
+        },
+        "he": {
+          "width": 600,
+          "height": 900,
+          "sha256": "edae9d46f58bacd6ef94e1d233a8abe558e8aa4081492caf8876e0c8afefc4fe",
+          "bytes": 83554,
+          "object_key": "covers/memoria/he/edae9d46f58b.webp",
+          "url": "https://assets.kitor.click/covers/memoria/he/edae9d46f58b.webp",
+          "file": "covers/memoria/he/edae9d46f58b.webp",
+          "original_url": "https://assets.kitor.click/covers/memoria/he/edae9d46f58b.webp",
+          "variant_urls": {
+            "240": "https://assets.kitor.click/cdn-cgi/image/width=240,fit=scale-down,quality=85,format=auto/covers/memoria/he/edae9d46f58b.webp",
+            "480": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/memoria/he/edae9d46f58b.webp",
+            "960": "https://assets.kitor.click/cdn-cgi/image/width=960,fit=scale-down,quality=85,format=auto/covers/memoria/he/edae9d46f58b.webp"
+          },
+          "source": {
+            "url": "https://store.steampowered.com/app/243200/",
+            "method": "Hebrew title localized with ImageGen"
+          }
+        }
+      }
     }
   ],
   "updated_on": "2026-12-27"

@@ -2593,5 +2593,50 @@
       "ScummVM/monkey3/RESOURCE/LANGUAGE.TAB"
     ],
     "copy_paths": ["ScummVM/monkey3"]
+  },
+  {
+    "app_id": 243200,
+    "depot_id": 243202,
+    "additional_depots": [243204],
+    "title": "The Dark Eye: Memoria",
+    "importer": "layout",
+    "cache_key": "243200-243202-243204-1456990",
+    "games": [
+      {
+        "id": "memoria",
+        "title": "The Dark Eye: Memoria",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Memoria.app/Contents/MacOS/Memoria",
+      "Memoria.app/Contents/MacOS/libsteam_api.dylib",
+      "Memoria.app/Contents/Info.plist",
+      "Memoria.app/Contents/Resources/data.vis",
+      "Memoria.app/Contents/Resources/lua/voices_EN.lua",
+      "Memoria.app/Contents/Resources/config.ini"
+    ],
+    "copy_depot": true,
+    "executable_paths": ["Memoria.app/Contents/MacOS/Memoria"]
+  },
+  {
+    "app_id": 243200,
+    "depot_id": 243201,
+    "additional_depots": [243203],
+    "title": "The Dark Eye: Memoria",
+    "importer": "layout",
+    "cache_key": "243200-243201-243203-1456990",
+    "games": [
+      {
+        "id": "memoria",
+        "title": "The Dark Eye: Memoria",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": ["memoria.exe", "steam_api.dll", "data.vis", "lua/voices_EN.lua"],
+    "copy_depot": true,
+    "platform": "windows"
   }
 ]

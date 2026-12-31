@@ -19,6 +19,7 @@ export const GameId = {
   Kyrandia1CD: "kyra1-cd",
   LifeIsStrange: "life-is-strange",
   LittleMisfortune: "little-misfortune",
+  Memoria: "memoria",
   MonkeyIslandSpecialEdition: "monkey-se",
   MonkeyIslandSpecialEditionNative: "monkey-se-native",
   MonkeyIsland2SpecialEdition: "monkey2-se",
