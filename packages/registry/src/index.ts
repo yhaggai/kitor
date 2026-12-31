@@ -1,5 +1,6 @@
 /** Game IDs used by the patch workspace and registry. */
 export const GameId = {
+  ChaosOnDeponia: "chaos-on-deponia",
   ChainsOfSatinav: "chains-of-satinav",
   Stasis: "stasis",
   AShortHike: "a-short-hike",

@@ -221,6 +221,32 @@ fn primordia_steam_capability_matches_detection_and_both_launch_modes() {
 }
 
 #[test]
+fn chaos_on_deponia_steam_capability_matches_windows_and_macos_recipes() {
+    let registry: serde_json::Value =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry["games"].as_array().unwrap().iter()
+        .find(|entry| entry["scummvm_id"] == "chaos-on-deponia").unwrap();
+    assert_eq!(game["steam_app_id"], 220740);
+    assert_eq!(game["platforms"]["windows"], true);
+    assert_eq!(game["platforms"]["osx"], true);
+    let catalog = bundled_products();
+    let pair: Vec<_> = catalog.iter().filter(|product| product.app_id == 220740).collect();
+    assert_eq!(pair.len(), 2);
+    let windows = pair.iter().find(|product| product.platform.as_deref() == Some("windows")).unwrap();
+    let macos = pair.iter().find(|product| product.platform.is_none()).unwrap();
+    assert_eq!(windows.depot_id, 220741);
+    assert_eq!(windows.additional_depots, vec![220742]);
+    assert_eq!(macos.depot_id, 220751);
+    assert_eq!(macos.additional_depots, vec![220752]);
+    assert!(windows.copy_depot && macos.copy_depot);
+    assert_eq!(
+        capabilities(220740, "chaos-on-deponia").supported,
+        cfg!(any(target_os = "macos", target_os = "windows"))
+    );
+    assert!(!capabilities(220740, "deponia").supported);
+}
+
+#[test]
 fn satinav_steam_recipes_match_detection_and_launch() {
     let registry: serde_json::Value =
         serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();

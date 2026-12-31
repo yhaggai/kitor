@@ -762,5 +762,20 @@
       "text/30833"
     ],
     "tokens": "<[^>]+>|\\{[^}]+\\}|%\\w+|[0-9]+|\\\\N"
+  },
+  {
+    "id": "chaos-on-deponia",
+    "game": "chaos-on-deponia",
+    "title": "Chaos on Deponia",
+    "label": "Hebrew",
+    "path": "patches-workspace/chaos-on-deponia/he/translation-catalog.csv",
+    "header": ["key", "english", "hebrew"],
+    "key": 0,
+    "speaker": null,
+    "context": [],
+    "english": 1,
+    "editable": [2],
+    "skip": 1,
+    "tokens": "<[^>]*>|\\{[^}]*\\}|%[sdif]|\\d+|[\\r\\n\\t]"
   }
 ]

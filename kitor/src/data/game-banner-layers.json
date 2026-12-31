@@ -468,6 +468,18 @@
     },
     "logoHe": "https://assets.kitor.click/banners/runaway/he/9de32831b0cf.webp"
   },
+  "chaos-on-deponia": {
+    "placement": {
+      "left": 32.08,
+      "top": 30,
+      "width": 25,
+      "height": 40
+    },
+    "background": "/banners/chaos-on-deponia/background.webp",
+    "logo": "/banners/chaos-on-deponia/logo-en.png",
+    "logoHe": "/banners/chaos-on-deponia/logo-he.png",
+    "source": "/banners/chaos-on-deponia/he.webp"
+  },
   "chains-of-satinav": {
     "source": "https://assets.kitor.click/banners/chains-of-satinav/en/8de1058bd880.jpg",
     "background": "https://assets.kitor.click/banners/chains-of-satinav/en/8de1058bd880.jpg",

@@ -2687,5 +2687,65 @@
     "required_files": ["memoria.exe", "steam_api.dll", "data.vis", "lua/voices_EN.lua"],
     "copy_depot": true,
     "platform": "windows"
+  },
+  {
+    "app_id": 220740,
+    "depot_id": 220751,
+    "additional_depots": [220752],
+    "title": "Chaos on Deponia",
+    "importer": "layout",
+    "cache_key": "220740-220751-220752-1499260",
+    "games": [
+      {
+        "id": "chaos-on-deponia",
+        "title": "Chaos on Deponia",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "Deponia2.app/Contents/MacOS/Chaos on Deponia",
+      "Deponia2.app/Contents/Info.plist",
+      "Deponia2.app/Contents/Frameworks/libsteam_api.dylib",
+      "Deponia2.app/Contents/Resources/data.vis",
+      "Deponia2.app/Contents/Resources/config.ini",
+      "Deponia2.app/Contents/Resources/lua/io.lua",
+      "Deponia2.app/Contents/Resources/lua/voices_EN.lua",
+      "Deponia2.app/Contents/Resources/scenes/scene.vs000",
+      "Deponia2.app/Contents/Resources/characters/character.vc000",
+      "Deponia2.app/Contents/Resources/videos/video.vv000"
+    ],
+    "executable_paths": ["Deponia2.app/Contents/MacOS/Chaos on Deponia"],
+    "copy_depot": true
+  },
+  {
+    "app_id": 220740,
+    "depot_id": 220741,
+    "additional_depots": [220742],
+    "platform": "windows",
+    "title": "Chaos on Deponia",
+    "importer": "layout",
+    "cache_key": "220740-220741-220742-1499260",
+    "games": [
+      {
+        "id": "chaos-on-deponia",
+        "title": "Chaos on Deponia",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "deponia2.exe",
+      "steam_api.dll",
+      "SDL2.dll",
+      "data.vis",
+      "config.ini",
+      "lua/io.lua",
+      "lua/voices_EN.lua",
+      "scenes/scene.vs000",
+      "characters/character.vc000",
+      "videos/video.vv000"
+    ],
+    "copy_depot": true
   }
 ]

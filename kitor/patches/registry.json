@@ -7538,6 +7538,290 @@
       ],
       "discover_without_patch": true,
       "added_on": "2026-12-30"
+    },
+    {
+      "scummvm_id": "chaos-on-deponia",
+      "title": "Chaos on Deponia",
+      "title_he": "כאוס בדפוניה",
+      "added_on": "2026-12-30",
+      "steam_app_id": 220740,
+      "tags": ["comedy", "puzzle", "sci-fi"],
+      "translation_beta": true,
+      "discover_without_patch": true,
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": ["Deponia2.app/Contents/MacOS/Chaos on Deponia", "deponia2.exe"],
+        "file_patterns": []
+      },
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Deponia2.app/Contents/MacOS/Chaos on Deponia",
+                "Deponia2.app/Contents/Info.plist",
+                "Deponia2.app/Contents/Frameworks/libsteam_api.dylib",
+                "Deponia2.app/Contents/Resources/data.vis",
+                "Deponia2.app/Contents/Resources/config.ini",
+                "Deponia2.app/Contents/Resources/lua/io.lua",
+                "Deponia2.app/Contents/Resources/lua/voices_EN.lua",
+                "Deponia2.app/Contents/Resources/scenes/scene.vs000",
+                "Deponia2.app/Contents/Resources/characters/character.vc000",
+                "Deponia2.app/Contents/Resources/videos/video.vv000"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Deponia2.app/Contents/MacOS/Chaos on Deponia",
+                  "algorithm": "sha256",
+                  "values": ["5e0a55e348fd8ce12b10d13fff1b6e3c301eec8b9363ba28c44a3252ce6913d6"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Deponia2.app/Contents/Resources/data.vis",
+                  "algorithm": "sha256",
+                  "values": ["7b36ae550eeecf347c4302844754c2728ccc421849961dfe32f44aa255654eac"]
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Deponia2.app/Contents/MacOS/Chaos on Deponia",
+                "Deponia2.app/Contents/Info.plist",
+                "Deponia2.app/Contents/Frameworks/libsteam_api.dylib",
+                "Deponia2.app/Contents/Resources/data.vis",
+                "Deponia2.app/Contents/Resources/config.ini",
+                "Deponia2.app/Contents/Resources/lua/io.lua",
+                "Deponia2.app/Contents/Resources/lua/voices_EN.lua",
+                "Deponia2.app/Contents/Resources/scenes/scene.vs000",
+                "Deponia2.app/Contents/Resources/characters/character.vc000",
+                "Deponia2.app/Contents/Resources/videos/video.vv000"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Deponia2.app/Contents/MacOS/Chaos on Deponia",
+                  "algorithm": "sha256",
+                  "values": ["5e0a55e348fd8ce12b10d13fff1b6e3c301eec8b9363ba28c44a3252ce6913d6"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Deponia2.app/Contents/Resources/data.vis",
+                  "algorithm": "sha256",
+                  "values": ["7b36ae550eeecf347c4302844754c2728ccc421849961dfe32f44aa255654eac"]
+                }
+              ],
+              "ancestor": 1,
+              "selected_name": "Deponia2.app"
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Deponia2.app/Contents/MacOS/Chaos on Deponia",
+                "Deponia2.app/Contents/Info.plist",
+                "Deponia2.app/Contents/Frameworks/libsteam_api.dylib",
+                "Deponia2.app/Contents/Resources/data.vis",
+                "Deponia2.app/Contents/Resources/config.ini",
+                "Deponia2.app/Contents/Resources/lua/io.lua",
+                "Deponia2.app/Contents/Resources/lua/voices_EN.lua",
+                "Deponia2.app/Contents/Resources/scenes/scene.vs000",
+                "Deponia2.app/Contents/Resources/characters/character.vc000",
+                "Deponia2.app/Contents/Resources/videos/video.vv000"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Deponia2.app/Contents/MacOS/Chaos on Deponia",
+                  "algorithm": "sha256",
+                  "values": ["5e0a55e348fd8ce12b10d13fff1b6e3c301eec8b9363ba28c44a3252ce6913d6"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Deponia2.app/Contents/Resources/data.vis",
+                  "algorithm": "sha256",
+                  "values": ["7b36ae550eeecf347c4302844754c2728ccc421849961dfe32f44aa255654eac"]
+                }
+              ],
+              "ancestor": 3,
+              "selected_name": "Resources"
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "deponia2.exe",
+                "steam_api.dll",
+                "SDL2.dll",
+                "data.vis",
+                "config.ini",
+                "lua/io.lua",
+                "lua/voices_EN.lua",
+                "scenes/scene.vs000",
+                "characters/character.vc000",
+                "videos/video.vv000"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "deponia2.exe",
+                  "algorithm": "sha256",
+                  "values": ["f3a4802e8ffb3027e44ac80d228ec54587830324a6b706edf3853216a7fff904"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "data.vis",
+                  "algorithm": "sha256",
+                  "values": ["7b36ae550eeecf347c4302844754c2728ccc421849961dfe32f44aa255654eac"]
+                }
+              ]
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "validate_on_import": true,
+            "commands": {
+              "windows": {
+                "program": "deponia2.exe",
+                "env": {
+                  "SteamAppId": "220740",
+                  "SteamGameId": "220740"
+                },
+                "required_files": [
+                  "steam_api.dll",
+                  "SDL2.dll",
+                  "data.vis",
+                  "config.ini",
+                  "lua/io.lua",
+                  "lua/voices_EN.lua",
+                  "scenes/scene.vs000",
+                  "characters/character.vc000",
+                  "videos/video.vv000"
+                ]
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Deponia2.app",
+                "working_directory": "bundle_resources",
+                "program": "Contents/MacOS/Chaos on Deponia",
+                "env": {
+                  "SteamAppId": "220740",
+                  "SteamGameId": "220740"
+                },
+                "required_files": [
+                  "Contents/Info.plist",
+                  "Contents/Frameworks/libsteam_api.dylib",
+                  "Contents/Resources/data.vis",
+                  "Contents/Resources/config.ini",
+                  "Contents/Resources/lua/io.lua",
+                  "Contents/Resources/lua/voices_EN.lua",
+                  "Contents/Resources/scenes/scene.vs000",
+                  "Contents/Resources/characters/character.vc000",
+                  "Contents/Resources/videos/video.vv000"
+                ],
+                "executable_files": ["Contents/MacOS/Chaos on Deponia"]
+              }
+            }
+          },
+          "patched": {
+            "validate_on_import": true,
+            "commands": {
+              "windows": {
+                "program": "deponia2.exe",
+                "env": {
+                  "SteamAppId": "220740",
+                  "SteamGameId": "220740"
+                },
+                "required_files": [
+                  "steam_api.dll",
+                  "SDL2.dll",
+                  "data.vis",
+                  "config.ini",
+                  "lua/io.lua",
+                  "lua/voices_EN.lua",
+                  "scenes/scene.vs000",
+                  "characters/character.vc000",
+                  "videos/video.vv000"
+                ]
+              },
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Deponia2.app",
+                "working_directory": "bundle_resources",
+                "program": "Contents/MacOS/Chaos on Deponia",
+                "env": {
+                  "SteamAppId": "220740",
+                  "SteamGameId": "220740"
+                },
+                "required_files": [
+                  "Contents/Info.plist",
+                  "Contents/Frameworks/libsteam_api.dylib",
+                  "Contents/Resources/data.vis",
+                  "Contents/Resources/config.ini",
+                  "Contents/Resources/lua/io.lua",
+                  "Contents/Resources/lua/voices_EN.lua",
+                  "Contents/Resources/scenes/scene.vs000",
+                  "Contents/Resources/characters/character.vc000",
+                  "Contents/Resources/videos/video.vv000"
+                ],
+                "executable_files": ["Contents/MacOS/Chaos on Deponia"]
+              }
+            }
+          }
+        }
+      },
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0-beta.4-download1",
+          "release_revision": 2,
+          "author": "Kitor",
+          "description": "גרסת בטא בעברית עם דיבוב באנגלית. בחרו בטקסט בעברית בתפריט הראשי. גרסה זו מיועדת למהדורות Steam לחלונות ולמק.",
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": "1499260",
+              "depot_id": "220741",
+              "manifest_id": "3657807928439414344",
+              "evidence": "patches-workspace/chaos-on-deponia/he/README.md",
+              "match_files": {
+                "deponia2.exe": "f3a4802e8ffb3027e44ac80d228ec54587830324a6b706edf3853216a7fff904",
+                "data.vis": "7b36ae550eeecf347c4302844754c2728ccc421849961dfe32f44aa255654eac"
+              }
+            },
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "1499260",
+              "depot_id": "220751",
+              "manifest_id": "971671553140176935",
+              "evidence": "patches-workspace/chaos-on-deponia/he/README.md",
+              "match_files": {
+                "Deponia2.app/Contents/MacOS/Chaos on Deponia": "5e0a55e348fd8ce12b10d13fff1b6e3c301eec8b9363ba28c44a3252ce6913d6",
+                "Deponia2.app/Contents/Resources/data.vis": "7b36ae550eeecf347c4302844754c2728ccc421849961dfe32f44aa255654eac"
+              }
+            }
+          ],
+          "source_type": "github",
+          "filename": "chaos-on-deponia-he-0.1.0-beta.4-download1.zip",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-chaos-on-deponia-he-v0.1.0-beta.4-download1/chaos-on-deponia-he-0.1.0-beta.4-download1.zip",
+          "checksum": "08c2349e424602ed53a620f12b0eb54c21c3c0755d5c29ee14c747beeee22a48",
+          "file_size": 140051900,
+          "install_manifest": "patch.json"
+        }
+      ],
+      "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220740/library_600x900.jpg"
     }
   ],
   "metadata": {
