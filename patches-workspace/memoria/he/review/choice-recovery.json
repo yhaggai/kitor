@@ -1,0 +1,3411 @@
+[
+  {
+    "key": "choice/1/D102/MC1/01",
+    "action": "D102_m01_t01",
+    "line": 9,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D102/MC1/02",
+    "action": "D102_m01_t02",
+    "line": 17,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D102/MC2/01",
+    "action": "D102_m02_t01",
+    "line": 26,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D102/MC2/02",
+    "action": "D102_m02_t02",
+    "line": 34,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D102/MC2/03",
+    "action": "D102_m02_t03",
+    "line": 42,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D102/MC4/01",
+    "action": "D102_m04_t01",
+    "line": 51,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D102/MC4/02",
+    "action": "D102_m04_t02",
+    "line": 59,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC1/02",
+    "action": "D103_m01_t02",
+    "line": 72,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC1/03",
+    "action": "D103_m01_t03",
+    "line": 80,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC1/04",
+    "action": "D103_m01_t04",
+    "line": 88,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC1/05",
+    "action": "D103_m01_t05",
+    "line": 96,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC1/ende",
+    "action": "D103_m01_ende",
+    "line": 104,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC2/01",
+    "action": "D103_m02_t01",
+    "line": 113,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC2/02",
+    "action": "D103_m02_t02",
+    "line": 121,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC2/03",
+    "action": "D103_m02_t03",
+    "line": 129,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC2/04",
+    "action": "D103_m02_t04",
+    "line": 137,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC2/05",
+    "action": "D103_m02_t05",
+    "line": 145,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC2/06",
+    "action": "D103_m02_t06",
+    "line": 153,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC3/01",
+    "action": "D103_m03_t01",
+    "line": 162,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC3/02",
+    "action": "D103_m03_t02",
+    "line": 170,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC3/03",
+    "action": "D103_m03_t03",
+    "line": 178,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC3/04",
+    "action": "D103_m03_t04",
+    "line": 186,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D103/MC3/05",
+    "action": "D103_m03_t05",
+    "line": 194,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D106/MC1/01",
+    "action": "D106_m01_t01",
+    "line": 214,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D106/MC1/02",
+    "action": "D106_m01_t02",
+    "line": 222,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D106/MC2/01",
+    "action": "D106_m02_t01",
+    "line": 231,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D106/MC2/02",
+    "action": "D106_m02_t02",
+    "line": 239,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D106/MC2/03",
+    "action": "D106_m02_t03",
+    "line": 247,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D106/MC2/04",
+    "action": "D106_m02_t04",
+    "line": 255,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D106/MC2/05",
+    "action": "D106_m02_t05",
+    "line": 263,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D106/MC2/06",
+    "action": "D106_m02_t06",
+    "line": 271,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D106/MC2/ende",
+    "action": "D106_m02_ende",
+    "line": 279,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D107/MC1/01",
+    "action": "D107_m01_t01",
+    "line": 292,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D107/MC1/02",
+    "action": "D107_m01_t02",
+    "line": 300,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D107/MC1/03",
+    "action": "D107_m01_t03",
+    "line": 308,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D108/MC1/01",
+    "action": "D108_m01_t01",
+    "line": 321,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D108/MC1/02",
+    "action": "D108_m01_t02",
+    "line": 329,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/1/D108/MC1/03",
+    "action": "D108_m01_t03",
+    "line": 337,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D211/MC1/01",
+    "action": "D211_m01_t01",
+    "line": 11,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D211/MC1/02",
+    "action": "D211_m01_t02",
+    "line": 19,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D211/MC1/03",
+    "action": "D211_m01_t03",
+    "line": 27,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D211/MC1/04",
+    "action": "D211_m01_t04",
+    "line": 35,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D211/MC1/05",
+    "action": "D211_m01_t05",
+    "line": 43,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D211/MC1/06",
+    "action": "D211_m01_t06",
+    "line": 51,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC1/01",
+    "action": "D212_m01_t01",
+    "line": 63,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC1/02",
+    "action": "D212_m01_t02",
+    "line": 71,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC1/03",
+    "action": "D212_m01_t03",
+    "line": 79,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC1/04",
+    "action": "D212_m01_t04",
+    "line": 87,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC2/01",
+    "action": "D212_m02_t01",
+    "line": 96,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC2/02",
+    "action": "D212_m02_t02",
+    "line": 104,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC2/03",
+    "action": "D212_m02_t03",
+    "line": 112,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC2/04",
+    "action": "D212_m02_t04",
+    "line": 120,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC3/01",
+    "action": "D212_m03_t01",
+    "line": 129,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC3/02",
+    "action": "D212_m03_t02",
+    "line": 137,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC3/03",
+    "action": "D212_m03_t03",
+    "line": 145,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC3/04",
+    "action": "D212_m03_t04",
+    "line": 153,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC4/01",
+    "action": "D212_m04_t01",
+    "line": 162,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC4/02",
+    "action": "D212_m04_t02",
+    "line": 170,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC4/03",
+    "action": "D212_m04_t03",
+    "line": 178,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC4/04",
+    "action": "D212_m04_t04",
+    "line": 186,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC6/01",
+    "action": "D212_m06_t01",
+    "line": 195,
+    "status": "pending",
+    "issue": "Confirm intentional empty exit in game"
+  },
+  {
+    "key": "choice/2/D212/MC6/02",
+    "action": "D212_m06_t02",
+    "line": 203,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC6/03",
+    "action": "D212_m06_t03",
+    "line": 211,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D212/MC6/04",
+    "action": "D212_m06_t04",
+    "line": 219,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D213/MC1/01",
+    "action": "D213_m01_t01",
+    "line": 231,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D213/MC1/02",
+    "action": "D213_m01_t02",
+    "line": 239,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D213/MC1/03",
+    "action": "D213_m01_t03",
+    "line": 247,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D213/MC1/04",
+    "action": "D213_m01_t04",
+    "line": 255,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D213/MC1/05",
+    "action": "D213_m01_t05",
+    "line": 263,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D213/MC1/ende",
+    "action": "D213_m01_ende",
+    "line": 271,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D215/MC1/01",
+    "action": "D215_m01_t01",
+    "line": 283,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D215/MC1/02",
+    "action": "D215_m01_t02",
+    "line": 291,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D215/MC1/03",
+    "action": "D215_m01_t03",
+    "line": 299,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D215/MC2/01",
+    "action": "D215_m02_t01",
+    "line": 308,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D215/MC2/02",
+    "action": "D215_m02_t02",
+    "line": 316,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D215/MC2/03",
+    "action": "D215_m02_t03",
+    "line": 324,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D215/MC3/01",
+    "action": "D215_m03_t01",
+    "line": 333,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D215/MC3/02",
+    "action": "D215_m03_t02",
+    "line": 341,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D215/MC3/03",
+    "action": "D215_m03_t03",
+    "line": 349,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D215/MC4/01",
+    "action": "D215_m04_t01",
+    "line": 358,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D215/MC4/02",
+    "action": "D215_m04_t02",
+    "line": 366,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D215/MC4/03",
+    "action": "D215_m04_t03",
+    "line": 374,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D215/MC4/04",
+    "action": "D215_m04_t04",
+    "line": 382,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D215/MC4/05",
+    "action": "D215_m04_t05",
+    "line": 390,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D216/MC1/01",
+    "action": "D216_m01_t01",
+    "line": 402,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D216/MC1/02",
+    "action": "D216_m01_t02",
+    "line": 410,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D216/MC1/03",
+    "action": "D216_m01_t03",
+    "line": 418,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D216/MC1/04",
+    "action": "D216_m01_t04",
+    "line": 426,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D216/MC1/05",
+    "action": "D216_m01_t05",
+    "line": 434,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D216/MC1/06",
+    "action": "D216_m01_t06",
+    "line": 442,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D216/MC1/ende",
+    "action": "D216_m01_ende",
+    "line": 450,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D217/MC1/01",
+    "action": "D217_m01_t01",
+    "line": 462,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D217/MC1/02",
+    "action": "D217_m01_t02",
+    "line": 470,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D217/MC1/03",
+    "action": "D217_m01_t03",
+    "line": 478,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D217/MC1/04",
+    "action": "D217_m01_t04",
+    "line": 486,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D217/MC1/ende",
+    "action": "D217_m01_ende",
+    "line": 494,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D217/MC2/01",
+    "action": "D217_m02_t01",
+    "line": 503,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D217/MC2/02",
+    "action": "D217_m02_t02",
+    "line": 511,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D217/MC2/03",
+    "action": "D217_m02_t03",
+    "line": 519,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D217/MC2/ende",
+    "action": "D217_m02_ende",
+    "line": 527,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC1/01",
+    "action": "D218_m01_t01",
+    "line": 539,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC1/02",
+    "action": "D218_m01_t02",
+    "line": 547,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC1/03",
+    "action": "D218_m01_t03",
+    "line": 555,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC1/04",
+    "action": "D218_m01_t04",
+    "line": 563,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC1/05",
+    "action": "D218_m01_t05",
+    "line": 571,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC1/06",
+    "action": "D218_m01_t06",
+    "line": 579,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC1/07",
+    "action": "D218_m01_t07",
+    "line": 587,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC1/08",
+    "action": "D218_m01_t08",
+    "line": 595,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC1/ende",
+    "action": "D218_m01_ende",
+    "line": 603,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC2/01",
+    "action": "D218_m02_t01",
+    "line": 612,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC2/02",
+    "action": "D218_m02_t02",
+    "line": 620,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC2/03",
+    "action": "D218_m02_t03",
+    "line": 628,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC2/04",
+    "action": "D218_m02_t04",
+    "line": 636,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC3/01",
+    "action": "D218_m03_t01",
+    "line": 645,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC3/02",
+    "action": "D218_m03_t02",
+    "line": 653,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC3/03",
+    "action": "D218_m03_t03",
+    "line": 661,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC3/04",
+    "action": "D218_m03_t04",
+    "line": 669,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC4/01",
+    "action": "D218_m04_t01",
+    "line": 678,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC4/02",
+    "action": "D218_m04_t02",
+    "line": 686,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC4/03",
+    "action": "D218_m04_t03",
+    "line": 694,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC4/04",
+    "action": "D218_m04_t04",
+    "line": 702,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC5/01",
+    "action": "D218_m05_t01",
+    "line": 711,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC5/02",
+    "action": "D218_m05_t02",
+    "line": 719,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC5/03",
+    "action": "D218_m05_t03",
+    "line": 727,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D218/MC5/04",
+    "action": "D218_m05_t04",
+    "line": 735,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D219/MC1/01",
+    "action": "D219_m01_t01",
+    "line": 747,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D219/MC1/02",
+    "action": "D219_m01_t02",
+    "line": 755,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D219/MC1/03",
+    "action": "D219_m01_t03",
+    "line": 763,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D219/MC1/04",
+    "action": "D219_m01_t04",
+    "line": 771,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D219/MC1/05",
+    "action": "D219_m01_t05",
+    "line": 779,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D219/MC1/ende",
+    "action": "D219_m01_ende",
+    "line": 787,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D221/MC1/01",
+    "action": "D221_m01_t01",
+    "line": 799,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D221/MC1/02",
+    "action": "D221_m01_t02",
+    "line": 807,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D221/MC1/03",
+    "action": "D221_m01_t03",
+    "line": 815,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D221/MC1/04",
+    "action": "D221_m01_t04",
+    "line": 823,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D221/MC1/ende",
+    "action": "D221_m01_ende",
+    "line": 831,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D221/MC2/01",
+    "action": "D221_m02_t01",
+    "line": 840,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D221/MC2/02",
+    "action": "D221_m02_t02",
+    "line": 848,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D221/MC2/03",
+    "action": "D221_m02_t03",
+    "line": 856,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D221/MC2/ende",
+    "action": "D221_m02_ende",
+    "line": 864,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D222/MC1/02",
+    "action": "D222_m01_t02",
+    "line": 876,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D223/MC1/01",
+    "action": "D223_m01_t01",
+    "line": 888,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D223/MC1/02",
+    "action": "D223_m01_t02",
+    "line": 896,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D223/MC1/03",
+    "action": "D223_m01_t03",
+    "line": 904,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D223/MC1/04",
+    "action": "D223_m01_t04",
+    "line": 912,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D223/MC1/05",
+    "action": "D223_m01_t05",
+    "line": 920,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D223/MC1/06",
+    "action": "D223_m01_t06",
+    "line": 928,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D223/MC1/07",
+    "action": "D223_m01_t07",
+    "line": 936,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D223/MC1/09",
+    "action": "D223_m01_t09",
+    "line": 944,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D223/MC1/ende",
+    "action": "D223_m01_ende",
+    "line": 952,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D224/MC1/01",
+    "action": "D224_m01_t01",
+    "line": 964,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D224/MC1/02",
+    "action": "D224_m01_t02",
+    "line": 972,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D224/MC1/03",
+    "action": "D224_m01_t03",
+    "line": 980,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D224/MC1/07",
+    "action": "D224_m01_t07",
+    "line": 988,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D224/MC1/ende",
+    "action": "D224_m01_ende",
+    "line": 996,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D224/MC2/01",
+    "action": "D224_m02_t01",
+    "line": 1005,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D224/MC2/02",
+    "action": "D224_m02_t02",
+    "line": 1013,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D224/MC2/03",
+    "action": "D224_m02_t03",
+    "line": 1021,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D224/MC2/04",
+    "action": "D224_m02_t04",
+    "line": 1029,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D225/MC1/01",
+    "action": "D225_m01_t01",
+    "line": 1041,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D225/MC1/02",
+    "action": "D225_m01_t02",
+    "line": 1049,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D225/MC1/03",
+    "action": "D225_m01_t03",
+    "line": 1057,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D225/MC1/04",
+    "action": "D225_m01_t04",
+    "line": 1065,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D225/MC1/05",
+    "action": "D225_m01_t05",
+    "line": 1073,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D225/MC1/06",
+    "action": "D225_m01_t06",
+    "line": 1081,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D225/MC1/07",
+    "action": "D225_m01_t07",
+    "line": 1089,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D225/MC1/08",
+    "action": "D225_m01_t08",
+    "line": 1097,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/2/D225/MC1/ende",
+    "action": "D225_m01_ende",
+    "line": 1105,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D303/MC1/01",
+    "action": "D303_m01_t01",
+    "line": 12,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D303/MC1/02",
+    "action": "D303_m01_t02",
+    "line": 20,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D303/MC1/03",
+    "action": "D303_m01_t03",
+    "line": 28,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D303/MC3/01",
+    "action": "D303_m03_t01",
+    "line": 37,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D303/MC3/02",
+    "action": "D303_m03_t02",
+    "line": 45,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D303/MC3/03",
+    "action": "D303_m03_t03",
+    "line": 53,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D303/MC4/01",
+    "action": "D303_m04_t01",
+    "line": 62,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D303/MC4/02",
+    "action": "D303_m04_t02",
+    "line": 70,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D303/MC4/03",
+    "action": "D303_m04_t03",
+    "line": 78,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D303/MC4/04",
+    "action": "D303_m04_t04",
+    "line": 86,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D303/MC4/05",
+    "action": "D303_m04_t05",
+    "line": 94,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D303/MC4/ende",
+    "action": "D303_m04_ende",
+    "line": 102,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D304/MC1/01",
+    "action": "D304_m01_t01",
+    "line": 114,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D304/MC1/02",
+    "action": "D304_m01_t02",
+    "line": 122,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D304/MC1/03",
+    "action": "D304_m01_t03",
+    "line": 130,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D304/MC2/01",
+    "action": "D304_m02_t01",
+    "line": 139,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D304/MC2/02",
+    "action": "D304_m02_t02",
+    "line": 147,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D304/MC2/03",
+    "action": "D304_m02_t03",
+    "line": 155,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D304/MC2/04",
+    "action": "D304_m02_t04",
+    "line": 163,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/3/D304/MC2/05",
+    "action": "D304_m02_t05",
+    "line": 171,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D401/MC1/01",
+    "action": "D401_m01_t01",
+    "line": 8,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D401/MC1/02",
+    "action": "D401_m01_t02",
+    "line": 16,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D401/MC1/03",
+    "action": "D401_m01_t03",
+    "line": 24,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D401/MC1/04",
+    "action": "D401_m01_t04",
+    "line": 32,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D401/MC1/05",
+    "action": "D401_m01_t05",
+    "line": 40,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D401/MC1/06",
+    "action": "D401_m01_t06",
+    "line": 48,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D403/MC1/01",
+    "action": "D403_m01_t01",
+    "line": 62,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D403/MC1/02",
+    "action": "D403_m01_t02",
+    "line": 70,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D403/MC1/03",
+    "action": "D403_m01_t03",
+    "line": 78,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D403/MC1/ende",
+    "action": "D403_m01_ende",
+    "line": 86,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D404/MC1/01",
+    "action": "D404_m01_t01",
+    "line": 98,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D404/MC1/02",
+    "action": "D404_m01_t02",
+    "line": 106,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D404/MC1/03",
+    "action": "D404_m01_t03",
+    "line": 114,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D404/MC1/ende",
+    "action": "D404_m01_ende",
+    "line": 122,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D407/MC1/01",
+    "action": "D407_m01_t01",
+    "line": 134,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D407/MC1/02",
+    "action": "D407_m01_t02",
+    "line": 142,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D407/MC1/03",
+    "action": "D407_m01_t03",
+    "line": 150,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D408/MC1/01",
+    "action": "D408_m01_t01",
+    "line": 162,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D408/MC1/02",
+    "action": "D408_m01_t02",
+    "line": 170,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D408/MC1/03",
+    "action": "D408_m01_t03",
+    "line": 178,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D408/MC1/04",
+    "action": "D408_m01_t04",
+    "line": 186,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D408/MC1/05",
+    "action": "D408_m01_t05",
+    "line": 194,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D408/MC1/ende",
+    "action": "D408_m01_ende",
+    "line": 202,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D409/MC1/01",
+    "action": "D409_m01_t01",
+    "line": 214,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D409/MC1/02",
+    "action": "D409_m01_t02",
+    "line": 222,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D409/MC1/03",
+    "action": "D409_m01_t03",
+    "line": 230,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D409/MC2/01",
+    "action": "D409_m02_t01",
+    "line": 239,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D409/MC2/02",
+    "action": "D409_m02_t02",
+    "line": 247,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D409/MC2/03",
+    "action": "D409_m02_t03",
+    "line": 255,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D409/MC3/01",
+    "action": "D409_m03_t01",
+    "line": 264,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D409/MC3/02",
+    "action": "D409_m03_t02",
+    "line": 272,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D409/MC3/03",
+    "action": "D409_m03_t03",
+    "line": 280,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D409/MC4/01",
+    "action": "D409_m04_t01",
+    "line": 289,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D409/MC4/02",
+    "action": "D409_m04_t02",
+    "line": 297,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D409/MC4/03",
+    "action": "D409_m04_t03",
+    "line": 305,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D411/MC1/01",
+    "action": "D411_m01_t01",
+    "line": 317,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D411/MC1/02",
+    "action": "D411_m01_t02",
+    "line": 325,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D411/MC1/03",
+    "action": "D411_m01_t03",
+    "line": 333,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D411/MC1/04",
+    "action": "D411_m01_t04",
+    "line": 341,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D411/MC1/05",
+    "action": "D411_m01_t05",
+    "line": 349,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D411/MC1/06",
+    "action": "D411_m01_t06",
+    "line": 357,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D411/MC1/ende",
+    "action": "D411_m01_ende",
+    "line": 365,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D412/MC1/01",
+    "action": "D412_m01_t01",
+    "line": 377,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D412/MC1/02",
+    "action": "D412_m01_t02",
+    "line": 385,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D412/MC1/03",
+    "action": "D412_m01_t03",
+    "line": 393,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D412/MC1/04",
+    "action": "D412_m01_t04",
+    "line": 401,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D412/MC1/05",
+    "action": "D412_m01_t05",
+    "line": 409,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D412/MC1/06",
+    "action": "D412_m01_t06",
+    "line": 417,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D412/MC1/ende",
+    "action": "D412_m01_ende",
+    "line": 425,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D413/MC1/01",
+    "action": "D413_m01_t01",
+    "line": 437,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D413/MC1/02",
+    "action": "D413_m01_t02",
+    "line": 445,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D413/MC1/03",
+    "action": "D413_m01_t03",
+    "line": 453,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D413/MC1/04",
+    "action": "D413_m01_t04",
+    "line": 461,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D413/MC1/05",
+    "action": "D413_m01_t05",
+    "line": 469,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D413/MC1/06",
+    "action": "D413_m01_t06",
+    "line": 477,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D413/MC1/ende",
+    "action": "D413_m01_ende",
+    "line": 485,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D414/MC1/01",
+    "action": "D414_m01_t01",
+    "line": 497,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D414/MC1/02",
+    "action": "D414_m01_t02",
+    "line": 505,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D414/MC1/03",
+    "action": "D414_m01_t03",
+    "line": 513,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D414/MC1/04",
+    "action": "D414_m01_t04",
+    "line": 521,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D414/MC1/05",
+    "action": "D414_m01_t05",
+    "line": 529,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D414/MC1/06",
+    "action": "D414_m01_t06",
+    "line": 537,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D414/MC1/ende",
+    "action": "D414_m01_ende",
+    "line": 545,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D415/MC1/01",
+    "action": "D415_m01_t01",
+    "line": 557,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D415/MC1/02",
+    "action": "D415_m01_t02",
+    "line": 565,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D415/MC1/03",
+    "action": "D415_m01_t03",
+    "line": 573,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D415/MC1/04",
+    "action": "D415_m01_t04",
+    "line": 581,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D415/MC1/05",
+    "action": "D415_m01_t05",
+    "line": 589,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D415/MC1/06",
+    "action": "D415_m01_t06",
+    "line": 597,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D415/MC1/ende",
+    "action": "D415_m01_ende",
+    "line": 605,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D416/MC1/01",
+    "action": "D416_m01_t01",
+    "line": 617,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D416/MC1/02",
+    "action": "D416_m01_t02",
+    "line": 625,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D416/MC1/03",
+    "action": "D416_m01_t03",
+    "line": 633,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D416/MC1/04",
+    "action": "D416_m01_t04",
+    "line": 641,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D416/MC1/05",
+    "action": "D416_m01_t05",
+    "line": 649,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D416/MC1/06",
+    "action": "D416_m01_t06",
+    "line": 657,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/4/D416/MC1/ende",
+    "action": "D416_m01_ende",
+    "line": 665,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D501/MC1/01",
+    "action": "D501_m01_t01",
+    "line": 8,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D501/MC1/02",
+    "action": "D501_m01_t02",
+    "line": 16,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D501/MC1/03",
+    "action": "D501_m01_t03",
+    "line": 24,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D501/MC1/04",
+    "action": "D501_m01_t04",
+    "line": 32,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D501/MC2/01",
+    "action": "D501_m02_t01",
+    "line": 41,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D501/MC2/02",
+    "action": "D501_m02_t02",
+    "line": 49,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D501/MC2/03",
+    "action": "D501_m02_t03",
+    "line": 57,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D501/MC4/01",
+    "action": "D501_m04_t01",
+    "line": 66,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D501/MC4/02",
+    "action": "D501_m04_t02",
+    "line": 74,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D501/MC4/03",
+    "action": "D501_m04_t03",
+    "line": 82,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D501/MC4/ende",
+    "action": "D501_m04_ende",
+    "line": 90,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D502/MC1/01",
+    "action": "D502_m01_t01",
+    "line": 102,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D502/MC1/02",
+    "action": "D502_m01_t02",
+    "line": 110,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D502/MC1/03",
+    "action": "D502_m01_t03",
+    "line": 118,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D502/MC1/ende",
+    "action": "D502_m01_ende",
+    "line": 126,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D503/MC1/01",
+    "action": "D503_m01_t01",
+    "line": 138,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D503/MC1/02",
+    "action": "D503_m01_t02",
+    "line": 146,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D503/MC1/03",
+    "action": "D503_m01_t03",
+    "line": 154,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D503/MC1/04",
+    "action": "D503_m01_t04",
+    "line": 162,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D503/MC2/01",
+    "action": "D503_m02_t01",
+    "line": 171,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D503/MC2/02",
+    "action": "D503_m02_t02",
+    "line": 179,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D503/MC2/03",
+    "action": "D503_m02_t03",
+    "line": 187,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D503/MC2/04",
+    "action": "D503_m02_t04",
+    "line": 195,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D503/MC3/01",
+    "action": "D503_m03_t01",
+    "line": 204,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D503/MC3/02",
+    "action": "D503_m03_t02",
+    "line": 212,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D503/MC3/03",
+    "action": "D503_m03_t03",
+    "line": 220,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D503/MC3/04",
+    "action": "D503_m03_t04",
+    "line": 228,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D504/MC1/01",
+    "action": "D504_m01_t01",
+    "line": 240,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D504/MC1/02",
+    "action": "D504_m01_t02",
+    "line": 248,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D504/MC1/03",
+    "action": "D504_m01_t03",
+    "line": 256,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D504/MC1/04",
+    "action": "D504_m01_t04",
+    "line": 264,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D504/MC1/05",
+    "action": "D504_m01_t05",
+    "line": 272,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D504/MC1/06",
+    "action": "D504_m01_t06",
+    "line": 280,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D504/MC1/07",
+    "action": "D504_m01_t07",
+    "line": 288,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D504/MC1/08",
+    "action": "D504_m01_t08",
+    "line": 296,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D504/MC1/09",
+    "action": "D504_m01_t09",
+    "line": 304,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D504/MC1/10",
+    "action": "D504_m01_t10",
+    "line": 312,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D504/MC1/ende",
+    "action": "D504_m01_ende",
+    "line": 320,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D505/MC1/01",
+    "action": "D505_m01_t01",
+    "line": 332,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D505/MC1/02",
+    "action": "D505_m01_t02",
+    "line": 340,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D505/MC1/03",
+    "action": "D505_m01_t03",
+    "line": 348,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D505/MC1/04",
+    "action": "D505_m01_t04",
+    "line": 356,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D505/MC1/05",
+    "action": "D505_m01_t05",
+    "line": 364,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D505/MC1/ende",
+    "action": "D505_m01_ende",
+    "line": 372,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D505/MC2/01",
+    "action": "D505_m02_t01",
+    "line": 381,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D505/MC2/02",
+    "action": "D505_m02_t02",
+    "line": 389,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D505/MC2/03",
+    "action": "D505_m02_t03",
+    "line": 397,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D505/MC2/04",
+    "action": "D505_m02_t04",
+    "line": 405,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D505/MC2/ende",
+    "action": "D505_m02_t05",
+    "line": 413,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D507/MC1/01",
+    "action": "D507_m01_t01",
+    "line": 425,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D507/MC1/02",
+    "action": "D507_m01_t02",
+    "line": 433,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D507/MC2/01",
+    "action": "D507_m02_t01",
+    "line": 442,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D507/MC2/ende",
+    "action": "D507_m02_ende",
+    "line": 450,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D508/MC1/01",
+    "action": "D508_m01_t01",
+    "line": 462,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D508/MC1/02",
+    "action": "D508_m01_t02",
+    "line": 470,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D508/MC1/03",
+    "action": "D508_m01_t03",
+    "line": 478,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D508/MC1/04",
+    "action": "D508_m01_t04",
+    "line": 486,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D508/MC1/06",
+    "action": "D508_m01_t06",
+    "line": 494,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D508/MC1/07",
+    "action": "D508_m01_t07",
+    "line": 502,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D508/MC1/08",
+    "action": "D508_m01_t08",
+    "line": 510,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D508/MC1/09",
+    "action": "D508_m01_t09",
+    "line": 518,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D508/MC1/10",
+    "action": "D508_m01_t10",
+    "line": 526,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D508/MC1/ende",
+    "action": "D508_m01_ende",
+    "line": 534,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D508/MC2/01",
+    "action": "D508_m02_t01",
+    "line": 543,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D508/MC2/02",
+    "action": "D508_m02_t02",
+    "line": 551,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D511/MC1/01",
+    "action": "D511_m01_t01",
+    "line": 563,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D511/MC1/02",
+    "action": "D511_m01_t02",
+    "line": 571,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D511/MC1/03",
+    "action": "D511_m01_t03",
+    "line": 579,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D511/MC1/04",
+    "action": "D511_m01_t04",
+    "line": 587,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D511/MC1/05",
+    "action": "D511_m01_t05",
+    "line": 595,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D511/MC1/06",
+    "action": "D511_m01_t06",
+    "line": 603,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D511/MC1/07",
+    "action": "D511_m01_t07",
+    "line": 611,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D511/MC1/08",
+    "action": "D511_m01_t08",
+    "line": 619,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D519/MC1/01",
+    "action": "D519_m01_t01",
+    "line": 631,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D519/MC1/03",
+    "action": "D519_m01_t03",
+    "line": 639,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/5/D519/MC1/ende",
+    "action": "D519_m01_ende",
+    "line": 647,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC1/01",
+    "action": "D601_m01_t01",
+    "line": 9,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC1/02",
+    "action": "D601_m01_t02",
+    "line": 18,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC1/03",
+    "action": "D601_m01_t03",
+    "line": 27,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC1/04",
+    "action": "D601_m01_t04",
+    "line": 36,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC1/ende",
+    "action": "D601_m01_ende",
+    "line": 45,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC2/01",
+    "action": "D601_m02_t01",
+    "line": 55,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC2/02",
+    "action": "D601_m02_t02",
+    "line": 64,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC2/03",
+    "action": "D601_m02_t03",
+    "line": 73,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC2/04",
+    "action": "D601_m02_t04",
+    "line": 82,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC2/05",
+    "action": "D601_m02_t05",
+    "line": 91,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC3/01",
+    "action": "D601_m03_t01",
+    "line": 101,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC3/02",
+    "action": "D601_m03_t02",
+    "line": 110,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC3/03",
+    "action": "D601_m03_t03",
+    "line": 119,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC3/04",
+    "action": "D601_m03_t04",
+    "line": 128,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC3/05",
+    "action": "D601_m03_t05",
+    "line": 137,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC4/01",
+    "action": "D601_m04_t01",
+    "line": 147,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC4/02",
+    "action": "D601_m04_t02",
+    "line": 156,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC4/03",
+    "action": "D601_m04_t03",
+    "line": 165,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC4/04",
+    "action": "D601_m04_t04",
+    "line": 174,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC4/05",
+    "action": "D601_m04_t05",
+    "line": 183,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC5/01",
+    "action": "D601_m05_t01",
+    "line": 193,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D601/MC5/02",
+    "action": "D601_m05_t02",
+    "line": 202,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D602/MC1/01",
+    "action": "D602_m01_t01",
+    "line": 215,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D602/MC1/02",
+    "action": "D602_m01_t02",
+    "line": 224,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D602/MC1/03",
+    "action": "D602_m01_t03",
+    "line": 233,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D602/MC1/04",
+    "action": "D602_m01_t04",
+    "line": 242,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D602/MC1/05",
+    "action": "D602_m01_t05",
+    "line": 251,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D602/MC1/06",
+    "action": "D602_m01_t06",
+    "line": 260,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D602/MC1/ende",
+    "action": "D602_m01_ende",
+    "line": 269,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D603/MC1/02",
+    "action": "D603_m01_t02",
+    "line": 281,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D603/MC1/03",
+    "action": "D603_m01_t03",
+    "line": 289,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D603/MC1/04",
+    "action": "D603_m01_t04",
+    "line": 297,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D603/MC1/05",
+    "action": "D603_m01_t05",
+    "line": 305,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D603/MC1/06",
+    "action": "D603_m01_t06",
+    "line": 313,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D603/MC1/ende",
+    "action": "D603_m01_ende",
+    "line": 321,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D604/MC1/01",
+    "action": "D604_m01_t01",
+    "line": 333,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D604/MC1/02",
+    "action": "D604_m01_t02",
+    "line": 341,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D604/MC1/03",
+    "action": "D604_m01_t03",
+    "line": 349,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D604/MC1/04",
+    "action": "D604_m01_t04",
+    "line": 357,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D604/MC1/05",
+    "action": "D604_m01_t05",
+    "line": 365,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D604/MC1/06",
+    "action": "D604_m01_t06",
+    "line": 373,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D604/MC1/ende",
+    "action": "D604_m01_ende",
+    "line": 381,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D605/MC1/01",
+    "action": "D605_m01_t01",
+    "line": 393,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D605/MC1/02",
+    "action": "D605_m01_t02",
+    "line": 401,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D605/MC1/03",
+    "action": "D605_m01_t03",
+    "line": 409,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D605/MC1/04",
+    "action": "D605_m01_t04",
+    "line": 417,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D605/MC1/05",
+    "action": "D605_m01_t05",
+    "line": 425,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D605/MC1/ende",
+    "action": "D605_m01_ende",
+    "line": 433,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D606/MC1/01",
+    "action": "D606_m01_t01",
+    "line": 445,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D606/MC1/02",
+    "action": "D606_m01_t02",
+    "line": 453,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D606/MC1/03",
+    "action": "D606_m01_t03",
+    "line": 461,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D606/MC1/04",
+    "action": "D606_m01_t04",
+    "line": 469,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D606/MC1/05",
+    "action": "D606_m01_t05",
+    "line": 477,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D606/MC1/ende",
+    "action": "D606_m01_ende",
+    "line": 485,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D607/MC1/01",
+    "action": "D607_m01_t01",
+    "line": 497,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D607/MC1/02",
+    "action": "D607_m01_t02",
+    "line": 505,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D607/MC1/03",
+    "action": "D607_m01_t03",
+    "line": 513,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D607/MC1/ende",
+    "action": "D607_m01_ende",
+    "line": 521,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D608/MC1/01",
+    "action": "D608_m01_t01",
+    "line": 533,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D608/MC1/02",
+    "action": "D608_m01_t02",
+    "line": 541,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D608/MC1/03",
+    "action": "D608_m01_t03",
+    "line": 549,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D608/MC1/04",
+    "action": "D608_m01_t04",
+    "line": 557,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D608/MC1/05",
+    "action": "D608_m01_t05",
+    "line": 565,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D608/MC1/ende",
+    "action": "D608_m01_ende",
+    "line": 573,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D612/MC1/01",
+    "action": "D612_m01_t01",
+    "line": 589,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D612/MC1/02",
+    "action": "D612_m01_t02",
+    "line": 597,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D612/MC2/01",
+    "action": "D612_m02_t01",
+    "line": 606,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D612/MC2/02",
+    "action": "D612_m02_t02",
+    "line": 614,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D612/MC2/03",
+    "action": "D612_m02_t03",
+    "line": 622,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D612/MC2/04",
+    "action": "D612_m02_t04",
+    "line": 630,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D612/MC2/05",
+    "action": "D612_m02_t05",
+    "line": 638,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D612/MC2/06",
+    "action": "D612_m02_t06",
+    "line": 646,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/6/D612/MC2/ende",
+    "action": "D612_m02_ende",
+    "line": 654,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC1/01",
+    "action": "D702_m01_t01",
+    "line": 11,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC1/02",
+    "action": "D702_m01_t02",
+    "line": 19,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC1/03",
+    "action": "D702_m01_t03",
+    "line": 27,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC1/04",
+    "action": "D702_m01_t04",
+    "line": 35,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC1/05",
+    "action": "D702_m01_t05",
+    "line": 43,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC1/ende",
+    "action": "D702_m01_ende",
+    "line": 51,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC2/01",
+    "action": "D702_m02_t01",
+    "line": 60,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC2/02",
+    "action": "D702_m02_t02",
+    "line": 68,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC2/03",
+    "action": "D702_m02_t03",
+    "line": 76,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC2/04",
+    "action": "D702_m02_t04",
+    "line": 84,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC2/05",
+    "action": "D702_m02_t05",
+    "line": 92,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC2/ende",
+    "action": "D702_m02_ende",
+    "line": 100,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC3/01",
+    "action": "D702_m03_t01",
+    "line": 109,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC3/02",
+    "action": "D702_m03_t02",
+    "line": 117,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC3/03",
+    "action": "D702_m03_t03",
+    "line": 125,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC3/04",
+    "action": "D702_m03_t04",
+    "line": 133,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC3/05",
+    "action": "D702_m03_t05",
+    "line": 141,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC3/ende",
+    "action": "D702_m03_ende",
+    "line": 149,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC4/01",
+    "action": "D702_m04_t01",
+    "line": 158,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC4/02",
+    "action": "D702_m04_t02",
+    "line": 166,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC4/03",
+    "action": "D702_m04_t03",
+    "line": 174,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC4/04",
+    "action": "D702_m04_t04",
+    "line": 182,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC4/05",
+    "action": "D702_m04_t05",
+    "line": 190,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC4/ende",
+    "action": "D702_m04_ende",
+    "line": 198,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC5/01",
+    "action": "D702_m05_t01",
+    "line": 207,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC5/02",
+    "action": "D702_m05_t02",
+    "line": 215,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC5/03",
+    "action": "D702_m05_t03",
+    "line": 223,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC5/04",
+    "action": "D702_m05_t04",
+    "line": 231,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC5/05",
+    "action": "D702_m05_t05",
+    "line": 239,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/7/D702/MC5/ende",
+    "action": "D702_m05_ende",
+    "line": 247,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D802/MC0/02",
+    "action": "D802_m00_t02",
+    "line": 8,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D802/MC0/03",
+    "action": "D802_m00_t03",
+    "line": 16,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D802/MC1/02",
+    "action": "D802_m01_t02",
+    "line": 25,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D802/MC1/03",
+    "action": "D802_m01_t03",
+    "line": 33,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D802/MC2/02",
+    "action": "D802_m02_t02",
+    "line": 42,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D802/MC2/03",
+    "action": "D802_m02_t03",
+    "line": 50,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D802/MC2/04",
+    "action": "D802_m02_t04",
+    "line": 58,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D803/MC3/01",
+    "action": "D803_m03_t01",
+    "line": 71,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D803/MC3/02",
+    "action": "D803_m03_t02",
+    "line": 79,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D803/MC3/03",
+    "action": "D803_m03_t03",
+    "line": 87,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D803/MC4/01",
+    "action": "D803_m04_t01",
+    "line": 96,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D803/MC4/02",
+    "action": "D803_m04_t02",
+    "line": 104,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D803/MC4/03",
+    "action": "D803_m04_t03",
+    "line": 112,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D804/MC1/01",
+    "action": "D804_m01_t01",
+    "line": 124,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D804/MC1/02",
+    "action": "D804_m01_t02",
+    "line": 132,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D805/MC1/01",
+    "action": "D805_m01_t01",
+    "line": 144,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D805/MC1/02",
+    "action": "D805_m01_t02",
+    "line": 152,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D805/MC2/01",
+    "action": "D805_m02_t01",
+    "line": 161,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D805/MC2/02",
+    "action": "D805_m02_t02",
+    "line": 169,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D805/MC3/01",
+    "action": "D805_m03_t01",
+    "line": 178,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D805/MC3/02",
+    "action": "D805_m03_t02",
+    "line": 186,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D805/MC4/01",
+    "action": "D805_m04_t01",
+    "line": 195,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D805/MC4/02",
+    "action": "D805_m04_t02",
+    "line": 203,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D805/MC4/03",
+    "action": "D805_m04_t03",
+    "line": 211,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D805/MC4/04",
+    "action": "D805_m04_t04",
+    "line": 219,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D805/MC4/05",
+    "action": "D805_m04_t05",
+    "line": 227,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D805/MC4/ende",
+    "action": "D805_m04_t06",
+    "line": 235,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC1/01",
+    "action": "D806_m01_t01",
+    "line": 247,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC1/02",
+    "action": "D806_m01_t02",
+    "line": 255,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC2/01",
+    "action": "D806_m02_t01",
+    "line": 264,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC2/02",
+    "action": "D806_m02_t02",
+    "line": 272,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC2/03",
+    "action": "D806_m02_t03",
+    "line": 280,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC5/01",
+    "action": "D806_m05_t01",
+    "line": 289,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC5/02",
+    "action": "D806_m05_t02",
+    "line": 297,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC6/01",
+    "action": "D806_m06_t01",
+    "line": 306,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC6/02",
+    "action": "D806_m06_t02",
+    "line": 314,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC6/03",
+    "action": "D806_m06_t03",
+    "line": 322,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC6/04",
+    "action": "D806_m06_t04",
+    "line": 330,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC6/05",
+    "action": "D806_m06_t05",
+    "line": 338,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC6/06",
+    "action": "D806_m06_t06",
+    "line": 346,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC6/07",
+    "action": "D806_m06_t07",
+    "line": 354,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC6/08",
+    "action": "D806_m06_t08",
+    "line": 362,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  },
+  {
+    "key": "choice/8/D806/MC6/09",
+    "action": "D806_m06_t09",
+    "line": 370,
+    "status": "pending",
+    "issue": "Verify recovered choice wording, addressee and in-game layout"
+  }
+]

@@ -1,5 +1,32 @@
 [
   {
+    "id": "deponia",
+    "game": "deponia",
+    "title": "Deponia",
+    "label": "Hebrew with niqqud",
+    "path": "patches-workspace/deponia/he/translation-catalog.csv",
+    "header": ["key", "english", "hebrew"],
+    "key": 0,
+    "speaker": null,
+    "context": [],
+    "english": 1,
+    "editable": [2],
+    "skip": 1,
+    "locked_keys": [
+      "71190",
+      "71193",
+      "71196",
+      "71199",
+      "71202",
+      "71206",
+      "71211",
+      "71218",
+      "71223",
+      "71229"
+    ],
+    "tokens": "<[^>]+>|\\{[^}]+\\}|\\\\[rnt]|\\d+|%[sd]|\\*"
+  },
+  {
     "id": "primordia",
     "game": "primordia",
     "title": "Primordia",

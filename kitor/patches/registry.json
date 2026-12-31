@@ -1,11 +1,206 @@
 {
   "games": [
     {
+      "scummvm_id": "deponia",
+      "title": "Deponia",
+      "title_he": "דפוניה",
+      "added_on": "2026-12-30",
+      "steam_app_id": 214340,
+      "tags": ["comedy", "puzzle", "sci-fi"],
+      "translation_beta": true,
+      "discover_without_patch": true,
+      "platforms": {
+        "windows": false,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": ["Deponia.app/Contents/MacOS/Deponia"],
+        "file_patterns": []
+      },
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Deponia.app/Contents/MacOS/Deponia",
+                "Deponia.app/Contents/Info.plist",
+                "Deponia.app/Contents/Frameworks/libsteam_api.dylib",
+                "Deponia.app/Contents/Resources/data.vis",
+                "Deponia.app/Contents/Resources/config.ini",
+                "Deponia.app/Contents/Resources/lua/io.lua",
+                "Deponia.app/Contents/Resources/lua/voices_EN.lua",
+                "Deponia.app/Contents/Resources/scenes/scene.vs000",
+                "Deponia.app/Contents/Resources/characters/character.vc000",
+                "Deponia.app/Contents/Resources/videos/video.vv000"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Deponia.app/Contents/MacOS/Deponia",
+                  "algorithm": "sha256",
+                  "values": ["e86a7915484b9d735ba966ec1e8178617b6660560f0e391ea59dfac0dc96d4bf"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Deponia.app/Contents/Resources/data.vis",
+                  "algorithm": "sha256",
+                  "values": ["641f0884f55848de1d860d4ff85e995b04b9fb6b477b5a3322e040d27c3c6d79"]
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Deponia.app/Contents/MacOS/Deponia",
+                "Deponia.app/Contents/Info.plist",
+                "Deponia.app/Contents/Frameworks/libsteam_api.dylib",
+                "Deponia.app/Contents/Resources/data.vis",
+                "Deponia.app/Contents/Resources/config.ini",
+                "Deponia.app/Contents/Resources/lua/io.lua",
+                "Deponia.app/Contents/Resources/lua/voices_EN.lua",
+                "Deponia.app/Contents/Resources/scenes/scene.vs000",
+                "Deponia.app/Contents/Resources/characters/character.vc000",
+                "Deponia.app/Contents/Resources/videos/video.vv000"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Deponia.app/Contents/MacOS/Deponia",
+                  "algorithm": "sha256",
+                  "values": ["e86a7915484b9d735ba966ec1e8178617b6660560f0e391ea59dfac0dc96d4bf"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Deponia.app/Contents/Resources/data.vis",
+                  "algorithm": "sha256",
+                  "values": ["641f0884f55848de1d860d4ff85e995b04b9fb6b477b5a3322e040d27c3c6d79"]
+                }
+              ],
+              "ancestor": 1,
+              "selected_name": "Deponia.app"
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Deponia.app/Contents/MacOS/Deponia",
+                "Deponia.app/Contents/Info.plist",
+                "Deponia.app/Contents/Frameworks/libsteam_api.dylib",
+                "Deponia.app/Contents/Resources/data.vis",
+                "Deponia.app/Contents/Resources/config.ini",
+                "Deponia.app/Contents/Resources/lua/io.lua",
+                "Deponia.app/Contents/Resources/lua/voices_EN.lua",
+                "Deponia.app/Contents/Resources/scenes/scene.vs000",
+                "Deponia.app/Contents/Resources/characters/character.vc000",
+                "Deponia.app/Contents/Resources/videos/video.vv000"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Deponia.app/Contents/MacOS/Deponia",
+                  "algorithm": "sha256",
+                  "values": ["e86a7915484b9d735ba966ec1e8178617b6660560f0e391ea59dfac0dc96d4bf"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Deponia.app/Contents/Resources/data.vis",
+                  "algorithm": "sha256",
+                  "values": ["641f0884f55848de1d860d4ff85e995b04b9fb6b477b5a3322e040d27c3c6d79"]
+                }
+              ],
+              "ancestor": 3,
+              "selected_name": "Resources"
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "validate_on_import": true,
+            "commands": {
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Deponia.app",
+                "working_directory": "bundle_resources",
+                "program": "Contents/MacOS/Deponia",
+                "env": {
+                  "SteamAppId": "214340",
+                  "SteamGameId": "214340"
+                },
+                "required_files": [
+                  "Contents/Info.plist",
+                  "Contents/Frameworks/libsteam_api.dylib",
+                  "Contents/Resources/data.vis",
+                  "Contents/Resources/config.ini",
+                  "Contents/Resources/lua/io.lua",
+                  "Contents/Resources/lua/voices_EN.lua",
+                  "Contents/Resources/scenes/scene.vs000",
+                  "Contents/Resources/characters/character.vc000",
+                  "Contents/Resources/videos/video.vv000"
+                ],
+                "executable_files": ["Contents/MacOS/Deponia"]
+              }
+            }
+          },
+          "patched": {
+            "validate_on_import": true,
+            "commands": {
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Deponia.app",
+                "working_directory": "bundle_resources",
+                "program": "Contents/MacOS/Deponia",
+                "env": {
+                  "SteamAppId": "214340",
+                  "SteamGameId": "214340"
+                },
+                "required_files": [
+                  "Contents/Info.plist",
+                  "Contents/Frameworks/libsteam_api.dylib",
+                  "Contents/Resources/data.vis",
+                  "Contents/Resources/config.ini",
+                  "Contents/Resources/lua/io.lua",
+                  "Contents/Resources/lua/voices_EN.lua",
+                  "Contents/Resources/scenes/scene.vs000",
+                  "Contents/Resources/characters/character.vc000",
+                  "Contents/Resources/videos/video.vv000"
+                ],
+                "executable_files": ["Contents/MacOS/Deponia"]
+              }
+            }
+          }
+        }
+      },
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.0.6-preview",
+          "release_revision": 1,
+          "author": "Kitor",
+          "download_url": "local-preview://deponia",
+          "source_type": "local-preview",
+          "filename": "deponia-he-0.0.6-preview-osx.zip",
+          "checksum": "15a9ed35a0866640d1d17bb3ef181402832619f7a96a1d7fdeb84dfe539b48f3",
+          "file_size": 50461397,
+          "description": "גרסת בטא בעברית למק עם ניקוד, כתוביות ותפריטים בעברית. בוחרים באנגלית בהגדרות המשחק.",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "publish": false
+        }
+      ],
+      "cover_url": "https://assets.kitor.click/covers/deponia/en/7fd233e557e3.webp"
+    },
+    {
       "scummvm_id": "stasis",
       "added_on": "2026-12-30",
       "title": "STASIS",
       "title_he": "סְטֵייסִיס",
       "steam_app_id": 380150,
+      "discover_without_patch": true,
       "translation_beta": true,
       "tags": ["horror", "indie"],
       "platforms": {
@@ -6210,10 +6405,7 @@
           },
           "patched": {
             "translation_variants": [
-              {
-                "language": "he-x-nikud",
-                "args": ["--translation", "Hebrew"]
-              },
+              { "language": "he-x-nikud", "args": ["--translation", "Hebrew"] },
               {
                 "language": "he",
                 "args": ["--translation", "HebrewPlain"],
@@ -6865,6 +7057,218 @@
           }
         }
       ]
+    },
+    {
+      "scummvm_id": "memoria",
+      "title": "The Dark Eye: Memoria",
+      "title_he": "העין האפלה — ממוריה",
+      "added_on": "2026-12-30",
+      "steam_app_id": 243200,
+      "discover_without_patch": true,
+      "platforms": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+      },
+      "detection_patterns": {
+        "unique_files": [
+          "Contents/MacOS/Memoria",
+          "Memoria.app/Contents/MacOS/Memoria",
+          "memoria.exe"
+        ],
+        "file_patterns": []
+      },
+      "behavior": {
+        "detection": {
+          "mode": "layouts",
+          "layouts": [
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/Memoria",
+                "Contents/Resources/data.vis",
+                "Contents/Resources/lua/voices_EN.lua",
+                "Contents/Resources/videos/video.vv032",
+                "Contents/Info.plist"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Contents/MacOS/Memoria",
+                  "algorithm": "sha256",
+                  "size": 12732428,
+                  "values": ["3668f82c72a38d309ef3e9521182bfa94d683e2dfdd1f6e4a3f1cbba9b4f8f97"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Contents/Resources/data.vis",
+                  "algorithm": "sha256",
+                  "size": 80470139,
+                  "values": ["6d61941b376a38a09dab856e36c55214287093c677c04a9387ac943644db22c6"]
+                }
+              ]
+            },
+            {
+              "root": "Memoria.app",
+              "data": ".",
+              "required_files": [
+                "Contents/MacOS/Memoria",
+                "Contents/Resources/data.vis",
+                "Contents/Resources/lua/voices_EN.lua",
+                "Contents/Resources/videos/video.vv032",
+                "Contents/Info.plist"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "Contents/MacOS/Memoria",
+                  "algorithm": "sha256",
+                  "size": 12732428,
+                  "values": ["3668f82c72a38d309ef3e9521182bfa94d683e2dfdd1f6e4a3f1cbba9b4f8f97"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "Contents/Resources/data.vis",
+                  "algorithm": "sha256",
+                  "size": 80470139,
+                  "values": ["6d61941b376a38a09dab856e36c55214287093c677c04a9387ac943644db22c6"]
+                }
+              ]
+            },
+            {
+              "root": ".",
+              "data": ".",
+              "required_files": [
+                "memoria.exe",
+                "data.vis",
+                "lua/voices_EN.lua",
+                "videos/video.vv032",
+                "steam_api.dll",
+                "SDL2.dll",
+                "avcodec-54.dll",
+                "avformat-54.dll",
+                "avutil-52.dll"
+              ],
+              "file_checks": [
+                {
+                  "kind": "digest",
+                  "path": "memoria.exe",
+                  "algorithm": "sha256",
+                  "size": 6397952,
+                  "values": ["5a9870924b61041dac45608dc557ba0dbf383784210a12f702101af06cc8c16f"]
+                },
+                {
+                  "kind": "digest",
+                  "path": "data.vis",
+                  "algorithm": "sha256",
+                  "size": 80470139,
+                  "values": ["6d61941b376a38a09dab856e36c55214287093c677c04a9387ac943644db22c6"]
+                }
+              ]
+            }
+          ]
+        },
+        "launch": {
+          "original": {
+            "commands": {
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Memoria.app",
+                "method": "executable",
+                "program": "Contents/MacOS/Memoria",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/data.vis",
+                  "Contents/Resources/lua/voices_EN.lua",
+                  "Contents/Resources/videos/video.vv032",
+                  "Contents/Info.plist"
+                ],
+                "executable_files": ["Contents/MacOS/Memoria"],
+                "env": {
+                  "SteamAppId": "243200",
+                  "SteamGameId": "243200"
+                }
+              },
+              "windows": {
+                "program": "memoria.exe",
+                "required_files": [
+                  "data.vis",
+                  "lua/voices_EN.lua",
+                  "videos/video.vv032",
+                  "steam_api.dll",
+                  "SDL2.dll",
+                  "avcodec-54.dll",
+                  "avformat-54.dll",
+                  "avutil-52.dll"
+                ],
+                "env": {
+                  "SteamAppId": "243200",
+                  "SteamGameId": "243200"
+                }
+              }
+            }
+          },
+          "patched": {
+            "commands": {
+              "osx": {
+                "root": "app_bundle",
+                "bundle_name": "Memoria.app",
+                "method": "executable",
+                "program": "Contents/MacOS/Memoria",
+                "working_directory": "bundle_resources",
+                "required_files": [
+                  "Contents/Resources/data.vis",
+                  "Contents/Resources/lua/voices_EN.lua",
+                  "Contents/Resources/videos/video.vv032",
+                  "Contents/Info.plist"
+                ],
+                "executable_files": ["Contents/MacOS/Memoria"],
+                "env": {
+                  "SteamAppId": "243200",
+                  "SteamGameId": "243200"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patches": [
+        {
+          "language": "he",
+          "version": "0.1.0",
+          "author": "Kitor",
+          "description": "גרסת בטא למק עם ממשק וכתוביות בעברית ודיבוב באנגלית. בהגדרות המשחק אפשר לבחור בין עברית לאנגלית.",
+          "publish": true,
+          "source_type": "github",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-memoria-he-v0.1.0/memoria-he-0.1.0-osx.zip",
+          "filename": "memoria-he-0.1.0-osx.zip",
+          "release_revision": 1,
+          "install_manifest": "patch.json",
+          "checksum": "62220eac6f5746862db13311d488b2e662e87956acc1b01d3c11bf1876d876fb",
+          "file_size": 85291333,
+          "match_files": {
+            "Contents/MacOS/Memoria": "3668f82c72a38d309ef3e9521182bfa94d683e2dfdd1f6e4a3f1cbba9b4f8f97",
+            "Contents/Resources/data.vis": "6d61941b376a38a09dab856e36c55214287093c677c04a9387ac943644db22c6"
+          },
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "1456990",
+              "depot_id": "243202",
+              "manifest_id": "4278298678371141490",
+              "evidence": "patches-workspace/memoria/he/README.md",
+              "match_files": {
+                "Contents/MacOS/Memoria": "3668f82c72a38d309ef3e9521182bfa94d683e2dfdd1f6e4a3f1cbba9b4f8f97",
+                "Contents/Resources/data.vis": "6d61941b376a38a09dab856e36c55214287093c677c04a9387ac943644db22c6"
+              }
+            }
+          ]
+        }
+      ],
+      "cover_url": "https://assets.kitor.click/covers/memoria/en/3288cdabee65.webp",
+      "translation_beta": true
     },
     {
       "scummvm_id": "chaos-on-deponia",

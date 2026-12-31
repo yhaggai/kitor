@@ -376,3 +376,24 @@ fn chaos_on_deponia_detects_the_windows_and_macos_steam_layouts() {
         assert_eq!(detect(game, Path::new(&path)), Path::new(&path).canonicalize().ok());
     }
 }
+
+#[test]
+fn memoria_requires_the_matching_steam_executable_and_archive() {
+    let registry: super::super::registry_service::Registry =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry.games.iter().find(|g| g.scummvm_id == "memoria").unwrap();
+    game.behavior.validate().unwrap();
+    for layout in &game.behavior.detection.layouts {
+        let temp = tempfile::tempdir().unwrap();
+        for file in &layout.required_files {
+            put(&temp.path().join(&layout.root), file, b"wrong edition");
+        }
+        assert!(detect(game, temp.path()).is_none());
+    }
+    for name in ["MEMORIA_WINDOWS_ROOT", "MEMORIA_MAC_ROOT"] {
+        if let Some(path) = std::env::var_os(name) {
+            let root = PathBuf::from(path);
+            assert_eq!(detect(game, &root), root.canonicalize().ok());
+        }
+    }
+}

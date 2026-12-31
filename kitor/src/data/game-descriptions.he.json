@@ -1,4 +1,10 @@
 {
+  "memoria": {
+    "description": "גֵּרוֹן מחפש דרך להשיב לנוּרי את דמותה המקורית. סוחר מסתורי מציע לעזור לו בתמורה לפתרון חידה על סאדג׳ה, נסיכה שיצאה למלחמה לפני חמש מאות שנה. שני הסיפורים משתלבים בהרפתקה של קסמים וחידות.",
+    "descriptionEn": "Geron wants to restore Nuri to her original form. A mysterious merchant offers to help if Geron can solve a riddle about Sadja, a princess who went to war five hundred years ago. Their stories meet in an adventure of magic and puzzles.",
+    "sourceUrl": "https://store.steampowered.com/app/243200/",
+    "communityTranslation": false
+  },
   "stasis": {
     "description": "ג׳וֹן מָרָצֶ׳ק מִתְעוֹרֵר מִתַּרְדֵּמָה עֲמֻקָּה בַּחֲלָלִית לְמֶחְקָר שֶׁנִּרְאֵית נְטוּשָׁה. בַּדֶּרֶךְ לִמְצֹא אֶת אִשְׁתּוֹ וְאֶת בִּתּוֹ, הוּא מְחַטֵּט בְּיוֹמְנֵי הַצֶּוֶת וּמְגַלֶּה מַה הִתְרַחֵשׁ בַּמַּעְבָּדוֹת.",
     "descriptionEn": "John Maracheck wakes from stasis aboard a seemingly deserted research ship. As he searches for his wife and daughter, the crew’s personal logs reveal what happened in the labs.",
@@ -411,6 +417,12 @@
     "description": "להב מסור בוער מחזיר את גול לדפוניה, ותאונה מפצלת את התודעה שלה בין שלושה דיסקים. רופוס צריך לשכנע את שלוש הגרסאות של גול להתאחד. בדרך לאליסיום תנהלו שיחות, תשלבו חפצים ותפתרו חידות בעולם שכולו גרוטאות.",
     "descriptionEn": "A flaming saw blade brings Goal back to Deponia, where an accident splits her mind across three discs. Rufus has to persuade all three versions of Goal to reunite. On the way to Elysium, you’ll talk to the locals, combine objects and solve puzzles in a world made of junk.",
     "sourceUrl": "https://store.steampowered.com/app/220740/Chaos_on_Deponia/",
+    "communityTranslation": false
+  },
+  "deponia": {
+    "description": "רופוס חולם להימלט מערמות הגרוטאות של דפוניה אל העיר המרחפת מעל העננים. כשגול נופלת מהשמיים היישר למזבלה, הוא מזהה הזדמנות לתפוס טרמפ בחזרה. דברו עם התושבים, חטטו בגרוטאות ושלבו חפצים כדי לפתור חידות ולהוציא לפועל את תוכניות הבריחה של רופוס.",
+    "descriptionEn": "Rufus dreams of escaping the junk heaps of Deponia for a city above the clouds. When Goal falls from the sky into the dump, he sees a chance to hitch a ride back. Talk to the locals, rummage through scrap and combine objects to put his escape plans into action.",
+    "sourceUrl": "https://store.steampowered.com/app/214340/",
     "communityTranslation": false
   }
 }
