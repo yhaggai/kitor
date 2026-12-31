@@ -185,4 +185,13 @@ fn satinav_catalog_accepts_pointed_hebrew_and_protects_controls_and_cipher() {
     assert!(apply(config, source, &invalid, true).is_err());
     let cipher = BTreeMap::from([("2:text/18729".to_owned(), "מִלָּה".to_owned())]);
     assert!(apply(config, source, &cipher, true).is_err());
+    let unpointed = BTreeMap::from([(key.to_owned(), "לתקן את הכלוב".to_owned())]);
+    assert!(apply(config, source, &unpointed, true).is_err());
+    let video = "2:video.vv004/eng/7";
+    assert!(entries.iter().any(|row| row.key == video));
+    let dropped_break = BTreeMap::from([(
+        video.to_owned(),
+        "לִקְרַאת הַמְּאֹרָע הַמְשַׂמֵּחַ קָרָא הַמֶּלֶךְ לְנַעֲרֵי אַנְדֶּרְגַסְט לְהִשְׁתַּתֵּף בְּתַחֲרוּת עַלִּיזָה.".to_owned(),
+    )]);
+    assert!(apply(config, source, &dropped_break, true).is_err());
 }

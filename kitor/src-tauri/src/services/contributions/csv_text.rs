@@ -292,7 +292,10 @@ pub fn apply(
             } else {
                 before
             };
-            if matches!(config.id.as_str(), "unavowed" | "primordia" | "firewatch")
+            if matches!(
+                config.id.as_str(),
+                "unavowed" | "primordia" | "firewatch" | "chains-of-satinav"
+            )
                 && before.chars().any(unicode_normalization::char::is_combining_mark)
                 && !value.chars().any(unicode_normalization::char::is_combining_mark)
             {
