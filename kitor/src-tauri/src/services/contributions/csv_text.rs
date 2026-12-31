@@ -292,19 +292,29 @@ pub fn apply(
             } else {
                 before
             };
-            if matches!(config.id.as_str(), "unavowed" | "primordia" | "firewatch")
+            if matches!(
+                config.id.as_str(),
+                "unavowed" | "primordia" | "firewatch" | "chains-of-satinav"
+            )
                 && before.chars().any(unicode_normalization::char::is_combining_mark)
                 && !value.chars().any(unicode_normalization::char::is_combining_mark)
             {
                 return Err("Keep niqqud in pointed Hebrew lines".into());
             }
-            let preserve_token_order = matches!(config.id.as_str(), "unavowed" | "primordia");
+            let preserve_token_order = matches!(
+                config.id.as_str(),
+                "unavowed" | "primordia" | "chains-of-satinav"
+            );
             if (config.id != "drifter"
                 && value.contains([
                     '\u{202a}', '\u{202b}', '\u{202c}', '\u{202d}', '\u{202e}', '\u{2066}',
                     '\u{2067}', '\u{2068}', '\u{2069}',
                 ]))
-                || ((config.id.starts_with("undertale") || matches!(config.id.as_str(), "unavowed" | "primordia"))
+                || ((config.id.starts_with("undertale")
+                    || matches!(
+                        config.id.as_str(),
+                        "unavowed" | "primordia" | "chains-of-satinav"
+                    ))
                     && value.contains(['\r', '\n']))
                 || (config.id == "owlboy"
                     && before.split_once('|').map(|(_, suffix)| suffix)

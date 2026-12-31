@@ -93,7 +93,11 @@ export async function apply(
   const pattern = new RegExp(config.tokens, "g");
   const tokens = (s: string) => {
     const matches = s.match(pattern) ?? [];
-    return JSON.stringify((config.id === "unavowed" || config.id === "primordia") ? matches : matches.sort());
+    return JSON.stringify(
+      config.id === "unavowed" || config.id === "primordia" || config.id === "chains-of-satinav"
+        ? matches
+        : matches.sort()
+    );
   };
   const locked = new Set(config.locked_keys);
   const seen = new Set<string>();
@@ -119,14 +123,21 @@ export async function apply(
       if (locked.has(id) || (config.status !== undefined && fields[config.status] === "unchanged"))
         throw new HttpError(400, "This line is not editable in the current patch");
       if (
-        ((config.id === "unavowed" || config.id === "primordia") || config.id === "firewatch") &&
+        (config.id === "unavowed" ||
+          config.id === "primordia" ||
+          config.id === "firewatch" ||
+          config.id === "chains-of-satinav") &&
         /\p{M}/u.test(before) &&
         !/\p{M}/u.test(value)
       )
         throw new HttpError(400, "Keep niqqud in pointed Hebrew lines");
       if (
         (config.id !== "drifter" && /[\u202a-\u202e\u2066-\u2069]/.test(value)) ||
-        ((config.id.startsWith("undertale") || (config.id === "unavowed" || config.id === "primordia")) && /[\r\n]/.test(value)) ||
+        ((config.id.startsWith("undertale") ||
+          config.id === "unavowed" ||
+          config.id === "primordia" ||
+          config.id === "chains-of-satinav") &&
+          /[\r\n]/.test(value)) ||
         (config.id === "owlboy" &&
           before.match(/\|[\s\S]*$/)?.[0] !== value.match(/\|[\s\S]*$/)?.[0]) ||
         tokens(value) !==
