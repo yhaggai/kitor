@@ -1477,6 +1477,37 @@
       ]
     },
     {
+      "id": "deponia",
+      "edition": "Deponia",
+      "hebrew": "דֶּפּוֹנְיָה",
+      "source": [
+        {
+          "role": "background",
+          "url": "https://assets.kitor.click/banners/deponia/en/ff3142d85356.webp",
+          "sha256": "ff3142d85356d0f39474c890b36b2697b82b363631aae1a10aaaa222591e7ba1",
+          "source": "https://store.steampowered.com/app/214340/"
+        },
+        {
+          "role": "en",
+          "url": "https://assets.kitor.click/banners/deponia/en/3fd3f5ccda49.png",
+          "sha256": "3fd3f5ccda49a01a6d3c4f364d2dcf8c3d50ed4ff81a3c3bacc61372920a7d70",
+          "source": "https://store.steampowered.com/app/214340/"
+        },
+        {
+          "role": "flat",
+          "url": "https://assets.kitor.click/banners/deponia/he/9c6be871931d.webp",
+          "sha256": "9c6be871931df73f726728b759ab9cd1a167da3c7b7142c3bc14a7fe2da10db5",
+          "source": "https://store.steampowered.com/app/214340/"
+        },
+        {
+          "role": "he",
+          "url": "https://assets.kitor.click/banners/deponia/he/43e1a0e7ecb9.png",
+          "sha256": "43e1a0e7ecb9645dd67ca52e9fa3691ae72a23f9a4e94c8ecbea52141ec4a5ec",
+          "source": "https://store.steampowered.com/app/214340/"
+        }
+      ]
+    },
+    {
       "id": "memoria",
       "edition": "The Dark Eye: Memoria",
       "source": [

@@ -188,3 +188,10 @@
     transition: none;
   }
 }
+/* WebKit can paint the far cover through the near face of a rotating box. */
+.stage[data-rotatable="true"] .he {
+  opacity: clamp(0, calc(-100 * cos(var(--turn))), 1);
+}
+.stage[data-rotatable="true"] .en {
+  opacity: clamp(0, calc(100 * cos(var(--turn))), 1);
+}

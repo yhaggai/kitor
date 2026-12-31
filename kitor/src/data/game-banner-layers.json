@@ -467,5 +467,17 @@
       "height": 46
     },
     "logoHe": "https://assets.kitor.click/banners/runaway/he/9de32831b0cf.webp"
+  },
+  "deponia": {
+    "source": "https://assets.kitor.click/banners/deponia/he/9c6be871931d.webp",
+    "background": "https://assets.kitor.click/banners/deponia/en/ff3142d85356.webp",
+    "logo": "https://assets.kitor.click/banners/deponia/en/3fd3f5ccda49.png",
+    "logoHe": "https://assets.kitor.click/banners/deponia/he/43e1a0e7ecb9.png",
+    "placement": {
+      "left": 3.5,
+      "top": 7,
+      "width": 25,
+      "height": 34
+    }
   }
 }
