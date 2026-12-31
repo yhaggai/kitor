@@ -194,4 +194,10 @@ fn satinav_catalog_accepts_pointed_hebrew_and_protects_controls_and_cipher() {
         "לִקְרַאת הַמְּאֹרָע הַמְשַׂמֵּחַ קָרָא הַמֶּלֶךְ לְנַעֲרֵי אַנְדֶּרְגַסְט לְהִשְׁתַּתֵּף בְּתַחֲרוּת עַלִּיזָה.".to_owned(),
     )]);
     assert!(apply(config, source, &dropped_break, true).is_err());
+    let numbered = "2:text/25684";
+    let original = entries.iter().find(|row| row.key == numbered).unwrap().hebrew.clone();
+    let swapped = original.replacen("1.", "TMP.", 1).replacen("2.", "1.", 1).replacen("TMP.", "2.", 1);
+    assert_ne!(original, swapped);
+    let reordered = BTreeMap::from([(numbered.to_owned(), swapped)]);
+    assert!(apply(config, source, &reordered, true).is_err());
 }

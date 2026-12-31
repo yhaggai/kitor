@@ -301,7 +301,10 @@ pub fn apply(
             {
                 return Err("Keep niqqud in pointed Hebrew lines".into());
             }
-            let preserve_token_order = matches!(config.id.as_str(), "unavowed" | "primordia");
+            let preserve_token_order = matches!(
+                config.id.as_str(),
+                "unavowed" | "primordia" | "chains-of-satinav"
+            );
             if (config.id != "drifter"
                 && value.contains([
                     '\u{202a}', '\u{202b}', '\u{202c}', '\u{202d}', '\u{202e}', '\u{2066}',

@@ -94,7 +94,9 @@ export async function apply(
   const tokens = (s: string) => {
     const matches = s.match(pattern) ?? [];
     return JSON.stringify(
-      config.id === "unavowed" || config.id === "primordia" ? matches : matches.sort()
+      config.id === "unavowed" || config.id === "primordia" || config.id === "chains-of-satinav"
+        ? matches
+        : matches.sort()
     );
   };
   const locked = new Set(config.locked_keys);
