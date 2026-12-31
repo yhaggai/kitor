@@ -260,6 +260,20 @@
     "he": "https://assets.kitor.click/banners/a-short-hike/he/3e42f23a5362.webp",
     "aspectRatio": 3.096774193548387
   },
+  "chaos-on-deponia": {
+    "en": "/banners/chaos-on-deponia/en.webp",
+    "he": "/banners/chaos-on-deponia/he.webp",
+    "aspectRatio": 3.096774193548387,
+    "logo": "/banners/chaos-on-deponia/logo-en.png",
+    "logoHe": "/banners/chaos-on-deponia/logo-he.png"
+  },
+  "chains-of-satinav": {
+    "en": "https://assets.kitor.click/banners/chains-of-satinav/en/8de1058bd880.jpg",
+    "he": "https://assets.kitor.click/banners/chains-of-satinav/en/8de1058bd880.jpg",
+    "aspectRatio": 3.096774193548387,
+    "logo": "https://assets.kitor.click/banners/chains-of-satinav/en/1f0ac2296c44.webp",
+    "logoHe": "https://assets.kitor.click/banners/chains-of-satinav/he/ea350afbbc08.webp"
+  },
   "deponia": {
     "en": "https://assets.kitor.click/banners/deponia/en/c4002efb3860.webp",
     "he": "https://assets.kitor.click/banners/deponia/he/9c6be871931d.webp",

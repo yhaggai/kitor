@@ -123,7 +123,8 @@ for (const game of [
       ? gallery.map(({ src, alt, altHe }) => ({ src, alt, altHe }))
       : undefined,
     translationCredit:
-      translation?.author ?? preview?.author ??
+      translation?.author ??
+      preview?.author ??
       (game.localPreview ? "Hebrew Adventure; Kitor native adaptation" : undefined),
     steamAppId: game.steam_app_id,
     gogSlug: game.gog?.slug,
@@ -137,7 +138,7 @@ const existing = await readFile(snapshot, "utf8").catch((error) => {
 });
 // Preserve the committed snapshot's formatting on repeated builds.
 if (JSON.stringify(JSON.parse(existing)) !== JSON.stringify(catalog)) {
-  await writeFile(snapshot, JSON.stringify(catalog, null, 2) + "\n");
+  await writeFile(snapshot, `${JSON.stringify(catalog, null, 2)}\n`);
 }
 await copyFile(
   path.join(repo, "kitor/src/lib/relatedGames.ts"),

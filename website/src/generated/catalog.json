@@ -1,5 +1,123 @@
 [
   {
+    "id": "deponia",
+    "tags": ["comedy", "puzzle", "sci-fi"],
+    "added_on": "2026-12-30",
+    "title": "Deponia",
+    "title_he": "דפוניה",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/deponia/en/7fd233e557e3.webp",
+        "title": "Deponia"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/deponia/he/bb3c43afec28.webp",
+        "title": "דֶּפּוֹנְיָה"
+      }
+    },
+    "platforms": {
+      "windows": false,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": false,
+    "localPreview": true,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/deponia/en/c4002efb3860.webp",
+      "he": "https://assets.kitor.click/banners/deponia/he/9c6be871931d.webp",
+      "logo": "https://assets.kitor.click/banners/deponia/en/3fd3f5ccda49.png",
+      "logoHe": "https://assets.kitor.click/banners/deponia/he/43e1a0e7ecb9.png",
+      "aspectRatio": 3.096774193548387,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/deponia/en/ff3142d85356.webp",
+        "logo": "https://assets.kitor.click/banners/deponia/en/3fd3f5ccda49.png",
+        "logoHe": "https://assets.kitor.click/banners/deponia/he/43e1a0e7ecb9.png",
+        "placement": {
+          "left": 3.5,
+          "top": 7,
+          "width": 25,
+          "height": 34
+        }
+      }
+    },
+    "descriptionHe": "רופוס חולם להימלט מערמות הגרוטאות של דפוניה אל העיר המרחפת מעל העננים. כשגול נופלת מהשמיים היישר למזבלה, הוא מזהה הזדמנות לתפוס טרמפ בחזרה. דברו עם התושבים, חטטו בגרוטאות ושלבו חפצים כדי לפתור חידות ולהוציא לפועל את תוכניות הבריחה של רופוס.",
+    "descriptionEn": "Rufus dreams of escaping the junk heaps of Deponia for a city above the clouds. When Goal falls from the sky into the dump, he sees a chance to hitch a ride back. Talk to the locals, rummage through scrap and combine objects to put his escape plans into action.",
+    "sourceUrl": "https://store.steampowered.com/app/214340/",
+    "translationCredit": "Kitor",
+    "steamAppId": 214340
+  },
+  {
+    "id": "stasis",
+    "tags": ["horror", "indie"],
+    "added_on": "2026-12-30",
+    "title": "STASIS",
+    "title_he": "סְטֵייסִיס",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/stasis/en/b197d8c4d1ec.jpg"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/stasis/he/fcdca6dfa434.png"
+      }
+    },
+    "platforms": {
+      "osx": true,
+      "windows": true,
+      "linux": false
+    },
+    "hebrew": false,
+    "localPreview": true,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/stasis/en/60cffae64f96.png",
+      "he": "https://assets.kitor.click/banners/stasis/he/d434fc1df00f.png",
+      "aspectRatio": 3.096774193548387,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/stasis/en/1aa03bd0ace2.jpg",
+        "logo": "https://assets.kitor.click/banners/stasis/en/415cf716f831.png",
+        "logoHe": "https://assets.kitor.click/banners/stasis/he/f6fc02a390c2.png",
+        "placement": {
+          "left": 2,
+          "top": 18,
+          "width": 31,
+          "height": 55
+        }
+      }
+    },
+    "descriptionHe": "ג׳וֹן מָרָצֶ׳ק מִתְעוֹרֵר מִתַּרְדֵּמָה עֲמֻקָּה בַּחֲלָלִית לְמֶחְקָר שֶׁנִּרְאֵית נְטוּשָׁה. בַּדֶּרֶךְ לִמְצֹא אֶת אִשְׁתּוֹ וְאֶת בִּתּוֹ, הוּא מְחַטֵּט בְּיוֹמְנֵי הַצֶּוֶת וּמְגַלֶּה מַה הִתְרַחֵשׁ בַּמַּעְבָּדוֹת.",
+    "descriptionEn": "John Maracheck wakes from stasis aboard a seemingly deserted research ship. As he searches for his wife and daughter, the crew’s personal logs reveal what happened in the labs.",
+    "sourceUrl": "https://store.steampowered.com/app/380150/STASIS/",
+    "screenshot": "https://assets.kitor.click/screenshots/stasis/015680ca12f21476.png",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/stasis/015680ca12f21476.png",
+        "alt": "STASIS — Te’ah answers",
+        "altHe": "תיאה עונה"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/stasis/b4dd88a7fbbe6179.png",
+        "alt": "STASIS — Hydroponics",
+        "altHe": "הידרופוניקה"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/stasis/9d24f3e4d933c33a.png",
+        "alt": "STASIS — Journal",
+        "altHe": "יומן"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/stasis/d4b3b2e35a38f834.png",
+        "alt": "STASIS — Elevator",
+        "altHe": "מעלית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/stasis/366ff174c1b9469c.png",
+        "alt": "STASIS — First push",
+        "altHe": "דחיפה ראשונה"
+      }
+    ],
+    "translationCredit": "Kitor",
+    "steamAppId": 380150
+  },
+  {
     "id": "frog-detective-1",
     "tags": ["indie", "comedy", "detective"],
     "added_on": "2026-12-28",
@@ -158,6 +276,29 @@
     "descriptionHe": "אחרי מותם המסתורי של הוריה, פראן מתעוררת במוסד פסיכיאטרי לילדים. החתול השחור שלה, מר חצות, נעלם. כדי למצוא אותו ולחזור הביתה אל דודתה, היא בורחת מהמוסד. הכדורים שקיבלה שם חושפים בפניה עולם אפל ומעוות, ובו רמזים שאי אפשר לראות בשום דרך אחרת.",
     "descriptionEn": "After the mysterious death of her parents, Fran wakes up in a children’s psychiatric hospital. Her black cat, Mr. Midnight, is missing. She escapes to find him and return home to her aunt. The pills she was given at the hospital reveal a disturbing world where she can spot clues hidden from ordinary sight.",
     "sourceUrl": "https://store.steampowered.com/app/362680/",
+    "screenshot": "https://assets.kitor.click/screenshots/fran-bow/573df40dd9b8e9a2.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/fran-bow/573df40dd9b8e9a2.jpg",
+        "alt": "Hebrew menu buttons on a notebook page",
+        "altHe": "כפתורי התפריט בעברית על דף המחברת של פראן"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/fran-bow/1db7e1488a659ef9.jpg",
+        "alt": "Fran reads her Hebrew patient file in the hospital room",
+        "altHe": "פראן קוראת את התיק הרפואי שלה בעברית בחדר האשפוז"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/fran-bow/f3e84b839038463f.jpg",
+        "alt": "The medical book with a brain diagram labeled in Hebrew",
+        "altHe": "ספר הרפואה של האחות ובו תרשים המוח עם כיתובים בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/fran-bow/04e712fc7f608c99.jpg",
+        "alt": "The nurse reports on Fran in Hebrew",
+        "altHe": "דוח האחות בעברית על מצבה של פראן"
+      }
+    ],
     "steamAppId": 362680
   },
   {
@@ -190,6 +331,24 @@
     "descriptionHe": "עולה רגל מגיע לכנסייה הלא נכונה. כדי לזכות במחילה עליו לחטוא שוב בכל שבעת החטאים, בעולם של ציורי רנסנס ומוזיקה קלאסית.",
     "descriptionEn": "A pilgrim turns up at the wrong church. To earn absolution he must commit all seven deadly sins again in a world built from Renaissance paintings and classical music.",
     "sourceUrl": "https://store.steampowered.com/app/503400/",
+    "screenshot": "https://assets.kitor.click/screenshots/four-last-things/326cfc9777045f0c.jpg",
+    "screenshots": [
+      {
+        "src": "https://assets.kitor.click/screenshots/four-last-things/326cfc9777045f0c.jpg",
+        "alt": "Hebrew title banner and main menu",
+        "altHe": "כותרת המשחק והתפריט הראשי בעברית"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/four-last-things/b5a722fe048a6bf0.jpg",
+        "alt": "The seven sins on a handwritten Hebrew checklist",
+        "altHe": "רשימת שבעת החטאים בכתב יד עברי"
+      },
+      {
+        "src": "https://assets.kitor.click/screenshots/four-last-things/9f961c22fefa7821.jpg",
+        "alt": "Hebrew signposts at the crossroads",
+        "altHe": "שלטי הכוונה בעברית בצומת הדרכים"
+      }
+    ],
     "translationCredit": "Kitor",
     "steamAppId": 503400
   },
@@ -2382,6 +2541,96 @@
     "steamAppId": 730820
   },
   {
+    "id": "memoria",
+    "added_on": "2026-12-30",
+    "title": "The Dark Eye: Memoria",
+    "title_he": "העין האפלה — ממוריה",
+    "covers": {
+      "en": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/memoria/en/3288cdabee65.webp"
+      },
+      "he": {
+        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/memoria/he/edae9d46f58b.webp"
+      }
+    },
+    "platforms": {
+      "windows": true,
+      "osx": true,
+      "linux": false
+    },
+    "hebrew": true,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/memoria/en/4ab193958041.webp",
+      "he": "https://assets.kitor.click/banners/memoria/he/1347517e9fd3.webp",
+      "logo": "https://assets.kitor.click/banners/memoria/en/17fe31825097.png",
+      "logoHe": "https://assets.kitor.click/banners/memoria/he/863bde963bb8.png",
+      "aspectRatio": 3.096774193548387,
+      "layers": {
+        "background": "https://assets.kitor.click/banners/memoria/en/e7e64e999a4e82bb.jpg",
+        "logo": "https://assets.kitor.click/banners/memoria/en/17fe31825097.png",
+        "logoHe": "https://assets.kitor.click/banners/memoria/he/863bde963bb8.png",
+        "placement": {
+          "left": 2,
+          "top": 8,
+          "width": 42,
+          "height": 74
+        }
+      }
+    },
+    "descriptionHe": "גֵּרוֹן מחפש דרך להשיב לנוּרי את דמותה המקורית. סוחר מסתורי מציע לעזור לו בתמורה לפתרון חידה על סאדג׳ה, נסיכה שיצאה למלחמה לפני חמש מאות שנה. שני הסיפורים משתלבים בהרפתקה של קסמים וחידות.",
+    "descriptionEn": "Geron wants to restore Nuri to her original form. A mysterious merchant offers to help if Geron can solve a riddle about Sadja, a princess who went to war five hundred years ago. Their stories meet in an adventure of magic and puzzles.",
+    "sourceUrl": "https://store.steampowered.com/app/243200/",
+    "translationCredit": "Kitor",
+    "steamAppId": 243200
+  },
+  {
+    "id": "chains-of-satinav",
+    "added_on": "2026-12-30",
+    "title": "The Dark Eye: Chains of Satinav",
+    "title_he": "העין האפלה – שלשלאות סַטִינָב",
+    "covers": {
+      "en": {
+        "title": "The Dark Eye: Chains of Satinav",
+        "src": "https://assets.kitor.click/covers/chains-of-satinav/en/4782a1f1a6cd.webp"
+      },
+      "he": {
+        "title": "העין האפלה – שלשלאות סַטִינָב",
+        "src": "https://assets.kitor.click/covers/chains-of-satinav/he/4aa040b6f86d.webp",
+        "fallbackSrc": "https://assets.kitor.click/covers/chains-of-satinav/en/4782a1f1a6cd.webp"
+      }
+    },
+    "platforms": {
+      "osx": true,
+      "windows": true,
+      "linux": false
+    },
+    "hebrew": false,
+    "localPreview": true,
+    "banner": {
+      "en": "https://assets.kitor.click/banners/chains-of-satinav/en/8de1058bd880.jpg",
+      "he": "https://assets.kitor.click/banners/chains-of-satinav/en/8de1058bd880.jpg",
+      "aspectRatio": 3.096774193548387,
+      "logo": "https://assets.kitor.click/banners/chains-of-satinav/en/1f0ac2296c44.webp",
+      "logoHe": "https://assets.kitor.click/banners/chains-of-satinav/he/ea350afbbc08.webp",
+      "layers": {
+        "background": "https://assets.kitor.click/banners/chains-of-satinav/en/8de1058bd880.jpg",
+        "logo": "https://assets.kitor.click/banners/chains-of-satinav/en/1f0ac2296c44.webp",
+        "logoHe": "https://assets.kitor.click/banners/chains-of-satinav/he/ea350afbbc08.webp",
+        "placement": {
+          "left": 32,
+          "top": 0,
+          "width": 36,
+          "height": 63
+        }
+      }
+    },
+    "descriptionHe": "גֵּרוֹן, לוכד ציפורים צעיר מאנדרגסט, מקבל משימה מהמלך אחרי שלהקות עורבים מתחילות לתקוף את תושבי העיר. בחיפוש אחר מקור האיום הוא פוגש את נוּרִי, פיה מעולם אחר. יחד הם חוקרים את סביבתם, משוחחים עם דמויות ומשתמשים בקסם כדי לפתור חידות.",
+    "descriptionEn": "When flocks of crows attack the people of Andergast, the king gives a young bird catcher named Geron a task. Searching for the source of the threat, Geron meets Nuri, a fairy from another world. Together they explore, talk to the people they meet and use magic to solve puzzles.",
+    "sourceUrl": "https://store.steampowered.com/app/203830/",
+    "translationCredit": "Kitor",
+    "steamAppId": 203830
+  },
+  {
     "id": "full-throttle-remastered",
     "added_on": "2026-12-16",
     "title": "Full Throttle Remastered",
@@ -2439,48 +2688,5 @@
     ],
     "translationCredit": "Hebrew Adventure; Kitor native adaptation",
     "steamAppId": 228360
-  },
-  {
-    "id": "memoria",
-    "added_on": "2026-12-30",
-    "title": "The Dark Eye: Memoria",
-    "title_he": "העין האפלה — ממוריה",
-    "covers": {
-      "en": {
-        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/memoria/en/3288cdabee65.webp"
-      },
-      "he": {
-        "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/memoria/he/edae9d46f58b.webp"
-      }
-    },
-    "platforms": {
-      "windows": true,
-      "osx": true,
-      "linux": false
-    },
-    "hebrew": true,
-    "banner": {
-      "en": "https://assets.kitor.click/banners/memoria/en/4ab193958041.webp",
-      "he": "https://assets.kitor.click/banners/memoria/he/1347517e9fd3.webp",
-      "logo": "https://assets.kitor.click/banners/memoria/en/17fe31825097.png",
-      "logoHe": "https://assets.kitor.click/banners/memoria/he/863bde963bb8.png",
-      "aspectRatio": 3.096774193548387,
-      "layers": {
-        "background": "https://assets.kitor.click/banners/memoria/en/e7e64e999a4e82bb.jpg",
-        "logo": "https://assets.kitor.click/banners/memoria/en/17fe31825097.png",
-        "logoHe": "https://assets.kitor.click/banners/memoria/he/863bde963bb8.png",
-        "placement": {
-          "left": 2,
-          "top": 8,
-          "width": 42,
-          "height": 74
-        }
-      }
-    },
-    "descriptionHe": "גֵּרוֹן מחפש דרך להשיב לנוּרי את דמותה המקורית. סוחר מסתורי מציע לעזור לו בתמורה לפתרון חידה על סאדג׳ה, נסיכה שיצאה למלחמה לפני חמש מאות שנה. שני הסיפורים משתלבים בהרפתקה של קסמים וחידות.",
-    "descriptionEn": "Geron wants to restore Nuri to her original form. A mysterious merchant offers to help if Geron can solve a riddle about Sadja, a princess who went to war five hundred years ago. Their stories meet in an adventure of magic and puzzles.",
-    "sourceUrl": "https://store.steampowered.com/app/243200/",
-    "translationCredit": "Kitor",
-    "steamAppId": 243200
   }
 ]

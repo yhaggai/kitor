@@ -21,6 +21,7 @@ a catalog change into a patch using a supported copy of the game.
 
 | Game                      | Editable CSV                                                                                          | Build notes                                                               |
 | ------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Chains of Satinav         | [Hebrew CSV](chains-of-satinav/he/translation-catalog.csv)                                            | [Build notes](chains-of-satinav/README.md)                                |
 | The First Tree            | [Subtitles and interface](the-first-tree/he/the-first-tree-contributions.csv)                         | [Build notes](the-first-tree/he/README.md)                                |
 | Undertale                 | [Regular](undertale/he/translation-catalog.csv), [niqqud](undertale/he-nikud/translation-catalog.csv) | [Regular](undertale/he/README.md), [niqqud](undertale/he-nikud/README.md) |
 | Nelly Cootalot            | [Pointed Hebrew subtitles](nelly-cootalot/he/translation-catalog.csv)                                 | [Build notes](nelly-cootalot/he/README.md)                                |
@@ -29,6 +30,7 @@ a catalog change into a patch using a supported copy of the game.
 | Moomin: Midsummer Madness | [Regular and niqqud text](moomin-midsummer-madness/he/catalog.csv)                                    | [Build notes](moomin-midsummer-madness/he/README.md)                      |
 | Open Roads (Windows beta) | [Dialogue and choices](open-roads/he/translation-catalog.csv)                                         | [Build notes](open-roads/he/DIALOGUE.md)                                  |
 | Space Quest 6 (prototype) | [Messages](sq6/he/translation-catalog.csv)                                                            | [Build notes](sq6/he/README.md)                                           |
+| Chaos on Deponia          | [Dialogue, interface and hints](chaos-on-deponia/he/translation-catalog.csv)                          | [Build notes](chaos-on-deponia/he/README.md)                              |
 
 ## Contract
 

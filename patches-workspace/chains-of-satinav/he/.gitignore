@@ -1,0 +1,13 @@
+recovered/
+export.tsv
+node_modules/
+subtitles/*.json
+recover.ts
+collect.ts
+extract.ts
+
+video-stage/
+assets/sheet*.png
+
+payload/
+dist/

@@ -104,5 +104,13 @@
     "osx": {
       "default": "patches-workspace/truberbrook/he/patch.osx.candidate.json"
     }
+  },
+  "chaos-on-deponia": {
+    "windows": {
+      "default": "patches-workspace/chaos-on-deponia/he/patch.json"
+    },
+    "osx": {
+      "default": "patches-workspace/chaos-on-deponia/he/patch.json"
+    }
   }
 }
