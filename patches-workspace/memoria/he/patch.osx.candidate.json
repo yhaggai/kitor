@@ -1,0 +1,384 @@
+{
+  "schema_version": 1,
+  "scummvm_id": "memoria",
+  "language": "he",
+  "version": "0.1.0",
+  "release_revision": 1,
+  "filename": "memoria-he-0.1.0-osx.zip",
+  "platforms": {
+    "osx": {
+      "files": [
+        {
+          "path": "Contents/Resources/memoria-he/ranges.json",
+          "operation": "create",
+          "installed_sha256": "f0efb35fee20656c56eb8bb26db5b993124e0ef18fa37f11a9e8729aa056caeb",
+          "source": {
+            "kind": "copy",
+            "path": "payload/memoria-he/ranges.json",
+            "sha256": "f0efb35fee20656c56eb8bb26db5b993124e0ef18fa37f11a9e8729aa056caeb"
+          }
+        },
+        {
+          "path": "Contents/Resources/memoria-he/images.bin",
+          "operation": "create",
+          "installed_sha256": "dd1e4aab25425d225fbed541fdd9eb1fc0b5c7a8bda48af7385d571a7479bd88",
+          "source": {
+            "kind": "copy",
+            "path": "payload/memoria-he/images.bin",
+            "sha256": "dd1e4aab25425d225fbed541fdd9eb1fc0b5c7a8bda48af7385d571a7479bd88"
+          }
+        },
+        {
+          "path": "Contents/Resources/memoria-he/hebrew-movies.json",
+          "operation": "create",
+          "installed_sha256": "1d8164e9b083729959e9971b044425937f191c602da583cb31c2afdbe3227c06",
+          "source": {
+            "kind": "copy",
+            "path": "payload/memoria-he/hebrew-movies.json",
+            "sha256": "1d8164e9b083729959e9971b044425937f191c602da583cb31c2afdbe3227c06"
+          }
+        },
+        {
+          "path": "Contents/Resources/memoria-he/images.json",
+          "operation": "create",
+          "installed_sha256": "a72be29d3984e61339436050a261de7920192dd78070cc75777e6b23fde5c667",
+          "source": {
+            "kind": "copy",
+            "path": "payload/memoria-he/images.json",
+            "sha256": "a72be29d3984e61339436050a261de7920192dd78070cc75777e6b23fde5c667"
+          }
+        },
+        {
+          "path": "Contents/Resources/memoria-he/rows.so",
+          "operation": "create",
+          "installed_sha256": "ec075dbffc1b6a073cd7edcdaee7e5c0ed368fef163d3a25fad05a4c97fcba7d",
+          "source": {
+            "kind": "copy",
+            "path": "payload/memoria-he/rows.so",
+            "sha256": "ec075dbffc1b6a073cd7edcdaee7e5c0ed368fef163d3a25fad05a4c97fcba7d"
+          }
+        },
+        {
+          "path": "Contents/Resources/lua/voices_EN.lua",
+          "operation": "modify",
+          "installed_sha256": "27f0d9edf38fc0ab3b40c1278ad0fb6db66d642236382ea364c118ea185b8e50",
+          "source": {
+            "kind": "reconstruct",
+            "path": "payload/voices.json",
+            "sha256": "ea5289275bf4fb440431aca87c2f99ff28453682415b49892e6690e90787ebe5",
+            "input": "Contents/Resources/lua/voices_EN.lua"
+          },
+          "original_sha256": "5d5ac8fc3633c2f9f410cca11799b55b8b006f1f4dfa16d0842f44fe2f37f050"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv004",
+          "operation": "modify",
+          "installed_sha256": "1c62770aa771dcf639cd225cbdbf41e8a4d824e92c73e5b3f67e2053ccd9fed1",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv004.xdelta",
+            "sha256": "d85fd4849ae7a428edca51cc76790b07904b05091b931c157f0a9f40eb75ee65",
+            "input": "Contents/Resources/videos/video.vv004",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "d01c4d1a27d2540fbc0ab84bb4a4cff1cef4d06db78fbfa462579c0da13fdee0"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv005",
+          "operation": "modify",
+          "installed_sha256": "c39dfc849d4d28e1bb41d9ec9400587da88c13943dd93e6f2e9e9156e9bb49e7",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv005.xdelta",
+            "sha256": "dfad47c4e94237900006ddd96e49bd07b1843511f7d81cb37aa393a7afe04965",
+            "input": "Contents/Resources/videos/video.vv005",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "2d19df0803b44fbd2a85050f30b5cdc621be912a5bd562ca5c0702bf22c58c26"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv006",
+          "operation": "modify",
+          "installed_sha256": "81291740a45c6992d37aa64479f15c40210f3798969967bbdcf77254442fb5bf",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv006.xdelta",
+            "sha256": "abc206b88e4708d599a17aa5a133dacb7250eba2eedfee13f9d06aaf68de5c0f",
+            "input": "Contents/Resources/videos/video.vv006",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "ab1194682e222ed351077747760b0b1ba49c0b926f70889166bd0a87ba42759d"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv007",
+          "operation": "modify",
+          "installed_sha256": "95f9c7aa0d307eca9dd27e4b3d2f7a6c77b04a3645db242559346b039a929f58",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv007.xdelta",
+            "sha256": "28030ee617e50c335000255e02dd58265402525377d13a7a871e388d492f9f7e",
+            "input": "Contents/Resources/videos/video.vv007",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "5f84963f7fa3fe7524d5648fea79b8a57a5bdb1c3185a6936e290ae0505c451f"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv008",
+          "operation": "modify",
+          "installed_sha256": "5a49d02c52aa6490628ffcbdbdfc0038e8f6fce9cbf80aaa314f25f209b9ce95",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv008.xdelta",
+            "sha256": "bb2213bbfaf122bd2e59d23001e5fc0cf41e55d13222d393e0a67e8e9298260a",
+            "input": "Contents/Resources/videos/video.vv008",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "5b27df8a061c802caaacd70e1113b51ccabd0902a57d8936294a8c46fe4a78f8"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv009",
+          "operation": "modify",
+          "installed_sha256": "7277d427ae77752576ae35723719515fba6a364a0fe1fe1fdac0a9c6b04bb97c",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv009.xdelta",
+            "sha256": "8fca0022ae9a01c307b617e40a44faeb3bf187adb38d1249739d8b2308a8bcfd",
+            "input": "Contents/Resources/videos/video.vv009",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "991f5f052bc95760ea32808175c70d8732ad9b327e8ccb966b505385f1724998"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv010",
+          "operation": "modify",
+          "installed_sha256": "639726dd12d5ea9c6f938e6c97891672ea7da0c44ac1d266fb6adb241da96049",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv010.xdelta",
+            "sha256": "2ff87dc63279b533518d2ba0c8ece17991267e021721600700ebce4be9bfcbea",
+            "input": "Contents/Resources/videos/video.vv010",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "0fac8f8a9e081d914d3842d9ff698dd59dccc31132291a45282df6df0d3e0d78"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv011",
+          "operation": "modify",
+          "installed_sha256": "cea00bb40eefff9dd0b436d065dc56eb4a5f5fc1fffd76554bb47e5ee2da9ddf",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv011.xdelta",
+            "sha256": "1bd081472a943cad32f55a3e3ff57ee834fb72ec03378f325357b2290da9f173",
+            "input": "Contents/Resources/videos/video.vv011",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "832e8c756ca9e95e6232a600af607128aceadcb8e0f03e134b8dec9a660ec69f"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv020",
+          "operation": "modify",
+          "installed_sha256": "b07013af490d2f7d8cea28f2e1947caab39ed4da5f49877355c27f81d72ff419",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv020.xdelta",
+            "sha256": "35a8df04fd2037378753b822e73886cfceaa8b369fcd595e08e2d219cf0c0388",
+            "input": "Contents/Resources/videos/video.vv020",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "46020f8f1e7b4a5cc37b5301f0c391bfb427f4f6bf61dbd01ed0c387ba9b5604"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv021",
+          "operation": "modify",
+          "installed_sha256": "49a60cabf5075908964a334f5054e2bee3daf1bdd20566150a5c6636c54b8573",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv021.xdelta",
+            "sha256": "d7bbc99b8eff1448e538b788a73663b11242539f4e2253b65ebad6c40e36589f",
+            "input": "Contents/Resources/videos/video.vv021",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "1f9e7140a1bbda6d512f8a23a877bedabeb72aca72948f62d67415c350de8686"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv024",
+          "operation": "modify",
+          "installed_sha256": "d15f072b909b0b0ee392c84a71473115b6ab0f567ca2bd3aa3564e95c5e7e345",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv024.xdelta",
+            "sha256": "9da6ef502b565f398d4e7d7c189f697c101c5e363424975918e5b354e930eaaf",
+            "input": "Contents/Resources/videos/video.vv024",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "b89532cc26a85515e81f72d38d772110401a739feeba5a70d2eaf34dd59dad82"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv025",
+          "operation": "modify",
+          "installed_sha256": "bc958b853feba45246d91aaf0c2ec2617eb1dd54beb01e48e5e7539485da0e8f",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv025.xdelta",
+            "sha256": "0ab274f1f730eda525aac4fd1b4461120941be4684cb9f598960e7c9f162e4e1",
+            "input": "Contents/Resources/videos/video.vv025",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "c40a0dbacfa5799cac16eb86c278bfc520f726f82246ea30f4b506283ffb3882"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv028",
+          "operation": "modify",
+          "installed_sha256": "0d28e16e5a4dcc5723a9ed4559464064ee58a40e95f6861392abcce208d08c6e",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv028.xdelta",
+            "sha256": "ac14fcbf4bc2ef439172247b847887f9399fe50dc850c5f256b57edf018fefb5",
+            "input": "Contents/Resources/videos/video.vv028",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "1fe9e9bcb99d2636052f2af41e76e672e18f0221b2f542c2f8bba82b35dc1557"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv029",
+          "operation": "modify",
+          "installed_sha256": "ad5c46a38e6b440222bf733c4484a28eeb700826b119750e1e59401cc11267e9",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv029.xdelta",
+            "sha256": "ba942f89559bfa62de3bb848bcd35e1eac8a68bddd44de9fbdbdccedc9156ffa",
+            "input": "Contents/Resources/videos/video.vv029",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "80c7b124b4ac2bf244902ef6893edc13260338a87966be4860aaf3316b3ddbb3"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv030",
+          "operation": "modify",
+          "installed_sha256": "845de44dbc6ee12eadc4355f87cfbb9d523cf7e6db25f0c55ed06f74c3e90c27",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv030.xdelta",
+            "sha256": "658372fbc6958d39c42af21b194f2d508b9cd44f28078af3b84424293078cf13",
+            "input": "Contents/Resources/videos/video.vv030",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "7fb87f3f9246261315f674127ea1f869078d5a374f66a13bddc72131af457118"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv031",
+          "operation": "modify",
+          "installed_sha256": "ac168aefba098275b8f77f86ff31246260c49242e4edb3b31585166da8979021",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv031.xdelta",
+            "sha256": "7deac7a909e28cddd255a9ebd247a1f6191c24b642addffbbf8f45eef0fc0f16",
+            "input": "Contents/Resources/videos/video.vv031",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "2242727fcf097df003e7288ccf6f2b822d76eadd7c2cee67e431f10dcbc50e88"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv032",
+          "operation": "modify",
+          "installed_sha256": "d680d515fd6a73c1871179b88fe4d7331a1278db963c5d26ca50eac79adcc93c",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv032.xdelta",
+            "sha256": "dc8deefde4a40f4b0c755be15de2838c11f7800e9c1ab853cd2d8c31ebde1a04",
+            "input": "Contents/Resources/videos/video.vv032",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "b6f0a8fd714d05b762e1b14834e3a7a178591b50ff06a26fed0406115daa5a2a"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv033",
+          "operation": "modify",
+          "installed_sha256": "22a6bb3bd4e41abbaec75d7839b608aecb125e011a849d02e0b10273b4f63126",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv033.xdelta",
+            "sha256": "32552a71b5293cfe5b7888e52a403a484383dea6ed6c8e41a7db9b631f118223",
+            "input": "Contents/Resources/videos/video.vv033",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "46bf0cae118b59d6d47b5c97107edb56cb9f512ee28f5efd37f5ea66efa15f0d"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv034",
+          "operation": "modify",
+          "installed_sha256": "34284ec94b48f6e975659b9c48daf2418cd5b3ae220de3d14cc64ae8b825250b",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv034.xdelta",
+            "sha256": "0884efbf69e5aec95671c00ad962685867cd305b2a251280272e74c6eb6544e4",
+            "input": "Contents/Resources/videos/video.vv034",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "324f87cbefb8ed72ee9430c90100c44fdcfe6967c214ffe35fdd5f496fb0dee3"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv035",
+          "operation": "modify",
+          "installed_sha256": "8d856103c7de8ed4966047c7aada6cee62b41251ce1e97c1d794426e16a6752b",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv035.xdelta",
+            "sha256": "3113877f69d88a3f50debb6615fe70e7f28c0cd455bcc20262aa38c3e23543a3",
+            "input": "Contents/Resources/videos/video.vv035",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "85899f1a9f27a326de26642063afa9e008c82daca591fb46cae0085813b1b2c5"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv050",
+          "operation": "modify",
+          "installed_sha256": "90ba9c5739b516fe70b46fb40561d1172f790cf66af36d01bb475e5f56ae48cf",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv050.xdelta",
+            "sha256": "f73e5614c974a8adfc815a878ec986b20fd2762c1205d10a71d1bbc2b1e0ecf0",
+            "input": "Contents/Resources/videos/video.vv050",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "3d0e31a3048bf18a89fb1b95e16677ba028a226a2d9cad1a5bcb5838704c986a"
+        },
+        {
+          "path": "Contents/Resources/videos/video.vv051",
+          "operation": "modify",
+          "installed_sha256": "28ebc13f18535194ce6996f07736e69945a9024e1d9cd480f8f2d6c68075fd12",
+          "source": {
+            "kind": "xdelta",
+            "path": "payload/video.vv051.xdelta",
+            "sha256": "86adfef50002f64a0e5e9ccad51adc5bd931e23c7c42d5d05c2e06ce9d481619",
+            "input": "Contents/Resources/videos/video.vv051",
+            "windows_tool": "payload/xdelta3.exe",
+            "windows_tool_sha256": "d81f59b2fe5e8589c0ee9782e231c805084f4d23dfade413903a4cad63b4e342"
+          },
+          "original_sha256": "b98b306f6588ae4c40939a40788a9fe4ef5aff95eef7d81cfa2464eb446b76d7"
+        }
+      ]
+    }
+  }
+}

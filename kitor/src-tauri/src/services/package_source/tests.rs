@@ -565,3 +565,36 @@ fn stasis_preview_requires_the_pinned_unpublished_archive() {
             .is_empty());
     }
 }
+
+#[cfg(debug_assertions)]
+#[test]
+fn deponia_preview_resolves_only_the_pinned_mac_archive() {
+    let registry: crate::services::registry_service::Registry =
+        serde_json::from_str(include_str!("../../../../patches/registry.json")).unwrap();
+    let game = registry.games.iter().find(|g| g.scummvm_id == "deponia").unwrap();
+    let patch = &game.patches[0];
+    assert_eq!(patch.publish, Some(false));
+    let temp = tempfile::tempdir().unwrap();
+    let resolve = |p: &PatchDefinition| PackageSource::resolve_for_target(p, "deponia", temp.path());
+    let mut altered = patch.clone();
+    altered.checksum = Some("0".repeat(64));
+    assert!(resolve(&altered).is_err());
+    let archive = Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("../../patches-workspace/deponia/he/dist")
+        .join(patch.filename.as_ref().unwrap());
+    if !archive.is_file() {
+        assert!(resolve(patch).is_err());
+        return;
+    }
+    let source = resolve(patch).unwrap();
+    assert!(matches!(&source.source, PackageSource::LocalPreview(path) if path == &archive));
+    let staging = temp.path().join("stage");
+    fs::create_dir(&staging).unwrap();
+    source.stage(&staging, &archive, "deponia", "he", &patch.version, temp.path()).unwrap();
+    let manifest: serde_json::Value =
+        serde_json::from_slice(&fs::read(staging.join("patch.json")).unwrap()).unwrap();
+    assert_eq!(manifest["scummvm_id"], "deponia");
+    assert_eq!(manifest["version"], patch.version);
+    assert_eq!(manifest["release_revision"], patch.release_revision);
+    assert_eq!(manifest["platforms"]["osx"]["files"].as_array().unwrap().len(), 5);
+}

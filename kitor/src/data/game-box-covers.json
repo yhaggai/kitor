@@ -1,4 +1,12 @@
 {
+  "memoria": {
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/memoria/en/3288cdabee65.webp"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/memoria/he/edae9d46f58b.webp"
+    }
+  },
   "stasis": {
     "en": {
       "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/stasis/en/b197d8c4d1ec.jpg"
@@ -476,6 +484,16 @@
       "title": "העין האפלה – שלשלאות סַטִינָב",
       "src": "https://assets.kitor.click/covers/chains-of-satinav/he/4aa040b6f86d.webp",
       "fallbackSrc": "https://assets.kitor.click/covers/chains-of-satinav/en/4782a1f1a6cd.webp"
+    }
+  },
+  "deponia": {
+    "en": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/deponia/en/7fd233e557e3.webp",
+      "title": "Deponia"
+    },
+    "he": {
+      "src": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/deponia/he/bb3c43afec28.webp",
+      "title": "דֶּפּוֹנְיָה"
     }
   }
 }

@@ -139,10 +139,6 @@ fn parse(data: &[u8], key: &[u8], depot: u32, manifest: u64, hashes_only: bool) 
         if hashes_only && (flags & (64 | 512) != 0 || !f.b(7).is_empty()) {
             continue;
         }
-        ensure!(
-            flags & 512 == 0 && f.b(7).is_empty(),
-            "Steam symbolic links are not supported by this installer"
-        );
         let name = f.s(1)?;
         let name = if meta.n(4) != 0 {
             let b = decrypt(
@@ -170,6 +166,16 @@ fn parse(data: &[u8], key: &[u8], depot: u32, manifest: u64, hashes_only: bool) 
         ensure!(
             seen.insert(name.to_lowercase()),
             "Duplicate Steam manifest path"
+        );
+        // Omit the optional Qt settings app before processing its framework links.
+        if !hashes_only && depot == 214352
+            && name.starts_with("Deponia.app/Contents/Applications/visconfig.app/")
+        {
+            continue;
+        }
+        ensure!(
+            flags & 512 == 0 && f.b(7).is_empty(),
+            "Steam symbolic links are not supported by this installer"
         );
         let mut chunks = vec![];
         let mut offset = 0u64;
@@ -374,31 +380,5 @@ pub async fn download(
 }
 
 #[cfg(test)]
-mod tests {
-    use super::*;
-    use crate::wire::Message;
-
-    #[test]
-    fn empty_file_manifest_digest_matches_empty_content() {
-        let marker = Message::default().bytes(1, "data2.tag").bytes(5, [0; 20]);
-        let chunk = Message::default().bytes(1, [1; 20]).number(4, 1);
-        let nonempty = Message::default()
-            .bytes(1, "game.exe")
-            .number(2, 1)
-            .bytes(5, [0; 20])
-            .bytes(6, chunk.0);
-        let payload = Message::default().bytes(1, marker.0).bytes(1, nonempty.0);
-        let metadata = Message::default().number(1, 6311).number(2, 1);
-        let mut manifest = Vec::new();
-        for (magic, section) in [(0x71F617D0_u32, payload.0), (0x1F4812BE, metadata.0)] {
-            manifest.extend(magic.to_le_bytes());
-            manifest.extend((section.len() as u32).to_le_bytes());
-            manifest.extend(section);
-        }
-        manifest.extend(0x32C415AB_u32.to_le_bytes());
-
-        let files = parse(&manifest, &[], 6311, 1).unwrap();
-        assert_eq!(files[0].sha, Sha1::digest([]).to_vec());
-        assert_eq!(files[1].sha, [0; 20]);
-    }
-}
+#[path = "content_tests.rs"]
+mod tests;

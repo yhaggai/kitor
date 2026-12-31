@@ -1,4 +1,11 @@
 {
+  "memoria": {
+    "en": "https://assets.kitor.click/banners/memoria/en/4ab193958041.webp",
+    "he": "https://assets.kitor.click/banners/memoria/he/1347517e9fd3.webp",
+    "logo": "https://assets.kitor.click/banners/memoria/en/17fe31825097.png",
+    "logoHe": "https://assets.kitor.click/banners/memoria/he/863bde963bb8.png",
+    "aspectRatio": 3.096774193548387
+  },
   "stasis": {
     "en": "https://assets.kitor.click/banners/stasis/en/60cffae64f96.png",
     "he": "https://assets.kitor.click/banners/stasis/he/d434fc1df00f.png",
@@ -259,5 +266,12 @@
     "aspectRatio": 3.096774193548387,
     "logo": "https://assets.kitor.click/banners/chains-of-satinav/en/1f0ac2296c44.webp",
     "logoHe": "https://assets.kitor.click/banners/chains-of-satinav/he/ea350afbbc08.webp"
+  },
+  "deponia": {
+    "en": "https://assets.kitor.click/banners/deponia/en/c4002efb3860.webp",
+    "he": "https://assets.kitor.click/banners/deponia/he/9c6be871931d.webp",
+    "logo": "https://assets.kitor.click/banners/deponia/en/3fd3f5ccda49.png",
+    "logoHe": "https://assets.kitor.click/banners/deponia/he/43e1a0e7ecb9.png",
+    "aspectRatio": 3.096774193548387
   }
 }

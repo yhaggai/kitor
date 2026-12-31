@@ -1,0 +1,1168 @@
+[
+  {
+    "key": "text/35661/237331",
+    "source": "I fear for my sister should I let him go here. Take my horse, which you'll find behind the waterfall, and carry the prisoner up the hill.<pa>",
+    "sound": "data/speech/en/Dialogs/ch3/D303/D303_m04_t05_06.ogg#s#072#00125#",
+    "parent": "8:195157",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אִם אֲשַׁחְרֵר אוֹתוֹ כָּאן, אֲנִי חוֹשֶׁשֶׁת לִשְׁלוֹם אֲחוֹתִי. קְחִי אֶת הַסּוּס שֶׁלִּי מֵאֲחוֹרֵי הַמַּפָּל וְהַעֲלִי אֶת הַשָּׁבוּי אֶל רֹאשׁ הַגִּבְעָה.<pa>": [
+        "prior catalog"
+      ],
+      "אִם אֲשַׁחְרֵר אוֹתוֹ כָּאן, אֲנִי חוֹשֶׁשֶׁת לִשְׁלוֹם אֲחוֹתִי. קְחִי אֶת הַסּוּס שֶׁלִּי מֵאֲחוֹרֵי הַמַּפָּל וְהַעֲלִי אֶת הַשָּׁבוּי בְּמוֹרַד הַגִּבְעָה.<pa>": [
+        "sources/commands-4858-0-draft.txt"
+      ]
+    }
+  },
+  {
+    "key": "text/42396/276807",
+    "source": "He didn't even get a good look at his attacker before he ran away screaming.<pa>",
+    "sound": "data/speech/en/Scenes/ch2/2009/2009_05_ch2_24_01.ogg#s#093#00303#",
+    "parent": "8:224241",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "הוּא בָּרַח בִּצְרָחוֹת עוֹד לִפְנֵי שֶׁהִסְפִּיק לִרְאוֹת הֵיטֵב אֶת הַתּוֹקֵף.<pa>": ["prior catalog"],
+      "הוּא אֲפִלּוּ לֹא הִסְפִּיק לִרְאוֹת הֵיטֵב אֶת מִי שֶׁתָּקַף אוֹתוֹ לִפְנֵי שֶׁבָּרַח בִּצְרָחוֹת.<pa>": [
+        "sources/integration-947-0-draft.txt"
+      ]
+    }
+  },
+  {
+    "key": "text/42402/276849",
+    "source": "This one hasn't seen anything.<pa>",
+    "sound": "data/speech/en/Scenes/ch2/2009/2009_02_ch2_24_01.ogg#s#093#00140#",
+    "parent": "8:224261",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "הִיא לֹא רָאֲתָה כְּלוּם.<pa>": ["prior catalog"],
+      "זֶה לֹא רָאָה כְּלוּם.<pa>": ["sources/integration-947-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/45040/291960",
+    "source": "It's too deep, and I still need my legs.<pa>",
+    "sound": "data/speech/en/scenes/ch5/5006/5006_01_lk_06.ogg#s#136#00004#",
+    "parent": "8:233557",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "זֶה עָמֹק מִדַּי, וַאֲנִי עוֹד צְרִיכָה אֶת הָרַגְלַיִם שֶׁלִּי.<pa>": ["prior catalog"],
+      "עָמֹק מִדַּי, וַאֲנִי עוֹד צְרִיכָה אֶת הָרַגְלַיִם שֶׁלִּי.<pa>": ["sources/assets-1416-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/49030/318683",
+    "source": "One freshly-forged ruby for my new best friend.<pa>",
+    "sound": "data/speech/en/Dialogs/ch2/D213/D213_wein_t03_02.ogg#s#112#00125#",
+    "parent": "8:254185",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אֶבֶן אֹדֶם אַחַת, יְצוּקָה זֶה עַתָּה, לַחָבֵר הֲכִי טוֹב הֶחָדָשׁ שֶׁלִּי.<pa>": ["prior catalog"],
+      "אֶבֶן אֹדֶם אַחַת, יְצוּקָה זֶה עַתָּה, לַחֲבֵרִי הַטּוֹב הֶחָדָשׁ.<pa>": ["sources/integration-891-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/49966/325184",
+    "source": "First she steals my form and then my substance.<pa>",
+    "sound": "data/speech/en/Dialogs/ch4/D412/D412_m00_t01_02.ogg#s#147#00015#",
+    "parent": "8:258639",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "תְּחִלָּה הִיא גּוֹזֶלֶת אֶת צוּרָתִי וְאַחַר כָּךְ אֶת הַחֹמֶר עַצְמוֹ.<pa>": ["prior catalog"],
+      "תְּחִלָּה הִיא גּוֹזֶלֶת אֶת צוּרָתִי וְאַחַר כָּךְ אֶת הַחֹמֶר שֶׁמִּמֶּנּוּ עָשׂוּי גּוּפִי.<pa>": [
+        "sources/assets-1271-0-draft.txt"
+      ]
+    }
+  },
+  {
+    "key": "text/51243/333994",
+    "source": "Before we reached Enqui, we went rowing on the Svellt.<pa>",
+    "sound": "data/speech/en/Dialogs/ch2/D201/D201_m01_t05_01.ogg#s#087#00009#",
+    "parent": "8:261963",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "לִפְנֵי שֶׁהִגַּעְנוּ לְאֶנְקִי, חָתַרְנוּ בְּסִירָה עַל נְהַר סְוֶולְט.<pa>": ["prior catalog"],
+      "לִפְנֵי שֶׁהִגַּעְנוּ לְאֶנְקִי, חָתַרְנוּ בִּסְפִינָה עַל נְהַר סְוֶולְט.<pa>": ["sources/integration-754-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/51251/334050",
+    "source": "And the knight Bogumil Wrathling?<pa>",
+    "sound": "data/speech/en/Dialogs/ch2/D201/D201_m01_t06_04.ogg#s#087#00027#",
+    "parent": "8:261977",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "וְאֶת הָאַבִּיר בּוֹגוּמִיל רַתְ׳לִינְג?<pa>": ["prior catalog"],
+      "וְאֶת הָאַבִּיר בּוֹגוּמִיל רַאתְ׳לִינְג?<pa>": ["sources/integration-754-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/51305/334423",
+    "source": "Boy,  you are boring.<pa>",
+    "sound": "data/speech/en/Dialogs/ch2/D205/D205_m02_t05_01.ogg#s#200#00054#",
+    "parent": "8:262117",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אֵלִים אַדִּירִים, כַּמָּה שֶׁאַתָּה מְשַׁעֲמֵם.<pa>": ["prior catalog"],
+      "וַאֲוָה, אֵיזֶה שִׁעֲמוּם אַתָּה.<pa>": ["sources/integration-812-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/54236/354723",
+    "source": "The mask made the Ferkina dull and empty.<pa>",
+    "sound": "data/speech/en/Cutscenes/ch4/IC412/IC412_05.ogg#s#091#00022#",
+    "parent": "8:272028",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "הַמַּסֵּכָה הוֹתִירָה אֶת הַפֶּרְקִינָה קֵהֶה וְרֵיק מִתֹּכֶן.<pa>": ["prior catalog"],
+      "הַמַּסֵּכָה הוֹתִירָה אֶת בֶּן הַפֶרְקִינָה קֵהֶה וְרֵיק מִתֹּכֶן.<pa>": ["sources/assets-1295-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/54299/355169",
+    "source": "Didn't Owlric try to read the thoughts of the petrified people with this?<pa>",
+    "sound": "data/speech/en/Items/ch2/ch2/ch2_24_rk_01.ogg#v#-01#00777#",
+    "parent": "8:272377",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אַוּלְרִיק לֹא נִסָּה לִקְרֹא בְּעֶזְרַת הַצְּדָפָה אֶת מַחְשְׁבוֹתֵיהֶם שֶׁל הָאֲנָשִׁים שֶׁהָפְכוּ לְאֶבֶן?<pa>": ["prior catalog"],
+      "אוֹלְרִיק לֹא נִסָּה לִקְרֹא בְּעֶזְרַת זֶה אֶת הַמַּחֲשָׁבוֹת שֶׁל הָאֲנָשִׁים שֶׁהָפְכוּ לְאֶבֶן?<pa>": [
+        "sources/integration-987-0-draft.txt"
+      ]
+    }
+  },
+  {
+    "key": "text/54303/355197",
+    "source": "It feels like a lamp, but it's emanating darkness instead of light.<pa>",
+    "sound": "data/speech/en/Items/ch5/ch5/ch5_05_rk_01.ogg#v#-01#01037#",
+    "parent": "8:272389",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "לְפִי הַמִּשּׁוּשׁ זֹאת מְנוֹרָה, אֲבָל הִיא מְפִיצָה אֲפֵלָה בִּמְקוֹם אוֹר.<pa>": ["prior catalog"],
+      "לְמִגָּע זוֹ מְנוֹרָה, אֲבָל הִיא מְפִיצָה אֲפֵלָה בִּמְקוֹם אוֹר.<pa>": ["sources/subtitles-1555-0-scene.tsv"]
+    }
+  },
+  {
+    "key": "text/54482/356444",
+    "source": "Harden what's soft, and stem the flow!<pa>",
+    "sound": "data/speech/en/dialogs/ch4/D404/D404_Honigabdruck_t01_05.ogg#c#030#00007#",
+    "parent": "8:273259",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "יִקְשֶׁה הָרַךְ וְתַעֲצֹר הַזְּרִימָה!<pa>": ["prior catalog", "sources/assets-1201-0-draft.txt"],
+      "יִקְשֶׁה הָרַךְ, יֶחְדַּל הַזֶּרֶם!<pa>": ["sources/integration-914-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/55647/364574",
+    "source": "You're safe now.<pa>",
+    "sound": "data/speech/en/Cutscenes/ch7/IC701/IC701_02.ogg#s#134#00025#",
+    "parent": "8:280417",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "עַכְשָׁו אַתָּה מוּגָן.<pa>": ["prior catalog"],
+      "עַכְשָׁו אַתָּה בְּמָקוֹם בָּטוּחַ.<pa>": ["sources/assets-1490-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/57816/379851",
+    "source": "This bracelet dragged Nuri's soul into the raven in the first place.<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1007/1007_07_rk_06.ogg#s#100#00066#",
+    "parent": "8:293004",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "הַצָּמִיד הַזֶּה הוּא שֶׁמָּשַׁךְ אֶת נִשְׁמָתָהּ שֶׁל נוּרִי לְתוֹךְ הָעוֹרֵב מִלְּכַתְּחִלָּה.<pa>": [
+        "prior catalog",
+        "sources/integration-914-0-draft.txt"
+      ],
+      "הַצָּמִיד הַזֶּה הוּא שֶׁגָּרַר מִלְּכַתְּחִלָּה אֶת נִשְׁמָתָהּ שֶׁל נוּרִי לְתוֹךְ הָעוֹרֵב.<pa>": [
+        "sources/subtitles-1061-0-batch.tsv"
+      ]
+    }
+  },
+  {
+    "key": "text/57954/380819",
+    "source": "Those pests.<pa>",
+    "sound": "data/speech/en/Scenes/ch4/4001/4001_01_rk_01.ogg#s#127#00024#",
+    "parent": "8:293354",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אֵיזֶה נוֹדְנִיקִים.<pa>": ["prior catalog"],
+      "אֵיזֶה מַטְרִידָנִים.<pa>": ["sources/assets-1150-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/58592/385272",
+    "source": "I'll just ask Xerxes.<pa>",
+    "sound": "data/speech/en/Dialogs/ch5/D509/D509_m01_t01_04.ogg#s#212#00005#",
+    "parent": "8:295129",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אֶשְׁאַל אֶת זֶרְקְסִיז.<pa>": ["prior catalog"],
+      "אֶשְׁאַל אֶת קְסֶרְקְסֶס.<pa>": ["sources/subtitles-1511-0-scene.tsv"]
+    }
+  },
+  {
+    "key": "text/58593/385279",
+    "source": "XERXES!<pa>",
+    "sound": "data/speech/en/dialogs/ch5/D509/D509_m01_t01_05.ogg#s#212#00007#",
+    "parent": "8:295130",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "זֶרְקְסִיז!<pa>": ["prior catalog"],
+      "קְסֶרְקְסֶס!<pa>": ["sources/subtitles-1511-0-scene.tsv"]
+    }
+  },
+  {
+    "key": "text/59341/390507",
+    "source": "If it really were chiseled, that is.<pa>",
+    "sound": "data/speech/en/Scenes/ch2/2009/2009_04_rk_03.ogg#s#093#00331#",
+    "parent": "8:297896",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "כְּלוֹמַר, אִם בֶּאֱמֶת סִתְּתוּ אוֹתוֹ.<pa>": ["prior catalog"],
+      "אִלּוּ בֶּאֱמֶת סִתְּתוּ אוֹתוֹ, כְּלוֹמַר.<pa>": ["sources/integration-947-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/59524/391788",
+    "source": "Bryda wants me to draw a sketch of the demon on that. Or have someone else draw it.<pa>",
+    "sound": "data/speech/en/items/ch2/ch2/Ch2_10_rk_01.ogg#v#-01#00628#",
+    "parent": "8:298379",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "בְּרַיְדָה רוֹצָה שֶׁאֲשַׂרְטֵט עַל זֶה אֶת דְּמוּת הַשֵּׁד. אוֹ שֶׁאֲבַקֵּשׁ מִמִּישֶׁהוּ אַחֵר לְשַׂרְטֵט.<pa>": ["prior catalog"],
+      "בְּרִידָה רוֹצָה שֶׁאֲשַׂרְטֵט עַל זֶה אֶת דְּמוּת הַשֵּׁד. אוֹ שֶׁאֲבַקֵּשׁ מִמִּישֶׁהוּ אַחֵר לְשַׂרְטֵט.<pa>": [
+        "sources/integration-987-0-draft.txt"
+      ]
+    }
+  },
+  {
+    "key": "text/59584/392208",
+    "source": "Which of you two is the real one?<pa>",
+    "sound": "data/speech/en/items/ch2/ch2/ch2_22_ch2_23_01.ogg#v#-01#00769#",
+    "parent": "8:298529",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "מִי מִשְּׁנֵיכֶם הָאֲמִתִּי?<pa>": ["prior catalog"],
+      "מִי מִשְּׁתֵּיכֶן הָאֲמִתִּית?<pa>": ["sources/integration-987-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/59588/392236",
+    "source": "By Phex! What is this stuff?<pa>",
+    "sound": "data/speech/en/Scenes/ch2/2010/2010_04_lk_04.ogg#v#-01#00787#",
+    "parent": "8:298536",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "בְּשֵׁם פֶקְס! מָה זֶה הַדָּבָר הַזֶּה?<pa>": ["prior catalog"],
+      "בְּשֵׁם פֶּקְס! מָה זֶה הַדָּבָר הַזֶּה?<pa>": ["sources/integration-973-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/59854/394100",
+    "source": "The goddess of honorable battle: Rondra.<pa>",
+    "sound": "data/speech/en/Scenes/ch7/7007/7007_02_rk_01.ogg#s#170#00045#",
+    "parent": "8:299466",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "רוֹנְדְּרָה, אֵלַת הַלְּחִימָה בְּכָבוֹד.<pa>": ["prior catalog"],
+      "רוֹנְדְּרָה, אֵלַת הַקְּרָב הַמְכֻבָּד.<pa>": ["sources/assets-1439-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/60179/396375",
+    "source": "I'm too clumsy. I'd just cut myself.<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1001/1001_05_ch2_01_01.ogg#s#093#00195#",
+    "parent": "8:300808",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אֲנִי מְגֻשָּׁם מִדַּי. סְתָם אֶחְתֹּךְ אֶת עַצְמִי.<pa>": [
+        "prior catalog",
+        "sources/integration-914-0-draft.txt"
+      ],
+      "אֲנִי מְגֻשָּׁם מִדַּי. אֲנִי סְתָם אֶחְתֹּךְ אֶת עַצְמִי.<pa>": ["sources/subtitles-947-0-batch.tsv"]
+    }
+  },
+  {
+    "key": "text/60528/398808",
+    "source": "I have to take that brat to the waterfall somehow.<pa>",
+    "sound": "data/speech/en/Dialogs/ch6/D609/D609_rk_01.ogg#c#010#00001#",
+    "parent": "8:302063",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אֲנִי צָרִיךְ לְהָבִיא אֶת הַפִּרְחָחִית הַזֹּאת לַמַּפָּל אֵיכְשֶׁהוּ.<pa>": [
+        "prior catalog",
+        "sources/subtitles-1089-0-batch.tsv"
+      ],
+      "אֲנִי חַיָּב אֵיכְשֶׁהוּ לְהָבִיא אֶת הַפִּרְחָחִית הַזֹּאת לַמַּפָּל.<pa>": ["sources/integration-1097-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/60536/398864",
+    "source": "Just as I know your spells when I wear the mask, he wants to learn the magic of the Djinn of Time.<pa>",
+    "sound": "data/speech/en/Dialogs/ch7/D702/D702_rk_03.ogg#c#041#00003#",
+    "parent": "8:302086",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "עִם הַמַּסֵּכָה אֲנִי יוֹדַעַת אֶת לְחָשֶׁיךָ. גַּם הוּא רוֹצֶה לִלְמֹד אֶת כִּשְׁפֵי גִּ׳ין הַזְּמַן.<pa>": ["prior catalog"],
+      "כְּמוֹ שֶׁאֲנִי יוֹדַעַת אֶת הַלְּחָשִׁים שֶׁלְּךָ כְּשֶׁאֲנִי עוֹטָה אֶת הַמַּסֵּכָה, הוּא רוֹצֶה לִלְמֹד אֶת כְּשָׁפָיו שֶׁל גִּ׳ין הַזְּמַן.<pa>": [
+        "sources/assets-1476-0-draft.txt"
+      ]
+    }
+  },
+  {
+    "key": "text/61133/402967",
+    "source": "Braggart.<pa>",
+    "sound": "data/speech/en/scenes/ch2/2007/2007_07_rk_01.ogg#c#051#00003#",
+    "parent": "8:310421",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "שַׁחְצָן.<pa>": ["prior catalog", "sources/integration-935-0-draft.txt"],
+      "רַבְרְבָן.<pa>": ["sources/assets-1150-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/61405/405703",
+    "source": "The arm lacks the support to strike hard enough.<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1003/1003_13_ch1_17_01.ogg#s#074#00079#",
+    "parent": "8:312467",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "בְּלִי תְּמִיכָה הַזְּרוֹעַ לֹא תּוּכַל לְהַכּוֹת חָזָק מַסְפִּיק.<pa>": ["prior catalog"],
+      "לַזְּרוֹעַ חֲסֵרָה תְּמִיכָה כְּדֵי לְהַכּוֹת בְּדֵי כֹּחַ.<pa>": ["sources/subtitles-1047-0-batch.tsv"]
+    }
+  },
+  {
+    "key": "text/62470/415170",
+    "source": "I can only pray that the Lady Peraine will allow the use of simple grease just this once.<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1007/1007_17_lk_03.ogg#s#139#00392#",
+    "parent": "8:317869",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "נוֹתַר לִי רַק לְהִתְפַּלֵּל שֶׁהַגְּבִירָה פֶּרַיְנֶה תַּרְשֶׁה לִי הַפַּעַם לְהִשְׁתַּמֵּשׁ בְּשֻׁמָּן רָגִיל.<pa>": ["prior catalog"],
+      "נִשְׁאַר לִי רַק לְהִתְפַּלֵּל שֶׁהַגְּבִירָה פֶּרַיְנֶה תַּרְשֶׁה לִי רַק הַפַּעַם לְהִשְׁתַּמֵּשׁ בְּשֻׁמָּן רָגִיל.<pa>": [
+        "sources/subtitles-1068-0-batch.tsv"
+      ]
+    }
+  },
+  {
+    "key": "text/62868/418442",
+    "source": "I asked Hesinde clerics, stole magic books from the wizard's school, made pacts with witches...<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1007/1007_07_lk_02.ogg#s#100#00074#",
+    "parent": "8:319644",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "שָׁאַלְתִּי אֶת כֹּהֲנֵי הֶסִינְדֶה, גָּנַבְתִּי סִפְרֵי קְסָמִים מִבֵּית הַסֵּפֶר לְקֶסֶם, כָּרַתִּי בְּרִיתוֹת עִם מְכַשֵּׁפוֹת...<pa>": [
+        "prior catalog"
+      ],
+      "שָׁאַלְתִּי אֶת כֹּהֲנֵי הֶסִינְדֶה, גָּנַבְתִּי סִפְרֵי קְסָמִים מִבֵּית הַסֵּפֶר לְקִסּוּם, כָּרַתִּי בְּרִיתוֹת עִם מְכַשֵּׁפוֹת...<pa>": [
+        "sources/subtitles-1061-0-batch.tsv"
+      ],
+      "פָּנִיתִי אֶל כֹּהֲנֵי הֶסִינְדֶה, גָּנַבְתִּי סִפְרֵי קְסָמִים מִבֵּית הַסֵּפֶר לְקוֹסְמִים, כָּרַתִּי בְּרִיתוֹת עִם מְכַשֵּׁפוֹת...<pa>": [
+        "sources/integration-914-0-draft.txt"
+      ]
+    }
+  },
+  {
+    "key": "text/62961/419336",
+    "source": "Jacomo wants me to fill it with red wine.<pa>",
+    "sound": "data/speech/en/Items/ch2/Ch2/Ch2_25_rk_01.ogg#v#-01#01363#",
+    "parent": "8:319830",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "גָ׳קוֹמוֹ רוֹצֶה שֶׁאֲמַלֵּא אֶת הַכַּד בְּיַיִן אָדֹם.<pa>": ["prior catalog"],
+      "גָ׳קוֹמוֹ רוֹצֶה שֶׁאֲמַלֵּא אֶת זֶה בְּיַיִן אָדֹם.<pa>": ["sources/integration-987-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/63128/421116",
+    "source": "Can you bring me some wine from Hilda's bar?<pa>",
+    "sound": "data/speech/en/Dialogs/ch2/D207/D207_m01_t06_11.ogg#s#096#00057#",
+    "parent": "8:320259",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "תּוּכַל לְהָבִיא לִי קְצָת יַיִן מֵהַדֶּלְפֵּק שֶׁל הִילְדָה?<pa>": ["prior catalog"],
+      "תּוּכַל לְהָבִיא לִי קְצָת יַיִן מֵהַדּוּכָן שֶׁל הִילְדָה?<pa>": ["sources/integration-833-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/63189/421804",
+    "source": "Hee hee, that's ”Red Geron,” Geron. From the Northmarches.<pa>",
+    "sound": "data/speech/en/Scenes/ch2/2005/2005_01_rk_02.ogg#s#095#00039#",
+    "parent": "8:320465",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "חִי חִי, זֶה ״גֵּרוֹן אָדֹם״, גֵּרוֹן. מִמְּחוֹזוֹת הַסְּפָר בַּצָּפוֹן.<pa>": ["prior catalog"],
+      "הִי הִי, זֶה ״גֵּרוֹן אָדֹם״, גֵּרוֹן. מִמָּחוֹזוֹת הַסְּפָר בַּצָּפוֹן.<pa>": ["sources/integration-935-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/63956/430288",
+    "source": "I'll just put the carafe under the drip, and have a look at the ham while I wait.<pa>",
+    "sound": "data/speech/en/Scenes/ch2/2005/2005_02_ch2_25_02.ogg#s#076#00094#",
+    "parent": "8:322910",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אָנִיחַ אֶת הַקַּנְקַן מִתַּחַת לַטִּפְטוּף וּבֵינְתַיִם אַעִיף מַבָּט בְּשׁוֹק הַחֲזִיר.<pa>": ["prior catalog"],
+      "אַנִּיחַ אֶת הַקַּנְקַן מִתַּחַת לַטִּפְטוּף וּבֵינְתַיִם אַעִיף מַבָּט בְּשׁוֹק הַחֲזִיר.<pa>": [
+        "sources/integration-935-0-draft.txt"
+      ]
+    }
+  },
+  {
+    "key": "text/64038/431186",
+    "source": "Your attitude is unacceptable, Xerxes.<pa>",
+    "sound": "data/speech/en/Cutscenes/ch5/IC502/IC502_01.ogg#s#158#00007#",
+    "parent": "8:323273",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "הַגִּישָׁה שֶׁלְּךָ לֹא מִתְקַבֶּלֶת עַל הַדַּעַת, זֶרְקְסִיז.<pa>": ["prior catalog"],
+      "הַגִּישָׁה שֶׁלְּךָ לֹא מִתְקַבֶּלֶת עַל הַדַּעַת, קְסֶרְקְסֶס.<pa>": ["sources/subtitles-1152-0-batch.tsv"]
+    }
+  },
+  {
+    "key": "text/65650/450928",
+    "source": "Stay away from the Ferkina.<pa>",
+    "sound": "data/speech/en/Dialogs/ch3/D301/D301_m00_t09_03.ogg#s#070#00033#",
+    "parent": "8:332011",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "תִּתְרַחֲקִי מֵהַפֶרְקִינָה.<pa>": ["prior catalog"],
+      "תִּתְרַחֲקִי מֵהַפֶּרְקִינָה.<pa>": ["sources/commands-4558-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/65753/451941",
+    "source": "I should only use the berries as trail markers.<pa>",
+    "sound": "data/speech/en/scenes/ch3/30xx/30xx_05_rk_01.ogg#s#018#00239#",
+    "parent": "8:332296",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "כְּדַאי שֶׁאֶשְׁתַּמֵּשׁ בְּגַרְגְּרֵי הַיַּעַר רַק לְסִמּוּן הַשְּׁבִילִים.<pa>": ["prior catalog"],
+      "כְּדַאי שֶׁאֶשְׁתַּמֵּשׁ בְּפֵרוֹת הַיַּעַר רַק לְסִמּוּן הַשְּׁבִילִים.<pa>": ["sources/commands-3946-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/65864/452745",
+    "source": "You mean the image of my bleeding hand, the smoldering incense bowl, and you?<pa>",
+    "sound": "data/speech/en/Cutscenes/ch3/IC308b/IC308b_03.ogg#s#071#00061#",
+    "parent": "8:332675",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אַתָּה מִתְכַּוֵּן לַחִזָּיוֹן שֶׁבּוֹ רָאִיתִי אֶת יָדִי הַמְדַמֶּמֶת, אֶת קַעֲרַת הַקְּטֹרֶת הָעֲשֵׁנָה וְאוֹתְךָ?<pa>": ["prior catalog"],
+      "אַתָּה מִתְכַּוֵּן לַמַּרְאֶה שֶׁל יָדִי הַמְדַמֶּמֶת, קַעֲרַת הַקְּטֹרֶת הַמְּעַשֶּׁנֶת וְשֶׁלְּךָ?<pa>": [
+        "sources/commands-4962-0-draft.txt"
+      ]
+    }
+  },
+  {
+    "key": "text/65945/453313",
+    "source": "The symbol of my goddess and the Ferkina? Oh, tell me what I should do with him, o Rondra.<pa>",
+    "sound": "data/speech/en/Visions/ch3/Vis302/Vis302_04.ogg#s#071#00077#",
+    "parent": "8:332948",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "הַסֵּמֶל שֶׁל הָאֵלָה שֶׁלִּי וְהַפֶרְקִינָה? אָנָּא, אִמְרִי לִי מָה לַעֲשׂוֹת אִתּוֹ, הוֹ רוֹנְדְּרָה.<pa>": ["prior catalog"],
+      "הַסֵּמֶל שֶׁל הָאֵלָה שֶׁלִּי וְהַפֶּרְקִינָה? אָנָּא, אִמְרִי לִי מָה לַעֲשׂוֹת אִתּוֹ, הוֹ רוֹנְדְּרָה.<pa>": [
+        "sources/commands-5030-0-draft.txt"
+      ]
+    }
+  },
+  {
+    "key": "text/67051/462745",
+    "source": "I'll get Bryda to get rid of them somehow.<pa>",
+    "sound": "data/speech/en/Dialogs/ch6/D609/D609_ch6_02_04.ogg#c#010#00041#",
+    "parent": "8:336223",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אֲבַקֵּשׁ מִבְּרִידָה שֶׁתְּסַלֵּק אוֹתָם אֵיכְשֶׁהוּ.<pa>": ["prior catalog", "sources/subtitles-1089-0-batch.tsv"],
+      "אֲנִי אֲבַקֵּשׁ מִבְּרִידָה שֶׁתִּפָּטֵר מֵהֶם אֵיכְשֶׁהוּ.<pa>": ["sources/integration-1081-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/68506/488927",
+    "source": "They say the messenger carries an enchanted scroll.<pa>",
+    "sound": "data/speech/en/scenes/ch6/6003/6003_g2_03.ogg#s#080#00040#",
+    "parent": "8:343129",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אוֹמְרִים שֶׁהַשָּׁלִיחַ נוֹשֵׂא אִתּוֹ מְגִלָּה מְכֻשֶּׁפֶת.<pa>": [
+        "prior catalog",
+        "sources/integration-914-0-draft.txt"
+      ],
+      "אוֹמְרִים שֶׁהַשָּׁלִיחַ נוֹשֵׂא מְגִלָּה מְכֻשֶּׁפֶת.<pa>": ["sources/integration-1044-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/71828/535992",
+    "source": "I asked Hesinde clerics, stole magic books from the wizard's school, made pacts with witches...<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1007/1007_07_lk_02.ogg#s#100#00074#",
+    "parent": "8:363366",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "שָׁאַלְתִּי אֶת כֹּהֲנֵי הֶסִינְדֶה, גָּנַבְתִּי סִפְרֵי קְסָמִים מִבֵּית הַסֵּפֶר לְקֶסֶם, כָּרַתִּי בְּרִיתוֹת עִם מְכַשֵּׁפוֹת...<pa>": [
+        "prior catalog"
+      ],
+      "שָׁאַלְתִּי אֶת כֹּהֲנֵי הֶסִינְדֶה, גָּנַבְתִּי סִפְרֵי קְסָמִים מִבֵּית הַסֵּפֶר לְקִסּוּם, כָּרַתִּי בְּרִיתוֹת עִם מְכַשֵּׁפוֹת...<pa>": [
+        "sources/subtitles-1061-0-batch.tsv"
+      ]
+    }
+  },
+  {
+    "key": "text/72049/538100",
+    "source": "Stay away from the Ferkina.<pa>",
+    "sound": "data/speech/en/Dialogs/ch3/D301/D301_m00_t09_03.ogg#c#005#00055#",
+    "parent": "8:365552",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "תִּתְרַחֲקִי מֵהַפֶרְקִינָה.<pa>": ["prior catalog"],
+      "תִּתְרַחֲקִי מֵהַפֶּרְקִינָה.<pa>": ["sources/commands-4671-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/72267/540122",
+    "source": "Drakonia for the ruby.<pa>",
+    "sound": "data/speech/en/Dialogs/ch1/D107/D107_m01_t03_06.ogg#s#163#00053#",
+    "parent": "8:367236",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "דְּרָקוֹנְיָה תְּמוּרַת אֶבֶן הָאֹדֶם.<pa>": ["prior catalog"],
+      "דְּרָקוֹנְיָה תְּמוּרַת הָאֹדֶם.<pa>": ["sources/subtitles-900-0-batch.tsv"]
+    }
+  },
+  {
+    "key": "text/72616/543072",
+    "source": "So that he can strangle you?<pa>",
+    "sound": "data/speech/en/scenes/ch4/4005/4005_13_lk_03.ogg#s#057#00004#",
+    "parent": "8:369291",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "כְּדֵי שֶׁיּוּכַל לַחֲנֹק אוֹתָךְ?<pa>": ["prior catalog", "sources/assets-1185-0-draft.txt"],
+      "כְּדֵי שֶׁיּוּכַל לַחֲנֹק אוֹתְךָ?<pa>": ["sources/commands-4250-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/72895/545607",
+    "source": "You've come just in time, Xerxes.<pa>",
+    "sound": "data/speech/en/Cutscenes/ch5/IC509/IC509_08.ogg#s#156#00066#",
+    "parent": "8:370524",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "הִגַּעְתָּ בְּדִיּוּק בַּזְּמַן, זֶרְקְסִיז.<pa>": ["prior catalog"],
+      "הִגַּעְתָּ בְּדִיּוּק בַּזְּמַן, קְסֶרְקְסֶס.<pa>": ["sources/subtitles-1203-0-batch.tsv"]
+    }
+  },
+  {
+    "key": "text/74393/562070",
+    "source": "I'm a different person now! You'll see!<pa>",
+    "sound": "data/speech/en/Scenes/ch7/7013/7013_08_rk_01.ogg#s#176#00070#",
+    "parent": "8:381355",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אֲנִי אַחֶרֶת עַכְשָׁו! עוֹד תִּרְאִי!<pa>": ["prior catalog"],
+      "אֲנִי אַחֶרֶת עַכְשָׁו! עוֹד תִּרְאֶה!<pa>": ["sources/assets-1453-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/74400/562133",
+    "source": "It's too deep, and I still need my legs.<pa>",
+    "sound": "data/speech/en/scenes/ch5/5006/5006_01_lk_06.ogg#s#176#00072#",
+    "parent": "8:381404",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "זֶה עָמֹק מִדַּי, וַאֲנִי עוֹד צְרִיכָה אֶת הָרַגְלַיִם שֶׁלִּי.<pa>": ["prior catalog"],
+      "עָמֹק מִדַּי, וַאֲנִי עוֹד צְרִיכָה אֶת הָרַגְלַיִם שֶׁלִּי.<pa>": ["sources/assets-1416-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/74488/563081",
+    "source": "”I can't leave him behind.”<pa>",
+    "sound": "data/speech/en/Cutscenes/ch7/IC709/IC709_13.ogg#s#179#00007#",
+    "parent": "8:382020",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "״לֹא יְכוֹלָה לַעֲזֹב אוֹתוֹ.״<pa>": ["prior catalog"],
+      "״אֲנִי לֹא יְכוֹלָה לְהַשְׁאִיר אוֹתוֹ מֵאָחוֹר.״<pa>": ["sources/assets-1490-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/74824/567852",
+    "source": "It is my task to fulfill that longing.<pa>",
+    "sound": "data/speech/en/Cutscenes/ch8/IC807/IC807_05.ogg#s#233#00004#",
+    "parent": "8:383850",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "תַּפְקִידִי לְהַגְשִׁים אֶת מַה שֶּׁלִּבָּהּ מְבַקֵּשׁ.<pa>": ["prior catalog"],
+      "תַּפְקִידִי לְמַלֵּא אַחַר מִשְׁאַלַּת לִבָּהּ.<pa>": ["sources/subtitles-1740-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/74942/569055",
+    "source": "Bryda!<pa>",
+    "sound": "data/speech/en/Cutscenes/ch8/IC813/IC813_01.ogg#s#143#00045#",
+    "parent": "8:384351",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "בְּרַיְדָה!<pa>": ["prior catalog"],
+      "בְּרִידָה!<pa>": ["sources/subtitles-1763-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/74943/569064",
+    "source": "Not if I can prove that you... that Bryda was wrong.<pa>",
+    "sound": "data/speech/en/Cutscenes/ch8/IC813/IC813_08.ogg#s#143#00047#",
+    "parent": "8:384352",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "לֹא אִם אוּכַל לְהוֹכִיחַ שֶׁאַתָּה... שֶׁבְּרַיְדָה טָעֲתָה.<pa>": ["prior catalog"],
+      "לֹא אִם אוּכַל לְהוֹכִיחַ שֶׁאַתָּה... שֶׁבְּרִידָה טָעֲתָה.<pa>": ["sources/subtitles-1763-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/74965/569311",
+    "source": "And as such, she couldn't even read.<pa>",
+    "sound": "data/speech/en/Dialogs/ch8/D803/D803_m04_t03_05.ogg#s#167#00057#",
+    "parent": "8:384551",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "וּכְיַלְדַּת רְחוֹב, הִיא אֲפִלּוּ לֹא יָדְעָה לִקְרֹא.<pa>": ["prior catalog"],
+      "וּבְתוֹר שֶׁכָּזֹאת, הִיא אֲפִלּוּ לֹא יָדְעָה לִקְרֹא.<pa>": ["sources/subtitles-1671-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/74980/569467",
+    "source": "Sadja's fate proved to be false. You don't know any more now than you did before.<pa>",
+    "sound": "data/speech/en/Cutscenes/ch8/IC814/IC814_07.ogg#s#143#00095#",
+    "parent": "8:384586",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "הַסִּפּוּר עַל גּוֹרָלָהּ שֶׁל סָאדְגָ׳ה הִתְבָּרֵר כְּשֶׁקֶר. אַתֶּם לֹא יוֹדְעִים עַכְשָׁו יוֹתֵר מִמָּה שֶׁיְּדַעְתֶּם קֹדֶם.<pa>": [
+        "prior catalog"
+      ],
+      "הַסִּפּוּר עַל גּוֹרָלָהּ שֶׁל סָאדְגָ׳ה הִתְבָּרֵר כְּשֶׁקֶר. אַתָּה לֹא יוֹדֵעַ עַכְשָׁו יוֹתֵר מִמַּה שֶּׁיָּדַעְתָּ קֹדֶם.<pa>": [
+        "sources/subtitles-1763-0-draft.txt"
+      ]
+    }
+  },
+  {
+    "key": "text/75054/570179",
+    "source": "Xerxes, take her to the Prince.<pa>",
+    "sound": "data/speech/en/Dialogs/ch5/D501/D501_m01_t04_03.ogg#s#180#00055#",
+    "parent": "8:385145",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "זֶרְקְסִיז, קַח אוֹתָהּ אֶל הַנָּסִיךְ.<pa>": ["prior catalog"],
+      "קְסֶרְקְסֶס, קַח אוֹתָהּ אֶל הַנָּסִיךְ.<pa>": ["sources/subtitles-1426-0-scene.tsv"]
+    }
+  },
+  {
+    "key": "text/75211/571599",
+    "source": "This on top of everything else...<pa>",
+    "sound": "data/speech/en/Cutscenes/ch6/IC601/IC601_09.ogg#s#128#00201#",
+    "parent": "8:386002",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "רַק זֶה הָיָה חָסֵר לִי...<pa>": ["prior catalog", "sources/assets-1342-0-draft.txt"],
+      "רַק זֶה עוֹד הָיָה חָסֵר...<pa>": ["sources/integration-1097-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/75215/571635",
+    "source": "The town's preparing to hunt them down!<pa>",
+    "sound": "data/speech/en/Cutscenes/ch6/IC601/IC601_08.ogg#s#128#00209#",
+    "parent": "8:386007",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "כָּל הָעִיר מִתְכּוֹנֶנֶת לָצֵאת לָצוּד אוֹתָם!<pa>": ["prior catalog", "sources/assets-1342-0-draft.txt"],
+      "כָּל הָעִיר מִתְכּוֹנֶנֶת לָצוּד אוֹתָם!<pa>": ["sources/integration-1097-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/75218/571662",
+    "source": "I'll see what I can do.<pa>",
+    "sound": "data/speech/en/Cutscenes/ch6/IC601/IC601_13.ogg#s#128#00215#",
+    "parent": "8:386019",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אֶרְאֶה מָה אֲנִי יְכוֹלָה לַעֲשׂוֹת.<pa>": ["prior catalog", "sources/assets-1342-0-draft.txt"],
+      "אֶרְאֶה מָה אוּכַל לַעֲשׂוֹת.<pa>": ["sources/integration-1097-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/75314/572583",
+    "source": "Even more have been transformed.<pa>",
+    "sound": "data/speech/en/Cutscenes/ch6/IC606/IC606_28.ogg#s#105#00090#",
+    "parent": "8:386590",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "שִׁנּוּ אֶת צוּרָתָם שֶׁל עוֹד אֲנָשִׁים.<pa>": ["prior catalog"],
+      "עוֹד אֲנָשִׁים שִׁנּוּ אֶת צוּרָתָם.<pa>": ["sources/integration-1106-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/75444/573754",
+    "source": "When Sadja entered the garden, she had the mask with her, but no ruby.<pa>",
+    "sound": "data/speech/en/Cutscenes/ch8/IC815/IC815_17.ogg#s#143#00123#",
+    "parent": "8:387647",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "כְּשֶׁסָּאדְגָ׳ה נִכְנְסָה לַגַּן, הָיְתָה אִתָּהּ הַמַּסֵּכָה, אַךְ לֹא הָיְתָה אִתָּהּ שׁוּם אֶבֶן אֹדֶם.<pa>": ["prior catalog"],
+      "כְּשֶׁסָּאדְגָ׳ה נִכְנְסָה לַגַּן, הַמַּסֵּכָה הָיְתָה אִתָּהּ, אַךְ אֶבֶן הָאֹדֶם לֹא הָיְתָה בְּיָדָהּ.<pa>": [
+        "sources/subtitles-1763-0-draft.txt"
+      ]
+    }
+  },
+  {
+    "key": "text/64886/443736",
+    "source": "I can't reach it.<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1003/1003_08_lk_01.ogg#s#063#00618#",
+    "parent": "8:328609",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אֲנִי לֹא מַגִּיעָה.<pa>": ["sources/commands-3946-0-draft.txt"],
+      "אֲנִי לֹא מַגִּיעָה לְזֶה.<pa>": ["sources/subtitles-1033-0-batch.tsv"]
+    }
+  },
+  {
+    "key": "text/35091/233499",
+    "source": "Got it.<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1003/1003_09_ch1_18_02.ogg#s#019#01001#",
+    "parent": "8:192652",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "תָּפַסְתִּי.<pa>": ["sources/commands-3946-0-draft.txt"],
+      "הִצְלַחְתִּי.<pa>": ["sources/subtitles-1033-0-batch.tsv"]
+    }
+  },
+  {
+    "key": "text/72617/543081",
+    "source": "No. Better find a way to put the mask on him.<pa>",
+    "sound": "data/speech/en/scenes/ch4/4005/4005_13_lk_04.ogg#s#057#00006#",
+    "parent": "8:369292",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "לֹא. עָדִיף לִמְצֹא דֶּרֶךְ לְהַנִּיחַ אֶת הַמַּסֵּכָה עַל פָּנָיו.<pa>": ["sources/commands-4250-0-draft.txt"],
+      "לֹא. עָדִיף שֶׁתִּמְצְאִי דֶּרֶךְ לָשִׂים עָלָיו אֶת הַמַּסֵּכָה.<pa>": ["sources/assets-1185-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/73518/551554",
+    "source": "I have to treat her wounds...<pa>",
+    "sound": "data/speech/en/dialogs/ch7/D703/D703_lk_01.ogg#c#007#00015#",
+    "parent": "8:373818",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אֲנִי צְרִיכָה לְטַפֵּל בַּפְּצָעִים שֶׁלָּהּ...<pa>": ["sources/commands-4916-0-draft.txt"],
+      "אֲנִי מֻכְרָחָה לְטַפֵּל בַּפְּצָעִים שֶׁלָּהּ...<pa>": ["sources/assets-1476-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/66225/455904",
+    "source": "Forgive me, but that would be a waste of my roguish ingenuity.<pa>",
+    "sound": "data/speech/en/Dialogs/ch4/D404/D404_ch4_02_01.ogg#c#030#00048#",
+    "parent": "8:333728",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "סְלִיחָה, אֲבָל זֶה יִהְיֶה בִּזְבּוּז שֶׁל כִּשְׁרוֹנוֹת הַנּוֹכְלוּת שֶׁלִּי.<pa>": ["sources/assets-1201-0-draft.txt"],
+      "סְלִיחָה, אֲבָל זֶה יִהְיֶה בִּזְבּוּז שֶׁל כִּשְׁרוֹן הַתַּחְבּוּלוֹת שֶׁלִּי.<pa>": ["sources/integration-914-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/66226/455911",
+    "source": "You're close, but not quite there.<pa>",
+    "sound": "data/speech/en/Dialogs/ch4/D404/D404_ch4_02_02.ogg#c#030#00050#",
+    "parent": "8:333729",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אַתָּה קָרוֹב, אֲבָל עוֹד לֹא בְּדִיּוּק שָׁם.<pa>": ["sources/assets-1201-0-draft.txt"],
+      "אַתָּה קָרוֹב, אֲבָל עוֹד לֹא הִגַּעְתָּ לַיַּעַד.<pa>": ["sources/integration-914-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/54480/356430",
+    "source": "Can you harden this honey into a key?<pa>",
+    "sound": "data/speech/en/Dialogs/ch4/D404/D404_Honigabdruck_t01_02.ogg#c#030#00003#",
+    "parent": "8:273256",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "תּוּכַל לְהַקְשׁוֹת אֶת הַדְּבַשׁ הַזֶּה כְּדֵי שֶׁיִּהְיֶה לְמַפְתֵּחַ?<pa>": ["sources/assets-1201-0-draft.txt"],
+      "תּוּכַל לְהַקְשׁוֹת אֶת הַדְּבַשׁ הַזֶּה בְּצוּרַת מַפְתֵּחַ?<pa>": ["sources/integration-914-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/54487/356479",
+    "source": "I like your ingenuity.<pa>",
+    "sound": "data/speech/en/dialogs/ch4/D404/D404_Honigabdruck_t01_03.ogg#c#030#00013#",
+    "parent": "8:273267",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "מוֹצֵאת חֵן בְּעֵינַי הַתּוּשִׁיָּה שֶׁלְּךָ.<pa>": ["sources/assets-1201-0-draft.txt"],
+      "אֲנִי אוֹהֵב אֶת הַתּוּשִׁיָּה שֶׁלְּךָ.<pa>": ["sources/integration-914-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/54481/356437",
+    "source": "Give it here.<pa>",
+    "sound": "data/speech/en/Dialogs/ch4/D404/D404_Honigabdruck_t01_04.ogg#c#030#00005#",
+    "parent": "8:273257",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "תֵּן לִי אֶת זֶה.<pa>": ["sources/assets-1201-0-draft.txt"],
+      "תֵּן לִי.<pa>": ["sources/integration-914-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/75216/571644",
+    "source": "This time the army and the School of Arcane Combat are involved, too.<pa>",
+    "sound": "data/speech/en/Cutscenes/ch6/IC601/IC601_10.ogg#s#128#00211#",
+    "parent": "8:386008",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "הַפַּעַם גַּם הַצָּבָא וּבֵית הַסֵּפֶר לְקִסְמֵי קְרָב מְעֹרָבִים בָּזֶה.<pa>": ["sources/assets-1342-0-draft.txt"],
+      "הַפַּעַם גַּם הַצָּבָא וּבֵית הַסֵּפֶר לְקִסְמֵי קְרָב מְעֹרָבִים.<pa>": ["sources/integration-1097-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/73294/549276",
+    "source": "Ha ha ha!<pa>",
+    "sound": "data/speech/en/Cutscenes/ch5/IC520/IC520_23.ogg#s#128#00134#",
+    "parent": "8:372502",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "חָה חָה חָה!<pa>": ["sources/assets-1378-0-draft.txt"],
+      "הָא הָא הָא!<pa>": ["sources/subtitles-1203-0-batch.tsv"]
+    }
+  },
+  {
+    "key": "text/67191/463812",
+    "source": "Here, take a strip of my bandage.<pa>",
+    "sound": "data/speech/en/Dialogs/ch7/D701/D701_ch1_04_01.ogg#c#044#00009#",
+    "parent": "8:336651",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "קַח, הִנֵּה רְצוּעָה מֵהַתַּחְבֹּשֶׁת שֶׁלִּי.<pa>": ["sources/assets-1476-0-draft.txt"],
+      "הִנֵּה, קַח רְצוּעָה מֵהַתַּחְבֹּשֶׁת שֶׁלִּי.<pa>": ["sources/subtitles-1555-0-scene.tsv"]
+    }
+  },
+  {
+    "key": "text/67192/463819",
+    "source": "Thank you, Princess.<pa>",
+    "sound": "data/speech/en/Dialogs/ch7/D701/D701_ch1_04_02.ogg#c#044#00011#",
+    "parent": "8:336652",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "תּוֹדָה, הַנְּסִיכָה.<pa>": ["sources/assets-1476-0-draft.txt"],
+      "תּוֹדָה, נְסִיכָה.<pa>": ["sources/subtitles-1555-0-scene.tsv"]
+    }
+  },
+  {
+    "key": "text/67195/463840",
+    "source": "If the gods refuse to bless my dagger, then I'll just have to save the world without them.<pa>",
+    "sound": "data/speech/en/Dialogs/ch7/D701/D701_ch1_25_01.ogg#c#044#00001#",
+    "parent": "8:336657",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אִם הָאֵלִים מְסָרְבִים לְבָרֵךְ אֶת הַפִּגְיוֹן שֶׁלִּי, פָּשׁוּט אֶצְטָרֵךְ לְהַצִּיל אֶת הָעוֹלָם בִּלְעֲדֵיהֶם.<pa>": [
+        "sources/assets-1476-0-draft.txt"
+      ],
+      "אִם הָאֵלִים מְסָרְבִים לְבָרֵךְ אֶת הַפִּגְיוֹן שֶׁלִּי, אֵאָלֵץ לְהַצִּיל אֶת הָעוֹלָם בִּלְעֲדֵיהֶם.<pa>": [
+        "sources/subtitles-1555-0-scene.tsv"
+      ]
+    }
+  },
+  {
+    "key": "text/67193/463826",
+    "source": "No. The only thing which can save Ariachos is my victory over Kasim.<pa>",
+    "sound": "data/speech/en/Dialogs/ch7/D701/D701_ch1_33_01.ogg#c#044#00013#",
+    "parent": "8:336655",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "לֹא. רַק אִם אַנַצֵּחַ אֶת קָאסִים אוּכַל לְהַצִּיל אֶת אֲרִיאַרְכוֹס.<pa>": ["sources/assets-1476-0-draft.txt"],
+      "לֹא. רַק נִצָּחוֹן שֶׁלִּי עַל קָאסִים יָכוֹל לְהַצִּיל אֶת אֲרִיאַרְכוֹס.<pa>": [
+        "sources/subtitles-1555-0-scene.tsv"
+      ]
+    }
+  },
+  {
+    "key": "text/67196/463847",
+    "source": "Open the left floating tower with that.<pa>",
+    "sound": "data/speech/en/Dialogs/ch7/D701/D701_ch7_14_01.ogg#c#044#00015#",
+    "parent": "8:336664",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "פִּתְחִי בּוֹ אֶת הַמִּגְדָּל הַמְּרַחֵף הַשְּׂמָאלִי.<pa>": ["sources/assets-1476-0-draft.txt"],
+      "פִּתְחִי בָּזֶה אֶת הַמִּגְדָּל הַמְּרַחֵף הַשְּׂמָאלִי.<pa>": ["sources/subtitles-1555-0-scene.tsv"]
+    }
+  },
+  {
+    "key": "text/62872/418506",
+    "source": "The artifact will remain broken forever.<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1007/1007_07_g1_03.ogg#s#100#00082#",
+    "parent": "8:319649",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "חֵפֶץ הַקֶּסֶם יִשָּׁאֵר שָׁבוּר לָנֶצַח.<pa>": ["sources/subtitles-1061-0-batch.tsv"],
+      "הַחֵפֶץ יִשָּׁאֵר שָׁבוּר לָנֶצַח.<pa>": ["sources/integration-914-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/62869/418458",
+    "source": "Nothing, and nobody, can restore the power of the artifact.<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1007/1007_07_lk_03.ogg#s#100#00076#",
+    "parent": "8:319645",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "שׁוּם דָּבָר וְאַף אֶחָד לֹא יוּכְלוּ לְהָשִׁיב לְחֵפֶץ הַקֶּסֶם אֶת כֹּחוֹ.<pa>": [
+        "sources/subtitles-1061-0-batch.tsv"
+      ],
+      "שׁוּם דָּבָר וְאַף אֶחָד לֹא יוּכְלוּ לְהָשִׁיב לַחֵפֶץ אֶת כֹּחוֹ.<pa>": ["sources/integration-914-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/62871/418490",
+    "source": "And anyway - Nuri's old body is lost forever.<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1007/1007_07_lk_04.ogg#s#100#00080#",
+    "parent": "8:319647",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "וּבְכָל מִקְרֶה – הַגּוּף הַקּוֹדֵם שֶׁל נוּרִי אָבַד לָנֶצַח.<pa>": ["sources/subtitles-1061-0-batch.tsv"],
+      "וּבְכָל מִקְרֶה, גּוּפָהּ הַקּוֹדֵם שֶׁל נוּרִי אָבַד לָעַד.<pa>": ["sources/integration-914-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/62870/418474",
+    "source": "I hope this Fahi will keep his promise.<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1007/1007_07_lk_05.ogg#s#100#00078#",
+    "parent": "8:319646",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "אֲנִי מְקַוֶּה שֶׁפָּאהִי הַזֶּה יְקַיֵּם אֶת הַבְטָחָתוֹ.<pa>": ["sources/subtitles-1061-0-batch.tsv"],
+      "אֲנִי מְקַוֶּה שֶׁפָאהִי הַזֶּה יְקַיֵּם אֶת הַבְטָחָתוֹ.<pa>": ["sources/integration-914-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/57817/379858",
+    "source": "Actually, I'm the one who did that.<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1007/1007_07_rk_07.ogg#s#100#00068#",
+    "parent": "8:293005",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "בְּעֶצֶם, אֲנִי הוּא שֶׁעָשָׂה אֶת זֶה.<pa>": ["sources/subtitles-1061-0-batch.tsv"],
+      "לְמַעֲשֶׂה, אֲנִי הוּא שֶׁעָשִׂיתִי אֶת זֶה.<pa>": ["sources/integration-914-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/62989/419677",
+    "source": "Hm?<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1007/1007_08_lk_04.ogg#s#093#00288#",
+    "parent": "8:319917",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "הְמְמְ?<pa>": ["sources/subtitles-1061-0-batch.tsv"],
+      "הְמְ?<pa>": ["sources/integration-928-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/63308/423225",
+    "source": "Hm?<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1007/1007_08_lk_04.ogg#s#097#00161#",
+    "parent": "8:320817",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "הְמְמְ?<pa>": ["sources/subtitles-1061-0-batch.tsv"],
+      "הְמְ?<pa>": ["sources/integration-914-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/62877/418550",
+    "source": "I was still very young when they died.<pa>",
+    "sound": "data/speech/en/Scenes/ch1/1007/1007_15_rk_01.ogg#s#100#00092#",
+    "parent": "8:319664",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "הָיִיתִי עוֹד צָעִיר מְאוֹד כְּשֶׁהֵם מֵתוּ.<pa>": ["sources/subtitles-1068-0-batch.tsv"],
+      "הָיִיתִי עֲדַיִן צָעִיר מְאֹד כְּשֶׁהֵם מֵתוּ.<pa>": ["sources/integration-914-0-draft.txt"]
+    }
+  },
+  {
+    "key": "text/57917/380559",
+    "source": "I never thought I could fix that after last winter.<pa>",
+    "sound": "data/speech/en/scenes/ch1/1007/1007_16_rk_01.ogg#s#100#00095#",
+    "parent": "8:293173",
+    "field": "180",
+    "status": "pending",
+    "issue": "Check speaker, addressee, context, wording and niqqud against original performance",
+    "variants": {
+      "לֹא חָשַׁבְתִּי שֶׁאוּכַל לְתַקֵּן אֶת זֶה אַחֲרֵי הַחֹרֶף שֶׁעָבַר.<pa>": ["sources/subtitles-1068-0-batch.tsv"],
+      "לֹא חָשַׁבְתִּי שֶׁאַצְלִיחַ לְתַקֵּן אֶת זֶה אַחֲרֵי הַחֹרֶף הָאַחֲרוֹן.<pa>": ["sources/integration-914-0-draft.txt"]
+    }
+  }
+]

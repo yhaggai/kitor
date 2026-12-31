@@ -1,0 +1,20 @@
+{
+  "name": "memoria-discovery",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "26.15.1"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "fengari-node-cli": "0.1.0",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "csv-parse": "7.0.2",
+    "sharp": "0.35.5"
+  }
+}
