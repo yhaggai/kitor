@@ -238,6 +238,18 @@ export const GameSchema = z.strictObject({
   title: text,
   title_he: nullableText,
   tags: z.array(TagSchema).optional(),
+  age_rating: z.object({
+    age: z.enum(["E", "0+", "3+", "6+", "7+", "10+", "12+", "13+", "16+", "17+", "18+"]),
+    source: z.enum(["PEGI", "ESRB", "Steam DE"]),
+    url: z.string().url().startsWith("https://"),
+    scope: z.string().min(1).optional(),
+    content: z.object({
+      en: z.string().min(1),
+      he: z.string().min(1),
+      source: z.string().min(1).optional(),
+      url: z.string().url().startsWith("https://").optional(),
+    }).strict().optional(),
+  }).strict().optional(),
   translation_beta: z.boolean().nullish(),
   cover_url: z.url().nullish(),
   artwork: ArtworkSchema.optional(),

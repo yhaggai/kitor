@@ -4,6 +4,8 @@ import catalog from "../generated/catalog.json";
 import type { GameBoxProps } from "../generated/GameBox";
 export type CatalogGame = {
   id: string;
+  steamTags?: string[];
+  ageRating?: { age: string; source: string; url: string; scope?: string; content?: { en: string; he: string; source?: string; url?: string } };
   tags?: string[];
   added_on?: string;
   title: string;
@@ -11,6 +13,7 @@ export type CatalogGame = {
   covers: GameBoxProps["covers"];
   platforms: Partial<Record<string, boolean>>;
   hebrew: boolean;
+  dubbing?: "available" | "preview";
   monitored?: boolean;
   localPreview?: boolean;
   banner?: BannerData;

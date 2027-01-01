@@ -1,0 +1,61 @@
+---
+const { rating, locale } = Astro.props;
+const he = locale === "he";
+const { age, source, url, scope } = rating ?? {};
+const everyone = age === "E" || age === "0+";
+const display = everyone ? (he ? "לכל גיל" : "Everyone") : age;
+const system = source === "Steam DE" ? (he ? "Steam בגרמניה" : "Steam in Germany") : source;
+const subject = scope ?? (he ? "המשחק" : "this game");
+const detail = he
+  ? `לפי ${system}, דירוג הגיל של ${subject} הוא ${display}.`
+  : `${system} rated ${subject} ${everyone ? "for everyone" : "for ages " + age}.`;
+const content = rating?.content;
+const warning = content ? [content.source, content[he ? "he" : "en"]].filter(Boolean).join(" · ") : "";
+const label = he ? "דירוג גיל" : "Age rating";
+---
+{rating && (
+  <a class="badge" href={url} aria-label={`${label} ${display} (${source})`} aria-describedby="age-detail" dir="ltr">
+    <strong>{display}</strong>
+    <span>{source}</span>
+    <span id="age-detail" role="tooltip" dir={he ? "rtl" : "ltr"}>{detail}{warning && <><br />{warning}</>}</span>
+  </a>
+)}
+<style>
+  .badge {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 3px 10px 3px 3px;
+    background: #24233c;
+    color: white;
+    border-radius: 6px;
+    font: bold 12px/1.2 system-ui;
+    text-decoration: none;
+    box-shadow: 0 3px #111124;
+    margin-block: 6px;
+  }
+  strong {
+    background: #ffcf55;
+    color: #24233c;
+    padding: 4px 8px;
+    font-size: 18px;
+    border-radius: 3px;
+    box-shadow: inset 0 -3px #df922e;
+  }
+  [role="tooltip"] {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: min(280px, 75vw);
+    background: #24233c;
+    padding: 12px;
+    line-height: 1.5;
+    border-radius: 6px;
+    visibility: hidden;
+    z-index: 5;
+  }
+  [role="tooltip"][dir="rtl"] { left: auto; right: 0; }
+  .badge:hover [role="tooltip"],
+  .badge:focus-visible [role="tooltip"] { visibility: visible; }
+</style>

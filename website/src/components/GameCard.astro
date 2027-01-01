@@ -16,6 +16,9 @@ const title = locale === "he" ? game.title_he || game.title : game.title;
     <img class="game-cover" src={cover} alt="" width="220" height="290" loading="lazy" decoding="async" />
     <h2 class="game-title"><bdi>{showGuideTitle ? gameGuideTitle(game, locale) : title}</bdi></h2>
   </a>
+    {game.dubbing && <p class="quiet">{game.dubbing === "available"
+      ? (locale === "he" ? "זמין גם בדיבוב לעברית" : "Hebrew dubbing available")
+      : (locale === "he" ? "דיבוב לעברית בפיתוח" : "Hebrew dubbing in development")}</p>}
   <slot />
 </div>
 

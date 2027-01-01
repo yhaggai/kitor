@@ -1,4 +1,5 @@
 ---
+import AgeBadge from "./AgeBadge.astro";
 import { BannerArtwork } from "../generated/BannerArtwork";
 import { relatedGames } from "../generated/relatedGames";
 import Layout from "../layouts/Layout.astro";
@@ -54,6 +55,10 @@ const storeLinks = [
       </div>
     )}
     <h1><bdi>{searchTitle}</bdi></h1>
+    <AgeBadge rating={game.ageRating} {locale} />
+    {game.dubbing && <p class="quiet">{game.dubbing === "available"
+      ? (locale === "he" ? "זמין גם בדיבוב לעברית" : "Hebrew dubbing available")
+      : (locale === "he" ? "דיבוב לעברית בפיתוח" : "Hebrew dubbing in development")}</p>}
     {!en && game.title_he && <p class="quiet"><bdi>{game.title}</bdi></p>}
     <section class="game-guide-section">
       <h2>{t("פרטי המשחק", "Game details")}</h2>

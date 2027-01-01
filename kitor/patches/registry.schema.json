@@ -63,6 +63,77 @@
               ]
             }
           },
+          "age_rating": {
+            "type": "object",
+            "properties": {
+              "age": {
+                "type": "string",
+                "enum": [
+                  "E",
+                  "0+",
+                  "3+",
+                  "6+",
+                  "7+",
+                  "10+",
+                  "12+",
+                  "13+",
+                  "16+",
+                  "17+",
+                  "18+"
+                ]
+              },
+              "source": {
+                "type": "string",
+                "enum": [
+                  "PEGI",
+                  "ESRB",
+                  "Steam DE"
+                ]
+              },
+              "url": {
+                "type": "string",
+                "format": "starts_with",
+                "pattern": "^https:\\/\\/.*"
+              },
+              "scope": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content": {
+                "type": "object",
+                "properties": {
+                  "en": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "he": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "url": {
+                    "type": "string",
+                    "format": "starts_with",
+                    "pattern": "^https:\\/\\/.*"
+                  }
+                },
+                "required": [
+                  "en",
+                  "he"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "age",
+              "source",
+              "url"
+            ],
+            "additionalProperties": false
+          },
           "translation_beta": {
             "type": [
               "boolean",
