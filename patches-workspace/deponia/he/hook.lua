@@ -17769,7 +17769,7 @@ local function getSprite(path)
  return sprite
 end
 local function renderHebrew(t,lines,widths,pos,align,alpha)
- if game:getLink(VGameStandardLanguage):getId().id~=1 then return false end
+ if not deponiaHebrew() then return false end
  local id=tonumber(t:getName():match("^Id: (%d+)"))
  if not id then return false end
  local r=items[id]
@@ -17781,16 +17781,17 @@ local function renderHebrew(t,lines,widths,pos,align,alpha)
    local y=pos.y+(i-1)*40
    local fade=math.min(1,(y-220)/100,(850-y)/110)
    if line and fade>0 then
-    local image=getSprite(line[1])
+    local image,metrics=lineSprite(line)
     if image then
-     image.position={x=math.floor(pos.x-line[2]/2),y=math.floor(y+(40-line[3])/2)}
+     image.position={x=math.floor(pos.x-metrics[2]/2),y=math.floor(y+(40-metrics[3])/2)}
      graphics.drawSprite(image,(alpha or 1)*fade)
     end
    end
   end
   return true
  end
- local sprite=getSprite(r[1])
+ local sprite,metrics=lineSprite(r)
+ r=metrics
  if not sprite then return false end
  if id==27031 and game:getLink(VGameCurrentScene):getName()=="sys_main_menu" then
   local sign=getSprite("kitor-he/f3875b23155cfeb367c8c7c2545d27ce82f5784dc10b86f4875b09c740001842.png")
@@ -18677,7 +18678,8 @@ local function drawLabels()
  local id=text:getId().id
  if not labels[id] then return end
  local r=items[id]
- local image=getSprite(r[1])
+ local image,metrics=lineSprite(r)
+ r=metrics
  if not image then return end
  local p=getCursorPos()
  local x,y=p.x+68,p.y+1
@@ -18690,7 +18692,7 @@ function kitorDeponiaLabels()
  if not ok then pcall(changeLabels,false) end
 end
 function kitorDeponiaLabelTick()
- local enabled=game:getLink(VGameStandardLanguage):getId().id==1
+ local enabled=shape and deponiaHebrew() or false
  if masked~=enabled then pcall(changeLabels,enabled) end
 end
 if graphics and graphics.addDrawFunc and pcall(prepareLabels) then
@@ -18708,7 +18710,7 @@ local function poster()
  graphics.drawSprite(wantedImage,1)
 end
 function kitorDeponiaPoster()
- if game:getLink(VGameStandardLanguage):getId().id==1 and game:getLink(VGameCurrentScene):getId().id==6 then
+ if deponiaHebrew() and game:getLink(VGameCurrentScene):getId().id==6 then
   pcall(poster)
  end
 end
