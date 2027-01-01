@@ -3,6 +3,18 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
+// The poster detail and the main menu sign are the only static image inputs.
+export const artwork = [
+  "5f52f7a9df45f2281cb7396b9c4f12824c3c75d2e49fc3730ad4361e0c938a6b.png",
+  "f3875b23155cfeb367c8c7c2545d27ce82f5784dc10b86f4875b09c740001842.png",
+] as const;
+
+export function checkArtworkReferences(hook: string) {
+  const names = new Set(Array.from(hook.matchAll(/kitor-he\/([^"\s/]+\.png)/g), (m) => m[1]!));
+  assert.deepEqual([...names].sort(), artwork, "Unexpected or missing static PNG dependency");
+  assert(!hook.includes("captions.bin"), "Obsolete movie caption archive");
+}
+
 export function packImages(directory: string, names: Iterable<string>) {
   const ranges = new Map<string, { offset: number; length: number }>();
   const images: Buffer[] = [];

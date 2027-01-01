@@ -1,59 +1,39 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
-import { join } from "node:path";
 import test from "node:test";
 import { parse } from "csv-parse/sync";
-import sharp from "sharp";
+import { movieCues } from "./movie-cues.ts";
+import { selective } from "./niqqud.ts";
 
-const root = process.cwd();
-type Cue = { sprite: string; start: number; end: number };
-const tracks: Record<string, Cue[]> = JSON.parse(
-  readFileSync(join(root, "movie-layer/cues.json"), "utf8")
-);
-const script = new Map(
-  (parse(readFileSync("subtitles/video-catalog.csv"), { from_line: 2 }) as string[][]).map(
-    ([key, , he]) => [key, he]
-  )
-);
-test("subtitle images cover each variant, preserve cue order and fit the 16:9 viewport", async () => {
-  const seen = new Map<string, string>();
-  const keys = new Set(script.keys());
-  assert.equal(Object.keys(tracks).length, 24);
-  for (const row of readFileSync(join(root, "subtitles/tracks.tsv"), "utf8")
-    .trim()
-    .split("\n")
-    .slice(1)) {
-    const [name, , index, total] = row.split("\t");
-    assert(name && index && total);
-    if (index === "none") {
-      assert(!tracks[name]);
-      continue;
-    }
-    const cues = tracks[name];
-    assert(cues && cues.length === Number(total));
-    let lastEnd = 0;
-    for (const [i, { sprite, start, end }] of cues.entries()) {
-      const id = name + "." + index + "." + (i + 1);
-      assert(keys.delete(id));
-      const text = script.get(id);
-      assert(text);
-      assert(start >= lastEnd && end > start, id + " overlap");
-      lastEnd = end;
-      assert.match(sprite, /^[a-f0-9]{64}\.png$/);
-      if (seen.has(text)) assert.equal(sprite, seen.get(text));
-      else {
-        const bytes = readFileSync(join(root, "movie-layer", sprite));
-        assert.equal(createHash("sha256").update(bytes).digest("hex") + ".png", sprite);
-        const meta = await sharp(bytes).metadata();
-        assert(
-          meta.hasAlpha && meta.width * 1.38 < 1728 && meta.height * 1.38 < 270,
-          id + " outside subtitle area"
-        );
-        seen.set(text, sprite);
-      }
+test("each movie variant uses the original timings and logical Hebrew by cue ID", () => {
+  const tracks = movieCues();
+  const rows: string[][] = parse(readFileSync("subtitles/video-catalog.csv"), { from_line: 2 });
+  const script = new Map(
+    rows.map(([key, en, he]) => {
+      assert(key && en !== undefined && he !== undefined);
+      return [key, selective(he, en)];
+    })
+  );
+  const timings = [];
+  const texts = new Set<string>();
+  for (const [name, cues] of Object.entries(tracks)) {
+    const id = [...script.keys()].find((key) => key?.startsWith(name + "."));
+    assert(id);
+    const prefix = id.slice(0, id.lastIndexOf("."));
+    for (const [i, cue] of cues.entries()) {
+      const key = prefix + "." + (i + 1);
+      assert.deepEqual(cue, { start: cue.start, end: cue.end, text: script.get(key) }, key);
+      assert(script.delete(key));
+      texts.add(cue.text);
+      timings.push([key, cue.start, cue.end]);
     }
   }
-  assert.equal(keys.size, 0);
-  assert.equal(seen.size, 135);
+  assert.equal(script.size, 0);
+  assert.equal(texts.size, 135);
+  // Steam 214351 English ASS events, in video file and cue order.
+  assert.equal(
+    createHash("sha256").update(JSON.stringify(timings)).digest("hex"),
+    "2909404f11bd5cdf1edd7f319fd541246245234736533e3acf2637e1cea0507e"
+  );
 });

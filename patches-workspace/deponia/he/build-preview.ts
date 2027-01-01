@@ -1,26 +1,34 @@
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { packHook, packImages } from "./pack-images.ts";
+import { movieCues } from "./movie-cues.ts";
+import { artwork, checkArtworkReferences, packHook, packImages } from "./pack-images.ts";
+import { textHook } from "./text-rows.ts";
 
-const [original, art, movie, out] = process.argv.slice(2);
-assert(
-  original && art && movie && out,
-  "Supply original voices_EN.lua, art directory, movie directory and new output directory"
-);
+const root = import.meta.dirname;
+const out = join(root, "dist/osx");
+const source = (name: string) => readFileSync(join(root, name));
 const hash = (data: Buffer) => createHash("sha256").update(data).digest("hex");
-const base = readFileSync(original);
-const input = hash(base);
-assert.equal(input, "59337fae8bbc3bdeb0aa155e901b7adf154ff8e1a91c6701af098efc98bff5e0");
-const source = (name: string) => readFileSync(join(import.meta.dirname, name));
-const text = source("hook.lua").toString();
-const images = new Set(Array.from(text.matchAll(/kitor-he\/([a-f0-9]{64}\.png)/g), (m) => m[1]!));
-assert.equal(images.size, 7396);
-const pack = packImages(art, [...images].sort());
-const hook = Buffer.from(packHook(text, pack.ranges));
+const manifest = JSON.parse(source("osx/patch.json").toString());
+const files = manifest.platforms.osx.files;
+const lua = files.find((file: { operation: string }) => file.operation === "modify");
+assert.equal(lua.source.path, "hook.json");
+
+// Steam 214351. The player supplies the original bytes at install time.
+// The recipe hash pins the entire suffix and this exact prefix length.
+const length = 2060056;
+const text = textHook().replace(
+  "local function renderHebrew",
+  () => source("font.lua").toString() + "\nlocal function renderHebrew"
+);
+checkArtworkReferences(text);
+const pack = packImages(join(root, "art"), artwork);
 const delta = Buffer.concat([
-  hook,
+  source("language.lua"),
+  Buffer.from("\n"),
+  Buffer.from(packHook(text, pack.ranges)),
   Buffer.from("\n"),
   source("movie-runtime.lua"),
   source("sign.lua"),
@@ -28,58 +36,56 @@ const delta = Buffer.concat([
 const recipe = Buffer.from(
   JSON.stringify({
     schema_version: 1,
-    input_sha256: input,
-    output_size: base.length + delta.length,
-    operations: [{ offset: 0, length: base.length }, { hex: delta.toString("hex") }],
+    input_sha256: lua.original_sha256,
+    output_size: length + delta.length,
+    operations: [{ offset: 0, length }, { hex: delta.toString("hex") }],
   })
 );
-const root = "Deponia.app/Contents/Resources/";
-const lua = root + "lua/voices_EN.lua";
-const tracks = JSON.parse(readFileSync(join(movie, "cues.json"), "utf8")) as Record<
-  string,
-  { start: number; end: number; sprite: string }[]
->;
-const cues = Object.values(tracks).flat();
-const captions = packImages(
-  movie,
-  cues.map((cue) => cue.sprite)
-);
-assert.equal(captions.ranges.size, 135);
-for (const cue of cues) Object.assign(cue, captions.ranges.get(cue.sprite));
-const files = [];
-mkdirSync(out);
-for (const [name, destination, data] of [
-  ["images.bin", "kitor-he", pack.bytes],
-  ["captions.bin", "kitor-movie", captions.bytes],
-  ["cues.json", "kitor-movie", Buffer.from(JSON.stringify(tracks))],
-  ["captions.so", "kitor-movie", readFileSync(join(movie, "captions.so"))],
-] as const) {
-  const sha256 = hash(data);
-  writeFileSync(join(out, name), data);
-  files.push({
-    path: root + destination + "/" + name,
-    operation: "create",
-    installed_sha256: sha256,
-    source: { kind: "copy", path: name, sha256 },
-  });
-}
-files.push({
-  path: lua,
-  operation: "modify",
-  original_sha256: input,
-  installed_sha256: hash(Buffer.concat([base, delta])),
-  source: { kind: "reconstruct", input: lua, path: "hook.json", sha256: hash(recipe) },
-});
+
+mkdirSync(out, { recursive: true });
+writeFileSync(join(out, "images.bin"), pack.bytes);
+writeFileSync(join(out, "cues.json"), JSON.stringify(movieCues()));
 writeFileSync(join(out, "hook.json"), recipe);
-const version = "0.0.6-preview";
-const manifest = {
-  scummvm_id: "deponia",
-  language: "he",
-  version,
-  release_revision: 1,
-  filename: "Deponia-Hebrew-" + version + ".zip",
-  schema_version: 1,
-  platforms: { osx: { files } },
-  files: [],
-};
+
+for (const name of ["font.so", "captions.so"]) {
+  const args =
+    name === "font.so"
+      ? ["-undefined", "dynamic_lookup", "-framework", "Cocoa", "font.m"]
+      : ["-framework", "Cocoa", "movie-layer.m"];
+  execFileSync(
+    "clang",
+    ["-arch", "x86_64", "-fobjc-arc", "-fblocks", "-bundle", ...args, "-o", join(out, name)],
+    { cwd: root, stdio: "inherit" }
+  );
+}
+
+const original = process.argv[2];
+for (const file of files) {
+  const name = file.source.path;
+  const digest = hash(readFileSync(join(out, name)));
+  if (name === "hook.json" && original) {
+    const base = readFileSync(original);
+    assert.equal(hash(base), lua.original_sha256);
+    assert.equal(base.length, length);
+    lua.installed_sha256 = hash(Buffer.concat([base, delta]));
+    lua.source.sha256 = digest;
+  } else if (name === "font.so" || name === "captions.so" || (original && name === "cues.json")) {
+    // Clang/SDK versions affect Mach-O bytes. Only update the staged manifest.
+    file.source.sha256 = file.installed_sha256 = digest;
+  } else {
+    assert.equal(digest, file.source.sha256, "Unpinned input: " + name);
+  }
+}
 writeFileSync(join(out, "patch.json"), JSON.stringify(manifest, null, 2) + "\n");
+execFileSync(
+  "bun",
+  [
+    "../../../kitor/tools/build_patch_packages.ts",
+    "--platform",
+    "osx",
+    "--output",
+    "dist",
+    "dist/osx/patch.json",
+  ],
+  { cwd: root, stdio: "inherit" }
+);
