@@ -16,18 +16,14 @@ fn separate_options_match_the_same_originals() {
 }
 
 #[test]
-fn dubbed_preview_is_only_available_in_debug_builds() {
+fn both_editions_are_available_in_the_catalog() {
     let registry = registry_service::load_registry().unwrap();
     let game = registry.games.iter().find(|g| g.scummvm_id == ID).unwrap();
     let languages: Vec<_> = game
         .catalog_patches()
         .map(|p| p.language.as_str())
         .collect();
-    if cfg!(debug_assertions) {
-        assert_eq!(languages, ["he", "he-x-dub"]);
-    } else {
-        assert_eq!(languages, ["he"]);
-    }
+    assert_eq!(languages, ["he", "he-x-dub"]);
 }
 
 #[test]
