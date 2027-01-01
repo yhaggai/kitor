@@ -137,6 +137,14 @@ fn command_for_platform(
         .current_dir(working_directory)
         .args(&config.args)
         .envs(&config.env);
+    // Both Frog Detective editions share a launch profile. Only the dubbed
+    // package installs the player, so keep the text-only launch free of injection.
+    if platform == Platform::MacOS
+        && config.program == "The_Haunted_Island.app/Contents/MacOS/The Haunted Island"
+        && !safe_path(&root, "FrogHebrew/Hebrew.dylib")?.is_file()
+    {
+        command.env_remove("DYLD_INSERT_LIBRARIES").env_remove("DUB").env_remove("GA");
+    }
     match config.preparation {
         Some(NativePreparation::ComiHdHebrew) => super::games::comi_hd::prepare(&root, &mut command)?,
         Some(NativePreparation::GrimHebrewPreferences) => super::games::grim_remastered::prepare_launch(&root)?,
