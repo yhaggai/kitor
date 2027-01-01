@@ -6,6 +6,8 @@ description: Translate or revise a video game's text and embedded artwork into H
 
 # Hebrew game localization
 
+For Visionaire Studio games, read the [Visionaire Hebrew localization skill](../visionaire-hebrew-localization/SKILL.md) before choosing a renderer or generating dialogue images.
+
 Match the requested scope. A glossary review can end with editorial changes. A playable patch needs a verified build and a reversible install.
 
 ## Testing model

@@ -23,7 +23,7 @@ fn product() -> SteamProduct {
 }
 
 #[test]
-fn frog_macos_recipe_is_bundled_without_publishing_the_preview() {
+fn frog_macos_recipe_is_bundled_with_published_dub() {
     let product = product();
     assert!(capabilities_from(bundled_products(), product.app_id, ID).supported);
     assert!(!capabilities_from(bundled_products(), product.app_id, "other-game").supported);
@@ -34,9 +34,9 @@ fn frog_macos_recipe_is_bundled_without_publishing_the_preview() {
         .iter()
         .find(|game| game.scummvm_id == ID)
         .unwrap();
-    assert!(!game.patches.is_empty());
-    assert!(game.patches.iter().all(|patch| patch.publish == Some(false)
-        && patch.source_type == registry_service::SourceType::LocalPreview));
+    assert_eq!(game.patches.iter().map(|p| p.language.as_str()).collect::<Vec<_>>(), ["he", "he-x-dub"]);
+    assert!(game.patches.iter().all(|patch| patch.publish == Some(true)
+        && patch.source_type == registry_service::SourceType::GitHub));
 }
 
 fn verify_install(root: &Path, storage: &Path) {
@@ -60,6 +60,7 @@ fn verify_install(root: &Path, storage: &Path) {
     let command = native_launch::native_command(&profile, root)
         .unwrap()
         .unwrap();
+    assert!(!command.get_envs().any(|(key, value)| key == "DUB" && value.is_some()));
     assert_eq!(command.get_program(), root.join(PROGRAM).as_os_str());
     assert_ne!(
         root.join(PROGRAM).metadata().unwrap().permissions().mode() & 0o111,
@@ -71,6 +72,10 @@ fn verify_install(root: &Path, storage: &Path) {
     assert_eq!(files.len(), 5);
     let check = |key: &str| {
         for file in files {
+            if file["operation"] == "create" && key == "original_sha256" {
+                assert!(!root.join(file["path"].as_str().unwrap()).exists());
+                continue;
+            }
             let path = root.join(file["path"].as_str().unwrap());
             assert_eq!(
                 patch_lifecycle::hash(&path).unwrap(),

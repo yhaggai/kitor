@@ -6,6 +6,8 @@ description: Complete all Hebrew subtitle translation, glossary, editing and QA 
 
 # Full subtitle translation
 
+For Visionaire Studio subtitles, follow the [Visionaire Hebrew localization skill](../visionaire-hebrew-localization/SKILL.md) for font probes, subtitle modes and movie cues.
+
 Read the [shared localization requirements](../hebrew-game-localization/SKILL.md) in full as a worker. Follow the lead’s brief and ownership boundaries. Send terminology evidence and discrepancies to the lead and apply agreed corrections before handoff.
 
 Continue through the entire catalog and every existing project pass without stopping for approval between batches, chapters, drafts or reviews. Preserve project-specific pass order, instructions and provenance. Resume from verified progress. Escalate concrete blockers to the lead while continuing unaffected work.
