@@ -6,7 +6,7 @@
       "title_he": "דפוניה",
       "added_on": "2026-12-30",
       "steam_app_id": 214340,
-      "tags": ["comedy", "puzzle", "sci-fi"],
+      "tags": ["hot-kitor", "comedy", "puzzle", "sci-fi"],
       "translation_beta": true,
       "discover_without_patch": true,
       "platforms": {
@@ -202,7 +202,7 @@
       "steam_app_id": 380150,
       "discover_without_patch": true,
       "translation_beta": true,
-      "tags": ["horror", "indie"],
+      "tags": ["hot-kitor", "horror", "indie"],
       "platforms": {
         "osx": true,
         "windows": true,
@@ -577,7 +577,7 @@
     },
     {
       "scummvm_id": "frog-detective-1",
-      "tags": ["indie", "comedy", "detective"],
+      "tags": ["hot-kitor", "indie", "comedy", "detective"],
       "added_on": "2026-12-28",
       "title": "Frog Detective 1: The Haunted Island",
       "title_he": "צפרדע בלש 1 – האי הרדוף",
@@ -722,7 +722,7 @@
     {
       "scummvm_id": "primordia",
       "added_on": "2026-12-28",
-      "tags": ["indie"],
+      "tags": ["hot-kitor", "indie"],
       "steam_app_id": 227000,
       "title": "Primordia",
       "title_he": "פרימורדיה",
@@ -933,6 +933,8 @@
       "title": "Fran Bow",
       "title_he": "פראן בו",
       "added_on": "2026-12-29",
+      "translation_beta": false,
+      "tags": ["hot-kitor"],
       "steam_app_id": 362680,
       "cover_url": "https://assets.kitor.click/cdn-cgi/image/width=480,fit=scale-down,quality=85,format=auto/covers/fran-bow/en/6c146102878c.webp",
       "discover_without_patch": true,
@@ -1013,7 +1015,7 @@
       "steam_app_id": 503400,
       "discover_without_patch": true,
       "translation_beta": true,
-      "tags": ["indie", "comedy", "puzzle"],
+      "tags": ["hot-kitor", "indie", "comedy", "puzzle"],
       "cover_url": "https://assets.kitor.click/covers/four-last-things/en/f6532331a20e.jpg",
       "platforms": {
         "windows": true,
@@ -7095,6 +7097,7 @@
       "title": "The Dark Eye: Memoria",
       "title_he": "העין האפלה — ממוריה",
       "added_on": "2026-12-30",
+      "tags": ["hot-kitor"],
       "steam_app_id": 243200,
       "discover_without_patch": true,
       "platforms": {
@@ -7307,6 +7310,7 @@
       "translation_beta": true,
       "title": "The Dark Eye: Chains of Satinav",
       "title_he": "העין האפלה – שלשלאות סַטִינָב",
+      "tags": ["hot-kitor"],
       "steam_app_id": 203830,
       "platforms": {
         "osx": true,
@@ -7577,7 +7581,7 @@
       "title_he": "כאוס בדפוניה",
       "added_on": "2026-12-30",
       "steam_app_id": 220740,
-      "tags": ["comedy", "puzzle", "sci-fi"],
+      "tags": ["hot-kitor", "comedy", "puzzle", "sci-fi"],
       "translation_beta": true,
       "discover_without_patch": true,
       "platforms": {
