@@ -8,7 +8,7 @@ from pathlib import Path
 source = Path(sys.argv[1])
 rendered = json.loads(Path("stage/rendered.json").read_text())
 rows = list(csv.DictReader(open("Dubbing.csv", encoding="utf-8-sig")))
-folder = Path("dub")
+folder = Path("../he-x-dub/dub")
 folder.mkdir(exist_ok=True)
 names = {r["key"].split("/")[1]: [r["english"], r["hebrew"]] for r in csv.DictReader(open("translation-catalog.csv")) if r["key"].startswith("_character/")}
 dialogue = []

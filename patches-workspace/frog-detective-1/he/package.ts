@@ -43,13 +43,7 @@ writeFileSync(
   JSON.stringify(manifest, null, 2) + "\n"
 );
 console.log("Verified", files.length, "deltas");
-const changes: Array<{
-  path: string;
-  operation: string;
-  original_sha256?: string;
-  installed_sha256: string;
-  source: { kind: string; path: string; sha256: string; input?: string };
-}> = files.map((f) => {
+const changes = files.map((f) => {
   const path = relative + f.name;
   return {
     path,
@@ -59,24 +53,13 @@ const changes: Array<{
     source: { kind: "bsdiff", path: deltaDir + f.name + ".bsdiff", sha256: f.delta, input: path },
   };
 });
-if (!windows) {
-  for (const name of ["Hebrew.dylib", "dialogue.json", "voices0.bin", "voices1.bin"]) {
-    const sha256 = hash("dub/" + name);
-    changes.push({
-      path: "FrogHebrew/" + name,
-      operation: "create",
-      installed_sha256: sha256,
-      source: { kind: "copy", path: "dub/" + name, sha256 },
-    });
-  }
-}
 const plan = {
   schema_version: 1,
   scummvm_id: "frog-detective-1",
   language: "he",
-  version: "0.2.0",
+  version: "0.1.6",
   release_revision: 1,
-  filename: `frog-detective-1-he-0.2.0-${platform}.zip`,
+  filename: `frog-detective-1-he-0.1.6-${platform}.zip`,
   platforms: { [platform]: { files: changes } },
 };
 writeFileSync(`patch.${platform}.candidate.json`, JSON.stringify(plan, null, 2) + "\n");

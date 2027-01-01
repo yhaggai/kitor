@@ -669,14 +669,39 @@
       "patches": [
         {
           "language": "he",
-          "version": "0.2.0",
+          "version": "0.1.6",
           "release_revision": 1,
           "author": "Kitor",
-          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-frog-detective-1-he-v0.2.0/frog-detective-1-he-0.2.0-osx.zip",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-frog-detective-1-he-v0.1.6/frog-detective-1-he-0.1.6-osx.zip",
           "source_type": "github",
-          "filename": "frog-detective-1-he-0.2.0-osx.zip",
-          "checksum": "8114be5cb537112e71b350da91e1a429c7a346a395e68339317ad6cd586b2822",
-          "file_size": 97127743,
+          "filename": "frog-detective-1-he-0.1.6-osx.zip",
+          "checksum": "ee7be9818d2975844dd4baa4ff06f8d1f6192ede8953468435ad5e3c249fcd6d",
+          "file_size": 6254914,
+          "description": "Pointed Hebrew text for The Haunted Island. Default logo and toothpaste artwork remain Hebrew when switching to English. Select עברית in Options → Language. Steam macOS build 20248634.",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "publish": true,
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "20248634",
+              "depot_id": "963002",
+              "manifest_id": "6540629157091176691",
+              "evidence": "patches-workspace/frog-detective-1/he/package-build.json"
+            }
+          ]
+        },
+        {
+          "language": "he-x-dub",
+          "version": "0.2.1",
+          "release_revision": 1,
+          "author": "Kitor",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-frog-detective-1-he-x-dub-v0.2.1/frog-detective-1-he-x-dub-0.2.1-osx.zip",
+          "source_type": "github",
+          "filename": "frog-detective-1-he-x-dub-0.2.1-osx.zip",
+          "checksum": "3dbb1d86be52b7448ec67ab25e43388e20cb9c95f45bb6b8f3626e4d97ea1fe0",
+          "file_size": 97127755,
           "description": "Hebrew dubbing and pointed Hebrew text for The Haunted Island. Default logo and toothpaste artwork remain Hebrew when switching to English. Select עברית in Options → Language. Steam macOS build 20248634.",
           "post_install_script": null,
           "install_manifest": "patch.json",
