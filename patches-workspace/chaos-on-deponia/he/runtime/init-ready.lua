@@ -1,12 +1,16 @@
 -- The profile's English display language can show either English or Hebrew.
 -- Never overwrite the hidden backup entries or any sound fields.
 local preferencePath="kitor-text-language"
-local function readPreference()
+local function readPreferenceMode()
  local f=io.open(preferencePath,"r")
- if not f then return true end
+ if not f then return "HE" end
  local value=f:read("*l")
  f:close()
- return value=="HE"
+ return value
+end
+local function readPreference()
+ local value=readPreferenceMode()
+ return value=="HE" or value=="PLAIN"
 end
 -- Keep a private reference cache for this loaded script only. Validate IDs
 -- before every change and always fetch fresh language and speech fields.
@@ -16,7 +20,7 @@ local function indexTexts()
  for id,r in pairs(items) do
   local t=refs[id]
   if not t or t:isEmpty() or t:getId().id~=id then
-   t=Texts[r[1]]
+   t=getObject("(14,"..id..")")
    assert(t:getId().id==id,"ID mismatch "..id)
    refs[id]=t
    lookups=lookups+1

@@ -11,6 +11,10 @@ local function loadSprite(r,path)
 end
 local panel="main"
 local function show(r,x,y)
+ if type(r[4])=="number" and r[4]>=1000000 then
+  speech.draw(10000000+r[4],r[4],math.max(15,math.min(1905-r[5],x-r[5]/2)),math.max(6,math.min(1074-r[6],y)))
+  return
+ end
  loadSprite(r,r[4])
  r.sprite.position={x=math.max(15,math.min(1905-r[5],math.floor(x-r[5]/2))),y=math.max(6,math.min(1074-r[6],math.floor(y)))}
  graphics.drawSprite(r.sprite,1.0)
@@ -19,14 +23,7 @@ local function showRoll(r,item)
  local p=item.text:getPoint(VTextPosition)
  local y=p.y
  if y==0 then return end
- for _,tile in ipairs(r[9]) do
-  local top=math.floor(y+tile[1])
-  if top<1080 and top+tile[2]>0 then
-   loadSprite(tile,tile[3])
-   tile.sprite.position={x=math.floor(960-r[5]/2),y=top}
-   graphics.drawSprite(tile.sprite,1.0)
-  end
- end
+ if y<1080 and y+r[6]>0 then speech.draw(10000000+r[4],r[4],960-r[5]/2,y+100000) end
 end
 local started=textStartedEvtHandler
 local stopped=textStoppedEvtHandler
@@ -36,6 +33,7 @@ function textStartedEvtHandler(t,...)
   local id=tonumber(t:getName():match("^Id: (%d+)")) or -1
   if id==27031 then panel="main" elseif id==27027 then panel="confirm" elseif id==62820 or id==64757 then panel="inventory" end
   local slot=t:getId().id
+  if speech then speech.clear(slot) end
   active[slot]=nil
   local r=items[id] or variableRow(id)
   if not r then record("unmapped",slot,id,t:getName()) return end
@@ -68,6 +66,7 @@ end
 function textStoppedEvtHandler(t,...)
  pcall(function()
   local slot=t:getId().id
+  if speech then speech.clear(slot) end
   if active[slot] then record("stop",slot,active[slot][2]) end
   active[slot]=nil
  end)
@@ -120,7 +119,7 @@ function kitorDraw()
     end
    end
   else
-   for _,item in pairs(active) do
+   for slot,item in pairs(active) do
     local r=item[1]
     if r[7]==-5 and scene==180 then
      showRoll(r,item)
@@ -128,11 +127,11 @@ function kitorDraw()
      local p=item.text:getPoint(VTextPosition)
      if p.x~=0 or p.y~=0 then show(r,p.x,p.y) end
     elseif r[7]==-2 then
-     show(r,960,50)
+     if speech then speech.draw(slot,r[4],960,50) else show(r,960,50) end
     elseif r[7]==0 then
      local p=item.text:getPoint(VTextPosition)
      if p.x~=0 or p.y~=0 then
-      show(r,p.x,p.y+40-r[6])
+      if speech then speech.draw(slot,r[4],p.x,p.y+40) else show(r,p.x,p.y+40-r[6]) end
      end
     end
    end
@@ -167,10 +166,9 @@ local function choiceRows()
   local id=part:getLink(VDialogPartText):getId().id
   local enabled=part:getBool(VDialogPartAvailable)
   local condition=part:getLink(VDialogPartCondition)
-  local needed=part:getBool(VDialogPartConditionValue)
   local negate=part:getBool(VDialogPartConditionNegate)
   local value=not condition:isEmpty() and condition:getBool(VConditionValue)
-  details[#details+1]=table.concat({id,tostring(enabled),condition:isEmpty() and "-" or condition:getName(),tostring(value),tostring(needed),tostring(negate)},":")
+  details[#details+1]=table.concat({id,tostring(enabled),condition:isEmpty() and "-" or condition:getName(),tostring(value),tostring(negate)},":")
   if enabled and (condition:isEmpty() or value~=negate) then visible[#visible+1]=id end
  end
  local summary=table.concat(details," ")
