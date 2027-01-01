@@ -1,5 +1,6 @@
 import { type Collection, GameDetailsView, useTranslation } from "@kitor/ui";
 import { invoke } from "@tauri-apps/api/core";
+import { openUrl } from "@tauri-apps/plugin-opener";
 import { useEffect } from "react";
 import { CatalogGameActions } from "@/components/CatalogGameActions";
 import { ComiRemaster } from "@/components/ComiRemaster";
@@ -71,6 +72,7 @@ export default function GameDetails({
     const summary = catalogGameSummary(catalogGame);
     return (
       <GameDetailsView
+        onOpenRating={openUrl}
         game={{ ...summary, description: description ?? summary.description }}
         collection={collection}
         onBack={onBack}
@@ -102,6 +104,7 @@ export default function GameDetails({
   const summary = patchSummary({ ...patch, game_installed: false, patch_installed: false });
   return (
     <GameDetailsView
+      onOpenRating={openUrl}
       game={{ ...summary, description: description ?? summary.description }}
       collection={collection}
       onBack={onBack}

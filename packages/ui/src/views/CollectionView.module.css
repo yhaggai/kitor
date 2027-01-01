@@ -56,7 +56,27 @@
   block-size: 36px;
   padding: 0;
 }
-:global(.kitor-theme) .collectionMenuTrigger:hover,
+.displayControls {
+  display: flex;
+}
+:global(.kitor-theme) .displayControls > button:first-child {
+  border-start-end-radius: 0;
+  border-end-end-radius: 0;
+}
+:global(.kitor-theme) .displayControls > button:last-of-type {
+  border-start-start-radius: 0;
+  border-end-start-radius: 0;
+  border-inline-start: 0;
+}
+:global(.kitor-theme) .displayControls > button[aria-pressed="true"] {
+  color: var(--kt-accent);
+  background: color-mix(in srgb, var(--kt-accent) 12%, var(--kt-surface));
+}
+.displayControls > button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+:global(.kitor-theme) .collectionMenuTrigger:enabled:hover,
 :global(.kitor-theme) .collectionMenuTrigger[aria-expanded="true"],
 :global(.kitor-theme) .collectionFilterChip:hover {
   color: var(--kt-text);

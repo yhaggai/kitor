@@ -33,6 +33,13 @@ export type GameSummary = {
   version?: string;
   /** Registry keywords. A game may belong to more than one category. */
   tags?: Tag[];
+  ageRating?: {
+    age: string;
+    source: string;
+    url: string;
+    scope?: string;
+    content?: { en: string; he: string; source?: string; url?: string };
+  };
   translationBeta?: boolean;
   /** Date first added to the Kitor registry, in YYYY-MM-DD format. */
   addedOn?: string;

@@ -1,6 +1,7 @@
 import { ArrowLeft, Expand } from "lucide-react";
 import { type ReactNode, useEffect, useId, useState } from "react";
 import { categoryEmoji, categoryLabel } from "../categories";
+import { AgeBadge } from "../components/AgeBadge";
 import { Button } from "../components/Button";
 import expandStyles from "../components/ExpandIcon.module.css";
 import { FlowDialog } from "../components/FlowDialog";
@@ -19,6 +20,7 @@ export function GameDetailsView({
   collection,
   onBack,
   actions,
+  onOpenRating,
   manage,
   manageControl,
   translation,
@@ -28,6 +30,7 @@ export function GameDetailsView({
   collection: Collection;
   onBack: () => void;
   actions?: ReactNode;
+  onOpenRating?: (url: string) => void;
   manage?: ReactNode;
   manageControl?: ReactNode;
   translation?: ReactNode;
@@ -91,6 +94,7 @@ export function GameDetailsView({
             {manageControl}
             {manage && <ManageMenu>{manage}</ManageMenu>}
           </div>
+          {game.ageRating && <AgeBadge rating={game.ageRating} onOpen={onOpenRating} />}
           {!!game.tags?.length && (
             <div className={styles.detailTags}>
               {game.tags.map((tag) => (

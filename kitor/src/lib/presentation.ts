@@ -1,6 +1,7 @@
 import type { Platforms } from "@kitor/registry";
 import type { RegistryArtwork } from "@kitor/registry/schema";
 import type { BannerLayers, GameSummary } from "@kitor/ui";
+import ageRatings from "@/data/game-age-ratings.json";
 import bannerLayers from "@/data/game-banner-layers.json";
 import banners from "@/data/game-banners.json";
 import captures from "@/data/game-captures.json";
@@ -10,6 +11,8 @@ import { gameDescription, gameReleaseDate } from "@/lib/gameDescriptions";
 import { patchOptionLabel } from "@/lib/patchOptions";
 import { getCatalogCovers, getCoverSrc } from "@/lib/utils";
 import type { Game, PatchWithStatus } from "@/store/store";
+
+const ratings: Record<string, GameSummary["ageRating"]> = ageRatings;
 
 function platformDetails(entry: {
   platforms?: Platforms | null;
@@ -83,6 +86,7 @@ export function gameSummary(game: Game): GameSummary {
     ...gameCredits(game.scummvm_id),
     originalReleaseDate: gameReleaseDate(game.scummvm_id),
     tags: game.tags,
+    ageRating: ratings[game.scummvm_id],
     translationBeta: game.translation_beta,
     searchTerms: `${game.scummvm_id} ${game.title} ${game.title_he ?? ""}`,
     title: classicTitles[game.scummvm_id] ?? game.title,
@@ -129,6 +133,7 @@ export function patchSummary(patch: PatchWithStatus): GameSummary {
     originalReleaseDate: gameReleaseDate(patch.scummvm_id),
     searchTerms: `${patch.scummvm_id} ${patch.game_title} ${patch.title_he ?? ""} ${(patch.tags ?? []).join(" ")}`,
     tags: patch.tags ?? [],
+    ageRating: ratings[patch.scummvm_id],
     translationBeta: patch.translation_beta,
     title: classicTitles[patch.scummvm_id] ?? patch.game_title,
     titleHe: patch.title_he ?? undefined,
@@ -161,6 +166,7 @@ export function catalogGameSummary(game: CatalogGame): GameSummary {
     id: game.scummvm_id,
     ...platformDetails(game),
     tags: game.tags,
+    ageRating: ratings[game.scummvm_id],
     ...gameCredits(game.scummvm_id),
     addedOn: game.added_on,
     originalReleaseDate: gameReleaseDate(game.scummvm_id),

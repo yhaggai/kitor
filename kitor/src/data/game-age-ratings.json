@@ -1,0 +1,520 @@
+{
+  "primordia": {
+    "age": "6+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/227000/",
+    "content": {
+      "en": "Alcohol or tobacco",
+      "he": "אלכוהול או טבק"
+    }
+  },
+  "a-short-hike": {
+    "age": "3+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/1055540"
+  },
+  "little-misfortune": {
+    "age": "16+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/714120",
+    "content": {
+      "en": "Strong language, illegal drug use",
+      "he": "שפה בוטה, שימוש בסמים לא חוקיים",
+      "source": "PEGI (Nintendo Switch)",
+      "url": "https://pegi.info/search-pegi?q=Little%20Misfortune"
+    }
+  },
+  "firewatch": {
+    "age": "16+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/383870",
+    "content": {
+      "en": "Sexual content, alcohol or tobacco, violence",
+      "he": "תוכן מיני, אלכוהול או טבק, אלימות"
+    }
+  },
+  "truberbrook": {
+    "age": "6+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/757300",
+    "content": {
+      "en": "Alcohol or tobacco, fantasy violence",
+      "he": "אלכוהול או טבק, אלימות פנטזיה"
+    }
+  },
+  "nelly-cootalot": {
+    "age": "6+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/317320",
+    "content": {
+      "en": "Alcohol or tobacco, strong language",
+      "he": "אלכוהול או טבק, שפה בוטה"
+    }
+  },
+  "mutazione": {
+    "age": "12+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/1080750",
+    "content": {
+      "en": "Alcohol or tobacco, swearing, frightening content",
+      "he": "אלכוהול או טבק, קללות, תוכן מפחיד"
+    }
+  },
+  "undertale": {
+    "age": "10+",
+    "source": "ESRB",
+    "url": "https://www.esrb.org/ratings/10033336/undertale/",
+    "content": {
+      "en": "Suicide, alcohol or tobacco, swearing",
+      "he": "התאבדות, אלכוהול או טבק, קללות",
+      "source": "Steam DE",
+      "url": "https://store.steampowered.com/app/391540"
+    }
+  },
+  "monkey-se": {
+    "age": "12+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/32360",
+    "scope": "Special Edition",
+    "content": {
+      "en": "Violence causing minor injury",
+      "he": "אלימות הגורמת לפציעה קלה"
+    }
+  },
+  "monkey2-se": {
+    "age": "12+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/32460",
+    "scope": "Special Edition",
+    "content": {
+      "en": "Crime, alcohol or tobacco",
+      "he": "פשיעה, אלכוהול או טבק",
+      "source": "Steam DE",
+      "url": "https://store.steampowered.com/app/32460"
+    }
+  },
+  "sq1sci": {
+    "age": "13+",
+    "source": "ESRB",
+    "url": "https://store.steampowered.com/app/10110",
+    "scope": "Space Quest Collection",
+    "content": {
+      "en": "Animated violence, comic mischief",
+      "he": "אלימות מצוירת, מעשי קונדס"
+    }
+  },
+  "kyra1-cd": {
+    "age": "E",
+    "source": "ESRB",
+    "url": "https://www.esrb.org/ratings/1235/legend-of-kyrandia/"
+  },
+  "pq1": {
+    "age": "13+",
+    "source": "ESRB",
+    "url": "https://store.steampowered.com/app/494740",
+    "scope": "Police Quest Collection",
+    "content": {
+      "en": "Animated violence, mild language, suggestive themes",
+      "he": "אלימות מצוירת, שפה מעט בוטה, רמיזות מיניות"
+    }
+  },
+  "sq1": {
+    "age": "13+",
+    "source": "ESRB",
+    "url": "https://store.steampowered.com/app/10110",
+    "scope": "Space Quest Collection",
+    "content": {
+      "en": "Animated violence, comic mischief",
+      "he": "אלימות מצוירת, מעשי קונדס"
+    }
+  },
+  "sq2": {
+    "age": "13+",
+    "source": "ESRB",
+    "url": "https://store.steampowered.com/app/10110",
+    "scope": "Space Quest Collection",
+    "content": {
+      "en": "Animated violence, comic mischief",
+      "he": "אלימות מצוירת, מעשי קונדס"
+    }
+  },
+  "sq3": {
+    "age": "13+",
+    "source": "ESRB",
+    "url": "https://store.steampowered.com/app/10110",
+    "scope": "Space Quest Collection",
+    "content": {
+      "en": "Animated violence, comic mischief",
+      "he": "אלימות מצוירת, מעשי קונדס"
+    }
+  },
+  "sq4": {
+    "age": "13+",
+    "source": "ESRB",
+    "url": "https://store.steampowered.com/app/10110",
+    "scope": "Space Quest Collection",
+    "content": {
+      "en": "Animated violence, comic mischief",
+      "he": "אלימות מצוירת, מעשי קונדס"
+    }
+  },
+  "sq5": {
+    "age": "13+",
+    "source": "ESRB",
+    "url": "https://store.steampowered.com/app/10110",
+    "scope": "Space Quest Collection",
+    "content": {
+      "en": "Animated violence, comic mischief",
+      "he": "אלימות מצוירת, מעשי קונדס"
+    }
+  },
+  "broken-sword-reforged": {
+    "age": "16+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/2544110",
+    "content": {
+      "en": "Violence",
+      "he": "אלימות"
+    }
+  },
+  "sq6": {
+    "age": "13+",
+    "source": "ESRB",
+    "url": "https://store.steampowered.com/app/10110",
+    "scope": "Space Quest Collection",
+    "content": {
+      "en": "Animated violence, comic mischief",
+      "he": "אלימות מצוירת, מעשי קונדס"
+    }
+  },
+  "torin": {
+    "age": "E",
+    "source": "ESRB",
+    "url": "https://www.gog.com/en/game/torins_passage"
+  },
+  "spyfox": {
+    "age": "0+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/283980"
+  },
+  "pajama": {
+    "age": "E",
+    "source": "ESRB",
+    "url": "https://www.esrb.org/ratings/7921/pajama-sam-no-need-to-hide-when-its-dark-outside-and-lost-and-found/",
+    "scope": "Pajama Sam: No Need to Hide When It’s Dark Outside and Lost and Found"
+  },
+  "toonstruck": {
+    "age": "13+",
+    "source": "ESRB",
+    "url": "https://www.esrb.org/ratings/2177/toonstruck/",
+    "content": {
+      "en": "Comic mischief, mild animated violence",
+      "he": "מעשי קונדס, אלימות מצוירת קלה"
+    }
+  },
+  "gob2": {
+    "age": "E",
+    "source": "ESRB",
+    "url": "https://www.esrb.org/ratings/1134/goblins-2/",
+    "content": {
+      "en": "Comic mischief",
+      "he": "מעשי קונדס"
+    }
+  },
+  "tlj": {
+    "age": "17+",
+    "source": "ESRB",
+    "url": "https://store.steampowered.com/app/6310",
+    "content": {
+      "en": "Drugs, strong language",
+      "he": "סמים, שפה בוטה",
+      "source": "Steam DE",
+      "url": "https://store.steampowered.com/app/6310"
+    }
+  },
+  "sky": {
+    "age": "13+",
+    "source": "ESRB",
+    "url": "https://www.esrb.org/ratings/1247/beneath-a-steel-sky/",
+    "content": {
+      "en": "Animated violence, suggestive themes",
+      "he": "אלימות מצוירת, רמיזות מיניות"
+    }
+  },
+  "stanley-parable": {
+    "age": "6+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/221910",
+    "content": {
+      "en": "Strong language",
+      "he": "שפה בוטה"
+    }
+  },
+  "tesla-effect": {
+    "age": "12+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/261510",
+    "content": {
+      "en": "Alcohol or tobacco, sexual innuendo, violence",
+      "he": "אלכוהול או טבק, רמיזות מיניות, אלימות"
+    }
+  },
+  "ethan-carter": {
+    "age": "16+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/258520",
+    "content": {
+      "en": "Graphic violence, strong language",
+      "he": "אלימות גרפית, שפה בוטה"
+    }
+  },
+  "life-is-strange": {
+    "age": "16+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/319630",
+    "content": {
+      "en": "Strong language, drugs, violence",
+      "he": "שפה בוטה, סמים, אלימות"
+    }
+  },
+  "portal2": {
+    "age": "12+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/620",
+    "content": {
+      "en": "Swearing",
+      "he": "קללות"
+    }
+  },
+  "journey-down1": {
+    "age": "12+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/220090",
+    "content": {
+      "en": "Violence, alcohol or tobacco",
+      "he": "אלימות, אלכוהול או טבק"
+    }
+  },
+  "kathy-rain-dc": {
+    "age": "16+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/1395030",
+    "content": {
+      "en": "Horror, alcohol or tobacco, strong language",
+      "he": "אימה, אלכוהול או טבק, שפה בוטה"
+    }
+  },
+  "drifter": {
+    "age": "12+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/1170570",
+    "content": {
+      "en": "Alcohol or tobacco, strong language, frightening content",
+      "he": "אלכוהול או טבק, שפה בוטה, תוכן מפחיד"
+    }
+  },
+  "owlboy": {
+    "age": "7+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/115800",
+    "content": {
+      "en": "Violence",
+      "he": "אלימות"
+    }
+  },
+  "tentacle": {
+    "age": "7+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/388210",
+    "scope": "Day of the Tentacle Remastered",
+    "content": {
+      "en": "Violence",
+      "he": "אלימות"
+    }
+  },
+  "day-of-the-tentacle-remastered": {
+    "age": "7+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/388210",
+    "content": {
+      "en": "Violence",
+      "he": "אלימות"
+    }
+  },
+  "grim-fandango-remastered": {
+    "age": "13+",
+    "source": "ESRB",
+    "url": "https://www.esrb.org/ratings/35990/grim-fandango-remastered/",
+    "content": {
+      "en": "Crude humor, fantasy violence, mild language",
+      "he": "הומור גס, אלימות פנטזיה, שפה מעט בוטה"
+    }
+  },
+  "monkey-se-native": {
+    "age": "12+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/32360",
+    "content": {
+      "en": "Violence causing minor injury",
+      "he": "אלימות הגורמת לפציעה קלה"
+    }
+  },
+  "monkey2-se-native": {
+    "age": "12+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/32460",
+    "content": {
+      "en": "Crime, alcohol or tobacco",
+      "he": "פשיעה, אלכוהול או טבק",
+      "source": "Steam DE",
+      "url": "https://store.steampowered.com/app/32460"
+    }
+  },
+  "silver-pines": {
+    "age": "16+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/2333000",
+    "content": {
+      "en": "Graphic violence, drugs, strong language",
+      "he": "אלימות גרפית, סמים, שפה בוטה"
+    }
+  },
+  "jenny-leclue": {
+    "age": "13+",
+    "source": "ESRB",
+    "url": "https://store.steampowered.com/app/319870",
+    "content": {
+      "en": "Alcohol or tobacco, strong language, frightening content",
+      "he": "אלכוהול או טבק, שפה בוטה, תוכן מפחיד",
+      "source": "Steam DE",
+      "url": "https://store.steampowered.com/app/319870"
+    }
+  },
+  "disco-elysium": {
+    "age": "16+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/632470",
+    "content": {
+      "en": "Violence, drugs, strong language",
+      "he": "אלימות, סמים, שפה בוטה"
+    }
+  },
+  "moomin-midsummer-madness": {
+    "age": "0+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/4463520"
+  },
+  "shivah": {
+    "age": "6+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/252370",
+    "content": {
+      "en": "Fantasy violence",
+      "he": "אלימות פנטזיה"
+    }
+  },
+  "gemini-rue": {
+    "age": "12+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/80310",
+    "content": {
+      "en": "Alcohol or tobacco, violence, swearing",
+      "he": "אלכוהול או טבק, אלימות, קללות"
+    }
+  },
+  "open-roads": {
+    "age": "12+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/1497360",
+    "content": {
+      "en": "Strong language",
+      "he": "שפה בוטה"
+    }
+  },
+  "unavowed": {
+    "age": "6+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/336140",
+    "content": {
+      "en": "Swearing, fantasy violence",
+      "he": "קללות, אלימות פנטזיה"
+    }
+  },
+  "oxenfree": {
+    "age": "12+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/388880",
+    "content": {
+      "en": "Strong language, sex, violence",
+      "he": "שפה בוטה, מין, אלימות"
+    }
+  },
+  "the-first-tree": {
+    "age": "E",
+    "source": "ESRB",
+    "url": "https://store.steampowered.com/app/555150",
+    "content": {
+      "en": "References to violence, mild language, alcohol and tobacco references",
+      "he": "אזכורי אלימות, שפה מעט בוטה, אזכורי אלכוהול וטבק"
+    }
+  },
+  "runaway": {
+    "age": "13+",
+    "source": "ESRB",
+    "url": "https://store.steampowered.com/app/7210",
+    "content": {
+      "en": "Mild violence, drug use",
+      "he": "אלימות קלה, שימוש בסמים"
+    }
+  },
+  "curse-of-monkey-island": {
+    "age": "12+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/730820",
+    "scope": "The Curse of Monkey Island",
+    "content": {
+      "en": "Crime, alcohol or tobacco",
+      "he": "פשיעה, אלכוהול או טבק"
+    }
+  },
+  "deponia": {
+    "age": "12+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/214340/"
+  },
+  "stasis": {
+    "age": "18+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/380150/"
+  },
+  "frog-detective-1": {
+    "age": "0+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/963000/"
+  },
+  "fran-bow": {
+    "age": "16+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/362680/"
+  },
+  "four-last-things": {
+    "age": "12+",
+    "source": "Steam DE",
+    "url": "https://store.steampowered.com/app/503400/"
+  },
+  "memoria": {
+    "age": "16+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/243200/"
+  },
+  "chains-of-satinav": {
+    "age": "16+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/203830/"
+  },
+  "chaos-on-deponia": {
+    "age": "12+",
+    "source": "PEGI",
+    "url": "https://store.steampowered.com/app/220740/"
+  }
+}
