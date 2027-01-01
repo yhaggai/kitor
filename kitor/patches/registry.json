@@ -584,6 +584,7 @@
       "steam_app_id": 963000,
       "cover_url": "https://assets.kitor.click/covers/frog-detective-1/en/6434547046e8.jpg",
       "translation_beta": true,
+      "discover_without_patch": true,
       "platforms": {
         "windows": false,
         "osx": true,
@@ -654,6 +655,11 @@
             "commands": {
               "osx": {
                 "program": "The_Haunted_Island.app/Contents/MacOS/The Haunted Island",
+                "env": {
+                  "DYLD_INSERT_LIBRARIES": "./FrogHebrew/Hebrew.dylib",
+                  "DUB": "./FrogHebrew",
+                  "GA": "./The_Haunted_Island.app/Contents/Frameworks/GameAssembly.dylib"
+                },
                 "required_files": ["The_Haunted_Island.app/Contents/Resources/Data/app.info"]
               }
             }
@@ -666,15 +672,40 @@
           "version": "0.1.6",
           "release_revision": 1,
           "author": "Kitor",
-          "download_url": "local-preview://frog-detective-1",
-          "source_type": "local-preview",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-frog-detective-1-he-v0.1.6/frog-detective-1-he-0.1.6-osx.zip",
+          "source_type": "github",
           "filename": "frog-detective-1-he-0.1.6-osx.zip",
           "checksum": "ee7be9818d2975844dd4baa4ff06f8d1f6192ede8953468435ad5e3c249fcd6d",
           "file_size": 6254914,
           "description": "Pointed Hebrew text for The Haunted Island. Default logo and toothpaste artwork remain Hebrew when switching to English. Select עברית in Options → Language. Steam macOS build 20248634.",
           "post_install_script": null,
           "install_manifest": "patch.json",
-          "publish": false,
+          "publish": true,
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "osx",
+              "build_id": "20248634",
+              "depot_id": "963002",
+              "manifest_id": "6540629157091176691",
+              "evidence": "patches-workspace/frog-detective-1/he/package-build.json"
+            }
+          ]
+        },
+        {
+          "language": "he-x-dub",
+          "version": "0.2.1",
+          "release_revision": 1,
+          "author": "Kitor",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-frog-detective-1-he-x-dub-v0.2.1/frog-detective-1-he-x-dub-0.2.1-osx.zip",
+          "source_type": "github",
+          "filename": "frog-detective-1-he-x-dub-0.2.1-osx.zip",
+          "checksum": "3dbb1d86be52b7448ec67ab25e43388e20cb9c95f45bb6b8f3626e4d97ea1fe0",
+          "file_size": 97127755,
+          "description": "Hebrew dubbing and pointed Hebrew text for The Haunted Island. Default logo and toothpaste artwork remain Hebrew when switching to English. Select עברית in Options → Language. Steam macOS build 20248634.",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "publish": true,
           "supported_builds": [
             {
               "store": "steam",
@@ -696,6 +727,7 @@
       "title": "Primordia",
       "title_he": "פרימורדיה",
       "translation_beta": true,
+      "discover_without_patch": true,
       "platforms": {
         "windows": true,
         "osx": true,

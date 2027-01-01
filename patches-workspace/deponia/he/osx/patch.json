@@ -1,0 +1,67 @@
+{
+  "scummvm_id": "deponia",
+  "language": "he",
+  "version": "0.0.8-preview",
+  "release_revision": 1,
+  "filename": "Deponia-Hebrew-0.0.8-preview.zip",
+  "schema_version": 1,
+  "platforms": {
+    "osx": {
+      "files": [
+        {
+          "path": "Deponia.app/Contents/Resources/kitor-he/images.bin",
+          "operation": "create",
+          "installed_sha256": "fdf580fbcaf14fb30bc1b7f639dd894499d3a0fe5e4a44e8e36df2ea752a581f",
+          "source": {
+            "kind": "copy",
+            "path": "images.bin",
+            "sha256": "fdf580fbcaf14fb30bc1b7f639dd894499d3a0fe5e4a44e8e36df2ea752a581f"
+          }
+        },
+        {
+          "path": "Deponia.app/Contents/Resources/kitor-he/font.so",
+          "operation": "create",
+          "installed_sha256": "ec05909833989e2001e97965468c0e07f1e22350e4bf42f97fd233101424cd1c",
+          "source": {
+            "kind": "copy",
+            "path": "font.so",
+            "sha256": "ec05909833989e2001e97965468c0e07f1e22350e4bf42f97fd233101424cd1c"
+          }
+        },
+        {
+          "path": "Deponia.app/Contents/Resources/kitor-movie/cues.json",
+          "operation": "create",
+          "installed_sha256": "4b104d7e9ab2cf1755ce07ec76dbfa97ac323ab465d935f9f65047bdeda8b4d0",
+          "source": {
+            "kind": "copy",
+            "path": "cues.json",
+            "sha256": "4b104d7e9ab2cf1755ce07ec76dbfa97ac323ab465d935f9f65047bdeda8b4d0"
+          }
+        },
+        {
+          "path": "Deponia.app/Contents/Resources/kitor-movie/captions.so",
+          "operation": "create",
+          "installed_sha256": "1df8ee9206291fc5eda128f431b699757ffd6c15be002542e38292e944c8a6de",
+          "source": {
+            "kind": "copy",
+            "path": "captions.so",
+            "sha256": "1df8ee9206291fc5eda128f431b699757ffd6c15be002542e38292e944c8a6de"
+          }
+        },
+        {
+          "path": "Deponia.app/Contents/Resources/lua/voices_EN.lua",
+          "operation": "modify",
+          "original_sha256": "59337fae8bbc3bdeb0aa155e901b7adf154ff8e1a91c6701af098efc98bff5e0",
+          "installed_sha256": "1641756e490886c3a861e0732703b480297a23e64dd253fe19ad4698edbc4637",
+          "source": {
+            "kind": "reconstruct",
+            "input": "Deponia.app/Contents/Resources/lua/voices_EN.lua",
+            "path": "hook.json",
+            "sha256": "9f93236363d35603a40c511cab4bec3b45ad41d6bb9fc08f09739e297b23e008"
+          }
+        }
+      ]
+    }
+  },
+  "files": []
+}
