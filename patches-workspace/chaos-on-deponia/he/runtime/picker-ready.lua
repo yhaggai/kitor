@@ -38,7 +38,9 @@ local function selectTextLanguage(enabled)
 end
 local baseDraw=kitorDraw
 function kitorDraw()
+ if speech then speech.begin() end
  if hebrewEnabled and langVar and langVar[2]=="EN" then baseDraw() end
+ if speech then speech.finish() end
  if canSelect() then
   local pos=getCursorPos()
   local hovered=optionAt(pos.x,pos.y)

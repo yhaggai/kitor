@@ -102,12 +102,17 @@ test("changing English retains empty native fields and every audio reference", (
   for i,v in ipairs(values)do list[i]={language=v.language,text=v.text,sound=v.sound} end
   return list
  end
- local Texts={{getId=function()return {id=27031}end,isEmpty=function()return false end,getTexts=copy,
+ local lookups=0
+ local function getObject(tuple)
+  assert(tuple=="(14,27031)")
+  lookups=lookups+1
+  return {getId=function()return {id=27031}end,isEmpty=function()return false end,getTexts=copy,
  setValue=function(_,_,v)
   assert(#v==4 and v[2].text=="" and v[2].sound=="backup")
   assert(v[1].text=="Neues Spiel" and v[1].sound=="DE" and v[3].sound=="EN" and v[4].sound=="FR" and v[4].text=="Autre")
   values=v
- end}}
+ end}
+ end
 ` +
       source("original-text") +
       "\n" +
@@ -119,8 +124,36 @@ test("changing English retains empty native fields and every audio reference", (
  values[3].text="unexpected change"
  assert(not pcall(changeTexts,false))
  assert(values[3].text=="unexpected change")
+ assert(lookups==1)
 `
   ));
+test("renderer attachment loads once and restores English on missing hooks or load errors", () =>
+  run(`
+ local ok,enabled,loads=true,true,0
+ local function changeTexts(value) enabled=value end
+ local function attach()
+ ${source("attach")}
+ end
+ local function requireRenderer(name)
+  assert(name=="lua/io")
+  loads=loads+1
+  if loads==1 then kitorDraw=function() end end
+  if loads==3 then error("unavailable") end
+ end
+ require=requireRenderer
+ attach()
+ attach()
+ assert(loads==1 and enabled and kitorDraw)
+ kitorDraw=nil
+ attach()
+ assert(loads==2 and not enabled)
+ enabled=true
+ attach()
+ assert(loads==3 and not enabled)
+ ok=false
+ attach()
+ assert(loads==3)
+ `));
 test("runtime hints and video titles resolve exact English values and leave other languages intact", () =>
   run(
     `
