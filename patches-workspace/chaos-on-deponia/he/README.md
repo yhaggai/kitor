@@ -21,3 +21,22 @@ KITOR_PACKAGE_GAMES=chaos-on-deponia bun kitor/tools/build_download_packages.ts
 ```
 
 The download plan selects the Windows and macOS default editions. Linux still requires separate verification.
+
+## Local macOS font candidate
+
+The candidate targets Steam 220740, macOS x86_64. The Windows package and published beta keep their existing sprite renderer. Use Node 26.15.1, Xcode command-line tools, bspatch, bzip2, zip and unzip. Run from this directory with the beta.4 Lua deltas available locally. The macOS builder does not need the beta sprite payload. Place the original font-map.tsv and role-links.tsv extracts in the ignored work directory. Set SOURCE to the pristine depot 220751 Deponia2.app/Contents/Resources directory.
+
+```sh
+npm ci
+npm run typecheck
+npm test
+node candidate.ts "$SOURCE"
+node verify-font.ts
+node package-local.ts "$SOURCE"
+```
+
+In the game's subtitle carousel, the two adjacent Israeli flags appear between French and Italian. Choose **עברית** for unpointed Hebrew or **עברית עם ניקוד מסייע** for occasional reading aids. Use the original OK button to confirm. Both positions use the same patch. The game stores the chosen voice separately. The file kitor-text-language in the staged Resources directory holds PLAIN, HE or EN. An existing HE preference opens the assisted position.
+
+Keep the pointed translation-catalog.csv as the source for speech, choices and interface strings. The builder also reads the editable title-text.tsv, the private work/inputs/plate.png sign master, private menu sources work/inputs/tips.tsv and dynamic-extra.tsv, plus work/inputs/tracks.tsv and matching source/ and he/ ASS files for movies. These are the recovered Chaos inputs. Do not edit the generated strings.json or PNGs. The two display forms derive from the same authored strings. The local candidate keeps the original title artwork, English speech references and pause tokens.
+
+Use work/candidate only as a Resources overlay on a disposable combined depot copy. It includes original game Lua and must remain private. The local patch is work/font.zip. Only the two illustrated welcome signs use sprites. All labels and hover states use AppKit. The packaging script reopens both append-only deltas against the pristine files. Nothing is registered or uploaded. See [renderer notes](RENDERER-NOTES.md) for QA and limitations.
