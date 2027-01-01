@@ -5728,15 +5728,15 @@
           "version": "0.2.0",
           "release_revision": 13,
           "author": "Kitor",
-          "download_url": "local-preview://moomin-midsummer-madness",
-          "source_type": "local-preview",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-moomin-midsummer-madness-he-x-dub-v0.2.0/moomin-midsummer-madness-he-x-dub-0.2.0.zip",
+          "source_type": "github",
           "checksum": "a4f6881e3a4aabfe9bb27c242351bc762049c63836804211bc7d0c3909dace2b",
           "file_size": 210263441,
           "filename": "moomin-midsummer-madness-he-x-dub-0.2.0.zip",
           "post_install_script": null,
           "install_manifest": "patch.json",
           "description": "Hebrew translation with niqqud and 3,846 Hebrew dialogue clips for Steam build 26887812 on Windows and macOS.",
-          "publish": false
+          "publish": true
         }
       ],
       "behavior": {
