@@ -30,7 +30,7 @@ const manifestTypes = [
     options: { platform: Platform.Windows },
   },
   {
-    pattern: "*/he/patch.osx.candidate.json",
+    pattern: "*/{he,he-x-dub}/patch.osx.candidate.json",
     output: "dist/candidates",
     options: { platform: Platform.MacOS },
   },
