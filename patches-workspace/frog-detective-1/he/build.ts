@@ -22,6 +22,12 @@ const encode = makeFonts(
   rows.map((r) => r[2]),
   rows.find((r) => r[0] === "_menu/options/language_name")![2]
 );
+const rendered = Object.fromEntries(
+  rows
+    .filter(([key]) => key.startsWith("_yarn/") || key.startsWith("_character/"))
+    .map(([key, , hebrew]) => [key, layout(key, hebrew, encode)])
+);
+writeFileSync(stage + "rendered.json", JSON.stringify(rendered));
 const edits = new Map(rows.map(([k, e, h]) => [k, { e, h }]));
 assert.equal(edits.size, rows.length);
 for (const a of load(raw).assets()) {

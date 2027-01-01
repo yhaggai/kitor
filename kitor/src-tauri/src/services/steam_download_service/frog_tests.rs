@@ -23,7 +23,7 @@ fn product() -> SteamProduct {
 }
 
 #[test]
-fn frog_macos_recipe_is_bundled_without_publishing_the_preview() {
+fn frog_macos_recipe_is_bundled_with_published_dub() {
     let product = product();
     assert!(capabilities_from(bundled_products(), product.app_id, ID).supported);
     assert!(!capabilities_from(bundled_products(), product.app_id, "other-game").supported);
@@ -35,8 +35,8 @@ fn frog_macos_recipe_is_bundled_without_publishing_the_preview() {
         .find(|game| game.scummvm_id == ID)
         .unwrap();
     assert!(!game.patches.is_empty());
-    assert!(game.patches.iter().all(|patch| patch.publish == Some(false)
-        && patch.source_type == registry_service::SourceType::LocalPreview));
+    assert!(game.patches.iter().all(|patch| patch.publish == Some(true)
+        && patch.source_type == registry_service::SourceType::GitHub));
 }
 
 fn verify_install(root: &Path, storage: &Path) {
@@ -60,6 +60,8 @@ fn verify_install(root: &Path, storage: &Path) {
     let command = native_launch::native_command(&profile, root)
         .unwrap()
         .unwrap();
+    assert!(command.get_envs().any(|(key, value)| key == "DUB"
+        && value == Some(std::ffi::OsStr::new("./FrogHebrew"))));
     assert_eq!(command.get_program(), root.join(PROGRAM).as_os_str());
     assert_ne!(
         root.join(PROGRAM).metadata().unwrap().permissions().mode() & 0o111,
@@ -68,9 +70,13 @@ fn verify_install(root: &Path, storage: &Path) {
     let manifest: serde_json::Value =
         serde_json::from_slice(&std::fs::read(stage.join("patch.json")).unwrap()).unwrap();
     let files = manifest["platforms"]["osx"]["files"].as_array().unwrap();
-    assert_eq!(files.len(), 5);
+    assert_eq!(files.len(), 9);
     let check = |key: &str| {
         for file in files {
+            if file["operation"] == "create" && key == "original_sha256" {
+                assert!(!root.join(file["path"].as_str().unwrap()).exists());
+                continue;
+            }
             let path = root.join(file["path"].as_str().unwrap());
             assert_eq!(
                 patch_lifecycle::hash(&path).unwrap(),
@@ -368,7 +374,7 @@ async fn frog_desktop_patch_service_tracks_install_and_restore() {
     let patch = &patches[0];
     assert!(patch.translation_beta);
     assert_eq!(patch.language, "he");
-    assert_eq!(patch.version, "0.1.6");
+    assert_eq!(patch.version, "0.2.0");
     let app = tauri::test::mock_app();
     for _ in 0..2 {
         patch_service::download_and_install_patch(
