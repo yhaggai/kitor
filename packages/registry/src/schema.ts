@@ -16,7 +16,6 @@ import {
   PatchLanguage,
   Platform,
   SourceType,
-  SteamTag,
   Store,
   Tag,
   TextNormalization,
@@ -239,7 +238,6 @@ export const GameSchema = z.strictObject({
   title: text,
   title_he: nullableText,
   tags: z.array(TagSchema).optional(),
-  steam_tags: z.array(z.enum(SteamTag)).optional(),
   age_rating: z.object({
     age: z.enum(["E", "0+", "3+", "6+", "7+", "10+", "12+", "13+", "16+", "17+", "18+"]),
     source: z.enum(["PEGI", "ESRB", "Steam DE"]),
