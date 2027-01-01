@@ -1,5 +1,8 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { createRequire } from "node:module";
 import { test } from "node:test";
 import { choiceMask, speechRow } from "./font-rows.ts";
@@ -149,7 +152,7 @@ test("UI and hover keys use independent slots while credits follow signed motion
  `].join("\n"));
 });
 
-test("dialogue skips unavailable choices and changes hover at each 45-pixel boundary", () => {
+test("dialogue skips unavailable choices and sends stable top-left coordinates without pointer sampling", () => {
   run([source("speech"),source("draw-ready"),`
  local parts={}
  for id=13,16 do
@@ -167,30 +170,78 @@ test("dialogue skips unavailable choices and changes hover at each 45-pixel boun
  local original=game.getLink
  game.getLink=function(self,field)
   if field==VGameDialog then
-   return {isEmpty=function() return false end,getLinks=function() return parts end}
+   return {isEmpty=function() return #parts==0 end,getLinks=function() return parts end}
   end
   if field==VGameCurrentCharacter then return {getRect=function() return {x=100,y=700} end} end
   return original(self,field)
  end
  Interfaces={[10]={getName=function() return "fixture" end}}
- local pointer={x=500,y=700}
- function getCursorPos() return pointer end
+ local samples=0
+ function getCursorPos() samples=samples+1 error("Unexpected pointer sampling") end
  local ids={13,15,16}
- for _,offset in ipairs({0,44,45,89,90,134,135}) do
-  pointer.y=700+offset
+ for frame=1,2 do
   speech.begin()
   kitorDraw()
   speech.finish()
   assert(not visible[11000014] and not visible[12000014])
   for i,id in ipairs(ids) do
-   local hot=offset>=45*(i-1) and offset<45*i
-   local key=(hot and 2000000 or 1000000)+id
+   local key=1000000+id
    local row=visible[10000000+key]
-   assert(row and row[1]==key and row[3]==705+45*(i-1))
-   assert(not visible[(hot and 11000000 or 12000000)+id])
+   assert(row and row[1]==key and row[2]==100 and row[3]==700+45*(i-1))
+   assert(not visible[12000000+id])
   end
  end
+ parts={}
+ speech.begin()
+ kitorDraw()
+ speech.finish()
+ assert(next(visible)==nil and samples==0)
  `].join("\n"));
+});
+
+test("native choice hit testing uses half-open boundaries in both view orientations", {
+  skip: process.platform !== "darwin",
+}, () => {
+  const directory = mkdtempSync(join(tmpdir(),"choice-test-"));
+  const executable = join(directory,"projection");
+  try {
+    execFileSync("clang", ["-x","objective-c","-framework","Cocoa","-o",executable,"-"], {
+      input: `
+#import <Cocoa/Cocoa.h>
+#import "runtime/choice.h"
+#include <stdio.h>
+int main(void) {
+  for (int flipped=0; flipped<=1; ++flipped) {
+    for (int mode=0; mode<3; ++mode) {
+      NSRect bounds=mode==0 ? NSMakeRect(0,0,1920,1080) :
+                    mode==1 ? NSMakeRect(0,0,1280,800) : NSMakeRect(0,0,2200,1080);
+      CGFloat scale=mode==1 ? 2.0/3.0 : 1.0;
+      CGFloat dx=mode==2 ? 140 : 0;
+      CGFloat dy=mode==1 ? 40 : 0;
+      const int xs[]={99,100,1026,1027};
+      const int ys[]={699,700,744,745,789,790};
+      for (int i=0;i<4;i++) for (int j=0;j<6;j++) {
+        CGFloat x=dx+xs[i]*scale;
+        CGFloat y=dy+ys[j]*scale;
+        NSPoint pointer=NSMakePoint(x, flipped ? y : bounds.size.height-y);
+        for (int row=0;row<2;row++) {
+          BOOL expected=i>0 && i<3 && j>=1+row*2 && j<3+row*2;
+          if (choiceContains(bounds,flipped,pointer,100,700+45*row)!=expected) {
+            fprintf(stderr,"Unexpected hit at (%d,%d), row %d, mode %d, flipped %d\\n",
+                    xs[i],ys[j],row,mode,flipped);
+            return 1;
+          }
+        }
+      }
+    }
+  }
+}
+`,
+    });
+    execFileSync(executable);
+  } finally {
+    rmSync(directory,{recursive:true,force:true});
+  }
 });
 
 test("a damaged manifest aborts before changing English text", () => {

@@ -173,7 +173,6 @@ local function choiceRows()
  end
  local summary=table.concat(details," ")
  if lastRows~=summary then record("conditions",summary) lastRows=summary end
- local mouse=getCursorPos()
  local rect=game:getLink(VGameCurrentCharacter):getRect(VCharacterDialogArea)
  local row=0
  for _,id in ipairs(visible) do
@@ -182,14 +181,21 @@ local function choiceRows()
   local y=rect.y+23+row*45
   if r and r[7]==-1 then
    drawingChoices=true
-   if not r.hover then r.hover={[4]=r[9],[5]=r[5],[6]=r[6]} end
-   local right=rect.x+math.max(927,r[5])
-   local hot=mouse.x>=rect.x and mouse.x<=right and mouse.y>=y-23 and mouse.y<y+22
-   local pointer=table.concat({mouse.x,mouse.y,rect.x,rect.y},",")
-   if pointer~=lastPointer then record("pointer",pointer) lastPointer=pointer end
-   if hot and not r.pointed then record("hover",id,mouse.x,mouse.y) end
-   r.pointed=hot
-   show(hot and r.hover or r,right-r[5]/2,y-r[6]/2)
+   if type(r[4])=="number" then
+    -- Visionaire freezes getCursorPos while selecting a response. Pass the
+    -- engine row to AppKit and keep one instance across colour changes.
+    speech.draw(10000000+r[4],r[4],rect.x,y-23)
+   else
+    local mouse=getCursorPos()
+    if not r.hover then r.hover={[4]=r[9],[5]=r[5],[6]=r[6]} end
+    local right=rect.x+math.max(927,r[5])
+    local hot=mouse.x>=rect.x and mouse.x<=right and mouse.y>=y-23 and mouse.y<y+22
+    local pointer=table.concat({mouse.x,mouse.y,rect.x,rect.y},",")
+    if pointer~=lastPointer then record("pointer",pointer) lastPointer=pointer end
+    if hot and not r.pointed then record("hover",id,mouse.x,mouse.y) end
+    r.pointed=hot
+    show(hot and r.hover or r,right-r[5]/2,y-r[6]/2)
+   end
   end
   row=row+1
  end

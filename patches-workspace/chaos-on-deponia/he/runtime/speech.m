@@ -1,5 +1,6 @@
 #import <Cocoa/Cocoa.h>
 #import <dlfcn.h>
+#import "choice.h"
 
 // Visionaire closes Lua before SDL destroys its window. Cocoa still needs
 // the registered NSView class when it walks the window's subviews at exit.
@@ -23,6 +24,7 @@ static const NSStringDrawingOptions options =
 @property(nonatomic,strong) NSAttributedString *outline;
 @property(nonatomic) NSSize measured;
 @property(nonatomic) NSPoint origin;
+@property(nonatomic) NSPoint cursor;
 @end
 
 @implementation ChaosSpeech
@@ -39,6 +41,21 @@ static const NSStringDrawingOptions options =
     [transform scaleBy:scale];
     [transform concat];
     NSRect box = (NSRect){NSZeroPoint,self.measured};
+    if (self.cursor.x >= 0) {
+        // SDL draws the original animated pointer below our transparent views.
+        // Exclude each cog separately so the overlapping edges stay clear.
+        CGFloat cx = self.cursor.x-self.origin.x;
+        CGFloat cy = self.origin.y+self.measured.height-self.cursor.y;
+        NSRect bounds = NSInsetRect(box,-8,-8);
+        for (NSValue *shape in @[
+                [NSValue valueWithRect:NSMakeRect(cx+3,cy-51,44,44)],
+                [NSValue valueWithRect:NSMakeRect(cx+29,cy-18,23,23)]]) {
+            NSBezierPath *clip = [NSBezierPath bezierPathWithRect:bounds];
+            [clip appendBezierPathWithOvalInRect:shape.rectValue];
+            clip.windingRule = NSWindingRuleEvenOdd;
+            [clip addClip];
+        }
+    }
     [self.outline drawWithRect:box options:options];
     [self.line drawWithRect:box options:options];
     [NSGraphicsContext restoreGraphicsState];
@@ -130,6 +147,7 @@ static NSView *gameCanvas(void) {
 }
 static ChaosSpeech *newLabel(NSView *canvas) {
     ChaosSpeech *label = [[ChaosSpeech alloc] initWithFrame:canvas.bounds];
+    label.cursor = NSMakePoint(-1,-1);
     label.autoresizingMask = NSViewWidthSizable | NSViewHeightSizable;
     label.wantsLayer = YES;
     [canvas addSubview:label positioned:NSWindowAbove relativeTo:nil];
@@ -148,6 +166,14 @@ int chaos_show(void *L) {
             label=newLabel(canvas);
             visible[@(slot)] = label;
         }
+        NSView *canvas = label.superview;
+        NSWindow *window = canvas.window;
+        NSPoint pointer = [canvas convertPoint:window.mouseLocationOutsideOfEventStream fromView:nil];
+        BOOL choice = [entry[5] isEqual:@"choice"];
+        if (choice && window.isKeyWindow && choiceContains(canvas.bounds,canvas.isFlipped,pointer,x,y)) {
+            number = 2000000 + [entry[6] integerValue];
+            entry = lines[@(number).stringValue];
+        }
         BOOL changed = label.key != number;
         if (changed) layout(label,entry);
         CGFloat w = label.measured.width, h = label.measured.height;
@@ -155,12 +181,17 @@ int chaos_show(void *L) {
         NSPoint p = NSMakePoint(MAX(19,MIN(1901-w,x-w/2)),MAX(10,MIN(1070-h,top)));
         if (number >= 1000000) {
             CGFloat width = [entry[1] doubleValue], height = [entry[4] doubleValue];
-            BOOL choice = [entry[5] isEqual:@"choice"];
             BOOL roll = [entry[5] isEqual:@"roll"];
-            p.x = x + (width-w) * (choice ? 1 : 0.5);
-            p.y = roll ? y-100000 : y+(height-h)/2;
+            p.x = choice ? x+927-w : x+(width-w)/2;
+            p.y = choice ? y+23-h/2 : roll ? y-100000 : y+(height-h)/2;
         }
-        if (changed || !NSEqualPoints(label.origin,p)) {
+        NSPoint cursor = gamePoint(canvas.bounds,canvas.isFlipped,pointer);
+        if (!window.isKeyWindow || !NSIntersectsRect(NSMakeRect(cursor.x,cursor.y-5,52,56),
+                NSInsetRect(NSMakeRect(p.x,p.y,w,h),-5,-5))) {
+            cursor = NSMakePoint(-1,-1);
+        }
+        if (changed || !NSEqualPoints(label.origin,p) || !NSEqualPoints(label.cursor,cursor)) {
+            label.cursor = cursor;
             label.origin = p;
             label.needsDisplay = YES;
         }

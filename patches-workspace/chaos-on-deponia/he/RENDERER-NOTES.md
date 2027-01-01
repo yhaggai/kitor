@@ -79,3 +79,11 @@ Both startup scripts now use a blank span between two unsupported glyphs to reta
 On an isolated profile using plain Hebrew, a click on Bozo opened dialog 629. With two choices, the QA harness positioned the cursor at (1310,958) and sent SDL mouse down and up. The first reply triggered lines 127343 and 127333. With three choices, (1160,958) selected the second reply and triggered 105366. See work/live/padded-choice.png, padded-1310.png and padded-1160-second.png. The cursor getter stayed at the previous position during synthetic movement, so these checks establish selection but do not verify physical mouse hover.
 
 The renderer keeps a process-lifetime module reference because SDL tears down the window after Lua releases its libraries. An isolated menu quit exited with code 0. All 27 tests passed. The revised local ZIP is 3,502,369 bytes with SHA-256 2c59dae0cbe900c684b6e84bf5e6783b827cce44d25f3c382c4f06c80d7338fb. The previous build is in work/before-choice-fix/.
+
+## Dialogue hover and cursor visibility
+
+The native renderer reads the key window's mouse location in SDL view points on every draw. It accounts for letterboxing, scale and flipped coordinates. The Lua callback passes each visible row's origin and a stable key. The choice label turns gold inside its 927 by 45 rectangle. The engine still processes all clicks. The text layer leaves two transparent circles around the original animated cog cursor. This approximates its outline and can leave a small gap around the teeth. No shipping code moves or captures the pointer.
+
+All 28 tests passed. An offscreen AppKit check with simulated window coordinates confirmed the two gold highlights, neutral state outside the rows and on focus loss, and reduced painted area under the cursor. Physical hover and cursor alignment still need visual confirmation in play. Avoid using shared pointer automation for this check.
+
+The local ZIP is 3,504,566 bytes with SHA-256 14bd8341c26d4d57aafaf3c7f1724e8028e3b4c2cb498aea8e5459119ca6d43c. The previous click fix is preserved in work/pre-hover/.
