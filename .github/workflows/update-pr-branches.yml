@@ -3,10 +3,10 @@ name: Update pull request branches
 on:
   push:
     branches: [v1]
-  # Uses only base-branch workflow code and GitHub API responses. No PR checkout.
-  pull_request_target: # zizmor: ignore[dangerous-triggers]
-    branches: [v1]
-    types: [opened, reopened, edited, synchronize]
+  # Run trusted default-branch code as soon as PR checks are requested.
+  workflow_run: # zizmor: ignore[dangerous-triggers]
+    workflows: ["PR checks"]
+    types: [requested]
   workflow_dispatch:
 
 permissions:
@@ -18,17 +18,17 @@ concurrency:
 
 jobs:
   update:
-    if: github.event_name != 'pull_request_target' || github.event.pull_request.head.repo.full_name == github.repository
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.head_repository.full_name == github.repository)
     permissions:
-      contents: read
-      pull-requests: read
+      contents: write
+      pull-requests: write
       id-token: write
     runs-on: ubuntu-latest
     steps:
-      # Never check out PR head code in pull_request_target.
+      # Never check out the triggering PR or consume its artifacts.
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
         with:
-          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+          ref: ${{ github.sha }}
           persist-credentials: false
       - name: Fetch pr update secrets from Infisical
         if: vars.INFISICAL_CI_PROJECT_SLUG != ''
@@ -43,7 +43,6 @@ jobs:
           include-imports: "false"
       - name: Update branches behind v1
         env:
-          PR_NUMBER: ${{ github.event.pull_request.number }}
           GH_TOKEN: ${{ github.token }}
           # Use an App token or fine-grained PAT so CI runs after each update.
           UPDATE_TOKEN: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.PR_BRANCH_UPDATE_TOKEN || env.PR_BRANCH_UPDATE_TOKEN }}
