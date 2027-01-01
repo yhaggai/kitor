@@ -1,4 +1,18 @@
 #import <Cocoa/Cocoa.h>
+#import <dlfcn.h>
+
+// Visionaire closes Lua before SDL destroys its window. Cocoa still needs
+// the registered NSView class when it walks the window's subviews at exit.
+static void retainRenderer(void) {
+    static dispatch_once_t once;
+    dispatch_once(&once, ^{
+        Dl_info info;
+        if (dladdr((const void *)&retainRenderer, &info)) {
+            // Keep one reference for the lifetime of the process.
+            (void)dlopen(info.dli_fname, RTLD_LAZY | RTLD_LOCAL);
+        }
+    });
+}
 
 static const NSStringDrawingOptions options =
     NSStringDrawingUsesLineFragmentOrigin | NSStringDrawingUsesFontLeading;
@@ -97,6 +111,7 @@ static void layout(ChaosSpeech *label, NSArray *entry) {
 
 static void loadLines(void) {
     if (!lines) {
+        retainRenderer();
         NSString *path = [NSBundle.mainBundle.resourcePath stringByAppendingPathComponent:@"chaos-he/strings.json"];
         NSData *data = [NSData dataWithContentsOfFile:path];
         if (!data) return;

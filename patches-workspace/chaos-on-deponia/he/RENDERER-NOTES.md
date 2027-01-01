@@ -68,4 +68,14 @@ Live movie captions remain unverified because the recap was locked on the fresh 
 
 The UI build was checked on an isolated macOS copy at 1280×720. Both menus and the two selector captions rendered in scenes 176 and 339. The tutorial displayed a choice in scene 211. See work/live/ui-plain-menu.png, ui-partial-menu.png, ui-plain-selector.png, ui-partial-selector.png and ui-choices.png. Background mouse events highlighted Settings without activating it. Navigation used native actions, so a foreground click remains unverified. No full credits run was attempted.
 
-The local ZIP is 3,508,499 bytes, SHA-256 a38416a75542a8b9ef0e3d2118ce086dfeca77e437b4c257d2fd306ceb698c49. The prior two-mode build is saved under work/pre-ui/. Typechecking and all 25 tests passed. The package verifier reconstructed both Lua files and verified the five packaged sources.
+The initial UI ZIP was 3,508,499 bytes, SHA-256 a38416a75542a8b9ef0e3d2118ce086dfeca77e437b4c257d2fd306ceb698c49. The prior two-mode build is saved under work/pre-ui/. Typechecking and all 25 tests passed. The package verifier reconstructed both Lua files and verified the five packaged sources.
+
+## Dialogue selection fix
+
+Visionaire computes the click target from its own left-aligned text. Previously the Hebrew labels extended to the right beyond the native target. In scene 211, a click at x=1200 on the first choice missed and x=630 on the second missed. At x=410 the engine accepted the choices. The native area moved from y=980 to 935 to 890 with one, two and three rows.
+
+Both startup scripts now use a blank span between two unsupported glyphs to retain a selectable row. The existing 615 pause suffixes are unchanged across 628 choices. The overlay uses 45-pixel rows and fits the five longest labels to the 927-pixel span. Selection remains with the engine.
+
+On an isolated profile using plain Hebrew, a click on Bozo opened dialog 629. With two choices, the QA harness positioned the cursor at (1310,958) and sent SDL mouse down and up. The first reply triggered lines 127343 and 127333. With three choices, (1160,958) selected the second reply and triggered 105366. See work/live/padded-choice.png, padded-1310.png and padded-1160-second.png. The cursor getter stayed at the previous position during synthetic movement, so these checks establish selection but do not verify physical mouse hover.
+
+The renderer keeps a process-lifetime module reference because SDL tears down the window after Lua releases its libraries. An isolated menu quit exited with code 0. All 27 tests passed. The revised local ZIP is 3,502,369 bytes with SHA-256 2c59dae0cbe900c684b6e84bf5e6783b827cce44d25f3c382c4f06c80d7338fb. The previous build is in work/before-choice-fix/.

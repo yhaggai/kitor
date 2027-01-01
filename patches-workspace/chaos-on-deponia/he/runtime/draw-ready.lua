@@ -178,12 +178,13 @@ local function choiceRows()
  local row=0
  for _,id in ipairs(visible) do
   local r=items[id]
-  local y=rect.y+23+row*50
+  -- The dialog area grows upward by 45 logical pixels per additional row.
+  local y=rect.y+23+row*45
   if r and r[7]==-1 then
    drawingChoices=true
    if not r.hover then r.hover={[4]=r[9],[5]=r[5],[6]=r[6]} end
    local right=rect.x+math.max(927,r[5])
-   local hot=mouse.x>=rect.x and mouse.x<=right+10 and math.abs(mouse.y-y)<25
+   local hot=mouse.x>=rect.x and mouse.x<=right and mouse.y>=y-23 and mouse.y<y+22
    local pointer=table.concat({mouse.x,mouse.y,rect.x,rect.y},",")
    if pointer~=lastPointer then record("pointer",pointer) lastPointer=pointer end
    if hot and not r.pointed then record("hover",id,mouse.x,mouse.y) end

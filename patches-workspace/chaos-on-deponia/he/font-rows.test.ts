@@ -2,10 +2,16 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { test } from "node:test";
-import { speechRow } from "./font-rows.ts";
+import { choiceMask, speechRow } from "./font-rows.ts";
 
 const { lua, lauxlib, lualib, to_luastring, to_jsstring } = createRequire(import.meta.url)("fengari");
 const source = (name: string) => readFileSync("runtime/" + name + ".lua", "utf8");
+
+test("choice masks pad between invisible glyphs and retain only an existing pause", () => {
+  const mask = choiceMask("בחירה");
+  assert.match(mask, /^א +א$/u);
+  assert.equal(choiceMask("בחירה<pa>"), mask + "<pa>");
+});
 
 test("speech rows retain logical Hebrew and separate timing from display", () => {
   const text = "שָׁלוֹם, 42!";
@@ -140,6 +146,50 @@ test("UI and hover keys use independent slots while credits follow signed motion
  speech.finish()
  assert(not visible[11000013] and not visible[11000014])
  assert(table.concat(visible[12000013],",")=="2000013,15,1038")
+ `].join("\n"));
+});
+
+test("dialogue skips unavailable choices and changes hover at each 45-pixel boundary", () => {
+  run([source("speech"),source("draw-ready"),`
+ local parts={}
+ for id=13,16 do
+  items[id]={[4]=1000000+id,[5]=240,[6]=36,[7]=-1,[9]=2000000+id}
+  parts[#parts+1]={
+   getBool=function(_,field) return field==VDialogPartAvailable and id~=14 end,
+   getLink=function(_,field)
+    if field==VDialogPartText then return text(id,id) end
+    return {isEmpty=function() return true end}
+   end
+  }
+ end
+ VDialogPartText,VDialogPartAvailable="text","available"
+ VGameDialog,VGameCurrentCharacter="dialog","character"
+ local original=game.getLink
+ game.getLink=function(self,field)
+  if field==VGameDialog then
+   return {isEmpty=function() return false end,getLinks=function() return parts end}
+  end
+  if field==VGameCurrentCharacter then return {getRect=function() return {x=100,y=700} end} end
+  return original(self,field)
+ end
+ Interfaces={[10]={getName=function() return "fixture" end}}
+ local pointer={x=500,y=700}
+ function getCursorPos() return pointer end
+ local ids={13,15,16}
+ for _,offset in ipairs({0,44,45,89,90,134,135}) do
+  pointer.y=700+offset
+  speech.begin()
+  kitorDraw()
+  speech.finish()
+  assert(not visible[11000014] and not visible[12000014])
+  for i,id in ipairs(ids) do
+   local hot=offset>=45*(i-1) and offset<45*i
+   local key=(hot and 2000000 or 1000000)+id
+   local row=visible[10000000+key]
+   assert(row and row[1]==key and row[3]==705+45*(i-1))
+   assert(not visible[(hot and 11000000 or 12000000)+id])
+  end
+ end
  `].join("\n"));
 });
 

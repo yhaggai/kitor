@@ -20,9 +20,11 @@ export function modeAssets(code:string,catalog:Map<string,Entry>,title:[string,s
     if(!m)continue;
     const [,prefix,id,width,height,kind,anchor]=m;
     const {he,en}=catalog.get(id!)!;
-    const mode=Number(kind), n=Number(id), w=Number(width);
+    const mode=Number(kind), n=Number(id);
     let h=Number(height);
     const choice=mode===-1, roll=mode===-5;
+    // Keep even the longest labels within the selectable span of a row.
+    const w=choice ? Math.min(Number(width),927) : Number(width);
     if(roll) {
       const tiles=[...line.matchAll(/\{(\d+),(\d+),\{\d+,\d+\}\}/g)];
       h=0;

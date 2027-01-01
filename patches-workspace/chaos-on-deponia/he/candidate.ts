@@ -6,7 +6,7 @@ import { join } from "node:path";
 import { loadCatalog } from "./catalog.ts";
 import { checksum } from "./original-text.ts";
 import { speechColor, speechStyles } from "./speech-styles.ts";
-import { speechRow, type SpeechRow } from "./font-rows.ts";
+import { choiceMask, speechRow, type SpeechRow } from "./font-rows.ts";
 import { out } from "./staging.ts";
 
 import {modeAssets} from "./mode-assets.ts";
@@ -77,6 +77,14 @@ for (const name of ["io.lua", "voices_EN.lua"]) {
       return "["+id+"]={"+[index,sum,JSON.stringify(nextMask),id,0,0,kind,0].join(",")+"},";
     });
   assert.equal(seen.size,18069);
+  // Both hooks must install the same mask, whichever loads first.
+  let choices=0;
+  code=code.replace(/^(\[\d+\]=\{\d+,\d+,")([^"]*)("(?:,false|,\{\d+,\d+\}),\d+,\d+,-1,0,)/gm,
+    (_,prefix:string,mask:string,suffix:string)=>{
+      choices++;
+      return prefix+choiceMask(mask)+suffix;
+    });
+  assert.equal(choices,628);
   const begin = code.indexOf("-- The profile");
   const end = code.indexOf("\n",code.indexOf("if not ok then hebrewEnabled=false"));
   assert(begin>0 && end>begin);
