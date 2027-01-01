@@ -687,5 +687,18 @@
   "Play on GOG": "שחק דרך GOG",
   "Buy on GOG": "רכישה דרך GOG",
   "Play on Steam": "משחק דרך Steam",
-  "Buy on Steam": "רכישה דרך Steam"
+  "Buy on Steam": "רכישה דרך Steam",
+  "Show all games": "הצגת כל המשחקים",
+  "Show grouped games": "הצגת משחקים לפי קבוצות",
+  "Age rating for {0} by {1}": "דירוג הגיל של {0} לפי {1}",
+  "this game": "המשחק הזה",
+  "Steam in Germany": "Steam בגרמניה",
+  "Everyone": "לכל גיל",
+  "Compatible with this device": "מתאימים למכשיר הזה",
+  "Age rating": "דירוג גיל",
+  "Any age": "כל גיל",
+  "Comparison": "השוואה",
+  "At most": "עד",
+  "At least": "לפחות",
+  "Group games": "קיבוץ משחקים"
 }

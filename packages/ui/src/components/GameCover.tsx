@@ -3,7 +3,7 @@ import { type CSSProperties, useState } from "react";
 import { gameTitle } from "../hebrewTitle";
 import { useTranslation } from "../i18n";
 import type { GameSummary } from "../types";
-import styles from "./GameBox.module.css";
+import styles from "./GameCover.module.css";
 export type GameBoxLanguage = "en" | "he";
 export type GameBoxCover = { src: string; fallbackSrc?: string; title?: string };
 const languages: GameBoxLanguage[] = ["en", "he"];

@@ -14,6 +14,22 @@ const generatedRust = rustVocabulary();
 const generated = `${JSON.stringify(registryJsonSchema(), null, 2)}\n`;
 try {
   const registry = validateRegistry(JSON.parse(readFileSync(registryPath, "utf8")));
+  const ratings = JSON.parse(
+    readFileSync(new URL("../../kitor/src/data/game-age-ratings.json", import.meta.url), "utf8")
+  );
+  for (const game of registry.games) {
+    const rating = ratings[game.scummvm_id];
+    if (
+      !rating ||
+      !["E", "0+", "3+", "6+", "7+", "10+", "12+", "13+", "16+", "17+", "18+"].includes(
+        rating.age
+      ) ||
+      !["PEGI", "ESRB", "Steam DE"].includes(rating.source) ||
+      new URL(rating.url).protocol !== "https:"
+    ) {
+      throw new Error("Missing or invalid age rating for " + game.scummvm_id);
+    }
+  }
   const descriptions = JSON.parse(
     readFileSync(new URL("../../kitor/src/data/game-descriptions.he.json", import.meta.url), "utf8")
   );

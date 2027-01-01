@@ -1,17 +1,17 @@
 import * as Dropdown from "@radix-ui/react-dropdown-menu";
-import { Check, ListFilter, Search, SlidersHorizontal, X } from "lucide-react";
+import { Check, Grid2X2, Layers, ListFilter, Search, SlidersHorizontal, X } from "lucide-react";
 import { type ReactNode, useState } from "react";
-import { categoryLabel, orderedCategories } from "../categories";
+import { categoryEmoji, categoryLabel, orderedCategories } from "../categories";
 import { Button } from "../components/Button";
 import menuStyles from "../components/CollectionMenu.module.css";
+import { FilterDropdown, SingleFilterDropdown } from "../components/FilterDropdown";
+import filterStyles from "../components/FilterDropdown.module.css";
 import { type GameSortOrder, sortGamesByRelease } from "../components/GameSort";
 import { GameTile } from "../components/GameTile";
-import { TagFilterDropdown } from "../components/TagFilterDropdown";
-import filterStyles from "../components/TagFilterDropdown.module.css";
 import typographyStyles from "../components/Typography.module.css";
 import { useTranslation } from "../i18n";
 import type { Collection, GameSummary, Studio } from "../types";
-import { useCollectionFilters } from "../useCollectionFilters";
+import { type AgeComparison, useCollectionFilters } from "../useCollectionFilters";
 import { CategoryRow } from "./CategoryRow";
 import styles from "./CollectionView.module.css";
 
@@ -43,12 +43,16 @@ function MenuOption({
   );
 }
 
+const LAST_GROUPING_KEY = "kitor-last-grouping";
+
+function readGrouping(view: string | null | undefined) {
+  return view === "publishers" || view === "studios" || view === "years" ? view : "categories";
+}
+
 function readHomeView(): HomeView {
   try {
     const view = globalThis.localStorage?.getItem(HOME_VIEW_STORAGE_KEY);
-    return view === "publishers" || view === "grid" || view === "studios" || view === "years"
-      ? view
-      : "categories";
+    return view === "grid" ? view : readGrouping(view);
   } catch {
     return "categories";
   }
@@ -93,15 +97,35 @@ export function CollectionView({
     activeFilter,
     tags,
     availableTags,
+    ageLimit,
+    setAgeLimit,
+    comparison,
+    setComparison,
+    hasRatings,
+    clearAge,
+
     toggleTag,
     clearTags,
     clearFilters,
     matches,
     isBrowsingHome,
   } = useCollectionFilters(games, collection, navigationResetKey);
+  const comparisons: Record<AgeComparison, string> = {
+    atMost: `≤ ${t("At most")}`,
+    atLeast: `≥ ${t("At least")}`,
+  };
   const [homeSort, setHomeSort] = useState<GameSortOrder>("default");
   const isHome = collection === "discovery";
   const [homeView, setHomeView] = useState(readHomeView);
+  const [lastGrouping, setLastGrouping] = useState(() => {
+    if (homeView !== "grid") return homeView;
+    try {
+      return readGrouping(globalThis.localStorage?.getItem(LAST_GROUPING_KEY));
+    } catch {
+      return "categories";
+    }
+  });
+  const toggleLabel = homeView === "grid" ? t("Show grouped games") : t("Show all games");
   const showCategories = isBrowsingHome && homeView === "categories";
   const byPublisher = homeView === "publishers";
   const showStudios = isBrowsingHome && (byPublisher || homeView === "studios");
@@ -110,8 +134,10 @@ export function CollectionView({
 
   function changeHomeView(view: HomeView) {
     setHomeView(view);
+    if (view !== "grid") setLastGrouping(view);
     try {
       globalThis.localStorage?.setItem(HOME_VIEW_STORAGE_KEY, view);
+      if (view !== "grid") globalThis.localStorage?.setItem(LAST_GROUPING_KEY, view);
     } catch {
       // Switching views still works when persistent storage is unavailable.
     }
@@ -188,6 +214,20 @@ export function CollectionView({
           </label>
           {isHome ? (
             <div className={styles.collectionMenuActions}>
+              <button
+                type="button"
+                className={styles.collectionMenuTrigger}
+                disabled={!isBrowsingHome}
+                aria-label={toggleLabel}
+                title={toggleLabel}
+                onClick={() => changeHomeView(homeView === "grid" ? lastGrouping : "grid")}
+              >
+                {homeView === "grid" ? (
+                  <Layers size={17} aria-hidden="true" />
+                ) : (
+                  <Grid2X2 size={17} aria-hidden="true" />
+                )}
+              </button>
               <Dropdown.Root dir={direction} modal={false}>
                 <Dropdown.Trigger
                   className={styles.collectionMenuTrigger}
@@ -295,13 +335,54 @@ export function CollectionView({
           )}
         </div>
         <div className={filterStyles.filterBar}>
-          <TagFilterDropdown
-            availableTags={availableTags}
-            tags={tags}
+          <FilterDropdown
+            label={t("Tags")}
+            options={availableTags}
+            selected={tags}
+            optionLabel={(tag) => t(categoryLabel(tag))}
+            icon={(tag) => categoryEmoji[tag]}
+            summary={t("contains any")}
+            countLabel={t("{0} tags", [tags.length])}
             onToggle={toggleTag}
             onClear={clearTags}
           />
-          {(query || activeFilter || tags.length > 0) && (
+          {(hasRatings || ageLimit !== undefined) && (
+            <div className={filterStyles.filterControl}>
+              <span className={filterStyles.ageLabel}>{t("Age rating")}</span>
+              <SingleFilterDropdown
+                label={t("Comparison")}
+                value={comparison}
+                options={Object.entries(comparisons)}
+                onChange={(value) => setComparison(value as AgeComparison)}
+              />
+              <SingleFilterDropdown
+                label={t("Age rating")}
+                value={String(ageLimit ?? "")}
+                options={[
+                  ["", t("Any age")],
+                  ["0", t("Everyone")],
+                  ...Array.from({ length: 18 }, (_, index) => {
+                    const age = String(index + 1);
+                    return [age, age] as const;
+                  }),
+                ]}
+                onChange={(value) => {
+                  if (value === "") clearAge();
+                  else setAgeLimit(Number(value));
+                }}
+              />
+              {ageLimit !== undefined && (
+                <button
+                  type="button"
+                  aria-label={t("Remove filter: {0}", [t("Age rating")])}
+                  onClick={clearAge}
+                >
+                  <X size={16} aria-hidden="true" />
+                </button>
+              )}
+            </div>
+          )}
+          {(query || activeFilter || tags.length > 0 || ageLimit !== undefined) && (
             <button type="button" onClick={clearFilters}>
               {t("Clear filters")}
             </button>

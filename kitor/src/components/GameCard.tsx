@@ -6,6 +6,7 @@ import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import * as Tooltip from "@radix-ui/react-tooltip";
 import { invoke } from "@tauri-apps/api/core";
 import { listen } from "@tauri-apps/api/event";
+import { openUrl } from "@tauri-apps/plugin-opener";
 import {
   Check,
   CheckCircle,
@@ -459,6 +460,7 @@ export default function GameCard({ game, collection, onRemove, onBack }: GameCar
   return (
     <>
       <GameDetailsView
+        onOpenRating={openUrl}
         game={{ ...summary, description: description ?? summary.description }}
         translationCredit={<TranslationCredit gameId={game.scummvm_id} />}
         collection={collection}
