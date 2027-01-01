@@ -584,6 +584,7 @@
       "steam_app_id": 963000,
       "cover_url": "https://assets.kitor.click/covers/frog-detective-1/en/6434547046e8.jpg",
       "translation_beta": true,
+      "discover_without_patch": true,
       "platforms": {
         "windows": false,
         "osx": true,
@@ -696,6 +697,7 @@
       "title": "Primordia",
       "title_he": "פרימורדיה",
       "translation_beta": true,
+      "discover_without_patch": true,
       "platforms": {
         "windows": true,
         "osx": true,
