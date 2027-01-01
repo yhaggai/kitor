@@ -17,6 +17,8 @@
   background: var(--kt-surface);
 }
 .ageLabel {
+  display: flex;
+  align-items: center;
   padding: 8px 10px;
   color: var(--kt-muted);
 }
@@ -73,7 +75,7 @@
   color: var(--kt-text);
 }
 .filterControl button > span,
-.filterControl button + button {
+.filterControl button + button:not([aria-haspopup]) {
   padding: 8px 10px;
   align-items: center;
   align-self: stretch;
