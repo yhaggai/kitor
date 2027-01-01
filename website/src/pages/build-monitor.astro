@@ -7,7 +7,7 @@ const snapshotUrl = import.meta.env.PUBLIC_GAME_BUILD_SNAPSHOT_URL
   || "https://raw.githubusercontent.com/yhaggai/kitor/game-build-monitor/game-builds.json";
 const siteOrigin = import.meta.env.PUBLIC_GAME_BUILD_SITE_ORIGIN;
 const catalogPath = siteOrigin ? new URL("/en/games/", siteOrigin).href : "/en/games/";
-const monitoredGames = games.filter((game) => game.hebrew && (game.steamAppId || game.gogProductId))
+const monitoredGames = games.filter((game) => (game.monitored ?? game.hebrew) && (game.steamAppId || game.gogProductId))
   .sort((a, b) => a.title.localeCompare(b.title));
 ---
 

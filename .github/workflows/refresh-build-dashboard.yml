@@ -1,6 +1,15 @@
 name: Refresh build dashboard
 
 on:
+  push:
+    branches: [v1]
+    paths:
+      - kitor/patches/registry.json
+      - website/**
+      - tools/game-build-monitor/**
+      - kitor/src/data/game-box-covers.json
+      - kitor/src/components/GameBox*
+      - .github/workflows/refresh-build-dashboard.yml
   workflow_dispatch:
   workflow_call:
     secrets:
@@ -40,6 +49,11 @@ jobs:
       - name: Test monitor catalog and authentication
         run: node --test tools/game-build-monitor/*.test.mjs
       - run: npm ci --prefix tools/ci-wrangler
+      - name: Build dashboard assets
+        if: github.ref == 'refs/heads/v1' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        run: |
+          npm ci --prefix website
+          node tools/game-build-monitor/prepare-cloudflare.mjs
       - name: Prepare current registry and comparison plans
         run: |
           node tools/game-build-monitor/prepare-gog-plans.mjs
@@ -64,3 +78,11 @@ jobs:
         env:
           KITOR_MONITOR_TRIGGER_TOKEN: ${{ vars.INFISICAL_CI_PROJECT_SLUG == '' && secrets.KITOR_MONITOR_TRIGGER_TOKEN || env.KITOR_MONITOR_TRIGGER_TOKEN }}
         run: node tools/game-build-monitor/refresh-dashboard.mjs
+
+      - name: Deploy dashboard Worker and game cards
+        if: github.ref == 'refs/heads/v1' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.KITOR_MONITOR_DEPLOY_TOKEN || secrets.KITOR_MONITOR_CLOUDFLARE_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.KITOR_MONITOR_CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: "false"
+        run: tools/ci-wrangler/node_modules/.bin/wrangler deploy --config tools/game-build-monitor/wrangler.jsonc --keep-vars

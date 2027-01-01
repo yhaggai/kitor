@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "kitor",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "identifier": "haggai",
   "build": {
     "beforeDevCommand": "bun tools/hydrate_patch_inputs.ts && bun run dev",
