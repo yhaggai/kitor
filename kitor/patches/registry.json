@@ -721,6 +721,15 @@
     },
     {
       "scummvm_id": "primordia",
+      "age_rating": {
+        "age": "6+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/227000/",
+        "content": {
+          "en": "Alcohol or tobacco",
+          "he": "אלכוהול או טבק"
+        }
+      },
       "added_on": "2026-12-28",
       "tags": ["hot-kitor", "indie"],
       "steam_app_id": 227000,
@@ -1124,6 +1133,11 @@
     },
     {
       "scummvm_id": "a-short-hike",
+      "age_rating": {
+        "age": "3+",
+        "source": "PEGI",
+        "url": "https://store.steampowered.com/app/1055540"
+      },
       "title": "A Short Hike",
       "title_he": "טִיּוּל קָצָר",
       "added_on": "2026-12-17",
@@ -1253,6 +1267,17 @@
     },
     {
       "scummvm_id": "little-misfortune",
+      "age_rating": {
+        "age": "16+",
+        "source": "PEGI",
+        "url": "https://store.steampowered.com/app/714120",
+        "content": {
+          "en": "Strong language, illegal drug use",
+          "he": "שפה בוטה, שימוש בסמים לא חוקיים",
+          "source": "PEGI (Nintendo Switch)",
+          "url": "https://pegi.info/search-pegi?q=Little%20Misfortune"
+        }
+      },
       "title": "Little Misfortune",
       "title_he": "ליטל מיספורצ׳ן",
       "added_on": "2026-12-16",
@@ -1429,6 +1454,15 @@
     },
     {
       "scummvm_id": "firewatch",
+      "age_rating": {
+        "age": "16+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/383870",
+        "content": {
+          "en": "Sexual content, alcohol or tobacco, violence",
+          "he": "תוכן מיני, אלכוהול או טבק, אלימות"
+        }
+      },
       "tags": ["hot-kitor", "indie", "story"],
       "added_on": "2026-12-27",
       "steam_app_id": 383870,
@@ -1665,6 +1699,15 @@
     },
     {
       "scummvm_id": "truberbrook",
+      "age_rating": {
+        "age": "6+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/757300",
+        "content": {
+          "en": "Alcohol or tobacco, fantasy violence",
+          "he": "אלכוהול או טבק, אלימות פנטזיה"
+        }
+      },
       "tags": ["hot-kitor", "indie", "puzzle", "sci-fi", "story"],
       "added_on": "2026-12-16",
       "steam_app_id": 757300,
@@ -1793,6 +1836,15 @@
     },
     {
       "scummvm_id": "nelly-cootalot",
+      "age_rating": {
+        "age": "6+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/317320",
+        "content": {
+          "en": "Alcohol or tobacco, strong language",
+          "he": "אלכוהול או טבק, שפה בוטה"
+        }
+      },
       "added_on": "2026-12-16",
       "title": "Nelly Cootalot: The Fowl Fleet",
       "title_he": "נלי קוטלוט: צי העופות",
@@ -1914,6 +1966,15 @@
     },
     {
       "scummvm_id": "mutazione",
+      "age_rating": {
+        "age": "12+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/1080750",
+        "content": {
+          "en": "Alcohol or tobacco, swearing, frightening content",
+          "he": "אלכוהול או טבק, קללות, תוכן מפחיד"
+        }
+      },
       "added_on": "2026-12-16",
       "title": "Mutazione",
       "title_he": "מוטציונה",
@@ -2041,6 +2102,17 @@
     },
     {
       "scummvm_id": "undertale",
+      "age_rating": {
+        "age": "10+",
+        "source": "ESRB",
+        "url": "https://www.esrb.org/ratings/10033336/undertale/",
+        "content": {
+          "en": "Suicide, alcohol or tobacco, swearing",
+          "he": "התאבדות, אלכוהול או טבק, קללות",
+          "source": "Steam DE",
+          "url": "https://store.steampowered.com/app/391540"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1456487183?price=undefined%2031.00",
       "tags": ["hot-kitor", "indie", "story"],
@@ -2164,6 +2236,16 @@
     },
     {
       "scummvm_id": "monkey-se",
+      "age_rating": {
+        "age": "12+",
+        "source": "PEGI",
+        "url": "https://store.steampowered.com/app/32360",
+        "scope": "Special Edition",
+        "content": {
+          "en": "Violence causing minor injury",
+          "he": "אלימות הגורמת לפציעה קלה"
+        }
+      },
       "added_on": "2025-12-28",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207666253?price=undefined%2031.00",
       "tags": ["classic", "comedy"],
@@ -2241,6 +2323,18 @@
     },
     {
       "scummvm_id": "monkey2-se",
+      "age_rating": {
+        "age": "12+",
+        "source": "PEGI",
+        "url": "https://store.steampowered.com/app/32460",
+        "scope": "Special Edition",
+        "content": {
+          "en": "Crime, alcohol or tobacco",
+          "he": "פשיעה, אלכוהול או טבק",
+          "source": "Steam DE",
+          "url": "https://store.steampowered.com/app/32460"
+        }
+      },
       "added_on": "2026-01-10",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1425039730?price=undefined%2031.00",
       "tags": ["classic", "comedy"],
@@ -2320,6 +2414,16 @@
     },
     {
       "scummvm_id": "sq1sci",
+      "age_rating": {
+        "age": "13+",
+        "source": "ESRB",
+        "url": "https://store.steampowered.com/app/10110",
+        "scope": "Space Quest Collection",
+        "content": {
+          "en": "Animated violence, comic mischief",
+          "he": "אלימות מצוירת, מעשי קונדס"
+        }
+      },
       "added_on": "2026-01-10",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658875?price=undefined%2031.00",
       "tags": ["classic", "comedy", "sci-fi"],
@@ -2390,6 +2494,11 @@
     },
     {
       "scummvm_id": "kyra1-cd",
+      "age_rating": {
+        "age": "E",
+        "source": "ESRB",
+        "url": "https://www.esrb.org/ratings/1235/legend-of-kyrandia/"
+      },
       "added_on": "2026-01-11",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207659683?price=undefined%204.60",
       "tags": ["classic", "fantasy"],
@@ -2452,6 +2561,16 @@
     },
     {
       "scummvm_id": "pq1",
+      "age_rating": {
+        "age": "13+",
+        "source": "ESRB",
+        "url": "https://store.steampowered.com/app/494740",
+        "scope": "Police Quest Collection",
+        "content": {
+          "en": "Animated violence, mild language, suggestive themes",
+          "he": "אלימות מצוירת, שפה מעט בוטה, רמיזות מיניות"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658902?price=undefined%2031.00",
       "tags": ["classic", "detective"],
@@ -2528,6 +2647,16 @@
     },
     {
       "scummvm_id": "sq1",
+      "age_rating": {
+        "age": "13+",
+        "source": "ESRB",
+        "url": "https://store.steampowered.com/app/10110",
+        "scope": "Space Quest Collection",
+        "content": {
+          "en": "Animated violence, comic mischief",
+          "he": "אלימות מצוירת, מעשי קונדס"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658875?price=undefined%2031.00",
       "tags": ["classic", "comedy", "sci-fi"],
@@ -2638,6 +2767,16 @@
     },
     {
       "scummvm_id": "sq2",
+      "age_rating": {
+        "age": "13+",
+        "source": "ESRB",
+        "url": "https://store.steampowered.com/app/10110",
+        "scope": "Space Quest Collection",
+        "content": {
+          "en": "Animated violence, comic mischief",
+          "he": "אלימות מצוירת, מעשי קונדס"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658875?price=undefined%2031.00",
       "tags": ["classic", "comedy", "sci-fi"],
@@ -2750,6 +2889,16 @@
     },
     {
       "scummvm_id": "sq3",
+      "age_rating": {
+        "age": "13+",
+        "source": "ESRB",
+        "url": "https://store.steampowered.com/app/10110",
+        "scope": "Space Quest Collection",
+        "content": {
+          "en": "Animated violence, comic mischief",
+          "he": "אלימות מצוירת, מעשי קונדס"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658875?price=undefined%2031.00",
       "tags": ["classic", "comedy", "sci-fi"],
@@ -2825,6 +2974,16 @@
     },
     {
       "scummvm_id": "sq4",
+      "age_rating": {
+        "age": "13+",
+        "source": "ESRB",
+        "url": "https://store.steampowered.com/app/10110",
+        "scope": "Space Quest Collection",
+        "content": {
+          "en": "Animated violence, comic mischief",
+          "he": "אלימות מצוירת, מעשי קונדס"
+        }
+      },
       "added_on": "2026-11-01",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658833?price=undefined%2031.00",
       "tags": ["classic", "comedy", "sci-fi"],
@@ -2907,6 +3066,16 @@
     },
     {
       "scummvm_id": "sq5",
+      "age_rating": {
+        "age": "13+",
+        "source": "ESRB",
+        "url": "https://store.steampowered.com/app/10110",
+        "scope": "Space Quest Collection",
+        "content": {
+          "en": "Animated violence, comic mischief",
+          "he": "אלימות מצוירת, מעשי קונדס"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658833?price=undefined%2031.00",
       "tags": ["classic", "comedy", "sci-fi"],
@@ -2970,6 +3139,15 @@
     },
     {
       "scummvm_id": "broken-sword-reforged",
+      "age_rating": {
+        "age": "16+",
+        "source": "PEGI",
+        "url": "https://store.steampowered.com/app/2544110",
+        "content": {
+          "en": "Violence",
+          "he": "אלימות"
+        }
+      },
       "tags": ["hot-kitor"],
       "added_on": "2026-12-16",
       "steam_app_id": 2544110,
@@ -3068,6 +3246,16 @@
     },
     {
       "scummvm_id": "sq6",
+      "age_rating": {
+        "age": "13+",
+        "source": "ESRB",
+        "url": "https://store.steampowered.com/app/10110",
+        "scope": "Space Quest Collection",
+        "content": {
+          "en": "Animated violence, comic mischief",
+          "he": "אלימות מצוירת, מעשי קונדס"
+        }
+      },
       "added_on": "2026-11-01",
       "tags": ["classic"],
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658833?price=undefined%2031.00",
@@ -3117,6 +3305,11 @@
     },
     {
       "scummvm_id": "torin",
+      "age_rating": {
+        "age": "E",
+        "source": "ESRB",
+        "url": "https://www.gog.com/en/game/torins_passage"
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207659044?price=undefined%2018.60",
       "tags": ["classic", "fantasy"],
@@ -3201,6 +3394,11 @@
     },
     {
       "scummvm_id": "spyfox",
+      "age_rating": {
+        "age": "0+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/283980"
+      },
       "added_on": "2026-10-25",
       "tags": ["classic", "kids", "comedy"],
       "steam_app_id": 283980,
@@ -3245,6 +3443,12 @@
     },
     {
       "scummvm_id": "pajama",
+      "age_rating": {
+        "age": "E",
+        "source": "ESRB",
+        "url": "https://www.esrb.org/ratings/7921/pajama-sam-no-need-to-hide-when-its-dark-outside-and-lost-and-found/",
+        "scope": "Pajama Sam: No Need to Hide When It’s Dark Outside and Lost and Found"
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1434542135?price=undefined%2031.00",
       "tags": ["classic", "kids"],
@@ -3294,6 +3498,15 @@
     },
     {
       "scummvm_id": "toonstruck",
+      "age_rating": {
+        "age": "13+",
+        "source": "ESRB",
+        "url": "https://www.esrb.org/ratings/2177/toonstruck/",
+        "content": {
+          "en": "Comic mischief, mild animated violence",
+          "he": "מעשי קונדס, אלימות מצוירת קלה"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207666633?price=undefined%2062.00",
       "tags": ["classic", "comedy", "fantasy"],
@@ -3356,6 +3569,15 @@
     },
     {
       "scummvm_id": "gob2",
+      "age_rating": {
+        "age": "E",
+        "source": "ESRB",
+        "url": "https://www.esrb.org/ratings/1134/goblins-2/",
+        "content": {
+          "en": "Comic mischief",
+          "he": "מעשי קונדס"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658846?price=undefined%2018.60",
       "tags": ["classic", "puzzle", "fantasy"],
@@ -3412,6 +3634,17 @@
     },
     {
       "scummvm_id": "tlj",
+      "age_rating": {
+        "age": "17+",
+        "source": "ESRB",
+        "url": "https://store.steampowered.com/app/6310",
+        "content": {
+          "en": "Drugs, strong language",
+          "he": "סמים, שפה בוטה",
+          "source": "Steam DE",
+          "url": "https://store.steampowered.com/app/6310"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658794?price=undefined%209.30",
       "tags": ["classic", "fantasy", "story"],
@@ -3516,6 +3749,15 @@
     },
     {
       "scummvm_id": "sky",
+      "age_rating": {
+        "age": "13+",
+        "source": "ESRB",
+        "url": "https://www.esrb.org/ratings/1247/beneath-a-steel-sky/",
+        "content": {
+          "en": "Animated violence, suggestive themes",
+          "he": "אלימות מצוירת, רמיזות מיניות"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207658695?price=Free",
       "tags": ["classic", "sci-fi"],
@@ -3565,6 +3807,15 @@
     },
     {
       "scummvm_id": "stanley-parable",
+      "age_rating": {
+        "age": "6+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/221910",
+        "content": {
+          "en": "Strong language",
+          "he": "שפה בוטה"
+        }
+      },
       "added_on": "2026-10-25",
       "tags": ["indie", "comedy", "story"],
       "steam_app_id": 221910,
@@ -3638,6 +3889,15 @@
     },
     {
       "scummvm_id": "tesla-effect",
+      "age_rating": {
+        "age": "12+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/261510",
+        "content": {
+          "en": "Alcohol or tobacco, sexual innuendo, violence",
+          "he": "אלכוהול או טבק, רמיזות מיניות, אלימות"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207664503?price=undefined%2012.40",
       "tags": ["detective", "sci-fi", "comedy"],
@@ -3717,6 +3977,15 @@
     },
     {
       "scummvm_id": "ethan-carter",
+      "age_rating": {
+        "age": "16+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/258520",
+        "content": {
+          "en": "Graphic violence, strong language",
+          "he": "אלימות גרפית, שפה בוטה"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207665373?price=undefined%2062.00",
       "tags": ["indie", "detective", "story"],
@@ -3792,6 +4061,15 @@
     },
     {
       "scummvm_id": "life-is-strange",
+      "age_rating": {
+        "age": "16+",
+        "source": "PEGI",
+        "url": "https://store.steampowered.com/app/319630",
+        "content": {
+          "en": "Strong language, drugs, violence",
+          "he": "שפה בוטה, סמים, אלימות"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1931614212?price=undefined%2062.00",
       "tags": ["story"],
@@ -3867,6 +4145,15 @@
     },
     {
       "scummvm_id": "portal2",
+      "age_rating": {
+        "age": "12+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/620",
+        "content": {
+          "en": "Swearing",
+          "he": "קללות"
+        }
+      },
       "added_on": "2026-10-25",
       "tags": ["puzzle", "comedy", "sci-fi"],
       "steam_app_id": 620,
@@ -3938,6 +4225,15 @@
     },
     {
       "scummvm_id": "journey-down1",
+      "age_rating": {
+        "age": "12+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/220090",
+        "content": {
+          "en": "Violence, alcohol or tobacco",
+          "he": "אלימות, אלכוהול או טבק"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/2093419598?price=undefined%20120.90",
       "tags": ["indie", "comedy", "story"],
@@ -4010,6 +4306,15 @@
     },
     {
       "scummvm_id": "kathy-rain-dc",
+      "age_rating": {
+        "age": "16+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/1395030",
+        "content": {
+          "en": "Horror, alcohol or tobacco, strong language",
+          "he": "אימה, אלכוהול או טבק, שפה בוטה"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/2036622572?price=undefined%2011.60",
       "tags": ["indie", "detective", "thriller"],
@@ -4085,6 +4390,15 @@
     },
     {
       "scummvm_id": "drifter",
+      "age_rating": {
+        "age": "12+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/1170570",
+        "content": {
+          "en": "Alcohol or tobacco, strong language, frightening content",
+          "he": "אלכוהול או טבק, שפה בוטה, תוכן מפחיד"
+        }
+      },
       "added_on": "2026-10-25",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1629486561?price=undefined%2049.60",
       "tags": ["indie", "thriller"],
@@ -4188,6 +4502,15 @@
     },
     {
       "scummvm_id": "owlboy",
+      "age_rating": {
+        "age": "7+",
+        "source": "PEGI",
+        "url": "https://store.steampowered.com/app/115800",
+        "content": {
+          "en": "Violence",
+          "he": "אלימות"
+        }
+      },
       "added_on": "2026-10-26",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1159880091?price=undefined%206.20",
       "tags": ["hot-kitor", "indie"],
@@ -4388,6 +4711,16 @@
     },
     {
       "scummvm_id": "tentacle",
+      "age_rating": {
+        "age": "7+",
+        "source": "PEGI",
+        "url": "https://store.steampowered.com/app/388210",
+        "scope": "Day of the Tentacle Remastered",
+        "content": {
+          "en": "Violence",
+          "he": "אלימות"
+        }
+      },
       "added_on": "2026-10-26",
       "tags": ["classic", "comedy"],
       "steam_app_id": 388210,
@@ -4639,6 +4972,15 @@
     },
     {
       "scummvm_id": "day-of-the-tentacle-remastered",
+      "age_rating": {
+        "age": "7+",
+        "source": "PEGI",
+        "url": "https://store.steampowered.com/app/388210",
+        "content": {
+          "en": "Violence",
+          "he": "אלימות"
+        }
+      },
       "added_on": "2026-10-26",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1456922969?price=undefined%2046.50",
       "tags": ["hot-kitor", "classic", "comedy"],
@@ -4860,6 +5202,15 @@
     },
     {
       "scummvm_id": "grim-fandango-remastered",
+      "age_rating": {
+        "age": "13+",
+        "source": "ESRB",
+        "url": "https://www.esrb.org/ratings/35990/grim-fandango-remastered/",
+        "content": {
+          "en": "Crude humor, fantasy violence, mild language",
+          "he": "הומור גס, אלימות פנטזיה, שפה מעט בוטה"
+        }
+      },
       "added_on": "2026-10-28",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207667183?price=undefined%2046.50",
       "tags": ["classic", "comedy", "detective"],
@@ -4930,6 +5281,15 @@
     },
     {
       "scummvm_id": "monkey-se-native",
+      "age_rating": {
+        "age": "12+",
+        "source": "PEGI",
+        "url": "https://store.steampowered.com/app/32360",
+        "content": {
+          "en": "Violence causing minor injury",
+          "he": "אלימות הגורמת לפציעה קלה"
+        }
+      },
       "added_on": "2026-10-28",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1207666253?price=undefined%2031.00",
       "tags": ["hot-kitor", "classic", "comedy"],
@@ -5047,6 +5407,17 @@
     },
     {
       "scummvm_id": "monkey2-se-native",
+      "age_rating": {
+        "age": "12+",
+        "source": "PEGI",
+        "url": "https://store.steampowered.com/app/32460",
+        "content": {
+          "en": "Crime, alcohol or tobacco",
+          "he": "פשיעה, אלכוהול או טבק",
+          "source": "Steam DE",
+          "url": "https://store.steampowered.com/app/32460"
+        }
+      },
       "added_on": "2026-10-28",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1425039730?price=undefined%2031.00",
       "tags": ["hot-kitor", "classic", "comedy"],
@@ -5170,6 +5541,15 @@
     },
     {
       "scummvm_id": "silver-pines",
+      "age_rating": {
+        "age": "16+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/2333000",
+        "content": {
+          "en": "Graphic violence, drugs, strong language",
+          "he": "אלימות גרפית, סמים, שפה בוטה"
+        }
+      },
       "added_on": "2026-10-31",
       "tags": ["indie", "horror", "thriller"],
       "steam_app_id": 2333000,
@@ -5251,6 +5631,17 @@
     },
     {
       "scummvm_id": "jenny-leclue",
+      "age_rating": {
+        "age": "13+",
+        "source": "ESRB",
+        "url": "https://store.steampowered.com/app/319870",
+        "content": {
+          "en": "Alcohol or tobacco, strong language, frightening content",
+          "he": "אלכוהול או טבק, שפה בוטה, תוכן מפחיד",
+          "source": "Steam DE",
+          "url": "https://store.steampowered.com/app/319870"
+        }
+      },
       "added_on": "2026-11-06",
       "add_to_cart_url": "https://www.gog.com/checkout/widget/52756712356612660/1285204674?price=undefined%2015.50",
       "tags": ["indie", "detective"],
@@ -5375,6 +5766,15 @@
     },
     {
       "scummvm_id": "disco-elysium",
+      "age_rating": {
+        "age": "16+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/632470",
+        "content": {
+          "en": "Violence, drugs, strong language",
+          "he": "אלימות, סמים, שפה בוטה"
+        }
+      },
       "added_on": "2026-11-13",
       "tags": ["hot-kitor", "detective"],
       "steam_app_id": 632470,
@@ -5621,6 +6021,11 @@
     },
     {
       "scummvm_id": "moomin-midsummer-madness",
+      "age_rating": {
+        "age": "0+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/4463520"
+      },
       "added_on": "2026-11-14",
       "tags": ["hot-kitor"],
       "steam_app_id": 4463520,
@@ -5835,6 +6240,15 @@
     },
     {
       "scummvm_id": "shivah",
+      "age_rating": {
+        "age": "6+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/252370",
+        "content": {
+          "en": "Fantasy violence",
+          "he": "אלימות פנטזיה"
+        }
+      },
       "added_on": "2026-12-15",
       "tags": ["hot-kitor", "indie", "detective", "thriller"],
       "steam_app_id": 252370,
@@ -6023,6 +6437,15 @@
     },
     {
       "scummvm_id": "gemini-rue",
+      "age_rating": {
+        "age": "12+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/80310",
+        "content": {
+          "en": "Alcohol or tobacco, violence, swearing",
+          "he": "אלכוהול או טבק, אלימות, קללות"
+        }
+      },
       "added_on": "2026-12-15",
       "tags": ["hot-kitor", "indie", "thriller"],
       "steam_app_id": 80310,
@@ -6211,6 +6634,15 @@
     },
     {
       "scummvm_id": "open-roads",
+      "age_rating": {
+        "age": "12+",
+        "source": "PEGI",
+        "url": "https://store.steampowered.com/app/1497360",
+        "content": {
+          "en": "Strong language",
+          "he": "שפה בוטה"
+        }
+      },
       "added_on": "2026-12-16",
       "tags": ["hot-kitor", "indie", "story"],
       "translation_beta": true,
@@ -6366,6 +6798,15 @@
     },
     {
       "scummvm_id": "unavowed",
+      "age_rating": {
+        "age": "6+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/336140",
+        "content": {
+          "en": "Swearing, fantasy violence",
+          "he": "קללות, אלימות פנטזיה"
+        }
+      },
       "added_on": "2026-12-16",
       "tags": ["hot-kitor", "indie", "detective", "thriller"],
       "steam_app_id": 336140,
@@ -6569,6 +7010,15 @@
     },
     {
       "scummvm_id": "oxenfree",
+      "age_rating": {
+        "age": "12+",
+        "source": "PEGI",
+        "url": "https://store.steampowered.com/app/388880",
+        "content": {
+          "en": "Strong language, sex, violence",
+          "he": "שפה בוטה, מין, אלימות"
+        }
+      },
       "added_on": "2026-12-15",
       "tags": ["hot-kitor", "indie", "story"],
       "steam_app_id": 388880,
@@ -6779,6 +7229,15 @@
     },
     {
       "scummvm_id": "the-first-tree",
+      "age_rating": {
+        "age": "E",
+        "source": "ESRB",
+        "url": "https://store.steampowered.com/app/555150",
+        "content": {
+          "en": "References to violence, mild language, alcohol and tobacco references",
+          "he": "אזכורי אלימות, שפה מעט בוטה, אזכורי אלכוהול וטבק"
+        }
+      },
       "added_on": "2026-12-16",
       "steam_app_id": 555150,
       "title": "The First Tree",
@@ -6915,6 +7374,15 @@
     },
     {
       "scummvm_id": "runaway",
+      "age_rating": {
+        "age": "13+",
+        "source": "ESRB",
+        "url": "https://store.steampowered.com/app/7210",
+        "content": {
+          "en": "Mild violence, drug use",
+          "he": "אלימות קלה, שימוש בסמים"
+        }
+      },
       "title": "Runaway: A Road Adventure",
       "title_he": "Runaway — הרפתקה בדרכים",
       "added_on": "2026-12-23",
@@ -6972,6 +7440,16 @@
     },
     {
       "scummvm_id": "curse-of-monkey-island",
+      "age_rating": {
+        "age": "12+",
+        "source": "Steam DE",
+        "url": "https://store.steampowered.com/app/730820",
+        "scope": "The Curse of Monkey Island",
+        "content": {
+          "en": "Crime, alcohol or tobacco",
+          "he": "פשיעה, אלכוהול או טבק"
+        }
+      },
       "tags": ["hot-kitor"],
       "title": "The Curse of Monkey Island Remastered",
       "title_he": "הקללה של אי הקופים – הגרסה המחודשת",

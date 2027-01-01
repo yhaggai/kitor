@@ -105,12 +105,19 @@ for (const game of [
   catalog.push({
     id: game.scummvm_id,
     tags: game.tags,
+    steamTags: game.steam_tags,
+    ageRating: game.age_rating,
     added_on: game.added_on,
     title: game.title,
     title_he: game.title_he,
     covers,
     platforms: game.platforms,
     hebrew: Boolean(translation),
+    dubbing: game.patches.some(patch => patch.language === "he-x-dub" && patch.publish !== false)
+      ? "available"
+      : game.patches.some(patch => patch.language === "he-x-dub" && patch.source_type === "local-preview")
+        ? "preview"
+        : undefined,
     monitored: game.patches.length > 0,
     ...((game.localPreview || (!translation && preview)) && {
       localPreview: true,
