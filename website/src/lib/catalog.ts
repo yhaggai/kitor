@@ -11,6 +11,7 @@ export type CatalogGame = {
   covers: GameBoxProps["covers"];
   platforms: Partial<Record<string, boolean>>;
   hebrew: boolean;
+  monitored?: boolean;
   localPreview?: boolean;
   banner?: BannerData;
   descriptionHe?: string;

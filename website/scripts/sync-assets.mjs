@@ -111,6 +111,7 @@ for (const game of [
     covers,
     platforms: game.platforms,
     hebrew: Boolean(translation),
+    monitored: game.patches.length > 0,
     ...((game.localPreview || (!translation && preview)) && {
       localPreview: true,
     }),
