@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T13:50:12.909Z",
+  "checkedAt": "2027-01-02T12:28:24.392Z",
   "rows": [
     {
       "key": "steam:214340",
@@ -23,7 +23,7 @@
         "releasedOn": "2026-11-11"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -76,7 +76,7 @@
         "releasedOn": "2022-03-23"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -96,6 +96,39 @@
           "language": "he",
           "patchVersion": "0.1.6",
           "status": "match"
+        },
+        {
+          "store": "steam",
+          "platform": "osx",
+          "build_id": "20248634",
+          "depot_id": "963002",
+          "manifest_id": "6540629157091176691",
+          "evidence": "patches-workspace/frog-detective-1/he/package-build.json",
+          "language": "he-x-dub",
+          "patchVersion": "0.2.1",
+          "status": "match"
+        },
+        {
+          "store": "steam",
+          "platform": "windows",
+          "build_id": "20248634",
+          "depot_id": "963001",
+          "manifest_id": "9150598021462795977",
+          "evidence": "patches-workspace/frog-detective-1/he/package-build.windows.json",
+          "language": "he",
+          "patchVersion": "0.1.6",
+          "status": "match"
+        },
+        {
+          "store": "steam",
+          "platform": "windows",
+          "build_id": "20248634",
+          "depot_id": "963001",
+          "manifest_id": "9150598021462795977",
+          "evidence": "patches-workspace/frog-detective-1/he/package-build.windows.json",
+          "language": "he-x-dub",
+          "patchVersion": "0.2.1",
+          "status": "match"
         }
       ],
       "latest": {
@@ -107,7 +140,7 @@
         "releasedOn": "2025-10-04"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -162,7 +195,7 @@
         "releasedOn": "2026-12-26"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -180,7 +213,7 @@
         "releasedOn": "2026-11-13"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -224,7 +257,7 @@
         "releasedOn": "2019-09-18"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -268,7 +301,7 @@
         "releasedOn": "2021-12-22"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -301,7 +334,7 @@
         "releasedOn": "2025-10-07"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -334,7 +367,7 @@
         "releasedOn": "2026-01-15"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -367,7 +400,7 @@
         "releasedOn": "2023-12-13"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -410,7 +443,7 @@
         "releasedOn": "2019-10-28"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -428,7 +461,7 @@
         "releasedOn": null
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -445,7 +478,7 @@
         "releasedOn": "2018-02-13"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -476,7 +509,7 @@
         "releasedOn": null
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -493,7 +526,7 @@
         "releasedOn": "2015-03-17"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -524,7 +557,7 @@
         "releasedOn": "2016-08-29"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -541,7 +574,7 @@
         "releasedOn": "2018-04-24"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -558,7 +591,7 @@
         "releasedOn": "2019-12-31"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -576,7 +609,7 @@
         "releasedOn": "2016-08-29"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -615,7 +648,7 @@
         "releasedOn": "2016-08-29"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -643,7 +676,7 @@
         "releasedOn": "2026-02-19"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -697,7 +730,7 @@
         "releasedOn": "2016-08-29"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -725,7 +758,7 @@
         "releasedOn": "2026-02-19"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -756,7 +789,7 @@
         "releasedOn": "2016-08-29"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -773,7 +806,7 @@
         "releasedOn": "2026-02-19"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -827,7 +860,7 @@
         "releasedOn": "2016-08-29"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -845,7 +878,7 @@
         "releasedOn": "2016-08-29"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -862,7 +895,7 @@
         "releasedOn": "2018-04-24"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -911,7 +944,7 @@
         "releasedOn": "2019-11-23"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -928,7 +961,7 @@
         "releasedOn": "2018-04-24"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -945,7 +978,7 @@
         "releasedOn": "2019-03-06"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -962,7 +995,7 @@
         "releasedOn": "2018-04-24"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -979,7 +1012,7 @@
         "releasedOn": "2020-01-02"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -996,7 +1029,7 @@
         "releasedOn": "2018-04-24"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1027,7 +1060,7 @@
         "releasedOn": null
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1044,7 +1077,7 @@
         "releasedOn": "2018-10-22"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1074,7 +1107,7 @@
         "releasedOn": "2018-04-24"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1091,7 +1124,7 @@
         "releasedOn": "2019-10-21"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1112,7 +1145,7 @@
         "releasedOn": "2016-12-27"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1132,7 +1165,7 @@
         "releasedOn": null
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1152,7 +1185,7 @@
         "releasedOn": null
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1192,7 +1225,7 @@
         "releasedOn": "2018-02-23"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1219,7 +1252,7 @@
         "releasedOn": "2026-12-07"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1239,7 +1272,7 @@
         "releasedOn": "2017-05-30"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1259,7 +1292,7 @@
         "releasedOn": "2025-10-06"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1291,7 +1324,7 @@
         "releasedOn": "2026-04-13"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1345,7 +1378,7 @@
         "releasedOn": "2026-11-10"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1391,7 +1424,7 @@
         "releasedOn": "2021-02-08"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1425,7 +1458,7 @@
         "releasedOn": "2021-02-08"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1453,7 +1486,7 @@
         "releasedOn": "2017-12-13"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1471,7 +1504,7 @@
         "releasedOn": null
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1500,7 +1533,7 @@
         "releasedOn": "2018-02-13"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1529,7 +1562,7 @@
         "releasedOn": null
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1557,7 +1590,7 @@
         "releasedOn": "2015-03-17"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1576,7 +1609,7 @@
         "releasedOn": "2026-12-17"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1616,7 +1649,7 @@
         "releasedOn": "2026-07-03"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1647,7 +1680,7 @@
         "releasedOn": "2026-12-17"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1733,7 +1766,7 @@
         "releasedOn": "2026-11-24"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1775,7 +1808,7 @@
         "releasedOn": "2026-09-23"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1817,7 +1850,7 @@
         "releasedOn": "2026-10-26"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1847,7 +1880,7 @@
         "releasedOn": "2025-10-09"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1891,7 +1924,7 @@
         "releasedOn": "2026-08-04"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1937,7 +1970,7 @@
         "releasedOn": "2026-02-04"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -1978,7 +2011,7 @@
         "releasedOn": "2020-02-15"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -2002,7 +2035,7 @@
         "releasedOn": "2018-06-01"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -2039,7 +2072,7 @@
         "releasedOn": "2016-11-14"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -2151,7 +2184,7 @@
         "releasedOn": "2025-02-25"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     },
     {
@@ -2215,7 +2248,7 @@
         "releasedOn": "2016-12-07"
       },
       "availability": "ok",
-      "lastSuccessAt": "2027-01-01T13:50:12.909Z",
+      "lastSuccessAt": "2027-01-02T12:28:24.392Z",
       "change": null
     }
   ]
