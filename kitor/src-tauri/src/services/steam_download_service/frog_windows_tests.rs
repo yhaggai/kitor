@@ -6,6 +6,34 @@ use std::{fs, path::PathBuf};
 const ID: &str = "frog-detective-1";
 
 #[test]
+fn windows_recipe_matches_the_published_steam_build() {
+    let recipe = super::bundled_products()
+        .into_iter()
+        .find(|p| p.app_id == 963000 && p.platform.as_deref() == Some("windows"))
+        .unwrap();
+    assert_eq!(recipe.depot_id, 963001);
+    assert_eq!(recipe.cache_key, "963000-963001-9150598021462795977");
+    assert!(recipe.copy_depot);
+    assert_eq!(recipe.games[0].id, ID);
+    assert_eq!(
+        recipe.supports_current_platform(),
+        cfg!(target_os = "windows")
+    );
+    let registry = registry_service::load_registry().unwrap();
+    let game = registry.games.iter().find(|g| g.scummvm_id == ID).unwrap();
+    for patch in &game.patches {
+        for build in &patch.supported_builds {
+            if build.platform == registry_service::Platform::Windows {
+                assert!(patch
+                    .match_files
+                    .keys()
+                    .all(|path| recipe.required_files.contains(path)));
+            }
+        }
+    }
+}
+
+#[test]
 fn windows_text_matches_only_the_windows_bundles() {
     let registry = registry_service::load_registry().unwrap();
     let game = registry.games.iter().find(|g| g.scummvm_id == ID).unwrap();
