@@ -61,6 +61,7 @@ const {
     ? t("תנו לקיטור כוכב ב־GitHub", "Star Kitor on GitHub")
     : t("הפרויקט ב־GitHub ↗", "Project on GitHub ↗")}
 </a><a href="https://github.com/yhaggai/kitor/blob/v1/PRIVACY.md">{t("פרטיות יישום המחשב", "Desktop app privacy")}</a>{analyticsEnabled && <AnalyticsConsent {locale} {measurementId} promptOnArrival={headerStyle === "landing"} />}</footer><script>
+import "../lib/whistle";
 const observer = new IntersectionObserver(entries => { for (const entry of entries) entry.target.classList.toggle('in-view', entry.isIntersecting); }, { threshold: 0.15 });
 document.querySelectorAll('.character, #how .step-icon').forEach(el => observer.observe(el));
 </script></body></html>

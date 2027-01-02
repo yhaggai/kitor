@@ -852,3 +852,21 @@ select {
     width: 100%;
   }
 }
+
+.brand:has(canvas) {
+  position: relative;
+}
+.brand:has(canvas) img {
+  visibility: hidden;
+}
+.brand canvas {
+  position: absolute;
+  translate: -50% 0;
+  left: 50%;
+  width: calc(100% - 12px);
+  bottom: -8%;
+  transform-origin: bottom;
+  transform: scaleY(.92);
+  pointer-events: none;
+  filter: drop-shadow(0 0 6px rgb(255 169 66 / 45%));
+}
