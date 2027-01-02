@@ -4,6 +4,7 @@ import { type AnimatedIconHandle, HomeIcon, LibraryIcon, SettingsIcon } from "..
 import type { Collection } from "../types";
 import styles from "./AppShell.module.css";
 import { BrandLogo } from "./BrandLogo";
+import { WhistleLogo } from "./WhistleLogo";
 
 type NavIcon = ComponentType<{
   ref?: Ref<AnimatedIconHandle>;
@@ -42,12 +43,14 @@ export function AppShell({
   children,
   footer,
   account,
+  whistleSrc,
 }: {
   active: Collection | "settings";
   onNavigate: (view: Collection | "settings") => void;
   children: ReactNode;
   footer?: ReactNode;
   account?: ReactNode;
+  whistleSrc?: string;
 }) {
   const { t } = useTranslation();
   const hasAccount = Boolean(account);
@@ -87,7 +90,7 @@ export function AppShell({
       </a>
       <aside ref={sidebarRef} className={styles.sidebar}>
         <div className={styles.brand}>
-          <BrandLogo />
+          {whistleSrc ? <WhistleLogo src={whistleSrc} /> : <BrandLogo />}
         </div>
         <nav aria-label={t("Main navigation")} data-active={active}>
           <NavButton

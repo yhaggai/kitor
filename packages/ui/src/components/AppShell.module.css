@@ -72,12 +72,12 @@
 }
 
 .sidebar button > svg,
-.sidebar button > div:has(> svg) {
+.sidebar button:where(:not(.whistle)) > div:has(> svg) {
   width: 20px;
   height: 20px;
   flex-shrink: 0;
 }
-.sidebar button > div:has(> svg) svg {
+.sidebar button:where(:not(.whistle)) > div:has(> svg) svg {
   width: 20px;
   height: 20px;
 }
@@ -239,5 +239,33 @@
 @supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
   .main:has([data-game-details]) > .accountBar {
     background: transparent;
+  }
+}
+
+.sidebar button.whistle,
+.sidebar button.whistle:hover {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.whistle video {
+  /* Align the chimney baseline with the SVG and let steam rise above it. */
+  position: absolute;
+  left: 0;
+  bottom: -1%;
+  width: 100%;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  opacity: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .whistle[data-playing] > div {
+    opacity: 0;
+  }
+  .whistle[data-playing] video {
+    opacity: 1;
   }
 }

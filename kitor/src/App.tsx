@@ -134,6 +134,7 @@ function LibraryApp() {
       <GogInstallFlowDialog />
       <SteamConnectDialog />
       <AppShell
+        whistleSrc="/kitor-whistle.mp4"
         account={<ContributorAccount />}
         active={
           activeTab === "patches" ? "discovery" : activeTab === "settings" ? "settings" : "library"
