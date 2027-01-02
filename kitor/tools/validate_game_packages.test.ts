@@ -22,6 +22,7 @@ describe("game package validation plan", () => {
       for (const path of [
         `${GameId.Moomin}/he/patch.windows.candidate.json`,
         `${GameId.Moomin}/he/patch.osx.candidate.json`,
+        `${GameId.FrogDetective1}/he-x-dub/patch.windows.candidate.json`,
         `${GameId.DayOfTheTentacle}/he/patch.json`,
         `${GameId.DayOfTheTentacle}/he/patch.remastered-source.json`,
         `${GameId.Undertale}/he-nikud/patch.json`,
@@ -48,7 +49,10 @@ describe("game package validation plan", () => {
           options: { platform: "osx" },
         },
       ]);
-      expect(packageBuildPlan(workspace).length).toBe(5);
+      expect(packageBuildPlan(workspace).length).toBe(6);
+      expect(packageBuildPlan(workspace, new Set([GameId.FrogDetective1]))[0].options).toEqual({
+        platform: "windows",
+      });
       expect(
         packageBuildPlan(workspace, new Set([GameId.DayOfTheTentacle])).map(
           (entry) => entry.options

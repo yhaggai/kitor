@@ -34,7 +34,7 @@ fn frog_macos_recipe_is_bundled_with_published_dub() {
         .iter()
         .find(|game| game.scummvm_id == ID)
         .unwrap();
-    assert_eq!(game.patches.iter().map(|p| p.language.as_str()).collect::<Vec<_>>(), ["he", "he-x-dub"]);
+    assert_eq!(game.catalog_patches().map(|p| p.language.as_str()).collect::<Vec<_>>(), ["he", "he-x-dub"]);
     assert!(game.patches.iter().all(|patch| patch.publish == Some(true)
         && patch.source_type == registry_service::SourceType::GitHub));
 }

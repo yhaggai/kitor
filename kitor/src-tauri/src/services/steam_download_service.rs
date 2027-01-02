@@ -894,6 +894,9 @@ mod retention_tests;
 #[cfg(all(test, target_os = "macos", debug_assertions))]
 mod frog_tests;
 
+#[cfg(all(test, debug_assertions))]
+mod frog_windows_tests;
+
 #[cfg(test)]
 #[path = "steam_download_service/deponia_tests.rs"]
 mod deponia_tests;
