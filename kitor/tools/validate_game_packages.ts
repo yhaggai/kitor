@@ -25,7 +25,7 @@ const manifestTypes = [
     options: { universal: true },
   },
   {
-    pattern: "*/he/patch.windows.candidate.json",
+    pattern: "*/{he,he-x-dub}/patch.windows.candidate.json",
     output: "dist/candidates",
     options: { platform: Platform.Windows },
   },

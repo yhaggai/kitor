@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "scummvm_id": "frog-detective-1",
+  "language": "he",
+  "version": "0.1.6",
+  "release_revision": 1,
+  "filename": "frog-detective-1-he-0.1.6-windows.zip",
+  "platforms": {
+    "windows": {
+      "files": [
+        {
+          "path": "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/803561c1e8f0cf3127ea120c7d9c0d1a.bundle",
+          "operation": "modify",
+          "original_sha256": "507d29d256108198ac7449cd6cf2c962f65b4a9333f5e960aad0b9d3fe6a6726",
+          "installed_sha256": "708f1277c36bbc63eed16b9d24387e1bbebcabcfba63e79b4bae7e8b6af019ca",
+          "source": {
+            "kind": "bsdiff",
+            "path": "delta/windows/803561c1e8f0cf3127ea120c7d9c0d1a.bundle.bsdiff",
+            "sha256": "f12dbf38651d93aff50a2a7d7b8e64838587d9de6a1479f5f8deae1952168901",
+            "input": "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/803561c1e8f0cf3127ea120c7d9c0d1a.bundle"
+          }
+        },
+        {
+          "path": "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/9a88d53ce6c65f01a8dbd5e5967f8835.bundle",
+          "operation": "modify",
+          "original_sha256": "796d1cf3f308dd02200aaffe2f6827a5abfb871e0c06ab8e6e749d9d8e9e7440",
+          "installed_sha256": "74fb9fc9a5c7c3e0115301a27716dd5a3aff8a587ce480666b374ae362501a20",
+          "source": {
+            "kind": "bsdiff",
+            "path": "delta/windows/9a88d53ce6c65f01a8dbd5e5967f8835.bundle.bsdiff",
+            "sha256": "2984f755dafc6213dd6a28eeab12c445fe38aa18906532a3cbf6580223f54265",
+            "input": "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/9a88d53ce6c65f01a8dbd5e5967f8835.bundle"
+          }
+        },
+        {
+          "path": "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/c183fa31a799786c0c2b10459fa9a3b6.bundle",
+          "operation": "modify",
+          "original_sha256": "5518dd0318fbc2fa171fc9cb97b6352bfc74f138f0c55d1ec5853c89188d4ddc",
+          "installed_sha256": "dd769948538667b1a08590a0932c3e0fe657b719e2e0759dd5f16a4fd4d60a4e",
+          "source": {
+            "kind": "bsdiff",
+            "path": "delta/windows/c183fa31a799786c0c2b10459fa9a3b6.bundle.bsdiff",
+            "sha256": "43826182aecd9a822e82120a66418bddca765c68e779b01dd515c5ace7174f1d",
+            "input": "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/c183fa31a799786c0c2b10459fa9a3b6.bundle"
+          }
+        },
+        {
+          "path": "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/d68fb42ec39d0ee26c03c65622d9f9a1.bundle",
+          "operation": "modify",
+          "original_sha256": "36d4e654d66b65573dc111a0073fad2b44e86b15b2df4e0da9f7617b6e080843",
+          "installed_sha256": "577c8879fb9ad05cb02c3fa35b650994234aa2128567ceec54809e7b107d3111",
+          "source": {
+            "kind": "bsdiff",
+            "path": "delta/windows/d68fb42ec39d0ee26c03c65622d9f9a1.bundle.bsdiff",
+            "sha256": "02356ad9b0806f00fa51e491c8c22f50fb3f8e575b5782413b347515bfef660f",
+            "input": "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/d68fb42ec39d0ee26c03c65622d9f9a1.bundle"
+          }
+        },
+        {
+          "path": "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/ec1ceffe7db845194b6a9039e614f211.bundle",
+          "operation": "modify",
+          "original_sha256": "b861238b58379c1c1cd41dec24b72e4eea5e9258ef98c8ba838f98a6f22ef7b0",
+          "installed_sha256": "1cf3f051afe3ba52dcab6f5c07077a3638da7658cf0983ffe6c4ec1a2e6aa3ff",
+          "source": {
+            "kind": "bsdiff",
+            "path": "delta/windows/ec1ceffe7db845194b6a9039e614f211.bundle.bsdiff",
+            "sha256": "966f692511b6d2527a175314947d0d228f15fc1b2ce5a8791bbf3cef28e89912",
+            "input": "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/ec1ceffe7db845194b6a9039e614f211.bundle"
+          }
+        }
+      ]
+    }
+  }
+}

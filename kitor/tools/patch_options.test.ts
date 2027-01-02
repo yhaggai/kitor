@@ -50,8 +50,9 @@ test("Unavowed offers a single Hebrew patch, including for legacy installations"
 });
 
 test("Frog Detective offers the original audio and Hebrew dubbing separately", () => {
-  const game = registry.games.find((item) => item.scummvm_id === "frog-detective-1")!;
-  const languages = game.patches.map((patch) => patch.language);
+  const game = registry.games.find((item) => item.scummvm_id === "frog-detective-1");
+  if (!game) throw new Error("Missing Frog Detective registry entry");
+  const languages = [...new Set(game.patches.map((patch) => patch.language))];
   expect(languages).toEqual(["he", "he-x-dub"]);
   expect(languages.map((language) => patchOptionLabel(language, languages))).toEqual([
     "Hebrew with original voices",
@@ -67,7 +68,7 @@ test("Moomin distinguishes the original voices from Hebrew dubbing", () => {
     "Hebrew with original voices",
     "Hebrew with Hebrew voices",
   ]);
-  expect(game.patches[1].publish).toBe(false);
+  expect(game.patches[1].publish).toBe(true);
   expect(selectedPatchOption(game.patches, [], "")?.language).toBe("he");
   expect(selectedPatchOption(game.patches, [], "he-x-dub")?.language).toBe("he-x-dub");
 });

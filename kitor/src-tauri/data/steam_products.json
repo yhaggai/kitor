@@ -138,6 +138,40 @@
     "copy_paths": ["The_Haunted_Island.app"]
   },
   {
+    "app_id": 963000,
+    "depot_id": 963001,
+    "title": "Frog Detective 1: The Haunted Island",
+    "importer": "layout",
+    "cache_key": "963000-963001-9150598021462795977",
+    "games": [
+      {
+        "id": "frog-detective-1",
+        "title": "Frog Detective 1: The Haunted Island",
+        "folder": "",
+        "files": []
+      }
+    ],
+    "required_files": [
+      "The_Haunted_Island.exe",
+      "The_Haunted_Island_Data/app.info",
+      "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/803561c1e8f0cf3127ea120c7d9c0d1a.bundle",
+      "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/9a88d53ce6c65f01a8dbd5e5967f8835.bundle",
+      "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/c183fa31a799786c0c2b10459fa9a3b6.bundle",
+      "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/d68fb42ec39d0ee26c03c65622d9f9a1.bundle",
+      "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/ec1ceffe7db845194b6a9039e614f211.bundle",
+      "GameAssembly.dll",
+      "UnityPlayer.dll",
+      "baselib.dll",
+      "UnityCrashHandler64.exe",
+      "The_Haunted_Island_Data/Plugins/x86_64/steam_api64.dll",
+      "The_Haunted_Island_Data/StreamingAssets/aa/catalog.json",
+      "The_Haunted_Island_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "The_Haunted_Island_Data/globalgamemanagers"
+    ],
+    "platform": "windows",
+    "copy_depot": true
+  },
+  {
     "app_id": 227000,
     "depot_id": 227001,
     "platform": "windows",

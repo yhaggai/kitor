@@ -586,7 +586,7 @@
       "translation_beta": true,
       "discover_without_patch": true,
       "platforms": {
-        "windows": false,
+        "windows": true,
         "osx": true,
         "linux": false
       },
@@ -638,6 +638,26 @@
                 }
               ],
               "ancestor": 1
+            },
+            {
+              "root": ".",
+              "required_files": [
+                "The_Haunted_Island.exe",
+                "The_Haunted_Island_Data/app.info",
+                "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/803561c1e8f0cf3127ea120c7d9c0d1a.bundle",
+                "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/9a88d53ce6c65f01a8dbd5e5967f8835.bundle",
+                "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/c183fa31a799786c0c2b10459fa9a3b6.bundle",
+                "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/d68fb42ec39d0ee26c03c65622d9f9a1.bundle",
+                "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/ec1ceffe7db845194b6a9039e614f211.bundle"
+              ],
+              "file_checks": [
+                {
+                  "kind": "text",
+                  "path": "The_Haunted_Island_Data/app.info",
+                  "equals": "Worm Club\nThe Haunted Island",
+                  "normalization": "trim_crlf"
+                }
+              ]
             }
           ]
         },
@@ -648,6 +668,10 @@
               "osx": {
                 "program": "The_Haunted_Island.app/Contents/MacOS/The Haunted Island",
                 "required_files": ["The_Haunted_Island.app/Contents/Resources/Data/app.info"]
+              },
+              "windows": {
+                "program": "The_Haunted_Island.exe",
+                "required_files": ["The_Haunted_Island_Data/app.info"]
               }
             }
           },
@@ -661,6 +685,10 @@
                   "GA": "./The_Haunted_Island.app/Contents/Frameworks/GameAssembly.dylib"
                 },
                 "required_files": ["The_Haunted_Island.app/Contents/Resources/Data/app.info"]
+              },
+              "windows": {
+                "program": "The_Haunted_Island.exe",
+                "required_files": ["The_Haunted_Island_Data/app.info"]
               }
             }
           }
@@ -690,7 +718,14 @@
               "manifest_id": "6540629157091176691",
               "evidence": "patches-workspace/frog-detective-1/he/package-build.json"
             }
-          ]
+          ],
+          "match_files": {
+            "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/803561c1e8f0cf3127ea120c7d9c0d1a.bundle": "d4893d3ba5934f12d4c08f163fe7bcf7b1742c49cca84cd5c3e68fcf6d6d081e",
+            "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/9a88d53ce6c65f01a8dbd5e5967f8835.bundle": "47cee9d49ab228397105e612c4cfde29bc2f6649f605804a0d625636391d4898",
+            "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/c183fa31a799786c0c2b10459fa9a3b6.bundle": "456c8374ebb8523a3c70f4e0f04964ffe795157d9daa26bd7d93d83d63b3aafa",
+            "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/d68fb42ec39d0ee26c03c65622d9f9a1.bundle": "e815326a8f3ed9d7c662814bb8909fea0c45141f29ab760b094ee2967fd6c9a3",
+            "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/ec1ceffe7db845194b6a9039e614f211.bundle": "e9eed8755e1235efe3f716e7f5af8e19de6830f4a65180a8503522f58428d786"
+          }
         },
         {
           "language": "he-x-dub",
@@ -715,7 +750,79 @@
               "manifest_id": "6540629157091176691",
               "evidence": "patches-workspace/frog-detective-1/he/package-build.json"
             }
-          ]
+          ],
+          "match_files": {
+            "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/803561c1e8f0cf3127ea120c7d9c0d1a.bundle": "d4893d3ba5934f12d4c08f163fe7bcf7b1742c49cca84cd5c3e68fcf6d6d081e",
+            "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/9a88d53ce6c65f01a8dbd5e5967f8835.bundle": "47cee9d49ab228397105e612c4cfde29bc2f6649f605804a0d625636391d4898",
+            "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/c183fa31a799786c0c2b10459fa9a3b6.bundle": "456c8374ebb8523a3c70f4e0f04964ffe795157d9daa26bd7d93d83d63b3aafa",
+            "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/d68fb42ec39d0ee26c03c65622d9f9a1.bundle": "e815326a8f3ed9d7c662814bb8909fea0c45141f29ab760b094ee2967fd6c9a3",
+            "The_Haunted_Island.app/Contents/Resources/Data/StreamingAssets/aa/StandaloneOSX/ec1ceffe7db845194b6a9039e614f211.bundle": "e9eed8755e1235efe3f716e7f5af8e19de6830f4a65180a8503522f58428d786"
+          }
+        },
+        {
+          "language": "he",
+          "version": "0.1.6",
+          "release_revision": 1,
+          "author": "Kitor",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-frog-detective-1-he-v0.1.6/frog-detective-1-he-0.1.6-windows.zip",
+          "source_type": "github",
+          "filename": "frog-detective-1-he-0.1.6-windows.zip",
+          "checksum": "2e81fda694b2ef0a19a1224103ae7ce6ebdafc30ff8183bbabe7260d3b806d8f",
+          "file_size": 6253483,
+          "description": "Pointed Hebrew text for The Haunted Island. Default logo and toothpaste artwork remain Hebrew when switching to English. Select עברית in Options → Language. Steam Windows build 20248634.",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "publish": true,
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": "20248634",
+              "depot_id": "963001",
+              "manifest_id": "9150598021462795977",
+              "evidence": "patches-workspace/frog-detective-1/he/package-build.windows.json"
+            }
+          ],
+          "match_files": {
+            "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/803561c1e8f0cf3127ea120c7d9c0d1a.bundle": "507d29d256108198ac7449cd6cf2c962f65b4a9333f5e960aad0b9d3fe6a6726",
+            "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/9a88d53ce6c65f01a8dbd5e5967f8835.bundle": "796d1cf3f308dd02200aaffe2f6827a5abfb871e0c06ab8e6e749d9d8e9e7440",
+            "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/c183fa31a799786c0c2b10459fa9a3b6.bundle": "5518dd0318fbc2fa171fc9cb97b6352bfc74f138f0c55d1ec5853c89188d4ddc",
+            "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/d68fb42ec39d0ee26c03c65622d9f9a1.bundle": "36d4e654d66b65573dc111a0073fad2b44e86b15b2df4e0da9f7617b6e080843",
+            "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/ec1ceffe7db845194b6a9039e614f211.bundle": "b861238b58379c1c1cd41dec24b72e4eea5e9258ef98c8ba838f98a6f22ef7b0"
+          }
+        },
+        {
+          "language": "he-x-dub",
+          "version": "0.2.1",
+          "release_revision": 1,
+          "author": "Kitor",
+          "download_url": "https://github.com/yhaggai/kitor/releases/download/patch-frog-detective-1-he-x-dub-v0.2.1/frog-detective-1-he-x-dub-0.2.1-windows.zip",
+          "source_type": "github",
+          "filename": "frog-detective-1-he-x-dub-0.2.1-windows.zip",
+          "checksum": "75f9da8d796f5d4fc78ffadf300b5d1ded2fe3eba5cff626d7bc68e28f7ff276",
+          "file_size": 97152447,
+          "description": "Hebrew dubbing and pointed Hebrew text for The Haunted Island. Default logo and toothpaste artwork remain Hebrew when switching to English. Select עברית in Options → Language. Steam Windows build 20248634.",
+          "post_install_script": null,
+          "install_manifest": "patch.json",
+          "publish": true,
+          "supported_builds": [
+            {
+              "store": "steam",
+              "platform": "windows",
+              "build_id": "20248634",
+              "depot_id": "963001",
+              "manifest_id": "9150598021462795977",
+              "evidence": "patches-workspace/frog-detective-1/he/package-build.windows.json"
+            }
+          ],
+          "match_files": {
+            "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/803561c1e8f0cf3127ea120c7d9c0d1a.bundle": "507d29d256108198ac7449cd6cf2c962f65b4a9333f5e960aad0b9d3fe6a6726",
+            "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/9a88d53ce6c65f01a8dbd5e5967f8835.bundle": "796d1cf3f308dd02200aaffe2f6827a5abfb871e0c06ab8e6e749d9d8e9e7440",
+            "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/c183fa31a799786c0c2b10459fa9a3b6.bundle": "5518dd0318fbc2fa171fc9cb97b6352bfc74f138f0c55d1ec5853c89188d4ddc",
+            "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/d68fb42ec39d0ee26c03c65622d9f9a1.bundle": "36d4e654d66b65573dc111a0073fad2b44e86b15b2df4e0da9f7617b6e080843",
+            "The_Haunted_Island_Data/StreamingAssets/aa/StandaloneWindows64/ec1ceffe7db845194b6a9039e614f211.bundle": "b861238b58379c1c1cd41dec24b72e4eea5e9258ef98c8ba838f98a6f22ef7b0",
+            "The_Haunted_Island.exe": "ce930859107c4f76f75daab3b69ca89ee04e969ae8bde6d6635678cc2256338a"
+          }
         }
       ]
     },
